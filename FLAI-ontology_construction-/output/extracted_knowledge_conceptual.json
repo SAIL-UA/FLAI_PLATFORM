@@ -1,0 +1,707 @@
+[
+    {
+        "file": "./data/government/combined_coastal_riverine_floodplain.md",
+        "chunk_number": 0,
+        "extracted_sentences": {
+            "TypesOfFloods": [
+                "The coastal floodplain, which includes areas that experience wave effects as well as areas that are at risk of stillwater flooding from storm surge and other coastal processes, are mapped as described in Guidance Document No. 39: Coastal Floodplain Mapping.",
+                "Similarly, mapping of riverine flood hazards is also described in its respective guidance document, Guidance Document No.60: Riverine Mapping and Floodplain Boundaries Guidance."
+            ],
+            "FloodPhases": [],
+            "Impacts": [],
+            "SocioeconomicVulnerabilityFactors": [],
+            "EnvironmentalContexts": [
+                "Mapping combined coastal and riverine flood hazards on FIRM Panels must identify the Special Flood Hazard Areas (SFHAs) floodways (where applicable), Base Flood Elevation (BFE) lines, and cross sections or nodes.",
+                "The transition area between coastal and riverine floodplains is often analyzed for the effects of the combined rate of occurrence for coastal and riverine flooding on the BFE."
+            ],
+            "CommunityResilienceMeasures": []
+        }
+    },
+    {
+        "file": "./data/government/planning-considerations-evacuation-and-shelter-in-place.md",
+        "chunk_number": 0,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [
+                "Evacuation and shelter-in-place operations occur in five phases: mobilization, evacuation and shelter-in-place, impact, displacement/mass care, and re-entry.",
+                "Mobilization: Begins with the identification of a threat or hazard that could lead to an evacuation or shelter-in-place order.",
+                "Evacuation and Shelter-In-Place: Begins when a threat requires evacuation or shelter-in-place operations, either following or concurrent with mobilization phase activities, depending on incident notice.",
+                "Impact: This phase begins when jurisdictions start to see adverse impacts on operations.",
+                "Displacement/Mass Care: If evacuees must leave their home jurisdiction, they must remain in the host jurisdiction until their community is safe.",
+                "Re-entry: Incorporates the coordinated movement of evacuees back into a community once the threat or hazard dissipates and the event causing the evacuation ends."
+            ],
+            "Impacts": [
+                "Over eight million people across the nation were affected by evacuation orders in 2017, including: Flooding in February near the Oroville Dam in California caused an evacuation of over 180,000 people.",
+                "Hurricane Harvey struck Texas in August and resulted in the evacuation of over 780,000 people.",
+                "Hurricane Irma struck Florida in September and resulted in evacuation orders covering a record 6.8 million residents.",
+                "In October, wildfires in California forced the evacuation of over 100,000 residents."
+            ],
+            "SocioeconomicVulnerabilityFactors": [
+                "New Orleans has taken steps to assist those who may not have access to, or be able to utilize, independent travel in evacuating the area.",
+                "Five evacuspots are specifically designated for senior citizens.",
+                "This method supports those with access and functional needs or requiring critical transportation assistance, allowing the city to efficiently evacuate the highest number of individuals out of an impact area."
+            ],
+            "EnvironmentalContexts": [
+                "New Orleans regularly faces severe flooding from rain, as well as damage from hurricanes, and has limited routes in and out of the low-lying city to safe areas further inland."
+            ],
+            "CommunityResilienceMeasures": [
+                "The goal of an evacuation is to move as few people as needed the shortest distance to safety Zone-based evacuation plans can be most effective in meeting this goal.",
+                "New Orleans has put seventeen 14-foot-high statues around the city as assembly points, known as evacuspots, to pick up these individuals.",
+                "Jurisdictions should establish, publicize, and periodically test a community warning system.",
+                "Jurisdictions should also monitor social media to identify and attempt to correct rumors or inaccurate accounts of the situation."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/planning-considerations-evacuation-and-shelter-in-place.md",
+        "chunk_number": 1,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [
+                "Evacuations may begin with the spontaneous movement of evacuees or an official evacuation order and may occur before (pre-) or during and/or after (post-) an incident.",
+                "Pre-incident protective actions occur when warning is available before an incident (such as a hurricane or sheltering in short notice for a tornado) and fall into two categories.",
+                "Post-incident protective actions occur during and/or after an incident."
+            ],
+            "Impacts": [
+                "Evacuations, like the incidents that trigger them, can affect multiple geographic regions and have long-term social, political, and economic impacts.",
+                "Domestic and sexual violence leaves long-lasting impacts on survivors."
+            ],
+            "SocioeconomicVulnerabilityFactors": [
+                "People who are experiencing homelessness have limited resources to evacuate, stockpile food, store medications, and shelter-in-place.",
+                "Messages communicated through mainstream media sources may not reach them, because many of these individuals have no access to radio, television, or the internet.",
+                "Some may be illiterate or have limited English proficiency, so written communication may also be ineffective with this population."
+            ],
+            "EnvironmentalContexts": [
+                "Characteristics and duration of evacuation or shelter-in-place depends on the incident and varies with jurisdiction size, location, and resources."
+            ],
+            "CommunityResilienceMeasures": [
+                "A whole community approach supports and enables the safe and efficient movement of individuals and animals from an impacted or potentially impacted community, as well as their return once it is safe.",
+                "Jurisdictions can lessen the likelihood and impact of spontaneous evacuations by conducting pre-event preparedness education campaigns; clearly defining zones; providing clear, unified, and unambiguous evacuation and shelter-in-place orders; and providing clear expected actions, and timely threat, hazard and risk information.",
+                "Jurisdictions should include homeless service providers in emergency notification systems to help create an effective communication plan that includes accessible messaging.",
+                "Service providers can quickly and effectively communicate the emergency to homeless individuals concentrated near their facilities and deploy outreach teams to notify other homeless people dispersed throughout the community.",
+                "Outreach teams making notifications can also transport people to shelters or designated pickup points for evacuation.",
+                "Jurisdictions should coordinate outreach teams, drivers, and accessible vehicles in advance, and assign them to specific designations as soon as possible to prevent delays during a potentially small window of time."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/planning-considerations-evacuation-and-shelter-in-place.md",
+        "chunk_number": 2,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [],
+            "Impacts": [
+                "Previous disasters have demonstrated that co-evacuating (and cosheltering, where possible) people with their animals, including household pets and service and assistance animals, increases compliance with evacuation orders, increases survivor resilience, and decreases re-entry to unsafe areas motivated by animal rescue.",
+                "Evacuees using their own resources to meet their emergency need for shelter (e.g., staying in a motel, with friends or family) are often able to maintain their shelter for only a brief time before their resources are exhausted, and they may then turn to other available mass care/or non-mass care shelter options."
+            ],
+            "SocioeconomicVulnerabilityFactors": [
+                "Individuals with access and functional needs may include, but are not limited to, individuals with disabilities; older adults; individuals who are blind, deaf, hard of hearing, have speech and language disabilities, mental health conditions, learning, intellectual, and developmental disabilities, and chemical sensitivities; unaccompanied minors; individuals with limited English proficiency (LEP); limited access to transportation; and/or limited access to financial resources to prepare for, respond to, and recover from an emergency.",
+                "Populations evacuating an impact area and arriving in a host area may include some individuals with health or medical needs who normally require home- and community-based services.",
+                "Evacuees using their own resources to meet their emergency need for shelter (e.g., staying in a motel, with friends or family) are often able to maintain their shelter for only a brief time before their resources are exhausted, and they may then turn to other available mass care/or non-mass care shelter options."
+            ],
+            "EnvironmentalContexts": [
+                "Coastal Virginia faces high waters and storm surge from hurricanes and coastal storms, and downriver flooding from heavy storms impacts inland communities.",
+                "Due to the geographic conditions of Los Angeles County (a coastal area with many surrounding areas also potential fire zones), residents are more likely to travel further outside the incident area, with other factors such as the cost of independent sheltering (e.g., hotels) as contributing factors."
+            ],
+            "CommunityResilienceMeasures": [
+                "Jurisdictions should have plans in place for the safe and effective evacuation and sheltering of not just common pets, but all types of animals within the impacted communities.",
+                "Ensuring the good health of animals before a disaster occurs should be a priority for animal owners, and jurisdictions should communicate this priority in public information campaigns for disaster readiness.",
+                "During the evacuation process, monitoring these evacuees will help identify if conditions worsen and if additional medical assistance and supplies are necessary.",
+                "Jurisdictions should plan for individuals with access and functional needs in all aspects that will impact them (e.g., transportation, evacuation, sheltering).",
+                "To educate the public about which zone they reside in, Virginia launched a \u201cKnow Your Zone\u201d public information campaign.",
+                "Public messaging campaigns help communicate zone assignments to the public, ideally before a hazard strikes, through \u201cknow your zone\u201d campaigns or other preparedness and outreach initiatives."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/planning-considerations-evacuation-and-shelter-in-place.md",
+        "chunk_number": 3,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [
+                "Evacuation and shelter-in-place planning should be consistent with existing jurisdictional and regional authorities, roles and responsibilities, as defined in current statutes, regulations, delegations of power, MOUs/MOAs, policies, jurisdictional charters, bylaws, and other guidance documents.",
+                "Shelter-in-place involves the use of a structure, including homes, to temporarily separate individuals from a hazard or threat.",
+                "Phases, used in conjunction with zones, maximize resources to move people to safety or have them shelter-in-place while reducing stressors on the transportation networks."
+            ],
+            "Impacts": [
+                "When populations shelter in place, jurisdictions reduce costs, resource requirements, and negative impacts of evacuations, while promoting improved response and quicker re-entry (for those who spontaneously evacuate) and recovery.",
+                "Previous disasters demonstrated that many individuals refuse to evacuate if they are forced to leave their household pets behind."
+            ],
+            "SocioeconomicVulnerabilityFactors": [
+                "Individuals with access and functional needs should be a priority for restoration of services and safety checks, as they may be at greater risk throughout a prolonged shelter-in-place order.",
+                "Local jurisdictions should include the whole community in developing evacuation and shelter-in-place plans, including private and nonprofit sector stakeholders, faith-based organizations, organizations serving people with disabilities, organizations addressing access and functional needs populations, and others that address individuals with LEP, limited access to transportation, and/or limited access to financial resources.",
+                "Plans should account for CTN populations that focus on individuals with evacuation needs.",
+                "Critical Transportation Needs (CTN) Population: Evacuees with limited or no access to transportation who require assistance to evacuate safely."
+            ],
+            "EnvironmentalContexts": [
+                "Zone-based Operational Strategies: Plans should articulate operational strategies, include jurisdictional priorities, and provide decision support guidance to promote phased, zone-based evacuation or shelter-in-place for notice and no-notice events.",
+                "Evacuation Zone: A defined area to which residents may be directed to evacuate, depending upon the impacts of the hazard (e.g., tides, storm intensity, path, hazardous material exposure)."
+            ],
+            "CommunityResilienceMeasures": [
+                "A shared understanding of evacuation and shelter-in-place planning principles is essential to effective planning.",
+                "Establishing a common understanding of a plan\u2019s goal and operational procedures is important to overall coordination.",
+                "Most jurisdictions identify the need for a common mechanism to coordinate across jurisdictional boundaries.",
+                "Plans should include all-hazard planning to address various threats and indicate when shelter-in-place or evacuation is appropriate.",
+                "Local jurisdictions should include the whole community in developing evacuation and shelter-in-place plans.",
+                "Plans should be flexible and scalable to engage the appropriate protective action based on the incident.",
+                "Planners should make accommodations for individuals evacuating with animals and address the specific needs associated with pets and service and assistance animals."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/planning-considerations-evacuation-and-shelter-in-place.md",
+        "chunk_number": 4,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [
+                "Zero-hour actions are part of the Impact Phase and end prior to the incident impact, when all evacuation operations have or should have ceased (at the end of an operational period) to ensure the safety of first responders.",
+                "Phase: Mobilization Phase, Time: Potential Impacts within 96 Hours",
+                "Phase: Evacuation and Shelter-in-Place Phase, Time: Potential Impacts within 48 Hours",
+                "Phase: Impact Phase, Time: Arrival of Impact",
+                "Phase: Mass Care Phase, Time: Pre-/Post- Impact",
+                "Phase: Re-Entry Phase, Time: Post Impact - Recovery"
+            ],
+            "Impacts": [
+                "Zero-hour actions are part of the Impact Phase and end prior to the incident impact, when all evacuation operations have or should have ceased (at the end of an operational period) to ensure the safety of first responders.",
+                "\u25a1 What are the potential impacts of the event?"
+            ],
+            "SocioeconomicVulnerabilityFactors": [],
+            "EnvironmentalContexts": [],
+            "CommunityResilienceMeasures": [
+                "The Emergency Management Assistance Compact (EMAC) (Pub. Law 104-321) is a national interstate mutual aid agreement that enables states to share resources during times of disaster, providing timely and cost-effective relief to states requesting assistance from member states who understand the needs of jurisdictions struggling to preserve life, the economy, and the environment."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/planning-considerations-evacuation-and-shelter-in-place.md",
+        "chunk_number": 5,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [
+                "Activate personnel and transportation partners to support the Evacuation and Shelter-in-Place phase.",
+                "Develop transportation objectives and priorities for the Impact Phase.",
+                "Determine operational objectives, priorities, and rotation shifts for personnel in the Evacuation and Shelter-in-Place Phase."
+            ],
+            "Impacts": [],
+            "SocioeconomicVulnerabilityFactors": [],
+            "EnvironmentalContexts": [],
+            "CommunityResilienceMeasures": [
+                "Implement contraflow operations if authorized, in close coordination with: ESF #5\u2014Information and Planning ESF #7\u2014Logistics ESF #13\u2014Public Safety and Security ESF #15-External Affairs.",
+                "Implement access controls to close transportation infrastructure, entrances, and/or exits determined unsafe, in conjunction with ESF #13\u2014Public Safety and Security.",
+                "Adjust traffic signal timing and implement other systems to expedite outbound traffic flow and public transit, in conjunction with: ESF #5-Information and Planning ESF #13\u2014Public Safety and Security.",
+                "Activate mobilized assets, including staging areas, roadway support, and evacuation sites, in conjunction with: ESF #5\u2014Information and Planning ESF #13-Public Safety and Security.",
+                "Activate variable-message signs (VMS) and other messaging capabilities, in conjunction with: ESF #5-Information and Planning ESF #13\u2014Public Safety and Security ESF #15\u2014External Affairs.",
+                "Track resource requirements for those with CTN, persons with disabilities, and others with access and functional needs evacuees, those with health and medical needs, and household pets and service animals.",
+                "Survey current resources and request additional resources, as necessary. Maintain streetlights, traffic signals, and other evacuation-related systems in conjunction with private-sector energy businesses. Utilize alternate power sources as available.",
+                "Coordinate with ESF #13\u2014Public Safety and Security to remove damaged/immobile vehicles from the primary evacuation routes.",
+                "Communicate these criteria to workers, responders and the public, in close coordination with: Relevant authorities ESF #5\u2014Information and Planning ESF #15-External Affairs.",
+                "Communicate strategy. Determine zones affected (or likely impacted) by the incident.",
+                "Analyze demographics of impacted zones. Based on projections and demographics of impacted zones, determine type, scale, and resource needs for evacuation sites, to include evacuation transportation sites, Reception Centers, and shelters.",
+                "Coordinate with the EOC to determine the transportation system to use (e.g., point-to-point, hub and spoke).",
+                "In coordination with ESF #7\u2014Logistics, identify which sites to use as local forward staging areas.",
+                "Participate in coordination calls; communicate situation updates with pass-through and host communities and other impacted jurisdictions.",
+                "Identify primary motorist and pedestrian evacuation routes, in conjunction with ESF #1\u2014Transportation and with assistance from ESF #3-Public Works and Engineering.",
+                "In coordination with ESF #13-Public Safety and Security, reassess risk to evacuation and shelter-in-place zones. Identify a phased system for implementation using zonal demographic data.",
+                "Estimate an evacuation timeframe for zones, in conjunction with ESF #1\u2014Transportation. Mobilize staging areas with resources for the Evacuation and Shelter-in-Place phase, in conjunction with: ESF #1\u2014Transportation ESF #3\u2014Public Works and Engineering ESF #6\u2014Mass Care, Emergency Assistance, Temporary Housing, and Human Services ESF #13\u2014Public Safety and Security.",
+                "Communicate with facilities and systems that have individual standard operating procedures. Provide mobilization assistance to health and medical facilities, incarceration facilities, and other facilities and systems, as resources are available and requested, in conjunction with ESF #8\u2014Public Health and Medical Services ESF #13\u2014Public Safety and Security.",
+                "Help mobilize VMS and/or other message signs at pre-designated areas, in coordination with: ESF #1\u2014Transportation ESF #13\u2014Public Safety and Security.",
+                "Survey current resources and activate mutual aid/private sector agreements for additional resource needs. Mobilize the selected evacuation strategy (e.g., point-to-point, hub and spoke). Mobilize selected facilities with staff, infrastructure, and resources.",
+                "Initiate vehicle tow and breakdown support along routes, in conjunction with: ESF #1\u2014Transportation ESF #13\u2014Public Safety and Security.",
+                "Coordinate the strategy and resources to support evacuation and/or shelter-in-place support for pets, service animals, livestock, and other animals, in close coordination with: ESF #6\u2014Mass Care, Emergency Assistance, Temporary Housing, and Human Services.",
+                "Ensure persons with access and functional needs, and pet populations have suitable accommodations."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/planning-considerations-evacuation-and-shelter-in-place.md",
+        "chunk_number": 6,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [],
+            "Impacts": [],
+            "SocioeconomicVulnerabilityFactors": [],
+            "EnvironmentalContexts": [],
+            "CommunityResilienceMeasures": [
+                "Federal support and resources to state, local, tribal, and territorial evacuations may include: Transportation technical assistance and analysis for evacuation operations and evacuation route conditions.",
+                "Information and coordination of mass care services for evacuations, including tracking the movement of evacuees, sheltering, feeding, reunification, temporary housing, and human and personal support services.",
+                "Accommodations to ensure that evacuation assistance is inclusive of individuals with disabilities and others with access and functional needs.",
+                "Supplemental assistance to state, local, tribal, and territorial jurisdictions in identifying public health, health maintenance, and medical needs of survivors, including patient movement, as well as reunification of children or older adults with an appropriate adult or family member.",
+                "Support of state, local, tribal, and territorial public safety and security measures (e.g., crowd control, traffic management, control of contraflow lanes in evacuations).",
+                "Information and coordination evacuating animals, including household pets and service and assistance animals.",
+                "Debris removal and clearance of evacuation routes.",
+                "Goods and services to support evacuation efforts and transportation services.",
+                "Military and/or commercial contract aircraft to support evacuation operations.",
+                "Federal evacuation support resources include tracking and manifesting systems, reunification systems, evacuation support contracts, decision support tools, and personnel.",
+                "Tracking and manifesting systems coordinate the movement of evacuees, animals, and their belongings throughout evacuation and re-entry operations.",
+                "A reunification system helps reunite adults, children, and animals and helps displaced survivors establish contact with family, friends, legal guardians, and colleagues.",
+                "FEMA maintains four evacuation-specific contractual agreements with private-sector vendors for transportation resources and operational planning support capabilities.",
+                "The planning team works proactively with the community to identify capability gaps related to the potential incidents."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/planning-considerations-evacuation-and-shelter-in-place.md",
+        "chunk_number": 7,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [
+                "Action should address the overarching evacuation and shelter-in-place operation, to include resource allocation and prioritization efforts.",
+                "Step 5: Plan Preparation, Review, and Approval",
+                "Step 6: Plan Implementation and Maintenance"
+            ],
+            "Impacts": [
+                "Shelter evacuees as close to the impact area as safely possible to reduce the economic burden and accelerate recovery operations",
+                "In a widespread catastrophic event, shelter or evacuate displaced residents who are unable to return to their permanent residence as close to the impact community as possible (preferably within the impact state) to reduce the burden on host jurisdictions, the individuals and to facilitate recovery operations."
+            ],
+            "SocioeconomicVulnerabilityFactors": [],
+            "EnvironmentalContexts": [],
+            "CommunityResilienceMeasures": [
+                "Reduce the number of people required to evacuate (e.g., create evacuation zones to target geographic areas susceptible to hazards)",
+                "Identify suitable shelter options that are not susceptible to incident threats/hazards",
+                "Evacuate communities together to provide an internal support structure",
+                "Disperse evacuee populations among various host communities to reduce the burden on individual jurisdictions and ensure accountability of all evacuated individuals",
+                "Increase interoperability between tracking, reunification, and sheltering systems",
+                "Ensure plan compliance with Federal and state accessibility requirements",
+                "Coordinate evacuation resource allocation (multiple jurisdictions may depend on or compete for the same resources to support evacuation operations) and evacuation route planning",
+                "Jurisdictions should implement the plan so stakeholders throughout the whole community know their roles and responsibilities before, during, and after evacuation and shelter-in-place operations.",
+                "All organizations named in the plan and supporting partners should train, exercise, and communicate the plan.",
+                "Jurisdictions should routinely implement continuous improvement measures for their evacuation and shelter-in place plans to maintain an effective plan for protective actions."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/economic_case_coastal_resilience_guide.md",
+        "chunk_number": 0,
+        "extracted_sentences": {
+            "TypesOfFloods": [
+                "In 2020, every mile of the mainland Atlantic coast was under watch or warning from tropical cyclones at some point.",
+                "Coastal areas include: Atlantic coast, Pacific coast, Gulf coast, Great Lakes, Coastal Alaska, Hawaii, U.S. territories.",
+                "A Kona storm (cyclone) caused flooding in Hawaii."
+            ],
+            "FloodPhases": [
+                "Resilient communities withstand disasters and recover quickly.",
+                "Building resilience against natural disasters can improve residents\u2019 quality of life today. It can also protect them from disasters for decades to come."
+            ],
+            "Impacts": [
+                "Each disaster, big or small, means damaged or disrupted businesses, communities and lives.",
+                "Disasters destroy property, roads and buildings. They cause injuries and death.",
+                "Businesses may shut down for weeks or months. Children may lose precious school days.",
+                "Coastal disasters threaten our most dear places, our lifestyles, and our livelihoods.",
+                "Emergency response costs add up as well.",
+                "Fallen trees will not help with heat waves. Polluted waters are less likely to attract tourists.",
+                "Hurricane Isa\u00edas destroyed $50 million in crops from Puerto Rico\u2019s farms.",
+                "Winds and 15 foot waves on top of record high water levels in Lake Michigan caused major flooding to the Port of Milwaukee.",
+                "Heavy rains fell on burn scars left by wildfires. This led to floods and mudslides."
+            ],
+            "SocioeconomicVulnerabilityFactors": [
+                "The costs are most severe for low- and moderate-income families.",
+                "Age, race, gender, social class, disability, ethnicity and other factors can affect how quickly people recover from a disaster.",
+                "Without support, disasters push struggling families deeper into poverty.",
+                "Underserved communities experience differences in how prepared they are to respond to disasters."
+            ],
+            "EnvironmentalContexts": [
+                "Coastal areas are dynamic, and so are their risks.",
+                "Dunes and wetlands absorb storm surge and wave energy during storms."
+            ],
+            "CommunityResilienceMeasures": [
+                "Building resilience is a smart economic decision.",
+                "Every $1 spent on mitigation saves $6 on future disaster losses.",
+                "Move buildings out of harm\u2019s way.",
+                "Update or retrofit critical infrastructure that support community lifelines.",
+                "Raise homes and other structures and/or build barriers to protect against hazards.",
+                "Use the power of natural features to reduce the risks from natural disasters.",
+                "Plan where and how to invest in resilience.",
+                "Use building codes and standards to require new buildings to be more resilient.",
+                "Inspire and teach your community about risks and resilience."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/economic_case_coastal_resilience_guide.md",
+        "chunk_number": 1,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [],
+            "Impacts": [
+                "Disasters hurt communities.",
+                "Worse losses and bigger impacts mean it takes longer to recover.",
+                "Disasters can change demographic and social patterns.",
+                "Such changes can lead to business losses long after an event.",
+                "Lasting damage can have a negative impact on views about a community."
+            ],
+            "SocioeconomicVulnerabilityFactors": [
+                "Communities where residents know each other and have strong bonds often fare better during disasters.",
+                "Think about the whole community when planning outreach.",
+                "Make sure all meeting places (buildings and neighborhoods) are accessible to people with disabilities.",
+                "Use locations that residents can reach without a car.",
+                "Translate materials into languages used in the community."
+            ],
+            "EnvironmentalContexts": [
+                "Wetlands prevented $625 million in losses just from Hurricane Sandy.",
+                "Natural shoreline protection on the North Carolina shore was not damaged by Hurricane Irene.",
+                "The city of Houston, Texas worked with the NOAA\u2019s Coastal and Estuarine Land Conservation program.",
+                "The land captures stormwater runoff, reduces flooding, improves habitat and gives green space to residents.",
+                "Provincetown, Massachusetts got grant support from the Environmental Protection Agency\u2019s NonPoint Source program.",
+                "The grant paid for porous pavement.",
+                "The change reduced stormwater runoff into the harbor.",
+                "The project also reduced pollution and can lessen flooding."
+            ],
+            "CommunityResilienceMeasures": [
+                "Retrofit existing buildings and update utilities: For every $1 invested, avoid $4 in losses.",
+                "Build new coastal homes 2 feet above the 1%-annual-chance flood level: For every $1 invested, avoid $17 in losses.",
+                "After Hurricane Katrina, Jefferson Parish, LA used FEMA grants and other funds to elevate 23 homes.",
+                "Wetland and reef restoration: For every $1 invested, avoid $7 in losses.",
+                "Enforce the most recent IRC/IBC codes for new coastal buildings: For every $1 invested, avoid $11 in losses.",
+                "Texas buildings built to meet building codes were stronger during Hurricane Harvey.",
+                "Their insurance claims were half those of buildings built before the codes were adopted.",
+                "Connect hazard mitigation to existing concerns and priorities.",
+                "Job creation \u2013 New mitigation projects bring new jobs.",
+                "Structure and infrastructure projects also often create jobs in engineering and construction.",
+                "Community cohesion and social resilience \u2013 Hazard mitigation and resilience planning give community leaders and members ways to meet and learn from each other.",
+                "Resilience efforts also give chances to reach out to underserved populations.",
+                "Natural beauty and tourism \u2013 Nature-base solutions help the beauty of an area to shine through when its wild landscapes can thrive.",
+                "Health \u2013 Mitigation projects often add green space.",
+                "These spaces can benefit both physical and mental health.",
+                "They can also lead to better air and water quality.",
+                "Reach out to your State Hazard Mitigation Officer and/or regional FEMA office for more resources and support.",
+                "The Building Resilient Infrastructure and Communities grant program gave more than $1 billion to states, tribes, territories and local communities in FY 2021.",
+                "The Flood Mitigation Assistance grant program gives funding to states, tribes, territories and local communities to reduce or eliminate flood damages.",
+                "The Hazard Mitigation Grant Program gives funding for long-term hazard mitigation planning and projects following a major disaster declaration.",
+                "The Port Gamble S\u2019Klallam Tribe joined with the North Olympic Salmon Coalition to replace a causeway with a bridge.",
+                "The $1.5 million grant from NOAA\u2019s Coastal Resilience Grant Program (now the National Coastal Resilience Fund) restored marshland and the tidal channel.",
+                "This improves water quality.",
+                "It also supports endangered chinook and summer chum.",
+                "The project included raising the road to Marrowstone Island and its buried utility lines out of the 1% annual chance flood zone.",
+                "Disaster-resistant building codes save lives and protect public and private investments."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/General_Hydrologic_Considerations .md",
+        "chunk_number": 0,
+        "extracted_sentences": {
+            "TypesOfFloods": [
+                "A flood results when a stream, lake, or depression runs out of its confines and submerges surrounding areas."
+            ],
+            "FloodPhases": [],
+            "Impacts": [],
+            "SocioeconomicVulnerabilityFactors": [],
+            "EnvironmentalContexts": [
+                "Hydrologic characteristics (watershed slope, land cover, soil types).",
+                "Channel shape, slope, sinuosity, depth verses width.",
+                "Watershed vegetation and sudden changes (e.g., forest fires and landslides).",
+                "Sediment deposition and erosion."
+            ],
+            "CommunityResilienceMeasures": [
+                "Knowing the factors that influence the chances of flooding can help people understand potential mitigation opportunities.",
+                "Properly designed systems can significantly reduce flooding, while undersized structures can increase flooding risks and frequency."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/General_Hydrologic_Considerations .md",
+        "chunk_number": 1,
+        "extracted_sentences": {
+            "TypesOfFloods": [
+                "Modeling Considerations: Lake Levels for Closed Basins",
+                "Modeling Considerations: Karst Flooding"
+            ],
+            "FloodPhases": [],
+            "Impacts": [],
+            "SocioeconomicVulnerabilityFactors": [],
+            "EnvironmentalContexts": [
+                "A closed-basin lake, as defined by FEMA, is a natural lake from which water exits primarily through evaporation and whose surface area exceeds or has exceeded 1 square mile at any time in the recorded past.",
+                "Closed-basin lakes occur where annual evaporation exceeds annual precipitation and where lake levels and surface areas are subject to considerable fluctuation due to wide variations in the climate.",
+                "Determining the flood hazard of depressions and sinkholes within karst topography is a unique situation."
+            ],
+            "CommunityResilienceMeasures": [
+                "Communities experiencing urban growth and other changes often use future-conditions hydrology in regulating watershed development.",
+                "At the request of a community and with the approval of FEMA, FIRMs and FIS reports may include, for informational purposes, flood hazard areas based on projected- or future- conditions hydrologic and hydraulic analyses."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/General_Hydrologic_Considerations .md",
+        "chunk_number": 2,
+        "extracted_sentences": {
+            "TypesOfFloods": [
+                "Shallow Flooding",
+                "Alluvial Fans",
+                "Ice Jams",
+                "Riverine Mapping and Floodplain",
+                "Combined Coastal and Riverine Floodplain"
+            ],
+            "FloodPhases": [],
+            "Impacts": [],
+            "SocioeconomicVulnerabilityFactors": [],
+            "EnvironmentalContexts": [
+                "The northern portion of Barren County is located in the Pennyroyal Plateau, which consists of sinkhole plain topography.",
+                "Drainage areas for studied sinkholes were delineated on a 10 m digital elevation model (USGS).",
+                "Large sinkhole polygons representing numerous depressions are divided into individual polygons, each representing one depression."
+            ],
+            "CommunityResilienceMeasures": []
+        }
+    },
+    {
+        "file": "./data/government/NATIONAL RESILIENCE GUIDANCE.md",
+        "chunk_number": 0,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [],
+            "Impacts": [
+                "Disruptions from a range of acute incidents (also called shocks), such as natural disasters, pandemics, cyber and physical attacks, infrastructure failures, and sudden loss of key industries, are becoming more frequent and intense.",
+                "Additionally, long-term strains on our communities (also called stressors), such as deteriorating infrastructure, environmental degradation, extreme weather amplified by climate change, social injustice, lack of affordable housing, food insecurity, and persistent poverty, negatively impact quality of life and well-being, worsen the impacts of shocks, and undermine our ability to thrive."
+            ],
+            "SocioeconomicVulnerabilityFactors": [
+                "Social injustice, lack of affordable housing, food insecurity, and persistent poverty negatively impact quality of life and well-being, worsen the impacts of shocks, and undermine our ability to thrive.",
+                "Ensure strategies respond to the needs of underserved and marginalized communities that have historically borne the disproportionate burden of impacts and costs incurred through decisions made by both public and private actors."
+            ],
+            "EnvironmentalContexts": [
+                "Extreme weather amplified by climate change, social injustice, lack of affordable housing, food insecurity, and persistent poverty negatively impact quality of life and well-being, worsen the impacts of shocks, and undermine our ability to thrive.",
+                "A resilient natural environment with clean land, air, and water as well as intact, healthy ecosystems that can adapt to and withstand shocks and stressors and absorb many of the impacts to the built environment through natural protection."
+            ],
+            "CommunityResilienceMeasures": [
+                "The NRG presents the definition of resilience, discusses the key principles that must be applied to strengthen resilience, and sets the foundation for operationalizing resilience.",
+                "Strengthening resilience requires a collective approach\u2014one that includes all sectors and disciplines, all levels of governments, the private and non-profit sectors, academia, communities, families, and individuals, and considers all facets of resilience such as climate, ecosystem, cultural, social, economic, infrastructure, and disaster resilience and their interdependencies.",
+                "Strengthening resilience also requires that we proactively improve systems to benefit and protect communities, create integrated, multi-objective solutions that comprehensively address shocks and stressors, and ensure that people, places, and systems can adapt and evolve in ways that support resilience for current and future generations.",
+                "The NRG is intended to help all individuals, communities, and organizations understand our nation\u2019s vision for resilience, the key principles that must be applied to strengthen resilience, and the players and systems that contribute to resilience.",
+                "It also outlines how to strengthen resilience by organizing and engaging people, incorporating resilience concepts into planning efforts, creating change through policies, prioritizing projects and programs, financing resilience efforts, and measuring and evaluating resilience.",
+                "Prepared and engaged individuals, families, and households are the foundation of a resilient community. Their resilience strengthens the resilience of those around them and a resilient community supports them.",
+                "Everyone can strengthen their resilience\u2013even small changes make a difference. Examples include building relationships with neighbors, making a disaster plan, obtaining and safeguarding critical documents, taking basic cybersecurity precautions, and purchasing insurance."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/NATIONAL RESILIENCE GUIDANCE.md",
+        "chunk_number": 1,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [],
+            "Impacts": [],
+            "SocioeconomicVulnerabilityFactors": [
+                "Communities can strengthen resilience by directly supporting their community members and getting involved in local issues, such as crime, economic issues, transportation, homelessness and housing, unemployment, and environmental issues.",
+                "Persistent poverty, homelessness, and deteriorating infrastructure are stressors that can have significant impacts and far-reaching consequences.",
+                "Higher housing costs have led to more people experiencing homelessness and may be much higher in the future.",
+                "A lack of affordable housing can worsen income inequality and poverty; it can also lead to residential instability, which can have impacts on work and school performance as well as on physical and mental health.",
+                "People of color have experienced historical inequities accessing a range of social and economic benefits that have affected where they live, learn, work, worship, and play (also known as social determinants of health).",
+                "People who live in rural areas, or those living on tribal lands, often must travel far distances to access jobs, stores, and health, educational, and social services."
+            ],
+            "EnvironmentalContexts": [
+                "Protect critical transportation infrastructure by using nature-based solutions that enhance adaptability to novel and unexpected challenges, including habitat restoration to improve water quality and reduce flooding risk.",
+                "Resources and activities that preserve and manage ecosystems, reduce environmental degradation, and improve environmental health."
+            ],
+            "CommunityResilienceMeasures": [
+                "Farmers markets, parks and playgrounds, community centers, shops and restaurants, and shared office spaces are vital to strengthening resilience.",
+                "Social connections build a sense of community and belonging, foster trust, and create common ground among diverse groups.",
+                "Communities can strengthen resilience by directly supporting their community members and getting involved in local issues.",
+                "Organizations such as nonprofit, community, voluntary, faith-based, arts/cultural, environmental, scientific, and advocacy organizations, philanthropies and foundations, national and professional associations, and academia/educational institutions help strengthen resilience by providing needed information, services, and support to communities.",
+                "They can strengthen resilience by partnering with communities on resilience planning and implementation efforts; augmenting government efforts; providing services, training, and education; providing technical expertise, research, data, and systems for resilience efforts; connecting people to assistance programs; and supporting development of social capital and strong social networks.",
+                "Business enterprises, including small or local businesses, business associations and professional networks, large corporations, healthcare providers, childcare providers, and other private sector service providers are integral parts of the community.",
+                "Anchor institutions, such as large-scale employers, those with deep relationships in the community, or those that are historically important, are enduring organizations committed to the well-being of their communities and that remain in the community even as conditions change.",
+                "As the owners and operators of most of the nation\u2019s infrastructure, businesses are essential to improving resilience through planning and risk management.",
+                "All levels of government can strengthen resilience by integrating resilience principles and priorities into their planning; adopting resilience standards for new and existing infrastructure; addressing stressors through policy changes; fully engaging community members in planning and decisionmaking; implementing practices to ensure continuity of government; and consistently coordinating and institutionalizing multi-agency and cross-jurisdictional action.",
+                "Develop mixed-income housing, co-located with access to transit that takes residents to work and other community amenities.",
+                "Incorporate on-site energy generation and storage systems to lower utility costs and reduce disruptions during disasters."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/NATIONAL RESILIENCE GUIDANCE.md",
+        "chunk_number": 2,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [],
+            "Impacts": [
+                "Successful resilience efforts take into account these results of shocks and stressors in addition to the obvious physical and economic impacts."
+            ],
+            "SocioeconomicVulnerabilityFactors": [
+                "decisions and activities on minority and low-income populations, and the legacy of racism or other structural or systemic barriers.",
+                "Many individuals, households, families and communities have demonstrated resilience in the face of adversity and trauma, but that experience also makes them vulnerable to social, psychological, and emotional distress."
+            ],
+            "EnvironmentalContexts": [],
+            "CommunityResilienceMeasures": [
+                "Taking steps to increase equity, and address chronic stressors that often further drive inequity, strengthens resilience of those individuals, their community, and the entire nation.",
+                "Equity should be pursued intentionally in partnership with community members and woven throughout plans, policy, and projects, consistent with applicable law, rather than viewed as a simple effort or single action.",
+                "Understanding shocks, stressors, and their interactions can help uncover collaborative approaches that provide co-benefits by reducing the likelihood and severity of disruptions while simultaneously improving quality of life.",
+                "Building a collaborative culture within communities and across departments, organizations, systems, and sectors not only ensures shared awareness of each other\u2019s priorities, but also creates opportunities for collaboration and integration to tackle root causes of vulnerabilities.",
+                "Planning for a range of scenarios, including the worst-case scenario, fosters a culture of resilience as people, organizations, and institutions consider how they might respond in an extreme event.",
+                "Meaningful Public Engagement: Consistent, robust, and meaningful engagement and participatory decision-making in all phases of resilience activities, including formal processes, such as budgeting, policy development, and community planning, strengthens trust, social capital, and ultimately resilience.",
+                "The resilience principles provide one approach for incorporating resilience considerations into existing activities and decision-making, including the identification of resilience evaluation and prioritization criteria.",
+                "Successful dedicated residence efforts can take many forms but often include six elements: People, Planning, Policies, Projects and Programs, Financing, and Measurement and Evaluation.",
+                "The most effective resilience efforts also engage members of the broader community.",
+                "Strong and effective leadership is critical for resilience efforts to be successful, as is a core group of champions who can rally broader support.",
+                "Resilience teams should reflect the composition, culture, and range of issues within the communities they represent, along with the expertise and backgrounds needed to develop and implement a range of solutions.",
+                "Effective resilience efforts require engagement of the whole community."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/NATIONAL RESILIENCE GUIDANCE.md",
+        "chunk_number": 3,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [],
+            "Impacts": [],
+            "SocioeconomicVulnerabilityFactors": [
+                "It is often easier for people with more time and resources to attend meetings or otherwise provide input.",
+                "Don\u2019t assume that underserved communities\u2019 lack of engagement means lack of interest.",
+                "What disparities drive long-term vulnerability, especially of underserved populations?"
+            ],
+            "EnvironmentalContexts": [],
+            "CommunityResilienceMeasures": [
+                "Engagement efforts can take many forms, such as holding public events like town halls and listening sessions; conducting surveys through a variety of mechanisms; or doing extensive community outreach like hosting booths at community festivals and attending existing community meetings to meet people where they are.",
+                "Engagement efforts should include informational materials that are easy to understand, easy to access, and relevant to the community being engaged.",
+                "It is also important that meeting facilitators are properly trained to engage with community members and ensure cultural sensitivities and community needs are addressed and met.",
+                "Artists and artistic means of expression can be instrumental in bringing community voices into the process through interactive design and exhibits.",
+                "Transparency can take the form of open meetings and widespread dissemination of public meeting summaries and reports documenting the work being done.",
+                "A community engagement plan should consider: Why is engagement needed? What purpose(s) does engagement serve (e.g., gathering community input, building trust)? How does the community benefit from the engagement?",
+                "Work with diverse community leaders to make participants feel welcome to engage in the process.",
+                "Create opportunities for community members to be fully involved and always have an open mind when engaging with different groups.",
+                "Provide materials and services in all relevant languages, in formats accessible to individuals with disabilities, and in culturally appropriate ways to enable inclusive participation.",
+                "Employ qualified translators for written materials and qualified interpreters for public events.",
+                "Use a variety of channels to distribute information to ensure that outreach materials effectively reach their target audiences.",
+                "Community engagement helps build social capital.",
+                "Social capital comes from networks, norms, and trust that support collective action for a common purpose and that results in mutual benefit.",
+                "Participation and engagement within and across groups in a community has positive individual and community-wide benefits before, during, and after disasters.",
+                "Social capital is critical to resilience.",
+                "Resilience planning can take a variety of paths, each with its own pros and cons.",
+                "Integration of resilience with other planning efforts is critical.",
+                "Plans should complement or build from one another and acknowledge interconnections.",
+                "Policies are a key instrument for enabling action.",
+                "Policies can allocate resources, provide authorities to take certain actions, or serve as a tool to communicate the priorities of an organization or community.",
+                "Policies should be developed by a diverse range of voices including the people responsible for implementing them.",
+                "Different policies should work together and not conflict with each other.",
+                "It is important for collaborative teams to use a systems-thinking approach to identify and address unintended consequences and enable coherence and consistency among policy action."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/NATIONAL RESILIENCE GUIDANCE.md",
+        "chunk_number": 4,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [],
+            "Impacts": [],
+            "SocioeconomicVulnerabilityFactors": [],
+            "EnvironmentalContexts": [],
+            "CommunityResilienceMeasures": [
+                "Establishing cross-cutting resilience policies across all departments within a government or organization to instill resilience as a core value.",
+                "Creating new resilience leadership positions, organizational structures, or responsibilities.",
+                "Prioritizing resilience initiatives by incorporating resilience criteria into budget processes, including capital improvement planning, project identification and scoping, and investment prioritization.",
+                "Completing risk assessments, including consideration of future conditions and climate change, for funded infrastructure and other capital projects.",
+                "Procuring pre-disaster contracts or development of mutual aid agreements that enable quick mobilization of resources after a disaster event (e.g., debris removal).",
+                "Mapping supply chains to understand potential upstream and downstream vulnerabilities.",
+                "Ensuring employees are engaged with and understand the resilience plan.",
+                "Developing and exercising plans that address shocks and stressors of concern.",
+                "Tracking resilience-related expenditures and outcomes/benefits.",
+                "Enforcing resilience-related codes, standards, regulations, and other tools to ensure policy translates into action.",
+                "Implementing measures to make permitting and inspection processes as transparent, accessible, and efficient as possible.",
+                "Incorporating resilience priorities, including measurable goals and objectives, into individual and organizational performance plans.",
+                "Nature-based solutions are actions to protect, sustain, or restore natural or modified ecosystems to address societal challenges, simultaneously providing benefits for people and the environment.",
+                "A resilience hub is a community-based resource center that may provide social services, resilience education, community connection, disaster information, and other services before, during, and after a disaster.",
+                "Microgrids are small networks of energy users supplied through a local energy source like solar panels, wind turbines, or battery storage.",
+                "Resilience projects and programs should be grounded in a community\u2019s needs, which can be identified through planning.",
+                "Communities should establish criteria for determining what projects and programs should be undertaken and how to prioritize the selected projects based on the community\u2019s resilience goals.",
+                "Bringing together multiple funding sources as a portfolio is beneficial.",
+                "Public-private partnerships are another way to pay for resilience work and can be part of a portfolio of funding options."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/NATIONAL RESILIENCE GUIDANCE.md",
+        "chunk_number": 5,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [
+                "Preparedness: Actions that involve a combination of planning, resources, training, exercising, and organizing to build, sustain, and improve operational capabilities.",
+                "Recovery: The timely restoration, strengthening and revitalization of infrastructure, housing, and a sustainable economy, as well as the health, social, cultural, historic, and environmental fabric of communities affected by an incident.",
+                "Response: The capabilities necessary to save lives, protect property and the environment, and meet basic human needs after an incident has occurred."
+            ],
+            "Impacts": [
+                "Cascading disaster (or incident): A primary event (trigger), such as heavy rainfall, followed by a chain of consequences that may range from modest (such as localized flooding leading to debris blocking roadways) to significant (such as roadways washed away or a dam overtopping leading to major flooding).",
+                "Compounding disaster: A combination of events that occur at the same time and lead to impacts that exceed the sum of the individual contributing events; for example, a tropical storm that requires extensive evacuation and sheltering during a public health crisis (e.g., COVID-19)."
+            ],
+            "SocioeconomicVulnerabilityFactors": [
+                "Equity: The consistent and systematic fair, just, and impartial treatment of all individuals, including individuals who belong to underserved communities that have been denied such treatment, such as Black, Latino, and Indigenous and Native American persons, Asian Americans and Pacific Islanders and other persons of color; members of religious minorities; lesbian, gay, bisexual, transgender, and queer $( \\\\mathsf { L G B T Q + } )$ ) persons; persons with disabilities; persons who live in rural areas; and persons otherwise adversely affected by persistent poverty or inequality."
+            ],
+            "EnvironmentalContexts": [
+                "Critical infrastructure: Systems and assets, whether physical or virtual, so vital to the United States that the incapacity or destruction of such systems and assets would have a debilitating impact on security, national economic security, national public health or safety, or any combination of those matters."
+            ],
+            "CommunityResilienceMeasures": [
+                "Nature-based solutions: Actions to protect, sustainability manage, or restore natural or modified ecosystems to address societal challenges, simultaneously providing benefits for people and the environment.",
+                "Hazard mitigation: A sustained action to reduce or eliminate risk to people and property from hazards and their effects."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "chunk_number": 0,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [],
+            "Impacts": [],
+            "SocioeconomicVulnerabilityFactors": [
+                "For individuals with lower levels of education, the practical and bureaucratic hurdles to assist in coping with, and recovering from, a disaster are much more difficult to navigate.",
+                "Percentage of population over age 25 without a high school diploma or General Educational Development (GED)",
+                "11.5% of the population over age 25 do not have a high school diploma or GED.",
+                "Higher levels of education are associated with health, as well as an improved ability to communicate and comprehend information.",
+                "Higher levels of education can improve the capacity to prepare for, and respond to, the stress of disasters.",
+                "Unemployed labor force",
+                "Population without a high school diploma",
+                "Percent of inactive voters",
+                "Households without a vehicle",
+                "Population age 65 and older",
+                "Medical professional capacity",
+                "Population with a disability",
+                "Households with limited English",
+                "Single-parent households",
+                "Population without health insurance",
+                "Unemployed women labor force",
+                "Presence of civic and social organizations",
+                "Median household income",
+                "Income inequality",
+                "Population change",
+                "Population without religious affiliation",
+                "Mobile homes as percentage of housing",
+                "Owner-occupied housing",
+                "Workforce in predominant sector",
+                "Households without a smartphone",
+                "Population below poverty level"
+            ],
+            "EnvironmentalContexts": [],
+            "CommunityResilienceMeasures": [
+                "Education is included as an input to economic resilience as higher levels of education is a characteristic of a strong labor force and supports individuals' ability to access community resources."
+            ]
+        }
+    },
+    {
+        "file": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "chunk_number": 1,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [],
+            "Impacts": [],
+            "SocioeconomicVulnerabilityFactors": [],
+            "EnvironmentalContexts": [],
+            "CommunityResilienceMeasures": [
+                "Title: Surging Seas Risk Finder, Anitys: Community, Areausf: U.S. Coast, Risk Focus: Storm Surge/Flood, Ppoeser: Pre, itativnt?: Yes, DPubain?: Yes, Poate: Yes",
+                "Title: Spatially Explicit Resilience Vulnerability Model (SERV), Publithed: 2014, Davtor: Tim G. Frazier, et. al., Title: the development of the SERV model: A Spatially Explicit Resilience- Vulnerability model, Anit sfs: Local, Areauof: United States, Risk Focus: Flood, Preser: Pre, Qutint?: Yes, Dpmbai?: No, Column 10: No",
+                "Title: Conceptual Framework for Social Vulnerability, Date Published: 2021, Author/ Developer: Mason, K; et. al., Title: Social Vulnerability Indicators for Flooding in Aotearoa New Zealand, Unit of Analysis: Local, Area of Focus: New Zealand, Risk Focus: Flood, PreSor Disaster: Pre, Quant- itative?: Yes, Public Domain?: Yes, Public Source?: Yes"
+            ]
+        }
+    },
+    {
+        "file": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "chunk_number": 2,
+        "extracted_sentences": {
+            "TypesOfFloods": [],
+            "FloodPhases": [],
+            "Impacts": [],
+            "SocioeconomicVulnerabilityFactors": [],
+            "EnvironmentalContexts": [],
+            "CommunityResilienceMeasures": [
+                "A Federated Pre-Event Community Resilience Approach for Assessing Physical and Social Sub-Systems: an Extreme Rainfall Case In Hong Kong"
+            ]
+        }
+    }
+]

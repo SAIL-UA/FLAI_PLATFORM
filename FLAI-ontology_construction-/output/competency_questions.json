@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "question": "What types of floods are most likely to affect a given community, and what are the anticipated social, economic, health, and infrastructural impacts?",
+        "category": "Types of Floods and Their Impacts"
+    },
+    {
+        "id": 2,
+        "question": "What preparedness actions should be taken by communities in the pre-flood phase to mitigate impacts on vulnerable populations?",
+        "category": "Flood Phases and Community Actions"
+    },
+    {
+        "id": 3,
+        "question": "How do socioeconomic vulnerability factors such as poverty and language barriers influence the effectiveness of flood warning communications?",
+        "category": "Socioeconomic Vulnerability and Communication"
+    },
+    {
+        "id": 4,
+        "question": "What are the key environmental contexts that influence flood behavior in a specific geographic area?",
+        "category": "Environmental Contexts and Flood Behavior"
+    },
+    {
+        "id": 5,
+        "question": "How can community resilience measures be optimized to enhance trust in warning systems among socioeconomically vulnerable groups?",
+        "category": "Community Resilience and Trust"
+    },
+    {
+        "id": 6,
+        "question": "What are the most effective community awareness initiatives for improving flood preparedness in areas with high socioeconomic vulnerability?",
+        "category": "Community Awareness and Preparedness"
+    },
+    {
+        "id": 7,
+        "question": "How do different flood phases impact the recovery process for communities with varying levels of socioeconomic vulnerability?",
+        "category": "Flood Phases and Recovery"
+    },
+    {
+        "id": 8,
+        "question": "What role do local precipitation patterns and land cover play in determining the flood risk for a particular community?",
+        "category": "Environmental Contexts and Flood Risk"
+    },
+    {
+        "id": 9,
+        "question": "How can evacuation capacities be improved to ensure the safety of vulnerable populations during flood events?",
+        "category": "Evacuation Capacities and Vulnerable Populations"
+    },
+    {
+        "id": 10,
+        "question": "What are the challenges faced by emergency responders in communicating with socioeconomically vulnerable communities during flood events?",
+        "category": "Emergency Response and Communication Challenges"
+    }
+]

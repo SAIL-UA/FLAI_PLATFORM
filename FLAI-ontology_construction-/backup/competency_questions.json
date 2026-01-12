@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "question": "What types of floods are most likely to affect a given community, and what are the anticipated social, economic, health, and infrastructural impacts?",
+        "category": "Types of Floods and Their Impacts"
+    },
+    {
+        "id": 2,
+        "question": "What preparedness actions should be taken by communities in the pre-flood phase to mitigate impacts on vulnerable populations?",
+        "category": "Flood Phases and Community Actions"
+    },
+    {
+        "id": 3,
+        "question": "How do socioeconomic vulnerability factors such as poverty and language barriers influence the effectiveness of flood warnings in a community?",
+        "category": "Socioeconomic Vulnerability and Communication"
+    },
+    {
+        "id": 4,
+        "question": "What are the key environmental contexts that influence flood behavior in a specific geographic area?",
+        "category": "Environmental Contexts and Flood Behavior"
+    },
+    {
+        "id": 5,
+        "question": "How can community resilience measures be optimized to enhance trust in warning systems among socioeconomically vulnerable groups?",
+        "category": "Community Resilience and Trust"
+    },
+    {
+        "id": 6,
+        "question": "What are the most effective community awareness initiatives for increasing flood preparedness in socioeconomically vulnerable populations?",
+        "category": "Community Awareness and Preparedness"
+    },
+    {
+        "id": 7,
+        "question": "How do local precipitation patterns and land cover affect the likelihood and severity of urban floods?",
+        "category": "Environmental Contexts and Urban Floods"
+    },
+    {
+        "id": 8,
+        "question": "What are the challenges faced by emergency responders in communicating with communities during the flood response phase?",
+        "category": "Flood Phases and Communication Challenges"
+    },
+    {
+        "id": 9,
+        "question": "How can evacuation capacities be improved to better serve communities with high levels of socioeconomic vulnerability?",
+        "category": "Community Resilience and Evacuation"
+    },
+    {
+        "id": 10,
+        "question": "What are the long-term recovery strategies that can be implemented to support socioeconomically vulnerable communities post-flood?",
+        "category": "Flood Phases and Long-term Recovery"
+    }
+]

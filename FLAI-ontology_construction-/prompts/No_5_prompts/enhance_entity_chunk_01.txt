@@ -1,0 +1,84 @@
+As an ontology engineer, you have structured sentences extracted directly from authoritative government documents related to flood resilience.
+
+The extracted sentences:
+  Outlined in this guidance document is the Flood Insurance Rate Map (FIRM) mapping process that Mapping Partners should follow in areas of combined coastal and riverine flooding. The coastal floodplain, which includes areas that experience wave effects as well as areas that are at risk of stillwater flooding from storm surge and other coastal processes, are mapped as described in Guidance Document No. 39: Coastal Floodplain Mapping. Similarly, mapping of riverine flood hazards is also described in its respective guidance document, Guidance Document No.60: Riverine Mapping and Floodplain Boundaries Guidance. Floodways are determined through a riverine flood modeling analysis. The transition area between coastal and riverine floodplains is often analyzed for the effects of the combined rate of occurrence for coastal and riverine flooding on the BFE. Evacuation and shelter-in-place operations occur in five phases: mobilization, evacuation and shelter-in-place, impact, displacement/mass care, and re-entry. Over eight million people across the nation were affected by evacuation orders in 2017, including: Flooding in February near the Oroville Dam in California caused an evacuation of over 180,000 people. New Orleans regularly faces severe flooding from rain, as well as damage from hurricanes, and has limited routes in and out of the low-lying city to safe areas further inland. New Orleans has taken steps to assist those who may not have access to, or be able to utilize, independent travel in evacuating the area. This document supports state, local, tribal, and territorial partners in planning for evacuation and/or shelter-in-place protective actions. Individuals and families must understand evacuation and shelter-in-place concepts and zones before a disaster strikes so they can make informed decisions and take protective actions. Private sector entities play an important role in safeguarding their employees. State, local, tribal, and territorial governments have primary authority and responsibility for evacuation and shelter-in-place planning, in conjunction with the whole community. Jurisdictions should establish, publicize, and periodically test a community warning system. The goal of an evacuation is to move as few people as needed the shortest distance to safety Zone-based evacuation plans can be most effective in meeting this goal. Evacuations, like the incidents that trigger them, can affect multiple geographic regions and have long-term social, political, and economic impacts. Post-incident evacuation should only occur when it is unsafe for the affected population to remain in the incident area, such as after a hazardous material spill with shifting wind patterns that may endanger a new part of the community. Understanding the types of evacuees in the population affected by a potential threat or hazard and their associated needs is critical to evacuation and shelter-in-place planning efforts. Children and unaccompanied minors require specialized approaches and care. Individuals with access and functional needs may require accessible transportation assistance to evacuate. Messages communicated through mainstream media sources may not reach them, because many of these individuals have no access to radio, television, or the internet. A whole community approach supports and enables the safe and efficient movement of individuals and animals from an impacted or potentially impacted community, as well as their return once it is safe. Jurisdictions can lessen the likelihood and impact of spontaneous evacuations by conducting pre-event preparedness education campaigns; clearly defining zones; providing clear, unified, and unambiguous evacuation and shelter-in-place orders; and providing clear expected actions, and timely threat, hazard and risk information. Communities and emergency managers weigh many considerations as they integrate evacuation and shelter-in-place protective actions into their emergency plans. Coastal Virginia faces high waters and storm surge from hurricanes and coastal storms, and downriver flooding from heavy storms impacts inland communities. Failure to organize efficient traffic management efforts increases resource burdens, causes longer evacuation times, could lead to increased accidents and higher congestion, and could leave evacuating residents in vulnerable conditions during an incident. Individuals with access and functional needs may include, but are not limited to, individuals with disabilities; older adults; individuals who are blind, deaf, hard of hearing, have speech and language disabilities, mental health conditions, learning, intellectual, and developmental disabilities, and chemical sensitivities; unaccompanied minors; individuals with limited English proficiency (LEP); limited access to transportation; and/or limited access to financial resources to prepare for, respond to, and recover from an emergency. While the city and county continue to incorporate ways to care for individuals with access and functional needs and individuals who are homeless, these two populations can still be disproportionately impacted by the effects of an incident. Coastal Virginia faces high waters and storm surge from hurricanes and coastal storms, and downriver flooding from heavy storms impacts inland communities. Due to the geographic conditions of Los Angeles County (a coastal area with many surrounding areas also potential fire zones), residents are more likely to travel further outside the incident area, with other factors such as the cost of independent sheltering (e.g., hotels) as contributing factors. Failure to have and communicate such plans creates preventable risks for animals, animal owners and caretakers, the public, and first responders. Previous disasters have demonstrated that co-evacuating (and cosheltering, where possible) people with their animals, including household pets and service and assistance animals, increases compliance with evacuation orders, increases survivor resilience, and decreases re-entry to unsafe areas motivated by animal rescue. To educate the public about which zone they reside in, Virginia launched a 'Know Your Zone' public information campaign. The campaign established a website where people can search their address and determine which evacuation zone they reside in. These jurisdictions also utilize portable message boards on highways and public alert systems such as Integrated Public Alert and Warning System (IPAWS), as well as traditional advisories to the public through media outlets to provide accurate information and instruction in a timely manner. Individuals with access and functional needs should be a priority for restoration of services and safety checks, as they may be at greater risk throughout a prolonged shelter-in-place order. Local jurisdictions should include the whole community in developing evacuation and shelter-in-place plans, including private and nonprofit sector stakeholders, faith-based organizations, organizations serving people with disabilities, organizations addressing access and functional needs populations, and others that address individuals with LEP, limited access to transportation, and/or limited access to financial resources. Critical Transportation Needs (CTN) Population: Evacuees with limited or no access to transportation who require assistance to evacuate safely. Individuals with access and functional needs may include, but are not limited to, people with disabilities, older adults, and populations having LEP, limited access to transportation, and/or limited access to financial resources to prepare for, respond to, and recover from the emergency. A shared understanding of evacuation and shelter-in-place planning principles is essential to effective planning. Establishing a common understanding of a plan’s goal and operational procedures is important to overall coordination. Most jurisdictions identify the need for a common mechanism to coordinate across jurisdictional boundaries. Plans should articulate operational strategies, include jurisdictional priorities, and provide decision support guidance to promote phased, zone-based evacuation or shelter-in-place for notice and no-notice events. Local jurisdictions should include the whole community in developing evacuation and shelter-in-place plans, including private and nonprofit sector stakeholders, faith-based organizations, organizations serving people with disabilities, organizations addressing access and functional needs populations, and others that address individuals with LEP, limited access to transportation, and/or limited access to financial resources. Plans should be flexible and scalable to engage the appropriate protective action based on the incident. Plans should account for CTN populations that focus on individuals with evacuation needs. Planners should make accommodations for individuals evacuating with animals and address the specific needs associated with pets and service and assistance animals. Evacuee tracking can become a part of evacuation operations based on jurisdictional capacities, capabilities, and resource needs. Jurisdictions should coordinate mass care efforts internally and externally, as well as concurrently with sheltering/evacuation planning, so that populations evacuating from a disaster area have safe and accessible locations to seek refuge. Zero Hour: The time at which the evacuation operation must stop due to unsafe conditions from the impacts of a threat or hazard. Zero-hour actions are part of the Impact Phase and end prior to the incident impact, when all evacuation operations have or should have ceased (at the end of an operational period) to ensure the safety of first responders. Executive Order 13166 – Limited English Proficiency improves access to federally conducted and federally assisted programs and activities for persons who, because of national origin, have LEP. The Americans with Disabilities Act (ADA) provides regulations for accessibility and care for populations covered under this law that must continue to be met during the times of a disaster and during mass care support operations. Spontaneous Evacuees: Evacuees who will evacuate regardless of directives by public officials due to perceived risk of danger. Unaccompanied Minor: A non-emancipated child, who is under the age of 18 and is the responsibility of a parent, legal guardian, or relative, who arrives at a shelter or other evacuation site without their parent, legal guardian, or other relative. A Command Job Aid is a quick-reference tool for key decision makers and elected and appointed officials on evacuation concept implementation. The Emergency Management Assistance Compact (EMAC) (Pub. Law 104-321) is a national interstate mutual aid agreement that enables states to share resources during times of disaster, providing timely and cost-effective relief to states requesting assistance from member states who understand the needs of jurisdictions struggling to preserve life, the economy, and the environment.
+
+Your task is to comprehensively review the structured extracted sentences and carefully identify additional:
+
+1. **Entities (classes)** – concepts clearly evident in the sentences, yet not previously identified from competency questions.
+2. **Properties (relationships)** – explicit, meaningful relationships between entities that enrich the ontology.
+
+The competency questions for reference are:
+  - [
+  - {
+  - "id": 1,
+  - "question": "What types of floods are most likely to affect a given community, and what are the anticipated social, economic, health, and infrastructural impacts?",
+  - "category": "Types of Floods and Their Impacts"
+  - },
+  - {
+  - "id": 2,
+  - "question": "What preparedness actions should be taken by communities in the pre-flood phase to mitigate impacts on vulnerable populations?",
+  - "category": "Flood Phases and Community Actions"
+  - },
+  - {
+  - "id": 3,
+  - "question": "How do socioeconomic vulnerability factors such as poverty and language barriers influence the effectiveness of flood warnings?",
+  - "category": "Socioeconomic Vulnerability and Communication"
+  - },
+  - {
+  - "id": 4,
+  - "question": "What are the key environmental contexts that influence flood behavior in a specific geographic area?",
+  - "category": "Environmental Contexts and Flood Behavior"
+  - },
+  - {
+  - "id": 5,
+  - "question": "How can community resilience measures be optimized to enhance trust in warning systems among vulnerable populations?",
+  - "category": "Community Resilience and Trust"
+  - },
+  - {
+  - "id": 6,
+  - "question": "What are the most effective communication strategies for disseminating flood warnings to communities with diverse language needs?",
+  - "category": "Communication Strategies and Language Barriers"
+  - },
+  - {
+  - "id": 7,
+  - "question": "How do different flood phases impact the socioeconomic conditions of vulnerable communities, and what recovery strategies are most effective?",
+  - "category": "Flood Phases and Socioeconomic Impact"
+  - },
+  - {
+  - "id": 8,
+  - "question": "What role do community leaders and emergency responders play in enhancing flood resilience and facilitating informed community action?",
+  - "category": "Stakeholder Roles in Flood Resilience"
+  - },
+  - {
+  - "id": 9,
+  - "question": "How can knowledge exchange among stakeholders improve flood risk assessment and long-term resilience planning?",
+  - "category": "Knowledge Exchange and Resilience Planning"
+  - },
+  - {
+  - "id": 10,
+  - "question": "What are the challenges faced by socioeconomically vulnerable populations during flood events, and how can narratives be tailored to address these challenges?",
+  - "category": "Challenges and Narrative Generation"
+  - }
+  - ]
+
+Return your findings in **exactly** the following JSON format *and nothing else*:
+{{
+  "new_entities": [
+    {{"id": "...", "label": "...", "description": "...", "related_cqs": ["CQ1"], "source": "<file>:<chunk>" }},
+    ...
+  ],
+  "new_properties": [
+    {{"id": "...", "label": "...", "domain": "ClassA", "range": "ClassB",
+      "description": "...", "related_cqs": ["CQ2"], "source": "<file>:<chunk>" }},
+    ...
+  ]
+}}
+
+Guidelines:
+- **id** → concise camel-case token used in the ontology.
+- **label** → human-readable name.
+- **description** → one brief sentence (omit if truly obvious).
+- **domain** / **range** must reference the *id* of an entity defined in the same CQ block.
+- Include **only** entities and properties truly required to answer the CQ.
+- Return nothing outside the JSON structure.

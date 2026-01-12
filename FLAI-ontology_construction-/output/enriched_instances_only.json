@@ -1,0 +1,362 @@
+[
+  {
+    "concept": "Risk MAP Multi-Year Plan",
+    "description": "FEMA's plan for fiscal years 2010-2014 to perform engineering and mapping analyses on a watershed basis.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "CommunityAwarenessInitiatives",
+    "superclass": "CommunityResilienceMeasures"
+  },
+  {
+    "concept": "Chemical Stockpile Emergency Preparedness Program",
+    "description": "Program includes evacuation and shelter-in-place planning for communities near Army’s chemical warfare agent stockpiles.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "EvacuationCapacities",
+    "superclass": "CommunityResilienceMeasures"
+  },
+  {
+    "concept": "Radiological Emergency Preparedness Program",
+    "description": "Program includes evacuation and shelter-in-place planning for incidents involving commercial nuclear power plants.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "EvacuationCapacities",
+    "superclass": "CommunityResilienceMeasures"
+  },
+  {
+    "concept": "Command Job Aid",
+    "description": "Provides reminders of key actions when implementing protective actions.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "WarningSystem",
+    "superclass": "CommunityResilienceMeasures"
+  },
+  {
+    "concept": "Joint Patient Assessment and Tracking System",
+    "description": "JPATS tracks patients moved by the National Disaster Medical System from entry to health facility and back.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "EvacuationCapacities",
+    "superclass": "CommunityResilienceMeasures"
+  },
+  {
+    "concept": "Evacuation Planning and Operational Support for Motor Coaches Contract",
+    "description": "FEMA contract provides evacuation planning and supports motor coach use for evacuating the general population during emergencies.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "EvacuationCapacities",
+    "superclass": "CommunityResilienceMeasures"
+  },
+  {
+    "concept": "National Mass Evacuation Tracking System",
+    "description": "Tracks movement of evacuees, pets, luggage, and assists in linking information of unaccompanied minors.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "WarningSystem",
+    "superclass": "CommunityResilienceMeasures"
+  },
+  {
+    "concept": "Disaster Prone Districts of Pakistan",
+    "description": "Specific districts in Pakistan that are frequently affected by natural disasters such as floods, earthquakes, and landslides.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "GeographicArea",
+    "superclass": "EnvironmentalContexts"
+  },
+  {
+    "concept": "Port of Milwaukee",
+    "description": "A specific geographic area located on Lake Michigan, affected by flooding due to high water levels and waves.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "GeographicArea",
+    "superclass": "EnvironmentalContexts"
+  },
+  {
+    "concept": "Lake Michigan",
+    "description": "A large lake in North America, contributing to flooding in nearby geographic areas due to high water levels and waves.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "GeographicArea",
+    "superclass": "EnvironmentalContexts"
+  },
+  {
+    "concept": "North Carolina shore",
+    "description": "A geographic area located along the coast of North Carolina, known for its natural shoreline protection.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "GeographicArea",
+    "superclass": "EnvironmentalContexts"
+  },
+  {
+    "concept": "New Orleans",
+    "description": "A city in Louisiana, USA, known for its unique geography and vulnerability to flooding due to its low elevation and proximity to water bodies.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "GeographicFactors",
+    "superclass": "EnvironmentalContexts"
+  },
+  {
+    "concept": "New Orleans",
+    "description": "New Orleans is a city in Louisiana, USA, known for its distinct culture and history, and is prone to flooding.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "GeographicArea",
+    "superclass": "EnvironmentalContexts"
+  },
+  {
+    "concept": "Coastal Virginia",
+    "description": "A region in the eastern United States known for its proximity to the Atlantic Ocean, affecting its geographic and environmental factors.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "GeographicFactors",
+    "superclass": "EnvironmentalContexts"
+  },
+  {
+    "concept": "Los Angeles County",
+    "description": "A county in California, USA, characterized by diverse geographic features including coastlines, mountains, and urban areas, influencing its environmental context.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "GeographicFactors",
+    "superclass": "EnvironmentalContexts"
+  },
+  {
+    "concept": "National Medical Transport and Support Contract",
+    "description": "FEMA contract activated to help patients and individuals evacuate from high-risk areas or provide prehospital care.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "EvacuationProcedure",
+    "superclass": "FloodPhases"
+  },
+  {
+    "concept": "Evacuation Planning and Operational Support for Motor Coaches Contract",
+    "description": "FEMA contract providing evacuation planning and motor coach support for evacuating the general population during emergencies.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "EvacuationProcedure",
+    "superclass": "FloodPhases"
+  },
+  {
+    "concept": "National Mass Evacuation Tracking System (NMETS)",
+    "description": "FEMA system tracking evacuees, pets, luggage, and linking unaccompanied minors to the Unaccompanied Minor Registry.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "EvacuationResource",
+    "superclass": "FloodPhases"
+  },
+  {
+    "concept": "Global Air Transportation Execution System (GATES)",
+    "description": "DoD's system for aerial port operations, cargo and passenger processing, and in-transit visibility data reporting.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "EvacuationResource",
+    "superclass": "FloodPhases"
+  },
+  {
+    "concept": "TRANSCOM Regulating and Command and Control Evacuation Systems (TRAC2ES)",
+    "description": "DoD's automated system combining transportation, logistics, and clinical decision elements for patient movement.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "EvacuationResource",
+    "superclass": "FloodPhases"
+  },
+  {
+    "concept": "Hurricane Sandy losses",
+    "description": "Economic losses prevented by wetlands during Hurricane Sandy, amounting to $625 million.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "EconomicLoss",
+    "superclass": "Impacts"
+  },
+  {
+    "concept": "Hurricane Harvey",
+    "description": "A hurricane that struck Texas in August, resulting in the evacuation of over 780,000 people.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "CommunityImpact",
+    "superclass": "Impacts"
+  },
+  {
+    "concept": "Hurricane Irma",
+    "description": "A hurricane that struck Florida in September, leading to evacuation orders for 6.8 million residents.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "CommunityImpact",
+    "superclass": "Impacts"
+  },
+  {
+    "concept": "Oroville Dam",
+    "description": "A location in California where flooding in February caused the evacuation of over 180,000 people.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "CommunityImpact",
+    "superclass": "Impacts"
+  },
+  {
+    "concept": "Americans with Disabilities Act",
+    "description": "A law providing regulations for accessibility and care for populations with disabilities during disasters and mass care support operations.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "Disabilities",
+    "superclass": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "concept": "Executive Order 13347",
+    "description": "An order strengthening emergency preparedness with respect to individuals with disabilities.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "Disabilities",
+    "superclass": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "concept": "Fair Housing Act",
+    "description": "A law requiring reasonable accommodations and modifications to housing policies for individuals with disabilities, including after disasters.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "Disabilities",
+    "superclass": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "concept": "Executive Order 13166",
+    "description": "A U.S. law that improves access to federally conducted and federally assisted programs for persons with Limited English Proficiency.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "LanguageBarriers",
+    "superclass": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "concept": "Safe and Well Website",
+    "description": "A service by the American Red Cross for those affected by disasters in the U.S. and their loved ones.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "CommunicationChallenge",
+    "superclass": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "concept": "Unaccompanied Minors Registry",
+    "description": "A service by the National Center for Missing and Exploited Children to report information about children separated from guardians due to a disaster.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "CommunicationChallenge",
+    "superclass": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "concept": "Oroville Dam",
+    "description": "A dam in California near which flooding occurred, causing an evacuation of over 180,000 people.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "RiverFlood",
+    "superclass": "TypesOfFloods"
+  },
+  {
+    "concept": "Extreme Rainfall Case",
+    "description": "A specific instance of intense rainfall leading to potential flooding, particularly noted in Hong Kong.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "FloodCharacteristic",
+    "superclass": "FloodEvent"
+  },
+  {
+    "concept": "Hong Kong",
+    "description": "A specific location where an extreme rainfall event occurred, leading to potential flood risks.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "FloodCharacteristic",
+    "superclass": "FloodEvent"
+  },
+  {
+    "concept": "Hurricane Isaías",
+    "description": "Hurricane Isaías caused significant destruction, including $50 million in crop damage in Puerto Rico.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "FloodRisk",
+    "superclass": "FloodEvent"
+  },
+  {
+    "concept": "Hurricane Katrina",
+    "description": "A major hurricane that caused severe flooding and damage in the Gulf Coast region in 2005.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "DangerFactor",
+    "superclass": "FloodEvent"
+  },
+  {
+    "concept": "Hurricane Sandy",
+    "description": "A powerful hurricane that struck the northeastern United States in 2012, causing extensive flooding and damage.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "DangerFactor",
+    "superclass": "FloodEvent"
+  },
+  {
+    "concept": "Hurricane Irene",
+    "description": "A hurricane that affected the Caribbean and the eastern United States in 2011, leading to significant flooding.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "DangerFactor",
+    "superclass": "FloodEvent"
+  },
+  {
+    "concept": "Hurricane Harvey",
+    "description": "A devastating hurricane that hit Texas in 2017, resulting in catastrophic flooding and damage.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "DangerFactor",
+    "superclass": "FloodEvent"
+  },
+  {
+    "concept": "Jefferson Parish, LA",
+    "description": "A region in Louisiana known for experiencing flood occurrences.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "FloodOccurrence",
+    "superclass": "FloodEvent"
+  },
+  {
+    "concept": "North Carolina shore",
+    "description": "Coastal area in North Carolina prone to flood events.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "FloodOccurrence",
+    "superclass": "FloodEvent"
+  },
+  {
+    "concept": "Texas",
+    "description": "A state in the USA that frequently experiences flood events.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "FloodOccurrence",
+    "superclass": "FloodEvent"
+  },
+  {
+    "concept": "Oroville Dam flooding",
+    "description": "Flooding near the Oroville Dam in California in February caused an evacuation of over 180,000 people.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "FloodOccurrence",
+    "superclass": "FloodEvent"
+  },
+  {
+    "concept": "February",
+    "description": "The second month of the year, often associated with winter in the Northern Hemisphere, and can be a time of increased flood risk in some regions.",
+    "category": "instance",
+    "sub-subclass": null,
+    "subclass": "FloodTiming",
+    "superclass": "FloodEvent"
+  },
+  {
+    "concept": "Hurricane Isaías crop destruction",
+    "description": "Hurricane Isaías caused $50 million in crop destruction in Puerto Rico, representing a significant economic loss.",
+    "category": "instance",
+    "sub-subclass": "EconomicLoss",
+    "subclass": "EconomicImpact",
+    "superclass": "Impacts"
+  },
+  {
+    "concept": "Hurricane Sandy losses",
+    "description": "Specific economic losses amounting to $625 million prevented by wetlands during Hurricane Sandy.",
+    "category": "instance",
+    "sub-subclass": "EconomicLoss",
+    "subclass": "EconomicImpact",
+    "superclass": "Impacts"
+  }
+]

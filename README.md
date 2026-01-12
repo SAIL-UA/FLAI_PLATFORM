@@ -1,59 +1,68 @@
-# **FLAI Platform — Flood Language AI**
-### *Bridging Hydrological Data and Actionable Communication*
+# FLAI Platform (Integrated Build)
+**Flood Language AI + Alabama Map**
 
-The **FLAI Platform (Flood Language AI)** is an end-to-end intelligence suite designed to enhance flood-risk communication. By integrating **Neuro-Symbolic AI**, **geospatial intelligence**, and **social sentiment analysis**, FLAI transforms complex hydrological models (e.g., CIROH outputs) into clear, human-centered, and actionable insights.
+This repository integrates the **FLAI-ontology_construction-** (RAG Pipeline) with the **alabama-map** (Interactive Map & Chat) into a unified platform.
 
----
+## 📂 Project Structure
+- **alabama-map/**: The React/Mapbox web application.
+  - Contains the Node.js server and Python AI backend (`get_flood_context.py`).
+- **FLAI-ontology_construction-/**: The pipeline for building the Flood Resilience Knowledge Graph.
+  - Contains scripts to generate embeddings and populate the vector database.
+- **docker-compose.yml**: Orchestrates the entire stack (Web App, Neo4j, Milvus).
 
-## 🚀 Overview
+## 🚀 Quick Start
 
-The platform is organized into **four interconnected core modules**, accessible through a **unified cloud-based interface**:
+### 1. Prerequisites
+- Docker & Docker Compose installed.
+- Valid `OPENAI_API_KEY` in the `.env` file (already configured in root).
 
-### 🧠 Knowledge Graph — *The “Brain”*
-A Neuro-Symbolic foundation that ingests hydrological model code, documentation, and metadata (the *“Truth Serum”*) to ensure AI responses are technically grounded, interpretable, and auditable.
-
-### 💬 Social Media Analysis
-A sentiment and discourse analysis module for monitoring public communication needs and risk perception on platforms such as **Reddit**.
-
-### 🗺 AI-Powered Map
-An interactive geospatial interface enabling users to explore flood risks, hydrological variables, and regional context across space and time.
-
-### 📊 Infographic Generator
-An automated engine that converts complex data queries and analytical outputs into **stakeholder-ready visual summaries** and reports.
-
----
-
-## 🏗 System Architecture
-
-FLAI adopts a **Multi-Module Monolith architecture** deployed on **Microsoft Azure**, balancing modular development with unified system integration.
-
-### **Frontend**
-- Streamlit / React  
-- Unified, tab-based navigation across modules
-
-### **Backend**
-- Python-based services for data ingestion, processing, and reasoning
-
-### **Databases**
-- **Neo4j** — Knowledge Graph and GraphRAG operations  
-- **Azure Blob Storage** — Hydrological datasets and artifacts
-
-### **Deployment**
-- Docker-containerized modules  
-- Orchestrated via Azure Virtual Machines
-
----
-
-## 📂 Repository Structure
-
-```plaintext
-FLAI-Platform/
-├── core-knowledge-graph/    # Ontology design and GraphRAG logic
-├── core-ai-map/             # Geospatial visualization and mapping tools
-├── core-social-analytics/   # Social media scraping and NLP pipelines
-├── core-infographic-gen/    # Automated visual and report generation
-├── shared/                  # Shared utilities, configs, and global styles
-├── data/                    # Local data pointers (synced with Azure)
-├── docker-compose.yml       # Unified platform orchestration
-└── main.py                  # Platform entry point (Unified UI)
+### 2. Start the Platform
+Run the following command from the root `FLAI_PLATFORM` directory:
+```bash
+docker-compose up --build -d
 ```
+This will start:
+- **alabama-map** (Web Server): `http://localhost:3001`
+- **milvus-standalone** (Vector DB): Port 19530
+- **neo4j** (Graph DB): Port 7474
+
+### 3. Access the Application
+Open your browser and navigate to:
+**[http://localhost:3001](http://localhost:3001)**
+
+## 💬 RAG Chat Assistant
+The map application features an AI Chat Assistant (bottom right) powered by GPT-4o and the FLAI Knowledge Graph (RAG).
+
+### Populating the Knowledge Base
+*The system has been pre-populated with initial ontology embeddings.*
+If you need to re-populate the vector database:
+1. Run the embedding script:
+   ```bash
+   docker exec -w /app/FLAI-ontology_construction-/rag/scripts alabama-map /app/.venv/bin/python3 1_embeddings.py
+   ```
+2. Load into Milvus:
+   ```bash
+   docker exec -w /app/FLAI-ontology_construction-/rag/scripts alabama-map /app/.venv/bin/python3 2_milvus_init.py
+   ```
+
+## 🧪 Use Cases & Sample Prompts
+
+Here are prompts you can try to test the system's capabilities:
+
+### Use Case 1: Flood Knowledge (RAG)
+Ask conceptual questions to leverage the FLAI Ontology. The system will retrieve definitions and relationships from the vector database.
+- **"What is flood resilience?"**
+- **"What are the different types of flood impacts?"**
+- **"Explain the concept of Socioeconomic Vulnerability."**
+- **"How can communities prepare for flash floods?"**
+- **"What is the difference between pluvial and fluvial flooding?"**
+
+### Use Case 2: Location & Weather Context*
+*Note: Requires active API keys for Google Maps/Weather (configured in `.env`).*
+- **"What is the weather forecast for Tuscaloosa?"**
+- **"Is there any rain expected in Mobile this weekend?"**
+- **"Show me the flood risk assessment for Birmingham, AL."**
+
+### Use Case 3: SVI (Social Vulnerability)*
+*Note: Requires PostgreSQL database population.*
+- **"What is the social vulnerability score for Hale County?"**

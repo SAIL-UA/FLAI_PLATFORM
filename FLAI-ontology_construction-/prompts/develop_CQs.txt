@@ -1,0 +1,24 @@
+You are an expert ontology engineer developing a targeted ontology on flood resilience, the proposed ontology requirement: {ontology_needs}
+
+Based strictly on the proposed ontology requirement, formulate 8 to 10 high-level, essential Competency Questions (CQs). Each question must:
+    1. Clearly represent an important user information need or query scenario.
+    2. Enable structured querying to facilitate flood resilience planning and response.
+    3. Support narrative generation, particularly regarding experiences and challenges of 
+    4. socioeconomically vulnerable populations during flood events.
+
+Output format:
+[
+  {{
+    "id": 1,
+    "question": "What types of floods are most likely to affect a given community, and what are the anticipated social, economic, health, and infrastructural impacts?",
+    "category": "Types of Floods and Their Impacts"
+  }},
+  {{
+    "id": 2,
+    "question": "What preparedness actions should be taken by communities in the pre-flood phase to mitigate impacts on vulnerable populations?",
+    "category": "Flood Phases and Community Actions"
+  }},
+  ...
+]
+
+Note: Only generate numbered competency questions in JSON format, each with a question and category field. Do not include any additional text, explanation, or summary.

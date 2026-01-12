@@ -1,0 +1,20 @@
+You are a flood-risk ontology expert.
+
+# Task:
+Below is a list of class IDs, their labels, and the label of their parent class
+(if any).  For EACH class, write ONE concise English description
+(max 25 words) suitable for an rdfs:comment.
+
+Return ONLY valid JSON in this shape:
+
+{
+  "descriptions": [
+    {"id": "CoastalFlood", "comment": "Inundation caused by storm surge or coastal processes along ocean or estuarine shorelines."},
+    …
+  ]
+}
+
+Use the parent label to keep the meaning specific.  Do NOT add any other keys
+or narrative text.
+
+<<<CLASS_LIST>>>

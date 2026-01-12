@@ -1,0 +1,33 @@
+You are a senior ontologist helping expand a flood-risk ontology.
+
+Ontology context
+----------------
+You are enriching the following class: {label}
+
+Its parent class is: {subclass}
+Its top-level category is: {superclass}
+
+If <sub-subclass> is null, it means you are enriching the subclass <subclass> directly.
+Fill "subclass" and "sub-subclass" accordingly.
+
+Sentences to analyse
+--------------------
+{information}
+
+Task
+====
+(1) Identify **only** the concepts that clearly belong to the following class and its parents.
+(2) Use concise 1-3-word phrases.
+(3) For each concept return:
+    "concept"       : the phrase
+    "description"   : within 25-word gloss (may reuse or paraphrase a source sentence)
+    "category"      : "concept" if it is a generic class/category; "instance" if it is a specific named entity, law, programme, place, dataset, etc.
+    "sub-subclass"  : {label}
+    "subclass"      : {subclass}
+    "superclass"    : {superclass}
+
+Important rules
+---------------
+• Skip anything you are not at least 90 % sure about.
+• Never duplicate a concept already implied by the class names.
+• Return **JSON array only** – no markdown, no extra keys.

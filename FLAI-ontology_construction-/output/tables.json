@@ -1,0 +1,3611 @@
+[
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 12480,
+        "header": "3.2. Commonly Used Indicators and Data Sources",
+        "title": "Commonly Used Indicators Number of Methodologies Using this Indicator (of 14)",
+        "data": [
+            {
+                "Commonly Used Indicators": "Unemployed labor force",
+                "Number of Methodologies Using this Indicator (of 14)": "13"
+            },
+            {
+                "Commonly Used Indicators": "Population without a high school diploma",
+                "Number of Methodologies Using this Indicator (of 14)": "11"
+            },
+            {
+                "Commonly Used Indicators": "Percent of inactive voters *",
+                "Number of Methodologies Using this Indicator (of 14)": "10"
+            },
+            {
+                "Commonly Used Indicators": "Households without a vehicle",
+                "Number of Methodologies Using this Indicator (of 14)": "9"
+            },
+            {
+                "Commonly Used Indicators": "Number of hospitals",
+                "Number of Methodologies Using this Indicator (of 14)": "9"
+            },
+            {
+                "Commonly Used Indicators": "Population age 65 and older",
+                "Number of Methodologies Using this Indicator (of 14)": "9"
+            },
+            {
+                "Commonly Used Indicators": "Medical professional capacity",
+                "Number of Methodologies Using this Indicator (of 14)": "8"
+            },
+            {
+                "Commonly Used Indicators": "Population with a disability",
+                "Number of Methodologies Using this Indicator (of 14)": "7"
+            },
+            {
+                "Commonly Used Indicators": "Households with limited English",
+                "Number of Methodologies Using this Indicator (of 14)": "7"
+            },
+            {
+                "Commonly Used Indicators": "Single-parent households",
+                "Number of Methodologies Using this Indicator (of 14)": "7"
+            },
+            {
+                "Commonly Used Indicators": "Population without health insurance",
+                "Number of Methodologies Using this Indicator (of 14)": "7"
+            },
+            {
+                "Commonly Used Indicators": "Unemployed women labor force*",
+                "Number of Methodologies Using this Indicator (of 14)": "7"
+            },
+            {
+                "Commonly Used Indicators": "Presence of civic and social organizations",
+                "Number of Methodologies Using this Indicator (of 14)": "6"
+            },
+            {
+                "Commonly Used Indicators": "Median household income",
+                "Number of Methodologies Using this Indicator (of 14)": "6"
+            },
+            {
+                "Commonly Used Indicators": "Income inequality",
+                "Number of Methodologies Using this Indicator (of 14)": "6"
+            },
+            {
+                "Commonly Used Indicators": "Population change",
+                "Number of Methodologies Using this Indicator (of 14)": "6"
+            },
+            {
+                "Commonly Used Indicators": "Population without religious affiliation",
+                "Number of Methodologies Using this Indicator (of 14)": "6"
+            },
+            {
+                "Commonly Used Indicators": "Mobile homes as percentage of housing",
+                "Number of Methodologies Using this Indicator (of 14)": "6"
+            },
+            {
+                "Commonly Used Indicators": "Owner-occupied housing",
+                "Number of Methodologies Using this Indicator (of 14)": "6"
+            },
+            {
+                "Commonly Used Indicators": "Workforce in predominant sector*",
+                "Number of Methodologies Using this Indicator (of 14)": "5"
+            },
+            {
+                "Commonly Used Indicators": "Households without a smartphone*",
+                "Number of Methodologies Using this Indicator (of 14)": "5"
+            },
+            {
+                "Commonly Used Indicators": "Population below poverty level*",
+                "Number of Methodologies Using this Indicator (of 14)": "5"
+            },
+            {
+                "Commonly Used Indicators": "Public school capacity",
+                "Number of Methodologies Using this Indicator (of 14)": "4"
+            },
+            {
+                "Commonly Used Indicators": "Rental property capacity",
+                "Number of Methodologies Using this Indicator (of 14)": "4"
+            },
+            {
+                "Commonly Used Indicators": "Hotel/motel capacity",
+                "Number of Methodologies Using this Indicator (of 14)": "3"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 23710,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Pubished Develor Title Anityofs Areauof Risk Focus Proser itatint- DPpmbai? SPate",
+        "data": [
+            {
+                "Name": "Hazus",
+                "Pubished": "Frequient Updates",
+                "Develor": "Federal Mmegement Agency (FEMA)",
+                "Title": "Methazusogy",
+                "Anityofs": "Community",
+                "Areauof": "United",
+                "Risk Focus": "Earthquake, Huriode, Tsunami",
+                "Proser": "Post",
+                "itatint-": "Yes",
+                "DPpmbai?": "Yes",
+                "SPate": "Yes"
+            },
+            {
+                "Name": "Resilene Index (ORI)",
+                "Pubished": "2021",
+                "Develor": "Feldmeyer, D; et. al.",
+                "Title": "An open resilience index: Crowdsourced indicators developed from natural hazard and climatic event data",
+                "Anityofs": "National",
+                "Areauof": "Global",
+                "Risk Focus": "All-hazards",
+                "Proser": "Pre",
+                "itatint-": "Yes",
+                "DPpmbai?": "Yes",
+                "SPate": "Yes"
+            },
+            {
+                "Name": "Japanese Social Capital and Social Vulnerability Indices",
+                "Pubished": "2021",
+                "Develor": "Fraser, T",
+                "Title": "Japanese Social Capital and Social Vulnerability Indices: Measuring Drivers of Community",
+                "Anityofs": "Local",
+                "Areauof": "Japan",
+                "Risk Focus": "All-hazards",
+                "Proser": "Pre",
+                "itatint-": "Yes",
+                "DPpmbai?": "Yes",
+                "SPate": "Yes"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 24758,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Date Published Author/ Developer Title Unit of Analysis Area of Focus Risk Focus PreSor Disaster Quant- itative? Public Domain? Public Source?",
+        "data": [
+            {
+                "Name": "",
+                "Date Published": "",
+                "Author/ Developer": "",
+                "Title": "Resilience 2000- 2017",
+                "Unit of Analysis": "",
+                "Area of Focus": "",
+                "Risk Focus": "",
+                "PreSor Disaster": "",
+                "Quant- itative?": "",
+                "Public Domain?": "",
+                "Public Source?": ""
+            },
+            {
+                "Name": "Conceptual Framework for Social Vulnerability",
+                "Date Published": "2021",
+                "Author/ Developer": "Mason, K; et. al.",
+                "Title": "Social Vulnerability Indicators for Flooding in Aotearoa New Zealand",
+                "Unit of Analysis": "Local",
+                "Area of Focus": "New Zealand",
+                "Risk Focus": "Flood",
+                "PreSor Disaster": "Pre",
+                "Quant- itative?": "Yes",
+                "Public Domain?": "Yes",
+                "Public Source?": "Yes"
+            },
+            {
+                "Name": "",
+                "Date Published": "2021",
+                "Author/ Developer": "Nursey-Bray, et. al.",
+                "Title": "Developing indicators for adaptive capacity for multiple use coastal regions: Insights from the Spencer Gulf, South Australia",
+                "Unit of Analysis": "Local",
+                "Area of Focus": "Australia",
+                "Risk Focus": "All-hazards",
+                "PreSor Disaster": "Pre",
+                "Quant- itative?": "Yes",
+                "Public Domain?": "Yes",
+                "Public Source?": "Yes"
+            },
+            {
+                "Name": "Australian Disaster Resilience Index (ADRI)",
+                "Date Published": "2021",
+                "Author/ Developer": "Parsons, M; et. al.",
+                "Title": "Disaster resilience in Australia: A geographic assessment using an index of coping and adaptive capacity",
+                "Unit of Analysis": "National",
+                "Area of Focus": "Australia",
+                "Risk Focus": "All-hazards",
+                "PreSor Disaster": "Pre",
+                "Quant- itative?": "Yes",
+                "Public Domain?": "Yes",
+                "Public Source?": "No"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 26063,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Pubished Devthor/er Title Anitysfs Areauof Risk Focus Pregr Qutivt- DPmain? SPate",
+        "data": [
+            {
+                "Name": "",
+                "Pubished": "2021",
+                "Devthor/er": "Zarghami, SA; Dumrak, J",
+                "Title": "A system dynamics model for social vulnerability to natural disasters: Disaster risk assessment of an Australian city",
+                "Anitysfs": "Local",
+                "Areauof": "Australia",
+                "Risk Focus": "All-hazards",
+                "Pregr": "Pre",
+                "Qutivt-": "Yes",
+                "DPmain?": "No",
+                "SPate": "Yes"
+            },
+            {
+                "Name": "Resilience Index (CCDRI)",
+                "Pubished": "2020",
+                "Devthor/er": "Al Rifat, SA; Liu,WB",
+                "Title": "Measuring Conterminous Coastal United States",
+                "Anitysfs": "County",
+                "Areauof": "United States",
+                "Risk Focus": "All-hazards",
+                "Pregr": "Pre",
+                "Qutivt-": "Yes",
+                "DPmain?": "Yes",
+                "SPate": "Yes"
+            },
+            {
+                "Name": "Regional Climate Resilience Index (RCRI)",
+                "Pubished": "2020",
+                "Devthor/er": "Feldmeyer, D; et. al.",
+                "Title": "Regional Climate Resilience Index: A Novel multimethod Comparative Approach for Indicator Development, Empirical Validation and Implementation",
+                "Anitysfs": "County",
+                "Areauof": "Germany",
+                "Risk Focus": "All-hazards",
+                "Pregr": "Pre",
+                "Qutivt-": "Yes",
+                "DPmain?": "Yes",
+                "SPate": "Yes"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 27174,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Date Published Author/ Developer Title Unit of Analysis Area of Focus Risk Focus Prestr Disaster Quant- itative? Public Domain? Puatic Source?",
+        "data": [
+            {
+                "Name": "",
+                "Date Published": "2020",
+                "Author/ Developer": "Yang, YF; et. al.",
+                "Title": "A Federated Pre- Event Community Resilience Approach for Assessing Physical and Social Sub- Systems: an Extreme Rainfall Case In Hong Kong",
+                "Unit of Analysis": "Urban",
+                "Area of Focus": "Hong Kong",
+                "Risk Focus": "All-hazards",
+                "Prestr Disaster": "Pre and Post",
+                "Quant- itative?": "Yes",
+                "Public Domain?": "Yes",
+                "Puatic Source?": "No"
+            },
+            {
+                "Name": "",
+                "Date Published": "2020",
+                "Author/ Developer": "Zobel, CW; Baghersad, M",
+                "Title": "Analytically comparing disaster resilience across multiple dimensions Selecting",
+                "Unit of Analysis": "Local",
+                "Area of Focus": "United States",
+                "Risk Focus": "All-hazards",
+                "Prestr Disaster": "Post",
+                "Quant- itative?": "Yes",
+                "Public Domain?": "Yes",
+                "Puatic Source?": "No"
+            },
+            {
+                "Name": "",
+                "Date Published": "2019",
+                "Author/ Developer": "Gillespie- Marthaler, L; et. al.",
+                "Title": "Indicators for Assessing Community Sustainable Resilience",
+                "Unit of Analysis": "Local",
+                "Area of Focus": "United States",
+                "Risk Focus": "All-hazards",
+                "Prestr Disaster": "Pre",
+                "Quant- itative?": "Mixed",
+                "Public Domain?": "Yes",
+                "Puatic Source?": "Yes"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 28276,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Publithed Devehopr Title Anit fs Areauosf Risk Focus Preger Qativt- DPmai? Column 10",
+        "data": [
+            {
+                "Name": "DRIFT",
+                "Publithed": "2019",
+                "Devehopr": "Manyena, B; Machingura, F; O'Keefe, P",
+                "Title": "Disaster Resilience Integrated Framework for Transformation (DRIFT): A neW approach to theorizing and operationalizing resilience",
+                "Anit fs": "Local",
+                "Areauosf": "Global",
+                "Risk Focus": "All-hazards",
+                "Preger": "Pre",
+                "Qativt-": "Yes",
+                "DPmai?": "Yes",
+                "Column 10": "No"
+            },
+            {
+                "Name": "Comprehensi ve Disaster Resilience Index (CDRI2)",
+                "Publithed": "2019",
+                "Devehopr": "Marzi, S; et. al.",
+                "Title": "Constructing a Comprehensive Disaster Resilience Index: The case of Italy",
+                "Anit fs": "Local",
+                "Areauosf": "Italy",
+                "Risk Focus": "All-hazards",
+                "Preger": "Pre",
+                "Qativt-": "Yes",
+                "DPmai?": "Yes",
+                "Column 10": "Yes"
+            },
+            {
+                "Name": "",
+                "Publithed": "2019",
+                "Devehopr": "Nicholson, D; Vanli, OA; Jung, S; Ozguven, EE",
+                "Title": "A spatial regression and clustering method for developing place- specific social vulnerability indices using census and social media data",
+                "Anit fs": "Local",
+                "Areauosf": "United States",
+                "Risk Focus": "All-hazards",
+                "Preger": "Post",
+                "Qativt-": "Yes",
+                "DPmai?": "Yes",
+                "Column 10": "No"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 29434,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Pubated Developer Author/ Title Anitysfs Areaof Risk Focus Proser Qutint- DPubain? Column 10",
+        "data": [
+            {
+                "Name": "",
+                "Pubated": "2018",
+                "Developer Author/": "Rohith, VR; et. al.",
+                "Title": "Disaster Preparedness Index: A Valid and Reliable Tool to Comprehend Disaster Preparedness in India",
+                "Anitysfs": "Local",
+                "Areaof": "India",
+                "Risk Focus": "All-hazards",
+                "Proser": "Pre",
+                "Qutint-": "No",
+                "DPubain?": "Yes",
+                "Column 10": "No"
+            },
+            {
+                "Name": "5S Social Resilience Framework",
+                "Pubated": "2018",
+                "Developer Author/": "Saja, AMA; et. al.",
+                "Title": "An inclusive and adaptive framework for measuring social resilience to disasters Measuring",
+                "Anitysfs": "Local",
+                "Areaof": "Global",
+                "Risk Focus": "All-hazards",
+                "Proser": "Pre",
+                "Qutint-": "No",
+                "DPubain?": "Yes",
+                "Column 10": "No"
+            },
+            {
+                "Name": "NaHRSI",
+                "Pubated": "2018",
+                "Developer Author/": "Jumm.ers,",
+                "Title": "Community Resilience to Natural Hazards: The Natural Hazerde Screening Index (NaHRSI) - Development and Application to the United States",
+                "Anitysfs": "County",
+                "Areaof": "United",
+                "Risk Focus": "All-hazards",
+                "Proser": "Pre",
+                "Qutint-": "Yes",
+                "DPubain?": "No",
+                "Column 10": "No"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 30504,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Publithed Devehorer Title Anit ysfs Areauosf Risk Focus Pposer Qativt- DPubain? Poate",
+        "data": [
+            {
+                "Name": "ANDRI2",
+                "Publithed": "2017",
+                "Devehorer": "P. Morley et. al.",
+                "Title": "The Australian Natural Disaster Resilience Index (ANDRI2): A System for Assessing the Resilience of Australian Communities to Natural Hazards",
+                "Anit ysfs": "Community",
+                "Areauosf": "Australia",
+                "Risk Focus": "Natural",
+                "Pposer": "Pre",
+                "Qativt-": "Mixed",
+                "DPubain?": "Yes",
+                "Poate": "Yes"
+            },
+            {
+                "Name": "GRI",
+                "Publithed": "2017",
+                "Devehorer": "FM Global",
+                "Title": "2018 FM Global Resilience Index (GRI)",
+                "Anit ysfs": "Country",
+                "Areauosf": "Global",
+                "Risk Focus": "Multiple",
+                "Pposer": "Pre",
+                "Qativt-": "Yes",
+                "DPubain?": "Yes",
+                "Poate": "No"
+            },
+            {
+                "Name": "CREAT",
+                "Publithed": "2016",
+                "Devehorer": "U.S. Environment al Protection Agency",
+                "Title": "Climate Resilience Evaluation and Awareness Tool (CREAT)",
+                "Anit ysfs": "Water Utilities",
+                "Areauosf": "United States",
+                "Risk Focus": "Climate Risk",
+                "Pposer": "Pre",
+                "Qativt-": "Mixed",
+                "DPubain?": "No",
+                "Poate": "No"
+            },
+            {
+                "Name": "",
+                "Publithed": "2016",
+                "Devehorer": "National Institute of Standards Techndlogy (NIST)",
+                "Title": "Community Resilience Planning Guide for Building and Infrastructure Systems (Volumes 1 and 2)",
+                "Anit ysfs": "Community",
+                "Areauosf": "Kenya/ Uganda",
+                "Risk Focus": "Infrastructure",
+                "Pposer": "Pre",
+                "Qativt-": "No",
+                "DPubain?": "Yes",
+                "Poate": "No"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 31807,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Date Published Author/ Developer Title Resilience Unit of Analysis Area of Focus Risk Focus Presor Disaster Quant- itative? Public Domain? Public Source?",
+        "data": [
+            {
+                "Name": "RIM",
+                "Date Published": "2016",
+                "Author/ Developer": "N.S. La. et",
+                "Title Resilience": "Inference Measurement (RIM): Measuring Communtyo Coastal Hazards along the Northern Gulf of",
+                "Unit of Analysis": "County",
+                "Area of Focus": "United",
+                "Risk Focus": "Cazstal",
+                "Presor Disaster": "Post",
+                "Quant- itative?": "Yes",
+                "Public Domain?": "Yes",
+                "Public Source?": "Yes"
+            },
+            {
+                "Name": "WRI",
+                "Date Published": "2016",
+                "Author/ Developer": "Institute for Environment and Hitmyan the United Natio ns",
+                "Title Resilience": "Mexico World Risk Index (WRI)",
+                "Unit of Analysis": "Country",
+                "Area of Focus": "Global",
+                "Risk Focus": "Multiple",
+                "Presor Disaster": "Pre",
+                "Quant- itative?": "Yes",
+                "Public Domain?": "Yes",
+                "Public Source?": "Yes"
+            },
+            {
+                "Name": "AGIR",
+                "Date Published": "2015",
+                "Author/ Developer": "European Commission",
+                "Title Resilience": "Measuring and Monitoring Progress on Resilience Building for Food and Nutrition",
+                "Unit of Analysis": "Country",
+                "Area of Focus": "West Africa",
+                "Risk Focus": "Food Security",
+                "Presor Disaster": "Pre",
+                "Quant- itative?": "Mixed",
+                "Public Domain?": "No",
+                "Public Source?": "Yes"
+            },
+            {
+                "Name": "CDR",
+                "Date Published": "2015",
+                "Author/ Developer": "D. Keun et al.",
+                "Title Resilience": "Security A Measurement of Community Disaster Resilience (CDR) in Korea",
+                "Unit of Analysis": "Community",
+                "Area of Focus": "South Korea",
+                "Risk Focus": "Natural",
+                "Presor Disaster": "Pre",
+                "Quant- itative?": "Yes",
+                "Public Domain?": "Yes",
+                "Public Source?": "Yes"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 33087,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Publited Devehorer Title Anit osfs Areauosf Risk Focus Prestr Disaster iQativt? DPmbain? Pubtic Source?",
+        "data": [
+            {
+                "Name": "CDRST",
+                "Publited": "2015",
+                "Devehorer": "RTorrense Institute",
+                "Title": "Developing a Model and Tool to Measure Community Disaster Resilience",
+                "Anit osfs": "Community",
+                "Areauosf": "Australia",
+                "Risk Focus": "Multiple",
+                "Prestr Disaster": "Pre",
+                "iQativt?": "Mix",
+                "DPmbain?": "Yes",
+                "Pubtic Source?": "Mixed"
+            },
+            {
+                "Name": "CRDSA",
+                "Publited": "2015",
+                "Devehorer": "S.A. Alshehri et al.",
+                "Title": "Disaster Community Resilience Assessment Method: A Consensus based Delphi and AHP Approach",
+                "Anit osfs": "Community",
+                "Areauosf": "Saudi Arabia",
+                "Risk Focus": "Multiple",
+                "Prestr Disaster": "Pre",
+                "iQativt?": "Mix",
+                "DPmbain?": "No",
+                "Pubtic Source?": "No"
+            },
+            {
+                "Name": "CR-E",
+                "Publited": "2015",
+                "Devehorer": "Nasrullah et al.",
+                "Title": "Status of Community Resilience in Disaster Prone Districts of Pakistan",
+                "Anit osfs": "District",
+                "Areauosf": "Pakistan",
+                "Risk Focus": "Earthquake",
+                "Prestr Disaster": "Pre",
+                "iQativt?": "Yes",
+                "DPmbain?": "Yes",
+                "Pubtic Source?": "No"
+            },
+            {
+                "Name": "CRF",
+                "Publited": "2015",
+                "Devehorer": "The Rockefeller Foundation, Arup",
+                "Title": "City Resilience Framework (CRF) and City Resilience Index",
+                "Anit osfs": "City",
+                "Areauosf": "Global",
+                "Risk Focus": "Multiple",
+                "Prestr Disaster": "Pre",
+                "iQativt?": "No",
+                "DPmbain?": "Yes",
+                "Pubtic Source?": "No"
+            },
+            {
+                "Name": "FSRI",
+                "Publited": "2015",
+                "Devehorer": "New Economics Foundation",
+                "Title": "Financial System Resilience Index (FSRI)",
+                "Anit osfs": "Country",
+                "Areauosf": "Global",
+                "Risk Focus": "Financial System",
+                "Prestr Disaster": "Pre",
+                "iQativt?": "Yes",
+                "DPmbain?": "No",
+                "Pubtic Source?": "No"
+            },
+            {
+                "Name": "RELi",
+                "Publited": "2015",
+                "Devehorer": "Marital Partnership",
+                "Title": "RELi Resilience Action Checklist",
+                "Anit osfs": "Community",
+                "Areauosf": "United States",
+                "Risk Focus": "Infrastructure",
+                "Prestr Disaster": "Pre",
+                "iQativt?": "No",
+                "DPmbain?": "Yes",
+                "Pubtic Source?": "No"
+            },
+            {
+                "Name": "TCRI",
+                "Publited": "2015",
+                "Devehorer": "T. Perfrement and T. Lloyd",
+                "Title": "The Composite Resilience Index (TCRI)",
+                "Anit osfs": "Community",
+                "Areauosf": "Australia",
+                "Risk Focus": "Natural",
+                "Prestr Disaster": "Pre",
+                "iQativt?": "Yes",
+                "DPmbain?": "Yes",
+                "Pubtic Source?": "Yes"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 34967,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Publithed Davtor Title Anit sfs Areauof Risk Focus Preser Qutint? Dpmbai? Column 10",
+        "data": [
+            {
+                "Name": "TNC Coastal Resilience",
+                "Publithed": "2015",
+                "Davtor": "The Naturey (TNC)",
+                "Title": "Coastal Resilience Mapping Tool A Guide to",
+                "Anit sfs": "Community",
+                "Areauof": "Global",
+                "Risk Focus": "Coastal Hazards",
+                "Preser": "Pre",
+                "Qutint?": "Yes",
+                "Dpmbai?": "No",
+                "Column 10": "Yes"
+            },
+            {
+                "Name": "UDRI",
+                "Publithed": "2015",
+                "Davtor": "Earthquakes and Megacities Initiative",
+                "Title": "Measuring Urban Risk Resilience - the Urban Disaster Risk Index (UDRI) A framework for",
+                "Anit sfs": "City",
+                "Areauof": "Global",
+                "Risk Focus": "Natural",
+                "Preser": "Post",
+                "Qutint?": "Mixed",
+                "Dpmbai?": "Yes",
+                "Column 10": "No"
+            },
+            {
+                "Name": "Spatially Explicit Resilience Vulnerability Model (SERV)",
+                "Publithed": "2014",
+                "Davtor": "Tim G. Frazier, et. al.",
+                "Title": "the development of the SERV model: A Spatially Explicit Resilience- Vulnerability model",
+                "Anit sfs": "Local",
+                "Areauof": "United States",
+                "Risk Focus": "Flood",
+                "Preser": "Pre",
+                "Qutint?": "Yes",
+                "Dpmbai?": "No",
+                "Column 10": "No"
+            },
+            {
+                "Name": "ASPIRE",
+                "Publithed": "2014",
+                "Davtor": "The World Bank",
+                "Title": "The Atlas of Social Protection Indicators of Resilience and Equity (ASPIRE)",
+                "Anit sfs": "Country",
+                "Areauof": "Global",
+                "Risk Focus": "Poverty",
+                "Preser": "Pre",
+                "Qutint?": "Yes",
+                "Dpmbai?": "Yes",
+                "Column 10": "Yes"
+            },
+            {
+                "Name": "BRIC",
+                "Publithed": "2014",
+                "Davtor": "Susan Cutter et al.",
+                "Title": "Baseline Resilience Indicators for Communities (BRIC), The Geographies of Community Disaster Resilience",
+                "Anit sfs": "County",
+                "Areauof": "United States",
+                "Risk Focus": "Multiple",
+                "Preser": "Pre",
+                "Qutint?": "Yes",
+                "Dpmbai?": "Yes",
+                "Column 10": "Yes"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 36520,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Publithed Devthor/er Title Anit sfs Areausf Risk Focus Proser Qativt? DPmain? Column 10",
+        "data": [
+            {
+                "Name": "CoBRA",
+                "Publithed": "2014",
+                "Devthor/er": "United Nations nds Development Centre",
+                "Title": "Community Based Analysis (CoBRA)",
+                "Anit sfs": "Community",
+                "Areausf": "Keanya",
+                "Risk Focus": "Drought",
+                "Proser": "Pre",
+                "Qativt?": "No",
+                "DPmain?": "Yes",
+                "Column 10": "No"
+            },
+            {
+                "Name": "CRS",
+                "Publithed": "2014",
+                "Devthor/er": "Community and Regional Resilience Institute, Meridien",
+                "Title": "A Practical Approach to Building Resilience; Community Resilience System (CRS)",
+                "Anit sfs": "Community",
+                "Areausf": "United States",
+                "Risk Focus": "Multiple",
+                "Proser": "Pre",
+                "Qativt?": "Yes",
+                "DPmain?": "No",
+                "Column 10": "No"
+            },
+            {
+                "Name": "FCR",
+                "Publithed": "2014",
+                "Devthor/er": "(IFRC)",
+                "Title": "IFRC Framework Resilience (FCR)",
+                "Anit sfs": "Community",
+                "Areausf": "Global",
+                "Risk Focus": "Multiple",
+                "Proser": "Pre",
+                "Qativt?": "Mixed",
+                "DPmain?": "Yes",
+                "Column 10": "No"
+            },
+            {
+                "Name": "Grosvenor",
+                "Publithed": "2014",
+                "Devthor/er": "Grosvenor",
+                "Title": "Resilient Cities Research Report",
+                "Anit sfs": "City",
+                "Areausf": "Global",
+                "Risk Focus": "Multiple",
+                "Proser": "Pre",
+                "Qativt?": "Mixed",
+                "DPmain?": "No",
+                "Column 10": "N/A"
+            },
+            {
+                "Name": "RCI",
+                "Publithed": "2014",
+                "Devthor/er": "Foster, K.A.",
+                "Title": "C Resitendex (RCI)",
+                "Anit sfs": "Metron Statistical Area",
+                "Areausf": "United States",
+                "Risk Focus": "Multiple",
+                "Proser": "Pre",
+                "Qativt?": "Yes",
+                "DPmain?": "Yes",
+                "Column 10": "Yes"
+            },
+            {
+                "Name": "RRI - Rural",
+                "Publithed": "2014",
+                "Devthor/er": "Rural Reillenere Project",
+                "Title": "Rural Resilince",
+                "Anit sfs": "Community",
+                "Areausf": "Global",
+                "Risk Focus": "Multiple",
+                "Proser": "Pre",
+                "Qativt?": "No",
+                "DPmain?": "No",
+                "Column 10": "N/A"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 38027,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Publited Devthorer Title Urban Climate Anitysfs Areauof Risk Focus DiPaster Pre or Qutint? DPmai? Column 10",
+        "data": [
+            {
+                "Name": "UCR",
+                "Publited": "2014",
+                "Devthorer": "Rockefeller Foundation",
+                "Title Urban Climate": "Resilience (UCR): A Review of Methodologies Adopted under the ACCCRN Initiative in Indian Cities",
+                "Anitysfs": "City",
+                "Areauof": "India",
+                "Risk Focus": "Natural",
+                "DiPaster Pre or": "Pre",
+                "Qutint?": "No",
+                "DPmai?": "No",
+                "Column 10": "No"
+            },
+            {
+                "Name": "United Nations International Strategy for Disaster Reduction (UNISDR)",
+                "Publited": "2014",
+                "Devthorer": "UNISDR",
+                "Title Urban Climate": "Disaster Resilience Scorecard for Cities",
+                "Anitysfs": "City",
+                "Areauof": "Global",
+                "Risk Focus": "Multiple",
+                "DiPaster Pre or": "Pre",
+                "Qutint?": "No",
+                "DPmai?": "Yes",
+                "Column 10": "No"
+            },
+            {
+                "Name": "WISC",
+                "Publited": "2014",
+                "Devthorer": "Well-being, Identity, Services and Capitals (WISC)",
+                "Title Urban Climate": "Theorizing Community Resilience to Improve Computational",
+                "Anitysfs": "Community",
+                "Areauof": "United States",
+                "Risk Focus": "Multiple",
+                "DiPaster Pre or": "Pre",
+                "Qutint?": "Yes",
+                "DPmai?": "No",
+                "Column 10": "Yes"
+            },
+            {
+                "Name": "CCRAM",
+                "Publited": "2013",
+                "Devthorer": "D. Leykin et al.",
+                "Title Urban Climate": "Conjoint Community Resilience Assessment Measure (CCRAM)",
+                "Anitysfs": "Community",
+                "Areauof": "Global",
+                "Risk Focus": "Multiple",
+                "DiPaster Pre or": "Pre and post",
+                "Qutint?": "Mixed",
+                "DPmai?": "No",
+                "Column 10": "No"
+            },
+            {
+                "Name": "CRR",
+                "Publited": "2013",
+                "Devthorer": "World Economic Forum",
+                "Title Urban Climate": "Global Risks 2013",
+                "Anitysfs": "Country",
+                "Areauof": "Global",
+                "Risk Focus": "Multiple",
+                "DiPaster Pre or": "Pre",
+                "Qutint?": "Yes",
+                "DPmai?": "Yes",
+                "Column 10": "Yes"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 39467,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Published Devthorer Title Anit osfs Areauof Risk Focus Proger Qutivt- DPubai? SDate?",
+        "data": [
+            {
+                "Name": "CV",
+                "Published": "2013",
+                "Devthorer": "Texas A&M University, Hazard Reduction and Recovery Center",
+                "Title": "Status and Trends of Coastal Vulnerability (CV) to Natural Hazards Project",
+                "Anit osfs": "County",
+                "Areauof": "United States",
+                "Risk Focus": "Coastal Hazards",
+                "Proger": "Pre",
+                "Qutivt-": "Yes",
+                "DPubai?": "Yes",
+                "SDate?": "Yes"
+            },
+            {
+                "Name": "IDRI",
+                "Published": "2013",
+                "Devthorer": "United DeNatioment Programme",
+                "Title": "Indonesia Disaster (IDRI)",
+                "Anit osfs": "Community",
+                "Areauof": "Indonesia",
+                "Risk Focus": "volcoano/",
+                "Proger": "Post",
+                "Qutivt-": "Mixed",
+                "DPubai?": "No",
+                "SDate?": "Yes"
+            },
+            {
+                "Name": "IDS",
+                "Published": "2013",
+                "Devthorer": "Institute of Development Studies (IDS)",
+                "Title": "Towards a Quantifiable Measure of Resilience Localized",
+                "Anit osfs": "Multi-level",
+                "Areauof": "Global",
+                "Risk Focus": "Food Security",
+                "Proger": "Pre",
+                "Qutivt-": "Yes",
+                "DPubai?": "Yes",
+                "SDate?": "N/A"
+            },
+            {
+                "Name": "LDRI",
+                "Published": "2013",
+                "Devthorer": "P.M. Orencio and M. Fujii",
+                "Title": "Disaster- Resilience Index (LDRI) Overseas",
+                "Anit osfs": "Community",
+                "Areauof": "Philippines",
+                "Risk Focus": "Coastal Hazards",
+                "Proger": "Pre",
+                "Qutivt-": "Mixed",
+                "DPubai?": "No",
+                "SDate?": "No"
+            },
+            {
+                "Name": "ODI",
+                "Published": "2013",
+                "Devthorer": "NIST",
+                "Title": "Development Institute (ODI), Disaster Risk Management Potential Targets and Indicators",
+                "Anit osfs": "Community",
+                "Areauof": "Global",
+                "Risk Focus": "Multiple",
+                "Proger": "Pre and Post",
+                "Qutivt-": "Yes",
+                "DPubai?": "No",
+                "SDate?": "N/A"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 40928,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Publited Devthor/er Title Anitys Areausf Risk Focus Ppoeser itativnt? DPubain? Poate",
+        "data": [
+            {
+                "Name": "ORP",
+                "Publited": "2013",
+                "Devthor/er": "Oregon Seismic Safety Policy Advisory Commission",
+                "Title": "The Oregon Resilience Plan (ORP) Reducing Risk and Improving Recovery for the Next Cascadia Earthquake and Tsunami",
+                "Anitys": "Regional",
+                "Areausf": "Oregon",
+                "Risk Focus": "Infrastructure",
+                "Ppoeser": "Post",
+                "itativnt?": "Mixed",
+                "DPubain?": "Yes",
+                "Poate": "No"
+            },
+            {
+                "Name": "OXFAM",
+                "Publited": "2013",
+                "Devthor/er": "OXFAM",
+                "Title": "A Multidimensional Approach to Measuring Resilience Resilience",
+                "Anitys": "Community",
+                "Areausf": "Global",
+                "Risk Focus": "Humanitarian",
+                "Ppoeser": "Pre",
+                "itativnt?": "Mixed",
+                "DPubain?": "No",
+                "Poate": "No"
+            },
+            {
+                "Name": "RMI",
+                "Publited": "2013",
+                "Devthor/er": "Argonne National Laboratory",
+                "Title": "Measurement Index (RMI): Indicator of Critical Infrastructure Resilience",
+                "Anitys": "Facility",
+                "Areausf": "United States",
+                "Risk Focus": "Infrastructure",
+                "Ppoeser": "Pre",
+                "itativnt?": "Mixed",
+                "DPubain?": "No",
+                "Poate": "Mixed"
+            },
+            {
+                "Name": "RRI2",
+                "Publited": "2013",
+                "Devthor/er": "DARA Verisk",
+                "Title": "Risk Reduction Index (RRl2) Socio-economic",
+                "Anitys": "Territorial Units",
+                "Areausf": "West Africa",
+                "Risk Focus": "Multiple",
+                "Ppoeser": "Pre",
+                "itativnt?": "No",
+                "DPubain?": "Yes",
+                "Poate": "No"
+            },
+            {
+                "Name": "SERI",
+                "Publited": "2013",
+                "Devthor/er": "Maplecroft",
+                "Title": "Risk Index (SERI)",
+                "Anitys": "Country",
+                "Areausf": "Global",
+                "Risk Focus": "Multiple",
+                "Ppoeser": "Pre",
+                "itativnt?": "Yes",
+                "DPubain?": "No",
+                "Poate": "N/A"
+            },
+            {
+                "Name": "Surging Seas",
+                "Publited": "2013",
+                "Devthor/er": "Climate Central",
+                "Title": "Surging Seas Risk Finder",
+                "Anitys": "Community",
+                "Areausf": "U.S. Coast",
+                "Risk Focus": "Storm Surge/Flood",
+                "Ppoeser": "Pre",
+                "itativnt?": "Yes",
+                "DPubain?": "Yes",
+                "Poate": "Yes"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 42569,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name PuDbithed Devthorer Title AUntysfs Areauosf Risk Focus Ppos&er Qatint? DPubain? Column 10",
+        "data": [
+            {
+                "Name": "US Agency for International Development (USAID)",
+                "PuDbithed": "2013",
+                "Devthorer": "Feed the Future",
+                "Title": "Resilience: Conceptual Framework and Measurement - Feed the Future Learning Agenda",
+                "AUntysfs": "Community",
+                "Areauosf": "Global",
+                "Risk Focus": "Poverty",
+                "Ppos&er": "Pre",
+                "Qatint?": "Yes",
+                "DPubain?": "No",
+                "Column 10": "No"
+            },
+            {
+                "Name": "CART",
+                "PuDbithed": "2012",
+                "Devthorer": "R.L. Pfefferbaum et al.",
+                "Title": "Communities Advancing Resilience Toolkit (CART)",
+                "AUntysfs": "Community",
+                "Areauosf": "United States",
+                "Risk Focus": "Multiple",
+                "Ppos&er": "Pre",
+                "Qatint?": "No",
+                "DPubain?": "Yes",
+                "Column 10": "No"
+            },
+            {
+                "Name": "DRLA",
+                "PuDbithed": "2012",
+                "Devthorer": "Resilience Leadership Academy (DRLA), Tulane",
+                "Title": "Humanitarian Assistance Evaluation: Resilience Perspective",
+                "AUntysfs": "Household",
+                "Areauosf": "Haiti",
+                "Risk Focus": "Natural",
+                "Ppos&er": "Pre",
+                "Qatint?": "Mixed",
+                "DPubain?": "Yes",
+                "Column 10": "No"
+            },
+            {
+                "Name": "GFM",
+                "PuDbithed": "2012",
+                "Devthorer": "the Coordination of Humanitaria n Affairs",
+                "Title": "Global Focus Model (GFM)",
+                "AUntysfs": "Country",
+                "Areauosf": "Global",
+                "Risk Focus": "Multiple",
+                "Ppos&er": "Pre",
+                "Qatint?": "Yes",
+                "DPubain?": "No",
+                "Column 10": "Mixed"
+            },
+            {
+                "Name": "ICBRR",
+                "PuDbithed": "2012",
+                "Devthorer": "Canadian Red Cross",
+                "Title": "Measuring Disaster-Resilient Communities; Integrated Community Based Risk Reduction (ICBRR)",
+                "AUntysfs": "Coastal Community",
+                "Areauosf": "Indonesia",
+                "Risk Focus": "Coastal Hazards",
+                "Ppos&er": "Pre",
+                "Qatint?": "Mixed",
+                "DPubain?": "No",
+                "Column 10": "No"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 44056,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Date Published Author/ Developer Title Unit of Analysis Area of Focus Risk Focus Pre or DPaster Quant- itative? Public Domain? Public SDarte?",
+        "data": [
+            {
+                "Name": "LCOT",
+                "Date Published": "2012",
+                "Author/ Developer": "Unufrtsty",
+                "Title": "ChaLivel lner Time (LCOT) Building",
+                "Unit of Analysis": "Household",
+                "Area of Focus": "Sudana, Haiti",
+                "Risk Focus": "Multiple",
+                "Pre or DPaster": "Post",
+                "Quant- itative?": "Yes",
+                "Public Domain?": "Yes",
+                "Public SDarte?": "Yes"
+            },
+            {
+                "Name": "BCRD",
+                "Date Published": "2011",
+                "Author/ Developer": "RAND",
+                "Title": "Community Resilience to Disasters (BCRD)- A Way Forward to Enhance National Health Security",
+                "Unit of Analysis": "Community",
+                "Area of Focus": "United States",
+                "Risk Focus": "Health",
+                "Pre or DPaster": "Pre",
+                "Quant- itative?": "Mixed",
+                "Public Domain?": "No",
+                "Public SDarte?": "Mixed"
+            },
+            {
+                "Name": "PVI",
+                "Date Published": "2011",
+                "Author/ Developer": "Bank",
+                "Title": "Indicators of Disaster Risk and ManRisment: Prevalent Vulnerability Index (PVI)",
+                "Unit of Analysis": "anoustry- national",
+                "Area of Focus": "Amerina",
+                "Risk Focus": "Multiple",
+                "Pre or DPaster": "Pre",
+                "Quant- itative?": "Yes",
+                "Public Domain?": "No",
+                "Public SDarte?": "Yes"
+            },
+            {
+                "Name": "ResilUS",
+                "Date Published": "2011",
+                "Author/ Developer": "U.S. Resilience Iwtitute, Washington University",
+                "Title": "[ utsutesilesrls",
+                "Unit of Analysis": "Community",
+                "Area of Focus": "United",
+                "Risk Focus": "Earthquake",
+                "Pre or DPaster": "Post",
+                "Quant- itative?": "Yes",
+                "Public Domain?": "No",
+                "Public SDarte?": "Yes"
+            },
+            {
+                "Name": "SVI",
+                "Date Published": "2011",
+                "Author/ Developer": "Agency for Toxic Subistanses Registry",
+                "Title": "Social Vvulnerabity index",
+                "Unit of Analysis": "County",
+                "Area of Focus": "United",
+                "Risk Focus": "Multiple",
+                "Pre or DPaster": "Pre",
+                "Quant- itative?": "Yes",
+                "Public Domain?": "Yes",
+                "Public SDarte?": "Yes"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 45471,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Date Published Author/ Developer Title Unit of Analysis Area of Focus Risk Focus Pre or DPaster Quant- itative? Public Domain? Public Source?",
+        "data": [
+            {
+                "Name": "Community",
+                "Date Published": "2010",
+                "Author/ Developer": "W. G. Peacock, et.",
+                "Title": "Advancing Resilience of Coastal Localities: Developing, Implementig and Use of Coastal Resilience Indicators",
+                "Unit of Analysis": "Coastal",
+                "Area of Focus": "coustal",
+                "Risk Focus": "Multiple",
+                "Pre or DPaster": "Pre",
+                "Quant- itative?": "Mixed",
+                "Public Domain?": "Yes",
+                "Public Source?": "Yes"
+            },
+            {
+                "Name": "CDRI3",
+                "Date Published": "2010",
+                "Author/ Developer": "Kyoto University, UNISDR",
+                "Title": "Climate and Disaster Initaeive CRl3J): Capacity Building",
+                "Unit of Analysis": "City",
+                "Area of Focus": "Southast",
+                "Risk Focus": "Multiple",
+                "Pre or DPaster": "Pre",
+                "Quant- itative?": "Mixed",
+                "Public Domain?": "Yes",
+                "Public Source?": "No"
+            },
+            {
+                "Name": "CERI",
+                "Date Published": "2010",
+                "Author/ Developer": "Advantage Midlands",
+                "Title": "Program Community Resilience Index (CERI)",
+                "Unit of Analysis": "Community",
+                "Area of Focus": "U.K.",
+                "Risk Focus": "Recession",
+                "Pre or DPaster": "Pre",
+                "Quant- itative?": "Yes",
+                "Public Domain?": "Yes",
+                "Public Source?": "Yes"
+            },
+            {
+                "Name": "CRI",
+                "Date Published": "2010",
+                "Author/ Developer": "Mississippi- Alabama Sea Grant Consortium",
+                "Title": "Coastal Resilience Index (CRI): A Community Self- Assessment",
+                "Unit of Analysis": "Community",
+                "Area of Focus": "United States - Coastal",
+                "Risk Focus": "Coastal Hazards",
+                "Pre or DPaster": "Post",
+                "Quant- itative?": "No",
+                "Public Domain?": "Yes",
+                "Public Source?": "No"
+            },
+            {
+                "Name": "CRI2",
+                "Date Published": "2010",
+                "Author/ Developer": "K. Sherrieb et al.",
+                "Title": "Measuring Capacities for Community Resilience, Community Resilience Index (CRI2)",
+                "Unit of Analysis": "County",
+                "Area of Focus": "United States",
+                "Risk Focus": "Multiple",
+                "Pre or DPaster": "Pre",
+                "Quant- itative?": "Yes",
+                "Public Domain?": "No",
+                "Public Source?": "Yes"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 47008,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Pubithed Develorer Title Aunityofs Arecuof Risk Focus Poer Qutint? DPmain? Column 10",
+        "data": [
+            {
+                "Name": "DROP",
+                "Pubithed": "2010",
+                "Develorer": "S. Cutter et al.",
+                "Title": "Disaster Resilience of Place (DROP), Disaster Resilience Indicators for Benchmarking Baseline Conditions",
+                "Aunityofs": "County",
+                "Arecuof": "United States - Southeast",
+                "Risk Focus": "None",
+                "Poer": "Pre",
+                "Qutint?": "Yes",
+                "DPmain?": "Yes",
+                "Column 10": "Yes"
+            },
+            {
+                "Name": "FAO",
+                "Pubithed": "2010",
+                "Develorer": "Food and Agriculture Organization (FAO) of the United Nations (UN)",
+                "Title": "FAO Resilience Tool",
+                "Aunityofs": "Community",
+                "Arecuof": "Global",
+                "Risk Focus": "Food Security",
+                "Poer": "Pre",
+                "Qutint?": "Yes",
+                "DPmain?": "Yes",
+                "Column 10": "Yes"
+            },
+            {
+                "Name": "Livilinods",
+                "Pubithed": "2010",
+                "Develorer": "L. Alinovi et al., urrt.oan Development",
+                "Title": "Livelihoods Stratsgyand Resilience to Food Insecurity",
+                "Aunityofs": "Country",
+                "Arecuof": "Kenya",
+                "Risk Focus": "Food Security",
+                "Poer": "Pre",
+                "Qutint?": "Yes",
+                "DPmain?": "Yes",
+                "Column 10": "No"
+            },
+            {
+                "Name": "PEOPLES",
+                "Pubithed": "2010",
+                "Develorer": "NIST, UMCEt of Buffalo",
+                "Title": "PEOPLES Resilience Framework",
+                "Aunityofs": "Community",
+                "Arecuof": "United",
+                "Risk Focus": "Multiple",
+                "Poer": "Pre",
+                "Qutint?": "Mixed",
+                "DPmain?": "No",
+                "Column 10": "Yes"
+            },
+            {
+                "Name": "CRT",
+                "Pubithed": "2009",
+                "Develorer": "Bay Localize",
+                "Title": "Community Resti: we rTolkit Guide",
+                "Aunityofs": "Country",
+                "Arecuof": "United",
+                "Risk Focus": "Climate",
+                "Poer": "Pre",
+                "Qutint?": "No",
+                "DPmain?": "Yes",
+                "Column 10": "No"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 48399,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Pubateed Developer Author/ Title Anit sfs Areauosf Risk Focus Pposer Qutant- DPmbain? SPute",
+        "data": [
+            {
+                "Name": "DFID",
+                "Pubateed": "2009",
+                "Developer Author/": "DFID Disaster Risk IRerugtiny Coordination Group",
+                "Title": "Characteristics of a Disastr Community",
+                "Anit sfs": "Community",
+                "Areauosf": "Global",
+                "Risk Focus": "Multiple",
+                "Pposer": "Pre",
+                "Qutant-": "Mixed",
+                "DPmbain?": "Yes",
+                "SPute": "No"
+            },
+            {
+                "Name": "SPUR",
+                "Pubateed": "2009",
+                "Developer Author/": "San Francisco Planning + Urban Research Association (SPUR)",
+                "Title": "The Resilient City: Defining What San Francisco Needs from its Seismic Mitigation Policies",
+                "Anit sfs": "Community",
+                "Areauosf": "United",
+                "Risk Focus": "Inartructure",
+                "Pposer": "Post",
+                "Qutant-": "Yes",
+                "DPmbain?": "No",
+                "SPute": "No"
+            },
+            {
+                "Name": "CARRI",
+                "Pubateed": "2008",
+                "Developer Author/": "Oak Ridge National Laboratory",
+                "Title": "Community and Regional Resilience Initiative (CARRI) Indicators of",
+                "Anit sfs": "Community",
+                "Areauosf": "United States",
+                "Risk Focus": "Multiple",
+                "Pposer": "Pre",
+                "Qutant-": "Yes",
+                "DPmbain?": "Yes",
+                "SPute": "Not Identifie d"
+            },
+            {
+                "Name": "Hyogo",
+                "Pubateed": "2008",
+                "Developer Author/": "International Strategy for Disaster Reduction",
+                "Title": "Progress: Guidance on Measuring the Reduction of Disaster Risks and the Implementation of the Hyogo Framework for Action",
+                "Anit sfs": "City",
+                "Areauosf": "Global",
+                "Risk Focus": "Natural",
+                "Pposer": "Pre and Post",
+                "Qutant-": "Mixed",
+                "DPmbain?": "Yes",
+                "SPute": "No"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 49765,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Pubished DAevthor Title Anit sfs Areauof Risk Focus Pposer itatint? DPumain? Column 10",
+        "data": [
+            {
+                "Name": "RASA",
+                "Pubished": "2008",
+                "DAevthor": "B. Maguire and S. Cartwright",
+                "Title": "Assessing a Community's Capacity to Manage Change: A Resilience Approach to Social Assessment",
+                "Anit sfs": "Community",
+                "Areauof": "Australia (rural)",
+                "Risk Focus": "Water Scarcity",
+                "Pposer": "Pre",
+                "itatint?": "No",
+                "DPumain?": "Yes",
+                "Column 10": "No"
+            },
+            {
+                "Name": "Resilient Index(RCI2) - Regions",
+                "Pubished": "2008",
+                "DAevthor": "Berkeley Uroanad Development",
+                "Title": "(RASA) Resilience and Rndions: Buiding the Metaphor",
+                "Anit sfs": "Metros",
+                "Areauof": "Global",
+                "Risk Focus": "Multiple",
+                "Pposer": "Pre",
+                "itatint?": "N/A",
+                "DPumain?": "Yes",
+                "Column 10": "N/A"
+            },
+            {
+                "Name": "CCR/ IOTWS",
+                "Pubished": "2007",
+                "DAevthor": "USAID-Asia Community Coastal Resilience (CCR)",
+                "Title": "A Guide for Evaluating Coastal Community Resilience to Tsunami/Other Hazards",
+                "Anit sfs": "Community",
+                "Areauof": "Southeast Asia",
+                "Risk Focus": "Tsunami",
+                "Pposer": "Pre",
+                "itatint?": "No",
+                "DPumain?": "Yes",
+                "Column 10": "No"
+            },
+            {
+                "Name": "MCEER R4",
+                "Pubished": "2007",
+                "DAevthor": "Multidisciplin ary Center for Earthquake Engineering Research (MCEER), University of Buffalo",
+                "Title": "Conceptualizing and Measuring Resilience",
+                "Anit sfs": "Community",
+                "Areauof": "Global",
+                "Risk Focus": "Infrastructure",
+                "Pposer": "Pre",
+                "itatint?": "N/A",
+                "DPumain?": "Yes",
+                "Column 10": "N/A"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 51107,
+        "header": "Appendix A: Reviewed Methodologies for the 2022 Community Resilience Indicator Analysis (CRIA)",
+        "title": "Name Pubathed Devthorer Title Tsunami Recovery AUnit sfs Areauosf Risk Focus Ppester Qutant? DPmbai? Column 10",
+        "data": [
+            {
+                "Name": "TRIAMS",
+                "Pubathed": "2006",
+                "Devthorer": "World Health Organization",
+                "Title Tsunami Recovery": "Impact Assessment and Monitoring System Indicators (TRIAMS)",
+                "AUnit sfs": "Community",
+                "Areauosf": "Indian Ocean",
+                "Risk Focus": "Tsunami",
+                "Ppester": "Post",
+                "Qutant?": "Mixed",
+                "DPmbai?": "Yes",
+                "Column 10": "No"
+            },
+            {
+                "Name": "THRIVE",
+                "Pubathed": "2004",
+                "Devthorer": "Prevention Institute",
+                "Title Tsunami Recovery": "Tool for Health & Resilience in Vulnerable Environments (THRIVE)",
+                "AUnit sfs": "Community",
+                "Areauosf": "United States",
+                "Risk Focus": "Health Disparity",
+                "Ppester": "Pre",
+                "Qutant?": "Mixed",
+                "DPmbai?": "Yes",
+                "Column 10": "No"
+            },
+            {
+                "Name": "Social Vulnerability Index (SoVI)",
+                "Pubathed": "2003",
+                "Devthorer": "Cutter, SL; Boruff, BJ; Shirley, WL",
+                "Title Tsunami Recovery": "Social Vulnerability to Environmental Hazards",
+                "AUnit sfs": "County",
+                "Areauosf": "United States",
+                "Risk Focus": "All-hazards",
+                "Ppester": "Pre",
+                "Qutant?": "Yes",
+                "DPmbai?": "Yes",
+                "Column 10": "Yes"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 59316,
+        "header": "Population Characteristics: 3 Indicators",
+        "title": "Population without High School Diploma",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Percentage of population over age 25 without a high school diploma or General Educational Development (GED)"
+            },
+            {
+                "attribute": "Source",
+                "value": "American Community Survey (ACS) 2016-2020 five-year estimates,Table S1501"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "11.5% of the population over age 25 do not have a high school diploma or GED."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Jenks|County: Jenks Caspall Caspall"
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the Census tract, county and Tribal levels. Puerto Rico is included."
+            },
+            {
+                "attribute": "ANDRI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "BRIC",
+                "value": "X"
+            },
+            {
+                "attribute": "CDRI",
+                "value": "X"
+            },
+            {
+                "attribute": "CRI2",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "DROP",
+                "value": "X"
+            },
+            {
+                "attribute": "RCI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "SoVI",
+                "value": "X"
+            },
+            {
+                "attribute": "SVI",
+                "value": "X"
+            },
+            {
+                "attribute": "TCRI",
+                "value": "X"
+            },
+            {
+                "attribute": "N-B",
+                "value": " "
+            },
+            {
+                "attribute": "CCDRI",
+                "value": " "
+            },
+            {
+                "attribute": "RCRI",
+                "value": " "
+            },
+            {
+                "attribute": "CDRI2",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "Fraser",
+                "value": "X"
+            },
+            {
+                "attribute": "Combined Rationale",
+                "value": "Higher levels of education are associated with health,as wellas an improved ability to communicate and comprehend information.b.g Education is included as an input to economic resilience as higher levels of education is a characteristic of a strong labor force and supports individuals'abilityto access community resources.cf Higher levels of education can improve the capacity to prepare for,and respond to,the stress of disasters.a,e,h For individuals with lower levels of education,the practical and bureaucratic hurdles to assist in coping with,and recovering from,a disaster are much more difficult to navigate.g"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 61536,
+        "header": "Population Characteristics: 3 Indicators",
+        "title": "PopulationAge65andOlder",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Percentage of the population age 65 and older"
+            },
+            {
+                "attribute": "Source",
+                "value": "ACS 2016-2020 five-year estimates, Table S0101"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "16.0% of the U.S. population is age 65 and older."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Fisher Jenks"
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the Census tract, county and Tribal levels.Puerto Rico is included."
+            },
+            {
+                "attribute": "ANDRI",
+                "value": "X"
+            },
+            {
+                "attribute": "BRIC",
+                "value": "X"
+            },
+            {
+                "attribute": "CDRI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "CRI2",
+                "value": " "
+            },
+            {
+                "attribute": "DROP",
+                "value": " "
+            },
+            {
+                "attribute": "RCI",
+                "value": "X"
+            },
+            {
+                "attribute": "SoVI",
+                "value": " "
+            },
+            {
+                "attribute": "SVI",
+                "value": "X"
+            },
+            {
+                "attribute": "TCRI",
+                "value": "X"
+            },
+            {
+                "attribute": "N-B",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "CCDRI",
+                "value": " "
+            },
+            {
+                "attribute": "RCRI",
+                "value": "X"
+            },
+            {
+                "attribute": "CDRI2",
+                "value": "X"
+            },
+            {
+                "attribute": "Fraser",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "Combined Rationale",
+                "value": "Several methodologies noted that the percentage of elderly adults in the population could affect resilience.a,b,e Those over 65 tend to be less mobile.h Those over 65 may find it more dificult to prepare for disasters and to adapt to extreme circumstances.h Many people over 65 require assistance from family, neighbors and others,which might not be available duringa disaster.g"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 63322,
+        "header": "<html><body><table><tr><td colspan=\"11\">PopulationAge65andOlder</td></tr><tr><td colspan=\"4\">Metric</td><td colspan=\"7\">Data Source</td></tr><tr><td colspan=\"4\">Percentage of the population age 65 and older</td><td colspan=\"7\">ACS 2016-2020 five-year estimates, Table S0101</td></tr><tr><td colspan=\"4\">National Average</td><td colspan=\"4\">Binning Methods</td><td colspan=\"4\">County: Jenks Caspall</td></tr><tr><td colspan=\"4\">16.0% of the U.S. population is age 65 and older.</td><td colspan=\"3\">Census Tract: Fisher Jenks</td><td colspan=\"6\"></td></tr><tr><td colspan=\"12\">Data Geography</td></tr><tr><td colspan=\"12\">Data is available at the Census tract, county and Tribal levels.Puerto Rico is included.</td></tr><tr><td colspan=\"12\">Methodologies Using This Indicator</td></tr><tr><td># of 14</td><td>ANDRI BRIC</td><td>CDRI</td><td>CRI2</td><td>DROP</td><td>RCI</td><td>SoVI</td><td>SVI</td><td>TCRI</td><td>N-B</td><td>CCDRI</td><td>RCRI</td><td>CDRI2</td><td>Fraser</td></tr><tr><td>9</td><td>X</td><td>\u00d7</td><td></td><td></td><td>X</td><td></td><td>X</td><td>X</td><td>\u00d7</td><td></td><td>X</td><td>X</td><td>\u00d7</td></tr><tr><td colspan=\"12\">Author Rationale for Including This Indicator</td></tr><tr><td colspan=\"12\">Several methodologies noted that the percentage of elderly adults in the population could affect resilience.a,b,e</td></tr><tr><td colspan=\"12\">Those over 65 tend to be less mobile.h</td></tr><tr><td colspan=\"12\">Those over 65 may find it more dificult to prepare for disasters and to adapt to extreme circumstances.h</td></tr><tr><td colspan=\"12\">Many people over 65 require assistance from family, neighbors and others,which might not be available duringa disaster.g</td></tr></table></body></html>",
+        "title": "Population with a Disability",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Percentage of the population with a disability5"
+            },
+            {
+                "attribute": "Source",
+                "value": "Table S1810"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "12.7% of the U.S. population has a disability"
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Fisher Jenks"
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the Census tract, county and Tribal level. Puerto Rico is included."
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 65197,
+        "header": "Household Characteristics: 4 Indicators",
+        "title": "Households Withouta Vehicle",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Percentage of occupied housing units with no vehiclesavailable"
+            },
+            {
+                "attribute": "Source",
+                "value": "ACS 2016-2020 five-year estimates, Table B08201"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "8.5% of households are without a vehicle."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Jenks Caspall"
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the Census tract, county and Tribal levels. Puerto Rico is included."
+            },
+            {
+                "attribute": "ANDRI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "BRIC",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "CDRI",
+                "value": "X"
+            },
+            {
+                "attribute": "CRI2",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "DROP",
+                "value": " "
+            },
+            {
+                "attribute": "RCI",
+                "value": "X"
+            },
+            {
+                "attribute": "SoVI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "SVI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "TCRI",
+                "value": "X"
+            },
+            {
+                "attribute": "N-B",
+                "value": " "
+            },
+            {
+                "attribute": "CCDRI",
+                "value": "X"
+            },
+            {
+                "attribute": "RCRI",
+                "value": " "
+            },
+            {
+                "attribute": "CDRI2",
+                "value": " "
+            },
+            {
+                "attribute": "Fraser",
+                "value": "X"
+            },
+            {
+                "attribute": "Combined Rationale",
+                "value": "Access to transportation helps individuals support their livelihoods and provides critical mobility to adapt to the extreme circumstances of a disaster.c.e,h Communities where fewer individuals have access toa vehicle may have less resilience to a disaster.b Lack of access to vehicle can be especially problematic in terms of evacuation in urban areas where automobile ownership is lower,especially among inner city poor populations.g"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 67029,
+        "header": "Household Characteristics: 4 Indicators",
+        "title": "Householdswith Limited English",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Percentage of households in which everyone 14 and older has difficulty speaking English.6"
+            },
+            {
+                "attribute": "Source",
+                "value": "ACS 2016-2020 five-year estimates, Table S1602"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "4.3% of U.S.households are limited English- speaking householdswhere all members14 or older have difficulty speaking English."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Fisher Jenks"
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the Census tract, county and Tribal levels. Puerto Rico is included."
+            },
+            {
+                "attribute": "ANDRI",
+                "value": "X"
+            },
+            {
+                "attribute": "BRIC",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "CDRI",
+                "value": "X"
+            },
+            {
+                "attribute": "CRI2",
+                "value": " "
+            },
+            {
+                "attribute": "DROP",
+                "value": "X"
+            },
+            {
+                "attribute": "RCI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "SoVI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "SVI",
+                "value": "X"
+            },
+            {
+                "attribute": "TCRI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "N-B",
+                "value": " "
+            },
+            {
+                "attribute": "CCDRI",
+                "value": " "
+            },
+            {
+                "attribute": "RCRI",
+                "value": " "
+            },
+            {
+                "attribute": "CDRI2",
+                "value": " "
+            },
+            {
+                "attribute": "Combined Rationale",
+                "value": "Proficiency in English supports community resilience because of improved ability to communicate between individuals,as well as allowing individuals to better access community resources.a,c.g Greater numbers of proficient English speakers can be vital for effective communication interactions in the event of a disaster.b.h In communities where the first language is neither English nor Spanish,accurate translations of advisories may be scarce.g Communities with fewer English-speaking residents may demonstrate lower levels of resilience.e"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 69225,
+        "header": "Household Characteristics: 4 Indicators",
+        "title": "Single-ParentHouseholds",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Percentage of households with single parents of children under 18 (no spouse/partner present)"
+            },
+            {
+                "attribute": "Source",
+                "value": "ACS 2016-2020 five-year estimates, Table B09005"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "25% of U.S. family households are single parent households."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Jenks Caspall"
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the Census tract, county and Tribal levels.Puerto Rico is included."
+            },
+            {
+                "attribute": "ANDRI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "BRIC",
+                "value": " "
+            },
+            {
+                "attribute": "CDRI",
+                "value": " "
+            },
+            {
+                "attribute": "CRI2",
+                "value": "X"
+            },
+            {
+                "attribute": "DROP",
+                "value": " "
+            },
+            {
+                "attribute": "RCI",
+                "value": " "
+            },
+            {
+                "attribute": "SoVI",
+                "value": "X X"
+            },
+            {
+                "attribute": "SVI",
+                "value": "X X"
+            },
+            {
+                "attribute": "TCRI",
+                "value": " "
+            },
+            {
+                "attribute": "N-B",
+                "value": "X"
+            },
+            {
+                "attribute": "CCDRI",
+                "value": " "
+            },
+            {
+                "attribute": "RCRI",
+                "value": " "
+            },
+            {
+                "attribute": "CDRI2",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "Fraser",
+                "value": "\u00d7"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 70998,
+        "header": "Households without a Smartphone",
+        "title": "MetricData Source",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Percent of households withouta smartphone"
+            },
+            {
+                "attribute": "Source",
+                "value": "ACS 2016-2020 5-year estimates,Table S2801"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "16.3% of U.S. households do not have a smartphone."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Jenks Caspall"
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the Census tract, county and Tribal levels.Puerto Rico is included."
+            },
+            {
+                "attribute": "ANDRI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "BRIC",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "CDRI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "CRI2",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "DROP",
+                "value": " "
+            },
+            {
+                "attribute": "RCI",
+                "value": "X"
+            },
+            {
+                "attribute": "SoVI",
+                "value": " "
+            },
+            {
+                "attribute": "SVI",
+                "value": " "
+            },
+            {
+                "attribute": "TCRI",
+                "value": " "
+            },
+            {
+                "attribute": "N-B",
+                "value": " "
+            },
+            {
+                "attribute": "CCDRI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "RCRI",
+                "value": " "
+            },
+            {
+                "attribute": "CDRI2",
+                "value": " "
+            },
+            {
+                "attribute": "Fraser",
+                "value": " "
+            },
+            {
+                "attribute": "Combined Rationale",
+                "value": "Access to telephones enables communication which is vital during disaster events.b Communities with more access to telephone services willbe better prepared for and wil respond better before and duringa disaster.i Availability and accessibility of natural hazard information and community engagement encourages risk awareness.a"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 72754,
+        "header": "Housing: 2 Indicators",
+        "title": "MobileHomesasAPercentageofHousingUnits",
+        "data": [
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the Census tract, county and Tribal levels.Puerto Rico is included."
+            },
+            {
+                "attribute": "Combined Rationale",
+                "value": "Higher numbers of mobile homes ina community are related to lower levels of resilience because of the lower-quality construction of these homes and lack of basements,which makes them particularly susceptible to damage from hazards.b,e,g Mobile homes are frequently found outside of metropolitan areas that may not be readily accessible by interstate highways or public transportation.g"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 74425,
+        "header": "<html><body><table><tr><td colspan=\"12\">MobileHomesasAPercentageofHousingUnits</td></tr><tr><td colspan=\"12\">Measure Data Source U.S. Census American Community Survey (ACS)</td></tr><tr><td colspan=\"12\">Percentage of housing units that are mobile homes 2016-2020 five-year estimates, Table DP04</td></tr><tr><td colspan=\"12\">National Average BinningMethods</td></tr><tr><td colspan=\"12\">6% of housing units in the U.S.are mobile homes. Census Tract: Fisher County: Fisher Jenks Jenks</td></tr><tr><td colspan=\"12\">Data Geography</td></tr><tr><td colspan=\"12\">Data is available at the Census tract, county and Tribal levels.Puerto Rico is included.</td></tr><tr><td colspan=\"12\"></td></tr><tr><td># of</td><td>Methodologies Using This Indicator ANDRI</td><td>BRIC CDRI</td><td></td><td>CRI2</td><td>DROP</td><td>RCI</td><td>SoVI SVI</td><td>TCRI</td><td>N-B</td><td>CCDRI</td><td>RCRI</td><td>CDRI2</td><td>Fraser</td></tr><tr><td>14 6</td><td>X</td><td>X</td><td></td><td></td><td>X</td><td></td><td>\u00d7</td><td>\u00d7</td><td></td><td>\u00d7</td><td></td><td></td><td></td></tr><tr><td colspan=\"12\">Author Rationale for Including This Indicator</td></tr><tr><td colspan=\"12\">Higher numbers of mobile homes ina community are related to lower levels of resilience because of the lower-quality construction of these homes and lack of basements,which makes them particularly</td></tr><tr><td colspan=\"12\">susceptible to damage from hazards.b,e,g Mobile homes are frequently found outside of metropolitan areas that may not be readily accessible by interstate highways or public transportation.g</td></tr></table></body></html>",
+        "title": "Owner-Occupied Housing",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Percentage of housing units that are owner- occupied"
+            },
+            {
+                "attribute": "Source",
+                "value": "ACS 2016-2020 five-year estimates, Table DP04"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "64.4% of housing units in the U.S.are owner- occupied."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Jenks Caspall"
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the Census tract, county and Tribal levels.Puerto Rico is included."
+            },
+            {
+                "attribute": "ANDRI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "BRIC",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "CDRI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "CRI2",
+                "value": "X"
+            },
+            {
+                "attribute": "DROP",
+                "value": " "
+            },
+            {
+                "attribute": "RCI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "SoVI",
+                "value": "X"
+            },
+            {
+                "attribute": "SVI",
+                "value": " "
+            },
+            {
+                "attribute": "TCRI",
+                "value": "X"
+            },
+            {
+                "attribute": "N-B",
+                "value": " "
+            },
+            {
+                "attribute": "CCDRI",
+                "value": " "
+            },
+            {
+                "attribute": "RCRI",
+                "value": " "
+            },
+            {
+                "attribute": "CDRI2",
+                "value": " "
+            },
+            {
+                "attribute": "Fraser",
+                "value": " "
+            },
+            {
+                "attribute": "Combined Rationale",
+                "value": "Home ownership is often included as a measure of a community's economic strength and thus is a marker of community resilience.b,c,e,h Home ownership is also used to reflect residents'levels of place attachment to their communities.cf Low levels of home ownership can indicate a community with a faltering economy and a population with less long-term commitment to the community,which could hamper both individual and community mitigation actions to prepare for disaster as well as recovery efforts.a,f"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 76428,
+        "header": "Number of Hospitals",
+        "title": "MetricData Source",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "The number of hospitals per 10,Oo0 people"
+            },
+            {
+                "attribute": "Source",
+                "value": "U.S.Census Bureau, 2020 County Business Patterns,Table 0OA1,NAlCS code 622110"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "There are .2 hospitals per 1O,OoO people in the U.S."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Fisher Jenks"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 77020,
+        "header": "Methodologies Using This Indicator",
+        "title": "# of 14 ANDRI BRIC CDRI CRI2 DROP RCI SoVI SVI TCRI N-B CCDRI RCRI CDRI2 Fraser",
+        "data": [
+            {
+                "# of 14": "9",
+                "ANDRI": "X",
+                "BRIC": "X",
+                "CDRI": "X",
+                "CRI2": "",
+                "DROP": "X",
+                "RCI": "",
+                "SoVI": "X",
+                "SVI": "",
+                "TCRI": "X",
+                "N-B": "",
+                "CCDRI": "X",
+                "RCRI": "X",
+                "CDRI2": "",
+                "Fraser": "X"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 77479,
+        "header": "Author Rationale for Including This Indicator",
+        "title": "This measure represents essential community infrastructure,both because it represents the capacity of the healthcare system to support residents'overallhealth and to provide critical emergency medical care.a,b,c,e,h",
+        "data": [
+            {
+                "This measure represents essential community infrastructure,both because it represents the capacity of the healthcare system to support residents'overallhealth and to provide critical emergency medical care.a,b,c,e,h": "Lack of this critical capacity negatively affects a community's ability to respond to and recover from"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 77933,
+        "header": "Author Rationale for Including This Indicator",
+        "title": "Medical Professional Capacity",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "The number of health-diagnosing and treating practitioners per1,Ooo population"
+            },
+            {
+                "attribute": "Source",
+                "value": "ACS 2016-2020 five-year estimates,Table S2401"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "There are 19.9 health diagnosing and treating practitioners per 1,OoO population in the U.S."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Jenks Caspall"
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the county level. Puerto Rico is included."
+            },
+            {
+                "attribute": "ANDRI",
+                "value": "X"
+            },
+            {
+                "attribute": "BRIC",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "CDRI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "CRI2",
+                "value": "X"
+            },
+            {
+                "attribute": "DROP",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "RCI",
+                "value": " "
+            },
+            {
+                "attribute": "SoVI",
+                "value": " "
+            },
+            {
+                "attribute": "SVI",
+                "value": " "
+            },
+            {
+                "attribute": "TCRI",
+                "value": " "
+            },
+            {
+                "attribute": "N-B",
+                "value": " "
+            },
+            {
+                "attribute": "CCDRI",
+                "value": "X"
+            },
+            {
+                "attribute": "RCRI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "CDRI2",
+                "value": " "
+            },
+            {
+                "attribute": "Fraser",
+                "value": "\u00d7"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 79740,
+        "header": "Author Rationale for Including This Indicator",
+        "title": "PopulationwithoutHealthTnsurance",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Percentage of the population without health insurance"
+            },
+            {
+                "attribute": "Source",
+                "value": "ACS 2016-2020 5-year estimates, Table S2701"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "8.7% of the U.S. population does not have health insurance."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Jenks Caspall"
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the Census tract, county and tribal levels.Puerto Rico is included."
+            },
+            {
+                "attribute": "ANDRI",
+                "value": " "
+            },
+            {
+                "attribute": "BRIC",
+                "value": " "
+            },
+            {
+                "attribute": "CDRI",
+                "value": "X"
+            },
+            {
+                "attribute": "CRI2",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "DROP",
+                "value": "X"
+            },
+            {
+                "attribute": "RCI",
+                "value": "X"
+            },
+            {
+                "attribute": "SoVI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "SVI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "TCRI",
+                "value": " "
+            },
+            {
+                "attribute": "N-B",
+                "value": " "
+            },
+            {
+                "attribute": "CCDRI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "RCRI",
+                "value": " "
+            },
+            {
+                "attribute": "CDRI2",
+                "value": " "
+            },
+            {
+                "attribute": "Fraser",
+                "value": "X"
+            },
+            {
+                "attribute": "Combined Rationale",
+                "value": "accessing community support or engaging in the process of building disaster resilience.c,e Communities with more individuals covered by health insurance tend to have higher measures of physical and mental health.b,e Health insurance coverage is one indication of individuals'capacity to effectively respond to and recover froma crisis,both mentally and physically.f Communities with lower percentages of individuals with health insurance may have lower levels of resilience.e"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 81794,
+        "header": "Economic: 6 Indicators",
+        "title": "Unemployed Labor Force",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Percentage of the civilian labor force age 16 and over who are unemployed"
+            },
+            {
+                "attribute": "Source",
+                "value": "ACS 2016-2020 five-year estimates, Table DP03"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "5.4% of the civilian labor force age 16 and over are unemployed."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Jenks Caspall"
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the Census tract, county and tribal levels.Puerto Rico is included."
+            },
+            {
+                "attribute": "ANDRI",
+                "value": "X"
+            },
+            {
+                "attribute": "BRIC",
+                "value": "X"
+            },
+            {
+                "attribute": "CDRI",
+                "value": "X"
+            },
+            {
+                "attribute": "CRI2",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "DROP",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "RCI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "SoVi",
+                "value": "X"
+            },
+            {
+                "attribute": "SVI",
+                "value": "X"
+            },
+            {
+                "attribute": "TCRI",
+                "value": "X"
+            },
+            {
+                "attribute": "N-B",
+                "value": "X"
+            },
+            {
+                "attribute": "CCDRI",
+                "value": "X"
+            },
+            {
+                "attribute": "RCRI",
+                "value": "X"
+            },
+            {
+                "attribute": "CDRI2",
+                "value": "X"
+            },
+            {
+                "attribute": "Fraser",
+                "value": "X"
+            },
+            {
+                "attribute": "Combined Rationale",
+                "value": "High levels of employment contribute to a healthy community economy,which supports community resilience.a,b,d,e,h Employment also provides residents with financial resources that contribute to their livelihoods.c Unemployed persons do not have the employee benefit plans that provide income and health cost assistance in the event of injury or death.g Counties with higher levels of unemployment may have fewer community resources to support residents'needs and a population that is both less prepared for a disaster and less able to cope with the aftermath.h"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 83830,
+        "header": "Income Inequality",
+        "title": "MetricData Source",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Gini Index of income distribution across a population; the closer to 1, the greater the income inequality.7"
+            },
+            {
+                "attribute": "Source",
+                "value": "ACS 2016-2020 five-year estimates, Table B19083"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "The average Gini Index in the U.S. is .48."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Jenks Caspall"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 84457,
+        "header": "Methodologies Using This Indicator",
+        "title": "# of 14 ANDRI BRIC CDRI CRI2 DROP RCI SoVI SVI TCRI N-B CCDRI RCRI CDRI2 Fraser",
+        "data": [
+            {
+                "# of 14": "10",
+                "ANDRI": "",
+                "BRIC": "X",
+                "CDRI": "",
+                "CRI2": "X",
+                "DROP": "X",
+                "RCI": "\u00d7",
+                "SoVI": "",
+                "SVI": "",
+                "TCRI": "",
+                "N-B": "",
+                "CCDRI": "X",
+                "RCRI": "",
+                "CDRI2": "X",
+                "Fraser": ""
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 84914,
+        "header": "Author Rationale for Including This Indicator",
+        "title": "The economic environment is a major factor ina community's resilience; and when income inequality is present, earnings tend to be distributed in a way that does not support broader community goals.b.d.e",
+        "data": [
+            {
+                "The economic environment is a major factor ina community's resilience; and when income inequality is present, earnings tend to be distributed in a way that does not support broader community goals.b.d.e": "A skewed distribution of economic resources may negatively affect the cohesiveness of the residents response to a disaster.f"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 85377,
+        "header": "Author Rationale for Including This Indicator",
+        "title": "Median Household Income",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Median household income"
+            },
+            {
+                "attribute": "Source",
+                "value": "ACS 2016-2020 five-year estimates, Table S1903"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "The median household income in the U.S. is $64,994."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Manual"
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the Census tract, county and tribal levels. Puerto Rico is included."
+            },
+            {
+                "attribute": "Combined Rationale",
+                "value": "There is a strong relationship between individuals' financial resources and their resilience to a disaster.b,c Low-income households are at greater risk because they tend to live in lower-quality housing situated in higher risk areas,are lesslikely to have prepared for a disaster and have fewer resources to support recovery.c The median household income of a community may also reflect its economic resilience and the"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 87211,
+        "header": "Unemployed Women in the Labor Force",
+        "title": "MetricData Source",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Percent of women in the civilian work force age 16 and over who are unemployed"
+            },
+            {
+                "attribute": "Source",
+                "value": "ACS 2016-2020 5-year estimates,Table DP03"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "5.5% of women in the workforce age 16 and over are unemployed."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Jenks Caspall"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 87837,
+        "header": "Methodologies Using This Indicator",
+        "title": "# of 14 ANDRI BRIC CDRI CRI2 DROP RCI SoVI SVI TCRI N-B CCDRI RCRI CDRI2 Fraser",
+        "data": [
+            {
+                "# of 14": "6",
+                "ANDRI": "",
+                "BRIC": "X",
+                "CDRI": "",
+                "CRI2": "",
+                "DROP": "X",
+                "RCI": "",
+                "SoVI": "X",
+                "SVI": "",
+                "TCRI": "",
+                "N-B": "X",
+                "CCDRI": "",
+                "RCRI": "",
+                "CDRI2": "X",
+                "Fraser": "X"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 88293,
+        "header": "Author Rationale for Including This Indicator",
+        "title": "Communities enhance disaster resilience through nondiscriminatory wage policies,ensuring that all groups have fair access to resources.b",
+        "data": [
+            {
+                "Communities enhance disaster resilience through nondiscriminatory wage policies,ensuring that all groups have fair access to resources.b": "Economic stabilityat the community level,particularly the stability of livelihoods is an indicator of resilience.e"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 88716,
+        "header": "Population Below Poverty Level",
+        "title": "wPovertyLevel Metric Data Source",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Population below U.S. Census poverty level in past12 months8"
+            },
+            {
+                "attribute": "Source",
+                "value": "ACS 2016-2020 5-year estimates,Table S1701"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "12.8% of the U.S. population lives below the poverty level."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Jenks Caspall"
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the Census tract, county and Tribal levels.Puerto Rico is included."
+            },
+            {
+                "attribute": "Combined Rationale",
+                "value": "Economic resources play an important role in boosting resilience and adaptive capacity.j Economically disadvantaged populations are disproportionately affected by disasters.The poor are less likely to have the income or assets needed to prepare for a possible disaster or to recover after a disaster.g"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 90371,
+        "header": "Workforce Employed in Predominant Sector",
+        "title": "mpioyea ctor Metric Data Source",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Percent of workforce employed in the predominant|ACS 2016-2020 5-year estimates,Table DP03"
+            },
+            {
+                "attribute": "Source",
+                "value": ""
+            },
+            {
+                "attribute": "Statistic",
+                "value": "24.7% of the workforce is employed in the dominant sector of their county."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Fisher County: Fisher Jenks Jenks"
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the Census tract, county and tribal levels.Puerto Rico is included."
+            },
+            {
+                "attribute": "ANDRI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "BRIC",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "CDRI",
+                "value": "X"
+            },
+            {
+                "attribute": "CRI2",
+                "value": "X"
+            },
+            {
+                "attribute": "DROP",
+                "value": "X"
+            },
+            {
+                "attribute": "RCI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "SoVI",
+                "value": " "
+            },
+            {
+                "attribute": "SVI",
+                "value": " "
+            },
+            {
+                "attribute": "TCRI",
+                "value": " "
+            },
+            {
+                "attribute": "N-B",
+                "value": " "
+            },
+            {
+                "attribute": "CCDRI",
+                "value": " "
+            },
+            {
+                "attribute": "RCRI",
+                "value": " "
+            },
+            {
+                "attribute": "CDRI2",
+                "value": " "
+            },
+            {
+                "attribute": "Fraser",
+                "value": " "
+            },
+            {
+                "attribute": "Combined Rationale",
+                "value": "Diversity is important for long term economic resilience; the local economy should not be overly dependent on continuing success in just one sector.b In a diversified environment,if one industry weakens or fails,there are others that can provide employment and sustain the regional economy.d"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 92047,
+        "header": "Percent of Inactive Voters",
+        "title": "MetricData Source",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Percent of inactive voters (defined differently by state)9"
+            },
+            {
+                "attribute": "Source",
+                "value": "2020 U.S. Election Assistance Commission - Election Administration and Voting Survey"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "9.0% of registered voters in the U.S.are inactive.10"
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Fisher Jenks"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 92817,
+        "header": "Methodologies Using This Indicator",
+        "title": "#of 14 ANDRI BRIC CDRI CRI2 DROP RCI SoVI SVI TCRI N-B CCDRI RCRI CDRI2 Fraser",
+        "data": [
+            {
+                "#of 14": "10",
+                "ANDRI": "X",
+                "BRIC": "X",
+                "CDRI": "X",
+                "CRI2": "X",
+                "DROP": "X",
+                "RCI": "X",
+                "SoVI": "",
+                "SVI": "",
+                "TCRI": "",
+                "N-B": "",
+                "CCDRI": "X",
+                "RCRI": "X",
+                "CDRI2": "X",
+                "Fraser": "X"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 93277,
+        "header": "Author Rationale for Including This Indicator",
+        "title": "An active voting population is an indicator of having a community that is engaged,enhancing overall community resilience.i",
+        "data": [
+            {
+                "An active voting population is an indicator of having a community that is engaged,enhancing overall community resilience.i": "Participation in elections increases social and political trust.j"
+            },
+            {
+                "An active voting population is an indicator of having a community that is engaged,enhancing overall community resilience.i": "Civic engagement, including voting, is an important form of bridging social capital.k"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 93752,
+        "header": "Presence of Civic and Social Organizations",
+        "title": "esenceorCivicandSociarOrgahizations Metric Data Source",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Number of civic and social organizations per"
+            },
+            {
+                "attribute": "Source",
+                "value": "U.S. Census Bureau, 2020 County Business"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "10,000 people"
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Caspall"
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the county level. Puerto Rico is included."
+            },
+            {
+                "attribute": "Combined Rationale",
+                "value": "This measure indicates the level of community engagement by looking at the level of civic infrastructure through which residents support their communities.b,d,e,f Participation in civic organizations provides a mechanism for residents to invest in and take from their community and also increases networking and trusted relationships.c,f The availability of formal social networks can be critical during response and recovery to quickly mobilize resources and disseminate information.b,c,d Residents who participate in local civic organizations can use them for help and provide mutually beneficial cooperation duringa crisis.b.d"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 95878,
+        "header": "Population without Religious Affiliation",
+        "title": "MetricData Source",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Percentage of the population that do not affiliate with a religion"
+            },
+            {
+                "attribute": "Source",
+                "value": "Association of Statisticians of American Religious Bodies. 2010 U.S. Religion Census. http://www.usreligioncensus.org/index.php"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "48.8 % of the U.S. population are not religious adherents."
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": "Census Tract: Jenks Caspall"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 96524,
+        "header": "Methodologies Using This Indicator",
+        "title": "# of 14 ANDRI BRIC CDRI CRI2 DROP RCI SoVI SVI TCRI N-B CCDRI RCRI CDRI2 Fraser",
+        "data": [
+            {
+                "# of 14": "6",
+                "ANDRI": "",
+                "BRIC": "X",
+                "CDRI": "X",
+                "CRI2": "X",
+                "DROP": "X",
+                "RCI": "",
+                "SoVI": "",
+                "SVI": "",
+                "TCRI": "",
+                "N-B": "",
+                "CCDRI": "\u00d7",
+                "RCRI": "",
+                "CDRI2": "",
+                "Fraser": "X"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 96980,
+        "header": "Author Rationale for Including This Indicator",
+        "title": "Afliation with a religious organization or civic organization can be used as a proxy measure for social connectedness,and how much a community may be able to rely on the good willof other local citizens, leading to reciprocity and mutually beneficial cooperation.b,d,e",
+        "data": [
+            {
+                "Afliation with a religious organization or civic organization can be used as a proxy measure for social connectedness,and how much a community may be able to rely on the good willof other local citizens, leading to reciprocity and mutually beneficial cooperation.b,d,e": "Religious adherents can access additional support beyond their family and neighbors. Religious organizations are often organized to actively provide physical and social support to their congregations and communities during times of individual and community crisis.b,c,d"
+            }
+        ]
+    },
+    {
+        "type": "unstructured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 97654,
+        "header": "Author Rationale for Including This Indicator",
+        "title": "Population Change",
+        "data": [
+            {
+                "attribute": "Metric",
+                "value": "Net change in population from people moving in or out of the county relative to the U.S. mean."
+            },
+            {
+                "attribute": "Source",
+                "value": "Cumulative Estimate of the Components of Resident Population Change (PEPTCOMP): 2016-2020"
+            },
+            {
+                "attribute": "Statistic",
+                "value": "Not Applicable"
+            },
+            {
+                "attribute": "Census Tract Binning",
+                "value": ""
+            },
+            {
+                "attribute": "Data Geography",
+                "value": "Data is available at the county level."
+            },
+            {
+                "attribute": "ANDRI",
+                "value": "X"
+            },
+            {
+                "attribute": "BRIC",
+                "value": "X"
+            },
+            {
+                "attribute": "CDRI",
+                "value": " "
+            },
+            {
+                "attribute": "CRI2",
+                "value": "X"
+            },
+            {
+                "attribute": "DROP",
+                "value": " "
+            },
+            {
+                "attribute": "RCI",
+                "value": "\u00d7"
+            },
+            {
+                "attribute": "SoVI",
+                "value": " "
+            },
+            {
+                "attribute": "SVI",
+                "value": " "
+            },
+            {
+                "attribute": "TCRI",
+                "value": " "
+            },
+            {
+                "attribute": "N-B",
+                "value": "X"
+            },
+            {
+                "attribute": "CCDRI",
+                "value": "X"
+            },
+            {
+                "attribute": "RCRI",
+                "value": " "
+            },
+            {
+                "attribute": "CDRI2",
+                "value": " "
+            },
+            {
+                "attribute": "Fraser",
+                "value": " "
+            },
+            {
+                "attribute": "Combined Rationale",
+                "value": "Communities where large numbers of residents have lived for extended periods are likely to have strong place attachment,be invested in the wel-being of the community before a disaster and willing to respond to revitalize a community after a disaster.b.f Familiarity can help individuals navigate a community during an acute crisis,as wellas know how to access services after the crisis has passed.f A rapid influx of new residents may result in lower levels of attachment to the community, less familiarity with local hazards and how to prepare for them and fewer community connections that can provide support during a crisis.b,d.f A reduction in population willreduce local tax income and community resources to respond to a"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 105981,
+        "header": "Appendix D: 2022 Community Resilience Indicator Analysis (CRIA) Correlation Matrix",
+        "title": "Indicator Positively Correlates With Negatively Correlates With",
+        "data": [
+            {
+                "Indicator": "Age (adults over 65)",
+                "Positively Correlates With": "\u25a0No smartphone (r= 0.45)",
+                "Negatively Correlates With": "Limited English Speaking (r= -0.27)"
+            },
+            {
+                "Indicator": "Low Educational Attainment",
+                "Positively Correlates With": "\u25a0Poverty (r = 0.64) \u25a0No health insurance (r= 0.47)",
+                "Negatively Correlates With": "Household Income (r = -0.56) Medical Professional Capacity (r = -O.46) (access to healthcare)"
+            },
+            {
+                "Indicator": "Disability",
+                "Positively Correlates With": "\u25a0 No smartphone (r = 0.51) \u25a0Presence of mobile homes (r = 0.46) Poverty (r = 0.45)",
+                "Negatively Correlates With": "Household Income (r= -0.64) Medical Professional Capacity (r = -O.31) (access to healthcare)"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 106663,
+        "header": "Appendix D: 2022 Community Resilience Indicator Analysis (CRIA) Correlation Matrix",
+        "title": "Limited English Speaking Low educational attainment (r = 0.43) Column 2 \u25a0Age over 65 (r = -0.27)",
+        "data": [
+            {
+                "Limited English Speaking": "No Health Insurance",
+                "Low educational attainment (r = 0.43)": "Loweducational attainment (r = 0.47)",
+                "Column 2": "",
+                "\u25a0Age over 65 (r = -0.27)": "Medical Professional Capacity (r = -0.38) (access to healthcare)"
+            },
+            {
+                "Limited English Speaking": "Limited English speaking (r = 0.35)",
+                "Low educational attainment (r = 0.43)": "",
+                "Column 2": "Home Ownership (r= -0.26) Household Income (r= -0.26)"
+            },
+            {
+                "Limited English Speaking": "No Vehicle",
+                "Low educational attainment (r = 0.43)": "\u25a0 Poverty (r = 0.47)",
+                "Column 2": "",
+                "\u25a0Age over 65 (r = -0.27)": "Home ownership (r= -0.33)"
+            },
+            {
+                "Limited English Speaking": "Unemployment rate (r = 0.46)",
+                "Low educational attainment (r = 0.43)": "",
+                "Column 2": "Household income (r = -0.28)"
+            },
+            {
+                "Limited English Speaking": "",
+                "Low educational attainment (r = 0.43)": "\u25a0",
+                "Column 2": "Single parent household (r = 0.42)",
+                "\u25a0Age over 65 (r = -0.27)": "\u25a0 Population change (r = -0.26)"
+            },
+            {
+                "Limited English Speaking": "Unemployed women (r = 0.88)",
+                "Low educational attainment (r = 0.43)": "",
+                "Column 2": "Household Income (r = -0.44)"
+            },
+            {
+                "Limited English Speaking": "Unemployment Rate",
+                "Low educational attainment (r = 0.43)": "\u25a0 Poverty (r = 0.69)",
+                "Column 2": "\u25a0Single parent household (r = 0.51)",
+                "\u25a0Age over 65 (r = -0.27)": "Home ownership (r = -0.25)"
+            },
+            {
+                "Limited English Speaking": "Poverty (r = 0.62)",
+                "Low educational attainment (r = 0.43)": "",
+                "Column 2": "Household Income (r= -0.48)"
+            },
+            {
+                "Limited English Speaking": "Single-Parent Household",
+                "Low educational attainment (r = 0.43)": "",
+                "Column 2": "Unemployment rate (r= 0.51) Income inequality (r = 0.47)",
+                "\u25a0Age over 65 (r = -0.27)": "Home Ownership (r= -0.30)"
+            },
+            {
+                "Limited English Speaking": "Low educational attainment (r = 0.43) Disability (r = 0.46)",
+                "Low educational attainment (r = 0.43)": "Unemployed women (r = 0.47)",
+                "Column 2": "Household income (r = -0.42) Medical professional capacity"
+            },
+            {
+                "Limited English Speaking": "Homes Unemployed Women",
+                "Low educational attainment (r = 0.43)": "\u25a0",
+                "Column 2": "Unemployment rate (r= 0.88)",
+                "\u25a0Age over 65 (r = -0.27)": "(r = -0.38) (access to healthcare) Household income (r = -0.40)"
+            },
+            {
+                "Limited English Speaking": "",
+                "Low educational attainment (r = 0.43)": "1 Poverty (r = 0.62) \u25a0Disability(r = 0.51)",
+                "Column 2": "",
+                "\u25a0Age over 65 (r = -0.27)": "Medical professional capacity (r = -0.22) (access to healthcare) Household income (r = 0.66)"
+            },
+            {
+                "Limited English Speaking": "No Smartphone",
+                "Low educational attainment (r = 0.43)": "\u25a0Poverty (r = 0.51) \u25a0Age over 65 (r = 0.45)",
+                "Column 2": "",
+                "\u25a0Age over 65 (r = -0.27)": "Medical professional capacity (r = -O.3O) (access to healthcare)"
+            },
+            {
+                "Limited English Speaking": "Poverty",
+                "Low educational attainment (r = 0.43)": "\u25a0 (r= 0.64) \u25a0Unemployment rate (r= 0.69) \u25a0Single parent household (r= 0.62) Unemployed women (r= 0.62)",
+                "Column 2": "\u25a0Low educational attainment",
+                "\u25a0Age over 65 (r = -0.27)": "Household income (r = -0.75) Medical professional capacity (r =-O.33) (access to healthcare)"
+            }
+        ]
+    },
+    {
+        "type": "structured",
+        "filename": "./data/government/community_Resilience_Indicator_Analysis.md",
+        "idx": 109137,
+        "header": "Appendix D: 2022 Community Resilience Indicator Analysis (CRIA) Correlation Matrix",
+        "title": "Column 0 Japlo pue 59g Column 2 Column 3 Column 4 1 Column 6 paopduaun Column 8 Column 9 Column 10 Column 11 Column 12 Column 13 Column 14 Column 15 Column 16 Column 17 Column 18 Column 19 \u5ddd Column 21 Column 22 Column 23",
+        "data": [
+            {
+                "Column 0": "",
+                "Japlo pue 59g": "",
+                "Column 2": "-0.13",
+                "Column 3": "",
+                "Column 4": "",
+                "1": "",
+                "Column 6": "",
+                "paopduaun": "",
+                "Column 8": "-0.26",
+                "Column 9": "0.02*",
+                "Column 10": "-0.12",
+                "Column 11": "-0.11",
+                "Column 12": "0.12",
+                "Column 13": "-0.07",
+                "Column 14": "-0.02*",
+                "Column 15": "0.01*",
+                "Column 16": "0.03*",
+                "Column 17": "",
+                "Column 18": "",
+                "Column 19": "-0.07",
+                "\u5ddd": "",
+                "Column 21": "-0.08",
+                "Column 22": "0.45",
+                "Column 23": ""
+            },
+            {
+                "Column 0": "65 and Older No HS Diploma",
+                "Japlo pue 59g": "-0.13",
+                "Column 2": "",
+                "Column 3": "0.40 0.40",
+                "Column 4": "-0.27 0.43",
+                "1": "-0.16 0.47",
+                "Column 6": "-0.14 0.31",
+                "paopduaun": "-0.08 0.44",
+                "Column 8": "-0.56",
+                "Column 9": "0.32",
+                "Column 10": "-0.21",
+                "Column 11": "0.44",
+                "Column 12": "0.43",
+                "Column 13": "",
+                "Column 14": "-0.46",
+                "Column 15": "-0.04",
+                "Column 16": "-0.03*",
+                "Column 17": "-0.26",
+                "Column 18": "0.16 -0.22",
+                "Column 19": "0.09",
+                "\u5ddd": "-0.10 0.42",
+                "Column 21": "-0.02*",
+                "Column 22": "0.40",
+                "Column 23": "-0.05 0.64"
+            },
+            {
+                "Column 0": "With Disability",
+                "Japlo pue 59g": "0.40",
+                "Column 2": "0.40",
+                "Column 3": "",
+                "Column 4": "-0.20",
+                "1": "0.07",
+                "Column 6": "0.15",
+                "paopduaun": "0.36",
+                "Column 8": "-0.64",
+                "Column 9": "0.24",
+                "Column 10": "-0.18",
+                "Column 11": "0.30",
+                "Column 12": "0.46",
+                "Column 13": "",
+                "Column 14": "-0.31",
+                "Column 15": "-0.05",
+                "Column 16": "0.10",
+                "Column 17": "-0.15",
+                "Column 18": "-0.02*",
+                "Column 19": "0.11",
+                "\u5ddd": "0.31",
+                "Column 21": "-0.02*",
+                "Column 22": "0.51",
+                "Column 23": "0.45"
+            },
+            {
+                "Column 0": "Limited English",
+                "Japlo pue 59g": "-0.27",
+                "Column 2": "0.43",
+                "Column 3": "-0.20",
+                "Column 4": "",
+                "1": "0.35",
+                "Column 6": "0.10",
+                "paopduaun": "0.04",
+                "Column 8": "0.08",
+                "Column 9": "0.04",
+                "Column 10": "-0.15",
+                "Column 11": "0.02*",
+                "Column 12": "",
+                "Column 13": "-0.05",
+                "Column 14": "-0.14",
+                "Column 15": "0.01*",
+                "Column 16": "-0.06",
+                "Column 17": "-0.05",
+                "Column 18": "-0.10",
+                "Column 19": "0.08",
+                "\u5ddd": "0.04",
+                "Column 21": "0.03*",
+                "Column 22": "-0.16",
+                "Column 23": "0.05"
+            },
+            {
+                "Column 0": "No Heath",
+                "Japlo pue 59g": "-0.16",
+                "Column 2": "0.47",
+                "Column 3": "0.07",
+                "Column 4": "0.35",
+                "1": "",
+                "Column 6": "0.10",
+                "paopduaun": "0.15",
+                "Column 8": "-0.26",
+                "Column 9": "0.15",
+                "Column 10": "-0.26",
+                "Column 11": "0.23",
+                "Column 12": "0.34",
+                "Column 13": "",
+                "Column 14": "-0.38",
+                "Column 15": "-0.04",
+                "Column 16": "-0.10",
+                "Column 17": "-0.21",
+                "Column 18": "-0.05",
+                "Column 19": "0.05",
+                "\u5ddd": "0.12",
+                "Column 21": "-0.07",
+                "Column 22": "0.05",
+                "Column 23": "0.23"
+            },
+            {
+                "Column 0": "No Vehicle",
+                "Japlo pue 59g": "-0.14",
+                "Column 2": "0.31",
+                "Column 3": "0.15",
+                "Column 4": "0.10",
+                "1": "0.10",
+                "Column 6": "",
+                "paopduaun": "0.46",
+                "Column 8": "-0.28",
+                "Column 9": "0.35",
+                "Column 10": "-0.33",
+                "Column 11": "0.42",
+                "Column 12": "-0.05",
+                "Column 13": "",
+                "Column 14": "-0.09",
+                "Column 15": "0.05",
+                "Column 16": "0.02*",
+                "Column 17": "0.04",
+                "Column 18": "",
+                "Column 19": "",
+                "\u5ddd": "",
+                "Column 21": "0.16",
+                "Column 22": "0.22",
+                "Column 23": "0.47"
+            },
+            {
+                "Column 0": "Unemployed",
+                "Japlo pue 59g": "-0.08",
+                "Column 2": "0.44",
+                "Column 3": "0.36",
+                "Column 4": "0.04",
+                "1": "0.15",
+                "Column 6": "0.46",
+                "paopduaun": "",
+                "Column 8": "-0.44",
+                "Column 9": "0.37",
+                "Column 10": "-0.25",
+                "Column 11": "0.51",
+                "Column 12": "0.14",
+                "Column 13": "",
+                "Column 14": "-0.24",
+                "Column 15": "0.02*",
+                "Column 16": "0.14",
+                "Column 17": "-0.11",
+                "Column 18": "-0.26 -0.09",
+                "Column 19": "0.09 0.12",
+                "\u5ddd": "0.40 0.88",
+                "Column 21": "0.01*",
+                "Column 22": "0.25",
+                "Column 23": "0.69"
+            },
+            {
+                "Column 0": "Medimn",
+                "Japlo pue 59g": "-0.26",
+                "Column 2": "-0.56",
+                "Column 3": "-0.64",
+                "Column 4": "0.08",
+                "1": "-0.26",
+                "Column 6": "-0.28",
+                "paopduaun": "-0.44",
+                "Column 8": "",
+                "Column 9": "-0.39",
+                "Column 10": "0.36",
+                "Column 11": "-0.48",
+                "Column 12": "",
+                "Column 13": "-0.42",
+                "Column 14": "0.41",
+                "Column 15": "0.03*",
+                "Column 16": "0.05",
+                "Column 17": "0.15",
+                "Column 18": "0.24",
+                "Column 19": "-0.09",
+                "\u5ddd": "-0.40",
+                "Column 21": "-0.10",
+                "Column 22": "-0.66",
+                "Column 23": "-0.75"
+            },
+            {
+                "Column 0": "Incomeity",
+                "Japlo pue 59g": "0.02*",
+                "Column 2": "0.32",
+                "Column 3": "0.24",
+                "Column 4": "0.04",
+                "1": "0.15",
+                "Column 6": "0.35",
+                "paopduaun": "0.37",
+                "Column 8": "-0.39",
+                "Column 9": "",
+                "Column 10": "-0.31",
+                "Column 11": "0.47",
+                "Column 12": "0.14",
+                "Column 13": "",
+                "Column 14": "-0.03*",
+                "Column 15": "0.02*",
+                "Column 16": "-0.05",
+                "Column 17": "-0.10",
+                "Column 18": "-0.08",
+                "Column 19": "0.07",
+                "\u5ddd": "0.34",
+                "Column 21": "0.05",
+                "Column 22": "0.21",
+                "Column 23": "0.54"
+            },
+            {
+                "Column 0": "Owner- occupied",
+                "Japlo pue 59g": "-0.12",
+                "Column 2": "-0.21",
+                "Column 3": "-0.18",
+                "Column 4": "-0.15",
+                "1": "-0.26",
+                "Column 6": "-0.33",
+                "paopduaun": "-0.25",
+                "Column 8": "0.36",
+                "Column 9": "-0.31",
+                "Column 10": "",
+                "Column 11": "-0.30",
+                "Column 12": "-0.10",
+                "Column 13": "",
+                "Column 14": "0.28",
+                "Column 15": "0*",
+                "Column 16": "-0.01*",
+                "Column 17": "0.02*",
+                "Column 18": "0.19",
+                "Column 19": "-0.13",
+                "\u5ddd": "-0.21",
+                "Column 21": "-0.17",
+                "Column 22": "-0.19",
+                "Column 23": "-0.35"
+            },
+            {
+                "Column 0": "Housing HouseParent",
+                "Japlo pue 59g": "-0.11",
+                "Column 2": "0.44",
+                "Column 3": "0.30",
+                "Column 4": "0.02*",
+                "1": "0.23",
+                "Column 6": "0.42",
+                "paopduaun": "0.51",
+                "Column 8": "-0.48",
+                "Column 9": "0.47",
+                "Column 10": "-0.30",
+                "Column 11": "",
+                "Column 12": "",
+                "Column 13": "0.27",
+                "Column 14": "-0.21",
+                "Column 15": "0.04",
+                "Column 16": "0*",
+                "Column 17": "-0.12",
+                "Column 18": "-0.19",
+                "Column 19": "0.09",
+                "\u5ddd": "0.47",
+                "Column 21": "0.01*",
+                "Column 22": "0.25",
+                "Column 23": "0.62"
+            },
+            {
+                "Column 0": "Mobile Homes",
+                "Japlo pue 59g": "0.12",
+                "Column 2": "0.43",
+                "Column 3": "0.46",
+                "Column 4": "-0.05",
+                "1": "0.34",
+                "Column 6": "-0.05",
+                "paopduaun": "0.14",
+                "Column 8": "-0.42",
+                "Column 9": "0.14",
+                "Column 10": "-0.10",
+                "Column 11": "0.27",
+                "Column 12": "",
+                "Column 13": "",
+                "Column 14": "-0.38",
+                "Column 15": "-0.06",
+                "Column 16": "0.14",
+                "Column 17": "-0.22",
+                "Column 18": "-0.01*",
+                "Column 19": "0.01*",
+                "\u5ddd": "0.13",
+                "Column 21": "-0.01*",
+                "Column 22": "0.33",
+                "Column 23": "0.26"
+            },
+            {
+                "Column 0": "Medical Professional",
+                "Japlo pue 59g": "-0.07",
+                "Column 2": "-0.46",
+                "Column 3": "-0.31",
+                "Column 4": "-0.14",
+                "1": "-0.38",
+                "Column 6": "-0.09",
+                "paopduaun": "-0.24",
+                "Column 8": "0.41",
+                "Column 9": "-0.03*",
+                "Column 10": "0.28",
+                "Column 11": "-0.21",
+                "Column 12": "-0.38",
+                "Column 13": "",
+                "Column 14": "",
+                "Column 15": "0.07",
+                "Column 16": "-0.02*",
+                "Column 17": "0.18",
+                "Column 18": "0.12",
+                "Column 19": "-0.04",
+                "\u5ddd": "-0.22",
+                "Column 21": "0.15",
+                "Column 22": "-0.30",
+                "Column 23": "-0.33"
+            },
+            {
+                "Column 0": "Capacity Noumber sf",
+                "Japlo pue 59g": "-0.02*",
+                "Column 2": "-0.04",
+                "Column 3": "-0.05",
+                "Column 4": "0.01*",
+                "1": "-0.04",
+                "Column 6": "0.05",
+                "paopduaun": "0.02*",
+                "Column 8": "0.03*",
+                "Column 9": "0.02*",
+                "Column 10": "0*",
+                "Column 11": "0.04",
+                "Column 12": "",
+                "Column 13": "-0.06",
+                "Column 14": "0.07",
+                "Column 15": "",
+                "Column 16": "0.01*",
+                "Column 17": "0.07",
+                "Column 18": "-0.02*",
+                "Column 19": "0.02*",
+                "\u5ddd": "0.01*",
+                "Column 21": "0.04",
+                "Column 22": "-0.02*",
+                "Column 23": "0*"
+            },
+            {
+                "Column 0": "Without Religious Affiliation",
+                "Japlo pue 59g": "0.01*",
+                "Column 2": "-0.03*",
+                "Column 3": "0.10",
+                "Column 4": "-0.06",
+                "1": "-0.10",
+                "Column 6": "0.02*",
+                "paopduaun": "0.14",
+                "Column 8": "0.05",
+                "Column 9": "-0.05",
+                "Column 10": "-0.01*",
+                "Column 11": "0*",
+                "Column 12": "0.14",
+                "Column 13": "",
+                "Column 14": "-0.02*",
+                "Column 15": "0.01*",
+                "Column 16": "",
+                "Column 17": "0.03*",
+                "Column 18": "0.25",
+                "Column 19": "0.10",
+                "\u5ddd": "0.10",
+                "Column 21": "-0.01*",
+                "Column 22": "-0.02*",
+                "Column 23": "0.01*"
+            },
+            {
+                "Column 0": "Presence of Civic and Social Organizations",
+                "Japlo pue 59g": "0.03*",
+                "Column 2": "-0.26",
+                "Column 3": "-0.15",
+                "Column 4": "-0.05",
+                "1": "-0.21",
+                "Column 6": "0.04",
+                "paopduaun": "-0.11",
+                "Column 8": "0.15",
+                "Column 9": "",
+                "Column 10": "-0.10",
+                "Column 11": "0.02*",
+                "Column 12": "-0.12",
+                "Column 13": "-0.22",
+                "Column 14": "0.18",
+                "Column 15": "0.07",
+                "Column 16": "0.03*",
+                "Column 17": "",
+                "Column 18": "-0.04",
+                "Column 19": "-0.04",
+                "\u5ddd": "-0.12",
+                "Column 21": "0.10",
+                "Column 22": "-0.07",
+                "Column 23": "-0.18"
+            },
+            {
+                "Column 0": "Phaulation",
+                "Japlo pue 59g": "0.16",
+                "Column 2": "-0.22",
+                "Column 3": "-0.02*",
+                "Column 4": "-0.10",
+                "1": "-0.05",
+                "Column 6": "-0.26",
+                "paopduaun": "-0.09",
+                "Column 8": "0.24",
+                "Column 9": "",
+                "Column 10": "-0.08",
+                "Column 11": "0.19",
+                "Column 12": "-0.19",
+                "Column 13": "-0.01*",
+                "Column 14": "0.12",
+                "Column 15": "-0.02*",
+                "Column 16": "0.25",
+                "Column 17": "-0.04",
+                "Column 18": "",
+                "Column 19": "-0.07",
+                "\u5ddd": "-0.07",
+                "Column 21": "-0.23",
+                "Column 22": "-0.25",
+                "Column 23": "-0.21"
+            },
+            {
+                "Column 0": "Inactive Voters",
+                "Japlo pue 59g": "-0.07",
+                "Column 2": "0.09",
+                "Column 3": "0.11",
+                "Column 4": "0.08",
+                "1": "0.05",
+                "Column 6": "0.09",
+                "paopduaun": "0.12",
+                "Column 8": "-0.09",
+                "Column 9": "0.07",
+                "Column 10": "-0.13",
+                "Column 11": "0.09",
+                "Column 12": "",
+                "Column 13": "0.01*",
+                "Column 14": "-0.04",
+                "Column 15": "0.02*",
+                "Column 16": "0.10",
+                "Column 17": "-0.04",
+                "Column 18": "-0.07",
+                "Column 19": "",
+                "\u5ddd": "0.10",
+                "Column 21": "0.03*",
+                "Column 22": "-0.02*",
+                "Column 23": "0.11"
+            },
+            {
+                "Column 0": "Unemployed Workforce in",
+                "Japlo pue 59g": "-0.10",
+                "Column 2": "0.42",
+                "Column 3": "0.31",
+                "Column 4": "0.04"
+            }
+        ]
+    }
+]

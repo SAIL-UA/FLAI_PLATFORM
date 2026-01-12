@@ -1,0 +1,121 @@
+@prefix flood: <http://example.org/flood#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+flood: a owl:Ontology ;
+    rdfs:comment "Initial ontology schema created from ontology scope document, covering key concepts crucial for flood resilience storytelling." .
+
+flood:Age a owl:Class ;
+    rdfs:label "Age" ;
+    rdfs:subClassOf flood:SocioeconomicVulnerabilityFactors .
+
+flood:CoastalFlood a owl:Class ;
+    rdfs:label "CoastalFlood" ;
+    rdfs:subClassOf flood:TypesOfFloods .
+
+flood:CommunityAwarenessInitiatives a owl:Class ;
+    rdfs:label "CommunityAwarenessInitiatives" ;
+    rdfs:subClassOf flood:CommunityResilienceMeasures .
+
+flood:Disabilities a owl:Class ;
+    rdfs:label "Disabilities" ;
+    rdfs:subClassOf flood:SocioeconomicVulnerabilityFactors .
+
+flood:DuringFloodResponse a owl:Class ;
+    rdfs:label "DuringFloodResponse" ;
+    rdfs:subClassOf flood:FloodPhases .
+
+flood:EconomicImpact a owl:Class ;
+    rdfs:label "EconomicImpact" ;
+    rdfs:subClassOf flood:Impacts .
+
+flood:EvacuationCapacities a owl:Class ;
+    rdfs:label "EvacuationCapacities" ;
+    rdfs:subClassOf flood:CommunityResilienceMeasures .
+
+flood:FlashFlood a owl:Class ;
+    rdfs:label "FlashFlood" ;
+    rdfs:subClassOf flood:TypesOfFloods .
+
+flood:GeographicFactors a owl:Class ;
+    rdfs:label "GeographicFactors" ;
+    rdfs:subClassOf flood:EnvironmentalContexts .
+
+flood:HealthImpact a owl:Class ;
+    rdfs:label "HealthImpact" ;
+    rdfs:subClassOf flood:Impacts .
+
+flood:HousingConditions a owl:Class ;
+    rdfs:label "HousingConditions" ;
+    rdfs:subClassOf flood:SocioeconomicVulnerabilityFactors .
+
+flood:InfrastructuralImpact a owl:Class ;
+    rdfs:label "InfrastructuralImpact" ;
+    rdfs:subClassOf flood:Impacts .
+
+flood:LandCover a owl:Class ;
+    rdfs:label "LandCover" ;
+    rdfs:subClassOf flood:EnvironmentalContexts .
+
+flood:LanguageBarriers a owl:Class ;
+    rdfs:label "LanguageBarriers" ;
+    rdfs:subClassOf flood:SocioeconomicVulnerabilityFactors .
+
+flood:LocalPrecipitationPatterns a owl:Class ;
+    rdfs:label "LocalPrecipitationPatterns" ;
+    rdfs:subClassOf flood:EnvironmentalContexts .
+
+flood:PostFloodRecovery a owl:Class ;
+    rdfs:label "PostFloodRecovery" ;
+    rdfs:subClassOf flood:FloodPhases .
+
+flood:Poverty a owl:Class ;
+    rdfs:label "Poverty" ;
+    rdfs:subClassOf flood:SocioeconomicVulnerabilityFactors .
+
+flood:PreFloodPreparedness a owl:Class ;
+    rdfs:label "PreFloodPreparedness" ;
+    rdfs:subClassOf flood:FloodPhases .
+
+flood:PreparednessActions a owl:Class ;
+    rdfs:label "PreparednessActions" ;
+    rdfs:subClassOf flood:CommunityResilienceMeasures .
+
+flood:RiverineFlood a owl:Class ;
+    rdfs:label "RiverineFlood" ;
+    rdfs:subClassOf flood:TypesOfFloods .
+
+flood:SocialImpact a owl:Class ;
+    rdfs:label "SocialImpact" ;
+    rdfs:subClassOf flood:Impacts .
+
+flood:Topography a owl:Class ;
+    rdfs:label "Topography" ;
+    rdfs:subClassOf flood:EnvironmentalContexts .
+
+flood:TrustInWarningSystems a owl:Class ;
+    rdfs:label "TrustInWarningSystems" ;
+    rdfs:subClassOf flood:CommunityResilienceMeasures .
+
+flood:UrbanFlood a owl:Class ;
+    rdfs:label "UrbanFlood" ;
+    rdfs:subClassOf flood:TypesOfFloods .
+
+flood:FloodPhases a owl:Class ;
+    rdfs:label "FloodPhases" .
+
+flood:CommunityResilienceMeasures a owl:Class ;
+    rdfs:label "CommunityResilienceMeasures" .
+
+flood:EnvironmentalContexts a owl:Class ;
+    rdfs:label "EnvironmentalContexts" .
+
+flood:Impacts a owl:Class ;
+    rdfs:label "Impacts" .
+
+flood:TypesOfFloods a owl:Class ;
+    rdfs:label "TypesOfFloods" .
+
+flood:SocioeconomicVulnerabilityFactors a owl:Class ;
+    rdfs:label "SocioeconomicVulnerabilityFactors" .
+
