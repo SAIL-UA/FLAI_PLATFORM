@@ -12,11 +12,11 @@ The platform is organized into **four interconnected core modules**, accessible 
 ### 🧠 Knowledge Graph — *The “Brain”*
 A Neuro-Symbolic foundation that ingests hydrological model code, documentation, and metadata (the *“Truth Serum”*) to ensure AI responses are technically grounded, interpretable, and auditable.
 
+### 💬 Social Media Analysis
+A sentiment and discourse analysis module for monitoring public communication needs and risk perception on platforms such as **Reddit**.
+
 ### 🗺 AI-Powered Map
 An interactive geospatial interface enabling users to explore flood risks, hydrological variables, and regional context across space and time.
-
-### 💬 Social Media Analysis
-A sentiment and discourse analysis module for monitoring public communication needs and risk perception on platforms such as **Reddit** and **X (Twitter)**.
 
 ### 📊 Infographic Generator
 An automated engine that converts complex data queries and analytical outputs into **stakeholder-ready visual summaries** and reports.
