@@ -1,0 +1,31 @@
+# System
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node
+node_modules
+npm-debug.log
+yarn-error.log
+.next/
+out/
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# Docker
+docker-compose.override.yml
+
+# IDEs
+.vscode/
+.idea/
+
+# Local Data/Outputs (optional, but good practice to ignore large data)
+# FLAI-ontology_construction-/kg/outputs/

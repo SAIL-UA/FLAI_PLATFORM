@@ -1,0 +1,151 @@
+@prefix flood: <http://example.org/flood#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+flood: a owl:Ontology ;
+    rdfs:comment "Initial ontology schema created from ontology scope document, covering key concepts crucial for flood resilience storytelling." .
+
+flood:Age a owl:Class ;
+    rdfs:label "Age" ;
+    rdfs:comment "Demographic factor influencing vulnerability to floods based on age group characteristics." ;
+    rdfs:subClassOf flood:SocioeconomicVulnerabilityFactors .
+
+flood:CoastalFlood a owl:Class ;
+    rdfs:label "CoastalFlood" ;
+    rdfs:comment "Inundation caused by storm surge or coastal processes along ocean or estuarine shorelines." ;
+    rdfs:subClassOf flood:TypesOfFloods .
+
+flood:CommunityAwarenessInitiatives a owl:Class ;
+    rdfs:label "CommunityAwarenessInitiatives" ;
+    rdfs:comment "Programs aimed at educating communities about flood risks and safety measures." ;
+    rdfs:subClassOf flood:CommunityResilienceMeasures .
+
+flood:Disabilities a owl:Class ;
+    rdfs:label "Disabilities" ;
+    rdfs:comment "Physical or mental conditions affecting individuals' vulnerability to flood impacts." ;
+    rdfs:subClassOf flood:SocioeconomicVulnerabilityFactors .
+
+flood:DuringFloodResponse a owl:Class ;
+    rdfs:label "DuringFloodResponse" ;
+    rdfs:comment "Actions and measures taken during the occurrence of a flood event." ;
+    rdfs:subClassOf flood:FloodPhases .
+
+flood:EconomicImpact a owl:Class ;
+    rdfs:label "EconomicImpact" ;
+    rdfs:comment "Financial consequences resulting from flood events, affecting individuals and communities." ;
+    rdfs:subClassOf flood:Impacts .
+
+flood:EvacuationCapacities a owl:Class ;
+    rdfs:label "EvacuationCapacities" ;
+    rdfs:comment "Community's ability to efficiently evacuate residents in response to flood threats." ;
+    rdfs:subClassOf flood:CommunityResilienceMeasures .
+
+flood:FlashFlood a owl:Class ;
+    rdfs:label "FlashFlood" ;
+    rdfs:comment "Rapid flooding occurring within six hours of heavy rainfall or dam break." ;
+    rdfs:subClassOf flood:TypesOfFloods .
+
+flood:GeographicFactors a owl:Class ;
+    rdfs:label "GeographicFactors" ;
+    rdfs:comment "Physical location attributes influencing flood risk and exposure." ;
+    rdfs:subClassOf flood:EnvironmentalContexts .
+
+flood:HealthImpact a owl:Class ;
+    rdfs:label "HealthImpact" ;
+    rdfs:comment "Effects of floods on physical and mental health of affected populations." ;
+    rdfs:subClassOf flood:Impacts .
+
+flood:HousingConditions a owl:Class ;
+    rdfs:label "HousingConditions" ;
+    rdfs:comment "Quality and stability of housing affecting vulnerability to flood damage." ;
+    rdfs:subClassOf flood:SocioeconomicVulnerabilityFactors .
+
+flood:InfrastructuralImpact a owl:Class ;
+    rdfs:label "InfrastructuralImpact" ;
+    rdfs:comment "Damage to physical structures and systems due to flooding." ;
+    rdfs:subClassOf flood:Impacts .
+
+flood:LandCover a owl:Class ;
+    rdfs:label "LandCover" ;
+    rdfs:comment "Surface characteristics influencing water absorption and flood risk." ;
+    rdfs:subClassOf flood:EnvironmentalContexts .
+
+flood:LanguageBarriers a owl:Class ;
+    rdfs:label "LanguageBarriers" ;
+    rdfs:comment "Communication challenges affecting flood preparedness and response due to language differences." ;
+    rdfs:subClassOf flood:SocioeconomicVulnerabilityFactors .
+
+flood:LocalPrecipitationPatterns a owl:Class ;
+    rdfs:label "LocalPrecipitationPatterns" ;
+    rdfs:comment "Rainfall characteristics specific to a region affecting flood likelihood." ;
+    rdfs:subClassOf flood:EnvironmentalContexts .
+
+flood:PostFloodRecovery a owl:Class ;
+    rdfs:label "PostFloodRecovery" ;
+    rdfs:comment "Processes and activities aimed at restoring normalcy after a flood event." ;
+    rdfs:subClassOf flood:FloodPhases .
+
+flood:Poverty a owl:Class ;
+    rdfs:label "Poverty" ;
+    rdfs:comment "Economic status influencing individuals' and communities' flood vulnerability." ;
+    rdfs:subClassOf flood:SocioeconomicVulnerabilityFactors .
+
+flood:PreFloodPreparedness a owl:Class ;
+    rdfs:label "PreFloodPreparedness" ;
+    rdfs:comment "Measures and actions taken before a flood to minimize impacts." ;
+    rdfs:subClassOf flood:FloodPhases .
+
+flood:PreparednessActions a owl:Class ;
+    rdfs:label "PreparednessActions" ;
+    rdfs:comment "Steps taken by communities to enhance readiness for flood events." ;
+    rdfs:subClassOf flood:CommunityResilienceMeasures .
+
+flood:RiverineFlood a owl:Class ;
+    rdfs:label "RiverineFlood" ;
+    rdfs:comment "Flooding caused by overflow of rivers or streams due to excessive rainfall." ;
+    rdfs:subClassOf flood:TypesOfFloods .
+
+flood:SocialImpact a owl:Class ;
+    rdfs:label "SocialImpact" ;
+    rdfs:comment "Effects of floods on social structures and community relationships." ;
+    rdfs:subClassOf flood:Impacts .
+
+flood:Topography a owl:Class ;
+    rdfs:label "Topography" ;
+    rdfs:comment "Physical terrain features influencing flood behavior and risk." ;
+    rdfs:subClassOf flood:EnvironmentalContexts .
+
+flood:TrustInWarningSystems a owl:Class ;
+    rdfs:label "TrustInWarningSystems" ;
+    rdfs:comment "Community confidence in the reliability of flood warning systems." ;
+    rdfs:subClassOf flood:CommunityResilienceMeasures .
+
+flood:UrbanFlood a owl:Class ;
+    rdfs:label "UrbanFlood" ;
+    rdfs:comment "Flooding occurring in densely populated areas due to inadequate drainage." ;
+    rdfs:subClassOf flood:TypesOfFloods .
+
+flood:FloodPhases a owl:Class ;
+    rdfs:label "FloodPhases" ;
+    rdfs:comment "Distinct stages of flood events, including preparation, response, and recovery." .
+
+flood:CommunityResilienceMeasures a owl:Class ;
+    rdfs:label "CommunityResilienceMeasures" ;
+    rdfs:comment "Strategies and actions to enhance a community's ability to withstand and recover from flood events." .
+
+flood:EnvironmentalContexts a owl:Class ;
+    rdfs:label "EnvironmentalContexts" ;
+    rdfs:comment "Natural and built environments influencing flood risk and resilience." .
+
+flood:Impacts a owl:Class ;
+    rdfs:label "Impacts" ;
+    rdfs:comment "Consequences of flood events on human, economic, and environmental systems." .
+
+flood:TypesOfFloods a owl:Class ;
+    rdfs:label "TypesOfFloods" ;
+    rdfs:comment "Various categories of flood events based on origin and characteristics." .
+
+flood:SocioeconomicVulnerabilityFactors a owl:Class ;
+    rdfs:label "SocioeconomicVulnerabilityFactors" ;
+    rdfs:comment "Social and economic conditions affecting a community's susceptibility to flood damage." .
+

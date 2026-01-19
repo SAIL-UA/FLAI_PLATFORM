@@ -1,0 +1,375 @@
+[
+    {
+        "CQ1": {
+            "question": "What types of floods are most likely to affect a given community, and what are the anticipated social, economic, health, and infrastructural impacts?",
+            "entities": [
+                {
+                    "id": "FloodType",
+                    "label": "Flood Type",
+                    "description": "Different categories of floods that can affect areas"
+                },
+                {
+                    "id": "Community",
+                    "label": "Community",
+                    "description": "A population group living in a defined locality that may face flood risk"
+                },
+                {
+                    "id": "Impact",
+                    "label": "Impact",
+                    "description": "The effects of floods on various aspects such as social, economic, health, and infrastructure"
+                }
+            ],
+            "properties": [
+                {
+                    "id": "affects",
+                    "label": "affects",
+                    "domain": "FloodType",
+                    "range": "Community",
+                    "description": "Indicates that a type of flood can impact a community"
+                },
+                {
+                    "id": "hasImpact",
+                    "label": "has impact",
+                    "domain": "FloodType",
+                    "range": "Impact",
+                    "description": "Describes the anticipated effects of a flood type"
+                }
+            ]
+        }
+    },
+    {
+        "CQ2": {
+            "question": "What preparedness actions should be taken by communities in the pre-flood phase to mitigate impacts on vulnerable populations?",
+            "entities": [
+                {
+                    "id": "PreparednessAction",
+                    "label": "Preparedness Action",
+                    "description": "Actions taken to prepare for potential flooding"
+                },
+                {
+                    "id": "Community",
+                    "label": "Community"
+                },
+                {
+                    "id": "VulnerablePopulation",
+                    "label": "Vulnerable Population",
+                    "description": "Groups within a community that are more susceptible to flood impacts"
+                }
+            ],
+            "properties": [
+                {
+                    "id": "takenBy",
+                    "label": "taken by",
+                    "domain": "PreparednessAction",
+                    "range": "Community",
+                    "description": "Indicates which community takes the preparedness action"
+                },
+                {
+                    "id": "mitigatesImpactOn",
+                    "label": "mitigates impact on",
+                    "domain": "PreparednessAction",
+                    "range": "VulnerablePopulation",
+                    "description": "Describes how actions reduce impacts on vulnerable groups"
+                }
+            ]
+        }
+    },
+    {
+        "CQ3": {
+            "question": "How do socioeconomic vulnerability factors such as poverty and language barriers influence the effectiveness of flood warnings in a community?",
+            "entities": [
+                {
+                    "id": "SocioeconomicFactor",
+                    "label": "Socioeconomic Factor",
+                    "description": "Factors like poverty and language barriers affecting vulnerability"
+                },
+                {
+                    "id": "FloodWarning",
+                    "label": "Flood Warning",
+                    "description": "Alerts issued to inform about potential flooding"
+                },
+                {
+                    "id": "Community",
+                    "label": "Community"
+                }
+            ],
+            "properties": [
+                {
+                    "id": "influencesEffectiveness",
+                    "label": "influences effectiveness",
+                    "domain": "SocioeconomicFactor",
+                    "range": "FloodWarning",
+                    "description": "Describes how factors affect the success of warnings"
+                },
+                {
+                    "id": "issuedTo",
+                    "label": "issued to",
+                    "domain": "FloodWarning",
+                    "range": "Community",
+                    "description": "Indicates the community receiving the flood warning"
+                }
+            ]
+        }
+    },
+    {
+        "CQ4": {
+            "question": "What are the key environmental contexts that influence flood behavior in a specific geographic area?",
+            "entities": [
+                {
+                    "id": "EnvironmentalContext",
+                    "label": "Environmental Context",
+                    "description": "Natural factors affecting flood behavior"
+                },
+                {
+                    "id": "FloodBehavior",
+                    "label": "Flood Behavior",
+                    "description": "Characteristics of how floods occur and behave"
+                },
+                {
+                    "id": "GeographicArea",
+                    "label": "Geographic Area",
+                    "description": "A specific location where flood behavior is observed"
+                }
+            ],
+            "properties": [
+                {
+                    "id": "influences",
+                    "label": "influences",
+                    "domain": "EnvironmentalContext",
+                    "range": "FloodBehavior",
+                    "description": "Describes how environmental factors affect flood behavior"
+                },
+                {
+                    "id": "occursIn",
+                    "label": "occurs in",
+                    "domain": "FloodBehavior",
+                    "range": "GeographicArea",
+                    "description": "Indicates where the flood behavior is observed"
+                }
+            ]
+        }
+    },
+    {
+        "CQ5": {
+            "question": "How can community resilience measures be optimized to enhance trust in warning systems among socioeconomically vulnerable groups?",
+            "entities": [
+                {
+                    "id": "CommunityResilienceMeasure",
+                    "label": "Community Resilience Measure",
+                    "description": "Strategies to improve a community's ability to withstand floods"
+                },
+                {
+                    "id": "WarningSystem",
+                    "label": "Warning System",
+                    "description": "Systems used to alert communities about floods"
+                },
+                {
+                    "id": "VulnerableGroup",
+                    "label": "Vulnerable Group",
+                    "description": "Socioeconomically disadvantaged groups within a community"
+                }
+            ],
+            "properties": [
+                {
+                    "id": "enhancesTrustIn",
+                    "label": "enhances trust in",
+                    "domain": "CommunityResilienceMeasure",
+                    "range": "WarningSystem",
+                    "description": "Describes how resilience measures improve trust in warnings"
+                },
+                {
+                    "id": "targetedAt",
+                    "label": "targeted at",
+                    "domain": "CommunityResilienceMeasure",
+                    "range": "VulnerableGroup",
+                    "description": "Indicates the group that resilience measures aim to support"
+                }
+            ]
+        }
+    },
+    {
+        "CQ6": {
+            "question": "What are the most effective community awareness initiatives for increasing flood preparedness in socioeconomically vulnerable populations?",
+            "entities": [
+                {
+                    "id": "AwarenessInitiative",
+                    "label": "Awareness Initiative",
+                    "description": "Programs designed to raise awareness about flood preparedness"
+                },
+                {
+                    "id": "FloodPreparedness",
+                    "label": "Flood Preparedness",
+                    "description": "State of being ready to handle flood situations"
+                },
+                {
+                    "id": "VulnerablePopulation",
+                    "label": "Vulnerable Population"
+                }
+            ],
+            "properties": [
+                {
+                    "id": "increases",
+                    "label": "increases",
+                    "domain": "AwarenessInitiative",
+                    "range": "FloodPreparedness",
+                    "description": "Describes how initiatives improve preparedness"
+                },
+                {
+                    "id": "focusedOn",
+                    "label": "focused on",
+                    "domain": "AwarenessInitiative",
+                    "range": "VulnerablePopulation",
+                    "description": "Indicates the target population for awareness initiatives"
+                }
+            ]
+        }
+    },
+    {
+        "CQ7": {
+            "question": "How do local precipitation patterns and land cover affect the likelihood and severity of urban floods?",
+            "entities": [
+                {
+                    "id": "PrecipitationPattern",
+                    "label": "Precipitation Pattern",
+                    "description": "Rainfall characteristics in a local area"
+                },
+                {
+                    "id": "LandCover",
+                    "label": "Land Cover",
+                    "description": "Physical material on the surface of the earth, such as vegetation or urban infrastructure"
+                },
+                {
+                    "id": "UrbanFlood",
+                    "label": "Urban Flood",
+                    "description": "Flooding occurring in urban areas"
+                }
+            ],
+            "properties": [
+                {
+                    "id": "affectsLikelihood",
+                    "label": "affects likelihood",
+                    "domain": "PrecipitationPattern",
+                    "range": "UrbanFlood",
+                    "description": "Describes how rainfall patterns influence flood occurrence"
+                },
+                {
+                    "id": "affectsSeverity",
+                    "label": "affects severity",
+                    "domain": "LandCover",
+                    "range": "UrbanFlood",
+                    "description": "Describes how land cover influences flood severity"
+                }
+            ]
+        }
+    },
+    {
+        "CQ8": {
+            "question": "What are the challenges faced by emergency responders in communicating with communities during the flood response phase?",
+            "entities": [
+                {
+                    "id": "EmergencyResponder",
+                    "label": "Emergency Responder",
+                    "description": "Individuals or teams responding to emergencies like floods"
+                },
+                {
+                    "id": "CommunicationChallenge",
+                    "label": "Communication Challenge",
+                    "description": "Difficulties encountered in conveying information"
+                },
+                {
+                    "id": "Community",
+                    "label": "Community"
+                }
+            ],
+            "properties": [
+                {
+                    "id": "facesChallenge",
+                    "label": "faces challenge",
+                    "domain": "EmergencyResponder",
+                    "range": "CommunicationChallenge",
+                    "description": "Indicates the challenges responders face"
+                },
+                {
+                    "id": "communicatesWith",
+                    "label": "communicates with",
+                    "domain": "EmergencyResponder",
+                    "range": "Community",
+                    "description": "Indicates the community that responders communicate with"
+                }
+            ]
+        }
+    },
+    {
+        "CQ9": {
+            "question": "How can evacuation capacities be improved to better serve communities with high levels of socioeconomic vulnerability?",
+            "entities": [
+                {
+                    "id": "EvacuationCapacity",
+                    "label": "Evacuation Capacity",
+                    "description": "The ability to evacuate people from danger areas"
+                },
+                {
+                    "id": "Community",
+                    "label": "Community"
+                },
+                {
+                    "id": "SocioeconomicVulnerability",
+                    "label": "Socioeconomic Vulnerability",
+                    "description": "The degree to which a community is susceptible to harm due to economic and social factors"
+                }
+            ],
+            "properties": [
+                {
+                    "id": "improvesServiceTo",
+                    "label": "improves service to",
+                    "domain": "EvacuationCapacity",
+                    "range": "Community",
+                    "description": "Describes how evacuation improvements benefit communities"
+                },
+                {
+                    "id": "affectedBy",
+                    "label": "affected by",
+                    "domain": "Community",
+                    "range": "SocioeconomicVulnerability",
+                    "description": "Indicates the vulnerability level of a community"
+                }
+            ]
+        }
+    },
+    {
+        "CQ10": {
+            "question": "What are the long-term recovery strategies that can be implemented to support socioeconomically vulnerable communities post-flood?",
+            "entities": [
+                {
+                    "id": "RecoveryStrategy",
+                    "label": "Recovery Strategy",
+                    "description": "Plans and actions for recovering from flood impacts"
+                },
+                {
+                    "id": "Community",
+                    "label": "Community"
+                },
+                {
+                    "id": "SocioeconomicVulnerability",
+                    "label": "Socioeconomic Vulnerability"
+                }
+            ],
+            "properties": [
+                {
+                    "id": "supports",
+                    "label": "supports",
+                    "domain": "RecoveryStrategy",
+                    "range": "Community",
+                    "description": "Indicates how strategies aid communities"
+                },
+                {
+                    "id": "targets",
+                    "label": "targets",
+                    "domain": "RecoveryStrategy",
+                    "range": "SocioeconomicVulnerability",
+                    "description": "Describes the focus on vulnerable groups"
+                }
+            ]
+        }
+    }
+]

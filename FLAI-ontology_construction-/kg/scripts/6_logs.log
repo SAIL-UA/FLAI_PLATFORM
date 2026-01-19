@@ -1,0 +1,2355 @@
+Prediction for calls to map relationships between entities
+Number of entities: 3309/3309
+Number of relationships: 469
+
+
+Relationship: ACCESS_CONTROLS_AFFECT_MOBILITY
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: ACCESS_CONTROLS_ARE_NECESSARY_FOR_SAVING_LIVES
+Domain entities: 1
+Range entities: 26
+Calls: 6
+
+Relationship: ADDRESSES
+Domain entities: 7
+Range entities: 54
+Calls: 22
+
+Relationship: ADDRESSES_BARRIERS_FACED_BY
+Domain entities: 1
+Range entities: 6
+Calls: 2
+
+Relationship: ADDRESSES_CONCERNS_OF
+Domain entities: 1
+Range entities: 4
+Calls: 1
+
+Relationship: ADDRESSES_NEEDS_DURING
+Domain entities: 3
+Range entities: 26
+Calls: 6
+
+Relationship: ADDRESSES_NEEDS_OF
+Domain entities: 4
+Range entities: 4
+Calls: 1
+
+Relationship: ADDRESSES_PSYCHOLOGICAL_WELLNESS
+Domain entities: 12
+Range entities: 1
+Calls: 3
+
+Relationship: ADDRESSES_VULNERABILITIES_OF
+Domain entities: 0
+Range entities: 6
+Calls: 0
+
+Relationship: ADVOCATES
+Domain entities: 5
+Range entities: 2
+Calls: 1
+
+Relationship: ADVOCATES_FOR
+Domain entities: 11
+Range entities: 22
+Calls: 15
+
+Relationship: AFFECTS_RECOVERY_CONDITIONS
+Domain entities: 5
+Range entities: 44
+Calls: 9
+
+Relationship: AIDS
+Domain entities: 9
+Range entities: 5
+Calls: 2
+
+Relationship: AIDS_IN_EMERGENCY_RESPONSE
+Domain entities: 5
+Range entities: 1
+Calls: 1
+
+Relationship: AIDS_IN_FAMILY_REUNIFICATION
+Domain entities: 2
+Range entities: 0
+Calls: 0
+
+Relationship: AIDS_IN_FLOOD_MANAGEMENT
+Domain entities: 10
+Range entities: 1
+Calls: 2
+
+Relationship: AIDS_RECOVERY
+Domain entities: 1
+Range entities: 23
+Calls: 5
+
+Relationship: AIMS
+Domain entities: 27
+Range entities: 26
+Calls: 36
+
+Relationship: AIMS_TO_MINIMIZE
+Domain entities: 0
+Range entities: 3
+Calls: 0
+
+Relationship: AIMS_TO_PREVENT
+Domain entities: 18
+Range entities: 9
+Calls: 8
+
+Relationship: AIMSTO
+Domain entities: 26
+Range entities: 10
+Calls: 12
+
+Relationship: AIMSTOSAVELIVESDURING
+Domain entities: 33
+Range entities: 26
+Calls: 42
+
+Relationship: AIRTRANSPORTATIONRESCUEINITIATIVES
+Domain entities: 0
+Range entities: 9
+Calls: 0
+
+Relationship: ALERTS
+Domain entities: 8
+Range entities: 4
+Calls: 2
+
+Relationship: ALERTSCOMMUNITY
+Domain entities: 2
+Range entities: 27
+Calls: 6
+
+Relationship: ALLOCATES
+Domain entities: 11
+Range entities: 3
+Calls: 3
+
+Relationship: ALLOWS_EVACUATION_OF
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: AREALIGNEDWITH
+Domain entities: 1
+Range entities: 19
+Calls: 4
+
+Relationship: ARISES_FROM
+Domain entities: 41
+Range entities: 9
+Calls: 18
+
+Relationship: ASSESSEDFORRECOVERYIMPACT
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: ASSESSES
+Domain entities: 1
+Range entities: 0
+Calls: 0
+
+Relationship: ASSESSES_VULNERABILITY_FACTORS
+Domain entities: 10
+Range entities: 3
+Calls: 2
+
+Relationship: ASSISTS
+Domain entities: 1
+Range entities: 25
+Calls: 5
+
+Relationship: ASSISTS_IN_EVACUATION
+Domain entities: 0
+Range entities: 1
+Calls: 0
+
+Relationship: ASSISTSEVACUATIONSFOR
+Domain entities: 3
+Range entities: 1
+Calls: 1
+
+Relationship: ASSOCIATED_WITH
+Domain entities: 28
+Range entities: 3
+Calls: 6
+
+Relationship: ASSOCIATEDWITH
+Domain entities: 28
+Range entities: 2
+Calls: 6
+
+Relationship: AVAILABLE_TO_MEMBER
+Domain entities: 0
+Range entities: 0
+Calls: 0
+
+Relationship: BENEFITS_FROM
+Domain entities: 1
+Range entities: 5
+Calls: 1
+
+Relationship: BLACKPERSONS_DEAL_WITH_THE_AFTERMATH_OF_FLOODING
+Domain entities: 7
+Range entities: 44
+Calls: 18
+
+Relationship: BLACKPERSONS_NEED_FLOOD_DATA_UPDATES
+Domain entities: 7
+Range entities: 6
+Calls: 4
+
+Relationship: BLACKPERSONS_PARTICIPATE_IN_FLOODING_REDUCTION_EFFORTS
+Domain entities: 7
+Range entities: 14
+Calls: 6
+
+Relationship: BLACKPERSONS_UTILIZE_FLOODPLAIN_MANAGEMENT_TOOLS
+Domain entities: 7
+Range entities: 26
+Calls: 12
+
+Relationship: BUSINESSIMPACTGOALS
+Domain entities: 17
+Range entities: 19
+Calls: 16
+
+Relationship: CAN_CAUSE
+Domain entities: 25
+Range entities: 2
+Calls: 5
+
+Relationship: CAN_CHANGE_WATERSHED_VEGETATION_AFFECTING_FLOOD_RISK
+Domain entities: 6
+Range entities: 60
+Calls: 24
+
+Relationship: CAN_LEAD_TO
+Domain entities: 8
+Range entities: 54
+Calls: 22
+
+Relationship: CAN_TRIGGER
+Domain entities: 5
+Range entities: 42
+Calls: 9
+
+Relationship: CANBEASSISTEDBY
+Domain entities: 5
+Range entities: 0
+Calls: 0
+
+Relationship: CANFACECHALLENGESWITH
+Domain entities: 5
+Range entities: 2
+Calls: 1
+
+Relationship: CAPACITATES
+Domain entities: 14
+Range entities: 2
+Calls: 3
+
+Relationship: CARRIESRISKSFOR
+Domain entities: 1
+Range entities: 4
+Calls: 1
+
+Relationship: CAUSEDBY
+Domain entities: 9
+Range entities: 41
+Calls: 18
+
+Relationship: CAUSES
+Domain entities: 91
+Range entities: 17
+Calls: 76
+
+Relationship: CLEARLY_COMMUNICATES
+Domain entities: 8
+Range entities: 4
+Calls: 2
+
+Relationship: COLLABORATES_WITH
+Domain entities: 7
+Range entities: 5
+Calls: 2
+
+Relationship: COMMUNICATES_WITH
+Domain entities: 0
+Range entities: 0
+Calls: 0
+
+Relationship: COMMUNITY_RESILIENCE_RELIES_ON_HEALTHCARE_PROVIDERS
+Domain entities: 94
+Range entities: 2
+Calls: 19
+
+Relationship: COMMUNITY_SAFETY_PLANNING
+Domain entities: 14
+Range entities: 4
+Calls: 3
+
+Relationship: COMPOUNDS
+Domain entities: 28
+Range entities: 21
+Calls: 30
+
+Relationship: COMPROMISES
+Domain entities: 91
+Range entities: 0
+Calls: 0
+
+Relationship: COMPROMISES_ACCESS_TO
+Domain entities: 28
+Range entities: 9
+Calls: 12
+
+Relationship: CONCERNS
+Domain entities: 25
+Range entities: 10
+Calls: 10
+
+Relationship: CONDUCTS
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: CONNECTS
+Domain entities: 27
+Range entities: 30
+Calls: 36
+
+Relationship: CONSIDERED_IN_PLANNING_FOR_PETS_DURING_EVACUATION
+Domain entities: 1
+Range entities: 26
+Calls: 6
+
+Relationship: CONSIDERS
+Domain entities: 7
+Range entities: 24
+Calls: 10
+
+Relationship: CONSIDERSINSURANCECLAIMS
+Domain entities: 4
+Range entities: 1
+Calls: 1
+
+Relationship: CONTRIBUTES
+Domain entities: 2
+Range entities: 29
+Calls: 6
+
+Relationship: CONTRIBUTES_TO
+Domain entities: 6
+Range entities: 7
+Calls: 4
+
+Relationship: CONTRIBUTES_TO_POST-DISASTER_RECOVERY
+Domain entities: 5
+Range entities: 3
+Calls: 1
+
+Relationship: CONTRIBUTES_TO_RECOVERY_FROM
+Domain entities: 0
+Range entities: 2
+Calls: 0
+
+Relationship: CONTRIBUTESTORECOVERY
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: CONTRIBUTESTOREVITALIZATION
+Domain entities: 6
+Range entities: 2
+Calls: 2
+
+Relationship: CONTROLS
+Domain entities: 1
+Range entities: 43
+Calls: 9
+
+Relationship: COORDINATE_RESPONSE_FOR
+Domain entities: 55
+Range entities: 9
+Calls: 22
+
+Relationship: COORDINATES
+Domain entities: 2
+Range entities: 1
+Calls: 1
+
+Relationship: COORDINATES_INITIATIVES_TO
+Domain entities: 11
+Range entities: 26
+Calls: 18
+
+Relationship: COORDINATES_TRAINING_AND_EXERCISES_FOR
+Domain entities: 5
+Range entities: 2
+Calls: 1
+
+Relationship: COORDINATES_WITH
+Domain entities: 1
+Range entities: 3
+Calls: 1
+
+Relationship: COORDINATESEMERGENCYEFFORTS
+Domain entities: 15
+Range entities: 1
+Calls: 3
+
+Relationship: CORRELATESWITH
+Domain entities: 1
+Range entities: 10
+Calls: 2
+
+Relationship: COUNTERS
+Domain entities: 2
+Range entities: 114
+Calls: 23
+
+Relationship: COVERS
+Domain entities: 0
+Range entities: 1
+Calls: 0
+
+Relationship: CREATES
+Domain entities: 91
+Range entities: 2
+Calls: 19
+
+Relationship: DEALS_WITH
+Domain entities: 7
+Range entities: 41
+Calls: 18
+
+Relationship: DEFINE
+Domain entities: 13
+Range entities: 1
+Calls: 3
+
+Relationship: DEFINES_BOUNDARIES_OF
+Domain entities: 43
+Range entities: 43
+Calls: 81
+
+Relationship: DEFINES_REGULATIONS_FOR_HOW_TO_BUILD_IN_AREAS_AFFECTED_BY
+Domain entities: 2
+Range entities: 38
+Calls: 8
+
+Relationship: DEFINES_ZONING_REGULATIONS_NEAR
+Domain entities: 13
+Range entities: 38
+Calls: 24
+
+Relationship: DELAYS
+Domain entities: 59
+Range entities: 2
+Calls: 12
+
+Relationship: DELAYSRECOVERY
+Domain entities: 4
+Range entities: 2
+Calls: 1
+
+Relationship: DEMANDS_ADHERENCE_TO
+Domain entities: 28
+Range entities: 2
+Calls: 6
+
+Relationship: DEMANDS_PROTECTIVE_MEASURES_FOR
+Domain entities: 12
+Range entities: 27
+Calls: 18
+
+Relationship: DEPENDS_ON
+Domain entities: 1
+Range entities: 22
+Calls: 5
+
+Relationship: DEPENDS_ON_WARNINGS
+Domain entities: 2
+Range entities: 14
+Calls: 3
+
+Relationship: DESIGNATESAREASFOR
+Domain entities: 4
+Range entities: 2
+Calls: 1
+
+Relationship: DESIGNED_FOR
+Domain entities: 0
+Range entities: 2
+Calls: 0
+
+Relationship: DEVELOPMENT_INCREASES_RISK
+Domain entities: 0
+Range entities: 95
+Calls: 0
+
+Relationship: DEVELOPS
+Domain entities: 2
+Range entities: 43
+Calls: 9
+
+Relationship: DICTATES
+Domain entities: 4
+Range entities: 2
+Calls: 1
+
+Relationship: DICTATESCONSTRUCTIONSTANDARDS
+Domain entities: 10
+Range entities: 6
+Calls: 4
+
+Relationship: DISPLACEDBY
+Domain entities: 5
+Range entities: 25
+Calls: 5
+
+Relationship: DRIVES
+Domain entities: 2
+Range entities: 1
+Calls: 1
+
+Relationship: DURING_EVENT
+Domain entities: 0
+Range entities: 0
+Calls: 0
+
+Relationship: ECONOMIC_LOSS_DRIVES_INSURANCE_CLAIMS
+Domain entities: 94
+Range entities: 1
+Calls: 19
+
+Relationship: ECONOMICREVITALIZATIONAFTERSHUTDOWN
+Domain entities: 17
+Range entities: 2
+Calls: 4
+
+Relationship: EDUCATEABOUTFLOODPREPAREDNESS
+Domain entities: 11
+Range entities: 27
+Calls: 18
+
+Relationship: EDUCATES
+Domain entities: 4
+Range entities: 38
+Calls: 8
+
+Relationship: EDUCATES_ABOUT_THE_NEEDS_OF
+Domain entities: 15
+Range entities: 25
+Calls: 15
+
+Relationship: EMERGENCY_RESPONSE_PLANNING
+Domain entities: 14
+Range entities: 4
+Calls: 3
+
+Relationship: EMERGENCYEVACUATIONSCONSIDERVULNERABILITY
+Domain entities: 6
+Range entities: 1
+Calls: 2
+
+Relationship: EMPLOYS
+Domain entities: 4
+Range entities: 1
+Calls: 1
+
+Relationship: ENABLES
+Domain entities: 6
+Range entities: 3
+Calls: 2
+
+Relationship: ENABLES_COMMUNITIES_TO_RECOVER_THEIR
+Domain entities: 8
+Range entities: 19
+Calls: 8
+
+Relationship: ENABLES_EMERGENCY_MANAGEMENT
+Domain entities: 1
+Range entities: 38
+Calls: 8
+
+Relationship: ENABLES_RETURN_TO_NORMALCY
+Domain entities: 12
+Range entities: 23
+Calls: 15
+
+Relationship: ENFORCES
+Domain entities: 11
+Range entities: 2
+Calls: 3
+
+Relationship: ENGAGES_IN
+Domain entities: 26
+Range entities: 26
+Calls: 36
+
+Relationship: ENHANCES_COASTAL_RESILIENCE
+Domain entities: 5
+Range entities: 1
+Calls: 1
+
+Relationship: ENHANCES_PREPAREDNESS_FOR
+Domain entities: 2
+Range entities: 4
+Calls: 1
+
+Relationship: ENHANCES_RESPONSE_CAPABILITIES
+Domain entities: 2
+Range entities: 7
+Calls: 2
+
+Relationship: ENSURE_ACCESS_TO
+Domain entities: 1
+Range entities: 8
+Calls: 2
+
+Relationship: ENSURES_ACCESS_TO
+Domain entities: 1
+Range entities: 8
+Calls: 2
+
+Relationship: ENSURES_COMPLIANCE_AT
+Domain entities: 10
+Range entities: 0
+Calls: 0
+
+Relationship: ENSURES_UNIFIED_EMERGENCY_RESPONSES
+Domain entities: 37
+Range entities: 6
+Calls: 16
+
+Relationship: ENSURESACCESSTO
+Domain entities: 2
+Range entities: 8
+Calls: 2
+
+Relationship: ENTAILS
+Domain entities: 43
+Range entities: 27
+Calls: 54
+
+Relationship: ENTERS_INTO
+Domain entities: 26
+Range entities: 1
+Calls: 6
+
+Relationship: ENVIRONMENTAL_IMPROVEMENT_INITIATIVE
+Domain entities: 14
+Range entities: 1
+Calls: 3
+
+Relationship: ESTABLISHES
+Domain entities: 6
+Range entities: 2
+Calls: 2
+
+Relationship: ESTABLISHES_A_CONNECTION_BETWEEN
+Domain entities: 1
+Range entities: 43
+Calls: 9
+
+Relationship: ESTABLISHES_SHELTERS_FOR_INDIVIDUALS_IN
+Domain entities: 43
+Range entities: 3
+Calls: 9
+
+Relationship: EVACUATES
+Domain entities: 2
+Range entities: 4
+Calls: 1
+
+Relationship: EVALUATES
+Domain entities: 26
+Range entities: 3
+Calls: 6
+
+Relationship: EVALUATES_EFFECTIVENESS
+Domain entities: 6
+Range entities: 0
+Calls: 0
+
+Relationship: EXACERBATES
+Domain entities: 91
+Range entities: 15
+Calls: 57
+
+Relationship: EXACERBATES_CHALLENGES_FOR
+Domain entities: 19
+Range entities: 6
+Calls: 8
+
+Relationship: EXACERBATES_IMPACT_ON
+Domain entities: 15
+Range entities: 4
+Calls: 3
+
+Relationship: EXACERBATESECONOMICCONDITIONS
+Domain entities: 2
+Range entities: 4
+Calls: 1
+
+Relationship: EXACERBATESIMPACTON
+Domain entities: 6
+Range entities: 4
+Calls: 2
+
+Relationship: EXAMINES
+Domain entities: 27
+Range entities: 54
+Calls: 66
+
+Relationship: EXISTS_IN
+Domain entities: 2
+Range entities: 24
+Calls: 5
+
+Relationship: EXPEDITES
+Domain entities: 11
+Range entities: 4
+Calls: 3
+
+Relationship: EXPERIENCES
+Domain entities: 26
+Range entities: 65
+Calls: 78
+
+Relationship: EXPERIENCES_PROPERTY_DESTRUCTION
+Domain entities: 43
+Range entities: 114
+Calls: 207
+
+Relationship: FACED_BY_BUSINESS
+Domain entities: 0
+Range entities: 7
+Calls: 0
+
+Relationship: FACED_BY_FAMILY
+Domain entities: 0
+Range entities: 0
+Calls: 0
+
+Relationship: FACED_BY_MEMBER
+Domain entities: 0
+Range entities: 0
+Calls: 0
+
+Relationship: FACES
+Domain entities: 26
+Range entities: 12
+Calls: 18
+
+Relationship: FACES_CHALLENGE
+Domain entities: 0
+Range entities: 0
+Calls: 0
+
+Relationship: FACES_RISKS_FROM
+Domain entities: 1
+Range entities: 33
+Calls: 7
+
+Relationship: FACILITATES
+Domain entities: 18
+Range entities: 1
+Calls: 4
+
+Relationship: FACILITATES_ACCESSIBILITY_TO
+Domain entities: 1
+Range entities: 0
+Calls: 0
+
+Relationship: FACILITATES_COMMUNICATION_FOR
+Domain entities: 8
+Range entities: 4
+Calls: 2
+
+Relationship: FACILITATES_EVACUATION_FOR
+Domain entities: 1
+Range entities: 4
+Calls: 1
+
+Relationship: FACILITATES_SUPPORT_FOR
+Domain entities: 28
+Range entities: 3
+Calls: 6
+
+Relationship: FACILITATES_TIMELY_RESTORATION_INFORMATION
+Domain entities: 9
+Range entities: 3
+Calls: 2
+
+Relationship: FACILITATES_TRANSFER_AT
+Domain entities: 5
+Range entities: 1
+Calls: 1
+
+Relationship: FACILITATES_TRANSFER_OF_EVACUEES
+Domain entities: 8
+Range entities: 1
+Calls: 2
+
+Relationship: FACILITATES_TRANSFER_TO
+Domain entities: 2
+Range entities: 1
+Calls: 1
+
+Relationship: FACILITATESRESCUEOPERATIONS
+Domain entities: 1
+Range entities: 9
+Calls: 2
+
+Relationship: FILES
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: FLOOD_MANAGEMENT
+Domain entities: 26
+Range entities: 1
+Calls: 6
+
+Relationship: FLOOD_RISK_UNDERSTANDING
+Domain entities: 3
+Range entities: 33
+Calls: 7
+
+Relationship: FLOODMITIGATIONPLANNING
+Domain entities: 1
+Range entities: 27
+Calls: 6
+
+Relationship: FOCUSES_ON
+Domain entities: 2
+Range entities: 15
+Calls: 3
+
+Relationship: GUIDES
+Domain entities: 2
+Range entities: 11
+Calls: 3
+
+Relationship: GUIDES_EVACUATION_PLANNING
+Domain entities: 37
+Range entities: 2
+Calls: 8
+
+Relationship: GUIDES_RELOCATION_TO
+Domain entities: 23
+Range entities: 1
+Calls: 5
+
+Relationship: HAS_PRIORITY
+Domain entities: 0
+Range entities: 0
+Calls: 0
+
+Relationship: HAS_IMPACT_ON
+Domain entities: 24
+Range entities: 2
+Calls: 5
+
+Relationship: HAS_NEEDS_FOR
+Domain entities: 0
+Range entities: 6
+Calls: 0
+
+Relationship: HASCOMMUNITYASSOCIATIONS
+Domain entities: 26
+Range entities: 4
+Calls: 6
+
+Relationship: HASIMPACTON
+Domain entities: 27
+Range entities: 41
+Calls: 54
+
+Relationship: HASUNIFIEDEVACUATIONORDERS
+Domain entities: 1
+Range entities: 6
+Calls: 2
+
+Relationship: HEALTHCAREPROVIDERS_DEVELOPS
+Domain entities: 2
+Range entities: 11
+Calls: 3
+
+Relationship: HEALTHCAREPROVIDERS_SAVES
+Domain entities: 2
+Range entities: 26
+Calls: 6
+
+Relationship: HELPS_MANAGE_DURING_EVACUATIONS
+Domain entities: 0
+Range entities: 15
+Calls: 0
+
+Relationship: HIGHLIGHTS
+Domain entities: 2
+Range entities: 22
+Calls: 5
+
+Relationship: HIGHLIGHTS_THE_NEED_FOR_EVACUATION_ORDERS
+Domain entities: 8
+Range entities: 6
+Calls: 4
+
+Relationship: HOMEBOUNDPOPULATIONS_ASSISTEDBY
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: HOSTAREAS_→_POPULATIONASSESSMENT
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: HOSTAREAS_→_PROTECTIVEMEASURES
+Domain entities: 1
+Range entities: 27
+Calls: 6
+
+Relationship: HOSTAREAS_→_PROTECTPROPERTY
+Domain entities: 1
+Range entities: 9
+Calls: 2
+
+Relationship: HOSTAREAS_→_REDUCELOSSES
+Domain entities: 1
+Range entities: 3
+Calls: 1
+
+Relationship: IDENTIFIES
+Domain entities: 7
+Range entities: 22
+Calls: 10
+
+Relationship: IDENTIFIESVULNERABILITIES
+Domain entities: 3
+Range entities: 22
+Calls: 5
+
+Relationship: IMPACT_ON
+Domain entities: 28
+Range entities: 6
+Calls: 12
+
+Relationship: IMPACTS
+Domain entities: 12
+Range entities: 28
+Calls: 18
+
+Relationship: IMPACTS_RECOVERY_DYNAMICS
+Domain entities: 5
+Range entities: 2
+Calls: 1
+
+Relationship: IMPACTSRECOVERY
+Domain entities: 6
+Range entities: 2
+Calls: 2
+
+Relationship: IMPLEMENT_PROTECTIVE_MEASURES
+Domain entities: 55
+Range entities: 27
+Calls: 66
+
+Relationship: IMPLEMENTED_DURING_EVACUATION
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: IMPLEMENTS_PROGRAMS_TO
+Domain entities: 7
+Range entities: 26
+Calls: 12
+
+Relationship: IMPLEMENTS_STRATEGIES_FOR
+Domain entities: 5
+Range entities: 27
+Calls: 6
+
+Relationship: IMPROVES_EVACUATION_STRATEGIES
+Domain entities: 9
+Range entities: 1
+Calls: 2
+
+Relationship: INCLUDED_IN
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: INCLUDES
+Domain entities: 2
+Range entities: 1
+Calls: 1
+
+Relationship: INCLUDES_ACTIONS_FOR
+Domain entities: 1
+Range entities: 3
+Calls: 1
+
+Relationship: INCLUDESINANALYSIS
+Domain entities: 4
+Range entities: 33
+Calls: 7
+
+Relationship: INCORPORATEDINSERVICEDESIGN
+Domain entities: 1
+Range entities: 3
+Calls: 1
+
+Relationship: INCORPORATES
+Domain entities: 2
+Range entities: 5
+Calls: 1
+
+Relationship: INCREASES
+Domain entities: 5
+Range entities: 10
+Calls: 2
+
+Relationship: INCREASES_RISK_OF
+Domain entities: 91
+Range entities: 15
+Calls: 57
+
+Relationship: INCURS
+Domain entities: 1
+Range entities: 13
+Calls: 3
+
+Relationship: INCURS_COSTS_FOR
+Domain entities: 43
+Range entities: 1
+Calls: 9
+
+Relationship: INCURSCOSTS
+Domain entities: 28
+Range entities: 1
+Calls: 6
+
+Relationship: INDICATES_A_NEED_FOR
+Domain entities: 28
+Range entities: 9
+Calls: 12
+
+Relationship: INFLUENCES_RECOVERY
+Domain entities: 8
+Range entities: 20
+Calls: 8
+
+Relationship: INFORMSDISASTERPLANNING
+Domain entities: 19
+Range entities: 4
+Calls: 4
+
+Relationship: INFORMSPLANNINGOF
+Domain entities: 4
+Range entities: 26
+Calls: 6
+
+Relationship: INFRASTRUCTURE_ASSESSMENT_NECESSITY
+Domain entities: 14
+Range entities: 19
+Calls: 12
+
+Relationship: INITIATEJOURNEYOF
+Domain entities: 4
+Range entities: 11
+Calls: 3
+
+Relationship: INITIATES
+Domain entities: 77
+Range entities: 26
+Calls: 96
+
+Relationship: INSURANCECLAIMS_CONNECTED_WITH_COMMUNITY_REPRESENTATION
+Domain entities: 1
+Range entities: 14
+Calls: 3
+
+Relationship: INSURANCECLAIMS_DEPENDSON
+Domain entities: 1
+Range entities: 14
+Calls: 3
+
+Relationship: INSURANCECLAIMS_LINKED_TO_RESCUE_SITUATIONS
+Domain entities: 1
+Range entities: 9
+Calls: 2
+
+Relationship: INSURANCECLAIMS_RELATED_TO_POWER_INFRASTRUCTURE_EVENTS
+Domain entities: 1
+Range entities: 4
+Calls: 1
+
+Relationship: INTEGRATES
+Domain entities: 5
+Range entities: 1
+Calls: 1
+
+Relationship: INTEGRATES_SYSTEMS_FOR_REUNITING_FAMILIES
+Domain entities: 12
+Range entities: 0
+Calls: 0
+
+Relationship: INUNDATED_BY
+Domain entities: 13
+Range entities: 41
+Calls: 27
+
+Relationship: INVOLVES
+Domain entities: 19
+Range entities: 2
+Calls: 4
+
+Relationship: INVOLVES_RESCUE_EFFORTS
+Domain entities: 12
+Range entities: 9
+Calls: 6
+
+Relationship: IS_A_CONSIDERATION_IN
+Domain entities: 5
+Range entities: 24
+Calls: 5
+
+Relationship: IS_A_CRITICAL_FACTOR_FOR
+Domain entities: 24
+Range entities: 3
+Calls: 5
+
+Relationship: IS_A_POINT_OF_CONCERN_FOR
+Domain entities: 24
+Range entities: 0
+Calls: 0
+
+Relationship: IS_ACCOUNTED_FOR_IN
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: IS_AFFECTED_BY
+Domain entities: 26
+Range entities: 42
+Calls: 54
+
+Relationship: IS_ASSOCIATED_WITH
+Domain entities: 2
+Range entities: 10
+Calls: 2
+
+Relationship: IS_CONSTRAINED_BY
+Domain entities: 19
+Range entities: 1
+Calls: 4
+
+Relationship: IS_CRITICAL_FOR
+Domain entities: 23
+Range entities: 4
+Calls: 5
+
+Relationship: IS_CRITICAL_TO
+Domain entities: 3
+Range entities: 23
+Calls: 5
+
+Relationship: IS_CRUCIAL_FOR
+Domain entities: 1
+Range entities: 41
+Calls: 9
+
+Relationship: IS_DEPENDENT_ON
+Domain entities: 19
+Range entities: 16
+Calls: 16
+
+Relationship: IS_DESIGNATED_IN_RESPONSE_TO
+Domain entities: 1
+Range entities: 6
+Calls: 2
+
+Relationship: IS_DESIGNED_TO_PROTECT_AGAINST
+Domain entities: 6
+Range entities: 37
+Calls: 16
+
+Relationship: IS_DETERMINED_BY
+Domain entities: 19
+Range entities: 14
+Calls: 12
+
+Relationship: IS_ENFORCED_BY
+Domain entities: 19
+Range entities: 6
+Calls: 8
+
+Relationship: IS_ESSENTIAL_FOR
+Domain entities: 4
+Range entities: 5
+Calls: 1
+
+Relationship: IS_ESSENTIAL_IN_RECOVERY_FROM
+Domain entities: 0
+Range entities: 2
+Calls: 0
+
+Relationship: IS_EXACERBATED_BY
+Domain entities: 25
+Range entities: 114
+Calls: 115
+
+Relationship: IS_GUIDED_BY
+Domain entities: 19
+Range entities: 1
+Calls: 4
+
+Relationship: IS_HINDERED_BY
+Domain entities: 7
+Range entities: 3
+Calls: 2
+
+Relationship: IS_IDENTIFIED_BY
+Domain entities: 8
+Range entities: 1
+Calls: 2
+
+Relationship: IS_IMPACTED_BY
+Domain entities: 0
+Range entities: 28
+Calls: 0
+
+Relationship: IS_IMPLEMENTED_AS_A_RESPONSE_TO
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: IS_LINKED_TO
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: IS_MARKED_BY
+Domain entities: 0
+Range entities: 8
+Calls: 0
+
+Relationship: IS_MEASURED_BY
+Domain entities: 19
+Range entities: 14
+Calls: 12
+
+Relationship: IS_NECESSARY_FOR
+Domain entities: 5
+Range entities: 1
+Calls: 1
+
+Relationship: IS_PART_OF
+Domain entities: 2
+Range entities: 0
+Calls: 0
+
+Relationship: IS_PRIORITIZED_IN_RECOVERY_FROM
+Domain entities: 4
+Range entities: 3
+Calls: 1
+
+Relationship: IS_REGULATED_BY
+Domain entities: 1
+Range entities: 13
+Calls: 3
+
+Relationship: IS_RELATED_TO
+Domain entities: 12
+Range entities: 15
+Calls: 9
+
+Relationship: IS_RELOCATED_TO
+Domain entities: 0
+Range entities: 1
+Calls: 0
+
+Relationship: IS_USED_FOR
+Domain entities: 5
+Range entities: 26
+Calls: 6
+
+Relationship: ISAFFECTING
+Domain entities: 1
+Range entities: 6
+Calls: 2
+
+Relationship: ISASSISTANTBY
+Domain entities: 6
+Range entities: 5
+Calls: 2
+
+Relationship: ISCAUSEDBY
+Domain entities: 41
+Range entities: 2
+Calls: 9
+
+Relationship: ISCONCERNEDWITH
+Domain entities: 1
+Range entities: 41
+Calls: 9
+
+Relationship: ISCOORDINATEDWITH
+Domain entities: 59
+Range entities: 6
+Calls: 24
+
+Relationship: ISCRITICALFOR
+Domain entities: 1
+Range entities: 9
+Calls: 2
+
+Relationship: ISCRITICALFORTIMING
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: ISDISPLACEDINHOSTAREAS
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: ISESSENTIALFOR
+Domain entities: 16
+Range entities: 9
+Calls: 8
+
+Relationship: ISFUNDAMENTALTO
+Domain entities: 19
+Range entities: 8
+Calls: 8
+
+Relationship: ISIMPACTEDBY
+Domain entities: 8
+Range entities: 1
+Calls: 2
+
+Relationship: ISSPECIFICALLYDESIGNEDFOR
+Domain entities: 12
+Range entities: 21
+Calls: 15
+
+Relationship: ISSUED_FOR_ORDERLY_EVACUATIONS
+Domain entities: 1
+Range entities: 6
+Calls: 2
+
+Relationship: ISSUES
+Domain entities: 11
+Range entities: 6
+Calls: 6
+
+Relationship: ISSUES_ALERTS_FOR
+Domain entities: 7
+Range entities: 41
+Calls: 18
+
+Relationship: ISSUES_EVACUATION_ORDERS_TO_ENSURE_SAFETY
+Domain entities: 20
+Range entities: 6
+Calls: 8
+
+Relationship: ISSUESGUIDELINESFOR
+Domain entities: 55
+Range entities: 3
+Calls: 11
+
+Relationship: ISSUESORDERS
+Domain entities: 6
+Range entities: 25
+Calls: 10
+
+Relationship: ISSUING
+Domain entities: 1
+Range entities: 6
+Calls: 2
+
+Relationship: KONASTORM
+Domain entities: 6
+Range entities: 41
+Calls: 18
+
+Relationship: LEAD_TO
+Domain entities: 54
+Range entities: 9
+Calls: 22
+
+Relationship: LEADSTO
+Domain entities: 44
+Range entities: 7
+Calls: 18
+
+Relationship: LEADSTOLOSSINSCHOOLDAYSDUETO
+Domain entities: 43
+Range entities: 12
+Calls: 27
+
+Relationship: LOCATED_IN_AREA
+Domain entities: 0
+Range entities: 0
+Calls: 0
+
+Relationship: MAINTAINS
+Domain entities: 7
+Range entities: 30
+Calls: 12
+
+Relationship: MANAGE_TRAFFIC_DURING_EMERGENCY
+Domain entities: 1
+Range entities: 41
+Calls: 9
+
+Relationship: MANAGES
+Domain entities: 18
+Range entities: 2
+Calls: 4
+
+Relationship: MANAGES_TRAFFIC_TO_MINIMIZE
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: MANDATES
+Domain entities: 91
+Range entities: 10
+Calls: 38
+
+Relationship: MANDATES_ELEVATION_STANDARDS
+Domain entities: 12
+Range entities: 10
+Calls: 6
+
+Relationship: MARKS
+Domain entities: 12
+Range entities: 8
+Calls: 6
+
+Relationship: MEETS_DURING_EMERGENCIES
+Domain entities: 12
+Range entities: 8
+Calls: 6
+
+Relationship: MEETSNEEDSOF
+Domain entities: 1
+Range entities: 6
+Calls: 2
+
+Relationship: MINIMIZEIMPACTON
+Domain entities: 6
+Range entities: 42
+Calls: 18
+
+Relationship: MITIGATEDBY
+Domain entities: 2
+Range entities: 1
+Calls: 1
+
+Relationship: MITIGATES
+Domain entities: 3
+Range entities: 114
+Calls: 23
+
+Relationship: MITIGATES_DAMAGES_FROM
+Domain entities: 2
+Range entities: 114
+Calls: 23
+
+Relationship: MITIGATES_RISKS_OF
+Domain entities: 5
+Range entities: 114
+Calls: 23
+
+Relationship: MOBILIZES
+Domain entities: 26
+Range entities: 4
+Calls: 6
+
+Relationship: MONITORS
+Domain entities: 11
+Range entities: 29
+Calls: 18
+
+Relationship: MOTIVATES_ACTIONS
+Domain entities: 59
+Range entities: 3
+Calls: 12
+
+Relationship: MUST_CONSIDER
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: NECESSITATE
+Domain entities: 28
+Range entities: 4
+Calls: 6
+
+Relationship: NECESSITATES
+Domain entities: 59
+Range entities: 9
+Calls: 24
+
+Relationship: NECESSITATES_ACCESS_TO
+Domain entities: 28
+Range entities: 1
+Calls: 6
+
+Relationship: NECESSITATES_EFFECTIVE_COMMUNICATION_FOR
+Domain entities: 8
+Range entities: 8
+Calls: 4
+
+Relationship: NECESSITATES_THE_PROCESS_OF
+Domain entities: 28
+Range entities: 23
+Calls: 30
+
+Relationship: NECESSITATESACTIONSTO
+Domain entities: 4
+Range entities: 26
+Calls: 6
+
+Relationship: NECESSITATESADJUSTMENTS
+Domain entities: 33
+Range entities: 0
+Calls: 0
+
+Relationship: NECESSITATESCOORDINATIONWITH
+Domain entities: 91
+Range entities: 3
+Calls: 19
+
+Relationship: NEED
+Domain entities: 5
+Range entities: 2
+Calls: 1
+
+Relationship: NEEDED_FOR_ELDERLY
+Domain entities: 0
+Range entities: 10
+Calls: 0
+
+Relationship: NEEDS
+Domain entities: 26
+Range entities: 6
+Calls: 12
+
+Relationship: NEEDS_ACCESS_TO
+Domain entities: 0
+Range entities: 3
+Calls: 0
+
+Relationship: NEEDS_TO_CONSIDER
+Domain entities: 0
+Range entities: 1
+Calls: 0
+
+Relationship: NEEDSCOORDINATION
+Domain entities: 7
+Range entities: 1
+Calls: 2
+
+Relationship: NEEDSFLOODDATAUPDATES
+Domain entities: 27
+Range entities: 6
+Calls: 12
+
+Relationship: NEEDSWARNINGAVAILABILITY
+Domain entities: 0
+Range entities: 14
+Calls: 0
+
+Relationship: NOTIFIES_REGARDING
+Domain entities: 23
+Range entities: 1
+Calls: 5
+
+Relationship: OCCURS_DURING_EVENT
+Domain entities: 0
+Range entities: 0
+Calls: 0
+
+Relationship: OCCURS_DURING
+Domain entities: 8
+Range entities: 27
+Calls: 12
+
+Relationship: OFFERS
+Domain entities: 12
+Range entities: 2
+Calls: 3
+
+Relationship: OPERATES_THROUGH
+Domain entities: 91
+Range entities: 7
+Calls: 38
+
+Relationship: OPERATES_WITHIN
+Domain entities: 4
+Range entities: 7
+Calls: 2
+
+Relationship: OPERATESWITHIN
+Domain entities: 55
+Range entities: 58
+Calls: 132
+
+Relationship: OPTIMIZES
+Domain entities: 2
+Range entities: 0
+Calls: 0
+
+Relationship: ORGANIZES
+Domain entities: 11
+Range entities: 2
+Calls: 3
+
+Relationship: OVERSEES
+Domain entities: 11
+Range entities: 12
+Calls: 9
+
+Relationship: PAVES_THE_WAY_FOR
+Domain entities: 1
+Range entities: 23
+Calls: 5
+
+Relationship: PERTAINSTO
+Domain entities: 2
+Range entities: 1
+Calls: 1
+
+Relationship: PETS_IN_RESCUE_OPERATIONS
+Domain entities: 1
+Range entities: 9
+Calls: 2
+
+Relationship: PLANS_FOR
+Domain entities: 5
+Range entities: 0
+Calls: 0
+
+Relationship: PLANSFOR
+Domain entities: 55
+Range entities: 43
+Calls: 99
+
+Relationship: PLAYS_A_ROLE_IN
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: POLICYCREATIONDUETOSHUTDOWNS
+Domain entities: 17
+Range entities: 11
+Calls: 12
+
+Relationship: POSES_DANGER_TO
+Domain entities: 0
+Range entities: 0
+Calls: 0
+
+Relationship: PREPARES
+Domain entities: 2
+Range entities: 6
+Calls: 2
+
+Relationship: PREPARES_FOR
+Domain entities: 2
+Range entities: 6
+Calls: 2
+
+Relationship: PREPARESFOREVACUATIONS
+Domain entities: 1
+Range entities: 4
+Calls: 1
+
+Relationship: PREVENTS
+Domain entities: 2
+Range entities: 9
+Calls: 2
+
+Relationship: PROCEDURE_ACCESSIBLE_TO
+Domain entities: 0
+Range entities: 11
+Calls: 0
+
+Relationship: PROMOTES
+Domain entities: 2
+Range entities: 7
+Calls: 2
+
+Relationship: PROTECTIVEMEASURESFORDESTROYEDAREAS
+Domain entities: 27
+Range entities: 59
+Calls: 72
+
+Relationship: PROTECTS
+Domain entities: 4
+Range entities: 4
+Calls: 1
+
+Relationship: PROTECTSAGAINST
+Domain entities: 1
+Range entities: 27
+Calls: 6
+
+Relationship: PROVIDES
+Domain entities: 11
+Range entities: 12
+Calls: 9
+
+Relationship: PROVIDES_ASSISTANCE_TO
+Domain entities: 3
+Range entities: 5
+Calls: 1
+
+Relationship: PROVIDES_CONTEXT_FOR
+Domain entities: 6
+Range entities: 2
+Calls: 2
+
+Relationship: PROVIDES_DETAILS_TO_SUPPORT
+Domain entities: 1
+Range entities: 55
+Calls: 11
+
+Relationship: PROVIDES_ESSENTIAL_INFORMATION_FOR_MONITORING
+Domain entities: 8
+Range entities: 2
+Calls: 2
+
+Relationship: PROVIDES_FOR
+Domain entities: 0
+Range entities: 6
+Calls: 0
+
+Relationship: PROVIDES_GUIDANCE_FOR
+Domain entities: 3
+Range entities: 1
+Calls: 1
+
+Relationship: PROVIDES_INFORMATION_FOR
+Domain entities: 24
+Range entities: 2
+Calls: 5
+
+Relationship: PROVIDES_SERVICES_TO
+Domain entities: 3
+Range entities: 1
+Calls: 1
+
+Relationship: PROVIDES_SHELTER_FOR
+Domain entities: 12
+Range entities: 1
+Calls: 3
+
+Relationship: PROVIDES_SHELTER_TO
+Domain entities: 4
+Range entities: 12
+Calls: 3
+
+Relationship: PROVIDES_SPACE_FOR
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: PROVIDES_STRATEGIES_FOR
+Domain entities: 15
+Range entities: 14
+Calls: 9
+
+Relationship: PROVIDES_SUPPORT_FOR
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: PROVIDESCRITICALINFO
+Domain entities: 33
+Range entities: 2
+Calls: 7
+
+Relationship: PROVIDESEVACUATIONSUPPORTFOR
+Domain entities: 6
+Range entities: 1
+Calls: 2
+
+Relationship: PROVIDESSERVICESTO
+Domain entities: 33
+Range entities: 5
+Calls: 7
+
+Relationship: PROVIDESSHELTERFOR
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: PROVIDESSUPPORTTO
+Domain entities: 55
+Range entities: 6
+Calls: 22
+
+Relationship: PROVIDESSYSTEMSFOR
+Domain entities: 4
+Range entities: 0
+Calls: 0
+
+Relationship: PROVIDESTEMPORARYACCOMMODATIONFOR
+Domain entities: 12
+Range entities: 16
+Calls: 12
+
+Relationship: REDUCES
+Domain entities: 3
+Range entities: 27
+Calls: 6
+
+Relationship: REDUCES_FLOODING_RISK
+Domain entities: 5
+Range entities: 27
+Calls: 6
+
+Relationship: REDUCES_RISK_FOR
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: REDUCES_RISK_OF_FLOODING
+Domain entities: 1
+Range entities: 41
+Calls: 9
+
+Relationship: REGULATED_BY
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: REGULATORYINFLUENCE
+Domain entities: 2
+Range entities: 10
+Calls: 2
+
+Relationship: RELOCATES
+Domain entities: 11
+Range entities: 1
+Calls: 3
+
+Relationship: REPORTS
+Domain entities: 0
+Range entities: 41
+Calls: 0
+
+Relationship: REPRESENTS
+Domain entities: 11
+Range entities: 25
+Calls: 15
+
+Relationship: REQUIRE
+Domain entities: 6
+Range entities: 1
+Calls: 2
+
+Relationship: REQUIRES
+Domain entities: 1
+Range entities: 10
+Calls: 2
+
+Relationship: REQUIRES_ACCESS_TO
+Domain entities: 6
+Range entities: 0
+Calls: 0
+
+Relationship: REQUIRES_ACCOMMODATIONS_IN
+Domain entities: 5
+Range entities: 12
+Calls: 3
+
+Relationship: REQUIRES_ALSO_SERVICES_FOR
+Domain entities: 1
+Range entities: 0
+Calls: 0
+
+Relationship: REQUIRES_ASSISTANCE_FROM
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: REQUIRES_COORDINATION
+Domain entities: 5
+Range entities: 1
+Calls: 1
+
+Relationship: REQUIRES_COORDINATION_WITH
+Domain entities: 1
+Range entities: 3
+Calls: 1
+
+Relationship: REQUIRES_FUNDING_FOR
+Domain entities: 26
+Range entities: 1
+Calls: 6
+
+Relationship: REQUIRES_MASS_CARE_SUPPORT
+Domain entities: 27
+Range entities: 1
+Calls: 6
+
+Relationship: REQUIRES_QUALITY_IMPROVEMENT
+Domain entities: 4
+Range entities: 1
+Calls: 1
+
+Relationship: REQUIRES_SPECIAL_CONSIDERATION_IN
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: REQUIRES_SUPPORT_DURING
+Domain entities: 6
+Range entities: 4
+Calls: 2
+
+Relationship: REQUIRES_TIMELY_WARNINGS_FOR_PREPAREDNESS
+Domain entities: 20
+Range entities: 14
+Calls: 12
+
+Relationship: REQUIRESADHERENCE
+Domain entities: 2
+Range entities: 1
+Calls: 1
+
+Relationship: REQUIRESASSESSMENT
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: REQUIRESEMERGENCYPREPAREDNESS
+Domain entities: 5
+Range entities: 5
+Calls: 1
+
+Relationship: REQUIRESHOSPITALEVACUATIONSPLANNING
+Domain entities: 1
+Range entities: 4
+Calls: 1
+
+Relationship: REQUIRESIDENTIFICATION
+Domain entities: 28
+Range entities: 6
+Calls: 12
+
+Relationship: REQUIRESINFRASTRUCTUREIN
+Domain entities: 4
+Range entities: 30
+Calls: 6
+
+Relationship: REQUIRESMANAGEMENT
+Domain entities: 33
+Range entities: 2
+Calls: 7
+
+Relationship: REQUIRESSUPPORTFOR
+Domain entities: 91
+Range entities: 1
+Calls: 19
+
+Relationship: REQUIRESTRACKING
+Domain entities: 28
+Range entities: 1
+Calls: 6
+
+Relationship: REQUIRESTRANSPORT
+Domain entities: 25
+Range entities: 1
+Calls: 5
+
+Relationship: REQUIRESWARNING
+Domain entities: 2
+Range entities: 14
+Calls: 3
+
+Relationship: REQUIRETIMELY
+Domain entities: 5
+Range entities: 3
+Calls: 1
+
+Relationship: RESCUEOPERATIONS
+Domain entities: 7
+Range entities: 9
+Calls: 4
+
+Relationship: RESILIENCEEVALUATION
+Domain entities: 7
+Range entities: 0
+Calls: 0
+
+Relationship: RESILIENCEGOALS
+Domain entities: 7
+Range entities: 19
+Calls: 8
+
+Relationship: RESILIENCEPLANNING
+Domain entities: 7
+Range entities: 26
+Calls: 12
+
+Relationship: RESILIENCEPLANNINGINRESPONSE
+Domain entities: 17
+Range entities: 26
+Calls: 24
+
+Relationship: RESILIENCEPOLICIES
+Domain entities: 7
+Range entities: 11
+Calls: 6
+
+Relationship: RESPOND_TO
+Domain entities: 11
+Range entities: 6
+Calls: 6
+
+Relationship: RESTORATIONFOLLOWINGSHUTDOWN
+Domain entities: 17
+Range entities: 23
+Calls: 20
+
+Relationship: RESTRICTS
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: RESTRICTS_ACCESS_TO
+Domain entities: 1
+Range entities: 7
+Calls: 2
+
+Relationship: RESULTS_IN
+Domain entities: 2
+Range entities: 114
+Calls: 23
+
+Relationship: RESULTSIN
+Domain entities: 91
+Range entities: 12
+Calls: 57
+
+Relationship: RISK_MITIGATION_FOR_VULNERABLE_POPULATIONS
+Domain entities: 14
+Range entities: 1
+Calls: 3
+
+Relationship: SERVES
+Domain entities: 7
+Range entities: 3
+Calls: 2
+
+Relationship: SERVES_AS
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: SERVES_AS_A_DISASTER_RESPONSE_FACILITY
+Domain entities: 0
+Range entities: 12
+Calls: 0
+
+Relationship: SERVES_AS_A_MEETING_POINT_FOR_REUNIFICATION
+Domain entities: 12
+Range entities: 2
+Calls: 3
+
+Relationship: SERVES_AS_A_TRANSFER_LOCATION_FOR_EVACUATIONS
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: SERVES_AS_TRANSFER_LOCATION_FOR
+Domain entities: 1
+Range entities: 4
+Calls: 1
+
+Relationship: SERVICEPROVISIONING
+Domain entities: 5
+Range entities: 26
+Calls: 6
+
+Relationship: SETS
+Domain entities: 19
+Range entities: 10
+Calls: 8
+
+Relationship: SETS_THE_STAGE_FOR
+Domain entities: 28
+Range entities: 19
+Calls: 24
+
+Relationship: SHAPES
+Domain entities: 25
+Range entities: 11
+Calls: 15
+
+Relationship: SHAPES_DEMOGRAPHICS_OF_EVACUEES
+Domain entities: 5
+Range entities: 25
+Calls: 5
+
+Relationship: SHAPES_EMERGENCY_RESPONSE
+Domain entities: 5
+Range entities: 42
+Calls: 9
+
+Relationship: SHAPES_RESILIENCE_EVALUATIONS
+Domain entities: 12
+Range entities: 0
+Calls: 0
+
+Relationship: SHAPESPOLICIESFOR
+Domain entities: 4
+Range entities: 11
+Calls: 3
+
+Relationship: SHAPESRESILIENCEPLANNING
+Domain entities: 6
+Range entities: 26
+Calls: 12
+
+Relationship: SHARES_VULNERABILITIES_WITH
+Domain entities: 0
+Range entities: 0
+Calls: 0
+
+Relationship: SHELTERS
+Domain entities: 3
+Range entities: 4
+Calls: 1
+
+Relationship: SHOULD_ADHERE_TO
+Domain entities: 37
+Range entities: 0
+Calls: 0
+
+Relationship: SHOULDHAVE
+Domain entities: 5
+Range entities: 0
+Calls: 0
+
+Relationship: SHOULDRECEIVE
+Domain entities: 5
+Range entities: 2
+Calls: 1
+
+Relationship: SIGNAL
+Domain entities: 28
+Range entities: 8
+Calls: 12
+
+Relationship: SIGNIFICANTLY_IMPACTS
+Domain entities: 8
+Range entities: 20
+Calls: 8
+
+Relationship: SOCIOECONOMIC_VULNERABILITY_FACTOR
+Domain entities: 14
+Range entities: 15
+Calls: 9
+
+Relationship: SPECIFIES_ACTIONS_TO_BE_TAKEN
+Domain entities: 37
+Range entities: 1
+Calls: 8
+
+Relationship: STOCKPILED_BY
+Domain entities: 1
+Range entities: 0
+Calls: 0
+
+Relationship: SUPPORTED_BY_TRAINED_UNITS_FOR_EVACUATIONS
+Domain entities: 1
+Range entities: 0
+Calls: 0
+
+Relationship: SUPPORTEDBY
+Domain entities: 2
+Range entities: 2
+Calls: 1
+
+Relationship: SUPPORTS
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: SUPPORTS_COMMUNITY
+Domain entities: 0
+Range entities: 0
+Calls: 0
+
+Relationship: SUPPORTS_ACCESS_TO
+Domain entities: 7
+Range entities: 1
+Calls: 2
+
+Relationship: SUPPORTS_ANIMAL_EVACUATION_EFFORTS
+Domain entities: 1
+Range entities: 2
+Calls: 1
+
+Relationship: SUPPORTS_EVACUATION_EFFORTS
+Domain entities: 1
+Range entities: 19
+Calls: 4
+
+Relationship: SUPPORTS_INITIATIVES_FOR
+Domain entities: 0
+Range entities: 4
+Calls: 0
+
+Relationship: SUPPORTS_RECOVERY
+Domain entities: 6
+Range entities: 23
+Calls: 10
+
+Relationship: SUPPORTS_RESTORATION_EFFORTS
+Domain entities: 8
+Range entities: 3
+Calls: 2
+
+Relationship: SUPPORTS_THE_NEED_FOR
+Domain entities: 8
+Range entities: 1
+Calls: 2
+
+Relationship: SUPPORTSINFRASTRUCTURENEEDS
+Domain entities: 1
+Range entities: 7
+Calls: 2
+
+Relationship: TAKEN_BY
+Domain entities: 0
+Range entities: 0
+Calls: 0
+
+Relationship: TEMPORARILYRELOCATEDTOHOSTAREAS
+Domain entities: 4
+Range entities: 1
+Calls: 1
+
+Relationship: TRACKS
+Domain entities: 2
+Range entities: 1
+Calls: 1
+
+Relationship: TRACKSEVACUEES
+Domain entities: 27
+Range entities: 1
+Calls: 6
+
+Relationship: TRAINS
+Domain entities: 2
+Range entities: 1
+Calls: 1
+
+Relationship: TRANSFEREVACUEES
+Domain entities: 1
+Range entities: 27
+Calls: 6
+
+Relationship: TRANSFERS_TO
+Domain entities: 6
+Range entities: 1
+Calls: 2
+
+Relationship: TRANSPORTATION_AVAILABLE_TO
+Domain entities: 0
+Range entities: 0
+Calls: 0
+
+Relationship: TRANSPORTS
+Domain entities: 2
+Range entities: 1
+Calls: 1
+
+Relationship: TRIGGERS
+Domain entities: 1
+Range entities: 43
+Calls: 9
+
+Relationship: TRIGGERSCLAIMSFOR
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: UNDERLINES
+Domain entities: 8
+Range entities: 27
+Calls: 12
+
+Relationship: UNDERSCORES
+Domain entities: 14
+Range entities: 6
+Calls: 6
+
+Relationship: UNDERSTOOD_BY_COMMUNITY
+Domain entities: 0
+Range entities: 0
+Calls: 0
+
+Relationship: UNIFIEDEVACUATIONORDERS
+Domain entities: 6
+Range entities: 6
+Calls: 4
+
+Relationship: USES
+Domain entities: 26
+Range entities: 26
+Calls: 36
+
+Relationship: USES_SHELTERS_FOR
+Domain entities: 7
+Range entities: 3
+Calls: 2
+
+Relationship: UTILIZED_AT
+Domain entities: 1
+Range entities: 1
+Calls: 1
+
+Relationship: UTILIZES
+Domain entities: 91
+Range entities: 1
+Calls: 19
+
+Relationship: UTILIZES_FOR_TRANSPORTATION
+Domain entities: 12
+Range entities: 0
+Calls: 0
+
+Relationship: VEHICLETOWSUPPORT
+Domain entities: 6
+Range entities: 1
+Calls: 2
+
+
+===== RESULTS =====
+Total calls: 4116
+Total cost: 0.8232
+

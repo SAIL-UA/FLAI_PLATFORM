@@ -1,0 +1,306 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/flood#Age> a owl:Class ;
+    rdfs:label "Age" ;
+    rdfs:subClassOf <http://example.org/flood#SocioeconomicVulnerabilityFactors> .
+
+<http://example.org/flood#CoastalFlood> a owl:Class ;
+    rdfs:label "CoastalFlood" ;
+    rdfs:subClassOf <http://example.org/flood#TypesOfFloods> .
+
+<http://example.org/flood#CommunityAwarenessInitiatives> a owl:Class ;
+    rdfs:label "CommunityAwarenessInitiatives" ;
+    rdfs:subClassOf <http://example.org/flood#CommunityResilienceMeasures> .
+
+<http://example.org/flood#Disabilities> a owl:Class ;
+    rdfs:label "Disabilities" ;
+    rdfs:subClassOf <http://example.org/flood#SocioeconomicVulnerabilityFactors> .
+
+<http://example.org/flood#EvacuationCapacities> a owl:Class ;
+    rdfs:label "EvacuationCapacities" ;
+    rdfs:subClassOf <http://example.org/flood#CommunityResilienceMeasures> .
+
+<http://example.org/flood#FlashFlood> a owl:Class ;
+    rdfs:label "FlashFlood" ;
+    rdfs:subClassOf <http://example.org/flood#TypesOfFloods> .
+
+<http://example.org/flood#GeographicFactors> a owl:Class ;
+    rdfs:label "GeographicFactors" ;
+    rdfs:subClassOf <http://example.org/flood#EnvironmentalContexts> .
+
+<http://example.org/flood#HousingConditions> a owl:Class ;
+    rdfs:label "HousingConditions" ;
+    rdfs:subClassOf <http://example.org/flood#SocioeconomicVulnerabilityFactors> .
+
+<http://example.org/flood#InfrastructuralImpact> a owl:Class ;
+    rdfs:label "InfrastructuralImpact" ;
+    rdfs:subClassOf <http://example.org/flood#Impacts> .
+
+<http://example.org/flood#LandCover> a owl:Class ;
+    rdfs:label "LandCover" ;
+    rdfs:subClassOf <http://example.org/flood#EnvironmentalContexts> .
+
+<http://example.org/flood#LanguageBarriers> a owl:Class ;
+    rdfs:label "LanguageBarriers" ;
+    rdfs:subClassOf <http://example.org/flood#SocioeconomicVulnerabilityFactors> .
+
+<http://example.org/flood#LocalPrecipitationPatterns> a owl:Class ;
+    rdfs:label "LocalPrecipitationPatterns" ;
+    rdfs:subClassOf <http://example.org/flood#EnvironmentalContexts> .
+
+<http://example.org/flood#Poverty> a owl:Class ;
+    rdfs:label "Poverty" ;
+    rdfs:subClassOf <http://example.org/flood#SocioeconomicVulnerabilityFactors> .
+
+<http://example.org/flood#RiverFlood> a owl:Class ;
+    rdfs:label "RiverFlood" ;
+    rdfs:subClassOf <http://example.org/flood#TypesOfFloods> .
+
+<http://example.org/flood#SocialImpact> a owl:Class ;
+    rdfs:label "SocialImpact" ;
+    rdfs:subClassOf <http://example.org/flood#Impacts> .
+
+<http://example.org/flood#Topography> a owl:Class ;
+    rdfs:label "Topography" ;
+    rdfs:subClassOf <http://example.org/flood#EnvironmentalContexts> .
+
+<http://example.org/flood#TrustInWarningSystems> a owl:Class ;
+    rdfs:label "TrustInWarningSystems" ;
+    rdfs:subClassOf <http://example.org/flood#CommunityResilienceMeasures> .
+
+<http://example.org/flood#UrbanFlood> a owl:Class ;
+    rdfs:label "UrbanFlood" ;
+    rdfs:subClassOf <http://example.org/flood#TypesOfFloods> .
+
+<http://example.org/flood#accessibleTo> rdfs:label "accessible to" .
+
+<http://example.org/flood#availableToMember> rdfs:label "available to member" .
+
+<http://example.org/flood#communicatesWith> rdfs:label "communicates with" .
+
+<http://example.org/flood#communicationChallenge> a owl:Class ;
+    rdfs:label "Communication Challenge" ;
+    rdfs:subClassOf <http://example.org/flood#SocioeconomicVulnerabilityFactors> .
+
+<http://example.org/flood#communityImpact> a owl:Class ;
+    rdfs:label "Community Impact" ;
+    rdfs:subClassOf <http://example.org/flood#Impacts> .
+
+<http://example.org/flood#communityMember> a owl:Class ;
+    rdfs:label "Community Member" ;
+    rdfs:subClassOf <http://example.org/flood#community> .
+
+<http://example.org/flood#dangerFactor> a owl:Class ;
+    rdfs:label "Danger Factor" ;
+    rdfs:subClassOf <http://example.org/flood#floodEvent> .
+
+<http://example.org/flood#developmentIncreasesRisk> rdfs:label "development increases risk" .
+
+<http://example.org/flood#developmentSpeed> a owl:Class ;
+    rdfs:label "Development Speed" ;
+    rdfs:subClassOf <http://example.org/flood#floodEvent> .
+
+<http://example.org/flood#developmentType> a owl:Class ;
+    rdfs:label "Development Type" ;
+    rdfs:subClassOf <http://example.org/flood#EnvironmentalContexts> .
+
+<http://example.org/flood#duringEvent> rdfs:label "during event" .
+
+<http://example.org/flood#economicLoss> a owl:Class ;
+    rdfs:label "Economic Loss" ;
+    rdfs:subClassOf <http://example.org/flood#EconomicImpact> .
+
+<http://example.org/flood#elderlyCommunityMember> a owl:Class ;
+    rdfs:label "Elderly Community Member" ;
+    rdfs:subClassOf <http://example.org/flood#SocioeconomicVulnerabilityFactors> .
+
+<http://example.org/flood#elevation> a owl:Class ;
+    rdfs:label "Elevation" ;
+    rdfs:subClassOf <http://example.org/flood#EnvironmentalContexts> .
+
+<http://example.org/flood#elevationAffectsOccurrence> rdfs:label "elevation affects occurrence" .
+
+<http://example.org/flood#emergencyResponder> a owl:Class ;
+    rdfs:label "Emergency Responder" ;
+    rdfs:subClassOf <http://example.org/flood#CommunityResilienceMeasures> .
+
+<http://example.org/flood#emergencySupply> a owl:Class ;
+    rdfs:label "Emergency Supply" ;
+    rdfs:subClassOf <http://example.org/flood#PreFloodPreparedness> .
+
+<http://example.org/flood#evacuationProcedure> a owl:Class ;
+    rdfs:label "Evacuation Procedure" ;
+    rdfs:subClassOf <http://example.org/flood#PreFloodPreparedness> .
+
+<http://example.org/flood#evacuationResource> a owl:Class ;
+    rdfs:label "Evacuation Resource" ;
+    rdfs:subClassOf <http://example.org/flood#PreFloodPreparedness> .
+
+<http://example.org/flood#facedByBusiness> rdfs:label "faced by business" .
+
+<http://example.org/flood#facedByFamily> rdfs:label "faced by family" .
+
+<http://example.org/flood#facedByMember> rdfs:label "faced by member" .
+
+<http://example.org/flood#facesChallenge> rdfs:label "faces challenge" .
+
+<http://example.org/flood#family> a owl:Class ;
+    rdfs:label "Family" ;
+    rdfs:subClassOf <http://example.org/flood#CommunityResilienceMeasures> .
+
+<http://example.org/flood#floodBehavior> a owl:Class ;
+    rdfs:label "Flood Behavior" ;
+    rdfs:subClassOf <http://example.org/flood#floodEvent> .
+
+<http://example.org/flood#floodCharacteristic> a owl:Class ;
+    rdfs:label "Flood Characteristic" ;
+    rdfs:subClassOf <http://example.org/flood#floodEvent> .
+
+<http://example.org/flood#floodRisk> a owl:Class ;
+    rdfs:label "Flood Risk" ;
+    rdfs:subClassOf <http://example.org/flood#floodEvent> .
+
+<http://example.org/flood#floodTiming> a owl:Class ;
+    rdfs:label "Flood Timing" ;
+    rdfs:subClassOf <http://example.org/flood#floodEvent> .
+
+<http://example.org/flood#geographicArea> a owl:Class ;
+    rdfs:label "Geographic Area" ;
+    rdfs:subClassOf <http://example.org/flood#EnvironmentalContexts> .
+
+<http://example.org/flood#hasPriority> rdfs:label "has priority" .
+
+<http://example.org/flood#healthRisk> a owl:Class ;
+    rdfs:label "Health Risk" ;
+    rdfs:subClassOf <http://example.org/flood#HealthImpact> .
+
+<http://example.org/flood#household> a owl:Class ;
+    rdfs:label "Household" ;
+    rdfs:subClassOf <http://example.org/flood#CommunityResilienceMeasures> .
+
+<http://example.org/flood#immediateAction> a owl:Class ;
+    rdfs:label "Immediate Action" ;
+    rdfs:subClassOf <http://example.org/flood#DuringFloodResponse> .
+
+<http://example.org/flood#issuedDuring> rdfs:label "issued during" .
+
+<http://example.org/flood#issuedToCommunity> rdfs:label "issued to community" .
+
+<http://example.org/flood#locatedInArea> rdfs:label "located in area" .
+
+<http://example.org/flood#neededForElderly> rdfs:label "needed for elderly" .
+
+<http://example.org/flood#neighborhoodCohesion> a owl:Class ;
+    rdfs:label "Neighborhood Cohesion" ;
+    rdfs:subClassOf <http://example.org/flood#CommunityResilienceMeasures> .
+
+<http://example.org/flood#occursDuringEvent> rdfs:label "occurs during event" .
+
+<http://example.org/flood#personWithDisability> a owl:Class ;
+    rdfs:label "Person with Disability" ;
+    rdfs:subClassOf <http://example.org/flood#SocioeconomicVulnerabilityFactors> .
+
+<http://example.org/flood#posesDangerTo> rdfs:label "poses danger to" .
+
+<http://example.org/flood#priority> a owl:Class ;
+    rdfs:label "Priority" ;
+    rdfs:subClassOf <http://example.org/flood#PostFloodRecovery> .
+
+<http://example.org/flood#procedureAccessibleTo> rdfs:label "procedure accessible to" .
+
+<http://example.org/flood#recoveryPhase> a owl:Class ;
+    rdfs:label "Recovery Phase" ;
+    rdfs:subClassOf <http://example.org/flood#PostFloodRecovery> .
+
+<http://example.org/flood#recoveryStrategy> a owl:Class ;
+    rdfs:label "Recovery Strategy" ;
+    rdfs:subClassOf <http://example.org/flood#PostFloodRecovery> .
+
+<http://example.org/flood#resident> a owl:Class ;
+    rdfs:label "Resident" ;
+    rdfs:subClassOf <http://example.org/flood#CommunityResilienceMeasures> .
+
+<http://example.org/flood#smallBusiness> a owl:Class ;
+    rdfs:label "Small Business" ;
+    rdfs:subClassOf <http://example.org/flood#EconomicImpact> .
+
+<http://example.org/flood#socialNetwork> a owl:Class ;
+    rdfs:label "Social Network" ;
+    rdfs:subClassOf <http://example.org/flood#CommunityResilienceMeasures> .
+
+<http://example.org/flood#specialConsideration> a owl:Class ;
+    rdfs:label "Special Consideration" ;
+    rdfs:subClassOf <http://example.org/flood#SocioeconomicVulnerabilityFactors> .
+
+<http://example.org/flood#stockpiledBy> rdfs:label "stockpiled by" .
+
+<http://example.org/flood#supportsCommunity> rdfs:label "supports community" .
+
+<http://example.org/flood#takenBy> rdfs:label "taken by" .
+
+<http://example.org/flood#transportationAvailableTo> rdfs:label "transportation available to" .
+
+<http://example.org/flood#transportationOption> a owl:Class ;
+    rdfs:label "Transportation Option" ;
+    rdfs:subClassOf <http://example.org/flood#PreFloodPreparedness> .
+
+<http://example.org/flood#understoodByCommunity> rdfs:label "understood by community" .
+
+<http://example.org/flood#vulnerablePopulation> a owl:Class ;
+    rdfs:label "Vulnerable Population" ;
+    rdfs:subClassOf <http://example.org/flood#SocioeconomicVulnerabilityFactors> .
+
+<http://example.org/flood#warningSystem> a owl:Class ;
+    rdfs:label "Warning System" ;
+    rdfs:subClassOf <http://example.org/flood#CommunityResilienceMeasures> .
+
+<http://example.org/flood#warningTime> a owl:Class ;
+    rdfs:label "Warning Time" ;
+    rdfs:subClassOf <http://example.org/flood#PreFloodPreparedness> .
+
+<http://example.org/flood#DuringFloodResponse> a owl:Class ;
+    rdfs:label "DuringFloodResponse" ;
+    rdfs:subClassOf <http://example.org/flood#FloodPhases> .
+
+<http://example.org/flood#HealthImpact> a owl:Class ;
+    rdfs:label "HealthImpact" ;
+    rdfs:subClassOf <http://example.org/flood#Impacts> .
+
+<http://example.org/flood#community> a owl:Class ;
+    rdfs:label "Community" ;
+    rdfs:subClassOf <http://example.org/flood#CommunityResilienceMeasures> .
+
+<http://example.org/flood#EconomicImpact> a owl:Class ;
+    rdfs:label "EconomicImpact" ;
+    rdfs:subClassOf <http://example.org/flood#Impacts> .
+
+<http://example.org/flood#FloodPhases> a owl:Class ;
+    rdfs:label "FloodPhases" .
+
+<http://example.org/flood#PostFloodRecovery> a owl:Class ;
+    rdfs:label "PostFloodRecovery" ;
+    rdfs:subClassOf <http://example.org/flood#FloodPhases> .
+
+<http://example.org/flood#TypesOfFloods> a owl:Class ;
+    rdfs:label "TypesOfFloods" .
+
+<http://example.org/flood#Impacts> a owl:Class ;
+    rdfs:label "Impacts" .
+
+<http://example.org/flood#PreFloodPreparedness> a owl:Class ;
+    rdfs:label "PreFloodPreparedness" ;
+    rdfs:subClassOf <http://example.org/flood#FloodPhases> .
+
+<http://example.org/flood#floodEvent> a owl:Class ;
+    rdfs:label "Flood Event" .
+
+<http://example.org/flood#EnvironmentalContexts> a owl:Class ;
+    rdfs:label "EnvironmentalContexts" .
+
+<http://example.org/flood#SocioeconomicVulnerabilityFactors> a owl:Class ;
+    rdfs:label "SocioeconomicVulnerabilityFactors" .
+
+<http://example.org/flood#CommunityResilienceMeasures> a owl:Class ;
+    rdfs:label "CommunityResilienceMeasures" .
+

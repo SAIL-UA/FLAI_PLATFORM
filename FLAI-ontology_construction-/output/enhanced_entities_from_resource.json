@@ -1,0 +1,1114 @@
+[
+  {
+    "new_entities": [
+      {
+        "id": "FloodInsuranceRateMap",
+        "label": "Flood Insurance Rate Map",
+        "description": "A map that shows areas at risk of flooding.",
+        "related_cqs": [
+          "CQ1"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "MappingPartner",
+        "label": "Mapping Partner",
+        "description": "Entities involved in the flood mapping process.",
+        "related_cqs": [
+          "CQ1"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "CoastalFloodplain",
+        "label": "Coastal Floodplain",
+        "description": "Areas that experience wave effects and stillwater flooding.",
+        "related_cqs": [
+          "CQ1"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "RiverineFloodplain",
+        "label": "Riverine Floodplain",
+        "description": "Areas subject to riverine flood hazards.",
+        "related_cqs": [
+          "CQ1"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "Floodway",
+        "label": "Floodway",
+        "description": "Areas determined through riverine flood modeling analysis.",
+        "related_cqs": [
+          "CQ1"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "EvacuationPhase",
+        "label": "Evacuation Phase",
+        "description": "Phases of evacuation and shelter-in-place operations.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "AccessAndFunctionalNeeds",
+        "label": "Access and Functional Needs",
+        "description": "Needs of individuals requiring additional assistance during evacuations.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "CriticalTransportationNeedsPopulation",
+        "label": "Critical Transportation Needs Population",
+        "description": "Evacuees requiring assistance due to limited transportation access.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "SpontaneousEvacuee",
+        "label": "Spontaneous Evacuee",
+        "description": "Individuals who evacuate without official directives.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "UnaccompaniedMinor",
+        "label": "Unaccompanied Minor",
+        "description": "A child under 18 arriving at a shelter without a guardian.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "CommandJobAid",
+        "label": "Command Job Aid",
+        "description": "A tool for decision makers on evacuation implementation.",
+        "related_cqs": [
+          "CQ8"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "EmergencyManagementAssistanceCompact",
+        "label": "Emergency Management Assistance Compact",
+        "description": "An agreement for interstate mutual aid during disasters.",
+        "related_cqs": [
+          "CQ8"
+        ],
+        "source": "document:chunk"
+      }
+    ],
+    "new_properties": [
+      {
+        "id": "hasMappingProcess",
+        "label": "has Mapping Process",
+        "domain": "FloodInsuranceRateMap",
+        "range": "MappingPartner",
+        "description": "The mapping process followed by partners.",
+        "related_cqs": [
+          "CQ1"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "includesWaveEffects",
+        "label": "includes Wave Effects",
+        "domain": "CoastalFloodplain",
+        "range": "Floodway",
+        "description": "Wave effects included in coastal floodplain mapping.",
+        "related_cqs": [
+          "CQ1"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "requiresEvacuationAssistance",
+        "label": "requires Evacuation Assistance",
+        "domain": "CriticalTransportationNeedsPopulation",
+        "range": "AccessAndFunctionalNeeds",
+        "description": "Assistance required for evacuation due to transportation needs.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "isPartOfEvacuationPhase",
+        "label": "is Part of Evacuation Phase",
+        "domain": "SpontaneousEvacuee",
+        "range": "EvacuationPhase",
+        "description": "Spontaneous evacuees as part of evacuation phases.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "providesDecisionSupport",
+        "label": "provides Decision Support",
+        "domain": "CommandJobAid",
+        "range": "EmergencyManagementAssistanceCompact",
+        "description": "Decision support provided by job aids during emergencies.",
+        "related_cqs": [
+          "CQ8"
+        ],
+        "source": "document:chunk"
+      }
+    ]
+  },
+  {
+    "new_entities": [
+      {
+        "id": "executionChecklist",
+        "label": "Execution Checklist",
+        "description": "Operational documents that outline specific actions during response operations.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "evacuationPhase",
+        "label": "Evacuation Phase",
+        "description": "Phase involving the movement of people from dangerous areas.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "shelterInPlacePhase",
+        "label": "Shelter-in-Place Phase",
+        "description": "Phase where individuals remain in a safe location during a disaster.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "emergencyOperationsCenter",
+        "label": "Emergency Operations Center",
+        "description": "A central command facility responsible for carrying out emergency management functions.",
+        "related_cqs": [
+          "CQ8"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "evacuationRoute",
+        "label": "Evacuation Route",
+        "description": "Designated paths for evacuating people from dangerous areas.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "massCareService",
+        "label": "Mass Care Service",
+        "description": "Services provided to support large groups of people during evacuations.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "publicSafetyCommunication",
+        "label": "Public Safety Communication",
+        "description": "Communication systems used to ensure public safety during emergencies.",
+        "related_cqs": [
+          "CQ8"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "resourceRequirement",
+        "label": "Resource Requirement",
+        "description": "Necessary resources needed to support evacuation and shelter operations.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "transportationObjective",
+        "label": "Transportation Objective",
+        "description": "Goals related to transportation during the impact phase of a disaster.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "reEntryPhase",
+        "label": "Re-Entry Phase",
+        "description": "Phase involving the return of people to previously evacuated areas.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      }
+    ],
+    "new_properties": [
+      {
+        "id": "providesCareFor",
+        "label": "provides care for",
+        "domain": "executionChecklist",
+        "range": "householdPet",
+        "description": "Indicates that the checklist includes actions for caring for household pets.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "coordinatesWith",
+        "label": "coordinates with",
+        "domain": "emergencyOperationsCenter",
+        "range": "evacuationPhase",
+        "description": "Indicates coordination between the EOC and the evacuation phase.",
+        "related_cqs": [
+          "CQ8"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "supports",
+        "label": "supports",
+        "domain": "massCareService",
+        "range": "evacuationPhase",
+        "description": "Indicates that mass care services support the evacuation phase.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "communicatesWith",
+        "label": "communicates with",
+        "domain": "publicSafetyCommunication",
+        "range": "emergencyOperationsCenter",
+        "description": "Indicates communication between public safety systems and the EOC.",
+        "related_cqs": [
+          "CQ8"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "requires",
+        "label": "requires",
+        "domain": "evacuationPhase",
+        "range": "resourceRequirement",
+        "description": "Indicates that the evacuation phase requires specific resources.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "determines",
+        "label": "determines",
+        "domain": "transportationObjective",
+        "range": "evacuationRoute",
+        "description": "Indicates that transportation objectives determine evacuation routes.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      },
+      {
+        "id": "initiates",
+        "label": "initiates",
+        "domain": "reEntryPhase",
+        "range": "evacuationPhase",
+        "description": "Indicates that the re-entry phase initiates after the evacuation phase.",
+        "related_cqs": [
+          "CQ2"
+        ],
+        "source": "document:chunk"
+      }
+    ]
+  },
+  {
+    "new_entities": [
+      {
+        "id": "patientTrackingSystem",
+        "label": "Patient Tracking System",
+        "description": "Systems used to track patients during disaster response.",
+        "related_cqs": [
+          "CQ8"
+        ],
+        "source": "government_document:chunk1"
+      },
+      {
+        "id": "evacuationContract",
+        "label": "Evacuation Contract",
+        "description": "Contracts for evacuation resources and planning.",
+        "related_cqs": [
+          "CQ8"
+        ],
+        "source": "government_document:chunk1"
+      },
+      {
+        "id": "decisionSupportTool",
+        "label": "Decision Support Tool",
+        "description": "Tools used for evacuation planning and operations.",
+        "related_cqs": [
+          "CQ9"
+        ],
+        "source": "government_document:chunk1"
+      },
+      {
+        "id": "resilienceBenefit",
+        "label": "Resilience Benefit",
+        "description": "Benefits derived from resilience measures.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "government_document:chunk2"
+      },
+      {
+        "id": "naturalFeature",
+        "label": "Natural Feature",
+        "description": "Natural elements used to mitigate disaster risks.",
+        "related_cqs": [
+          "CQ4"
+        ],
+        "source": "government_document:chunk2"
+      },
+      {
+        "id": "communityCohesion",
+        "label": "Community Cohesion",
+        "description": "Social resilience and cohesion within a community.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "government_document:chunk2"
+      }
+    ],
+    "new_properties": [
+      {
+        "id": "tracksPatients",
+        "label": "Tracks Patients",
+        "domain": "patientTrackingSystem",
+        "range": "patient",
+        "description": "Tracks patients during disaster response.",
+        "related_cqs": [
+          "CQ8"
+        ],
+        "source": "government_document:chunk1"
+      },
+      {
+        "id": "providesEvacuationSupport",
+        "label": "Provides Evacuation Support",
+        "domain": "evacuationContract",
+        "range": "evacuationResource",
+        "description": "Provides resources and support for evacuation.",
+        "related_cqs": [
+          "CQ8"
+        ],
+        "source": "government_document:chunk1"
+      },
+      {
+        "id": "supportsDecisionMaking",
+        "label": "Supports Decision Making",
+        "domain": "decisionSupportTool",
+        "range": "evacuationPlanning",
+        "description": "Supports decision making in evacuation planning.",
+        "related_cqs": [
+          "CQ9"
+        ],
+        "source": "government_document:chunk1"
+      },
+      {
+        "id": "enhancesResilience",
+        "label": "Enhances Resilience",
+        "domain": "resilienceMeasure",
+        "range": "resilienceBenefit",
+        "description": "Enhances community resilience and provides benefits.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "government_document:chunk2"
+      },
+      {
+        "id": "utilizesNaturalFeatures",
+        "label": "Utilizes Natural Features",
+        "domain": "resilienceMeasure",
+        "range": "naturalFeature",
+        "description": "Utilizes natural features to mitigate disaster risks.",
+        "related_cqs": [
+          "CQ4"
+        ],
+        "source": "government_document:chunk2"
+      },
+      {
+        "id": "buildsCommunityCohesion",
+        "label": "Builds Community Cohesion",
+        "domain": "resilienceMeasure",
+        "range": "communityCohesion",
+        "description": "Builds social resilience and cohesion.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "government_document:chunk2"
+      }
+    ]
+  },
+  {
+    "new_entities": [
+      {
+        "id": "humanMadeStructures",
+        "label": "Human-Made Structures",
+        "description": "Structures created by humans that can impact floodwaters.",
+        "related_cqs": [
+          "CQ4"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "watershedFeatures",
+        "label": "Watershed Features",
+        "description": "Natural features of a watershed that affect flooding.",
+        "related_cqs": [
+          "CQ4"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "floodFlowFrequencyAnalysis",
+        "label": "Flood Flow-Frequency Analysis",
+        "description": "Analysis of flood frequency characteristics.",
+        "related_cqs": [
+          "CQ4"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "closedBasinLake",
+        "label": "Closed-Basin Lake",
+        "description": "A natural lake where water exits primarily through evaporation.",
+        "related_cqs": [
+          "CQ4"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "communityResilience",
+        "label": "Community Resilience",
+        "description": "The ability of a community to withstand and recover from adverse conditions.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "chronicStressors",
+        "label": "Chronic Stressors",
+        "description": "Long-term challenges that weaken a community.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "acuteIncidents",
+        "label": "Acute Incidents",
+        "description": "Sudden events that disrupt community functions.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "socialCapital",
+        "label": "Social Capital",
+        "description": "The networks and relationships that facilitate collective action.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "meaningfulEngagement",
+        "label": "Meaningful Engagement",
+        "description": "Robust participation in resilience activities.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "equity",
+        "label": "Equity",
+        "description": "Fairness in treatment and opportunities for all community members.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      }
+    ],
+    "new_properties": [
+      {
+        "id": "impactsFloodwaters",
+        "label": "Impacts Floodwaters",
+        "domain": "humanMadeStructures",
+        "range": "watershedFeatures",
+        "description": "The effect of human-made structures on floodwaters.",
+        "related_cqs": [
+          "CQ4"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "analyzesFloodFrequency",
+        "label": "Analyzes Flood Frequency",
+        "domain": "floodFlowFrequencyAnalysis",
+        "range": "watershedFeatures",
+        "description": "The analysis of flood frequency characteristics.",
+        "related_cqs": [
+          "CQ4"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "enhancesResilience",
+        "label": "Enhances Resilience",
+        "domain": "communityResilience",
+        "range": "socialCapital",
+        "description": "The role of social capital in enhancing community resilience.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "involvesEngagement",
+        "label": "Involves Engagement",
+        "domain": "communityResilience",
+        "range": "meaningfulEngagement",
+        "description": "The involvement of meaningful engagement in resilience efforts.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "addressesStressors",
+        "label": "Addresses Stressors",
+        "domain": "communityResilience",
+        "range": "chronicStressors",
+        "description": "The role of resilience in addressing chronic stressors.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "respondsToIncidents",
+        "label": "Responds to Incidents",
+        "domain": "communityResilience",
+        "range": "acuteIncidents",
+        "description": "The response of resilience to acute incidents.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "promotesEquity",
+        "label": "Promotes Equity",
+        "domain": "communityResilience",
+        "range": "equity",
+        "description": "The promotion of equity in resilience efforts.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      }
+    ]
+  },
+  {
+    "new_entities": [
+      {
+        "id": "socialCapital",
+        "label": "Social Capital",
+        "description": "Networks, norms, and trust that support collective action for a common purpose.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "resilienceIndicator",
+        "label": "Resilience Indicator",
+        "description": "A measure used to assess community resilience.",
+        "related_cqs": [
+          "CQ9"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "communityEngagement",
+        "label": "Community Engagement",
+        "description": "The process of involving community members in decision-making.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "equity",
+        "label": "Equity",
+        "description": "Fair, just, and impartial treatment of all individuals.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "shocks",
+        "label": "Shocks",
+        "description": "Short-duration or acute events causing disruption.",
+        "related_cqs": [
+          "CQ7"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "stressors",
+        "label": "Stressors",
+        "description": "Chronic conditions that weaken a community over time.",
+        "related_cqs": [
+          "CQ7"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "resilienceGoal",
+        "label": "Resilience Goal",
+        "description": "Objectives set to enhance community resilience.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "resilienceProject",
+        "label": "Resilience Project",
+        "description": "Initiatives undertaken to improve community resilience.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "resilienceProgram",
+        "label": "Resilience Program",
+        "description": "Programs designed to enhance community resilience.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "measurementAndEvaluation",
+        "label": "Measurement and Evaluation",
+        "description": "The process of assessing the effectiveness of resilience efforts.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "femaCRI",
+        "label": "FEMA Community Resilience Index",
+        "description": "A composite index used to assess community resilience.",
+        "related_cqs": [
+          "CQ9"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "rapt",
+        "label": "Resilience Analysis and Planning Tool",
+        "description": "A tool for visualizing resilience data.",
+        "related_cqs": [
+          "CQ9"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "emergencyManager",
+        "label": "Emergency Manager",
+        "description": "A person responsible for planning and coordinating emergency response.",
+        "related_cqs": [
+          "CQ8"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "translator",
+        "label": "Translator",
+        "description": "A person who translates written materials.",
+        "related_cqs": [
+          "CQ6"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "interpreter",
+        "label": "Interpreter",
+        "description": "A person who interprets spoken language.",
+        "related_cqs": [
+          "CQ6"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "publicEvent",
+        "label": "Public Event",
+        "description": "An event open to the community for engagement and information sharing.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "communityResilience",
+        "label": "Community Resilience",
+        "description": "The ability of a community to withstand and recover from disasters.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "vulnerabilityFactor",
+        "label": "Vulnerability Factor",
+        "description": "A condition that increases susceptibility to harm.",
+        "related_cqs": [
+          "CQ3"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "floodWarning",
+        "label": "Flood Warning",
+        "description": "An alert issued to inform about potential flooding.",
+        "related_cqs": [
+          "CQ6"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "communicationStrategy",
+        "label": "Communication Strategy",
+        "description": "A plan for disseminating information effectively.",
+        "related_cqs": [
+          "CQ6"
+        ],
+        "source": "<file>:<chunk>"
+      }
+    ],
+    "new_properties": [
+      {
+        "id": "supportsCollectiveAction",
+        "label": "supports collective action",
+        "domain": "socialCapital",
+        "range": "communityEngagement",
+        "description": "Social capital supports collective action for community engagement.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "measuresResilience",
+        "label": "measures resilience",
+        "domain": "resilienceIndicator",
+        "range": "communityResilience",
+        "description": "Resilience indicators measure community resilience.",
+        "related_cqs": [
+          "CQ9"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "involvesCommunity",
+        "label": "involves community",
+        "domain": "communityEngagement",
+        "range": "publicEvent",
+        "description": "Community engagement involves the community in public events.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "assessesEffectiveness",
+        "label": "assesses effectiveness",
+        "domain": "measurementAndEvaluation",
+        "range": "resilienceGoal",
+        "description": "Measurement and evaluation assess the effectiveness of resilience goals.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "visualizesData",
+        "label": "visualizes data",
+        "domain": "rapt",
+        "range": "femaCRI",
+        "description": "RAPT visualizes data from the FEMA Community Resilience Index.",
+        "related_cqs": [
+          "CQ9"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "plansResponse",
+        "label": "plans response",
+        "domain": "emergencyManager",
+        "range": "communityResilience",
+        "description": "Emergency managers plan response to enhance community resilience.",
+        "related_cqs": [
+          "CQ8"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "translatesMaterials",
+        "label": "translates materials",
+        "domain": "translator",
+        "range": "publicEvent",
+        "description": "Translators translate materials for public events.",
+        "related_cqs": [
+          "CQ6"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "interpretsLanguage",
+        "label": "interprets language",
+        "domain": "interpreter",
+        "range": "publicEvent",
+        "description": "Interpreters interpret language at public events.",
+        "related_cqs": [
+          "CQ6"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "issuesAlert",
+        "label": "issues alert",
+        "domain": "floodWarning",
+        "range": "communicationStrategy",
+        "description": "Flood warnings are issued as part of a communication strategy.",
+        "related_cqs": [
+          "CQ6"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "addressesVulnerability",
+        "label": "addresses vulnerability",
+        "domain": "communicationStrategy",
+        "range": "vulnerabilityFactor",
+        "description": "Communication strategies address vulnerability factors.",
+        "related_cqs": [
+          "CQ3"
+        ],
+        "source": "<file>:<chunk>"
+      }
+    ]
+  },
+  {
+    "new_entities": [
+      {
+        "id": "CompositeResilienceIndex",
+        "label": "Composite Resilience Index",
+        "description": "A tool to measure and improve community resilience to natural hazards.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "CommunityResilienceIndicatorAnalysis",
+        "label": "Community Resilience Indicator Analysis",
+        "description": "A report providing updates on community resilience indicators.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "SingleParentHousehold",
+        "label": "Single-Parent Household",
+        "description": "Households with a single parent, often more vulnerable due to lower socioeconomic status.",
+        "related_cqs": [
+          "CQ3",
+          "CQ7"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "MobileHome",
+        "label": "Mobile Home",
+        "description": "A type of housing that is more susceptible to damage from hazards.",
+        "related_cqs": [
+          "CQ7"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "HealthInsurance",
+        "label": "Health Insurance",
+        "description": "Insurance coverage for health services, affecting community resilience.",
+        "related_cqs": [
+          "CQ3"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "PhysicianAccess",
+        "label": "Physician Access",
+        "description": "Availability of physicians in a community, linked to overall health.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "HomeOwnership",
+        "label": "Home Ownership",
+        "description": "A measure of economic strength and community resilience.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "EconomicStability",
+        "label": "Economic Stability",
+        "description": "Stability of livelihoods, an indicator of community resilience.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "CivicEngagement",
+        "label": "Civic Engagement",
+        "description": "Participation in civic organizations, enhancing community resilience.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "ReligiousAffiliation",
+        "label": "Religious Affiliation",
+        "description": "Affiliation with religious organizations, a proxy for social connectedness.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "FormalSocialNetwork",
+        "label": "Formal Social Network",
+        "description": "Organized networks critical during disaster response and recovery.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      }
+    ],
+    "new_properties": [
+      {
+        "id": "hasLowerResilience",
+        "label": "has lower resilience",
+        "domain": "Community",
+        "range": "ResilienceLevel",
+        "description": "Indicates a community with lower resilience due to various factors.",
+        "related_cqs": [
+          "CQ3",
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "isVulnerableToDisaster",
+        "label": "is vulnerable to disaster",
+        "domain": "SingleParentHousehold",
+        "range": "VulnerabilityLevel",
+        "description": "Indicates vulnerability of single-parent households to disasters.",
+        "related_cqs": [
+          "CQ3",
+          "CQ7"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "affectsCommunityResilience",
+        "label": "affects community resilience",
+        "domain": "HealthInsurance",
+        "range": "ResilienceLevel",
+        "description": "The presence or absence of health insurance affects community resilience.",
+        "related_cqs": [
+          "CQ3",
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "providesSupport",
+        "label": "provides support",
+        "domain": "ReligiousAffiliation",
+        "range": "CommunitySupport",
+        "description": "Religious organizations provide support during crises.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "enhancesResilience",
+        "label": "enhances resilience",
+        "domain": "CivicEngagement",
+        "range": "ResilienceLevel",
+        "description": "Civic engagement enhances community resilience.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      },
+      {
+        "id": "indicatesEconomicStrength",
+        "label": "indicates economic strength",
+        "domain": "HomeOwnership",
+        "range": "EconomicStrength",
+        "description": "Home ownership is an indicator of economic strength.",
+        "related_cqs": [
+          "CQ5"
+        ],
+        "source": "<file>:<chunk>"
+      }
+    ]
+  }
+]

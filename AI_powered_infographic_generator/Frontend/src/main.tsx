@@ -1,0 +1,59 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+} from "react-router-dom";
+import { HelmetProvider } from "react-helmet-async";
+import Login from "./pages/loginPage";
+import Register from "./pages/register";
+import Dashboard from "./pages/dashboardPage";
+import InfoGenerator from "./pages/infographicPage";
+import ProtectedRoute from "./components/protectedRoute";
+import "./index.css";
+import ResearchPage from "./pages/researchPage";
+import LandingPage from "./pages/landingPage";
+import { PlatformNavigation } from "./components/PlatformNavigation";
+
+ReactDOM.createRoot(document.getElementById("root")!).render(
+  <React.StrictMode>
+    <HelmetProvider>
+      {" "}
+      {/* Wrap the entire app */}
+      <Router>
+        <Routes>
+          <Route path="/" element={<><PlatformNavigation /><LandingPage /></>} />
+          <Route path="/login" element={<><PlatformNavigation /><Login /></>} />
+          <Route path="/register" element={<><PlatformNavigation /><Register /></>} />
+          {/* Protected Routes */}
+
+          <Route
+            path="/dashboard"
+            element={
+              <ProtectedRoute>
+                <Dashboard />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/infographicsgenerator"
+            element={
+              <ProtectedRoute>
+                <InfoGenerator />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/research"
+            element={
+              <ProtectedRoute>
+                <ResearchPage />
+              </ProtectedRoute>
+            }
+          />
+        </Routes>
+      </Router>
+    </HelmetProvider>
+  </React.StrictMode>
+);

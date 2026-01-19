@@ -1,0 +1,202 @@
+[
+    {
+        "id": 1,
+        "question": "What types of floods are most likely to affect a given community, and what are the anticipated social, economic, health, and infrastructural impacts?",
+        "category": "Types of Floods and Their Impacts"
+    },
+    {
+        "id": 2,
+        "question": "What preparedness actions should be taken by communities in the pre-flood phase to mitigate impacts on vulnerable populations?",
+        "category": "Flood Phases and Community Actions"
+    },
+    {
+        "id": 3,
+        "question": "How do socioeconomic vulnerability factors such as poverty and language barriers influence the effectiveness of flood warnings in a community?",
+        "category": "Socioeconomic Vulnerability and Communication"
+    },
+    {
+        "id": 4,
+        "question": "What are the key environmental contexts that influence flood behavior in a specific geographic area?",
+        "category": "Environmental Contexts and Flood Behavior"
+    },
+    {
+        "id": 5,
+        "question": "How can community resilience measures be optimized to enhance trust in warning systems among socioeconomically vulnerable groups?",
+        "category": "Community Resilience and Trust"
+    },
+    {
+        "id": 6,
+        "question": "What are the most effective community awareness initiatives for increasing flood preparedness in socioeconomically vulnerable populations?",
+        "category": "Community Awareness and Preparedness"
+    },
+    {
+        "id": 7,
+        "question": "How do local precipitation patterns and land cover affect the likelihood and severity of urban floods?",
+        "category": "Environmental Contexts and Urban Floods"
+    },
+    {
+        "id": 8,
+        "question": "What are the challenges faced by emergency responders in communicating with communities during the flood response phase?",
+        "category": "Flood Phases and Communication Challenges"
+    },
+    {
+        "id": 9,
+        "question": "How can evacuation capacities be improved to better serve communities with high levels of socioeconomic vulnerability?",
+        "category": "Community Resilience and Evacuation"
+    },
+    {
+        "id": 10,
+        "question": "What are the long-term recovery strategies that can be implemented to support socioeconomically vulnerable communities post-flood?",
+        "category": "Flood Phases and Long-term Recovery"
+    },
+    {
+        "id": 11,
+        "question": "How do coastal floods differ from other flood types in terms of warning time and community impact?",
+        "category": "Types of Floods"
+    },
+    {
+        "id": 12,
+        "question": "What are the specific characteristics of riverine flooding that communities near rivers should understand?",
+        "category": "Types of Floods"
+    },
+    {
+        "id": 13,
+        "question": "How quickly can flash floods develop, and what makes them particularly dangerous for communities?",
+        "category": "Types of Floods"
+    },
+    {
+        "id": 14,
+        "question": "What factors make urban areas more susceptible to flooding compared to rural areas?",
+        "category": "Types of Floods"
+    },
+    {
+        "id": 15,
+        "question": "How can communities identify which type of flooding poses the greatest risk to their specific location?",
+        "category": "Types of Floods"
+    },
+    {
+        "id": 16,
+        "question": "What emergency supplies should families stockpile during the pre-flood preparedness phase?",
+        "category": "Flood Phases"
+    },
+    {
+        "id": 17,
+        "question": "What immediate actions should community members take when flood warnings are issued during the response phase?",
+        "category": "Flood Phases"
+    },
+    {
+        "id": 18,
+        "question": "How long does the typical post-flood recovery phase last, and what are the main priorities during this time?",
+        "category": "Flood Phases"
+    },
+    {
+        "id": 19,
+        "question": "What communication systems should communities establish before flooding occurs to coordinate during emergencies?",
+        "category": "Flood Phases"
+    },
+    {
+        "id": 20,
+        "question": "How can communities develop effective evacuation plans that account for all three flood phases?",
+        "category": "Flood Phases"
+    },
+    {
+        "id": 21,
+        "question": "How do floods typically affect community social networks and neighborhood cohesion?",
+        "category": "Impacts - Social"
+    },
+    {
+        "id": 22,
+        "question": "What are the most common economic losses that families and small businesses face after flooding?",
+        "category": "Impacts - Economic"
+    },
+    {
+        "id": 23,
+        "question": "What health risks do community members face during and after flood events?",
+        "category": "Impacts - Health"
+    },
+    {
+        "id": 24,
+        "question": "Which critical infrastructure systems are most vulnerable to flood damage in communities?",
+        "category": "Impacts - Infrastructural"
+    },
+    {
+        "id": 25,
+        "question": "How can communities assess the full scope of flood impacts across social, economic, health, and infrastructure domains?",
+        "category": "Impacts - Assessment"
+    },
+    {
+        "id": 26,
+        "question": "How does living in poverty affect a family's ability to prepare for and recover from floods?",
+        "category": "Socioeconomic Vulnerability - Poverty"
+    },
+    {
+        "id": 27,
+        "question": "What special considerations are needed for elderly community members during flood events?",
+        "category": "Socioeconomic Vulnerability - Age"
+    },
+    {
+        "id": 28,
+        "question": "How can flood warnings and evacuation procedures be made accessible for people with disabilities?",
+        "category": "Socioeconomic Vulnerability - Disabilities"
+    },
+    {
+        "id": 29,
+        "question": "What strategies can overcome language barriers when communicating flood risks to non-English speaking residents?",
+        "category": "Socioeconomic Vulnerability - Language"
+    },
+    {
+        "id": 30,
+        "question": "How do different housing conditions affect vulnerability to flood damage and recovery capabilities?",
+        "category": "Socioeconomic Vulnerability - Housing"
+    },
+    {
+        "id": 31,
+        "question": "How do seasonal precipitation patterns in our area influence the timing and likelihood of flooding?",
+        "category": "Environmental Contexts - Precipitation"
+    },
+    {
+        "id": 32,
+        "question": "What types of land cover and development increase flood risk in our community?",
+        "category": "Environmental Contexts - Land Cover"
+    },
+    {
+        "id": 33,
+        "question": "How does the topography and elevation of our area affect where flooding is most likely to occur?",
+        "category": "Environmental Contexts - Topography"
+    },
+    {
+        "id": 34,
+        "question": "What geographic features in our region make us more or less susceptible to different types of flooding?",
+        "category": "Environmental Contexts - Geography"
+    },
+    {
+        "id": 35,
+        "question": "How have environmental changes over time altered flood patterns and risks in our community?",
+        "category": "Environmental Contexts - Changes"
+    },
+    {
+        "id": 36,
+        "question": "What practical preparedness actions can individual households take to reduce flood vulnerability?",
+        "category": "Community Resilience - Preparedness"
+    },
+    {
+        "id": 37,
+        "question": "How can we design community awareness campaigns that effectively reach all residents?",
+        "category": "Community Resilience - Awareness"
+    },
+    {
+        "id": 38,
+        "question": "What evacuation resources and transportation options are available for community members without vehicles?",
+        "category": "Community Resilience - Evacuation"
+    },
+    {
+        "id": 39,
+        "question": "How can we build greater trust between our community and official warning systems?",
+        "category": "Community Resilience - Trust"
+    },
+    {
+        "id": 40,
+        "question": "What community-based organizations and networks can strengthen our overall flood resilience?",
+        "category": "Community Resilience - Networks"
+    }
+]

@@ -1,0 +1,450 @@
+import { useState, useEffect, useRef } from "react";
+import { useNavigate } from "react-router-dom";
+import { api } from "../utils/api";
+import { templateLayouts, TemplateZones, TextZone } from "../components/InfographicLayouts/templateLayout";
+
+export const useInfographicLogic = () => {
+  const navigate = useNavigate();
+  const [isOpen, setIsOpen] = useState<boolean>(
+    localStorage.getItem("sidebarOpen") === "true"
+  );
+  const [loading, setLoading] = useState(false);
+  const [showModal, setShowModal] = useState(false);
+  const [generatedText, setGeneratedText] = useState<string>("");
+  const [generatedImage, setGeneratedImage] = useState<string | undefined>();
+  const canvasRef = useRef<HTMLCanvasElement>(null);
+  const hiddenCanvasRef = useRef<HTMLCanvasElement>(
+    document.createElement("canvas")
+  );
+  const [selectedTemplate, setSelectedTemplate] = useState<string>("");
+  const [floodStatus] = useState<"before" | "during" | "after">("before");
+
+  const [formData, setFormData] = useState({
+    title: "",
+    location: "",
+    language: "",
+    floodDates: "",
+    targetAudience: "",
+    socioEconomicInfo: "",
+    warning: "",
+    actionCall: "",
+  });
+
+  const [errors, setErrors] = useState({
+    title: false,
+    location: false,
+    language: false,
+    floodDates: false,
+  });
+
+  useEffect(() => {
+    const token = localStorage.getItem("token");
+    if (!token) {
+      navigate("/login");
+    }
+  }, [navigate]);
+
+  const handleLogout = () => {
+    localStorage.removeItem("token");
+    navigate("/login");
+  };
+
+  const updateFormData = (field: keyof typeof formData, value: string) => {
+    setFormData((prev) => ({
+      ...prev,
+      [field]: value,
+    }));
+
+    setErrors((prev) => ({
+      ...prev,
+      [field]: value.trim() === "",
+    }));
+  };
+
+  const isFormValid = () => {
+    const newErrors = {
+      title: formData.title.trim() === "",
+      location: formData.location.trim() === "",
+      language: formData.language.trim() === "",
+      floodDates: formData.floodDates.trim() === "",
+    };
+
+    setErrors(newErrors);
+    return !Object.values(newErrors).includes(true);
+  };
+
+  const handleGenerate = () => {
+    if (!isFormValid()) {
+      alert("Please fill out all important fields before proceeding.");
+      return;
+    }
+
+    const formattedData = {
+      title: formData.title.trim(),
+      location: formData.location.trim(),
+      language: formData.language.trim(),
+      floodDates: formData.floodDates.trim(),
+      targetAudience: formData.targetAudience.trim() || "",
+      socioEconomicInfo: formData.socioEconomicInfo.trim() || "",
+      warning: formData.warning.trim() || "",
+      actionCall: formData.actionCall.trim() || "",
+    };
+
+    console.log("Sending API Request:", JSON.stringify(formattedData, null, 2));
+
+    setLoading(true);
+
+    api
+      .post("/api/generate_infographic", formattedData)
+      .then((response) => {
+        console.log("API Response:", response.data);
+
+        const imageUrl = response.data["photo URL"]
+          ? `/images/flood/${response.data["photo URL"]}`
+          : "https://picsum.photos/1300/1300";
+
+        const constructedText = `
+          Warming: ${response.data.Warming}\n
+          Call to Action: ${response.data["Call to Action"]}\n
+          Date/Duration: ${response.data["Date/Duration"]}\n
+          Story: ${response.data["Overall story"]}
+        `;
+
+        if (constructedText.trim() !== "") {
+          setGeneratedText(constructedText);
+          setGeneratedImage(imageUrl);
+
+          generateInfographic(
+            {
+              Warming: response.data.Warming,
+              "Call to Action": response.data["Call to Action"],
+              "Date/Duration": response.data["Date/Duration"],
+              "Overall story": response.data["Overall story"],
+            },
+            formData.title,
+            formData.location,
+            imageUrl
+          );
+
+          setShowModal(true);
+        } else {
+          alert("No text available from API.");
+        }
+      })
+      .catch((error) => {
+        console.error("Error fetching API:", error);
+        alert("Failed to generate infographic. Please try again.");
+      })
+      .finally(() => {
+        setLoading(false);
+      });
+  };
+
+  const generateInfographic = (
+    apiResponse: {
+      Warming?: string;
+      "Call to Action"?: string;
+      "Date/Duration"?: string;
+      "Overall story"?: string;
+    },
+    userTitle: string,
+    location: string,
+    generatedImage?: string
+  ) => {
+    const {
+      Warming = "No warning available",
+      "Call to Action": callToAction = "No call to action",
+      "Date/Duration": dateDuration = "No date provided",
+      "Overall story": overallStory = "No story available",
+    } = apiResponse;
+  
+    if (!hiddenCanvasRef.current) {
+      console.error("Canvas reference is missing!");
+      return;
+    }
+  
+    const canvas = hiddenCanvasRef.current;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) {
+      console.error("Unable to get canvas context!");
+      return;
+    }
+  
+    // Set consistent output canvas size
+    const OUTPUT_WIDTH = 3000;
+    const OUTPUT_HEIGHT = 2000;
+    
+    canvas.width = OUTPUT_WIDTH;
+    canvas.height = OUTPUT_HEIGHT;
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+  
+    const template = templateLayouts[selectedTemplate as keyof typeof templateLayouts];
+    if (!template) {
+      console.error("Selected template not found!");
+      return;
+    }
+  
+    // Calculate scaling factors
+    const widthScale = OUTPUT_WIDTH / template.baseWidth;
+    const heightScale = OUTPUT_HEIGHT / template.baseHeight;
+    const scale = Math.min(widthScale, heightScale); // Maintain aspect ratio
+  
+    const templateImg = new Image();
+    templateImg.crossOrigin = "anonymous";
+    templateImg.src = template.background;
+  
+    templateImg.onload = () => {
+      // Draw template image centered and scaled
+      const scaledWidth = template.baseWidth * scale;
+      const scaledHeight = template.baseHeight * scale;
+      const offsetX = (OUTPUT_WIDTH - scaledWidth) / 2;
+      const offsetY = (OUTPUT_HEIGHT - scaledHeight) / 2;
+      
+      ctx.drawImage(templateImg, offsetX, offsetY, scaledWidth, scaledHeight);
+  
+      if (generatedImage) {
+        const img = new Image();
+        img.crossOrigin = "anonymous";
+        img.src = generatedImage;
+  
+        img.onload = () => {
+          // Scale and position user image
+          const userImageZone = template.zones.userImage;
+          ctx.drawImage(
+            img,
+            offsetX + userImageZone.x * scale,
+            offsetY + userImageZone.y * scale,
+            userImageZone.width * scale,
+            userImageZone.height * scale
+          );
+  
+          // Helper function to draw scaled text
+          const drawText = (zoneName: keyof TemplateZones, text: string) => {
+            const zone = template.zones[zoneName] as TextZone | undefined;
+            if (!zone) return;
+  
+            wrapTextToFitBox(
+              ctx,
+              text,
+              offsetX + zone.x * scale,
+              offsetY + zone.y * scale,
+              zone.width * scale,
+              zone.height * scale,
+              zone.fontFamily || "Arial",
+              zone.fontWeight || "normal",
+              (zone.fontSize || 40) * scale,
+              10 * scale,
+              zone.color || "#000000",
+              zone.align || "left"
+            );
+          };
+  
+          // Todays Date
+          const today = new Date();
+          const formattedDate = `${
+            today.getMonth() + 1
+          }/${today.getDate()}/${today.getFullYear().toString().slice(-2)}`;
+  
+          // Draw all text elements
+          drawText("title", userTitle || "Untitled");
+          drawText("location", location || "Unknown Location");
+          if (template.zones.date) drawText("date", formattedDate);
+          drawText("warming", Warming);
+          drawText("callToAction", callToAction);
+          drawText("dateDuration", dateDuration);
+          drawText("overallStory", overallStory);
+  
+          if (template.zones.imagePath) {
+            const formattedTPath = formatImageName(generatedImage);
+            drawText("imagePath", formattedTPath);
+          }
+  
+          console.log("Infographic Successfully Rendered!");
+  
+          // Update visible canvas
+          requestAnimationFrame(() => {
+            if (canvasRef.current && hiddenCanvasRef.current) {
+              const visibleCanvas = canvasRef.current;
+              const hiddenCanvas = hiddenCanvasRef.current;
+  
+              const ctx = visibleCanvas.getContext("2d");
+              if (!ctx) {
+                console.error("Unable to get context for visible canvas!");
+                return;
+              }
+  
+              // Scale for display while maintaining aspect ratio
+              const displayScale = Math.min(
+                window.innerWidth / hiddenCanvas.width,
+                window.innerHeight / hiddenCanvas.height
+              ) * 0.9;
+  
+              visibleCanvas.width = hiddenCanvas.width * displayScale;
+              visibleCanvas.height = hiddenCanvas.height * displayScale;
+  
+              ctx.imageSmoothingEnabled = true;
+              ctx.drawImage(
+                hiddenCanvas,
+                0, 0, hiddenCanvas.width, hiddenCanvas.height,
+                0, 0, visibleCanvas.width, visibleCanvas.height
+              );
+            }
+  
+            setShowModal(true);
+          });
+        };
+  
+        img.onerror = () => {
+          console.error("Generated Image Failed to Load:", generatedImage);
+        };
+      } else {
+        console.error("No generated image available.");
+      }
+    };
+  
+    templateImg.onerror = () => {
+      console.error("Template Failed to Load:", template.background);
+      alert(`Template failed to load. Check the URL: ${template.background}`);
+    };
+  };
+
+  const formatImageName = (imagePath: string): string => {
+    if (!imagePath) return "Unknown Image";
+    const fileName = imagePath.split("\\").pop()?.split("/").pop() || "";
+
+    let fileWithoutExtension = fileName.replace(/\.\w+$/, "");
+
+    const yearMatch = fileWithoutExtension.match(/^(\d{4})_(.*)/);
+    if (yearMatch) {
+      let [, year, rest] = yearMatch;
+      rest = rest.replace(/_\d+$/, "");
+      return `${rest.replace(/_/g, " ")} (${year})`;
+    }
+
+    return fileWithoutExtension.replace(/_/g, " ");
+  };
+
+  const wrapTextToFitBox = (
+    ctx: CanvasRenderingContext2D,
+    text: string,
+    x: number,
+    y: number,
+    maxWidth: number,
+    maxHeight: number,
+    fontFamily: string = "Arial",
+    fontWeight: string = "normal",
+    maxFontSize: number = 80,
+    minFontSize: number = 10,
+    color: string = "#000000",
+    align: "left" | "center" | "right" = "left"
+  ) => {
+    let fontSize = maxFontSize;
+    let lineHeight = fontSize * 1.2;
+    let lines: string[] = [];
+  
+    const getLines = (size: number): string[] => {
+      ctx.font = `${fontWeight} ${size}px ${fontFamily}`;
+      const words = text.split(" ");
+      const result: string[] = [];
+      let line = "";
+  
+      words.forEach((word) => {
+        const testLine = line + word + " ";
+        const testWidth = ctx.measureText(testLine).width;
+        if (testWidth > maxWidth && line) {
+          result.push(line.trim());
+          line = word + " ";
+        } else {
+          line = testLine;
+        }
+      });
+  
+      if (line) result.push(line.trim());
+      return result;
+    };
+  
+    while (fontSize >= minFontSize) {
+      lineHeight = fontSize * 1.2;
+      lines = getLines(fontSize);
+      const totalHeight = lines.length * lineHeight;
+  
+      if (totalHeight <= maxHeight) {
+        break;
+      }
+  
+      fontSize -= 1;
+    }
+  
+    ctx.font = `${fontWeight} ${fontSize}px ${fontFamily}`;
+    ctx.fillStyle = color;
+  
+    lines.forEach((line, i) => {
+      let drawX = x;
+      const lineWidth = ctx.measureText(line).width;
+  
+      if (align === "center") {
+        drawX = x + (maxWidth - lineWidth) / 2;
+      } else if (align === "right") {
+        drawX = x + maxWidth - lineWidth;
+      }
+  
+      ctx.fillText(line, drawX, y + i * lineHeight);
+    });
+  };
+
+  const downloadInfographic = () => {
+    if (!canvasRef.current) return;
+    const link = document.createElement("a");
+    link.href = canvasRef.current.toDataURL("image/png");
+    link.download = "infographic.png";
+    link.click();
+  };
+
+  const handleTemplateSelection = (templateName: string) => {
+    if (templateLayouts[templateName as keyof typeof templateLayouts]) {
+      setSelectedTemplate(templateName);
+    } else {
+      console.error(`Template ${templateName} not found`);
+    }
+  };
+
+  useEffect(() => {
+    if (!showModal || !canvasRef.current || !hiddenCanvasRef.current) return;
+
+    const visibleCanvas = canvasRef.current;
+    const hiddenCanvas = hiddenCanvasRef.current;
+
+    const ctx = visibleCanvas.getContext("2d");
+    if (!ctx) {
+      console.error("Unable to get context for visible canvas!");
+      return;
+    }
+
+    visibleCanvas.width = hiddenCanvas.width;
+    visibleCanvas.height = hiddenCanvas.height;
+    ctx.drawImage(hiddenCanvas, 0, 0);
+  }, [showModal]);
+
+  return {
+    isOpen,
+    setIsOpen,
+    loading,
+    setLoading,
+    showModal,
+    setShowModal,
+    generatedText,
+    generatedImage,
+    canvasRef,
+    hiddenCanvasRef,
+    selectedTemplate,
+    floodStatus,
+    formData,
+    errors,
+    handleLogout,
+    updateFormData,
+    handleGenerate,
+    handleTemplateSelection,
+    downloadInfographic,
+  };
+};

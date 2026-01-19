@@ -1,0 +1,13 @@
+Link: Link: https://www.usgs.gov/mission-areas/water-resources/science/national-streamflow-statistics-application-regionalNational Streamflow Statistics Application: Regional Regression Equation Publications by State or Territory | U.S. Geological Survey
+
+Texas
+
+SIR 2009-5087, Regression Equations for Estimation of Annual Peak-Streamflow Frequency for Undeveloped Watersheds in Texas Using an L-moment-Based, PRESS-Minimized, Residual-Adjusted Approach   
+WRIR 01-4243, Effects of Regulation on L-moments of Annual Peak Streamflow in Texas  
+WRIR 2000-4064, Regional equations for estimating mean annual and mean seasonal runoff for natural basins in Texas, base period 1961-90  
+WRIR 98-4015, Peak-Flow Frequency of Tributaries of the Colorado River Downstream of Austin, Texas  
+WRIR 98-4178, Peak-Discharge Frequency and Potential Extreme Peak Discharge for Natural Streams in the Brazos River Basin, Texas  
+WRIR 96-4072, Peak-Flow Frequency and Extreme Flood Potential for Streams in the Vicinity of the Highland Lakes, Central, Texas  
+WRIR 86-4069, The Effects of Urbanization on Floods in the Austin Metropolitan Area, Texas  
+WRIR 82-18, Techniques for Estimating the Magnitude and Frequency of Floods in the Dallas-Fort Worth Metropolitan Area, Texas  
+WRIR 80-17, Technique for Estimating the Magnitude and Frequency of Floods in the Houston, Texas, Metropolitan Area

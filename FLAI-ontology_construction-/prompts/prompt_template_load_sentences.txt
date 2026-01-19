@@ -1,0 +1,33 @@
+As an ontology engineer, you have structured sentences extracted directly from authoritative government documents related to flood resilience.
+
+The extracted sentences:
+<<EXTRACTED_SENTENCES>>
+
+Your task is to comprehensively review the structured extracted sentences and carefully identify additional:
+
+1. **Entities (classes)** – concepts clearly evident in the sentences, yet not previously identified from competency questions.
+2. **Properties (relationships)** – explicit, meaningful relationships between entities that enrich the ontology.
+
+The competency questions for reference are:
+<<CQS>>
+
+Return your findings in **exactly** the following JSON format *and nothing else*:
+{{
+  "new_entities": [
+    {{"id": "...", "label": "...", "description": "...", "related_cqs": ["CQ1"], "source": "<file>:<chunk>" }},
+    ...
+  ],
+  "new_properties": [
+    {{"id": "...", "label": "...", "domain": "ClassA", "range": "ClassB",
+      "description": "...", "related_cqs": ["CQ2"], "source": "<file>:<chunk>" }},
+    ...
+  ]
+}}
+
+Guidelines:
+- **id** → concise camel-case token used in the ontology.
+- **label** → human-readable name.
+- **description** → one brief sentence (omit if truly obvious).
+- **domain** / **range** must reference the *id* of an entity defined in the same CQ block.
+- Include **only** entities and properties truly required to answer the CQ.
+- Return nothing outside the JSON structure.

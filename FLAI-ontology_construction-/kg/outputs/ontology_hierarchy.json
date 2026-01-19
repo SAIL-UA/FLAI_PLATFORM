@@ -1,0 +1,2779 @@
+[
+  {
+    "label": "1%25-annual-chanceFloodLevel",
+    "description": "A flood level with a 1%25 probability of being equaled or exceeded in any given year, often used in floodplain management.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "TypesOfFloods",
+    "level2_parent": "CoastalFlood"
+  },
+  {
+    "label": "AnimalWelfare",
+    "description": "Organizations that address the welfare of animals, including service animals, within vulnerable populations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "BarriersToParticipation",
+    "description": "Obstacles that prevent community members from participating in resilience planning and activities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "BusinessAssociations",
+    "description": "Business associations are key components of community resilience, providing support and networking opportunities for local businesses.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "Celebrations",
+    "description": "Events that bring the community together to celebrate key milestones or accomplishments, fostering connection and cohesion.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "NeighborhoodCohesion"
+  },
+  {
+    "label": "ChildcareProviders",
+    "description": "Childcare providers support community resilience by enabling parents to work and participate in community activities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "Children'sIssues",
+    "description": "Organizations that focus on the concerns and needs of children within vulnerable populations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "CollaboratingWithOrganizations",
+    "description": "Community members working together with organizations to enhance resilience efforts.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community",
+    "level3_parent": "CommunityMember"
+  },
+  {
+    "label": "CommonLanguage",
+    "description": "Using common language and easily understood messaging helps ensure that official messaging is distributed widely.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "WarningSystem"
+  },
+  {
+    "label": "CommunicationPlan",
+    "description": "A plan that supports the evacuation plan and helps family members communicate even when cellular communications are disabled.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "Community",
+    "description": "A population group living in a defined locality that may face flood risk.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "CommunityResilienceMeasures"
+  },
+  {
+    "label": "CommunityCohesion",
+    "description": "Community cohesion involves building relationships and understanding among community members to enhance social resilience.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "NeighborhoodCohesion"
+  },
+  {
+    "label": "ContinuousImprovement",
+    "description": "Jurisdictions should implement continuous improvement measures for evacuation plans to maintain effectiveness.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "CostToIndividuals",
+    "description": "Financial burden borne by individuals due to disasters, contributing to economic loss.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "EconomicImpact",
+    "level3_parent": "EconomicLoss"
+  },
+  {
+    "label": "DamagedBusinesses",
+    "description": "Businesses that suffer physical or operational harm due to disasters, affecting their economic performance.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "EconomicImpact",
+    "level3_parent": "EconomicLoss"
+  },
+  {
+    "label": "Death",
+    "description": "The cessation of all biological functions that sustain a living organism, often resulting from severe health impacts.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "HealthImpact",
+    "level3_parent": "HealthRisk"
+  },
+  {
+    "label": "DemographicChange",
+    "description": "Disasters can change demographic and social patterns within affected areas.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "SocialImpact"
+  },
+  {
+    "label": "DomesticViolence",
+    "description": "An increase in domestic violence may occur following a disaster, posing a health risk to affected individuals.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "HealthImpact",
+    "level3_parent": "HealthRisk"
+  },
+  {
+    "label": "EconomicVitality",
+    "description": "The ability of a community to sustain economic activities and growth before, during, and after a disaster.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "EngineeringPractices",
+    "description": "Engineering practices encompass the methods and techniques used in engineering to ensure safe, efficient, and sustainable development.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "DevelopmentType"
+  },
+  {
+    "label": "FarmersMarkets",
+    "description": "Farmers markets are vital to strengthening community resilience by providing local produce and fostering social connections.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "FireDistrict",
+    "description": "Specific areas defined for fire protection services, often with their own governance and resources.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "ForestFires",
+    "description": "Sudden changes in land cover due to fires in forested areas, affecting the environment and flood risk.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "LandCover"
+  },
+  {
+    "label": "Gender",
+    "description": "Gender can affect disaster recovery speed due to differing societal roles and expectations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Age"
+  },
+  {
+    "label": "GroundTransportationSupportServices",
+    "description": "Support services for ground transportation, such as fuel provision.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "TransportationOption"
+  },
+  {
+    "label": "Home-AndCommunity-basedServices",
+    "description": "Services provided to individuals with health or medical needs to support them in their homes or communities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "SpecialConsideration"
+  },
+  {
+    "label": "IntellectualDisabilities",
+    "description": "Individuals with limitations in intellectual functioning and adaptive behavior.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Disabilities"
+  },
+  {
+    "label": "InvolvementInLocalIssues",
+    "description": "Active participation in addressing local issues like crime, economic challenges, and environmental concerns to strengthen community resilience.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "NeighborhoodCohesion"
+  },
+  {
+    "label": "LanguagesUsedInTheCommunity",
+    "description": "The specific languages spoken and understood by the members of a particular community.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "LanguageBarriers"
+  },
+  {
+    "label": "LargeCorporations",
+    "description": "Large corporations are integral parts of the community, contributing to economic stability and resilience.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "LearningDisabilities",
+    "description": "Individuals who have difficulties in acquiring knowledge and skills to the level expected of those of the same age.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Disabilities"
+  },
+  {
+    "label": "LGBTQ+Persons",
+    "description": "Individuals identifying as lesbian, gay, bisexual, transgender, queer, or other non-heteronormative identities, often facing discrimination and vulnerabilities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "Life-safetyInfrastructure",
+    "description": "Infrastructure related to ensuring the safety and protection of human life, especially during emergencies or disasters.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "InfrastructuralImpact"
+  },
+  {
+    "label": "Location",
+    "description": "A specific place or position that influences evacuation characteristics and duration.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicFactors"
+  },
+  {
+    "label": "Long-termCareFacilities",
+    "description": "Facilities providing long-term care services, whose status is important during flood situations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "InfrastructuralImpact"
+  },
+  {
+    "label": "Low-incomeFamilies",
+    "description": "Families with limited financial resources, often facing economic challenges and vulnerabilities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Poverty"
+  },
+  {
+    "label": "Low-lyingCity",
+    "description": "A city situated at a low elevation, often near sea level, making it susceptible to flooding.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "Topography"
+  },
+  {
+    "label": "Low-wageHourlyJobs",
+    "description": "Jobs that pay low wages and are compensated on an hourly basis, often lacking job security and benefits.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "MaritimeTransportation",
+    "description": "Transportation over water, including cruise ships and ferries.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "TransportationOption"
+  },
+  {
+    "label": "Marshland",
+    "description": "The $1.5 million grant from NOAA\u2019s Coastal Resilience Grant Program restored marshland and the tidal channel.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "LandCover"
+  },
+  {
+    "label": "MilitaryAnd/orCommercialContractAircraft",
+    "description": "Aircraft used to support evacuation operations, including both military and commercial contract options.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "EvacuationResource"
+  },
+  {
+    "label": "Moderate-incomeFamilies",
+    "description": "Families with moderate financial resources, potentially vulnerable to economic challenges and disasters.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Poverty"
+  },
+  {
+    "label": "NaturalConfines",
+    "description": "The natural boundaries that hold water bodies like streams, lakes, or depressions.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "TypesOfFloods",
+    "level2_parent": "RiverFlood"
+  },
+  {
+    "label": "NaturalDams",
+    "description": "Natural dams are created by volcanic events, geologic obstructions, landslides, or blockage by ice.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "NegativeCommunityPerception",
+    "description": "Lasting damage can have a negative impact on views about a community.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "SocialImpact"
+  },
+  {
+    "label": "NewOpportunities",
+    "description": "The potential for communities to engage in new endeavors and initiatives that may not have been previously imagined.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "NewRelationships",
+    "description": "The formation of new connections and partnerships within a community, often as a result of building resilience.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "Non-EnglishSpeakers",
+    "description": "Individuals who do not speak English, potentially facing communication challenges in English-speaking environments.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "LanguageBarriers"
+  },
+  {
+    "label": "OfferingLocalKnowledge",
+    "description": "Community members providing local, place-based knowledge to support resilience efforts.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community",
+    "level3_parent": "CommunityMember"
+  },
+  {
+    "label": "ParticipationAndEngagement",
+    "description": "Involvement of community members in planning and activities, providing benefits before, during, and after disasters.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "PollutionReduction",
+    "description": "Projects or measures that aim to decrease the level of pollutants in the environment, improving community health and safety.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "Post-incidentEvacuation",
+    "description": "Evacuation occurring after an incident when it is unsafe for the affected population to remain, such as after a hazardous material spill.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "DuringFloodResponse",
+    "level3_parent": "ImmediateAction"
+  },
+  {
+    "label": "Post-incidentProtectiveActions",
+    "description": "Actions taken during and/or after an incident to protect and recover from its impacts.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PostFloodRecovery",
+    "level3_parent": "RecoveryStrategy"
+  },
+  {
+    "label": "Pre-eventPreparednessEducationCampaigns",
+    "description": "Educational efforts conducted before an event to prepare communities for potential emergencies and disasters.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "CommunityAwarenessInitiatives"
+  },
+  {
+    "label": "ProfessionalNetworks",
+    "description": "Professional networks enhance community resilience by facilitating connections and support among professionals.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "ProtectEnvironment",
+    "description": "Measures implemented to safeguard natural surroundings during or after a flood incident.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "DuringFloodResponse",
+    "level3_parent": "ImmediateAction"
+  },
+  {
+    "label": "Public-privatePartnerships",
+    "description": "Collaborations between businesses and government crucial in resilience building.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "SocialNetwork"
+  },
+  {
+    "label": "Race",
+    "description": "Race can influence how quickly people recover from a disaster due to various socioeconomic factors.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Age"
+  },
+  {
+    "label": "Rain",
+    "description": "Rain is precipitation in the form of liquid water drops that fall from clouds.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "LocalPrecipitationPatterns"
+  },
+  {
+    "label": "Re-entry",
+    "description": "Coordinated movement of evacuees back into a community once the threat or hazard dissipates.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PostFloodRecovery",
+    "level3_parent": "RecoveryPhase"
+  },
+  {
+    "label": "Re-location",
+    "description": "Moving residents to host areas when they cannot return to their communities for a longer period after a flood.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PostFloodRecovery",
+    "level3_parent": "RecoveryStrategy"
+  },
+  {
+    "label": "ReducedGreenhouseGasEmissions",
+    "description": "Microgrids can offer communities reduced greenhouse gas emissions, contributing to environmental sustainability and climate change mitigation.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "ReligiousMinorities",
+    "description": "Groups practicing minority religions, often facing discrimination and vulnerabilities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "Remembrances",
+    "description": "Events or activities that bring the community together around a shared experience, such as a past disaster.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "NeighborhoodCohesion"
+  },
+  {
+    "label": "SharedOfficeSpaces",
+    "description": "Shared office spaces strengthen community resilience by fostering collaboration and supporting local businesses.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "Shelter-in-placeLocation",
+    "description": "A designated area where a family or individual can stay safe during emergencies without evacuating.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Family"
+  },
+  {
+    "label": "ShopsAndRestaurants",
+    "description": "Shops and restaurants contribute to community resilience by supporting local economies and providing gathering places.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "Slope",
+    "description": "The angle or gradient of a surface, affecting water runoff and potential flood risk.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "Topography"
+  },
+  {
+    "label": "SocialClass",
+    "description": "Social class impacts disaster recovery through access to resources and support systems.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Age"
+  },
+  {
+    "label": "SpeechAndLanguageDisabilities",
+    "description": "Individuals who have difficulties with speech production or language comprehension.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Disabilities"
+  },
+  {
+    "label": "StakeholderRoles",
+    "description": "Stakeholders throughout the community should know their roles and responsibilities before, during, and after evacuation operations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "StrongBonds",
+    "description": "Communities where residents have strong bonds often fare better during disasters.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "SurvivorResilience",
+    "description": "The ability of disaster survivors to recover and adapt, enhanced by co-evacuating with animals.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "SocialImpact"
+  },
+  {
+    "label": "TourismImpact",
+    "description": "Tourists may choose other places to visit due to flood risks, affecting local tourism.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "SocialImpact"
+  },
+  {
+    "label": "TrafficPatterns",
+    "description": "Changes in the flow and movement of vehicles due to external factors like fuel shortages.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "InfrastructuralImpact"
+  },
+  {
+    "label": "TranslateMaterials",
+    "description": "The process of converting written content into different languages to ensure comprehension by diverse linguistic groups.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "LanguageBarriers"
+  },
+  {
+    "label": "UnaccompaniedMinors",
+    "description": "Children under 18 who are without the presence of a parent or guardian.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "WaterCycle",
+    "description": "The continuous movement of water on, above, and below the surface of the Earth, influencing flood occurrences.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "FloodEvent",
+    "level2_parent": "FloodCharacteristic"
+  },
+  {
+    "label": "Waves",
+    "description": "Communities experience waves as part of coastal flooding events.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "TypesOfFloods",
+    "level2_parent": "CoastalFlood"
+  },
+  {
+    "label": "Well-knownCommunity",
+    "description": "Recognizable and established communities within a geographic area, often used as reference points or for planning purposes.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "YoungerResidents",
+    "description": "Refers to the demographic group of individuals who are younger in age, often considered in socioeconomic studies.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Age"
+  },
+  {
+    "label": "Zero-hourActions",
+    "description": "Actions that are part of the Impact Phase and end prior to the incident impact to ensure the safety of first responders.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "EvacuationProcedure"
+  },
+  {
+    "label": "ZIPCode",
+    "description": "Postal code system used to identify specific geographic regions for mail delivery and other services.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "DevelopmentSpeed",
+    "description": "The rate at which a flood can develop.",
+    "level": 2,
+    "is_parent": false,
+    "level1_parent": "FloodEvent"
+  },
+  {
+    "label": "FloodTiming",
+    "description": "The period when flooding is most likely to occur.",
+    "level": 2,
+    "is_parent": false,
+    "level1_parent": "FloodEvent"
+  },
+  {
+    "label": "Resident",
+    "description": "An individual living within a community.",
+    "level": 2,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures"
+  },
+  {
+    "label": "AnimalRescue",
+    "description": "Efforts to save animals from dangerous situations during disasters, reducing re-entry to unsafe areas.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "SocialImpact"
+  },
+  {
+    "label": "ChannelShape",
+    "description": "The geometric form or outline of a river or stream channel, influencing water flow and flood risk.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "Topography"
+  },
+  {
+    "label": "CommunityHurt",
+    "description": "Disasters hurt communities, causing social and economic disruptions.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "SocialImpact"
+  },
+  {
+    "label": "DamagedEcosystemServices",
+    "description": "Ecosystem services that are impaired or disrupted, affecting the community's well-being and resources.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "DeliveryOfGoodsAndServices",
+    "description": "Ensuring the continued provision of essential goods and services to a community before, during, and after a disaster.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "Depth",
+    "description": "The vertical distance from the surface to the bottom of a water body, influencing water volume and flood risk.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "Topography"
+  },
+  {
+    "label": "DuringFloodResponse",
+    "description": "Actions and interventions during an active flood event to ensure safety.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "FloodPhases"
+  },
+  {
+    "label": "Evacuation",
+    "description": "The process of moving people from a dangerous place to safety, as occurred near the Oroville Dam in February.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "FloodEvent",
+    "level2_parent": "FloodBehavior"
+  },
+  {
+    "label": "EvacuationStrategyMobilization",
+    "description": "Mobilize the selected evacuation strategy, such as point-to-point or hub and spoke.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "EvacuationTimeframeEstimation",
+    "description": "Estimate an evacuation timeframe for zones in coordination with transportation authorities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "ExtremeRainfall",
+    "description": "Intense precipitation events that can lead to urban flooding due to overwhelming drainage systems.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "TypesOfFloods",
+    "level2_parent": "UrbanFlood"
+  },
+  {
+    "label": "FuelShortages",
+    "description": "Lack of adequate fuel supply affecting transportation and evacuation operations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "InfrastructuralImpact"
+  },
+  {
+    "label": "Geography",
+    "description": "The study of places and the relationships between people and their environments, influencing flood risk through topography, climate, and land use.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicFactors"
+  },
+  {
+    "label": "GreenSpaceProvision",
+    "description": "The creation or maintenance of areas of vegetation in urban settings for community recreation and environmental benefits.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "GroundTransportation",
+    "description": "Transportation on land, including cars, ambulettes, accessible transport, and buses.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "TransportationOption"
+  },
+  {
+    "label": "HealthImpact",
+    "description": "Health-related consequences of flooding, including injury and disease.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "Impacts"
+  },
+  {
+    "label": "ImprovedHabitat",
+    "description": "Enhancements made to natural environments to support wildlife and biodiversity, benefiting the community.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "Interoperability",
+    "description": "Increase interoperability between tracking, reunification, and sheltering systems to enhance evacuation capacities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "JurisdictionSize",
+    "description": "The scale or extent of authority or control in a geographic area, affecting evacuation characteristics.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicFactors"
+  },
+  {
+    "label": "LackOfJobsForYoungerResidents",
+    "description": "The city is also concerned about the lack of jobs for younger residents, which may result in them moving out of the city.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "LowerEducationLevels",
+    "description": "Individuals with lower levels of education face practical and bureaucratic hurdles in coping with and recovering from disasters.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "MentalHealthConditions",
+    "description": "Individuals experiencing psychological disorders affecting mood, thinking, and behavior.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Disabilities"
+  },
+  {
+    "label": "MoneySaved",
+    "description": "Households with less money saved may find it hard to find temporary housing.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "HousingConditions"
+  },
+  {
+    "label": "MonitorSocialMedia",
+    "description": "The act of observing social media platforms to identify and correct rumors or inaccurate accounts of a situation.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "TrustInWarningSystems"
+  },
+  {
+    "label": "ParksAndPlaygrounds",
+    "description": "Parks and playgrounds are essential for community resilience, offering recreational spaces and promoting social interaction.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "PeopleOfColor",
+    "description": "Individuals who have faced historical inequities in accessing social and economic benefits affecting their living, learning, working, and social environments.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "PetPopulations",
+    "description": "Groups of domesticated animals that may require special accommodations during emergencies or evacuations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "SpecialConsideration"
+  },
+  {
+    "label": "PrivateSectorServiceProviders",
+    "description": "Private sector service providers are integral to community resilience, offering various services that support daily life and economic stability.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "ReliablePowerSource",
+    "description": "Microgrids provide a reliable source of power after an event that affects the larger grid, ensuring continuous electricity supply.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "RepresentingCommunityNeeds",
+    "description": "Community members advocating for their community's needs in broader resilience efforts.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community",
+    "level3_parent": "CommunityMember"
+  },
+  {
+    "label": "ResilienceJourney",
+    "description": "The process communities undergo to enhance their resilience against shocks and stressors.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "RuralResidents",
+    "description": "People living in rural areas who often travel long distances to access jobs, stores, and essential services, increasing their vulnerability.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "Sinuosity",
+    "description": "The measure of how much a river or stream meanders, impacting flow velocity and flood potential.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "Topography"
+  },
+  {
+    "label": "SocialResilience",
+    "description": "Social resilience refers to the ability of communities to withstand and recover from adverse situations through strong social networks.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "NeighborhoodCohesion"
+  },
+  {
+    "label": "SupplementalAssistance",
+    "description": "Supplemental assistance to jurisdictions in identifying public health, health maintenance, and medical needs of survivors.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "SpecialConsideration"
+  },
+  {
+    "label": "SupportingCommunityMembers",
+    "description": "Directly supporting community members to enhance resilience against various local issues.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "NeighborhoodCohesion"
+  },
+  {
+    "label": "SustainablePlanning",
+    "description": "Sustainable planning involves designing and managing developments to meet present needs without compromising future generations' ability to meet their own needs.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "DevelopmentType"
+  },
+  {
+    "label": "TeachCommunity",
+    "description": "Educate community members about risks and resilience to enhance their understanding and preparedness.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "CommunityAwarenessInitiatives"
+  },
+  {
+    "label": "TransitionArea",
+    "description": "Area between coastal and riverine floodplains analyzed for combined flooding effects.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "TribalLandResidents",
+    "description": "Individuals living on tribal lands who face challenges in accessing jobs, stores, and essential services, contributing to their vulnerability.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "TrustingRelationships",
+    "description": "Building strong, trusting relationships with friends, family, coworkers, and neighbors strengthens social connectedness.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "NeighborhoodCohesion"
+  },
+  {
+    "label": "UrbanFlood",
+    "description": "Flooding in urban areas due to inadequate drainage or heavy rainfall.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "TypesOfFloods"
+  },
+  {
+    "label": "VisitingNurses",
+    "description": "Healthcare professionals who provide medical care to individuals in their homes, often utilized by households during evacuation and displacement.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Household"
+  },
+  {
+    "label": "WaterQualityImprovement",
+    "description": "Measures taken to enhance the quality of water in a community, ensuring it is safe and clean for use.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "WatershedVegetation",
+    "description": "Vegetation found in a watershed area, which can influence water flow and flood risk.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "LandCover"
+  },
+  {
+    "label": "Width",
+    "description": "The horizontal distance across a river or stream, affecting water flow and flood potential.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "Topography"
+  },
+  {
+    "label": "ElderlyCommunityMember",
+    "description": "Older individuals within a community.",
+    "level": 2,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "label": "EmergencySupply",
+    "description": "Items that should be gathered in preparation for a flood.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness"
+  },
+  {
+    "label": "FloodRisk",
+    "description": "The potential for flooding to occur.",
+    "level": 2,
+    "is_parent": false,
+    "level1_parent": "FloodEvent"
+  },
+  {
+    "label": "SmallBusiness",
+    "description": "A business with a small number of employees and low volume of sales.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "EconomicImpact"
+  },
+  {
+    "label": "AlternativeDistribution",
+    "description": "Identifying alternative ways to distribute messaging to ensure it reaches all populations in the community.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "WarningSystem"
+  },
+  {
+    "label": "AreasInhabitedByHomelessPeople",
+    "description": "Geographic areas where homeless individuals reside, which may be unsuitable for living after a disaster.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "Blind",
+    "description": "Individuals who are unable to see due to a complete or significant loss of vision.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Disabilities"
+  },
+  {
+    "label": "ChemicalSensitivities",
+    "description": "Individuals who experience adverse reactions to low levels of chemicals in the environment.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Disabilities"
+  },
+  {
+    "label": "CommunityCenters",
+    "description": "Community centers play a crucial role in enhancing resilience by serving as hubs for social activities and support services.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "CommunityNotification",
+    "description": "Notification process to inform the community about flood risks as specified in FEMA Standard 620.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "WarningTime"
+  },
+  {
+    "label": "CostToCommunity",
+    "description": "Economic impact on the community as a whole due to disasters, resulting in financial loss.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "EconomicImpact",
+    "level3_parent": "EconomicLoss"
+  },
+  {
+    "label": "EconomicImpact",
+    "description": "Financial losses and economic disruptions caused by flooding.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "Impacts"
+  },
+  {
+    "label": "Education",
+    "description": "Education involves providing information and knowledge to build critical connections within the community.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "CommunityAwarenessInitiatives"
+  },
+  {
+    "label": "EvacuationMessaging",
+    "description": "Emergency management officials disseminate clear evacuation messaging to the public for protective actions and priorities.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "EvacuationProcedure"
+  },
+  {
+    "label": "EvacuationPlanningMeeting",
+    "description": "In complex or extended evacuations, the Unified Command conducts a daily evacuation planning meeting to assess and determine the evacuation plan.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "EvacuationRoutesIdentification",
+    "description": "Identify primary motorist and pedestrian evacuation routes with transportation and engineering assistance.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "HardOfHearing",
+    "description": "Individuals who have partial hearing loss but are not completely deaf.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Disabilities"
+  },
+  {
+    "label": "HigherEducationLevels",
+    "description": "Higher levels of education are associated with health and improved ability to communicate and comprehend information, aiding economic resilience.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "HousingConditions",
+    "description": "Quality and stability of housing affecting flood resilience.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "label": "ImmigrantCommunityConcerns",
+    "description": "Organizations addressing the needs and issues of immigrant communities within vulnerable populations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "IndigenousAndNativeAmericanPersons",
+    "description": "Individuals belonging to Indigenous and Native American groups, often facing historical and systemic vulnerabilities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "Lakes",
+    "description": "Lakes are impoundments that occur as both natural and human-constructed features.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "LivingShoreline",
+    "description": "A natural approach using plants, sand, and rock to stabilize the shoreline and reduce coastal flood risk and erosion.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "TypesOfFloods",
+    "level2_parent": "CoastalFlood"
+  },
+  {
+    "label": "LocalPrecipitationPatterns",
+    "description": "Rainfall characteristics affecting flood likelihood in a region.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "EnvironmentalContexts"
+  },
+  {
+    "label": "LossOfSchoolDays",
+    "description": "Children may lose precious school days due to flood-related disruptions.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "SocialImpact"
+  },
+  {
+    "label": "MassCarePhase",
+    "description": "Time related to pre- and post-impact care during a flood event.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "WarningTime"
+  },
+  {
+    "label": "Outreach",
+    "description": "Outreach refers to efforts to engage and inform the community, considering the whole community in planning.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "CommunityAwarenessInitiatives"
+  },
+  {
+    "label": "PersistentPoverty",
+    "description": "Persistent poverty refers to the continuous state of poverty experienced by individuals or communities over an extended period, affecting quality of life and well-being.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Poverty"
+  },
+  {
+    "label": "PersonsAffectedByPoverty",
+    "description": "Individuals adversely affected by persistent poverty, often facing socioeconomic vulnerabilities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "RailTransportation",
+    "description": "Transportation via rail systems, such as Amtrak, commuter trains, and streetcars.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "TransportationOption"
+  },
+  {
+    "label": "ResidentsWithoutACar",
+    "description": "Individuals who do not have access to a personal vehicle, potentially affecting their mobility and access to resources.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "RiverFlood",
+    "description": "Overflow of riverbanks due to excessive rainfall or snowmelt.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "TypesOfFloods"
+  },
+  {
+    "label": "SpeedUpRecovery",
+    "description": "Efforts made to accelerate the process of returning to normalcy after a flood event.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PostFloodRecovery",
+    "level3_parent": "Priority"
+  },
+  {
+    "label": "StreamFlow",
+    "description": "The movement of water within a stream or river channel, contributing to flooding in changing environments.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "FloodEvent",
+    "level2_parent": "FloodCharacteristic"
+  },
+  {
+    "label": "Strengthening",
+    "description": "Enhancing the resilience and robustness of infrastructure and communities post-flood.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PostFloodRecovery",
+    "level3_parent": "RecoveryPhase"
+  },
+  {
+    "label": "StrongerBuildings",
+    "description": "Buildings constructed with materials and designs to withstand flood forces and minimize damage.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "FloodEvent",
+    "level2_parent": "FloodCharacteristic"
+  },
+  {
+    "label": "TabletopExercises",
+    "description": "Jurisdictions can use tabletop exercises to improve evacuation plans through simulated scenarios.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "TrustInWarningSystems",
+    "description": "The level of public confidence in flood warning and alert systems.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "CommunityResilienceMeasures"
+  },
+  {
+    "label": "VehicleTowSupport",
+    "description": "Initiate vehicle tow and breakdown support along evacuation routes.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "Vulnerability",
+    "description": "Understanding vulnerability involves evaluating community systems' characteristics and interdependencies that may make them susceptible to impacts from shocks.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "SocialImpact"
+  },
+  {
+    "label": "CommunicationChallenge",
+    "description": "Difficulties encountered in conveying information effectively.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "label": "DangerFactor",
+    "description": "Aspects that contribute to the danger posed by a flood.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "FloodEvent"
+  },
+  {
+    "label": "Elevation",
+    "description": "The height above sea level.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "EnvironmentalContexts"
+  },
+  {
+    "label": "EvacuationResource",
+    "description": "Resources available to assist in evacuating during a flood.",
+    "level": 3,
+    "is_parent": true,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness"
+  },
+  {
+    "label": "PersonWithDisability",
+    "description": "Individuals with physical or mental impairments.",
+    "level": 2,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "label": "SocialNetwork",
+    "description": "The web of relationships and interactions within a community.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "CommunityResilienceMeasures"
+  },
+  {
+    "label": "AccessibleVehicles",
+    "description": "Vehicles equipped to accommodate individuals with disabilities, ensuring inclusive evacuation processes.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "AirTransportation",
+    "description": "Transportation through air carriers, including commercial and military air carriers.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "TransportationOption"
+  },
+  {
+    "label": "CommunityAssociations",
+    "description": "Organizations within a community that assist in evacuation efforts, such as household pets and livestock evacuation.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "CriticalInfrastructure",
+    "description": "Infrastructure that is essential for the functioning of a society and economy, potentially affected by flood risks.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "InfrastructuralImpact"
+  },
+  {
+    "label": "DisasterInformation",
+    "description": "Information provided to communities before, during, and after a disaster to enhance preparedness and response.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "WarningSystem"
+  },
+  {
+    "label": "DiscriminatoryActions",
+    "description": "Historical and ongoing patterns of discriminatory political, economic, and social actions disproportionately impact underserved communities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "SocialImpact"
+  },
+  {
+    "label": "DownriverFlooding",
+    "description": "Flooding that occurs downstream, often impacting areas away from the initial storm or flood source.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "TypesOfFloods",
+    "level2_parent": "RiverFlood"
+  },
+  {
+    "label": "EmergencyKit",
+    "description": "A collection of essential items kept ready for use in case of an emergency, available at home, work, and in the car.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Family"
+  },
+  {
+    "label": "EnvironmentalManagement",
+    "description": "Environmental management refers to the practices and processes used to manage human impact on the environment, ensuring sustainable development.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "DevelopmentType"
+  },
+  {
+    "label": "FloodAftermath",
+    "description": "The condition of homes and areas affected by flooding, such as being flooded and growing moldy.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "FloodEvent",
+    "level2_parent": "FloodBehavior"
+  },
+  {
+    "label": "FloodDataUpdateNeeds",
+    "description": "The requirements for updating flood-related data to reflect current conditions and risks in a community.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "FloodPhases",
+    "description": "Distinct stages of flood management and response activities.",
+    "level": 1,
+    "is_parent": true
+  },
+  {
+    "label": "HomelessPopulation",
+    "description": "Individuals without permanent housing who may face challenges in disaster shelters.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "SocialImpact"
+  },
+  {
+    "label": "InitialNotification",
+    "description": "The first activity is notifying people, systems, and resources to establish incident command and management structures.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "EvacuationProcedure"
+  },
+  {
+    "label": "Injuries",
+    "description": "Physical harm or damage to a person's body caused by external force or violence.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "HealthImpact",
+    "level3_parent": "HealthRisk"
+  },
+  {
+    "label": "LackOfAffordableHousing",
+    "description": "The absence of housing options that are financially accessible to individuals or families with low income, affecting their living conditions.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "HousingConditions"
+  },
+  {
+    "label": "LandCover",
+    "description": "Surface characteristics influencing water runoff and absorption.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "EnvironmentalContexts"
+  },
+  {
+    "label": "LanguageBarriers",
+    "description": "Communication challenges that hinder flood preparedness and response.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "label": "MassCareCoordination",
+    "description": "Coordinating mass care efforts internally and externally with sheltering/evacuation planning for safe refuge locations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "MassTransitBuses",
+    "description": "Buses used for mass transportation, especially during evacuation operations.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "TransportationOption"
+  },
+  {
+    "label": "OutreachTeams",
+    "description": "Groups coordinated by jurisdictions to provide information and assistance during evacuations and emergencies.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "PlanCompliance",
+    "description": "Ensure plan compliance with Federal and state accessibility requirements for effective evacuation.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "PostFloodRecovery",
+    "description": "Efforts to restore and rebuild communities after a flood event.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "FloodPhases"
+  },
+  {
+    "label": "Reefs",
+    "description": "Natural or artificial underwater structures that help dissipate wave energy, reducing coastal flood risk and erosion.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "TypesOfFloods",
+    "level2_parent": "CoastalFlood"
+  },
+  {
+    "label": "ReunificationSystems",
+    "description": "Helps reunite adults, children, and animals, and assists displaced survivors in establishing contact with family and friends.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "WarningSystem"
+  },
+  {
+    "label": "Roadways",
+    "description": "Transportation infrastructure consisting of roads and highways, crucial for connectivity and mobility.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "InfrastructuralImpact"
+  },
+  {
+    "label": "TrafficFlowManagement",
+    "description": "Managing traffic flow during evacuations to ensure smooth and efficient movement.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "TrainedUnits",
+    "description": "Specialized groups like the Sheriff\u2019s Posse and Horseman\u2019s Association that assist in evacuation operations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "UnderservedPopulations",
+    "description": "Populations that lack adequate access to resources and services, making them more vulnerable to shocks and stressors.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "Watershed",
+    "description": "Watershed features impact the intensity, timing, and frequency of flooding.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "Zoning",
+    "description": "Guidelines for what kinds of uses and development can occur in specific areas to spur sustainable development or limit risk from hazards.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "DevelopmentType"
+  },
+  {
+    "label": "EmergencyResponder",
+    "description": "Individuals or teams responsible for providing assistance during emergencies.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "CommunityResilienceMeasures"
+  },
+  {
+    "label": "Priority",
+    "description": "Key focus areas during the recovery phase.",
+    "level": 3,
+    "is_parent": true,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PostFloodRecovery"
+  },
+  {
+    "label": "Age",
+    "description": "Age-related factors influencing vulnerability to flood impacts.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "label": "BuildingResilience",
+    "description": "The process of enabling individuals, communities, and organizations to better withstand disruptions and improve their systems and situations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "ClearlyDefiningZones",
+    "description": "The process of establishing and communicating specific areas for evacuation or shelter during emergencies.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "CommunityAwarenessInitiatives"
+  },
+  {
+    "label": "CoastalAreas",
+    "description": "Coastal areas are regions where land meets the ocean, and they are highly vulnerable to natural disasters.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicFactors"
+  },
+  {
+    "label": "CommunityWarningSystem",
+    "description": "A system established, publicized, and periodically tested by jurisdictions to warn communities about potential risks or emergencies.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "TrustInWarningSystems"
+  },
+  {
+    "label": "CompoundingDisaster",
+    "description": "A combination of events occurring simultaneously, leading to impacts exceeding the sum of individual events, like a tropical storm during a public health crisis.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "DisabilityServices",
+    "description": "Organizations that address disability and access and functional needs within vulnerable populations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "EvacuationCompliance",
+    "description": "Adherence to evacuation orders, which can be increased by co-evacuating people with their animals.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "SocialImpact"
+  },
+  {
+    "label": "EvacuationSupportContracts",
+    "description": "Federal evacuation support resources include evacuation support contracts and decision support tools.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "EvacueeTracking",
+    "description": "Tracking evacuees as part of evacuation operations based on jurisdictional capacities and resource needs.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "FlashFlood",
+    "description": "Rapid flooding following intense rainfall or dam failure, often with little warning.",
+    "level": 2,
+    "is_parent": false,
+    "level1_parent": "TypesOfFloods"
+  },
+  {
+    "label": "FloodplainManagementTool",
+    "description": "A strategy used by communities to manage floodplains and limit development that increases flood risk.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "GeographicRegions",
+    "description": "Areas defined by geographical boundaries that can be affected by incidents and evacuations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicFactors"
+  },
+  {
+    "label": "Harbor",
+    "description": "A geographic area where stormwater runoff is reduced, potentially affecting flooding and pollution levels.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "HomeboundPopulations",
+    "description": "Individuals who are unable to leave their homes due to physical or other limitations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "MainstreamMediaAccess",
+    "description": "Lack of access to radio, television, or the internet can hinder communication through mainstream media sources.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "CommunicationChallenge"
+  },
+  {
+    "label": "MobilizationPhase",
+    "description": "Time when potential impacts of a flood are expected within 96 hours.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "WarningTime"
+  },
+  {
+    "label": "ResilienceEvaluation",
+    "description": "The process of assessing the effectiveness of resilience measures implemented by communities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "RoadDamage",
+    "description": "Disasters cause damage to roads, affecting transportation and infrastructure.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "InfrastructuralImpact"
+  },
+  {
+    "label": "SociallyVulnerable",
+    "description": "Individuals or groups that are at greater risk due to social factors such as poverty, discrimination, or lack of access to resources.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "StormSurge",
+    "description": "An abnormal rise of water generated by a storm, over and above the predicted astronomical tides.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "TypesOfFloods",
+    "level2_parent": "CoastalFlood"
+  },
+  {
+    "label": "StrugglingFamilies",
+    "description": "Families facing economic difficulties, often at risk of falling deeper into poverty without support.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Poverty"
+  },
+  {
+    "label": "TypesOfFloods",
+    "description": "Categories of flooding events based on their origin and characteristics.",
+    "level": 1,
+    "is_parent": true
+  },
+  {
+    "label": "Family",
+    "description": "A household unit that prepares for floods.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "CommunityResilienceMeasures"
+  },
+  {
+    "label": "FloodBehavior",
+    "description": "The characteristics and patterns of flood occurrence and impact.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "FloodEvent"
+  },
+  {
+    "label": "Household",
+    "description": "A domestic unit consisting of members who live together.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "CommunityResilienceMeasures"
+  },
+  {
+    "label": "RecoveryStrategy",
+    "description": "Plans or actions aimed at restoring normalcy after a flood.",
+    "level": 3,
+    "is_parent": true,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PostFloodRecovery"
+  },
+  {
+    "label": "AccessibleMeetingPlaces",
+    "description": "Buildings and neighborhoods designed to be accessible to people with disabilities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Disabilities"
+  },
+  {
+    "label": "AnimalEvacuationCoordination",
+    "description": "Information and coordination for evacuating animals, including household pets and service animals.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "CoastalBusinessLosses",
+    "description": "Financial losses experienced by businesses located in coastal areas due to disasters.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "EconomicImpact",
+    "level3_parent": "EconomicLoss"
+  },
+  {
+    "label": "CoastalFlood",
+    "description": "Inundation caused by storm surge or coastal processes along ocean or estuarine shorelines.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "TypesOfFloods"
+  },
+  {
+    "label": "CoastalVulnerability",
+    "description": "Areas susceptible to flooding, erosion, and other hazards due to their proximity to the coast.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "CombinedImpacts",
+    "description": "The cumulative effect of damage, losses, and disruption over time, which is more severe than individual occurrences.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "InfrastructuralImpact"
+  },
+  {
+    "label": "DestroyedProperty",
+    "description": "Property that is completely ruined or rendered unusable due to disasters, resulting in economic loss.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "EconomicImpact",
+    "level3_parent": "EconomicLoss"
+  },
+  {
+    "label": "DevelopmentStandards",
+    "description": "Guidelines and criteria for the planning and construction of buildings and infrastructure.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "DevelopmentType"
+  },
+  {
+    "label": "DisasterArea",
+    "description": "A geographic region affected by a natural or man-made disaster, requiring emergency response and recovery efforts.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "EmergencyResponseCosts",
+    "description": "Expenses incurred during immediate actions taken to manage and mitigate the effects of a disaster.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "EconomicImpact",
+    "level3_parent": "EconomicLoss"
+  },
+  {
+    "label": "EvacuatingJurisdictions",
+    "description": "Areas responsible for organizing evacuation during a flood response phase.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "DuringFloodResponse",
+    "level3_parent": "ImmediateAction"
+  },
+  {
+    "label": "GeneralPopulationShelters",
+    "description": "Shelters designated for the general population during floods, whose status affects infrastructural response.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "InfrastructuralImpact"
+  },
+  {
+    "label": "GeographicFactors",
+    "description": "Location-specific attributes impacting flood risk and dynamics.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "EnvironmentalContexts"
+  },
+  {
+    "label": "HouseholdPets",
+    "description": "Animals kept for companionship within a household, considered in disaster planning and response.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Household"
+  },
+  {
+    "label": "Impacts",
+    "description": "Consequences and effects resulting from flood events.",
+    "level": 1,
+    "is_parent": true
+  },
+  {
+    "label": "IncomeInequality",
+    "description": "Income inequality refers to the uneven distribution of income within a population, which can exacerbate poverty and socioeconomic vulnerabilities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Poverty"
+  },
+  {
+    "label": "JurisdictionalCoordination",
+    "description": "Mechanisms to coordinate evacuation efforts across different jurisdictional boundaries.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "LatinoPersons",
+    "description": "Individuals of Latin American origin or descent, often facing socioeconomic vulnerabilities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "MinorityPopulations",
+    "description": "Groups that are racially, ethnically, or culturally distinct from the majority population, often facing systemic barriers.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "PopulationAssessment",
+    "description": "Maintaining an accurate population assessment helps a jurisdiction understand community needs and estimate resources for protective action operations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "Poverty",
+    "description": "Economic disadvantage that heightens vulnerability to flooding.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "label": "PreFloodPreparedness",
+    "description": "Activities and measures taken to prepare for potential flooding events.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "FloodPhases"
+  },
+  {
+    "label": "ResilienceGoals",
+    "description": "Objectives set by communities to improve their resilience against potential threats and challenges.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "ReunificationPoints",
+    "description": "Designated locations for families to reunite in case an evacuation occurs while they are separated.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "Revitalization",
+    "description": "Reviving and renewing the economic and social aspects of communities affected by flooding.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PostFloodRecovery",
+    "level3_parent": "RecoveryPhase"
+  },
+  {
+    "label": "TrafficSignalTimingAdjustment",
+    "description": "Adjust traffic signal timing to expedite outbound traffic flow during evacuation.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "TrainingAndExercises",
+    "description": "Organizations should train, exercise, and communicate the evacuation plan to ensure preparedness.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "ZeroHour",
+    "description": "The time at which the evacuation operation must stop due to unsafe conditions from the impacts of a threat or hazard.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "EvacuationProcedure"
+  },
+  {
+    "label": "EvacuationProcedure",
+    "description": "Steps taken to evacuate people safely during a flood.",
+    "level": 3,
+    "is_parent": true,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness"
+  },
+  {
+    "label": "HealthRisk",
+    "description": "Potential health issues that arise due to flooding.",
+    "level": 3,
+    "is_parent": true,
+    "level1_parent": "Impacts",
+    "level2_parent": "HealthImpact"
+  },
+  {
+    "label": "WarningSystem",
+    "description": "Systems used to alert communities about impending floods.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "CommunityResilienceMeasures"
+  },
+  {
+    "label": "WarningTime",
+    "description": "The amount of time available to warn communities before a flood.",
+    "level": 3,
+    "is_parent": true,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness"
+  },
+  {
+    "label": "BusinessShutdown",
+    "description": "Temporary closure of businesses for weeks or months due to disasters, causing economic loss.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "EconomicImpact",
+    "level3_parent": "EconomicLoss"
+  },
+  {
+    "label": "ClearMessaging",
+    "description": "Messages with clear, plain language terms understandable by all members of the community during a crisis.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "WarningSystem"
+  },
+  {
+    "label": "CommunityEngagementPlan",
+    "description": "A plan outlining the purpose, benefits, and methods of engaging community members in resilience efforts.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "ContraflowOperations",
+    "description": "Implement contraflow operations if authorized, to manage traffic flow during evacuation.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "MinimumElevationRequirements",
+    "description": "Regulations specifying the lowest allowable elevation for structures to mitigate flood risk.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "Elevation"
+  },
+  {
+    "label": "ProtectProperty",
+    "description": "Actions taken to prevent damage to buildings and possessions during or after a flood incident.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "DuringFloodResponse",
+    "level3_parent": "ImmediateAction"
+  },
+  {
+    "label": "TimelyRestoration",
+    "description": "The prompt restoration of infrastructure and services after a flood incident.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PostFloodRecovery",
+    "level3_parent": "RecoveryPhase"
+  },
+  {
+    "label": "Topography",
+    "description": "Physical landscape features affecting flood behavior and risk.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "EnvironmentalContexts"
+  },
+  {
+    "label": "WarningAvailability",
+    "description": "The time when a warning is available before an incident, such as a hurricane or tornado.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "WarningTime"
+  },
+  {
+    "label": "DevelopmentType",
+    "description": "Types of human development such as residential, commercial, etc.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "EnvironmentalContexts"
+  },
+  {
+    "label": "FloodCharacteristic",
+    "description": "Specific features or attributes of a flood type.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "FloodEvent"
+  },
+  {
+    "label": "RecoveryPhase",
+    "description": "The period following a flood during which recovery efforts are made.",
+    "level": 3,
+    "is_parent": true,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PostFloodRecovery"
+  },
+  {
+    "label": "SpecialConsideration",
+    "description": "Specific needs or actions required for certain groups.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "label": "AsianAmericansAndPacificIslanders",
+    "description": "Individuals of Asian or Pacific Islander descent, often facing unique socioeconomic vulnerabilities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "CommunityAwarenessInitiatives",
+    "description": "Programs aimed at educating the public about flood risks and safety measures.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "CommunityResilienceMeasures"
+  },
+  {
+    "label": "EmergencyManagementOfficials",
+    "description": "Individuals responsible for making coordinated decisions for protective actions and priorities during emergencies.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EmergencyResponder"
+  },
+  {
+    "label": "EnvironmentalContexts",
+    "description": "Natural and built environment factors influencing flood risk.",
+    "level": 1,
+    "is_parent": true
+  },
+  {
+    "label": "EvacuationPlan",
+    "description": "A strategy developed by households to ensure safety and continuity of care during evacuation and displacement.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Household"
+  },
+  {
+    "label": "Floodway",
+    "description": "Areas determined through riverine flood modeling analysis, often extending into coastal floodplains.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "KonaStorm",
+    "description": "A type of cyclone that can cause flooding, particularly in Hawaii.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "FloodEvent",
+    "level2_parent": "FloodCharacteristic"
+  },
+  {
+    "label": "PoliticalSubdivision",
+    "description": "Administrative divisions within a larger area, such as states or provinces, used for governance and organization.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "PropertyDestruction",
+    "description": "Disasters destroy property, leading to significant infrastructural impacts.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "InfrastructuralImpact"
+  },
+  {
+    "label": "RecoveryDelay",
+    "description": "Worse losses and bigger impacts mean it takes longer to recover from disasters.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "SocialImpact"
+  },
+  {
+    "label": "ResiliencePlanning",
+    "description": "Partnering with communities on resilience planning and implementation efforts to strengthen resilience.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "SocialNetwork"
+  },
+  {
+    "label": "ResiliencePolicies",
+    "description": "Strategies and regulations implemented by communities to enhance their resilience.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "ReturnToNormal",
+    "description": "The process of restoring conditions to their pre-disaster state after a flood event.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PostFloodRecovery",
+    "level3_parent": "RecoveryPhase"
+  },
+  {
+    "label": "StringentBuildingRegulations",
+    "description": "Regulations adopted by some communities to prevent placement of structural fill within certain flood-prone areas.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "TimelyThreatInformation",
+    "description": "Providing up-to-date information about potential dangers to the community.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "CommunityAwarenessInitiatives"
+  },
+  {
+    "label": "WatershedApproach",
+    "description": "A method to develop a complete, consistent, and connected flood engineering analysis within a watershed.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "CommunityMember",
+    "description": "Individuals within a community who respond to flood warnings.",
+    "level": 3,
+    "is_parent": true,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "NeighborhoodCohesion",
+    "description": "The sense of solidarity and connectedness within a neighborhood.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "CommunityResilienceMeasures"
+  },
+  {
+    "label": "TransportationOption",
+    "description": "Means of transport available for evacuation.",
+    "level": 3,
+    "is_parent": true,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness"
+  },
+  {
+    "label": "BusinessEnterprises",
+    "description": "Business enterprises, including small or local businesses, are integral parts of the community, contributing to economic resilience.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "ElevatedHomes",
+    "description": "Homes built above ground level to reduce flood risk and damage during flood events.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "FloodEvent",
+    "level2_parent": "FloodCharacteristic"
+  },
+  {
+    "label": "EnvironmentallySensitiveAreas",
+    "description": "Areas that are ecologically fragile or important, where development is restricted to protect environmental quality.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "Evacuees",
+    "description": "Individuals who are displaced from their homes due to emergencies or disasters, requiring temporary shelter and assistance.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "FunctionalNeedsFacilities",
+    "description": "Facilities that cater to individuals with functional needs, whose status is crucial during flood events.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "InfrastructuralImpact"
+  },
+  {
+    "label": "HealthcareProviders",
+    "description": "Healthcare providers are essential to community resilience, offering medical services and support.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Community"
+  },
+  {
+    "label": "MarginalizedCommunities",
+    "description": "Communities that are excluded or discriminated against, often facing social, economic, and political disadvantages.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "RiverineFloodplain",
+    "description": "Areas subject to flooding from rivers and streams, often analyzed for combined flooding effects with coastal areas.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "FloodEvent",
+    "description": "An occurrence of flooding.",
+    "level": 1,
+    "is_parent": true
+  },
+  {
+    "label": "ImmediateAction",
+    "description": "Actions that should be taken immediately in response to a flood warning.",
+    "level": 3,
+    "is_parent": true,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "DuringFloodResponse"
+  },
+  {
+    "label": "DevelopmentalDisabilities",
+    "description": "Individuals with a group of conditions due to an impairment in physical, learning, language, or behavior areas.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "Disabilities"
+  },
+  {
+    "label": "Disabilities",
+    "description": "Physical or mental impairments affecting flood vulnerability.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "label": "EmergencyPreparedness",
+    "description": "A core element of all-hazards emergency preparedness involves evacuation and shelter-in-place planning.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "HealthOrMedicalNeeds",
+    "description": "Individuals requiring ongoing health support, especially during evacuation and relocation to host areas.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "SpecialConsideration"
+  },
+  {
+    "label": "InsuranceClaims",
+    "description": "Requests for payment from an insurance company for damages incurred, often reduced by adherence to building codes.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "InfrastructuralImpact"
+  },
+  {
+    "label": "MassCare",
+    "description": "Initial evacuee support consists primarily of mass care in respite and congregate evacuee shelters.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "MeetBasicHumanNeeds",
+    "description": "Efforts to ensure access to essentials like food, water, and shelter during or after a flood incident.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "DuringFloodResponse",
+    "level3_parent": "ImmediateAction"
+  },
+  {
+    "label": "ReduceLosses",
+    "description": "Actions taken by communities to minimize the damage and financial impact after a flood.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PostFloodRecovery",
+    "level3_parent": "Priority"
+  },
+  {
+    "label": "ServiceProviders",
+    "description": "Organizations or individuals that offer services to households, potentially aiding during evacuation and displacement scenarios.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "Household"
+  },
+  {
+    "label": "EconomicLoss",
+    "description": "Financial losses incurred due to flooding.",
+    "level": 3,
+    "is_parent": true,
+    "level1_parent": "Impacts",
+    "level2_parent": "EconomicImpact"
+  },
+  {
+    "label": "BlackPersons",
+    "description": "Individuals belonging to the Black racial group, often facing systemic inequities and vulnerabilities.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "FloodingReduction",
+    "description": "Efforts or projects aimed at decreasing the occurrence or severity of flooding in a community.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "HazardousAreas",
+    "description": "Geographic regions prone to natural or man-made hazards, where development is often restricted to ensure safety and environmental protection.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "InfrastructureStatus",
+    "description": "The current condition or state of infrastructure in the context of flood risk.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "InfrastructuralImpact"
+  },
+  {
+    "label": "RescueOperations",
+    "description": "Actions taken by police and firefighters to save people during a flood event.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "FloodEvent",
+    "level2_parent": "FloodBehavior"
+  },
+  {
+    "label": "SaveLives",
+    "description": "The act of preventing loss of human life during or after a flood incident.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "DuringFloodResponse",
+    "level3_parent": "ImmediateAction"
+  },
+  {
+    "label": "SocioeconomicVulnerabilityFactors",
+    "description": "Conditions that increase susceptibility to flood impacts.",
+    "level": 1,
+    "is_parent": true
+  },
+  {
+    "label": "CascadingDisaster",
+    "description": "A primary event followed by a chain of consequences, such as heavy rainfall leading to localized flooding and debris blocking roadways.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "CommunityImpact"
+  },
+  {
+    "label": "CoastalCommunity",
+    "description": "A coastal community is a human settlement located near or along a coastline, often facing unique environmental challenges such as flooding and erosion.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "GeographicArea"
+  },
+  {
+    "label": "CommunityResilienceMeasures",
+    "description": "Strategies to enhance a community's ability to withstand and recover from flood events.",
+    "level": 1,
+    "is_parent": true
+  },
+  {
+    "label": "HospitalEvacuations",
+    "description": "The process of evacuating hospitals in response to flood threats, impacting infrastructure planning.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "InfrastructuralImpact"
+  },
+  {
+    "label": "ImpactPhase",
+    "description": "Time marking the arrival of the flood impact.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PreFloodPreparedness",
+    "level3_parent": "WarningTime"
+  },
+  {
+    "label": "CommunityLeaders",
+    "description": "Individuals in positions of authority within a community who can influence decisions and policies affecting vulnerable populations.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "SocioeconomicVulnerabilityFactors",
+    "level2_parent": "VulnerablePopulation"
+  },
+  {
+    "label": "HighWaterLevels",
+    "description": "Record high water levels in Lake Michigan contributed to major flooding.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "FloodEvent",
+    "level2_parent": "DangerFactor"
+  },
+  {
+    "label": "SevereFlooding",
+    "description": "Severe flooding refers to significant overflow of water onto land, often causing damage and disruption.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "EnvironmentalContexts",
+    "level2_parent": "LocalPrecipitationPatterns"
+  },
+  {
+    "label": "SocialImpact",
+    "description": "Effects of flooding on community dynamics and social structures.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "Impacts"
+  },
+  {
+    "label": "TransferPoint",
+    "description": "Locations where evacuees transfer from initial evacuation modes to other transportation to a reception site or shelter.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "UnifiedEvacuationOrders",
+    "description": "Coordinated directives issued to ensure orderly evacuation during emergencies.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "CommunityAwarenessInitiatives"
+  },
+  {
+    "label": "HostAreas",
+    "description": "Designated areas where displaced residents are temporarily relocated until it is safe to return to their communities.",
+    "level": 4,
+    "is_parent": false,
+    "level1_parent": "FloodPhases",
+    "level2_parent": "PostFloodRecovery",
+    "level3_parent": "RecoveryStrategy"
+  },
+  {
+    "label": "InfrastructuralImpact",
+    "description": "Damage to physical structures and systems due to flooding.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "Impacts"
+  },
+  {
+    "label": "ProtectiveMeasures",
+    "description": "Actions taken to safeguard infrastructure from potential flood impacts.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "InfrastructuralImpact"
+  },
+  {
+    "label": "CommunityImpact",
+    "description": "The effects of floods on communities.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "Impacts"
+  },
+  {
+    "label": "AccessControls",
+    "description": "Implement access controls to close transportation infrastructure deemed unsafe during evacuation.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "CommunityResilienceMeasures",
+    "level2_parent": "EvacuationCapacities"
+  },
+  {
+    "label": "DisasterShelter",
+    "description": "Temporary accommodation provided for individuals affected by disasters, which may present social challenges.",
+    "level": 3,
+    "is_parent": false,
+    "level1_parent": "Impacts",
+    "level2_parent": "SocialImpact"
+  },
+  {
+    "label": "GeographicArea",
+    "description": "A specific location where flood behavior is observed.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "EnvironmentalContexts"
+  },
+  {
+    "label": "VulnerablePopulation",
+    "description": "Groups within the community that are more susceptible to flood impacts.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "SocioeconomicVulnerabilityFactors"
+  },
+  {
+    "label": "EvacuationCapacities",
+    "description": "The ability of a community to efficiently evacuate residents during flood emergencies.",
+    "level": 2,
+    "is_parent": true,
+    "level1_parent": "CommunityResilienceMeasures"
+  }
+]
