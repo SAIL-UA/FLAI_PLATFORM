@@ -1,0 +1,138 @@
+name: flai_platform
+
+services:
+  ##### ALABAMA MAP APP #####
+  alabama-map:
+    image: flai_platform-alabama-map:latest
+    container_name: alabama-map
+    build:
+      context: ./alabama-map
+      dockerfile: Dockerfile
+    ports:
+      - "3001:3001"
+    environment:
+      - NODE_ENV=production
+      - PORT=3001
+      # Connect to Milvus/Neo4j hostnames within the network
+      - MILVUS_HOST=standalone
+      - MILVUS_PORT=19530
+      - NEO4J_URI=bolt://neo4j:7687
+      - POSTGRES_HOST=postgres
+      - POSTGRES_DB=ciroh
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+    env_file:
+      - .env
+    restart: unless-stopped
+    depends_on:
+      - standalone
+      - neo4j
+      - postgres
+    networks:
+      - flai_network
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://localhost:3001/" ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # PostgreSQL with PostGIS
+  postgres:
+    image: postgis/postgis:15-3.4
+    container_name: postgres
+    environment:
+      POSTGRES_DB: ciroh
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - flai_postgres_data:/var/lib/postgresql/data
+    networks:
+      - flai_network
+    restart: unless-stopped
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U postgres" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  ##### NEO4J #####
+  neo4j:
+    image: neo4j:latest
+    container_name: flai_ontology_knowledge_graph
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    environment:
+      - NEO4J_AUTH=neo4j/flai_ontology
+      - NEO4J_PLUGINS=["apoc"]
+      - NEO4J_apoc_export_file_enabled=true
+      - NEO4J_apoc_import_file_enabled=true
+      - NEO4J_apoc_import_file_use__neo4j__config=true
+      - NEO4J_dbms_security_procedures_unrestricted=apoc.*
+      - NEO4J_dbms_security_procedures_allowlist=apoc.*
+      - NEO4J_dbms_routing_enabled=false
+    networks:
+      - flai_network
+
+  ##### MILVUS #####
+  etcd:
+    container_name: flai_ontology_milvus_etcd
+    image: quay.io/coreos/etcd:v3.5.5
+    environment:
+      - ETCD_AUTO_COMPACTION_MODE=revision
+      - ETCD_AUTO_COMPACTION_RETENTION=1000
+      - ETCD_QUOTA_BACKEND_BYTES=4294967296
+      - ETCD_SNAPSHOT_COUNT=50000
+    volumes:
+      - etcd_data:/etcd
+    command: etcd -advertise-client-urls=http://127.0.0.1:2379 -listen-client-urls http://0.0.0.0:2379 --data-dir /etcd
+    networks:
+      - flai_network
+
+  minio:
+    container_name: flai_ontology_milvus_minio
+    image: minio/minio:latest
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    volumes:
+      - minio_data:/minio_data
+    command: minio server /minio_data
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://localhost:9000/minio/health/live" ]
+      interval: 30s
+      timeout: 20s
+      retries: 3
+    networks:
+      - flai_network
+
+  standalone:
+    container_name: flai_ontology_milvus_standalone
+    image: milvusdb/milvus:v2.3.9
+    command: [ "milvus", "run", "standalone" ]
+    environment:
+      ETCD_ENDPOINTS: etcd:2379
+      MINIO_ADDRESS: minio:9000
+    volumes:
+      - milvus_data:/var/lib/milvus
+    ports:
+      - "19530:19530"
+      - "9091:9091"
+    depends_on:
+      - "etcd"
+      - "minio"
+    networks:
+      - flai_network
+
+networks:
+  flai_network:
+    name: flai_network
+
+volumes:
+  etcd_data:
+  minio_data:
+  milvus_data:
+  flai_postgres_data:
