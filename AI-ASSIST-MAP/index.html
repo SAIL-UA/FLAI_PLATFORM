@@ -33,10 +33,15 @@
 
 <body>
     <div id="map"></div>
-    
+
     <!-- Platform Navigation -->
-    <a href="http://localhost:3000" class="fixed top-4 left-4 z-50 bg-white/90 backdrop-blur-md px-4 py-2 rounded-full shadow-lg border border-slate-200 text-slate-700 font-medium text-sm flex items-center gap-2 hover:bg-white hover:text-blue-600 transition-colors">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+    <a href="http://localhost:3000"
+        class="fixed top-4 left-4 z-50 bg-white/90 backdrop-blur-md px-4 py-2 rounded-full shadow-lg border border-slate-200 text-slate-700 font-medium text-sm flex items-center gap-2 hover:bg-white hover:text-blue-600 transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m12 19-7-7 7-7" />
+            <path d="M19 12H5" />
+        </svg>
         Back to Hub
     </a>
 
@@ -138,6 +143,49 @@
                         <select id="svi-factor-select"></select>
                     </div>
                 </div>
+                <button class="accordion-header" data-category="infrastructure">Critical Infrastructure</button>
+                <div class="accordion-panel">
+                    <div class="control-group">
+                        <label>Visible Facilities</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="infra-fire-checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span>Fire/EMS</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="infra-hospital-checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span>Hospitals</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="infra-police-checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span>Police</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="infra-school-public-checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span>Schools (Public)</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="infra-school-private-checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span>Schools (Private)</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="infra-college-checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span>Colleges</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="infra-shelter-checkbox">
+                                <span class="checkbox-custom"></span>
+                                <span>Shelters</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </nav>
@@ -185,6 +233,15 @@
         <div><span class="legend-key" style="background-color: #c0392b;"></span><span>Minor Flood</span></div>
         <div><span class="legend-key" style="background-color: #8e44ad;"></span><span>Moderate Flood</span></div>
         <div><span class="legend-key" style="background-color: #7b2cbf;"></span><span>Major Flood</span></div>
+    </div>
+
+    <div id="infrastructure-legend" class="legend" style="display: none;">
+        <h4>Infrastructure</h4>
+        <div><span class="legend-key" style="background-color: #e74c3c;"></span><span>Fire/EMS</span></div>
+        <div><span class="legend-key" style="background-color: #e91e63;"></span><span>Hospital</span></div>
+        <div><span class="legend-key" style="background-color: #3f51b5;"></span><span>Police</span></div>
+        <div><span class="legend-key" style="background-color: #f1c40f;"></span><span>School</span></div>
+        <div><span class="legend-key" style="background-color: #9c27b0;"></span><span>Shelter</span></div>
     </div>
 
     <div id="modal" class="hidden"><button id="modal-close-btn">&times;</button>

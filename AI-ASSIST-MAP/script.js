@@ -34,6 +34,17 @@ let lastHighlightedData = null;
 let riverGaugeHistoryData = null;
 let riverGaugeForecastData = [];
 
+// --- CRITICAL INFRASTRUCTURE CONFIG ---
+const INFRA_LAYERS = {
+    'infra-fire': { url: 'infra-data/alabama_fire_ems.geojson', color: '#e74c3c', radius: 5, label: 'Fire/EMS' },
+    'infra-hospital': { url: 'infra-data/alabama_hospitals.geojson', color: '#e91e63', radius: 6, label: 'Hospital' },
+    'infra-police': { url: 'infra-data/alabama_police.geojson', color: '#3f51b5', radius: 5, label: 'Police' },
+    'infra-school-public': { url: 'infra-data/alabama_public_schools.geojson', color: '#f1c40f', radius: 4, label: 'Public School' },
+    'infra-school-private': { url: 'infra-data/alabama_private_school.geojson', color: '#f39c12', radius: 4, label: 'Private School' },
+    'infra-college': { url: 'infra-data/alabama_colleges.geojson', color: '#8e44ad', radius: 6, label: 'College' },
+    'infra-shelter': { url: 'infra-data/alabama_shelter.geojson', color: '#9c27b0', radius: 5, label: 'Shelter' }
+};
+
 // --- MAP INITIALIZATION ---
 const map = new mapboxgl.Map({
     container: 'map', style: 'mapbox://styles/mapbox/light-v11',
@@ -240,11 +251,31 @@ function addSourcesAndLayers() {
             'fill-opacity': 0.0      // Totally invisible
         }
     }, 'county-mask-layer');
+
+    // --- INFRASTRUCTURE LAYERS ---
+    Object.keys(INFRA_LAYERS).forEach(layerId => {
+        const config = INFRA_LAYERS[layerId];
+        map.addSource(layerId + '-source', { type: 'geojson', data: config.url });
+        map.addLayer({
+            id: layerId + '-layer',
+            type: 'circle',
+            source: layerId + '-source',
+            paint: {
+                'circle-radius': config.radius,
+                'circle-color': config.color,
+                'circle-stroke-color': '#fff',
+                'circle-stroke-width': 1,
+                'circle-opacity': 0.8
+            },
+            layout: { visibility: 'none' }
+        });
+    });
 }
 
 // --- Interaction Listeners ---
 function setupInteractionListeners() {
-    const clickableLayers = ['precipitation-layer', 'svi-layer', 'river-flood-layer', 'flash-flood-layer', 'forecast-layer', 'river-gauge-history-layer', 'river-gauge-forecast-layer', 'highlight-county-layer-fill'];
+    const infraLayers = Object.keys(INFRA_LAYERS).map(k => k + '-layer');
+    const clickableLayers = ['precipitation-layer', 'svi-layer', 'river-flood-layer', 'flash-flood-layer', 'forecast-layer', 'river-gauge-history-layer', 'river-gauge-forecast-layer', 'highlight-county-layer-fill', ...infraLayers];
     console.log('Clickable layers set:', clickableLayers);
     const popup = new mapboxgl.Popup({ closeButton: false, closeOnClick: false });
 
@@ -324,6 +355,44 @@ function setupInteractionListeners() {
         popup.remove();
         const feature = features[0];
         let content = '';
+
+
+        // Handle Infrastructure Clicks
+        if (feature.layer.id.startsWith('infra-')) {
+            const props = feature.properties;
+            const type = INFRA_LAYERS[feature.layer.id.replace('-layer', '')].label;
+            const name = props.NAME || props.FACNAME || props.COLLEGE || props.SHELTER_NAME || "Unknown Facility";
+            const address = props.ADDRESS || props.E_ADDRESS || props.PHYSICAL_ADDRESS || "No address listed";
+            const city = props.CITY || props.E_CITY || "";
+
+            content = `
+                <h3>${name}</h3>
+                <p class="location">${type}</p>
+                <hr style="border: none; height: 1px; background-color: var(--border-color); margin: 15px 0;">
+                <p><strong>Address</strong></p>
+                <p style="font-size: 1.1em; margin: 5px 0;">${address}</p>
+                <p style="color: #666;">${city}</p>
+            `;
+
+            if (props.TELEPHONE && props.TELEPHONE !== 'NOT AVAILABLE') {
+                content += `
+                    <hr style="border: none; height: 1px; background-color: var(--border-color); margin: 15px 0;">
+                    <p><strong>Contact</strong></p>
+                    <p>${props.TELEPHONE}</p>
+                `;
+            }
+
+            if (props.WEBSITE && props.WEBSITE !== 'NOT AVAILABLE') {
+                content += `
+                    <hr style="border: none; height: 1px; background-color: var(--border-color); margin: 15px 0;">
+                    <p><a href="${props.WEBSITE}" target="_blank" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">Visit Website &rarr;</a></p>
+                `;
+            }
+
+            openModal(content);
+            return;
+        }
+
         switch (feature.layer.id) {
             case 'highlight-county-layer-fill':
                 console.log("CLICKED ON 'highlight-county-layer-fill'");
@@ -495,6 +564,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const riverFloodCheckbox = document.getElementById('river-flood-checkbox');
     const flashFloodCheckbox = document.getElementById('flash-flood-checkbox');
 
+    // Wire up Infrastructure Checkboxes
+    Object.keys(INFRA_LAYERS).forEach(key => {
+        const cb = document.getElementById(key + '-checkbox');
+        if (cb) cb.addEventListener('change', updateMapState);
+    });
+
     accordionHeaders.forEach(header => {
         header.addEventListener('click', () => {
             const currentlyActive = document.querySelector('.accordion-header.active');
@@ -647,14 +722,23 @@ function updateMapState() {
     const activeHeader = document.querySelector('.accordion-header.active');
     const selectedCategory = activeHeader ? activeHeader.dataset.category : null;
 
-    const legends = { forecast: document.getElementById('forecast-legend'), precipitation: document.getElementById('precipitation-legend'), floods: document.getElementById('flood-legend'), svi: document.getElementById('svi-legend'), 'gauge-history': document.getElementById('gauge-history-legend'), 'gauge-forecast': document.getElementById('gauge-forecast-legend') };
+    const legends = {
+        forecast: document.getElementById('forecast-legend'),
+        precipitation: document.getElementById('precipitation-legend'),
+        floods: document.getElementById('flood-legend'),
+        svi: document.getElementById('svi-legend'),
+        'gauge-history': document.getElementById('gauge-history-legend'),
+        'gauge-forecast': document.getElementById('gauge-forecast-legend'),
+        infrastructure: document.getElementById('infrastructure-legend')
+    };
     const layers = {
         forecast: ['forecast-layer'],
         precipitation: ['precipitation-layer'],
         floods: ['river-flood-layer', 'flash-flood-layer'],
         svi: ['svi-layer'],
         'gauge-history': ['river-gauge-history-layer'],
-        'gauge-forecast': ['river-gauge-forecast-layer']
+        'gauge-forecast': ['river-gauge-forecast-layer'],
+        infrastructure: Object.keys(INFRA_LAYERS).map(k => k + '-layer')
     };
 
     for (const category in layers) {
@@ -668,6 +752,10 @@ function updateMapState() {
                     if (category === 'floods') {
                         const checkboxId = layerId.replace('-layer', '-checkbox');
                         visibility = document.getElementById(checkboxId)?.checked ? 'visible' : 'none';
+                    } else if (category === 'infrastructure') {
+                        const key = layerId.replace('-layer', '');
+                        const cb = document.getElementById(key + '-checkbox');
+                        visibility = cb && cb.checked ? 'visible' : 'none';
                     } else {
                         visibility = 'visible';
                     }
