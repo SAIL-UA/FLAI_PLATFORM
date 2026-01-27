@@ -35,7 +35,7 @@ export default function Home() {
       title: "Infographic Studio",
       description: "Automated generation of stakeholder-ready reports and visuals.",
       icon: BarChart3,
-      href: "http://localhost:5173", // External Link to Infographic Module
+      href: "http://localhost:5173/login", // External Link to Infographic Module
       color: "from-orange-500 to-amber-400",
       external: true,
     },

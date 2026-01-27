@@ -580,6 +580,7 @@ document.addEventListener('DOMContentLoaded', () => {
             header.classList.toggle('active');
             header.nextElementSibling.classList.toggle('active');
             updateMapState();
+            closeModal(); // Close any open modal/popup when changing categories
         });
     });
 
