@@ -17,7 +17,11 @@ The entire platform ecosystem (Gateway, Map, Infographics, Knowledge Graph) can 
 ### Quick Start
 1.  **Run the Unified Startup Script**:
     ```bash
-    ./start_all.sh
+    ./start_all.sh # Non-Windows Users
+    ```
+    or, for **WindowsOS users**:
+    ```bash
+    ./start_all_windows.sh # WindowsOS compatible
     ```
     *This script effectively:*
     *   Checks for Docker and starts it if needed.
