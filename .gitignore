@@ -29,3 +29,7 @@ docker-compose.override.yml
 
 # Local Data/Outputs (optional, but good practice to ignore large data)
 # FLAI-ontology_construction-/kg/outputs/
+
+# Environment
+**/.env*
+!**/.env.example
