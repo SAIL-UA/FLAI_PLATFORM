@@ -362,8 +362,8 @@ function setupInteractionListeners() {
             const props = feature.properties;
             const type = INFRA_LAYERS[feature.layer.id.replace('-layer', '')].label;
             const name = props.NAME || props.FACNAME || props.COLLEGE || props.SHELTER_NAME || "Unknown Facility";
-            const address = props.ADDRESS || props.E_ADDRESS || props.PHYSICAL_ADDRESS || "No address listed";
-            const city = props.CITY || props.E_CITY || "";
+            const address = props.ADDRESS || props.E_ADDRESS || props.PHYSICAL_ADDRESS || props.address_1 || "No address listed";
+            const city = props.CITY || props.E_CITY || props.city || "";
 
             content = `
                 <h3>${name}</h3>
