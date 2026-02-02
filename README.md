@@ -14,6 +14,13 @@ The entire platform ecosystem (Gateway, Map, Infographics, Knowledge Graph) can 
 *   **Node.js** (v18+)
 *   **Python** (v3.10+)
 
+### Environment variables
+Set environment variables before running the platform:
+*   **In the `prod` directory (root):** Copy `.env.example` to `.env` and fill in the values (e.g. `GOOGLE_API`, `OPENAI_API_KEY`).
+*   **In the `AI-ASSIST-MAP` directory:** Copy `.env.example` to `.env` and fill in the values (e.g. `GOOGLE_API`).
+
+Each directory has its own `.env.example`; use it as the template for that directory's `.env`.
+
 ### Quick Start
 1.  **Run the Unified Startup Script**:
     ```bash
