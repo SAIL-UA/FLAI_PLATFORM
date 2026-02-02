@@ -72,7 +72,7 @@ async function fetchRiverGaugeHistoryData(year = 2020) {
 
 async function fetchRiverGaugeForecastData() {
     try {
-        const response = await fetch('http://localhost:3001/api/river-gauge-forecast');
+        const response = await fetch((window.MAP_API_BASE || '') + '/api/river-gauge-forecast');
         if (!response.ok) throw new Error(`Network response was not ok: ${response.statusText}`);
 
         riverGaugeForecastData = await response.json();
@@ -88,7 +88,7 @@ async function fetchRiverGaugeForecastData() {
 
 async function fetchForecastData() {
     try {
-        const response = await fetch('http://localhost:3001/api/forecast');
+        const response = await fetch((window.MAP_API_BASE || '') + '/api/forecast');
         if (!response.ok) throw new Error(`Network response was not ok: ${response.statusText}`);
 
         forecastData = await response.json();

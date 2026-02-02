@@ -33,6 +33,35 @@ The entire platform ecosystem (Gateway, Map, Infographics, Knowledge Graph) can 
 2.  **Access the Platform**:
     *   Open your browser to **[http://localhost:3000](http://localhost:3000)**
 
+### Production (single Docker Compose + nginx)
+
+To run the full stack behind nginx with path-based routing (single entry at port 80):
+
+1.  **From the `prod` directory**:
+    ```bash
+    docker compose up --build
+    ```
+    Or in the background: `docker compose up -d --build`
+
+2.  **Access the Platform**:
+    *   Open your browser to **http://localhost** (or http://localhost:80)
+    *   Gateway (hub): `/`
+    *   Flood Map: `/map/`
+    *   Infographics: `/infographics/`
+    *   Knowledge Graph: `/knowledgeGraph/`
+
+3.  **If Postgres already had data**: The Infographics backend needs the database `flood_story_db`. It is created automatically on first Postgres init. If you had an existing Postgres volume, create it manually:
+    ```bash
+    docker compose exec postgres psql -U postgres -c "CREATE DATABASE flood_story_db;"
+    ```
+
+4.  **Container name conflicts**: If you see "The container name ... is already in use", stop and remove the conflicting containers (e.g. from a previous run or from FLAI-ontology_construction-), then run compose again:
+    ```bash
+    docker stop postgres flai_ontology_knowledge_graph 2>/dev/null; docker rm postgres flai_ontology_knowledge_graph 2>/dev/null
+    docker compose up --build
+    ```
+    Or tear down the whole prod stack and start fresh: `docker compose down` then `docker compose up --build`.
+
 ---
 
 ## 🧩 Modules & Services
