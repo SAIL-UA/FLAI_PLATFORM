@@ -21,26 +21,7 @@ Set environment variables before running the platform:
 
 Each directory has its own `.env.example`; use it as the template for that directory's `.env`.
 
-### Quick Start
-1.  **Run the Unified Startup Script**:
-    ```bash
-    ./start_all.sh # Non-Windows Users
-    ```
-    or, for **WindowsOS users**:
-    ```bash
-    ./start_all_windows.sh # WindowsOS compatible
-    ```
-    *This script effectively:*
-    *   Checks for Docker and starts it if needed.
-    *   Starts the **Neo4j Knowledge Graph** container.
-    *   Launches the **Live Flood Map** service.
-    *   Launches the **Infographic Generator** service.
-    *   Launches the **FLAI Gateway** (Hub).
-
-2.  **Access the Platform**:
-    *   Open your browser to **[http://localhost:3000](http://localhost:3000)**
-
-### Production (single Docker Compose + nginx)
+### Startup (single Docker Compose + nginx)
 
 To run the full stack behind nginx with path-based routing (single entry at port 80):
 
@@ -109,7 +90,7 @@ FLAI adopts a **Multi-Module Monolith architecture**, balancing modular developm
 
 ## 🧠 Knowledge Graph Queries
 
-Once you access the **Knowledge Graph** module at `http://localhost:7474`, try running these Cypher commands to explore the ontology:
+Once you access the **Knowledge Graph** module at `http://localhost/knowledgeGraph/browser`, try running these Cypher commands to explore the ontology:
 
 **1. Visualize the Schema**
 ```cypher
