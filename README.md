@@ -48,7 +48,7 @@ To run the full stack behind nginx with path-based routing (single entry at port
     *   Gateway (hub): `/`
     *   Flood Map: `/map/`
     *   Infographics: `/infographics/`
-    *   Knowledge Graph: `/knowledgeGraph/`
+    *   Knowledge Graph: `/knowledgeGraph/browser`
 
 3.  **If Postgres already had data**: The Infographics backend needs the database `flood_story_db`. It is created automatically on first Postgres init. If you had an existing Postgres volume, create it manually:
     ```bash
