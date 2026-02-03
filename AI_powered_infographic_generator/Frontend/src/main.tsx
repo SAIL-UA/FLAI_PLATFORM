@@ -21,7 +21,7 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
     <HelmetProvider>
       {" "}
       {/* Wrap the entire app */}
-      <Router>
+      <Router basename={import.meta.env.BASE_URL.replace(/\/$/, "")}>
         <Routes>
           <Route path="/" element={<><PlatformNavigation /><LandingPage /></>} />
           <Route path="/login" element={<><PlatformNavigation /><Login /></>} />

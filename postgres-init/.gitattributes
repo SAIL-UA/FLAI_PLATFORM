@@ -1,0 +1,2 @@
+# Force LF so init scripts run in Linux containers (no /bin/bash^M)
+* text eol=lf

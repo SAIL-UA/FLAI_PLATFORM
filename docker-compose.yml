@@ -1,12 +1,46 @@
 name: flai_platform
 
 services:
+  ##### NGINX #####
+  nginx:
+    image: nginx:alpine
+    container_name: flai-nginx
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro
+    depends_on:
+      - gateway
+      - alabama-map
+      - infographics-backend
+      - infographics-frontend
+      - neo4j
+    networks:
+      - flai_network
+    restart: unless-stopped
+
+  ##### GATEWAY (Next.js Hub) #####
+  gateway:
+    build:
+      context: ./flai-platform
+      dockerfile: Dockerfile
+      args:
+        - NEXT_PUBLIC_MAP_URL=/map
+        - NEXT_PUBLIC_KNOWLEDGE_GRAPH_URL=/knowledgeGraph/browser
+        - NEXT_PUBLIC_INFографиICS_URL=/infographics/login
+    container_name: flai-gateway
+    environment:
+      - NODE_ENV=production
+    networks:
+      - flai_network
+    restart: unless-stopped
+
   ##### ALABAMA MAP APP #####
   alabama-map:
     image: flai_platform-alabama-map:latest
     container_name: alabama-map
     build:
-      context: ./alabama-map
+      context: ./AI-ASSIST-MAP
       dockerfile: Dockerfile
     ports:
       - "3001:3001"
@@ -40,7 +74,7 @@ services:
   # PostgreSQL with PostGIS
   postgres:
     image: postgis/postgis:15-3.4
-    container_name: postgres
+    container_name: flai_postgres
     environment:
       POSTGRES_DB: ciroh
       POSTGRES_USER: postgres
@@ -49,6 +83,7 @@ services:
       - "5432:5432"
     volumes:
       - flai_postgres_data:/var/lib/postgresql/data
+      - ./postgres-init:/docker-entrypoint-initdb.d:ro
     networks:
       - flai_network
     restart: unless-stopped
@@ -58,10 +93,28 @@ services:
       timeout: 5s
       retries: 5
 
+  ##### CREATE flood_story_db (one-off, idempotent) #####
+  create-flood-story-db:
+    image: postgres:15
+    container_name: flai-create-flood-story-db
+    depends_on:
+      postgres:
+        condition: service_started
+    environment:
+      PGPASSWORD: postgres
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        until pg_isready -h postgres -U postgres; do sleep 1; done
+        psql -h postgres -U postgres -c "CREATE DATABASE flood_story_db" || true
+    restart: "no"
+    networks:
+      - flai_network
+
   ##### NEO4J #####
   neo4j:
     image: neo4j:latest
-    container_name: flai_ontology_knowledge_graph
+    container_name: flai_knowledge_graph
     ports:
       - "7474:7474"
       - "7687:7687"
@@ -126,6 +179,32 @@ services:
       - "minio"
     networks:
       - flai_network
+
+  ##### INFографиICS BACKEND (FastAPI) #####
+  infographics-backend:
+    build:
+      context: ./AI_powered_infographic_generator/Backend
+      dockerfile: Dockerfile
+    container_name: flai-infographics-backend
+    environment:
+      - DATABASE_URL=postgresql://postgres:postgres@postgres:5432/flood_story_db
+    env_file:
+      - .env
+    depends_on:
+      - create-flood-story-db
+    networks:
+      - flai_network
+    restart: unless-stopped
+
+  ##### INFографиICS FRONTEND (Vite build served) #####
+  infographics-frontend:
+    build:
+      context: ./AI_powered_infographic_generator/Frontend
+      dockerfile: Dockerfile
+    container_name: flai-infographics-frontend
+    networks:
+      - flai_network
+    restart: unless-stopped
 
 networks:
   flai_network:

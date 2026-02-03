@@ -57,7 +57,8 @@ export function useChat() {
 
     try {
       // --- Use fetch to call the new backend endpoint ---
-      const response = await fetch('http://localhost:3001/api/chat', { // Adjust URL if needed
+      const base = (typeof window !== 'undefined' && (window as unknown as { MAP_API_BASE?: string }).MAP_API_BASE) || '';
+      const response = await fetch(`${base}/api/chat`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
