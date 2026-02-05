@@ -14,8 +14,13 @@ WORKDIR /app
 # Copy package files first for better caching
 COPY package*.json ./
 
-# Install Node.js dependencies
-RUN npm ci --only=production
+# Install Node.js dependencies (include devDependencies for esbuild to build chat bundle)
+RUN npm ci
+
+# Copy chat source and its dependency (utils.js) then build the chat bundle (creates dist/chat-bundle.js)
+COPY chat/ ./chat/
+COPY utils.js ./
+RUN npm run build:chat
 
 # Copy Python requirements if exists and install
 COPY AI_assistance_map/requirements.txt ./AI_assistance_map/
@@ -34,9 +39,6 @@ COPY precipitation-data/ ./precipitation-data/
 COPY flood-data/ ./flood-data/
 COPY svi-data/ ./svi-data/
 COPY river-gauge-data/ ./river-gauge-data/
-
-# Copy built chat bundle
-COPY dist/ ./dist/
 
 # Copy AI assistance module
 COPY AI_assistance_map/ ./AI_assistance_map/

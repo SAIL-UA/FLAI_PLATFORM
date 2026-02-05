@@ -2,6 +2,6 @@
 file_structure.py
 codebase.py
 processed_queries/
-*.txt
+
 __pycache__/
 assistant_test.py

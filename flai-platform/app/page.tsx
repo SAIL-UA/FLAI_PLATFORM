@@ -6,20 +6,24 @@ import Link from "next/link";
 import clsx from "clsx";
 
 export default function Home() {
+  const mapUrl = process.env.NEXT_PUBLIC_MAP_URL ?? "http://localhost:3001";
+  const knowledgeGraphUrl = process.env.NEXT_PUBLIC_KNOWLEDGE_GRAPH_URL ?? "http://localhost:7474";
+  const infographicsUrl = process.env.NEXT_PUBLIC_INFографиICS_URL ?? "http://localhost:5173/login";
+
   const modules = [
     {
       title: "Live Flood Map",
       description: "Real-time hydrological data, gauge forecasts, and geospatial risk analysis.",
       icon: Map,
-      href: "http://localhost:3001", // External Link to Map Module
+      href: mapUrl,
       color: "from-blue-500 to-cyan-400",
-      external: true,
+      external: !mapUrl.startsWith("/"),
     },
     {
       title: "Social Monitor",
       description: "AI-driven sentiment analysis of public discourse on flood risks.",
       icon: MessageSquare,
-      href: "/social", // Internal Route
+      href: "/social",
       color: "from-purple-500 to-pink-400",
       external: false,
     },
@@ -27,17 +31,17 @@ export default function Home() {
       title: "Knowledge Graph",
       description: "Neuro-symbolic reasoning engine for trusted flood intelligence.",
       icon: Network,
-      href: "http://localhost:7474", // Direct Link to Neo4j
+      href: knowledgeGraphUrl,
       color: "from-emerald-500 to-teal-400",
-      external: true,
+      external: !knowledgeGraphUrl.startsWith("/"),
     },
     {
       title: "Infographic Studio",
       description: "Automated generation of stakeholder-ready reports and visuals.",
       icon: BarChart3,
-      href: "http://localhost:5173/login", // External Link to Infographic Module
+      href: infographicsUrl,
       color: "from-orange-500 to-amber-400",
-      external: true,
+      external: !infographicsUrl.startsWith("/"),
     },
   ];
 

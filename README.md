@@ -14,20 +14,41 @@ The entire platform ecosystem (Gateway, Map, Infographics, Knowledge Graph) can 
 *   **Node.js** (v18+)
 *   **Python** (v3.10+)
 
-### Quick Start
-1.  **Run the Unified Startup Script**:
+### Environment variables
+Set environment variables before running the platform:
+*   **In the `prod` directory (root):** Copy `.env.example` to `.env` and fill in the values (e.g. `GOOGLE_API`, `OPENAI_API_KEY`).
+*   **In the `AI-ASSIST-MAP` directory:** Copy `.env.example` to `.env` and fill in the values (e.g. `GOOGLE_API`).
+
+Each directory has its own `.env.example`; use it as the template for that directory's `.env`.
+
+### Startup (single Docker Compose + nginx)
+
+To run the full stack behind nginx with path-based routing (single entry at port 80):
+
+1.  **From the `prod` directory**:
     ```bash
-    ./start_all.sh
+    docker compose up --build
     ```
-    *This script effectively:*
-    *   Checks for Docker and starts it if needed.
-    *   Starts the **Neo4j Knowledge Graph** container.
-    *   Launches the **Live Flood Map** service.
-    *   Launches the **Infographic Generator** service.
-    *   Launches the **FLAI Gateway** (Hub).
+    Or in the background: `docker compose up -d --build`
 
 2.  **Access the Platform**:
-    *   Open your browser to **[http://localhost:3000](http://localhost:3000)**
+    *   Open your browser to **http://localhost** (or http://localhost:80)
+    *   Gateway (hub): `/`
+    *   Flood Map: `/map/`
+    *   Infographics: `/infographics/`
+    *   Knowledge Graph: `/knowledgeGraph/browser`
+
+3.  **If Postgres already had data**: The Infographics backend needs the database `flood_story_db`. It is created automatically on first Postgres init. If you had an existing Postgres volume, create it manually:
+    ```bash
+    docker compose exec postgres psql -U postgres -c "CREATE DATABASE flood_story_db;"
+    ```
+
+4.  **Container name conflicts**: If you see "The container name ... is already in use", stop and remove the conflicting containers (e.g. from a previous run or from FLAI-ontology_construction-), then run compose again:
+    ```bash
+    docker stop postgres flai_ontology_knowledge_graph 2>/dev/null; docker rm postgres flai_ontology_knowledge_graph 2>/dev/null
+    docker compose up --build
+    ```
+    Or tear down the whole prod stack and start fresh: `docker compose down` then `docker compose up --build`.
 
 ---
 
@@ -69,7 +90,7 @@ FLAI adopts a **Multi-Module Monolith architecture**, balancing modular developm
 
 ## 🧠 Knowledge Graph Queries
 
-Once you access the **Knowledge Graph** module at `http://localhost:7474`, try running these Cypher commands to explore the ontology:
+Once you access the **Knowledge Graph** module at `http://localhost/knowledgeGraph/browser`, try running these Cypher commands to explore the ontology:
 
 **1. Visualize the Schema**
 ```cypher
