@@ -126,8 +126,8 @@ function addSourcesAndLayers() {
 
     map.addLayer({ id: 'background-tint', type: 'background', paint: { 'background-color': MAP_BG_COLOR, 'background-opacity': 0.7 } }, 'land-structure-line');
 
-    map.addSource('precipitation-data', { type: 'geojson', data: `precipitation-data/${months[0]}.geojson` });
-    map.addLayer({ id: 'precipitation-layer', type: 'fill', source: 'precipitation-data', paint: { 'fill-color': ['interpolate', ['linear'], ['coalesce', ['get', 'total_precipitation_inches'], 0], 0, '#ffffcc', 10, '#a1dab4', 25, '#41b6c4', 50, '#2c7fb8', 100, '#253494'], 'fill-opacity': 0.7, 'fill-outline-color': MAP_BG_COLOR }, layout: { visibility: 'none' } });
+    map.addSource('precipitation-data', { type: 'geojson', data: `precipitation-data/${years[0]}/${months[0]}.geojson` });
+    map.addLayer({ id: 'precipitation-layer', type: 'fill', source: 'precipitation-data', paint: { 'fill-color': ['interpolate', ['linear'], ['coalesce', ['get', 'total_precipitation_inches'], 0], 0, '#ffffcc', 2, '#c7e9b4', 5, '#7fcdbb', 8, '#41b6c4', 12, '#2c7fb8', 20, '#253494'], 'fill-opacity': 0.7, 'fill-outline-color': MAP_BG_COLOR }, layout: { visibility: 'none' } });
 
     map.addSource('svi-data', { type: 'geojson', data: 'svi-data/alabama_svi_tracts_master.geojson' });
     map.addLayer({ id: 'svi-layer', type: 'fill', source: 'svi-data', paint: { 'fill-color': ['interpolate', ['linear'], ['coalesce', ['get', 'RPL_THEMES_state'], 0], 0, '#4d9221', 0.5, '#f1b621', 1, '#c51b7d'], 'fill-opacity': 0.75, 'fill-outline-color': MAP_BG_COLOR }, layout: { visibility: 'none' } });
@@ -412,7 +412,12 @@ function setupInteractionListeners() {
                 break;
             case 'precipitation-layer':
                 const precipValue = feature.properties.total_precipitation_inches;
-                content = `<h3>${feature.properties.name}</h3><p>Total Precipitation: <strong>${precipValue.toFixed(2)} in</strong></p>${createVisualizerHTML(precipValue, "precipitation")}`;
+                const currentYear = document.getElementById('precipitation-year-label').textContent;
+                const currentMonth = document.getElementById('month-label').textContent;
+                content = `<h3>${feature.properties.name}</h3>
+                           <p><strong>Period:</strong> ${currentMonth} ${currentYear}</p>
+                           <p>Total Precipitation: <strong>${precipValue.toFixed(2)} in</strong></p>
+                           ${createVisualizerHTML(precipValue, "precipitation")}`;
                 openModal(content);
                 break;
             case 'river-flood-layer':
@@ -612,12 +617,19 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     sviFactorSelect.addEventListener('change', updateSviLayer);
 
-    monthSlider.addEventListener('input', (e) => {
-        const monthName = months[parseInt(e.target.value, 10)];
-        monthLabel.textContent = monthName.charAt(0).toUpperCase() + monthName.slice(1);
-        if (map.getSource('precipitation-data')) map.getSource('precipitation-data').setData(`precipitation-data/${monthName}.geojson`);
-    });
-
+    // Precipitation Controls
+    const precYearSlider = document.getElementById('precipitation-year-slider');
+    const updatePrecipitation = () => {
+        const m = months[parseInt(monthSlider.value)];
+        const y = parseInt(precYearSlider.value);
+        document.getElementById('month-label').textContent = m.charAt(0).toUpperCase() + m.slice(1);
+        document.getElementById('precipitation-year-label').textContent = y;
+        if (map.getSource('precipitation-data')) {
+            map.getSource('precipitation-data').setData(`precipitation-data/${y}/${m}.geojson`);
+        }
+    };
+    monthSlider.addEventListener('input', updatePrecipitation);
+    if (precYearSlider) precYearSlider.addEventListener('input', updatePrecipitation);
     yearSlider.addEventListener('input', (e) => {
         const year = years[parseInt(e.target.value, 10)];
         yearLabel.textContent = year;

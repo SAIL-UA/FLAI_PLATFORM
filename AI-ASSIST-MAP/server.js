@@ -102,7 +102,7 @@ app.get('/api/forecast', async (req, res) => {
     }
 
     try {
-        const geojsonTemplate = JSON.parse(await fs.readFile('precipitation-data/january.geojson', 'utf-8'));
+        const geojsonTemplate = JSON.parse(await fs.readFile('precipitation-data/2020/january.geojson', 'utf-8'));
 
         // Request Imperial units (Fahrenheit, Inches) directly from the API
         const API_BASE_URL = `https://weather.googleapis.com/v1/forecast/days:lookup?days=10&unitsSystem=IMPERIAL&key=${apiKey}`;
