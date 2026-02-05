@@ -20,7 +20,7 @@ app.use((req, res, next) => {
     res.setHeader(
         'Content-Security-Policy',
         "default-src 'self'; " +
-        "connect-src 'self' https://weather.googleapis.com https://api.water.noaa.gov https://api.mapbox.com; " +
+        "connect-src 'self' https://weather.googleapis.com https://api.water.noaa.gov https://api.mapbox.com https://events.mapbox.com; " +
         "script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://api.mapbox.com; " +
         "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://api.mapbox.com; " +
         "font-src 'self' https://fonts.gstatic.com; " +
