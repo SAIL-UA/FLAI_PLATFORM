@@ -32,6 +32,7 @@ app.use((req, res, next) => {
 
 // Serve static files
 app.use(express.static('.'));
+app.use('/map', express.static('.')); // Fix for 404s when accessed via /map proxy
 
 // Helper function to calculate the rough center (centroid) of a county polygon
 function getCentroid(coordinates) {
