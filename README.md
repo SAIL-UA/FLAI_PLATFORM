@@ -43,7 +43,12 @@ To run the full stack behind nginx with path-based routing (single entry at port
     docker compose exec postgres psql -U postgres -c "CREATE DATABASE flood_story_db;"
     ```
 
-4.  **Container name conflicts**: If you see "The container name ... is already in use", stop and remove the conflicting containers (e.g. from a previous run or from FLAI-ontology_construction-), then run compose again:
+4.  **Populate Map Data (Crucial for AI Assistant)**: To enable the Map's AI to answer questions about river gauges and infrastructure, populate the database:
+    ```bash
+    docker exec -it alabama-map /bin/bash -c ".venv/bin/python3 AI_assistance_map/collected_data_db/populate_db.py"
+    ```
+
+5.  **Container name conflicts**: If you see "The container name ... is already in use", stop and remove the conflicting containers (e.g. from a previous run or from FLAI-ontology_construction-), then run compose again:
     ```bash
     docker stop postgres flai_ontology_knowledge_graph 2>/dev/null; docker rm postgres flai_ontology_knowledge_graph 2>/dev/null
     docker compose up --build
