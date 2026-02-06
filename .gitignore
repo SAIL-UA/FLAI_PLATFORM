@@ -33,3 +33,4 @@ docker-compose.override.yml
 # Environment
 **/.env*
 !**/.env.example
+getFloodContext 1.ipynb
