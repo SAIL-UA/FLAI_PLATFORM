@@ -7,9 +7,11 @@ An interactive map for visualizing weather data, flood forecasts, and social vul
 - **Weather Forecast**: 10-day precipitation forecast from Google Weather API
 - **River Gauge Status**: 3-day river level forecasts from NOAA with flood status indicators
 - **Live River Gauges**: Real-time water level and flow data from USGS
+- **Critical Infrastructure**: Hospitals, schools, emergency services, and shelters
+- **Land Cover Analysis**: Vegetation, urban development, and water coverage statistics
 - **Historical Data**: Precipitation history, flood events, and river gauge history (2020-2025)
 - **Social Vulnerability Index (SVI)**: CDC/ATSDR vulnerability data by census tract
-- **AI Chat Assistant**: Natural language queries about flood risk and weather data
+- **AI Chat Assistant**: Natural language queries about flood risk, weather, river gauges, infrastructure, and land cover
 
 ## Prerequisites
 
@@ -146,7 +148,18 @@ curl -X POST http://localhost:3001/api/chat \
 | River Gauges (Live) | Real-time water levels and flow | USGS API |
 | River Gauge History | Annual average water levels (2020-2025) | Local GeoJSON |
 | River Gauge Status | 3-day flood forecasts | NOAA NWPS API |
+| Critical Infrastructure | Hospitals, Schools, Police/Fire, Shelters | Local GeoJSON (HIFLD) |
+| Land Cover | Forect, Urban, Agriculture, Water, etc. | Local GeoJSON (NLCD) |
 | Social Vulnerability | CDC SVI by census tract | Local GeoJSON |
+
+## Database Setup
+
+**Crucial Step for AI Assistant**: To enable the chat bot to answer questions about the map data (river gauges, infrastructure, etc.), you must populate the database after starting the containers.
+
+```bash
+# Populate the Postgres database with map layers
+docker exec -it alabama-map /bin/bash -c ".venv/bin/python3 AI_assistance_map/collected_data_db/populate_db.py"
+```
 
 ## Development
 
