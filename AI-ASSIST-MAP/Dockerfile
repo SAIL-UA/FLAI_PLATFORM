@@ -25,7 +25,7 @@ RUN npm run build:chat
 # Copy Python requirements if exists and install
 COPY AI_assistance_map/requirements.txt ./AI_assistance_map/
 RUN python3 -m venv .venv && \
-    .venv/bin/pip install --no-cache-dir -r AI_assistance_map/requirements.txt || true
+    .venv/bin/pip install --no-cache-dir -r AI_assistance_map/requirements.txt
 
 # Copy application files
 COPY server.js ./

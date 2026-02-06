@@ -296,6 +296,9 @@ def extract_coordinates(user_query, maps_client, openai_api_key):
 
 def execute_query(conn, query, params=None, fetch=False):
     """Execute a SQL query with optional parameters."""
+    if not conn:
+        print("Warning: Database connection is None. Skipping query.", file=sys.stderr)
+        return None
     cur = conn.cursor()
     try:
         if params:
@@ -350,6 +353,8 @@ def get_precipitation_history(connection, fips_code):
         ORDER BY year, month;
     """
     results = execute_query(connection, query, params=(fips_code,), fetch=True)
+    if not results:
+        return []
     return [
         {"year": row[0], "month": row[1], "precipitation_in": float(row[2])}
         for row in results
@@ -417,6 +422,57 @@ def get_flood_history(connection, fips_code, maps_client, user_lat, user_lon):
         event_list.append(event_details)
 
     return event_list
+
+def get_river_gauge_data(connection, fips_code):
+    """
+    Retrieves river gauge data for the county using spatial join.
+    """
+    query = """
+        SELECT g.siteName, g.year, g.gageHeight, g.discharge
+        FROM flai.TBLRiverGauge g
+        JOIN flai.TCLCounties c ON ST_Intersects(ST_Transform(g.geometry, 5070), c.geometry)
+        WHERE c.fips_county_code = %s
+        ORDER BY g.year DESC, g.gageHeight DESC
+        LIMIT 20;
+    """
+    results = execute_query(connection, query, params=(fips_code,), fetch=True)
+    if not results: return []
+    return [
+        {"site_name": row[0], "year": row[1], "gage_height_ft": float(row[2]) if row[2] else None, "discharge_cfs": float(row[3]) if row[3] else None}
+        for row in results
+    ]
+
+def get_infrastructure_data(connection, fips_code):
+    """
+    Retrieves critical infrastructure for the county using spatial join.
+    """
+    query = """
+        SELECT i.name, i.category, i.address, i.city
+        FROM flai.TBLInfrastructure i
+        JOIN flai.TCLCounties c ON ST_Intersects(ST_Transform(i.geometry, 5070), c.geometry)
+        WHERE c.fips_county_code = %s
+        LIMIT 50;
+    """
+    results = execute_query(connection, query, params=(fips_code,), fetch=True)
+    if not results: return []
+    return [
+        {"name": row[0], "category": row[1], "address": row[2], "city": row[3]}
+        for row in results
+    ]
+
+def get_land_cover_data(connection, fips_code):
+    """
+    Retrieves land cover classification stats for the county.
+    """
+    query = """
+        SELECT l.classification
+        FROM flai.TBLLandCover l
+        JOIN flai.TCLCounties c ON l.name = c.County
+        WHERE c.fips_county_code = %s;
+    """
+    results = execute_query(connection, query, params=(fips_code,), fetch=True)
+    if not results: return None
+    return results[0][0] # Returns the JSONB object directly
 
 
 def get_svi_data(connection, fips_code, release_year=2022):
@@ -750,7 +806,10 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
             "precipitation_history": get_precipitation_history(connection, fips_code),
             "precipitation_forecast": precipitation_forecast,
             "flood_event_history": get_flood_history(connection, fips_code, maps_client, lat, lon),
-            "social_vulnerability_index": get_svi_data(connection, fips_code, release_year=2022)
+            "social_vulnerability_index": get_svi_data(connection, fips_code, release_year=2022),
+            "river_gauges": get_river_gauge_data(connection, fips_code),
+            "critical_infrastructure": get_infrastructure_data(connection, fips_code),
+            "land_cover": get_land_cover_data(connection, fips_code)
         }
 
         enriched_data.append(location_context)
@@ -891,7 +950,7 @@ def main_script_logic(user_query):
     PG_USER = os.getenv("POSTGRES_USER")
     PG_PASS = os.getenv("POSTGRES_PASSWORD")
     OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
-    GOOGLE_MAPS_API_KEY = os.getenv("GOOGLE_MAPS_API_KEY")
+    GOOGLE_MAPS_API_KEY = os.getenv("GOOGLE_MAPS_API_KEY") or os.getenv("GOOGLE_API")
 
     # Initialize clients
     try:
@@ -910,7 +969,8 @@ def main_script_logic(user_query):
         )
     except Exception as e:
         print(f"Database connection error: {e}", file=sys.stderr)
-        return None
+        # Proceed without DB, but some data will be missing
+        conn = None
 
     try:
         print("="*70, file=sys.stderr)
@@ -936,7 +996,11 @@ def main_script_logic(user_query):
 
         if not geocoded_results:
             print("✗ Could not extract locations from query.", file=sys.stderr)
-            return None
+            return {
+                "query": user_query,
+                "answer": "I'm sorry, I couldn't identify any specific locations in your query to analyze. Please specify a city, county, or landmark in Alabama (e.g., 'flood risk in Tuscaloosa').",
+                "filtered_context": []
+            }
 
         # Step 3: Get contextual data from database
         print("\n[1.3] Retrieving contextual data from database...", file=sys.stderr)

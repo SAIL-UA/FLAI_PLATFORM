@@ -990,6 +990,18 @@ function buildPopupHtmlFromData(context) {
         {
             condition: locationData.flood_event_history?.length > 0,
             builder: () => buildFloodHistoryTable(locationData.flood_event_history)
+        },
+        {
+            condition: locationData.river_gauges?.length > 0,
+            builder: () => buildRiverGaugeTable(locationData.river_gauges)
+        },
+        {
+            condition: locationData.critical_infrastructure?.length > 0,
+            builder: () => buildInfrastructureTable(locationData.critical_infrastructure)
+        },
+        {
+            condition: locationData.land_cover,
+            builder: () => buildLandCoverTable(locationData.land_cover)
         }
     ];
 
@@ -1072,6 +1084,69 @@ function buildFloodHistoryTable(data) {
         </table>
     `;
 }
+
+/** Helper function to build River Gauge table */
+function buildRiverGaugeTable(data) {
+    if (!data || data.length === 0) return '';
+    let rows = data.slice(0, 5).map(g => `
+        <tr>
+            <td>${g.site_name}</td>
+            <td>${g.gage_height_ft ? g.gage_height_ft.toFixed(2) + ' ft' : 'N/A'}</td>
+            <td>${g.discharge_cfs ? g.discharge_cfs.toLocaleString() + ' cfs' : 'N/A'}</td>
+        </tr>
+    `).join('');
+    return `
+        <h4>River Gauge Readings (Top 5)</h4>
+        <table class="modal-table">
+            <thead><tr><th>Site</th><th>Height</th><th>Flow</th></tr></thead>
+            <tbody>${rows}</tbody>
+        </table>
+    `;
+}
+
+/** Helper function to build Infrastructure table */
+function buildInfrastructureTable(data) {
+    if (!data || data.length === 0) return '';
+    let rows = data.slice(0, 5).map(i => `
+        <tr>
+            <td>${i.name}</td>
+            <td>${i.category}</td>
+            <td>${i.city || 'N/A'}</td>
+        </tr>
+    `).join('');
+    return `
+        <h4>Critical Infrastructure (Top 5)</h4>
+        <table class="modal-table">
+            <thead><tr><th>Name</th><th>Type</th><th>City</th></tr></thead>
+            <tbody>${rows}</tbody>
+        </table>
+    `;
+}
+
+/** Helper function to build Land Cover table */
+function buildLandCoverTable(data) {
+    if (!data) return '';
+    // Simplify to major categories for display
+    const forest = (data['41'] || 0) + (data['42'] || 0) + (data['43'] || 0);
+    const urban = (data['21'] || 0) + (data['22'] || 0) + (data['23'] || 0) + (data['24'] || 0);
+    const agriculture = (data['81'] || 0) + (data['82'] || 0);
+    const water = (data['11'] || 0) + (data['90'] || 0) + (data['95'] || 0);
+
+    // Calculate total to normalize if needed, but assuming pixels/area counts are large
+    const total = Object.values(data).reduce((a, b) => a + b, 0);
+    if (total === 0) return '';
+
+    return `
+        <h4>Land Cover Summary</h4>
+        <table class="modal-table">
+            <tr><td>Forest</td><td>${(forest / total * 100).toFixed(1)}%</td></tr>
+            <tr><td>Urban/Developed</td><td>${(urban / total * 100).toFixed(1)}%</td></tr>
+            <tr><td>Agriculture</td><td>${(agriculture / total * 100).toFixed(1)}%</td></tr>
+            <tr><td>Water/Wetlands</td><td>${(water / total * 100).toFixed(1)}%</td></tr>
+        </table>
+    `;
+}
+
 // Helper to calculate percentages on the fly if not present
 let landcoverProcessed = false;
 function ensureLandcoverProcessed() {

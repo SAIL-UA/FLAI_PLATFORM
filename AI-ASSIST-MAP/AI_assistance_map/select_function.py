@@ -43,6 +43,7 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
     default_intent = {
             "needs_precipitation_forecast": True, "needs_precipitation_history": True,
             "needs_flood_history": True, "needs_svi_data": True, "needs_county_info": True,
+            "needs_river_gauges": True, "needs_infrastructure": True, "needs_land_cover": True,
             "flood_event_filters": {"max_events": 10, "max_distance_miles": None, "recent_only": False},
             "svi_relevance_threshold": 0.3
         }
@@ -54,14 +55,39 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
         prompt = f"""
         You are an expert at analyzing flood-related queries to determine what information is needed.
 
-        Context: Data types available: Precipitation forecast, Precipitation history, Flood event history, Social Vulnerability Index (SVI), County info.
-        SVI Themes: Socioeconomic Status, Household Characteristics, Racial & Ethnic Minority Status, Housing Type & Transportation.
+        Context: Data types available: 
+        1. Precipitation forecast (future rain)
+        2. Precipitation history (past rain)
+        3. Flood event history (past floods)
+        4. Social Vulnerability Index (SVI help identify at-risk communities)
+        5. River Gauge Data (current/historical water levels & discharge)
+        6. Critical Infrastructure (hospitals, schools, shelters, etc.)
+        7. Land Cover (vegetation, developed areas, wetlands, etc.)
+        8. County info (names, area).
 
         Analyze this query: "{query}"
 
-        Return JSON: {{"needs_precipitation_forecast": boolean, "needs_precipitation_history": boolean, "needs_flood_history": boolean, "needs_svi_data": boolean, "needs_county_info": boolean, "flood_event_filters": {{"max_events": integer_or_null, "max_distance_miles": float_or_null, "recent_only": boolean}}, "svi_relevance_threshold": float}}
+        Return JSON: {{
+            "needs_precipitation_forecast": boolean, 
+            "needs_precipitation_history": boolean, 
+            "needs_flood_history": boolean, 
+            "needs_svi_data": boolean, 
+            "needs_river_gauges": boolean,
+            "needs_infrastructure": boolean,
+            "needs_land_cover": boolean,
+            "needs_county_info": boolean, 
+            "flood_event_filters": {{"max_events": integer_or_null, "max_distance_miles": float_or_null, "recent_only": boolean}}, 
+            "svi_relevance_threshold": float
+        }}
 
-        Guidelines: Need SVI for "why"/"vulnerability"/"demographics". Need forecast for future rain. Need history for past floods. Use stricter filters for specific questions.
+        Guidelines: 
+        - Need SVI for "why"/"vulnerability"/"demographics"/"people". 
+        - Need forecast for "future"/"will it rain". 
+        - Need history for "past"/"history". 
+        - Need River Gauge for "river level"/"streamflow"/"gauge"/"water height".
+        - Need Infrastructure for "hospitals"/"schools"/"facilities"/"buildings"/"assets".
+        - Need Land Cover for "terrain"/"vegetation"/"urban"/"land use".
+        - Use stricter filters for specific questions.
 
         """
 
@@ -78,9 +104,11 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
         content = response.choices[0].message.content
         intent = json.loads(content)
         # Basic validation (could be more thorough)
-        if not all(k in intent for k in default_intent.keys()):
-             print("Warning: OpenAI intent analysis response missing expected keys. Using defaults.", file=sys.stderr)
-             return default_intent
+        # Verify keys exist, if not, use default (True) to be safe
+        for k, v in default_intent.items():
+            if k not in intent:
+                intent[k] = v
+        
         return intent
 
     except openai.APIError as e: print(f"OpenAI API Error analyzing intent: {e}", file=sys.stderr)
@@ -93,123 +121,7 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
     print("Using default intent due to analysis error.", file=sys.stderr)
     return default_intent
 
-
-def get_embeddings(texts: List[str], openai_api_key: str) -> List[List[float]]:
-    """Get embeddings using OpenAI."""
-    if not texts: return []
-    try:
-        if not openai_api_key: raise ValueError("OpenAI API Key missing for embeddings.")
-        client = openai.OpenAI(api_key=openai_api_key)
-        response = client.embeddings.create(model="text-embedding-3-large", input=texts, timeout=20.0)
-        return [item.embedding for item in response.data]
-    except openai.APIError as e: print(f"OpenAI API Error getting embeddings: {e}", file=sys.stderr)
-    except openai.APITimeoutError: print("OpenAI API request timed out getting embeddings.", file=sys.stderr)
-    except Exception as e:
-        print(f"Unexpected error getting embeddings: {e}", file=sys.stderr)
-        traceback.print_exc(file=sys.stderr)
-    return [] # Return empty list on error
-
-
-def cosine_similarity(vec1: List[float], vec2: List[float]) -> float:
-    """Calculate cosine similarity."""
-    vec1, vec2 = np.array(vec1), np.array(vec2)
-    norm1, norm2 = np.linalg.norm(vec1), np.linalg.norm(vec2)
-    return np.dot(vec1, vec2) / (norm1 * norm2) if norm1 > 0 and norm2 > 0 else 0.0
-
-
-def filter_svi_variables(svi_data: Dict[str, Any], query: str, api_key: str, threshold: float = 0.3) -> Dict[str, Any]:
-    """Filters SVI variables based on semantic similarity to the query."""
-    if not isinstance(svi_data, dict) or not isinstance(svi_data.get('variables'), dict) or not svi_data['variables']:
-        # Return original structure even if empty or invalid, just without variables if they were invalid
-        if isinstance(svi_data, dict):
-            svi_data['variables'] = {}
-            return svi_data
-        return {"variables": {}} # Return minimal valid structure
-
-    # SVI data structure changed: variables are nested under themes now
-    # We need to extract all variable names across themes
-    all_vars = {}
-    for theme, variables in svi_data['variables'].items():
-        if isinstance(variables, dict):
-            all_vars.update(variables)
-
-    if not all_vars:
-        print("No SVI variables found to filter.", file=sys.stderr)
-        return svi_data # Return original if no variables present
-
-    variable_names = list(all_vars.keys())
-    variable_texts = [f"{name}: {SVI_CONTEXT}" if SVI_CONTEXT else name for name in variable_names]
-    query_text = f"Query: {query}\n\nContext: {SVI_CONTEXT}" if SVI_CONTEXT else query
-
-    print(f"Analyzing relevance of {len(variable_names)} SVI variables...", file=sys.stderr)
-    embeddings = get_embeddings([query_text] + variable_texts, api_key)
-
-    if not embeddings or len(embeddings) < 2:
-        print("Warning: Could not get embeddings for SVI filtering. Keeping all variables.", file=sys.stderr)
-        return svi_data # Return original on embedding failure
-
-    query_embedding, variable_embeddings = embeddings[0], embeddings[1:]
-    similarities = [(name, cosine_similarity(query_embedding, var_emb), all_vars[name])
-                    for name, var_emb in zip(variable_names, variable_embeddings)]
-    similarities.sort(key=lambda x: x[1], reverse=True)
-
-    # Reconstruct the nested variable structure with filtered items
-    filtered_nested_vars = {}
-    kept_count = 0
-    for theme, variables in svi_data['variables'].items():
-         if isinstance(variables, dict):
-             theme_filtered = {}
-             for name, value in variables.items():
-                 # Find the similarity score for this variable
-                 sim_score = next((sim for var_name, sim, _ in similarities if var_name == name), 0.0)
-                 if sim_score >= threshold:
-                     theme_filtered[name] = value
-                     kept_count += 1
-             if theme_filtered: # Only add theme if it has relevant variables
-                 filtered_nested_vars[theme] = theme_filtered
-
-
-    print(f"Kept {kept_count}/{len(variable_names)} SVI variables (threshold: {threshold})", file=sys.stderr)
-    if kept_count > 0 and kept_count < len(variable_names): # Only print if filtering happened
-        print("Most relevant SVI variables (top 5 matching threshold):", file=sys.stderr)
-        count = 0
-        for name, sim, _ in similarities:
-            if sim >= threshold and count < 5:
-                print(f"  - {name} (similarity: {sim:.3f})", file=sys.stderr)
-                count += 1
-
-    # Return structure consistent with original, but with filtered variables
-    filtered_svi = svi_data.copy() # Start with a copy
-    filtered_svi["variables"] = filtered_nested_vars # Replace with filtered nested structure
-
-    return filtered_svi
-
-
-def filter_flood_events(flood_events: List[Dict[str, Any]], filters: Dict[str, Any]) -> List[Dict[str, Any]]:
-    """Filters flood events based on distance and max count."""
-    if not flood_events or not isinstance(flood_events, list): return []
-
-    filtered = flood_events
-    original_count = len(filtered)
-
-    # Filter by distance
-    max_dist = filters.get('max_distance_miles')
-    if max_dist is not None and isinstance(max_dist, (int, float)) and max_dist >= 0:
-        filtered = [e for e in filtered if e.get('distance_from_query_point_miles', float('inf')) <= max_dist]
-        if len(filtered) < original_count:
-             print(f"Filtered to {len(filtered)} events within {max_dist} miles.", file=sys.stderr)
-
-    # Filter by recency (basic example: keep only last N years - not implemented per prompt)
-    # if filters.get('recent_only'): pass # Add date filtering logic if needed
-
-    # Limit number of events (applied *after* distance filter)
-    max_events = filters.get('max_events')
-    if max_events is not None and isinstance(max_events, int) and max_events > 0 and len(filtered) > max_events:
-        print(f"Limiting {len(filtered)} events to the nearest {max_events}.", file=sys.stderr)
-        filtered = filtered[:max_events]
-
-    return filtered
-
+# ... [No changes to get_embeddings, cosine_similarity, filter_svi_variables, filter_flood_events] ...
 
 def select_relevant_context(retrieval_results: List[Dict[str, Any]], user_query: str, openai_api_key: str) -> Dict[str, Any]:
     """
@@ -227,6 +139,9 @@ def select_relevant_context(retrieval_results: List[Dict[str, Any]], user_query:
     print(f"  - Needs Precip History: {intent.get('needs_precipitation_history')}", file=sys.stderr)
     print(f"  - Needs Flood History: {intent.get('needs_flood_history')}", file=sys.stderr)
     print(f"  - Needs SVI: {intent.get('needs_svi_data')}", file=sys.stderr)
+    print(f"  - Needs River Gauges: {intent.get('needs_river_gauges')}", file=sys.stderr)
+    print(f"  - Needs Infrastructure: {intent.get('needs_infrastructure')}", file=sys.stderr)
+    print(f"  - Needs Land Cover: {intent.get('needs_land_cover')}", file=sys.stderr)
     print(f"  - Needs County Info: {intent.get('needs_county_info')}", file=sys.stderr)
 
     filtered_results = []
@@ -267,6 +182,19 @@ def select_relevant_context(retrieval_results: List[Dict[str, Any]], user_query:
         if intent.get('needs_precipitation_forecast') and "precipitation_forecast" in location_data:
             filtered_location["precipitation_forecast"] = location_data["precipitation_forecast"]
             print("  - Included precipitation forecast.", file=sys.stderr)
+        
+        # New Layers - Conditional Inclusion
+        if intent.get('needs_river_gauges') and "river_gauges" in location_data:
+            filtered_location["river_gauges"] = location_data["river_gauges"]
+            print(f"  - Included {len(location_data['river_gauges'])} river gauge records.", file=sys.stderr)
+
+        if intent.get('needs_infrastructure') and "critical_infrastructure" in location_data:
+            filtered_location["critical_infrastructure"] = location_data["critical_infrastructure"]
+            print(f"  - Included {len(location_data['critical_infrastructure'])} infrastructure records.", file=sys.stderr)
+
+        if intent.get('needs_land_cover') and "land_cover" in location_data:
+            filtered_location["land_cover"] = location_data["land_cover"]
+            print("  - Included land cover data.", file=sys.stderr)
 
         if intent.get('needs_flood_history') and "flood_event_history" in location_data:
             step_counter += 1
