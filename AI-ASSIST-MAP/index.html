@@ -82,6 +82,37 @@
                     </div>
                 </div>
 
+                <button class="accordion-header" data-category="landcover">Land Cover Distribution</button>
+                <div class="accordion-panel">
+                    <div class="radio-group-vertical">
+                        <label class="radio-label">
+                            <input type="radio" name="landcover-type" value="forest" checked>
+                            <span class="radio-custom"></span>
+                            <span>Forest</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="landcover-type" value="urban">
+                            <span class="radio-custom"></span>
+                            <span>Urban / Developed</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="landcover-type" value="agriculture">
+                            <span class="radio-custom"></span>
+                            <span>Agriculture</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="landcover-type" value="water">
+                            <span class="radio-custom"></span>
+                            <span>Water / Wetlands</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="landcover-type" value="barren">
+                            <span class="radio-custom"></span>
+                            <span>Barren / Scrub</span>
+                        </label>
+                    </div>
+                </div>
+
                 <button class="accordion-header" data-category="forecast">Weather Forecast</button>
                 <div class="accordion-panel">
                     <div class="control-group">
@@ -216,7 +247,13 @@
         <h4>Precipitation (in)</h4>
         <div class="precip-gradient"></div>
         <div class="precip-labels">
-            <span>0</span><span>2</span><span>5</span><span>8</span><span>12</span><span>20+</span></div>
+            <span>0</span><span>2</span><span>5</span><span>8</span><span>12</span><span>20+</span>
+        </div>
+    </div>
+    <div id="landcover-legend" class="legend" style="display: none;">
+        <h4>Land Cover %</h4>
+        <div class="precip-gradient" style="background: linear-gradient(to right, #f7fcb9, #31a354);"></div>
+        <div class="precip-labels"><span>Low</span><span>High</span></div>
     </div>
     <div id="flood-legend" class="legend" style="display: none;">
         <h4>Flood Events</h4>

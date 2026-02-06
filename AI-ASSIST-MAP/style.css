@@ -248,6 +248,52 @@ select:focus {
     transform: scale(1);
 }
 
+.radio-group-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 0.95em;
+    color: var(--text-primary);
+}
+
+.radio-label input {
+    display: none;
+    /* Hide default radio */
+}
+
+.radio-custom {
+    width: 18px;
+    height: 18px;
+    border: 2px solid var(--text-secondary);
+    border-radius: 50%;
+    margin-right: 10px;
+    position: relative;
+    transition: all 0.2s;
+}
+
+.radio-label input:checked+.radio-custom {
+    border-color: var(--accent-color);
+}
+
+.radio-label input:checked+.radio-custom::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--accent-color);
+}
+
 /* Accordion Styles */
 .accordion-header {
     background-color: transparent;

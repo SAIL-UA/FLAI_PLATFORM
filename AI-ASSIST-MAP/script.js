@@ -138,7 +138,18 @@ function addSourcesAndLayers() {
     map.addSource('flash-flood-data', { type: 'geojson', data: `flood-data/flash-flood-events/AL_Flood_Events_${years[0]}.geojson` });
     map.addLayer({ id: 'flash-flood-layer', type: 'circle', source: 'flash-flood-data', paint: { 'circle-radius': 6, 'circle-color': FLOOD_COLORS.flash, 'circle-stroke-color': MAP_BG_COLOR, 'circle-stroke-width': 2 }, layout: { visibility: 'none' } });
 
-
+    map.addSource('landcover-data', { type: 'geojson', data: 'landcover-data/alabama_landcover.geojson' });
+    map.addLayer({
+        id: 'landcover-layer',
+        type: 'fill',
+        source: 'landcover-data',
+        paint: {
+            'fill-color': '#228B22', // Default (will be data-driven)
+            'fill-opacity': 0.7,
+            'fill-outline-color': MAP_BG_COLOR
+        },
+        layout: { visibility: 'none' }
+    });
 
     // River gauge history layer
     map.addSource('river-gauge-history-data', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
@@ -275,7 +286,7 @@ function addSourcesAndLayers() {
 // --- Interaction Listeners ---
 function setupInteractionListeners() {
     const infraLayers = Object.keys(INFRA_LAYERS).map(k => k + '-layer');
-    const clickableLayers = ['precipitation-layer', 'svi-layer', 'river-flood-layer', 'flash-flood-layer', 'forecast-layer', 'river-gauge-history-layer', 'river-gauge-forecast-layer', 'highlight-county-layer-fill', ...infraLayers];
+    const clickableLayers = ['precipitation-layer', 'svi-layer', 'river-flood-layer', 'flash-flood-layer', 'forecast-layer', 'river-gauge-history-layer', 'river-gauge-forecast-layer', 'landcover-layer', 'highlight-county-layer-fill', ...infraLayers];
     console.log('Clickable layers set:', clickableLayers);
     const popup = new mapboxgl.Popup({ closeButton: false, closeOnClick: false });
 
@@ -313,6 +324,13 @@ function setupInteractionListeners() {
             const statusLabels = { 'major-flood': 'MAJOR FLOOD', 'moderate-flood': 'MODERATE FLOOD', 'minor-flood': 'MINOR FLOOD', 'near-flood': 'Near Flood', 'action': 'Action Stage', 'normal': 'Normal' };
             const dataType = props.dataSource === 'forecast' ? 'Forecast' : 'Observed';
             return `<strong>${props.siteName}</strong><br>Stage: ${stageValue}<br>Flow: ${flowValue}<br>${dataType} | ${statusLabels[props.status] || 'Normal'}`;
+        },
+        'landcover-layer': (e) => {
+            const props = e.features[0].properties;
+            const lcType = document.querySelector('input[name="landcover-type"]:checked').value;
+            const lcPerc = props[`perc_${lcType}`];
+            const typeLabel = lcType.charAt(0).toUpperCase() + lcType.slice(1);
+            return `<strong>${props.NAME} County</strong><br>${typeLabel}: ${lcPerc ? lcPerc.toFixed(1) : 0}%`;
         }
     };
 
@@ -418,6 +436,22 @@ function setupInteractionListeners() {
                            <p><strong>Period:</strong> ${currentMonth} ${currentYear}</p>
                            <p>Total Precipitation: <strong>${precipValue.toFixed(2)} in</strong></p>
                            ${createVisualizerHTML(precipValue, "precipitation")}`;
+                openModal(content);
+                break;
+            case 'landcover-layer':
+                const lcProps = feature.properties;
+                const lcType = document.querySelector('input[name="landcover-type"]:checked').value;
+                const lcPerc = lcProps[`perc_${lcType}`];
+                content = `<h3>Land Cover Data</h3>
+                           <p><strong>County:</strong> ${lcProps.NAME}</p>
+                           <p><strong>Category:</strong> ${lcType.charAt(0).toUpperCase() + lcType.slice(1)}</p>
+                           <p><strong>Coverage:</strong> ${lcPerc ? lcPerc.toFixed(2) : 0}%</p>
+                           <hr style="margin: 10px 0;">
+                           <small>Forest: ${lcProps.perc_forest ? lcProps.perc_forest.toFixed(1) : 0}%</small><br>
+                           <small>Urban: ${lcProps.perc_urban ? lcProps.perc_urban.toFixed(1) : 0}%</small><br>
+                           <small>Agriculture: ${lcProps.perc_agriculture ? lcProps.perc_agriculture.toFixed(1) : 0}%</small><br>
+                           <small>Water: ${lcProps.perc_water ? lcProps.perc_water.toFixed(1) : 0}%</small>
+                           `;
                 openModal(content);
                 break;
             case 'river-flood-layer':
@@ -617,6 +651,52 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     sviFactorSelect.addEventListener('change', updateSviLayer);
 
+    // Land Cover Controls
+    const landcoverRadios = document.querySelectorAll('input[name="landcover-type"]');
+    const updateLandcoverLayer = () => {
+        const type = document.querySelector('input[name="landcover-type"]:checked').value;
+        const legend = document.getElementById('landcover-legend');
+
+        let propertyName = 'perc_forest';
+        let colorScale = ['interpolate', ['linear'], ['get', 'perc_forest'], 0, '#f7fcb9', 40, '#addd8e', 80, '#31a354'];
+
+        let labelLeft = 'Low';
+        let labelRight = 'High';
+        let gradientStyle = 'linear-gradient(to right, #f7fcb9, #31a354)'; // Default Forest
+
+        if (type === 'urban') {
+            propertyName = 'perc_urban';
+            colorScale = ['interpolate', ['linear'], ['get', 'perc_urban'], 0, '#fee5d9', 5, '#fcae91', 20, '#cb181d'];
+            gradientStyle = 'linear-gradient(to right, #fee5d9, #cb181d)';
+        } else if (type === 'agriculture') {
+            propertyName = 'perc_agriculture';
+            colorScale = ['interpolate', ['linear'], ['get', 'perc_agriculture'], 0, '#fff7bc', 20, '#fec44f', 50, '#d95f0e'];
+            gradientStyle = 'linear-gradient(to right, #fff7bc, #d95f0e)';
+        } else if (type === 'water') {
+            propertyName = 'perc_water';
+            colorScale = ['interpolate', ['linear'], ['get', 'perc_water'], 0, '#deebf7', 2, '#9ecae1', 10, '#3182bd'];
+            gradientStyle = 'linear-gradient(to right, #deebf7, #3182bd)';
+        } else if (type === 'barren') {
+            propertyName = 'perc_barren';
+            colorScale = ['interpolate', ['linear'], ['get', 'perc_barren'], 0, '#f0f0f0', 1, '#bdbdbd', 5, '#636363'];
+            gradientStyle = 'linear-gradient(to right, #f0f0f0, #636363)';
+        }
+
+        if (map.getLayer('landcover-layer')) {
+            map.setPaintProperty('landcover-layer', 'fill-color', colorScale);
+            ensureLandcoverProcessed();
+        }
+        if (legend) {
+            const isLandcoverActive = document.querySelector('.accordion-header[data-category="landcover"]').classList.contains('active');
+            legend.style.display = isLandcoverActive ? 'block' : 'none';
+            // Update Legend UI
+            const gradientBar = legend.querySelector('.precip-gradient');
+            if (gradientBar) gradientBar.style.background = gradientStyle;
+        }
+        // Note: The legend gradient would ideally change dynamically, currently static
+    };
+    landcoverRadios.forEach(radio => radio.addEventListener('change', updateLandcoverLayer));
+
     // Precipitation Controls
     const precYearSlider = document.getElementById('precipitation-year-slider');
     const updatePrecipitation = () => {
@@ -742,7 +822,9 @@ function updateMapState() {
         svi: document.getElementById('svi-legend'),
         'gauge-history': document.getElementById('gauge-history-legend'),
         'gauge-forecast': document.getElementById('gauge-forecast-legend'),
-        infrastructure: document.getElementById('infrastructure-legend')
+        'gauge-forecast': document.getElementById('gauge-forecast-legend'),
+        infrastructure: document.getElementById('infrastructure-legend'),
+        landcover: document.getElementById('landcover-legend')
     };
     const layers = {
         forecast: ['forecast-layer'],
@@ -751,7 +833,8 @@ function updateMapState() {
         svi: ['svi-layer'],
         'gauge-history': ['river-gauge-history-layer'],
         'gauge-forecast': ['river-gauge-forecast-layer'],
-        infrastructure: Object.keys(INFRA_LAYERS).map(k => k + '-layer')
+        infrastructure: Object.keys(INFRA_LAYERS).map(k => k + '-layer'),
+        landcover: ['landcover-layer']
     };
 
     for (const category in layers) {
@@ -979,6 +1062,8 @@ function buildFloodHistoryTable(data) {
             </tr>
         `).join('');
 
+
+
     return `
         <h4>Recent Flood History (Nearest 5)</h4>
         <table class="modal-table">
@@ -986,4 +1071,35 @@ function buildFloodHistoryTable(data) {
             <tbody>${eventsHtml}</tbody>
         </table>
     `;
+}
+// Helper to calculate percentages on the fly if not present
+let landcoverProcessed = false;
+function ensureLandcoverProcessed() {
+    if (landcoverProcessed) return;
+    const source = map.getSource('landcover-data');
+    if (!source) return;
+
+    fetch('landcover-data/alabama_landcover.geojson')
+        .then(res => res.json())
+        .then(data => {
+            data.features.forEach(f => {
+                const p = f.properties;
+                let total = 0;
+                // NLCD codes: 11,21,22,23,24,31,41,42,43,52,71,81,82,90,95
+                const codes = ['11', '21', '22', '23', '24', '31', '41', '42', '43', '52', '71', '81', '82', '90', '95'];
+                codes.forEach(c => total += (parseFloat(p[c]) || 0));
+
+                if (total > 0) {
+                    p.perc_forest = ((p['41'] || 0) + (p['42'] || 0) + (p['43'] || 0)) / total * 100;
+                    p.perc_urban = ((p['21'] || 0) + (p['22'] || 0) + (p['23'] || 0) + (p['24'] || 0)) / total * 100;
+                    p.perc_agriculture = ((p['81'] || 0) + (p['82'] || 0)) / total * 100;
+                    p.perc_water = ((p['11'] || 0) + (p['90'] || 0) + (p['95'] || 0)) / total * 100;
+                    p.perc_barren = ((p['31'] || 0) + (p['52'] || 0) + (p['71'] || 0)) / total * 100;
+                }
+            });
+            source.setData(data);
+            landcoverProcessed = true;
+            console.log("Landcover data processed and recalculated.");
+        })
+        .catch(err => console.error("Error processing landcover data:", err));
 }
