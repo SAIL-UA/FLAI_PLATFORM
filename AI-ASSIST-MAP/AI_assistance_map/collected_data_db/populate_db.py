@@ -330,6 +330,10 @@ def populate_precipitation_data(conn, root_directory):
 
 def populate_river_gauge(conn, root_directory):
     print(f"Processing River Gauge data in {root_directory}...")
+    
+    # Clear existing data to prevent duplication
+    execute_query(conn, "TRUNCATE TABLE flai.TBLRiverGauge RESTART IDENTITY CASCADE;")
+
     insert_query = """
         INSERT INTO flai.TBLRiverGauge (siteName, year, gageHeight, gageHeightMax, discharge, geometry)
         VALUES (%s, %s, %s, %s, %s, ST_SetSRID(ST_GeomFromGeoJSON(%s), 4326));
@@ -370,6 +374,10 @@ def populate_river_gauge(conn, root_directory):
 
 def populate_infrastructure(conn, root_directory):
     print(f"Processing Infrastructure data in {root_directory}...")
+    
+    # Clear existing data to prevent duplication
+    execute_query(conn, "TRUNCATE TABLE flai.TBLInfrastructure RESTART IDENTITY CASCADE;")
+
     # Map filenames to categories
     category_map = {
         'alabama_colleges.geojson': 'College',
@@ -423,6 +431,9 @@ def populate_land_cover(conn, file_path):
     if not os.path.exists(file_path):
         print(f"Error: {file_path} not found.")
         return
+
+    # Clear existing data to prevent duplication
+    execute_query(conn, "TRUNCATE TABLE flai.TBLLandCover RESTART IDENTITY CASCADE;")
 
     insert_query = """
         INSERT INTO flai.TBLLandCover (name, classification, geometry)
