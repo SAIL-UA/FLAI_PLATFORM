@@ -1,7 +1,8 @@
 "use client";
 
+import { useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowLeft, MessageSquare, TrendingUp, AlertTriangle, Users, Activity, BarChart3, PieChart } from "lucide-react";
+import { ArrowLeft, MessageSquare, TrendingUp, AlertTriangle, Users, Activity, BarChart3, PieChart, Search, ArrowRight, Loader2, Sparkles, X } from "lucide-react";
 import Link from "next/link";
 import {
     BarChart, Bar,
@@ -33,6 +34,38 @@ const themeData = [
 ];
 
 export default function SocialPage() {
+
+    const [query, setQuery] = useState("");
+    const [loading, setLoading] = useState(false);
+    const [result, setResult] = useState<{ summary: string, comments: any[] } | null>(null);
+
+    const handleSearch = async (e: React.FormEvent) => {
+        e.preventDefault();
+        if (!query.trim()) return;
+
+        setLoading(true);
+        setResult(null);
+
+        try {
+            const res = await fetch('/api/social/search', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ query }),
+            });
+            const data = await res.json();
+            setResult(data);
+        } catch (error) {
+            console.error("Search failed", error);
+        } finally {
+            setLoading(false);
+        }
+    };
+
+    const handleClear = () => {
+        setQuery("");
+        setResult(null);
+    };
+
     return (
         <main className="min-h-screen bg-sky-50 text-slate-900 p-6 relative overflow-hidden">
             {/* Background Gradients */}
@@ -66,6 +99,77 @@ export default function SocialPage() {
                         </div>
                     </div>
                 </header>
+
+                {/* SEARCH SECTION */}
+                <section className="mb-8">
+                    <div className="relative bg-white/80 backdrop-blur-xl rounded-3xl shadow-lg border border-white/50 p-6 md:p-8 transition-all duration-300 hover:shadow-xl">
+                        {/* Clear Button */}
+                        {query && (
+                            <button
+                                type="button"
+                                onClick={handleClear}
+                                className="absolute top-6 right-6 md:top-8 md:right-8 p-2 text-slate-400 hover:text-red-500 transition-colors z-10 flex items-center gap-1"
+                            >
+                                <X size={16} />
+                                <span className="text-xs font-bold uppercase tracking-wider">Clear</span>
+                            </button>
+                        )}
+                        <h2 className="text-xl font-bold text-slate-800 mb-4 flex items-center gap-2">
+                            <Search size={22} className="text-indigo-500" /> AI Semantic Search
+                        </h2>
+                        <form onSubmit={handleSearch} className="relative flex items-center w-full max-w-3xl mx-auto">
+                            <input
+                                type="text"
+                                name="searchQuery"
+                                autoComplete="off"
+                                value={query}
+                                onChange={(e) => setQuery(e.target.value)}
+                                placeholder="Ask about specific topics (e.g., 'water shortage', 'looting', 'power outage')..."
+                                className="w-full px-6 py-4 pr-16 text-lg rounded-2xl border border-slate-200 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10 outline-none transition-all shadow-sm placeholder:text-slate-400"
+                            />
+
+
+                            <button
+                                type="submit"
+                                disabled={loading || !query.trim()}
+                                className="absolute right-2 p-3 bg-indigo-600 text-white rounded-xl hover:bg-indigo-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+                            >
+                                {loading ? <Loader2 className="animate-spin" size={20} /> : <ArrowRight size={20} />}
+                            </button>
+                        </form>
+
+                        {/* Search Results */}
+                        {result && (
+                            <motion.div
+                                initial={{ opacity: 0, y: 10 }}
+                                animate={{ opacity: 1, y: 0 }}
+                                className="mt-8 bg-slate-50 rounded-2xl border border-slate-200 p-6"
+                            >
+                                <h3 className="text-lg font-semibold text-slate-800 mb-2 flex items-center gap-2">
+                                    <Sparkles size={18} className="text-amber-500" /> AI Summary
+                                </h3>
+                                <p className="text-slate-700 leading-relaxed mb-6 bg-white p-4 rounded-xl border border-slate-100 shadow-sm">
+                                    {result.summary}
+                                </p>
+
+                                <h4 className="text-sm font-bold text-slate-500 uppercase tracking-wider mb-3">Top Relevant Comments</h4>
+                                <div className="space-y-3">
+                                    {result.comments.map((comment: any, idx: number) => (
+                                        <div key={idx} className="bg-white p-4 rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                                            <p className="text-slate-600 text-sm italic">"{comment.comment}"</p>
+                                            <div className="mt-2 flex items-center justify-between">
+                                                <span className="text-xs font-medium text-indigo-500 bg-indigo-50 px-2 py-1 rounded-md">
+                                                    Match Score: {(comment.score * 100).toFixed(0)}%
+                                                </span>
+                                                <span className="text-xs text-slate-400">Post: {comment.post_title}</span>
+                                            </div>
+                                        </div>
+                                    ))}
+                                </div>
+                            </motion.div>
+                        )}
+                    </div>
+                </section>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
 
