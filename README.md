@@ -66,6 +66,20 @@ To run the full stack behind nginx with path-based routing (single entry at port
 | **Infographics** | `5173` | Automated visual report generator. |
 | **Knowledge Graph** | `7474` | Neo4j browser for querying the ontology. |
 
+### **Social Monitor Setup**
+The Social Monitor comes with pre-computed embeddings for the dataset.
+
+**To re-generate or update embeddings** (requires OpenAI API Key):
+1.  Run the embedding script:
+    ```bash
+    cd flai-platform
+    npx tsx scripts/embed_posts.ts
+    ```
+    *   *Input*: `FLAI-webscrapers/reddit/scraped_comments/*.json` & `final_themes_with_sentiment.jsonl`
+    *   *Output*: `flai-platform/data/posts_embeddings.json`
+
+2.  **Environment Variables**: Ensure `OPENAI_API_KEY` is set in `flai-platform/.env.local`.
+
 ---
 
 ## 📂 Repository Structure

@@ -33,11 +33,98 @@ const themeData = [
     { name: "Clarity & Jargon", count: 47, color: "#e879f9" }, // Fuchsia-400
 ];
 
+const Chart = ({ data, colorKey }: { data: any[], colorKey: string }) => (
+    <div className="h-48 w-full">
+        <ResponsiveContainer width="100%" height="100%">
+            <BarChart data={data} layout="vertical" margin={{ top: 5, right: 30, left: 20, bottom: 5 }}>
+                <CartesianGrid strokeDasharray="3 3" horizontal={false} />
+                <XAxis type="number" hide />
+                <YAxis dataKey="name" type="category" width={100} tick={{ fontSize: 10 }} />
+                <Tooltip
+                    contentStyle={{ borderRadius: '8px', border: 'none', boxShadow: '0 4px 6px -1px rgb(0 0 0 / 0.1)' }}
+                    cursor={{ fill: 'transparent' }}
+                />
+                <Bar dataKey="count" radius={[0, 4, 4, 0]}>
+                    {data.map((entry, index) => (
+                        <Cell key={`cell-${index}`} fill={entry[colorKey] || '#8884d8'} />
+                    ))}
+                </Bar>
+            </BarChart>
+        </ResponsiveContainer>
+    </div>
+);
+
+const PostCard = ({ post }: { post: any }) => {
+    const [expanded, setExpanded] = useState(false);
+
+    // Transform data for charts - Ensure ALL categories are present even if count is 0
+    const sentimentChartData = sentimentData.map(s => {
+        const count = post.sentiment_counts?.[s.name] || 0;
+        return { name: s.name, count, color: s.color };
+    });
+
+    const themeChartData = themeData.map(t => {
+        const count = post.theme_counts?.[t.name] || 0;
+        return { name: t.name, count, color: t.color };
+    });
+
+
+    return (
+        <div className="bg-white rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-all overflow-hidden">
+            <div className="p-5">
+                <div className="flex justify-between items-start gap-4 mb-3">
+                    <h4 className="font-semibold text-slate-800 text-lg leading-tight">{post.post_title}</h4>
+                    <span className="flex-shrink-0 text-xs font-bold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-lg border border-indigo-100">
+                        {Math.round((post.score || 0) * 100)}% Match
+                    </span>
+                </div>
+                <p className="text-slate-600 text-sm mb-4 line-clamp-3">{post.text}</p>
+
+                <button
+                    onClick={() => setExpanded(!expanded)}
+                    className="flex items-center gap-2 text-sm font-medium text-slate-500 hover:text-indigo-600 transition-colors"
+                >
+                    {expanded ? "Hide Analysis" : "View Analysis"}
+                    <TrendingUp size={16} className={expanded ? "rotate-180 transition-transform" : "transition-transform"} />
+                </button>
+            </div>
+
+            {expanded && (
+                <motion.div
+                    initial={{ height: 0, opacity: 0 }}
+                    animate={{ height: "auto", opacity: 1 }}
+                    className="border-t border-slate-100 bg-slate-50/50 p-5"
+                >
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <h5 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Sentiment Analysis</h5>
+                            {sentimentChartData.length > 0 ? (
+                                <Chart data={sentimentChartData} colorKey="color" />
+                            ) : (
+                                <p className="text-sm text-slate-400 italic">No sentiment data available</p>
+                            )}
+                        </div>
+                        <div>
+                            <h5 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Thematic Analysis</h5>
+                            {themeChartData.length > 0 ? (
+                                <Chart data={themeChartData} colorKey="color" />
+                            ) : (
+                                <p className="text-sm text-slate-400 italic">No thematic data available</p>
+                            )}
+                        </div>
+                    </div>
+                </motion.div>
+            )}
+        </div>
+    );
+};
+
 export default function SocialPage() {
+
 
     const [query, setQuery] = useState("");
     const [loading, setLoading] = useState(false);
-    const [result, setResult] = useState<{ summary: string, comments: any[] } | null>(null);
+    const [result, setResult] = useState<{ posts: any[] } | null>(null);
 
     const handleSearch = async (e: React.FormEvent) => {
         e.preventDefault();
@@ -145,25 +232,13 @@ export default function SocialPage() {
                                 animate={{ opacity: 1, y: 0 }}
                                 className="mt-8 bg-slate-50 rounded-2xl border border-slate-200 p-6"
                             >
-                                <h3 className="text-lg font-semibold text-slate-800 mb-2 flex items-center gap-2">
-                                    <Sparkles size={18} className="text-amber-500" /> AI Summary
+                                <h3 className="text-lg font-semibold text-slate-800 mb-4 flex items-center gap-2">
+                                    <Sparkles size={18} className="text-indigo-500" /> Top Relevant Posts
                                 </h3>
-                                <p className="text-slate-700 leading-relaxed mb-6 bg-white p-4 rounded-xl border border-slate-100 shadow-sm">
-                                    {result.summary}
-                                </p>
 
-                                <h4 className="text-sm font-bold text-slate-500 uppercase tracking-wider mb-3">Top Relevant Comments</h4>
-                                <div className="space-y-3">
-                                    {result.comments.map((comment: any, idx: number) => (
-                                        <div key={idx} className="bg-white p-4 rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
-                                            <p className="text-slate-600 text-sm italic">"{comment.comment}"</p>
-                                            <div className="mt-2 flex items-center justify-between">
-                                                <span className="text-xs font-medium text-indigo-500 bg-indigo-50 px-2 py-1 rounded-md">
-                                                    Match Score: {(comment.score * 100).toFixed(0)}%
-                                                </span>
-                                                <span className="text-xs text-slate-400">Post: {comment.post_title}</span>
-                                            </div>
-                                        </div>
+                                <div className="space-y-4">
+                                    {(result.posts || []).map((post: any, idx: number) => (
+                                        <PostCard key={idx} post={post} />
                                     ))}
                                 </div>
                             </motion.div>
