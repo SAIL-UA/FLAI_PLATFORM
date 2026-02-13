@@ -79,7 +79,7 @@ The Social Monitor comes with pre-computed embeddings for the dataset.
     *   *Input*: `FLAI-webscrapers/reddit/scraped_comments/*.json` & `final_themes_with_sentiment.jsonl`
     *   *Output*: `flai-platform/data/posts_embeddings.json`
 
-2.  **Environment Variables**: Ensure `OPENAI_API_KEY` is set in `flai-platform/.env.local`.
+2.  **Environment Variables**: Ensure `OPENAI_API_KEY` is set in the root `.env` file.
 
 ---
 

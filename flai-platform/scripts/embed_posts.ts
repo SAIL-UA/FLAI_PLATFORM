@@ -5,8 +5,8 @@ import OpenAI from 'openai';
 import dotenv from 'dotenv';
 import { fileURLToPath } from 'url';
 
-// Load environment variables from .env.local
-dotenv.config({ path: '.env.local' });
+// Load environment variables from root .env
+dotenv.config({ path: path.resolve(process.cwd(), '../.env') });
 
 const openai = new OpenAI({
     apiKey: process.env.OPENAI_API_KEY,
