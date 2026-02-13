@@ -28,6 +28,7 @@ services:
         - NEXT_PUBLIC_MAP_URL=/map
         - NEXT_PUBLIC_KNOWLEDGE_GRAPH_URL=/knowledgeGraph/browser
         - NEXT_PUBLIC_INFографиICS_URL=/infographics/login
+        - OPENAI_API_KEY=${OPENAI_API_KEY}
     container_name: flai-gateway
     environment:
       - NODE_ENV=production

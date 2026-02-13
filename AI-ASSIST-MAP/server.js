@@ -6,7 +6,13 @@ import fs from 'fs/promises';
 import { spawn } from 'child_process'; // <-- Import spawn
 import path from 'path'; // <-- Import path for resolving script path
 
-dotenv.config();
+import { fileURLToPath } from 'url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+const rootEnvPath = path.resolve(__dirname, '../.env');
+dotenv.config({ path: rootEnvPath });
 
 const app = express();
 const port = 3001;

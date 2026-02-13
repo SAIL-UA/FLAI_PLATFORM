@@ -121,7 +121,117 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
     print("Using default intent due to analysis error.", file=sys.stderr)
     return default_intent
 
-# ... [No changes to get_embeddings, cosine_similarity, filter_svi_variables, filter_flood_events] ...
+# --- Helper Functions for Semantic Filtering ---
+
+def get_embedding(text, openai_api_key, model="text-embedding-3-small"):
+    """
+    Get the embedding for a text string using OpenAI's API.
+    """
+    try:
+        client = openai.OpenAI(api_key=openai_api_key)
+        response = client.embeddings.create(
+            input=text.replace("\n", " "),
+            model=model
+        )
+        return response.data[0].embedding
+    except Exception as e:
+        print(f"Error getting embedding: {e}", file=sys.stderr)
+        return []
+
+def cosine_similarity(v1, v2):
+    """
+    Calculate the cosine similarity between two vectors.
+    """
+    if not v1 or not v2:
+        return 0.0
+    try:
+        dot_product = np.dot(v1, v2)
+        norm_v1 = np.linalg.norm(v1)
+        norm_v2 = np.linalg.norm(v2)
+        if norm_v1 == 0 or norm_v2 == 0:
+            return 0.0
+        return dot_product / (norm_v1 * norm_v2)
+    except Exception as e:
+        print(f"Error calculating cosine similarity: {e}", file=sys.stderr)
+        return 0.0
+
+def filter_svi_variables(svi_data, user_query, openai_api_key, threshold=0.3):
+    """
+    Filters SVI variables based on semantic similarity to the user query.
+    """
+    if not svi_data:
+        return {}
+
+    filtered_svi = {
+        "release_year": svi_data.get("release_year"),
+        "overall_ranking": svi_data.get("overall_ranking"),
+        "themes": {},
+        "variables": {}
+    }
+
+    # If the query is very general about "vulnerability" or "demographics",
+    # we might want to keep most high-level themes.
+    # For specific queries, we filter more aggressively.
+    
+    # Get query embedding once
+    query_embedding = get_embedding(user_query, openai_api_key)
+    if not query_embedding:
+        print("Warning: Could not get query embedding. returning full SVI data.", file=sys.stderr)
+        return svi_data
+
+    # Filter Themes
+    if svi_data.get("themes"):
+        for theme, value in svi_data["themes"].items():
+            # Create a descriptive string for the theme
+            theme_text = f"Social Vulnerability Theme: {theme}"
+            theme_embedding = get_embedding(theme_text, openai_api_key)
+            similarity = cosine_similarity(query_embedding, theme_embedding)
+            
+            if similarity >= threshold:
+                filtered_svi["themes"][theme] = value
+                # print(f"  - Keeping theme '{theme}' (similarity: {similarity:.2f})", file=sys.stderr)
+
+    # Filter Variables
+    if svi_data.get("variables"):
+        for var_name, value in svi_data["variables"].items():
+            # Create a descriptive string for the variable (using SVI context if possible)
+            # We append the variable name to give it context
+            var_text = f"Social Vulnerability Variable: {var_name}"
+            var_embedding = get_embedding(var_text, openai_api_key)
+            similarity = cosine_similarity(query_embedding, var_embedding)
+            
+            if similarity >= threshold:
+                filtered_svi["variables"][var_name] = value
+                # print(f"  - Keeping variable '{var_name}' (similarity: {similarity:.2f})", file=sys.stderr)
+    
+    return filtered_svi
+
+def filter_flood_events(flood_events, filters):
+    """
+    Filters flood events based on criteria like max count, distance, date (if applicable).
+    """
+    if not flood_events:
+        return []
+
+    filtered = flood_events[:]
+    
+    # Filter by recent only (placeholder logic, usually requires date parsing)
+    if filters.get("recent_only"):
+         # Naive implementation: sort by date descending and take top
+         # Ideally we'd parse dates, but string comparison works for ISO8601
+         filtered.sort(key=lambda x: x.get("date", ""), reverse=True)
+
+    # Filter by max distance if specified
+    max_dist = filters.get("max_distance_miles")
+    if max_dist is not None:
+        filtered = [e for e in filtered if e.get("distance_from_query_point_miles", float('inf')) <= float(max_dist)]
+
+    # Limit max events
+    max_events = filters.get("max_events", 10)
+    if max_events is not None:
+        filtered = filtered[:max_events]
+
+    return filtered
 
 def select_relevant_context(retrieval_results: List[Dict[str, Any]], user_query: str, openai_api_key: str) -> Dict[str, Any]:
     """

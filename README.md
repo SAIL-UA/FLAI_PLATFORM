@@ -7,53 +7,54 @@ The **FLAI Platform (Flood Language AI)** is an end-to-end intelligence suite de
 
 ## 🚀 Getting Started
 
-The entire platform ecosystem (Gateway, Map, Infographics, Knowledge Graph) can be launched with a single command.
+Follow these steps to run the full platform on a new machine.
 
 ### Prerequisites
-*   **Docker Desktop** (Must be installed; the script will auto-launch it)
-*   **Node.js** (v18+)
-*   **Python** (v3.10+)
+*   **Docker Desktop** (Must be running)
+*   **Git**
 
-### Environment variables
-Set environment variables before running the platform:
-*   **In the `prod` directory (root):** Copy `.env.example` to `.env` and fill in the values (e.g. `GOOGLE_API`, `OPENAI_API_KEY`).
-*   **In the `AI-ASSIST-MAP` directory:** Copy `.env.example` to `.env` and fill in the values (e.g. `GOOGLE_API`).
+### 1. Clone & Configure
+```bash
+git clone <repository_url>
+cd FLAI
 
-Each directory has its own `.env.example`; use it as the template for that directory's `.env`.
+# Copy configuration (root)
+cp .env.example .env
+```
 
-### Startup (single Docker Compose + nginx)
+**⚠️ Important:** Open `.env` and fill in your API keys (`GOOGLE_API`, `OPENAI_API_KEY`).
 
-To run the full stack behind nginx with path-based routing (single entry at port 80):
+### 2. Start the Platform
+Run the entire stack in the background.
+```bash
+docker compose up --build -d
+```
+*Wait a few minutes for all containers to start.*
 
-1.  **From the `prod` directory**:
-    ```bash
-    docker compose up --build
-    ```
-    Or in the background: `docker compose up -d --build`
+### 3. Initialize Data (One-Time Setup)
+Run these commands to set up the database and populate it with data.
 
-2.  **Access the Platform**:
-    *   Open your browser to **http://localhost** (or http://localhost:80)
-    *   Gateway (hub): `/`
-    *   Flood Map: `/map/`
-    *   Infographics: `/infographics/`
-    *   Knowledge Graph: `/knowledgeGraph/browser`
+**Step A: Create Database & Schema**
+This command creates the database structure (tables for flood events, gauges, infrastructure).
+```bash
+# 1. Create the flood_story_db if it doesn't exist
+docker compose exec postgres psql -U postgres -c "CREATE DATABASE flood_story_db;" || true
 
-3.  **If Postgres already had data**: The Infographics backend needs the database `flood_story_db`. It is created automatically on first Postgres init. If you had an existing Postgres volume, create it manually:
-    ```bash
-    docker compose exec postgres psql -U postgres -c "CREATE DATABASE flood_story_db;"
-    ```
+# 2. Apply the database schema (Run both SQL files)
+cat AI-ASSIST-MAP/AI_assistance_map/collected_data_db/database.sql AI-ASSIST-MAP/AI_assistance_map/collected_data_db/update_schema.sql | docker exec -i flai_postgres psql -U postgres -d ciroh
+```
 
-4.  **Populate Map Data (Crucial for AI Assistant)**: To enable the Map's AI to answer questions about river gauges and infrastructure, populate the database:
-    ```bash
-    docker exec -it alabama-map /bin/bash -c ".venv/bin/python3 AI_assistance_map/collected_data_db/populate_db.py"
-    ```
+**Step B: Populate Map Data**
+This loads the river gauges, infrastructure, and land cover data into the system.
+```bash
+docker exec -it alabama-map /bin/bash -c ".venv/bin/python3 AI_assistance_map/collected_data_db/populate_db.py"
+```
 
-5.  **Container name conflicts**: If you see "The container name ... is already in use", stop and remove the conflicting containers (e.g. from a previous run or from FLAI-ontology_construction-), then run compose again:
-    ```bash
-    docker stop postgres flai_ontology_knowledge_graph 2>/dev/null; docker rm postgres flai_ontology_knowledge_graph 2>/dev/null
-    docker compose up --build
-    ```
-    Or tear down the whole prod stack and start fresh: `docker compose down` then `docker compose up --build`.
+### 4. Access the Platform
+*   **Main Hub**: [http://localhost](http://localhost)
+*   **Flood Map**: [http://localhost/map/](http://localhost/map/)
+*   **Infographics**: [http://localhost/infographics/](http://localhost/infographics/)
+*   **Knowledge Graph**: [http://localhost/knowledgeGraph/browser](http://localhost/knowledgeGraph/browser)
 
 ---
 
