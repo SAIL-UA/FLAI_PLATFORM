@@ -23,6 +23,7 @@ interface Post {
     embedding?: number[];
     sentiment_counts?: Record<string, number>;
     theme_counts?: Record<string, number>;
+    comment_count?: number;
 }
 
 // Theme ID mapping
@@ -112,7 +113,8 @@ async function main() {
                     post_title: data.post_title,
                     text: data.text,
                     sentiment_counts: postStats[data.post_id]?.sentiment || {},
-                    theme_counts: postStats[data.post_id]?.theme || {}
+                    theme_counts: postStats[data.post_id]?.theme || {},
+                    comment_count: data.comments ? data.comments.length : 0
                 });
             } else {
                 console.warn(`Skipping ${file}: Missing required fields.`);

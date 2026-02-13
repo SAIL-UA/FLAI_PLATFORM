@@ -21,6 +21,7 @@ interface Post {
     score?: number;
     sentiment_counts?: Record<string, number>;
     theme_counts?: Record<string, number>;
+    comment_count?: number;
 }
 
 // Helper: Cosine Similarity

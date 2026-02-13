@@ -78,6 +78,10 @@ const PostCard = ({ post }: { post: any }) => {
                         {Math.round((post.score || 0) * 100)}% Match
                     </span>
                 </div>
+                <div className="flex items-center gap-2 mb-3 text-xs text-slate-500">
+                    <MessageSquare size={14} />
+                    <span>{post.comment_count || 0} Comments</span>
+                </div>
                 <p className="text-slate-600 text-sm mb-4 line-clamp-3">{post.text}</p>
 
                 <button
