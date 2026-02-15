@@ -4,7 +4,7 @@ An interactive map for visualizing weather data, flood forecasts, and social vul
 
 ## Features
 
-- **Weather Forecast**: 10-day precipitation forecast from Google Weather API
+- **Precipitation Prediction**: 10-day precipitation forecast from Google Weather API
 - **River Gauge Status**: 3-day river level forecasts from NOAA with flood status indicators
 - **Live River Gauges**: Real-time water level and flow data from USGS
 - **Critical Infrastructure**: Hospitals, schools, emergency services, and shelters
@@ -132,7 +132,7 @@ curl -X POST http://localhost:3001/api/chat \
 
 ## Data Sources
 
-- **Weather Forecast**: [Google Weather API](https://developers.google.com/maps/documentation/weather)
+- **Precipitation Prediction**: [Google Weather API](https://developers.google.com/maps/documentation/weather)
 - **River Gauges (Live)**: [USGS Water Services](https://waterservices.usgs.gov/)
 - **River Forecasts**: [NOAA National Water Prediction Service](https://api.water.noaa.gov/nwps/v1/)
 - **Social Vulnerability Index**: [CDC/ATSDR SVI](https://www.atsdr.cdc.gov/placeandhealth/svi/)
@@ -142,7 +142,7 @@ curl -X POST http://localhost:3001/api/chat \
 
 | Layer | Description | Data Source |
 |-------|-------------|-------------|
-| Weather Forecast | 10-day precipitation forecast by county | Google Weather API |
+| Precipitation Prediction | 10-day precipitation forecast by county | Google Weather API |
 | Precipitation History | Monthly precipitation totals (2020-2024) | Local GeoJSON |
 | Flood History | Historical flood events by year | Local GeoJSON |
 | River Gauges (Live) | Real-time water levels and flow | USGS API |
