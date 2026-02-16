@@ -17,17 +17,17 @@ const PasswordField = ({
 }: PasswordFieldProps) => {
   return (
     <div>
-      <label className="block text-1xl text-black font-medium">{label}</label>
+      <label className="block text-sm font-medium text-slate-700 mb-1">{label}</label>
       <div className="relative flex items-center">
         <input
           type={showPassword ? "text" : "password"}
-          className="w-full p-4 border rounded mt-1 focus:outline-none focus:ring-2 focus:ring-blue-500 text-lg pr-12"
+          className="w-full p-3.5 border border-slate-200 rounded-xl bg-slate-50/50 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-slate-800 placeholder-slate-400 pr-12 transition"
           {...register("password", {
-            required: "La contraseña es obligatoria",
+            required: "Password is required",
             pattern: {
               value: /^[A-Za-z0-9!@#%^&*]{6,30}$/,
               message:
-                "Solo letras, números y !@#%^&*; entre 8 y 30 caracteres",
+                "Only letters, numbers and !@#%^&*; 6 to 30 characters",
             },
           })}
         />

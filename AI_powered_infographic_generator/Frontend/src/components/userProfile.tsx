@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { api } from "../utils/api";
+import { assetUrl } from "../utils/assets";
 
 const UserProfile = () => {
   const [userProfile, setUserProfile] = useState<any>(null);
@@ -127,7 +128,7 @@ const UserProfile = () => {
       <div className="w-full md:w-1/4 flex flex-col items-center border-b md:border-b-0 md:border-r border-gray-300 pb-4 md:pb-0 md:pr-4">
         {/* User image*/}
         <img
-          src="/images/default-user.png"
+          src={assetUrl("images/default-user.png")}
           alt="User Avatar"
           className="w-24 h-24 rounded-full mb-4"
         />

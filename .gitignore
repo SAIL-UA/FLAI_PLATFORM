@@ -22,6 +22,11 @@ venv/
 
 # Docker
 docker-compose.override.yml
+docker-compose.dev.yml
+AI_powered_infographic_generator/Frontend/Dockerfile.dev
+nginx/conf.d-dev/
+AI_powered_infographic_generator/MAP_DATA_INTEGRATION.pdf
+AI_powered_infographic_generator/MAP_DATA_INTEGRATION.md
 
 # IDEs
 .vscode/

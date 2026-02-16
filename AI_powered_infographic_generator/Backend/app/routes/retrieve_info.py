@@ -35,6 +35,33 @@ class RetrieveInfoRequest(BaseModel):
     actionCall: Optional[str] = None             # What action should be taken
 
 
+def _retrieve_via_gpt_fallback(client: OpenAI, user_message: str) -> str:
+    """Fallback when ASSISTANT_ID is not set: use a direct GPT-4o call."""
+    response = client.chat.completions.create(
+        model="gpt-4o",
+        messages=[
+            {
+                "role": "system",
+                "content": "You help create flood-risk infographics. Provide concise, impactful information suitable for an infographic. Include key facts and a clear source when relevant. Return plain text, no markdown.",
+            },
+            {
+                "role": "user",
+                "content": (
+                    "Please find the most impactful information for an infographic and include the source. "
+                    "The following is information the community leader provides:\n\n" + user_message
+                ),
+            },
+        ],
+        temperature=0.3,
+    )
+    text = response.choices[0].message.content or ""
+    text = text.replace("**", "")
+    text = re.sub(r"【.*?】", "", text)
+    text = re.sub(r"\[.*?\.txt\]", "", text)
+    text = re.sub(r"\(.*?source\)", "", text)
+    return text
+
+
 # Main route: Retrieves assistant-generated content based on user context
 @router.post("/retrieve-info")
 def retrieve_info(request: RetrieveInfoRequest):
@@ -46,74 +73,63 @@ def retrieve_info(request: RetrieveInfoRequest):
         f"Action: {request.actionCall}"
     )
 
-    # Load API credentials from environment
     api_key = os.getenv("OPENAI_API_KEY")
     assistant_id = os.getenv("ASSISTANT_ID")
 
-    # Validate that environment variables are set
     if not api_key:
         raise HTTPException(status_code=500, detail="OPENAI_API_KEY not set in .env file.")
-    if not assistant_id:
-        raise HTTPException(status_code=500, detail="ASSISTANT_ID not set in .env file.")
 
-    # Initialize the OpenAI client with your API key
     try:
         client = OpenAI(api_key=api_key)
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Error initializing OpenAI client: {e}")
 
+    # If ASSISTANT_ID is not set, use a direct GPT-4o call so the app works with only OPENAI_API_KEY
+    if not assistant_id:
+        result_text = _retrieve_via_gpt_fallback(client, user_message)
+        return {"result": result_text}
+
     # STEP 1: Start a new Assistant conversation thread
     new_thread = client.beta.threads.create()
-    thread_id = new_thread.id  # Save thread ID to use later
+    thread_id = new_thread.id
 
-    # STEP 2: Create a complete prompt that includes context and user input
     combined_message = (
         "Please find the most impactful information for an infographic and include the source. "
         "The following is information the community leader provides: \n\n"
         + user_message
     )
 
-    # STEP 3: Add the message to the thread, marking it as a user message
     client.beta.threads.messages.create(
         thread_id=thread_id,
         role="user",
         content=combined_message
     )
 
-    # STEP 4: Start a run using the assistant (i.e., invoke assistant behavior)
     run = client.beta.threads.runs.create(
         thread_id=thread_id,
         assistant_id=assistant_id
     )
 
-    # STEP 5: Poll the run until it finishes
     while True:
         run_status = client.beta.threads.runs.retrieve(
             thread_id=thread_id,
             run_id=run.id
         )
         if run_status.status == "completed":
-            break  # Exit loop once the assistant has finished processing
-        time.sleep(1)  # Wait 1 second between checks to avoid rate limits
+            break
+        time.sleep(1)
 
-    # STEP 6: Retrieve the assistant's response messages from the thread
     messages = client.beta.threads.messages.list(thread_id=thread_id)
 
-    # Handle edge case: no messages were returned
     if not messages.data:
         raise HTTPException(status_code=500, detail="No messages returned from thread.")
 
-    # Assume the first message is the most recent (assistant's reply)
     last_message_obj = messages.data[0]
-
-    # Extract the main text content from the assistant's message
     last_text_block = last_message_obj.content[0].text.value
 
-    # STEP 7: (Optional) Clean up text formatting with regex
-    last_text_block = last_text_block.replace("**", "")  # Remove bold markers
-    last_text_block = re.sub(r"【.*?】", "", last_text_block)  # Remove special brackets
-    last_text_block = re.sub(r"\[.*?\.txt\]", "", last_text_block)  # Remove links to txt files
-    last_text_block = re.sub(r"\(.*?source\)", "", last_text_block)  # Remove "(source)" markers
+    last_text_block = last_text_block.replace("**", "")
+    last_text_block = re.sub(r"【.*?】", "", last_text_block)
+    last_text_block = re.sub(r"\[.*?\.txt\]", "", last_text_block)
+    last_text_block = re.sub(r"\(.*?source\)", "", last_text_block)
 
-    # Return the cleaned assistant-generated result
     return {"result": last_text_block}

@@ -1,13 +1,16 @@
-
 import { NextResponse } from 'next/server';
 import OpenAI from 'openai';
 import fs from 'fs';
 import path from 'path';
 
-// Initialize OpenAI client
-const openai = new OpenAI({
-    apiKey: process.env.OPENAI_API_KEY,
-});
+// Lazy init so OPENAI_API_KEY is only required at runtime, not at build time
+function getOpenAI(): OpenAI {
+    const apiKey = process.env.OPENAI_API_KEY;
+    if (!apiKey) {
+        throw new Error('Missing credentials. Please set the OPENAI_API_KEY environment variable.');
+    }
+    return new OpenAI({ apiKey });
+}
 
 // Paths
 const DATA_PATH = path.join(process.cwd(), 'data/posts_embeddings.json');
@@ -60,6 +63,7 @@ export async function POST(request: Request) {
         }
 
         // 2. Embed Query
+        const openai = getOpenAI();
         const queryEmbeddingResponse = await openai.embeddings.create({
             model: "text-embedding-3-small",
             input: query,

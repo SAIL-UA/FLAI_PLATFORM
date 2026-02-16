@@ -25,9 +25,8 @@ const InfographicModal = ({
         <h2 className="text-2xl font-bold mb-4">Generated Infographic</h2>
         <canvas
           ref={canvasRef}
-          width={3000}
-          height={2000}
-          className="mt-4 w-full h-auto rounded-lg shadow-md"
+          className="mt-4 max-w-full h-auto rounded-lg shadow-md"
+          style={{ display: "block", marginLeft: "auto", marginRight: "auto" }}
         />
 
         <div className="mt-6 flex justify-between">

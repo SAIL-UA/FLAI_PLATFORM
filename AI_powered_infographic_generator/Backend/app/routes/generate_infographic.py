@@ -161,6 +161,7 @@ def generate_infographic(request: RetrieveInformationRequest):
     # STEP 3: Retrieve additional relevant information using custom function
     try:
         result = retrieve_info(request)
+        relevant_text = result.get("result", str(result)) if isinstance(result, dict) else result
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
@@ -174,7 +175,7 @@ def generate_infographic(request: RetrieveInformationRequest):
     # Create final prompt for GPT to generate infographic content
     prompt = f"""
     ### Input Data: 
-    Relevent: {result}
+    Relevent: {relevant_text}
     Location: {request.location}
     Projected Flood Dates: {request.floodDates}
     Audience: {request.targetAudience}

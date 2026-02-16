@@ -101,7 +101,7 @@ services:
     container_name: flai-create-flood-story-db
     depends_on:
       postgres:
-        condition: service_started
+        condition: service_healthy
     environment:
       PGPASSWORD: postgres
     entrypoint: [ "/bin/sh", "-c" ]
@@ -188,12 +188,15 @@ services:
       context: ./AI_powered_infographic_generator/Backend
       dockerfile: Dockerfile
     container_name: flai-infographics-backend
+    ports:
+      - "8000:8000"
     environment:
       - DATABASE_URL=postgresql://postgres:postgres@postgres:5432/flood_story_db
     env_file:
       - .env
     depends_on:
-      - create-flood-story-db
+      create-flood-story-db:
+        condition: service_completed_successfully
     networks:
       - flai_network
     restart: unless-stopped

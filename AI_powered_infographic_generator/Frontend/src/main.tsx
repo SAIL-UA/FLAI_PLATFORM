@@ -10,9 +10,9 @@ import Login from "./pages/loginPage";
 import Register from "./pages/register";
 import Dashboard from "./pages/dashboardPage";
 import InfoGenerator from "./pages/infographicPage";
+import TemplateEditorPage from "./pages/templateEditorPage";
 import ProtectedRoute from "./components/protectedRoute";
 import "./index.css";
-import ResearchPage from "./pages/researchPage";
 import LandingPage from "./pages/landingPage";
 import { PlatformNavigation } from "./components/PlatformNavigation";
 
@@ -45,10 +45,10 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
             }
           />
           <Route
-            path="/research"
+            path="/template-editor"
             element={
               <ProtectedRoute>
-                <ResearchPage />
+                <TemplateEditorPage />
               </ProtectedRoute>
             }
           />

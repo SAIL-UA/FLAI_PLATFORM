@@ -56,6 +56,19 @@ docker exec -it alabama-map /bin/bash -c ".venv/bin/python3 AI_assistance_map/co
 *   **Infographics**: [http://localhost/infographics/](http://localhost/infographics/)
 *   **Knowledge Graph**: [http://localhost/knowledgeGraph/browser](http://localhost/knowledgeGraph/browser)
 
+### Infographics frontend: development with hot reload (no Docker rebuild)
+
+To see changes in the Infographics app without rebuilding the frontend image each time:
+
+1. **Start the platform in dev mode** (uses Vite dev server for the Infographics frontend):
+   ```bash
+   docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
+   ```
+2. Open **http://localhost/infographics/** as usual.
+3. Edit files in `AI_powered_infographic_generator/Frontend/src` — the page will hot-reload.
+
+The dev override runs the Infographics frontend in dev mode with the source folder mounted, and nginx proxies to the dev server (port 5173) instead of the static build (4173).
+
 ---
 
 ## 🧩 Modules & Services
