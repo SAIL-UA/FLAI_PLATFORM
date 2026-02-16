@@ -72,18 +72,32 @@ def login_user(login_data: LoginRequest, db: Session = Depends(get_db)):
         {"sub": user.email}, expires_delta=timedelta(minutes=30)
     )
 
-    # Attempt to fetch user profile information
+    # Attempt to fetch user profile information (serialize to dict to avoid ORM/JSON issues)
     user_profile = db.query(UserProfile).filter(UserProfile.user_id == user.id).first()
+    profile_data = None
+    if user_profile:
+        profile_data = {
+            "id": user_profile.id,
+            "user_id": user_profile.user_id,
+            "first_name": user_profile.first_name,
+            "last_name": user_profile.last_name,
+            "phone_number": user_profile.phone_number,
+            "address": user_profile.address,
+            "age": user_profile.age,
+            "gender": user_profile.gender,
+            "education_level": user_profile.education_level,
+            "employment_status": user_profile.employment_status,
+            "household_composition": user_profile.household_composition,
+            "income": float(user_profile.income) if user_profile.income is not None else None,
+        }
 
-    # Build the user response dictionary
     user_data = {
         "id": user.id,
         "username": user.username,
         "email": user.email,
-        "profile": user_profile,  # Optional profile info
+        "profile": profile_data,
     }
 
-    # Return the access token and user details
     return {"access_token": access_token, "token_type": "bearer", "user": user_data}
 
 

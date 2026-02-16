@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { PlatformNavigation } from "../components/PlatformNavigation";
+import { assetUrl } from "../utils/assets";
 
 export type Boat = {
 	id: number;
@@ -19,18 +20,18 @@ export type Boat = {
 
 const COMMUNITY_LIST = [
 	{
-		image: "/images/flood/2001_June_Southeast_Tropical_Storm_Allison_02.png",
+		image: assetUrl("images/flood/2001_June_Southeast_Tropical_Storm_Allison_02.png"),
 		name: "Houston, TX",
 		description:
 			"Severe flooding from Tropical Storm Allison impacted thousands of homes and businesses.",
-		link: "/research/houston-allison",
+		link: "/dashboard",
 	},
 	{
-		image: "/images/flood/2008_September_Galveston_Island_Hurricane_Ike_01.png",
+		image: assetUrl("images/flood/2008_September_Galveston_Island_Hurricane_Ike_01.png"),
 		name: "Galveston, TX",
 		description:
 			"Hurricane Ike brought storm surge and widespread flooding to coastal communities.",
-		link: "/research/galveston-ike",
+		link: "/dashboard",
 	}
 ];
 
@@ -119,7 +120,7 @@ const LandingPage: React.FC = () => {
 	// Feature data array
 	const features = [
 		{
-			image: "/images/flood/2001_June_Southeast_Tropical_Storm_Allison_01.png",
+			image: assetUrl("images/flood/2001_June_Southeast_Tropical_Storm_Allison_01.png"),
 			title: "AI Flood Simulation",
 			description:
 				"Upload a photo and see realistic AI-generated flood scenarios for your city or neighborhood.",
@@ -127,7 +128,7 @@ const LandingPage: React.FC = () => {
 			tags: ["in progress"],
 		},
 		{
-			image: "/images/infographic-hero.png",
+			image: assetUrl("images/infographic-hero.png"),
 			title: "Custom Infographics",
 			description:
 				"Generate shareable infographics to communicate flood risk and preparedness.",
@@ -135,18 +136,18 @@ const LandingPage: React.FC = () => {
 			tags: ["new"],
 		},
 		{
-			image: "/images/landingback.jpeg",
+			image: assetUrl("images/landingback.jpeg"),
 			title: "Real Flood Data Explorer",
 			description: "Explore historical flood events and data for your region.",
-			link: "/research",
+			link: "/infographicsgenerator",
 			tags: ["new"],
 		},
 		{
-			image: "/images/minimalist.jpg",
+			image: assetUrl("images/minimalist.jpg"),
 			title: "Community Stories",
 			description:
 				"Read and share real stories of resilience and recovery from floods.",
-			link: "/research",
+			link: "/dashboard",
 			tags: ["in progress"],
 		},
 	];
@@ -174,20 +175,20 @@ const LandingPage: React.FC = () => {
 
 	// --- Contributors for Sailboats ---
 	const contributorList = [
-		{ name: "Andres Ramirez Molina", avatar: "/images/default-user.png", github: "#" },
-		{ name: "Andrew Hahn", avatar: "/images/default-user.png", github: "#" },
-		{ name: "Fabricio Gutierrez Juarez", avatar: "/images/default-user.png", github: "#" },
-		{ name: "Joshua Hargrave", avatar: "/images/default-user.png", github: "#" },
-		{ name: "Julian Garcia", avatar: "/images/default-user.png", github: "#" },
-		{ name: "Michal Zajac", avatar: "/images/default-user.png", github: "#" },
-		{ name: "Dr. Shenglin Li", avatar: "/images/default-user.png", github: "#" },
-		{ name: "Dr. Taha Hassan", avatar: "/images/default-user.png", github: "#" },
-		{ name: "Dr. Jiaqi Gong", avatar: "/images/default-user.png", github: "#" },
-		{ name: "Connor Barbaccia", avatar: "/images/default-user.png", github: "#" },
-		{ name: "Connor Kulawiak", avatar: "/images/default-user.png", github: "#" },
-		{ name: "Caleb Erickson", avatar: "/images/default-user.png", github: "#" },
-		{ name: "Nathan Hubbel", avatar: "/images/default-user.png", github: "#" },
-		{ name: "Jiacheng Cao", avatar: "/images/default-user.png", github: "#" },
+		{ name: "Andres Ramirez Molina", avatar: assetUrl("images/default-user.png"), github: "#" },
+		{ name: "Andrew Hahn", avatar: assetUrl("images/default-user.png"), github: "#" },
+		{ name: "Fabricio Gutierrez Juarez", avatar: assetUrl("images/default-user.png"), github: "#" },
+		{ name: "Joshua Hargrave", avatar: assetUrl("images/default-user.png"), github: "#" },
+		{ name: "Julian Garcia", avatar: assetUrl("images/default-user.png"), github: "#" },
+		{ name: "Michal Zajac", avatar: assetUrl("images/default-user.png"), github: "#" },
+		{ name: "Dr. Shenglin Li", avatar: assetUrl("images/default-user.png"), github: "#" },
+		{ name: "Dr. Taha Hassan", avatar: assetUrl("images/default-user.png"), github: "#" },
+		{ name: "Dr. Jiaqi Gong", avatar: assetUrl("images/default-user.png"), github: "#" },
+		{ name: "Connor Barbaccia", avatar: assetUrl("images/default-user.png"), github: "#" },
+		{ name: "Connor Kulawiak", avatar: assetUrl("images/default-user.png"), github: "#" },
+		{ name: "Caleb Erickson", avatar: assetUrl("images/default-user.png"), github: "#" },
+		{ name: "Nathan Hubbel", avatar: assetUrl("images/default-user.png"), github: "#" },
+		{ name: "Jiacheng Cao", avatar: assetUrl("images/default-user.png"), github: "#" },
 	];
 
 	// AnimatedRiver component
@@ -718,7 +719,7 @@ const LandingPage: React.FC = () => {
 				ref={heroRef}
 				id="hero"
 				style={{
-					backgroundImage: `url("/images/landingback.png")`,
+					backgroundImage: `url("${assetUrl("images/landingback.png")}")`,
 					backgroundRepeat: "no-repeat",
 					backgroundSize: "cover",
 					backgroundPosition: "center",
@@ -852,7 +853,7 @@ const LandingPage: React.FC = () => {
 						{/* Left: Illustration */}
 						<div style={{ flex: 1, minWidth: 260, maxWidth: 400, display: "flex", alignItems: "center", justifyContent: "center" }}>
 							<img
-								src="/images/flaifullscreen.png"
+								src={assetUrl("images/flaifullscreen.png")}
 								alt="FLAI Use Case Illustration"
 								style={{ width: "100%", maxWidth: 340, borderRadius: 18, boxShadow: "0 2px 16px #2563eb11" }}
 							/>
@@ -1120,15 +1121,15 @@ const LandingPage: React.FC = () => {
 							title: "Unifying Flood-Risk Communication: Empowering Community Leaders through AI-Enhanced, Contextualized Storytelling",
 							description:
 								"This paper explores how AI-driven storytelling tools can help community leaders communicate flood risk more effectively, tailoring messages to local context and needs.",
-							link: "/research/paper1",
-							image: "/images/paper1.png",
+							link: "/dashboard",
+							image: assetUrl("images/paper1.png"),
 						},
 						{
 							title: "Flood Ontology Construction through Human–AI Collaboration",
 							description:
 								"A study on building comprehensive flood ontologies by combining human expertise and AI, improving data integration and decision support for flood management.",
-							link: "/research/paper2",
-							image: "/images/paper2.png",
+							link: "/dashboard",
+							image: assetUrl("images/paper2.png"),
 						},
 					].map((project) => (
 						<div
@@ -1431,7 +1432,7 @@ const LandingPage: React.FC = () => {
 						}}
 					>
 						<img
-							src="/images/saillab.png"
+							src={assetUrl("images/saillab.png")}
 							alt="SAILLab"
 							style={{
 								width: "100%",

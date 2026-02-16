@@ -1,35 +1,22 @@
 import { useState } from "react";
+import { assetUrl } from "../../utils/assets";
+import { getStoredCustomTemplates } from "./templateLayout";
 
 const allStyles = {
   before: [
-    {
-      name: "Original",
-      preview: "/images/infograph_templates/Infographic1.jpg",
-    },
-    {
-      name: "Modern",
-      preview: "/images/infograph_templates/Infographic2.jpg",
-    },
+    { name: "Original", preview: assetUrl("images/infograph_templates/Infographic1.jpg") },
+    { name: "Modern", preview: assetUrl("images/infograph_templates/Infographic2.jpg") },
+    { name: "Infographic3", preview: assetUrl("images/infograph_templates/Infographic3.jpg") },
   ],
   during: [
-    {
-      name: "Modern",
-      preview: "/images/infograph_templates/Infographic2.jpg",
-    },
-    {
-      name: "Futuristic",
-      preview: "/images/modern-preview.jpg",
-    },
+    { name: "Modern", preview: assetUrl("images/infograph_templates/Infographic2.jpg") },
+    { name: "Infographic3", preview: assetUrl("images/infograph_templates/Infographic3.jpg") },
+    { name: "Futuristic", preview: assetUrl("images/modern-preview.jpg") },
   ],
   after: [
-    {
-      name: "Bohemian",
-      preview: "/images/testInfographic-preview.jpg",
-    },
-    {
-      name: "Gothic",
-      preview: "/images/abstract-preview.jpeg",
-    },
+    { name: "Bohemian", preview: assetUrl("images/testInfographic-preview.jpg") },
+    { name: "Gothic", preview: assetUrl("images/abstract-preview.jpeg") },
+    { name: "Infographic3", preview: assetUrl("images/infograph_templates/Infographic3.jpg") },
   ],
 };
 
@@ -44,6 +31,7 @@ export default function StyleSelector({
 }: StyleSelectorProps) {
   const [selectedStyle, setSelectedStyle] = useState<string | null>(null);
   const styles = allStyles[floodStatus] || [];
+  const customNames = Object.keys(getStoredCustomTemplates());
 
   return (
     <div className="p-0 min-h-[260px] flex flex-col">
@@ -78,6 +66,30 @@ export default function StyleSelector({
           </div>
         ))}
       </div>
+
+      {customNames.length > 0 && (
+        <>
+          <p className="text-sm font-medium text-slate-600 mt-4 mb-2">Your saved templates</p>
+          <div className="flex flex-wrap gap-2">
+            {customNames.map((name) => (
+              <div
+                key={name}
+                className={`px-4 py-2 rounded-lg cursor-pointer transition border ${
+                  selectedStyle === name
+                    ? "bg-violet-500 text-white border-violet-600"
+                    : "bg-white border-slate-200 hover:bg-violet-50 hover:border-violet-300"
+                }`}
+                onClick={() => {
+                  setSelectedStyle(name);
+                  onSelectStyle(name);
+                }}
+              >
+                {name}
+              </div>
+            ))}
+          </div>
+        </>
+      )}
     </div>
   );
 }

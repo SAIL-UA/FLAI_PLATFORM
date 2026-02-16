@@ -72,7 +72,7 @@ export function ResearchView() {
           <button
             onClick={() => setShowMap(false)}
             className="fixed top-4 right-4 z-50 bg-blue-600 text-white p-2 rounded-full shadow-lg"
-            title="Cerrar mapa"
+            title="Close map"
           >
             <Map size={24} />
           </button>

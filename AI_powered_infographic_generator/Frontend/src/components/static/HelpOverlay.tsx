@@ -11,11 +11,11 @@ export function HelpOverlay({ children }: HelpOverlayProps) {
 
   return (
     <>
-      {/* Botón flotante ? */}
+      {/* Floating help button */}
       <button
         onClick={() => setOpen(true)}
         className="fixed bottom-6 right-6 z-50 bg-gray-700 text-white p-3 rounded-full shadow-md hover:bg-gray-600"
-        title="Ayuda"
+        title="Help"
       >
         <CircleHelp />
       </button>
@@ -40,7 +40,7 @@ export function HelpOverlay({ children }: HelpOverlayProps) {
               <button
                 onClick={() => setOpen(false)}
                 className="absolute top-2 right-2 text-gray-500 hover:text-gray-800"
-                title="Cerrar"
+                title="Close"
               >
                 ✕
               </button>

@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import { api } from "../utils/api";
-import { templateLayouts, TemplateZones, TextZone } from "../components/InfographicLayouts/templateLayout";
+import { getTemplateLayouts, TemplateZones, TextZone } from "../components/InfographicLayouts/templateLayout";
 
 export const useInfographicLogic = () => {
   const navigate = useNavigate();
@@ -99,8 +99,9 @@ export const useInfographicLogic = () => {
       .then((response) => {
         console.log("API Response:", response.data);
 
+        const base = (import.meta.env.BASE_URL || "/").replace(/\/$/, "") || "";
         const imageUrl = response.data["photo URL"]
-          ? `/images/flood/${response.data["photo URL"]}`
+          ? `${base}/images/flood/${response.data["photo URL"]}`
           : "https://picsum.photos/1300/1300";
 
         const constructedText = `
@@ -170,38 +171,29 @@ export const useInfographicLogic = () => {
       return;
     }
   
-    // Set consistent output canvas size
-    const OUTPUT_WIDTH = 3000;
-    const OUTPUT_HEIGHT = 2000;
-    
-    canvas.width = OUTPUT_WIDTH;
-    canvas.height = OUTPUT_HEIGHT;
-    ctx.fillStyle = "#ffffff";
-    ctx.fillRect(0, 0, canvas.width, canvas.height);
-  
-    const template = templateLayouts[selectedTemplate as keyof typeof templateLayouts];
+    const layouts = getTemplateLayouts();
+    const template = layouts[selectedTemplate];
     if (!template) {
       console.error("Selected template not found!");
       return;
     }
-  
-    // Calculate scaling factors
-    const widthScale = OUTPUT_WIDTH / template.baseWidth;
-    const heightScale = OUTPUT_HEIGHT / template.baseHeight;
-    const scale = Math.min(widthScale, heightScale); // Maintain aspect ratio
+
+    // Use template's exact dimensions so the full design (including grey/border areas) is used with no letterboxing
+    const OUTPUT_WIDTH = template.baseWidth;
+    const OUTPUT_HEIGHT = template.baseHeight;
+
+    canvas.width = OUTPUT_WIDTH;
+    canvas.height = OUTPUT_HEIGHT;
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
   
     const templateImg = new Image();
     templateImg.crossOrigin = "anonymous";
     templateImg.src = template.background;
   
     templateImg.onload = () => {
-      // Draw template image centered and scaled
-      const scaledWidth = template.baseWidth * scale;
-      const scaledHeight = template.baseHeight * scale;
-      const offsetX = (OUTPUT_WIDTH - scaledWidth) / 2;
-      const offsetY = (OUTPUT_HEIGHT - scaledHeight) / 2;
-      
-      ctx.drawImage(templateImg, offsetX, offsetY, scaledWidth, scaledHeight);
+      // Draw full template at 1:1 so all defined areas (including grey) are used
+      ctx.drawImage(templateImg, 0, 0, OUTPUT_WIDTH, OUTPUT_HEIGHT);
   
       if (generatedImage) {
         const img = new Image();
@@ -209,17 +201,15 @@ export const useInfographicLogic = () => {
         img.src = generatedImage;
   
         img.onload = () => {
-          // Scale and position user image
           const userImageZone = template.zones.userImage;
           ctx.drawImage(
             img,
-            offsetX + userImageZone.x * scale,
-            offsetY + userImageZone.y * scale,
-            userImageZone.width * scale,
-            userImageZone.height * scale
+            userImageZone.x,
+            userImageZone.y,
+            userImageZone.width,
+            userImageZone.height
           );
   
-          // Helper function to draw scaled text
           const drawText = (zoneName: keyof TemplateZones, text: string) => {
             const zone = template.zones[zoneName] as TextZone | undefined;
             if (!zone) return;
@@ -227,16 +217,17 @@ export const useInfographicLogic = () => {
             wrapTextToFitBox(
               ctx,
               text,
-              offsetX + zone.x * scale,
-              offsetY + zone.y * scale,
-              zone.width * scale,
-              zone.height * scale,
+              zone.x,
+              zone.y,
+              zone.width,
+              zone.height,
               zone.fontFamily || "Arial",
               zone.fontWeight || "normal",
-              (zone.fontSize || 40) * scale,
-              10 * scale,
+              zone.fontSize || 40,
+              10,
               zone.color || "#000000",
-              zone.align || "left"
+              zone.align || "left",
+              zone.verticalAlign || "top"
             );
           };
   
@@ -337,18 +328,20 @@ export const useInfographicLogic = () => {
     maxFontSize: number = 80,
     minFontSize: number = 10,
     color: string = "#000000",
-    align: "left" | "center" | "right" = "left"
+    align: "left" | "center" | "right" | "justify" = "left",
+    verticalAlign: "top" | "middle" | "bottom" = "top"
   ) => {
     let fontSize = maxFontSize;
-    let lineHeight = fontSize * 1.2;
+    const lineHeightMultiplier = 1.25;
+    let lineHeight = fontSize * lineHeightMultiplier;
     let lines: string[] = [];
-  
+
     const getLines = (size: number): string[] => {
       ctx.font = `${fontWeight} ${size}px ${fontFamily}`;
       const words = text.split(" ");
       const result: string[] = [];
       let line = "";
-  
+
       words.forEach((word) => {
         const testLine = line + word + " ";
         const testWidth = ctx.measureText(testLine).width;
@@ -359,37 +352,62 @@ export const useInfographicLogic = () => {
           line = testLine;
         }
       });
-  
+
       if (line) result.push(line.trim());
       return result;
     };
-  
+
+    const verticalPadding = 0.15;
+    const usableHeight = maxHeight * (1 - 2 * verticalPadding);
+
     while (fontSize >= minFontSize) {
-      lineHeight = fontSize * 1.2;
+      lineHeight = fontSize * lineHeightMultiplier;
       lines = getLines(fontSize);
       const totalHeight = lines.length * lineHeight;
-  
-      if (totalHeight <= maxHeight) {
+
+      if (totalHeight <= usableHeight) {
         break;
       }
-  
+
       fontSize -= 1;
     }
-  
+
     ctx.font = `${fontWeight} ${fontSize}px ${fontFamily}`;
     ctx.fillStyle = color;
-  
+
+    const contentHeight = lines.length * lineHeight;
+    let firstLineBaseline: number;
+    if (verticalAlign === "top") {
+      firstLineBaseline = y + maxHeight * verticalPadding + fontSize * 0.85;
+    } else if (verticalAlign === "bottom") {
+      firstLineBaseline = y + maxHeight - maxHeight * verticalPadding - contentHeight + fontSize * 0.85;
+    } else {
+      firstLineBaseline = y + (maxHeight - contentHeight) / 2 + fontSize * 0.85;
+    }
+
     lines.forEach((line, i) => {
-      let drawX = x;
+      const lineY = firstLineBaseline + i * lineHeight;
       const lineWidth = ctx.measureText(line).width;
-  
-      if (align === "center") {
-        drawX = x + (maxWidth - lineWidth) / 2;
-      } else if (align === "right") {
-        drawX = x + maxWidth - lineWidth;
+
+      if (align === "justify") {
+        const words = line.split(" ").filter(Boolean);
+        if (words.length <= 1) {
+          ctx.fillText(line, x, lineY);
+          return;
+        }
+        const totalWordWidth = words.reduce((sum, w) => sum + ctx.measureText(w).width, 0);
+        const gap = (maxWidth - totalWordWidth) / (words.length - 1);
+        let curX = x;
+        words.forEach((word) => {
+          ctx.fillText(word, curX, lineY);
+          curX += ctx.measureText(word).width + gap;
+        });
+      } else {
+        let drawX = x;
+        if (align === "center") drawX = x + (maxWidth - lineWidth) / 2;
+        else if (align === "right") drawX = x + maxWidth - lineWidth;
+        ctx.fillText(line, drawX, lineY);
       }
-  
-      ctx.fillText(line, drawX, y + i * lineHeight);
     });
   };
 
@@ -402,7 +420,7 @@ export const useInfographicLogic = () => {
   };
 
   const handleTemplateSelection = (templateName: string) => {
-    if (templateLayouts[templateName as keyof typeof templateLayouts]) {
+    if (getTemplateLayouts()[templateName]) {
       setSelectedTemplate(templateName);
     } else {
       console.error(`Template ${templateName} not found`);

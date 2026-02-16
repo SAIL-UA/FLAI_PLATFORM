@@ -64,7 +64,7 @@ export const InfographicView = () => {
 
       <div
         className={`transition-all duration-300 p-6 flex-grow flex flex-col items-start ${
-          isOpen ? "md:ml-64" : "md:ml-16"
+          isOpen ? "md:ml-56" : "md:ml-16"
         }`}
       >
         <div className="w-full flex justify-center">

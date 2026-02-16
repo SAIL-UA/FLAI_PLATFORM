@@ -5,7 +5,7 @@ export default function DashboardPage() {
   return (
     <>
       <Helmet>
-        <title> Dashboard | FLAI </title>
+        <title>Guide | Infographic Generator | FLAI</title>
       </Helmet>
       <DashboardView />
     </>

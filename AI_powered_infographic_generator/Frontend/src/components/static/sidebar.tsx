@@ -1,12 +1,12 @@
 import React from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, useLocation } from "react-router-dom";
+import { assetUrl } from "../../utils/assets";
 import {
-  Home,
-  Settings,
+  BookOpen,
   LogOut,
   Menu,
   DiamondPlus,
-  FileText,
+  Layout,
 } from "lucide-react";
 
 const Sidebar: React.FC<{
@@ -15,6 +15,7 @@ const Sidebar: React.FC<{
   setIsOpen: React.Dispatch<React.SetStateAction<boolean>>;
 }> = ({ handleLogout, isOpen, setIsOpen }) => {
   const navigate = useNavigate();
+  const location = useLocation();
 
   const toggleSidebar = () => {
     const newState = !isOpen;
@@ -23,111 +24,100 @@ const Sidebar: React.FC<{
   };
 
   const navItems = [
-    { icon: <Home size={24} />, label: "Dashboard", route: "/dashboard" },
-    {
-      icon: <DiamondPlus size={24} />,
-      label: "Infographic Lab",
-      route: "/infographicsgenerator",
-    },
-    {
-      icon: <FileText size={24} />,
-      label: "Researcher Tab",
-      route: "/research",
-    },
-    { icon: <Settings size={24} />, label: "Settings", route: "/settings" },
+    { icon: BookOpen, label: "Guide", route: "/dashboard" },
+    { icon: DiamondPlus, label: "Infographic Generator", route: "/infographicsgenerator" },
+    { icon: Layout, label: "Template Editor", route: "/template-editor" },
   ];
 
   return (
     <>
-      {/* Mobile floating button (only when sidebar is closed) */}
       {!isOpen && (
         <button
           onClick={toggleSidebar}
-          className="fixed top-4 left-4 z-50 bg-blue-600 text-white p-2 rounded-full shadow-lg md:hidden"
+          className="fixed top-4 left-4 z-50 bg-slate-800 text-white p-2.5 rounded-xl shadow-lg md:hidden hover:bg-slate-700 transition-colors"
+          aria-label="Open menu"
         >
-          <Menu size={24} />
+          <Menu size={22} />
         </button>
       )}
 
-      {/* Mobile overlay */}
       <div
-        className={`fixed inset-0 bg-black/50 z-30 md:hidden transition-opacity duration-300 ${
-          isOpen
-            ? "opacity-100 pointer-events-auto"
-            : "opacity-0 pointer-events-none"
+        className={`fixed inset-0 bg-black/40 z-30 md:hidden transition-opacity duration-300 ${
+          isOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
         onClick={() => setIsOpen(false)}
+        aria-hidden
       />
 
-      {/* Sidebar container */}
-      <div
+      <aside
         className={`
-          h-screen bg-gray-800 text-white flex flex-col z-40 transition-transform duration-300
-          fixed top-0 left-0
+          h-screen flex flex-col z-40 fixed top-0 left-0
+          bg-slate-900 text-white
+          border-r border-slate-700/50
+          shadow-xl
+          transition-all duration-300 ease-out
           ${isOpen ? "translate-x-0" : "-translate-x-full"} 
           md:translate-x-0 
-          ${isOpen ? "md:w-64" : "md:w-20"}
-          w-64
+          ${isOpen ? "md:w-56" : "md:w-16"}
+          w-72
+          md:rounded-r-2xl
         `}
       >
-        {/* Toggle button inside sidebar */}
-        <div className="mt-4 flex justify-center">
-          <button className="text-white" onClick={toggleSidebar}>
-            <Menu size={28} />
+        <div className="p-3 flex justify-center border-b border-slate-700/50">
+          <button
+            onClick={toggleSidebar}
+            className="p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-700/50 transition-colors"
+            aria-label={isOpen ? "Collapse menu" : "Expand menu"}
+          >
+            <Menu size={24} />
           </button>
         </div>
 
-        {/* Logo */}
-        <div className="my-6 flex justify-center cursor-pointer" onClick={() => navigate("/")}>
+        <div className="my-4 flex justify-center">
           <img
-            src="/logo-white.svg"
-            alt="Logo"
-            className={`transition-all duration-300 ${
-              isOpen ? "w-24" : "w-10"
-            }`}
+            src={assetUrl("logo-white.svg")}
+            alt="FLAI"
+            className={`transition-all duration-300 ${isOpen ? "w-20" : "w-9"}`}
           />
         </div>
 
-        {/* Navigation */}
-        <nav className="flex flex-col flex-grow">
-          <ul className="flex flex-col space-y-2">
-            {navItems.map(({ icon, label, route }) => (
-              <li
-                key={label}
-                className={`flex items-center p-3 hover:bg-gray-700 cursor-pointer transition-all duration-300 ${
-                  isOpen ? "justify-start space-x-4" : "justify-center"
-                }`}
+        <nav className="flex-1 px-2 space-y-1">
+          {navItems.map(({ icon: Icon, label, route }) => {
+            const isActive = location.pathname === route;
+            return (
+              <button
+                key={route}
                 onClick={() => {
                   navigate(route);
                   if (window.innerWidth < 768) setIsOpen(false);
                 }}
+                className={`
+                  w-full flex items-center gap-3 rounded-xl px-3 py-2.5 text-left transition-all duration-200
+                  ${isOpen ? "justify-start" : "justify-center px-0"}
+                  ${isActive
+                    ? "bg-blue-600 text-white shadow-lg shadow-blue-500/25"
+                    : "text-slate-300 hover:text-white hover:bg-slate-700/60"
+                  }
+                `}
               >
-                {icon}
-                {isOpen && (
-                  <span className="font-semibold transition-opacity duration-300">
-                    {label}
-                  </span>
-                )}
-              </li>
-            ))}
-          </ul>
+                <Icon size={22} className="shrink-0" />
+                {isOpen && <span className="font-medium text-sm truncate">{label}</span>}
+              </button>
+            );
+          })}
         </nav>
 
-        {/* Logout */}
-        <div
-          className={`mt-auto p-3 hover:bg-red-600 cursor-pointer flex items-center transition-all duration-300 ${
-            isOpen ? "justify-start space-x-4" : "justify-center"
-          }`}
-          onClick={handleLogout}
-        >
-          <LogOut size={24} />
-          {isOpen && (
-            <span className="font-semibold transition-opacity duration-300">
-              Logout
-            </span>
-          )}
+        <div className="p-2 border-t border-slate-700/50">
+          <button
+            onClick={handleLogout}
+            className="w-full flex items-center gap-3 rounded-xl px-3 py-2.5 text-slate-300 hover:text-white hover:bg-red-500/20 transition-colors"
+            style={isOpen ? {} : { justifyContent: "center", paddingLeft: 0, paddingRight: 0 }}
+          >
+            <LogOut size={22} className="shrink-0" />
+            {isOpen && <span className="font-medium text-sm">Logout</span>}
+          </button>
         </div>
-      </div>
+      </aside>
     </>
   );
 };
