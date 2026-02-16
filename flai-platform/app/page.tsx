@@ -28,9 +28,7 @@ export default function Home() {
 
       <div className="relative z-10 w-full max-w-7xl">
         <div className="mb-4 flex items-center gap-4 text-emerald-400">
-          <div className="h-12 w-12 bg-red-800 text-white font-serif text-3xl flex items-center justify-center rounded-sm font-bold shadow-md">
-            A
-          </div>
+
           <h1 className="text-xl md:text-3xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400 drop-shadow-sm">
             FLAI PLATFORM: <span className="text-slate-200">AI-Enhanced Flood Storytelling & Resilience</span>
           </h1>
