@@ -50,6 +50,19 @@ This loads the river gauges, infrastructure, and land cover data into the system
 docker exec -it alabama-map /bin/bash -c ".venv/bin/python3 AI_assistance_map/collected_data_db/populate_db.py"
 ```
 
+### Step C: Populate Knowledge Graph
+Populate the Neo4j database with the ontology and knowledge graph data.
+```bash
+# 1. Enter the ontology directory
+cd FLAI-ontology_construction-
+
+# 2. Run the population script
+python3 kg/scripts/8_populate_neo4j.py
+
+# 3. Return to root
+cd ..
+```
+
 ### 4. Access the Platform
 *   **Main Hub**: [http://localhost](http://localhost)
 *   **Flood Map**: [http://localhost/map/](http://localhost/map/)
