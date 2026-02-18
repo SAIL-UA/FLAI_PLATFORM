@@ -13,13 +13,118 @@ from reportlab.lib.enums import TA_LEFT, TA_CENTER, TA_JUSTIFY
 from reportlab.lib import colors
 from reportlab.platypus import (
     SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle,
-    PageBreak, KeepTogether, Image, HRFlowable
+    PageBreak, KeepTogether, Image, HRFlowable, Flowable
 )
+from reportlab.graphics.shapes import Drawing, Polygon
+from reportlab.graphics import renderPDF
 from reportlab.lib.colors import HexColor
 from datetime import datetime
 import json
 import os
 import re
+
+
+class CountyMapClipper(Flowable):
+    """
+    Draws a county outline and optionally fills it with a clipped map image.
+    """
+    def __init__(self, geometry, map_image_path=None, width=400, height=300):
+        Flowable.__init__(self)
+        self.geometry = geometry
+        self.map_image_path = map_image_path
+        self.width = width
+        self.height = height
+
+    def wrap(self, availWidth, availHeight):
+        return self.width, self.height
+
+    def draw(self):
+        if not self.geometry or 'coordinates' not in self.geometry:
+            return
+
+        coords = self.geometry['coordinates']
+        if self.geometry['type'] == 'MultiPolygon':
+            largest_poly = max(coords, key=lambda p: len(p[0]))
+            points = largest_poly[0]
+        elif self.geometry['type'] == 'Polygon':
+            points = coords[0]
+        else:
+            return
+
+        # Normalize coordinates
+        lons = [p[0] for p in points]
+        lats = [p[1] for p in points]
+        min_lon, max_lon = min(lons), max(lons)
+        min_lat, max_lat = min(lats), max(lats)
+        
+        lon_range = max_lon - min_lon
+        lat_range = max_lat - min_lat
+        
+        if lon_range == 0 or lat_range == 0:
+            return
+
+        # Scale calculation to fit the box
+        scale_x = self.width / lon_range
+        scale_y = self.height / lat_range
+        scale = min(scale_x, scale_y) * 0.95 # Leave a small margin
+
+        # Center shapes
+        x_offset = (self.width - (lon_range * scale)) / 2
+        y_offset = (self.height - (lat_range * scale)) / 2
+
+        # Transform points for PDF drawing
+        poly_points = []
+        path_obj = self.canv.beginPath()
+        
+        first = True
+        for lon, lat in points:
+            x = (lon - min_lon) * scale + x_offset
+            y = (lat - min_lat) * scale + y_offset
+            poly_points.extend([x, y])
+            if first:
+                path_obj.moveTo(x, y)
+                first = False
+            else:
+                path_obj.lineTo(x, y)
+        path_obj.close()
+
+        # 1. Draw Map Image (Clipped)
+        if self.map_image_path and os.path.exists(self.map_image_path):
+            self.canv.saveState()
+            # Set clipping path
+            self.canv.clipPath(path_obj, stroke=0, fill=0)
+            
+            # Draw image to fill the bounding box
+            # Note: We need to draw the image so it aligns with the polygon.
+            # Google Static Maps 'visible' parameter fits the bounds.
+            # So drawing the image to cover the same relative area should work.
+            # We draw it centered in our drawing area.
+            
+            img_width = lon_range * scale
+            img_height = lat_range * scale
+            
+            # Determine image draw position (coordinates are relative to flowable bottom-left)
+            img_x = x_offset
+            img_y = y_offset
+            
+            # If the image from Google matches the aspect ratio of coordinates, this is perfect.
+            # If not, it might be stretched or cropped. Google usually fits 'visible' bounds into square/rect.
+            # For simplicity, we draw the image to fill the calculated bounds of the shape.
+            self.canv.drawImage(self.map_image_path, img_x, img_y, width=img_width, height=img_height)
+            
+            self.canv.restoreState()
+
+        # 2. Draw Outline on top
+        self.canv.setStrokeColor(HexColor('#1E3A8A'))
+        self.canv.setLineWidth(2)
+        # remove fill if we have a map
+        fill = 0
+        if not self.map_image_path:
+             self.canv.setFillColor(HexColor('#EFF6FF'))
+             fill = 1
+             
+        self.canv.drawPath(path_obj, stroke=1, fill=fill)
+
 
 
 class FloodReportGenerator:
@@ -206,6 +311,9 @@ class FloodReportGenerator:
         if 'filtered_context' in result_data:
             filtered_data = result_data['filtered_context'].get('filtered_data', [])
             for location_data in filtered_data:
+                # Inject map image path if available at top level result
+                if 'map_image_path' in result_data and 'county_data' in location_data:
+                     location_data['county_data']['map_image_path'] = result_data['map_image_path']
                 story.extend(self._create_location_section(location_data))
 
         # Add Thinking Process Logs (New Section)
@@ -380,6 +488,38 @@ class FloodReportGenerator:
 
         elements.append(table)
         elements.append(Spacer(1, 0.2*inch))
+
+        # Add County Outline matching the map
+        if 'geometry_json' in county_data and county_data['geometry_json']:
+            elements.append(Paragraph("County Map", self.styles['BodyText']))
+            
+            # Check for map image path from result data
+            # result_data is not directly available here, but we can pass it or check if it's in county_data
+            # The current structure has 'result_data' passed to '_create_county_section' in 'generate_report'
+            # Wait, 'generate_report' passes 'location_data['county_data']' to '_create_county_section'.
+            # The 'map_image_path' is at the top level of 'result_data'.
+            # I need to pass 'map_image_path' down to '_create_county_section' or attaching it to 'county_data'.
+            
+            # Let's see how I can access 'map_image_path'. Be careful.
+            # I should modify 'generate_report' to inject map path into county data or pass it.
+            
+            # For now, I will assume it's passed or available. 
+            # I will assume I need to modify '_create_county_section' signature or call.
+            
+            # Actually, let's look at 'generate_report' method again.
+            # It calls: elements.extend(self._create_county_section(location_data['county_data']))
+            # I should modify that call.
+            
+            map_path = county_data.get('map_image_path') # I will ensure this is set in generate_report
+            
+            shape = CountyMapClipper(
+                county_data['geometry_json'], 
+                map_image_path=map_path,
+                width=3*inch, 
+                height=2*inch
+            )
+            elements.append(shape)
+            elements.append(Spacer(1, 0.2*inch))
 
         return elements
 

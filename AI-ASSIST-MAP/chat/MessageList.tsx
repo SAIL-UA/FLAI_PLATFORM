@@ -272,7 +272,26 @@ export function MessageList({
                     />
                   </div>
                 )}
-              {message.isBot && message.pipelineLog && (
+
+              {/* Show Thinking Log for completed messages if available */}
+              {message.isBot && message.thinkingLogs && message.thinkingLogs.length > 0 && (
+                <div className="mt-3">
+                  <details className="group">
+                    <summary className={`flex items-center gap-1.5 px-3 py-2 text-xs font-medium rounded border cursor-pointer transition-colors ${isDarkMode
+                      ? 'border-gray-600 bg-gray-800/50 text-gray-300 hover:text-gray-100'
+                      : 'border-gray-300 bg-gray-50 text-gray-600 hover:text-gray-900'
+                      }`}>
+                      <ChevronRight className="h-3.5 w-3.5 transition-transform group-open:rotate-90" />
+                      Process Log
+                    </summary>
+                    <div className="mt-2">
+                      <ThinkingProcessLog logs={message.thinkingLogs} isDarkMode={isDarkMode} />
+                    </div>
+                  </details>
+                </div>
+              )}
+              {/* Fallback to old ProcessLog if thinkingLogs are missing but pipelineLog exists (backward compatibility) */}
+              {message.isBot && !message.thinkingLogs && message.pipelineLog && (
                 <ProcessLog
                   log={message.pipelineLog}
                   isDarkMode={isDarkMode}
@@ -288,8 +307,8 @@ export function MessageList({
                     target="_blank"
                     rel="noopener noreferrer"
                     className={`inline-flex items-center gap-2 px-3 py-2 text-xs font-medium rounded-md transition-colors ${isDarkMode
-                        ? 'bg-blue-600/20 text-blue-400 hover:bg-blue-600/30'
-                        : 'bg-blue-50 text-blue-700 hover:bg-blue-100'
+                      ? 'bg-blue-600/20 text-blue-400 hover:bg-blue-600/30'
+                      : 'bg-blue-50 text-blue-700 hover:bg-blue-100'
                       }`}
                   >
                     <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

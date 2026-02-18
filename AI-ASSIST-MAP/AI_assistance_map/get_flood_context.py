@@ -356,7 +356,7 @@ def get_county_info(connection, lat, lon):
     Finds the county that contains the given coordinates.
     """
     query = """
-        SELECT c.fips_county_code, c.County, s.State, c.areaSQMI
+        SELECT c.fips_county_code, c.County, s.State, c.areaSQMI, ST_AsGeoJSON(ST_Transform(c.geometry, 4326)) as geometry
         FROM flai.TCLCounties c
         JOIN flai.TCLStates s ON c.idState = s.idState
         WHERE ST_Intersects(c.geometry, ST_Transform(ST_SetSRID(ST_MakePoint(%s, %s), 4326), 5070));
@@ -369,7 +369,8 @@ def get_county_info(connection, lat, lon):
             "fips_code": row[0],
             "county_name": row[1],
             "state_name": row[2],
-            "area_sqmi": float(row[3])
+            "area_sqmi": float(row[3]),
+            "geometry_json": json.loads(row[4]) if row[4] else None
         }
     return None
 
@@ -1564,6 +1565,119 @@ def format_result_pdf(result, output_path="flood_report.pdf"):
                 else:
                     mono(f"  - {p}", indent=6)
 
+    # ---- MAP (Updated Implementation) ----
+    map_path = result.get('map_image_path')
+    map_bounds = result.get('map_bounds')
+    
+    # Try to find geometry if available (needed for clipping)
+    geometry_json = None
+    if 'filtered_context' in result and 'filtered_data' in result['filtered_context']:
+        filtered_data = result['filtered_context'].get('filtered_data', [])
+        if filtered_data and isinstance(filtered_data, list):
+            for loc in filtered_data:
+                if 'county_data' in loc and loc['county_data'].get('geometry_json'):
+                    geometry_json = loc['county_data']['geometry_json']
+                    break
+
+    if map_path and os.path.exists(map_path) and map_bounds and geometry_json:
+        _check_page_break(100) # Ensure enough space for map
+        section_title("FLOOD RISK MAP")
+        
+        try:
+            # Map dimensions in PDF units (mm)
+            map_w = 120
+            map_h = 100
+            x_start = pdf.l_margin
+            y_start = pdf.get_y()
+            
+            # Draw Clipping Path
+            # Function to transform geo coords to PDF coords
+            min_lon = map_bounds['min_lon']
+            max_lon = map_bounds['max_lon']
+            min_lat = map_bounds['min_lat']
+            max_lat = map_bounds['max_lat']
+            
+            lon_span = max_lon - min_lon
+            lat_span = max_lat - min_lat
+            
+            def transform_x(lon):
+                return x_start + ((lon - min_lon) / lon_span) * map_w
+                
+            def transform_y(lat):
+                return y_start + map_h - ((lat - min_lat) / lat_span) * map_h # Flip Y (PDF Y grows down)
+
+            # Start drawing path
+            with pdf.local_context() as ctx:
+                # Iterate through polygons
+                coords = geometry_json['coordinates']
+                polygons = []
+                if geometry_json['type'] == 'Polygon':
+                    polygons = [coords]
+                elif geometry_json['type'] == 'MultiPolygon':
+                    polygons = coords
+                
+                # We need to construct a single clipping path
+                # FPDF2 allows multiple subpaths
+                first_point = True
+                
+                # Create the clipping path
+                # Note: fpdf2 clipping follows the path added to the context. 
+                # We simply draw the shapes (without stroking/filling initially) then clip.
+                # However, complex shapes with holes (Polygon) need careful handling.
+                # For simplicity, we'll draw the exterior rings of all polygons.
+                # If there are holes (interior rings), they might be tricky.
+                # We'll stick to exterior rings (index 0) for now.
+                
+                # Move to logic inside strict checking
+                for poly in polygons:
+                    # Exterior ring is usually the first element
+                    if len(poly) > 0:
+                        ring = poly[0]
+                        if len(ring) < 3: continue
+                        
+                        start_pt = ring[0]
+                        pdf.move_to(transform_x(start_pt[0]), transform_y(start_pt[1]))
+                        
+                        for pt in ring[1:]:
+                            pdf.line_to(transform_x(pt[0]), transform_y(pt[1]))
+                        
+                        pdf.close_path()
+                
+                # Apply clipping
+                pdf.clip()
+                
+                # Draw the image inside the clipped area
+                # We draw it to cover the bounding box defined by x_start, y_start, map_w, map_h
+                pdf.image(map_path, x=x_start, y=y_start, w=map_w, h=map_h)
+
+            # Draw Outline on top (optional, for better visibility)
+            pdf.set_draw_color(50, 50, 50)
+            pdf.set_line_width(0.3)
+            
+            for poly in polygons:
+                if len(poly) > 0:
+                    ring = poly[0]
+                    if len(ring) < 3: continue
+                    
+                    start_pt = ring[0]
+                    pdf.move_to(transform_x(start_pt[0]), transform_y(start_pt[1]))
+                    for pt in ring[1:]:
+                        pdf.line_to(transform_x(pt[0]), transform_y(pt[1]))
+                    pdf.close_path()
+                    pdf.draw_path() # Stroke
+            
+            pdf.ln(map_h + 5) # Move cursor past map
+            
+        except Exception as e:
+            print(f"Warning: Failed to draw clipped map: {e}", file=sys.stderr)
+            # Fallback to simple image
+            try:
+                if os.path.exists(map_path):
+                    pdf.image(map_path, w=100)
+                    pdf.ln(5)
+            except:
+                pass
+
     # ---- PIPELINE LOG ----
     pipeline_log = result.get("pipeline_log") or {}
     stages = pipeline_log.get("stages") or []
@@ -1586,6 +1700,24 @@ def format_result_pdf(result, output_path="flood_report.pdf"):
                 for extra_key in ("concepts", "matched_classes", "graph_paths", "kept", "removed", "data_types"):
                     if extra_key in step:
                         mono(f"  {extra_key}: {step[extra_key]}", indent=10)
+
+    # ---- THINKING PROCESS LOGS ----
+    thinking_logs = result.get("thinking_process_logs", [])
+    if thinking_logs:
+        section_title("THINKING PROCESS LOGS")
+        pdf.set_font("Courier", "", 8)
+        pdf.set_text_color(80, 80, 80)
+        
+        for log_entry in thinking_logs:
+            # Clean up log entry
+            clean_log = _safe(log_entry).strip()
+            # Ensure we start at the left margin to maximize width
+            pdf.set_x(pdf.l_margin)
+            # Handle long lines
+            pdf.multi_cell(0, 4, clean_log)
+        
+        pdf.ln(2)
+        pdf.set_text_color(0, 0, 0) # Reset
 
     try:
         pdf.output(output_path)
@@ -1654,20 +1786,117 @@ if __name__ == "__main__":
                 # Add thinking logs to the result dictionary
                 result['thinking_process_logs'] = THINKING_PROCESS_LOGS
                 
-                # Generate PDF
+                # Check if we have county geometry to fetch a map for
+                map_image_path = None
+                
+                # Inspect structure to find geometry in filtered context
+                county_geo = None
+                
+                if 'filtered_context' in result and 'filtered_data' in result['filtered_context']:
+                    filtered_data = result['filtered_context']['filtered_data']
+                    if filtered_data and isinstance(filtered_data, list):
+                        for loc_data in filtered_data:
+                            if 'county_data' in loc_data and loc_data['county_data'].get('geometry_json'):
+                                county_geo = loc_data['county_data']['geometry_json']
+                                break
+                
+                if county_geo:
+                    try:
+                        import requests
+                        import math
+                        
+                        coords = county_geo['coordinates']
+                        
+                        # Flatten coordinates to find bounds
+                        all_points = []
+                        if county_geo['type'] == 'MultiPolygon':
+                            for poly in coords:
+                                for ring in poly:
+                                    all_points.extend(ring)
+                        elif county_geo['type'] == 'Polygon':
+                            for ring in coords:
+                                all_points.extend(ring)
+                                
+                        if all_points:
+                            lons = [p[0] for p in all_points]
+                            lats = [p[1] for p in all_points]
+                            min_lon, max_lon = min(lons), max(lons)
+                            min_lat, max_lat = min(lats), max(lats)
+                            
+                            # Determine center
+                            center_lat = (min_lat + max_lat) / 2
+                            center_lon = (min_lon + max_lon) / 2
+                            
+                            # Determine zoom (rough approximation)
+                            # Google Maps Zoom 0 is whole world. Each step divides by 2.
+                            # Width in degrees
+                            lon_diff = max_lon - min_lon
+                            lat_diff = max_lat - min_lat
+                            max_diff = max(lon_diff, lat_diff)
+                            
+                            # Basic rule of thumb for 600px wide image
+                            if max_diff > 0:
+                                zoom = int(math.log2(360 / max_diff)) + 1
+                                # Cap zoom to avoid errors
+                                zoom = min(max(zoom, 1), 20)
+                            else:
+                                zoom = 10
+
+                            # api_key = os.getenv("GOOGLE_MAPS_API_KEY")
+                            # if api_key:
+                            #     # Provide generous padding in the map view by using a slightly lower zoom 
+                            #     # or ensuring the visible rect covers it. 
+                            #     # Using 'visible' parameter is safest to ensure coverage.
+                            #     # asking for hybrid map
+                            #     map_url = f"https://maps.googleapis.com/maps/api/staticmap?size=640x640&scale=2&maptype=hybrid&visible={min_lat},{min_lon}|{max_lat},{max_lon}&key={api_key}"
+                            #     
+                            #     print(f"Fetching static map from: {map_url}", file=sys.stderr)
+                            #     map_res = requests.get(map_url)
+                            #     
+                            #     if map_res.status_code == 200:
+                            #         # Save to results folder
+                            #         timestamp_str = datetime.now().strftime("%Y%m%d%H%M%S")
+                            #         map_filename = f"county_map_{timestamp_str}.png"
+                            #         map_full_path = os.path.join("results", map_filename)
+                            #         with open(map_full_path, 'wb') as f:
+                            #             f.write(map_res.content)
+                            #         
+                            #         result['map_image_path'] = map_full_path
+                            #         # Store bounds for PDF scaler to align
+                            #         result['map_bounds'] = {
+                            #             'min_lon': min_lon, 'max_lon': max_lon,
+                            #             'min_lat': min_lat, 'max_lat': max_lat
+                            #         }
+                            #     else:
+                            #         print(f"Failed to fetch map image: {map_res.status_code} {map_res.text}", file=sys.stderr)
+                            print("Skipping map generation (API key issue or disabled).", file=sys.stderr)
+                    except Exception as map_err:
+                        print(f"Warning: Failed to process map image: {map_err}", file=sys.stderr)
+                        import traceback
+                        traceback.print_exc(file=sys.stderr)
+                # -----------------------------
+
+                # Generate PDF using native function
                 # Create a unique filename based on timestamp
                 timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
                 pdf_filename = f"flood_report_{timestamp}.pdf"
-                pdf_path = generate_pdf_from_dict(result, pdf_filename)
+                
+                # Use the internal function instead of external module
+                pdf_path = format_result_pdf(result, os.path.join("results", pdf_filename))
                 
                 # Add PDF path to result
                 if pdf_path:
                     # Make path relative to server root or accessible via web
                     # Assuming server serves 'results' folder
-                    result['pdf_report_url'] = f"/map/AI_assistance_map/{pdf_path}" # Modified path for frontend access
+                    # Fix path to be just the filename relative to the served directory if needed
+                    # But server.js serves 'AI_assistance_map/results' at '/map/AI_assistance_map/results'
+                    # The pdf_path returned is absolute or relative to cwd.
+                    # Let's start with just the filename for flexibility or construct the URL.
+                    result['pdf_report_url'] = f"/map/AI_assistance_map/results/{pdf_filename}" 
             except Exception as pdf_err:
                 print(f"Warning: Failed to generate PDF report: {pdf_err}", file=sys.stderr)
                 result['pdf_error'] = str(pdf_err)
+                traceback.print_exc(file=sys.stderr)
         # ----------------------------------
 
         # Output results
@@ -1683,7 +1912,8 @@ if __name__ == "__main__":
             if 'answer' in result:
                 print(result['answer'], file=sys.stdout)
             else:
-                print(json.dumps(result, indent=2, default=str), file=sys.stdout)
+                # Use format_result_readable for text output if available, or json
+                print(format_result_readable(result), file=sys.stdout)
 
     except Exception as e:
         # Print error to stdout for the caller to handle

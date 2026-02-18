@@ -7,3 +7,4 @@ langchain-openai>=0.1.0
 faiss-cpu>=1.7.0
 rdflib>=6.0.0
 reportlab>=4.0.0
+fpdf2>=2.7.0

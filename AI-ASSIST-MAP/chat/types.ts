@@ -26,17 +26,13 @@ export interface Message {
   sources?: string | string[];
   links?: string | string[];
   pipelineLog?: PipelineLog;
+  thinkingLogs?: string[]; // Store thinking logs in the message
   pdf_report_url?: string; // URL to the generated PDF report
 }
 
 export interface ChatPanelProps {
   isOpen: boolean;
   onClose: () => void;
-}
-
-export interface ExampleQuestion {
-  category: string;
-  questions: string[];
 }
 
 export interface MessageListProps {
@@ -47,19 +43,8 @@ export interface MessageListProps {
   lastBotMessageRef?: React.RefObject<HTMLDivElement>;
 }
 
-export interface ExampleQuestionsProps {
-  questions: ExampleQuestion[];
-  expandedCategories: Set<number>;
-  isBotResponding: boolean;
-  onToggleCategory: (index: number) => void;
-  onQuestionClick: (question: string) => void;
-  isDarkMode: boolean;
-}
 
 export interface ChatHeaderProps {
-  showExamples: boolean;
-  onShowExamples: () => void;
-  onShowChat: () => void;
   onClearChat: () => void;
   onClose: () => void;
   isDarkMode: boolean;
