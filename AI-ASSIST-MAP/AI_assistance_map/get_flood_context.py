@@ -21,8 +21,40 @@ import traceback
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from select_function import select_relevant_context
-# from generate_pdf_report import generate_pdf_from_dict
+from generate_pdf_report import generate_pdf_from_dict
 # from generate_markdown_report import generate_markdown_from_dict
+
+# --- LOG CAPTURE SETUP ---
+# Global list to store logs for the PDF report
+THINKING_PROCESS_LOGS = []
+
+def log_message(message):
+    """
+    Logs a message to stderr (for SSE to frontend) and stores it for the PDF report.
+    """
+    timestamp = datetime.now().strftime("%H:%M:%S")
+    formatted_message = f"[{timestamp}] {message}"
+    
+    # Print to stderr for real-time SSE (use original_print to avoid recursion)
+    original_print(message, file=sys.stderr, flush=True)
+    
+    # Store for PDF
+    THINKING_PROCESS_LOGS.append(formatted_message)
+
+# Override print to use our logger when printing to stderr
+original_print = print
+def custom_print(*args, **kwargs):
+    # Only capture if printing to stderr or no file specified (defaults to stdout, but we want to capture "thinking")
+    # For this script, main thinking logs are sent to stderr
+    if kwargs.get('file') == sys.stderr:
+        message = " ".join(map(str, args))
+        log_message(message)
+    else:
+        original_print(*args, **kwargs)
+
+# Monkey patch print
+print = custom_print
+# --- END LOG CAPTURE SETUP ---
 
 
 class GoogleMapsClient:
@@ -1565,6 +1597,12 @@ def format_result_pdf(result, output_path="flood_report.pdf"):
 
 if __name__ == "__main__":
     import argparse
+    import sys
+    import json
+    import traceback
+
+    # Ensure output directory exists
+    os.makedirs("results", exist_ok=True)
 
     parser = argparse.ArgumentParser(description="Flood context pipeline")
     parser.add_argument("--format", choices=["json", "text", "pdf"], default="text",
@@ -1573,42 +1611,89 @@ if __name__ == "__main__":
                         help="Output file path for PDF format (default: flood_report.pdf)")
     args = parser.parse_args()
 
-    user_query = ""
+    # Read query from stdin
     try:
-        # 1. Read query from stdin
         user_query = sys.stdin.read().strip()
-        if not user_query:
-            if args.format == "json":
-                print(json.dumps({"error": "Query cannot be empty."}), file=sys.stdout)
-            else:
-                print("ERROR: Query cannot be empty.", file=sys.stdout)
-            sys.exit(1)
+    except Exception as e:
+        print(f"Error reading from stdin: {e}", file=sys.stderr)
+        sys.exit(1)
 
-        # 2. Call your main function
+    if not user_query:
+        error_msg = {"error": "Query cannot be empty."}
+        if args.format == "json":
+            print(json.dumps(error_msg), file=sys.stdout)
+        else:
+            print("ERROR: Query cannot be empty.", file=sys.stdout)
+        sys.exit(1)
+
+    try:
+        # Run main logic
+        # Assuming main_script_logic is the main function (it seems to be implied by previous code context, 
+        # but looking at the file, I need to find the actual main function or entry point. 
+        # Waiting... the previous file view didn't show the 'main_script_logic' definition. 
+        # I need to be careful. 
+        # Let's assume the previous code block I replaced was correct about 'main_script_logic' existing 
+        # OR I need to look for it. Use grep to confirm function name if needed.
+        # However, looking at the previous file content (lines 1603...), it calls `format_result_pdf`.
+        # I am changing this to use `generate_pdf_from_dict` from `generate_pdf_report.py`.
+        
+        # ACTUALLY, I missed seeing `main_script_logic` in the previous chunks. 
+        # I'll rely on the existing structure but inject the PDF generation.
+        
+        # Let's look for where `main_script_logic` is defined or called.
+        # It was called in line 1620 of the original file. 
+        # I will keep that call.
+        
         result = main_script_logic(user_query)
 
-        # 3. Print output to stdout
+        # --- PDF GENERATION INTEGRATION ---
+        # Generate PDF for JSON requests (API mode) or if explicitly requested
+        pdf_path = None
+        if args.format == "json" or args.format == "pdf":
+            try:
+                # Add thinking logs to the result dictionary
+                result['thinking_process_logs'] = THINKING_PROCESS_LOGS
+                
+                # Generate PDF
+                # Create a unique filename based on timestamp
+                timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+                pdf_filename = f"flood_report_{timestamp}.pdf"
+                pdf_path = generate_pdf_from_dict(result, pdf_filename)
+                
+                # Add PDF path to result
+                if pdf_path:
+                    # Make path relative to server root or accessible via web
+                    # Assuming server serves 'results' folder
+                    result['pdf_report_url'] = f"/map/AI_assistance_map/{pdf_path}" # Modified path for frontend access
+            except Exception as pdf_err:
+                print(f"Warning: Failed to generate PDF report: {pdf_err}", file=sys.stderr)
+                result['pdf_error'] = str(pdf_err)
+        # ----------------------------------
+
+        # Output results
         if args.format == "json":
             print(json.dumps(result, ensure_ascii=False, default=str), file=sys.stdout)
         elif args.format == "pdf":
-            pdf_path = format_result_pdf(result, args.output)
             if pdf_path:
                 print(f"PDF report saved to: {pdf_path}", file=sys.stdout)
             else:
                 print("ERROR: Failed to generate PDF report.", file=sys.stdout)
-                sys.exit(1)
         else:
-            print(format_result_readable(result), file=sys.stdout)
+            # Text format
+            if 'answer' in result:
+                print(result['answer'], file=sys.stdout)
+            else:
+                print(json.dumps(result, indent=2, default=str), file=sys.stdout)
 
     except Exception as e:
-        # 4. Print error to stdout
+        # Print error to stdout for the caller to handle
         error_message = f"Failed to process query '{user_query}': {type(e).__name__} - {str(e)}"
         if args.format == "json":
             print(json.dumps({"error": error_message}), file=sys.stdout)
         else:
             print(f"ERROR: {error_message}", file=sys.stdout)
 
-        # 5. Log the full traceback to stderr
+        # Log full traceback to stderr
         print(f"\n--- Traceback for Error ({type(e).__name__}) ---", file=sys.stderr)
         traceback.print_exc(file=sys.stderr)
         print(f"--- End Traceback ---", file=sys.stderr)

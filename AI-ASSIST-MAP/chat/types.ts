@@ -26,6 +26,7 @@ export interface Message {
   sources?: string | string[];
   links?: string | string[];
   pipelineLog?: PipelineLog;
+  pdf_report_url?: string; // URL to the generated PDF report
 }
 
 export interface ChatPanelProps {
@@ -41,6 +42,7 @@ export interface ExampleQuestion {
 export interface MessageListProps {
   messages: Message[];
   isBotResponding: boolean;
+  thinkingLogs?: string[];
   isDarkMode: boolean;
   lastBotMessageRef?: React.RefObject<HTMLDivElement>;
 }

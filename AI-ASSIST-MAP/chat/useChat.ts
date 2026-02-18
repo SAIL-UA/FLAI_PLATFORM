@@ -1,7 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
 import { Message } from './types';
-// Remove or comment out the api.js import if it's no longer needed elsewhere
-// import { chatAPI } from '../services/api.js';
 
 export function useChat() {
   const [messages, setMessages] = useState<Message[]>([]);
@@ -13,10 +11,13 @@ export function useChat() {
   );
   const [lastError, setLastError] = useState<string | null>(null);
 
+  // New state for thinking logs
+  const [thinkingLogs, setThinkingLogs] = useState<string[]>([]);
+
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const lastBotMessageRef = useRef<HTMLDivElement>(null);
 
-  // Auto-scroll effect (keep as is)
+  // Auto-scroll effect
   useEffect(() => {
     const scrollToLastBotMessage = () => {
       if (lastBotMessageRef.current) {
@@ -30,16 +31,15 @@ export function useChat() {
     };
     const timeoutId = setTimeout(scrollToLastBotMessage, 100);
     return () => clearTimeout(timeoutId);
-  }, [messages, isBotResponding]);
+  }, [messages, isBotResponding, thinkingLogs]); // Added thinkingLogs dependency
 
-  // Hide examples effect (keep as is)
+  // Hide examples effect
   useEffect(() => {
     if (messages.length > 0) {
       setShowExamples(false);
     }
   }, [messages.length]);
 
-  // --- MODIFIED handleSendMessage ---
   const handleSendMessage = async (text: string) => {
     if (!text.trim()) return;
 
@@ -54,9 +54,9 @@ export function useChat() {
     setInputValue('');
     setIsBotResponding(true);
     setLastError(null);
+    setThinkingLogs([]); // Reset logs
 
     try {
-      // --- Use fetch to call the new backend endpoint ---
       const base = (typeof window !== 'undefined' && (window as unknown as { MAP_API_BASE?: string }).MAP_API_BASE) || '';
       const response = await fetch(`${base}/api/chat`, {
         method: 'POST',
@@ -67,48 +67,79 @@ export function useChat() {
       });
 
       if (!response.ok) {
-        // Handle HTTP errors (e.g., 500 Internal Server Error)
-        const errorData = await response.json().catch(() => ({})); // Try to get error details
+        const errorData = await response.json().catch(() => ({}));
         throw new Error(errorData.error || `HTTP error! status: ${response.status}`);
       }
 
-      const data = await response.json();
-      console.log('Chat component received data from server:', data);
-      if (data.error) {
-         // Handle errors reported by the backend/python script
-        throw new Error(data.error);
-      }
-      
-      // --- Dispatch county highlight event if county_name is provided ---
-      if (data.county_name) {
-        const highlightEvent = new CustomEvent('highlightCounty', {
-          detail: { countyName: data.county_name }
-        });
-        window.dispatchEvent(highlightEvent);
-      }
+      const reader = response.body?.getReader();
+      if (!reader) throw new Error('Response body is missing');
 
-      // --- Dispatch popup data event if filtered_context is provided ---
-      if (data.filtered_context) {
-        console.log('Dispatching setPopupData event with data:', data.filtered_context);
-        const popupDataEvent = new CustomEvent('setPopupData', {
-            detail: { data: data.filtered_context } 
-        });
-        window.dispatchEvent(popupDataEvent);
-      }
+      const decoder = new TextDecoder();
+      let buffer = '';
+      let currentEvent: string | null = null;
 
-      // --- Use the answer from the backend response ---
-      const botMessage: Message = {
-        id: (Date.now() + 1).toString(),
-        text: data.answer || "Sorry, I couldn't get a proper answer.", // Use received answer
-        isBot: true,
-        timestamp: new Date(),
-        // sources and links are NOT returned by the current backend, set to null
-        sources: null,
-        links: null,
-        pipelineLog: data.pipeline_log || undefined,
-      };
-      setMessages(prev => [...prev, botMessage]);
-      setLastError(null); // Clear error on success
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+
+        buffer += decoder.decode(value, { stream: true });
+        const lines = buffer.split('\n');
+        buffer = lines.pop() || ''; // Keep the last incomplete line in buffer
+
+        for (const line of lines) {
+          if (line.startsWith('event: ')) {
+            currentEvent = line.substring(7).trim();
+          } else if (line.startsWith('data: ')) {
+            const dataStr = line.substring(6);
+            if (!dataStr.trim()) continue;
+
+            try {
+              const data = JSON.parse(dataStr);
+
+              if (currentEvent === 'log') {
+                setThinkingLogs(prev => [...prev, data.message]);
+              } else if (currentEvent === 'error') {
+                console.error('Server reported error:', data.details);
+                throw new Error(`${data.error}: ${data.details}`);
+              } else if (currentEvent === 'result') {
+                // Handle final result
+                if (data.county_name) {
+                  const highlightEvent = new CustomEvent('highlightCounty', {
+                    detail: { countyName: data.county_name }
+                  });
+                  window.dispatchEvent(highlightEvent);
+                }
+
+                if (data.filtered_context) {
+                  const popupDataEvent = new CustomEvent('setPopupData', {
+                    detail: { data: data.filtered_context }
+                  });
+                  window.dispatchEvent(popupDataEvent);
+                }
+
+                const botMessage: Message = {
+                  id: (Date.now() + 1).toString(),
+                  text: data.answer || "Sorry, I couldn't get a proper answer.",
+                  isBot: true,
+                  timestamp: new Date(),
+                  sources: null, // Legacy
+                  links: null, // Legacy
+                  pipelineLog: data.pipeline_log || undefined,
+                  pdf_report_url: data.pdf_report_url || undefined,
+                };
+                setMessages(prev => [...prev, botMessage]);
+                // Only clear logs if you want them to disappear. 
+                // User request: "when the ai bot is thinking... visible"
+                // Usually logs are hidden or collapsed after done. 
+                // We'll leave them in state but `isBotResponding` becoming false 
+                // will trigger UI changes (e.g. replacing them with final message).
+              }
+            } catch (e) {
+              console.error('Error parsing SSE data:', e);
+            }
+          }
+        }
+      }
 
     } catch (error) {
       console.error('Error sending message:', error);
@@ -125,20 +156,18 @@ export function useChat() {
       setIsBotResponding(false);
     }
   };
-  // --- END MODIFIED handleSendMessage ---
 
-  // Other handlers (keep as is)
   const handleClearChat = () => {
     setMessages([]);
     setShowExamples(true);
     setLastError(null);
+    setThinkingLogs([]);
   };
 
   const handleRetryLastMessage = () => {
-     if (lastError && messages.length > 0) { // Only retry if there was an error
+    if (lastError && messages.length > 0) {
       const lastUserMessage = [...messages].reverse().find(msg => !msg.isBot);
       if (lastUserMessage) {
-        // Remove the last error message before retrying
         setMessages(prev => prev.slice(0, -1));
         handleSendMessage(lastUserMessage.text);
       }
@@ -168,6 +197,7 @@ export function useChat() {
     messages,
     inputValue,
     isBotResponding,
+    thinkingLogs, // Exported new state
     showExamples,
     expandedCategories,
     lastError,

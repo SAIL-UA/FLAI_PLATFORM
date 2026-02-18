@@ -40,6 +40,12 @@ app.use((req, res, next) => {
 app.use(express.static('.'));
 app.use('/map', express.static('.')); // Fix for 404s when accessed via /map proxy
 
+// Serve PDF reports
+const reportsPath = path.resolve(__dirname, 'AI_assistance_map/results');
+app.use('/map/AI_assistance_map/results', express.static(reportsPath));
+app.use('/AI_assistance_map/results', express.static(reportsPath)); // Fallback
+
+
 // Helper function to calculate the rough center (centroid) of a county polygon
 function getCentroid(coordinates) {
     // ...(keep existing function)...
@@ -418,6 +424,7 @@ app.get('/api/river-gauge-forecast', async (req, res) => {
 });
 
 // --- NEW CHAT ENDPOINT ---
+// --- NEW CHAT ENDPOINT (Server-Sent Events) ---
 app.post('/api/chat', (req, res) => {
     const userQuery = req.body.query;
 
@@ -426,20 +433,48 @@ app.post('/api/chat', (req, res) => {
     }
     console.log(`Received chat query: "${userQuery}"`);
 
+    // Setup SSE headers
+    res.writeHead(200, {
+        'Content-Type': 'text/event-stream',
+        'Cache-Control': 'no-cache',
+        'Connection': 'keep-alive',
+    });
+
+    // Helper to send SSE events
+    const sendEvent = (event, data) => {
+        res.write(`event: ${event}\n`);
+        res.write(`data: ${JSON.stringify(data)}\n\n`);
+    };
+
+    // Send immediate Keep-Alive / Start event
+    sendEvent('log', { message: 'Initializing analysis engine...' });
+
     const scriptDirectory = path.resolve('AI_assistance_map');
     const scriptPath = path.resolve(scriptDirectory, 'get_flood_context.py');
-    const pythonExecutable = path.resolve('.venv', 'bin', 'python3'); // Adjust for Windows if needed
-    // const pythonExecutable = path.resolve('.venv', 'Scripts', 'python.exe'); // Windows example
+    // Adjust python path if needed (e.g., check both location or use env var)
+    const pythonExecutable = path.resolve('.venv', 'bin', 'python3');
 
     console.log(`Executing: ${pythonExecutable} ${scriptPath}`);
-    console.log(`Working Directory: ${scriptDirectory}`);
+
+    // Debug: Check if python executable exists
+    fs.access(pythonExecutable).catch(err => {
+        console.error(`Error accessing python executable at ${pythonExecutable}:`, err);
+        sendEvent('error', { error: 'Python executable not found', details: err.message });
+        res.end();
+        return;
+    });
 
     const pythonProcess = spawn(pythonExecutable, [scriptPath, '--format', 'json'], {
         cwd: scriptDirectory
     });
 
     let scriptOutput = '';
-    let scriptError = ''; // Still capture stderr for logging
+    let scriptErrorBuffer = '';
+
+    req.on('close', () => {
+        console.log('Client closed connection. (DEBUG: NOT killing process to see if it finishes)');
+        // pythonProcess.kill(); 
+    });
 
     pythonProcess.stdin.write(userQuery);
     pythonProcess.stdin.end();
@@ -449,78 +484,59 @@ app.post('/api/chat', (req, res) => {
     });
 
     pythonProcess.stderr.on('data', (data) => {
-        scriptError += data.toString();
-        // Log stderr immediately but don't treat it as fatal *yet*
-        console.log(`Python stderr chunk: ${data.toString().trim()}`);
+        const text = data.toString();
+        const lines = text.split('\n');
+        lines.forEach(line => {
+            if (line.trim()) {
+                console.log(`[Python Log]: ${line.trim()}`);
+                sendEvent('log', { message: line });
+            }
+        });
+        scriptErrorBuffer += text;
     });
 
-    pythonProcess.on('close', (code) => {
-        console.log(`Python script exited with code ${code}`);
+    pythonProcess.on('close', (code, signal) => {
+        console.log(`Python script exited with code ${code} and signal ${signal}`);
 
-        // Log the complete stderr for context, regardless of exit code
-        if (scriptError) {
-            console.log("--- Complete Python stderr START ---");
-            console.log(scriptError.trim());
-            console.log("--- Complete Python stderr END ---");
-        }
-
-        // --- ERROR CHECK 1: Script Exit Code ---
-        // Only treat non-zero exit code as a fatal script error
         if (code !== 0) {
-            console.error(`Python script failed with exit code ${code}.`);
-            return res.status(500).json({
-                error: 'Failed to process query due to a script execution error.',
-                // Include stderr in details if it exists, otherwise just the code
-                details: scriptError ? scriptError.trim() : `Script exited with code ${code}`
+            console.error(`Python script failed.`);
+            const combinedError = `Exit Code: ${code}\nSignal: ${signal}\nStderr: ${scriptErrorBuffer || '(empty)'}\nStdout: ${scriptOutput || '(empty)'}`;
+            sendEvent('error', {
+                error: 'Failed to process query.',
+                details: combinedError
             });
+            res.end();
+            return;
         }
 
-        // Proceed if code is 0
         try {
             const trimmedOutput = scriptOutput.trim();
-            // --- ERROR CHECK 2: Empty Output ---
             if (!trimmedOutput) {
-                console.error("Python script output (stdout) was empty despite exit code 0.");
-                return res.status(500).json({ error: 'Processing script returned no output.' });
+                throw new Error("Empty output from script");
             }
-
-            // Parse the JSON output from stdout
             const result = JSON.parse(trimmedOutput);
-            console.log("--- Sending this full result to frontend: ---");
-            console.log(JSON.stringify(result, null, 2));
-            // --- ERROR CHECK 3: Valid JSON Content ---
-            // Check if the result is valid
-            // It's valid if it's an error object (e.g., {"error": "..."})
-            // OR if it has an answer (e.g., {"answer": "...", ...})
-            if (result && (result.answer || result.error)) {
-                console.log("Successfully parsed full result from Python script.");
 
-                // --- SUCCESS ---
-                // Send the ENTIRE result object to the frontend
-                // This includes .answer, .county_name, .filtered_context, etc.
-                res.json(result);
+            // Send final result
+            sendEvent('result', result);
+            res.end();
 
-            } else {
-                // Handle cases where Python exited 0 but didn't produce valid JSON
-                console.error("Parsed Python output missing 'answer' or 'error' key:", result);
-                res.status(500).json({ error: 'Invalid response format from processing script.' });
-            }
-        } catch (parseError) {
-            // --- ERROR CHECK 4: JSON Parsing Failed ---
-            // Handle cases where stdout was not valid JSON
-            console.error('Error parsing Python script output (stdout):', parseError);
-            res.status(500).json({
-                error: 'Failed to parse response from processing script.',
-                details: parseError.message,
-                raw_output: scriptOutput // Include raw output for debugging
+        } catch (err) {
+            console.error('Error parsing output:', err);
+            sendEvent('error', {
+                error: 'Failed to parse script output.',
+                details: err.message
             });
+            res.end();
         }
     });
 
-    pythonProcess.on('error', (err) => { // Handle errors spawning the process
-        console.error('Failed to start Python script process:', err);
-        res.status(500).json({ error: 'Failed to start the processing script.', details: err.message });
+    pythonProcess.on('error', (err) => {
+        console.error('Failed to spawn python:', err);
+        sendEvent('error', { error: 'Failed to start script.', details: err.message });
+        res.end();
     });
+
+
 });
 // --- END NEW CHAT ENDPOINT ---
 

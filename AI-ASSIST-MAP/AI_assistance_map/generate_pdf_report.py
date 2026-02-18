@@ -208,6 +208,10 @@ class FloodReportGenerator:
             for location_data in filtered_data:
                 story.extend(self._create_location_section(location_data))
 
+        # Add Thinking Process Logs (New Section)
+        if 'thinking_process_logs' in result_data and result_data['thinking_process_logs']:
+            story.extend(self._create_thinking_process_section(result_data['thinking_process_logs']))
+
         # Add metadata footer
         story.extend(self._create_metadata_section(result_data))
 
@@ -647,6 +651,53 @@ class FloodReportGenerator:
             self.styles['BodyText']
         )
         elements.append(disclaimer)
+
+        return elements
+
+    def _create_thinking_process_section(self, logs):
+        """Create a section for the thinking process logs."""
+        elements = []
+
+        elements.append(PageBreak())
+
+        header = Paragraph("AI Thinking Process", self.styles['SectionHeader'])
+        elements.append(header)
+
+        intro = Paragraph(
+            "The following logs document the step-by-step reasoning and data retrieval process used to generate this report.",
+            self.styles['BodyText']
+        )
+        elements.append(intro)
+        elements.append(Spacer(1, 0.1*inch))
+
+        # Combine logs into a single formatted block
+        # Clean up logs to remove terminal codes if any (though simple text is expected)
+        clean_logs = []
+        for log in logs:
+            # Basic sanitization
+            log_text = str(log).replace('<', '&lt;').replace('>', '&gt;')
+            clean_logs.append(log_text)
+        
+        log_content = "<br/>".join(clean_logs)
+        
+        # Use a mono-spaced font or distinct style for logs
+        # If 'Code' style doesn't exist, create a custom one or reuse InfoBox with formatting
+        log_style = ParagraphStyle(
+            name='LogStyle',
+            parent=self.styles['Normal'],
+            fontName='Courier',
+            fontSize=8,
+            leading=10,
+            textColor=HexColor('#374151'),
+            backColor=HexColor('#F9FAFB'),
+            borderWidth=1,
+            borderColor=HexColor('#E5E7EB'),
+            borderPadding=10,
+            splitLongWords=True
+        )
+
+        log_para = Paragraph(log_content, log_style)
+        elements.append(log_para)
 
         return elements
 

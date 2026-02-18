@@ -15,6 +15,7 @@ const ChatPanel: React.FC = () => {
     messages,
     inputValue,
     isBotResponding,
+    thinkingLogs,
     showExamples,
     expandedCategories,
     lastError,
@@ -72,6 +73,7 @@ const ChatPanel: React.FC = () => {
           <MessageList
             messages={messages}
             isBotResponding={isBotResponding}
+            thinkingLogs={thinkingLogs}
             isDarkMode={isDarkMode}
             lastBotMessageRef={lastBotMessageRef}
           />
