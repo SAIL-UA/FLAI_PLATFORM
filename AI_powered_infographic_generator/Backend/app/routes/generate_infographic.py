@@ -179,6 +179,7 @@ def generate_infographic(request: RetrieveInformationRequest):
     Location: {request.location}
     Projected Flood Dates: {request.floodDates}
     Audience: {request.targetAudience}
+    Socioeconomic Context: {request.socioEconomicInfo}
     Purpose: {request.warning}, {request.actionCall}
     {prompt_gi}
     """

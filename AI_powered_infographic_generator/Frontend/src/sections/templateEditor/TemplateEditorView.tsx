@@ -14,6 +14,8 @@ const ZONE_TYPES = [
   { key: "dateDuration", label: "Date/Duration", isText: true },
   { key: "overallStory", label: "Overall Story", isText: true },
   { key: "imagePath", label: "Image Path (text)", isText: true },
+  { key: "source", label: "Source/Attribution", isText: true },
+  { key: "emergencyContact", label: "Emergency Contact", isText: true },
   { key: "userImage", label: "User Image (photo area)", isText: false },
 ] as const;
 
@@ -56,9 +58,11 @@ const SAMPLE_TEST_DATA: InfographicTestData = {
   location: "Houston, Texas",
   warming: "Houston is prone to severe flooding due to its flat terrain, high rainfall, and numerous bayous.",
   callToAction: "Stay informed, prepare an emergency kit, and know your evacuation routes.",
-  dateDuration: "No date provided",
+  dateDuration: "Expected flood period: June 10–15, 2025",
   overallStory: "Residents of Houston, Texas need to be vigilant about the risk of severe flooding, particularly during hurricane season. Stay informed, prepare adequately, and take preventive measures to protect lives and property.",
   imagePath: "Sample_Flood_Image_2025",
+  source: "Source: NOAA, National Weather Service",
+  emergencyContact: "Emergency: 911 | FEMA: 1-800-621-3362",
 };
 
 export function TemplateEditorView() {
@@ -271,7 +275,9 @@ export function TemplateEditorView() {
   const selectedZone = selectedZoneId ? zones.find((z) => z.id === selectedZoneId) : null;
   const selectedIsText = selectedZone && ZONE_TYPES.find((t) => t.key === selectedZone.type)?.isText;
 
-  const updateSelectedZoneTextProps = (updates: Partial<Pick<TextZone, "color" | "align" | "verticalAlign">>) => {
+  const [previewTexts, setPreviewTexts] = useState<Record<string, string>>({});
+
+  const updateSelectedZoneTextProps = (updates: Partial<Pick<TextZone, "color" | "align" | "verticalAlign" | "fontSize" | "fontWeight">>) => {
     if (!selectedZoneId || !selectedZone || !selectedIsText) return;
     setZones((prev) =>
       prev.map((z) =>
@@ -531,6 +537,55 @@ ${zonesStr}
                 <div className="border border-slate-200 rounded-lg p-3 bg-slate-50 space-y-3">
                   <p className="text-sm font-medium text-slate-700">Text options (selected zone)</p>
                   <div>
+                    <label className="block text-xs font-medium text-slate-600 mb-1">Font size</label>
+                    <div className="flex items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const cur = (selectedZone.data as TextZone).fontSize ?? 50;
+                          updateSelectedZoneTextProps({ fontSize: Math.max(8, cur - 2) });
+                        }}
+                        className="w-8 h-8 flex items-center justify-center rounded bg-slate-200 text-slate-700 hover:bg-slate-300 text-lg font-bold"
+                      >
+                        −
+                      </button>
+                      <input
+                        type="number"
+                        min={8}
+                        value={(selectedZone.data as TextZone).fontSize ?? 50}
+                        onChange={(e) => updateSelectedZoneTextProps({ fontSize: Math.max(8, Number(e.target.value) || 8) })}
+                        className="w-16 text-center border border-slate-200 rounded px-2 py-1.5 text-sm"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const cur = (selectedZone.data as TextZone).fontSize ?? 50;
+                          updateSelectedZoneTextProps({ fontSize: cur + 2 });
+                        }}
+                        className="w-8 h-8 flex items-center justify-center rounded bg-slate-200 text-slate-700 hover:bg-slate-300 text-lg font-bold"
+                      >
+                        +
+                      </button>
+                    </div>
+                  </div>
+                  <div>
+                    <label className="block text-xs font-medium text-slate-600 mb-1">Bold</label>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const cur = (selectedZone.data as TextZone).fontWeight ?? "normal";
+                        updateSelectedZoneTextProps({ fontWeight: cur === "bold" ? "normal" : "bold" });
+                      }}
+                      className={`px-4 py-1.5 rounded text-sm font-bold ${
+                        (selectedZone.data as TextZone).fontWeight === "bold"
+                          ? "bg-blue-600 text-white"
+                          : "bg-slate-200 text-slate-700 hover:bg-slate-300"
+                      }`}
+                    >
+                      B
+                    </button>
+                  </div>
+                  <div>
                     <label className="block text-xs font-medium text-slate-600 mb-1">Color</label>
                     <div className="flex items-center gap-2">
                       <input
@@ -588,6 +643,18 @@ ${zonesStr}
                         </button>
                       ))}
                     </div>
+                  </div>
+                  <div>
+                    <label className="block text-xs font-medium text-slate-600 mb-1">Preview text</label>
+                    <input
+                      type="text"
+                      value={previewTexts[selectedZoneId!] ?? ""}
+                      onChange={(e) =>
+                        setPreviewTexts((prev) => ({ ...prev, [selectedZoneId!]: e.target.value }))
+                      }
+                      placeholder={`Type sample text for ${ZONE_TYPES.find((t) => t.key === selectedZone.type)?.label ?? selectedZone.type}…`}
+                      className="w-full border border-slate-200 rounded px-2 py-1.5 text-sm"
+                    />
                   </div>
                 </div>
               )}
@@ -650,6 +717,10 @@ ${zonesStr}
                   const style = templateToDisplay(d.x, d.y, d.width, d.height);
                   const label = ZONE_TYPES.find((t) => t.key === zone.type)?.label ?? zone.type;
                   const isSelected = selectedZoneId === zone.id;
+                  const isText = ZONE_TYPES.find((t) => t.key === zone.type)?.isText ?? false;
+                  const textData = isText ? (d as TextZone) : null;
+                  const preview = previewTexts[zone.id];
+                  const displayScale = containerRef.current ? containerRef.current.clientWidth / baseWidth : 1;
                   const resizeHandles: { handle: ResizeHandle; cursor: string; style: React.CSSProperties }[] = [
                     { handle: "n", cursor: "ns-resize", style: { left: "50%", top: 0, transform: "translate(-50%, -50%)" } },
                     { handle: "s", cursor: "ns-resize", style: { left: "50%", bottom: 0, transform: "translate(-50%, 50%)" } },
@@ -678,7 +749,7 @@ ${zonesStr}
                         });
                       }}
                       onKeyDown={(e) => e.key === "Enter" && setSelectedZoneId(zone.id)}
-                      className={`absolute border-2 flex items-center justify-center text-xs font-medium select-none ${
+                      className={`absolute border-2 flex select-none overflow-hidden ${
                         dragState?.zoneId === zone.id ? "cursor-grabbing" : "cursor-grab"
                       } ${
                         isSelected ? "border-amber-500 bg-amber-500/30 text-amber-900 ring-2 ring-amber-400" : "border-blue-500 bg-blue-500/20 text-blue-800 hover:bg-blue-500/30"
@@ -688,9 +759,27 @@ ${zonesStr}
                         top: style.top,
                         width: style.width,
                         height: style.height,
+                        justifyContent: textData?.align === "center" ? "center" : textData?.align === "right" ? "flex-end" : "flex-start",
+                        alignItems: textData?.verticalAlign === "middle" ? "center" : textData?.verticalAlign === "bottom" ? "flex-end" : "flex-start",
                       }}
                     >
-                      <span className="pointer-events-none">{label}</span>
+                      {preview && textData ? (
+                        <span
+                          className="pointer-events-none w-full px-0.5 leading-tight"
+                          style={{
+                            fontSize: Math.max(8, (textData.fontSize ?? 50) * displayScale),
+                            fontFamily: textData.fontFamily ?? "Arial",
+                            fontWeight: textData.fontWeight ?? "normal",
+                            color: textData.color ?? "#000000",
+                            textAlign: (textData.align as React.CSSProperties["textAlign"]) ?? "left",
+                            wordBreak: "break-word",
+                          }}
+                        >
+                          {preview}
+                        </span>
+                      ) : (
+                        <span className="pointer-events-none text-xs font-medium">{label}</span>
+                      )}
                       {isSelected && (
                         <>
                           {resizeHandles.map(({ handle, cursor, style: handleStyle }) => (

@@ -9,6 +9,8 @@ export interface InfographicTestData {
   overallStory: string;
   date?: string;
   imagePath?: string;
+  source?: string;
+  emergencyContact?: string;
   userImageUrl?: string;
 }
 
@@ -183,6 +185,13 @@ export function renderInfographicToCanvas(
 
       if (template.zones.imagePath && data.imagePath !== undefined) {
         drawText("imagePath", data.imagePath ? formatImageName(data.imagePath) : "");
+      }
+
+      if (template.zones.source) {
+        drawText("source", data.source || "");
+      }
+      if (template.zones.emergencyContact) {
+        drawText("emergencyContact", data.emergencyContact || "");
       }
 
       resolve();

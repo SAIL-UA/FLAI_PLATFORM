@@ -69,6 +69,7 @@ def retrieve_info(request: RetrieveInfoRequest):
     user_message = (
         f"Audience: {request.targetAudience}\n"
         f"Location: {request.location}\n"
+        f"Socioeconomic Context: {request.socioEconomicInfo}\n"
         f"Warning: {request.warning}\n"
         f"Action: {request.actionCall}"
     )
@@ -110,14 +111,21 @@ def retrieve_info(request: RetrieveInfoRequest):
         assistant_id=assistant_id
     )
 
-    while True:
+    max_wait = 120
+    elapsed = 0
+    while elapsed < max_wait:
         run_status = client.beta.threads.runs.retrieve(
             thread_id=thread_id,
             run_id=run.id
         )
         if run_status.status == "completed":
             break
+        if run_status.status in ("failed", "cancelled", "expired"):
+            raise HTTPException(status_code=500, detail=f"Assistant run {run_status.status}: {getattr(run_status, 'last_error', '')}")
         time.sleep(1)
+        elapsed += 1
+    else:
+        raise HTTPException(status_code=504, detail="Assistant run timed out after 120 seconds.")
 
     messages = client.beta.threads.messages.list(thread_id=thread_id)
 

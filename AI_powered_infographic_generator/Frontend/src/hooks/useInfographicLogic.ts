@@ -108,7 +108,9 @@ export const useInfographicLogic = () => {
           Warming: ${response.data.Warming}\n
           Call to Action: ${response.data["Call to Action"]}\n
           Date/Duration: ${response.data["Date/Duration"]}\n
-          Story: ${response.data["Overall story"]}
+          Story: ${response.data["Overall story"]}\n
+          Source: ${response.data.Source || ""}\n
+          Emergency Contact: ${response.data["Emergency Contact"] || ""}
         `;
 
         if (constructedText.trim() !== "") {
@@ -121,6 +123,8 @@ export const useInfographicLogic = () => {
               "Call to Action": response.data["Call to Action"],
               "Date/Duration": response.data["Date/Duration"],
               "Overall story": response.data["Overall story"],
+              Source: response.data.Source,
+              "Emergency Contact": response.data["Emergency Contact"],
             },
             formData.title,
             formData.location,
@@ -147,6 +151,8 @@ export const useInfographicLogic = () => {
       "Call to Action"?: string;
       "Date/Duration"?: string;
       "Overall story"?: string;
+      Source?: string;
+      "Emergency Contact"?: string;
     },
     userTitle: string,
     location: string,
@@ -157,6 +163,8 @@ export const useInfographicLogic = () => {
       "Call to Action": callToAction = "No call to action",
       "Date/Duration": dateDuration = "No date provided",
       "Overall story": overallStory = "No story available",
+      Source: source = "",
+      "Emergency Contact": emergencyContact = "",
     } = apiResponse;
   
     if (!hiddenCanvasRef.current) {
@@ -249,6 +257,13 @@ export const useInfographicLogic = () => {
           if (template.zones.imagePath) {
             const formattedTPath = formatImageName(generatedImage);
             drawText("imagePath", formattedTPath);
+          }
+
+          if (template.zones.source) {
+            drawText("source", source);
+          }
+          if (template.zones.emergencyContact) {
+            drawText("emergencyContact", emergencyContact);
           }
   
           console.log("Infographic Successfully Rendered!");

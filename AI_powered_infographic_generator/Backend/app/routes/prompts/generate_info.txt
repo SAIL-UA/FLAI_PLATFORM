@@ -4,21 +4,26 @@ Relevent: "..."
 Location: "..."
 Projected Flood Dates: "..."
 Audience: "..."
+Socioeconomic Context: "..."
 Purpose: "..."
 
 Please return your answer in valid JSON format, containing exactly these keys:
 - "Warming": A short statement about why this flood is dangerous or noteworthy.
 - "Call to Action": What people should do in response to this flood.
-- "Date/Duration": Relevant flood data, including how long it might last, such "as March, 2010" or "May 10-15, 2008".
+- "Date/Duration": A meaningful description of the flood timeline using the projected dates. Start with a label like "Expected flood period:" or "Projected start:" followed by the dates and estimated duration if possible (e.g. "Expected flood period: June 10–15, 2025 (~5 days)").
 - "Overall story": A concise narrative tying everything together for the given audience and purpose.
+- "Source": The primary data source or authority behind the information (e.g. "Source: NOAA, National Weather Service" or "Source: Harris County Flood Control District"). If no specific source is available, use "Source: General flood risk assessment".
+- "Emergency Contact": One or two emergency phone numbers or resources relevant to the location (e.g. "Emergency: 911 | FEMA: 1-800-621-3362"). Include local emergency management contacts if known.
 
 Your response should look like this (with your own content filled in):
 
 {
   "Warming": "...",
   "Call to Action": "...",
-  "Data/Duration": "...",
-  "Overall story": "..."
+  "Date/Duration": "...",
+  "Overall story": "...",
+  "Source": "...",
+  "Emergency Contact": "..."
 }
 
 Return only the JSON, with no additional text or commentary.
