@@ -105,6 +105,7 @@ export function useChat() {
         // sources and links are NOT returned by the current backend, set to null
         sources: null,
         links: null,
+        pipelineLog: data.pipeline_log || undefined,
       };
       setMessages(prev => [...prev, botMessage]);
       setLastError(null); // Clear error on success

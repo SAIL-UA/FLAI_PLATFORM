@@ -1,6 +1,6 @@
 CREATE EXTENSION IF NOT EXISTS postgis;
 CREATE EXTENSION IF NOT EXISTS postgis_raster; 
-CREATE SCHEMA IF NOT EXISTS flai AUTHORIZATION margulanbaizhakyp;
+CREATE SCHEMA IF NOT EXISTS flai AUTHORIZATION postgres;
 SET search_path = flai, public;
 
 SELECT postgis_full_version();

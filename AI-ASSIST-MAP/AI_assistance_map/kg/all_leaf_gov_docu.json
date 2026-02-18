@@ -1,0 +1,2246 @@
+[
+    {
+        "label": "Harbor",
+        "parent_label": "GeographicArea",
+        "concept": "Harbor",
+        "description": "A harbor is a designated geographic area that plays a crucial role in managing stormwater runoff, thereby potentially mitigating flooding and reducing pollution levels in nearby environments.",
+        "information": [
+            "harbor"
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 1,
+        "uuid": "e3ca4ed1-b85d-4735-8f10-b91128a3fe98"
+    },
+    {
+        "label": "AccessControls",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Access Controls for Transportation Infrastructure",
+        "description": "Access controls are implemented to close transportation infrastructure, including entrances and exits, that are deemed unsafe during evacuation scenarios. This process is carried out in coordination with Emergency Support Function #13, which focuses on public safety and security.",
+        "information": [
+            "Implement access controls to close transportation infrastructure, entrances, and/or exits determined unsafe, in conjunction with ESF #13—Public Safety and Security."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 5,
+        "uuid": "bdff924d-0a57-47cd-995e-8ec7bbfb6f8d"
+    },
+    {
+        "label": "DestroyedProperty",
+        "parent_label": "EconomicLoss",
+        "concept": "Destroyed Property",
+        "description": "Property that has been completely ruined or rendered unusable due to disasters such as natural calamities. This includes buildings, roads, and other structures that result in significant economic loss when destroyed.",
+        "information": [
+            "Disasters destroy property, roads and buildings."
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "5162ac73-e486-4718-a03d-4222687fa417"
+    },
+    {
+        "label": "DisabilityServices",
+        "parent_label": "Disabilities",
+        "concept": "Disability Services for Vulnerable Populations",
+        "description": "Organizations that provide support and resources for individuals with disabilities and access needs, focusing on vulnerable populations to ensure they receive appropriate services and assistance.",
+        "information": [
+            "individuals with access and functional needs"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 2,
+        "uuid": "4f679eb2-f691-48b9-a40e-eb852b1d4ce9"
+    },
+    {
+        "label": "WatershedVegetation",
+        "parent_label": "LandCover",
+        "concept": "Impact of Urbanization on Watershed Vegetation",
+        "description": "The relationship between watershed vegetation and hydrology is influenced by urbanization, which leads to increased impervious surfaces and enhanced drainage networks. These changes can significantly affect water flow and flood risk in watershed areas.",
+        "information": [
+            "The changes in the watershed that can influence the hydrology and flood discharges are the increase in impervious area and the improvements in the drainage network that accompany urbanization."
+        ],
+        "source_type": "government_document",
+        "source_file": "General_Hydrologic_Considerations .md",
+        "source_file_path": "../../data/government\\General_Hydrologic_Considerations .md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/25244c6b-bfb8-47a2-8d8d-b5543f015708/6dfca937f3c08c67fc7d760c04c83ef21cc25e668b952a74d876b4a98e25710a.jpg",
+        "source_chunk": 1,
+        "uuid": "88e5ab19-28e7-46d7-a76a-2783b0e176e7"
+    },
+    {
+        "label": "WatershedVegetation",
+        "parent_label": "LandCover",
+        "concept": "Porous Pavement",
+        "description": "Porous pavement is a type of surface material that allows water to infiltrate through it, reducing runoff and promoting groundwater recharge. It is often used in watershed areas to manage stormwater, mitigate flooding, and enhance water quality by filtering pollutants. This vegetation-related feature can significantly influence water flow dynamics and flood risk in watershed management.",
+        "information": [
+            "porous pavement"
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 1,
+        "uuid": "32e8451e-b2a4-44a5-8318-e82be8ae525c"
+    },
+    {
+        "label": "RecoveryDelay",
+        "parent_label": "SocialImpact",
+        "concept": "Recovery Delay in Disaster Resilience",
+        "description": "Recovery Delay refers to the extended time required to recover from disasters due to worse losses and bigger impacts. It highlights the importance of considering not only the physical and economic damages caused by shocks and stressors but also the longer-term implications for resilience efforts.",
+        "information": [
+            "Successful resilience efforts take into account these results of shocks and stressors in addition to the obvious physical and economic impacts."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 2,
+        "uuid": "4453b9c7-74db-480a-85ef-01689f04ce69"
+    },
+    {
+        "label": "ZeroHour",
+        "parent_label": "EvacuationProcedure",
+        "concept": "Zero Hour",
+        "description": "Zero Hour refers to the critical time frame during an evacuation operation when all activities must cease due to the onset of unsafe conditions caused by a threat or hazard. This term is particularly relevant in emergency management, where it signifies the end of evacuation actions, ensuring the safety of first responders and the public. It is associated with the Impact Phase of emergency response, highlighting the importance of timing in disaster management.",
+        "information": [
+            "Zero Hour: The time at which the evacuation operation must stop due to unsafe conditions from the impacts of a threat or hazard.",
+            "Zero-hour actions are part of the Impact Phase and end prior to the incident impact, when all evacuation operations have or should have ceased (at the end of an operational period) to ensure the safety of first responders."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 4,
+        "uuid": "33cbb63d-fd80-4c7e-b162-19ba006b3259"
+    },
+    {
+        "label": "Age",
+        "parent_label": "SocioeconomicVulnerabilityFactors",
+        "concept": "Age-related vulnerability to floods",
+        "description": "The concept focuses on how age, particularly in older adults, influences their vulnerability to the impacts of floods. It highlights the need to consider age as a significant factor in assessing flood risks and developing mitigation strategies.",
+        "information": [
+            "older adults"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 3,
+        "uuid": "553f63f7-6d07-4ef7-bcea-46d5506fceb9"
+    },
+    {
+        "label": "Age",
+        "parent_label": "SocioeconomicVulnerabilityFactors",
+        "concept": "Vulnerability of Older Adults to Floods",
+        "description": "The entity focuses on the age-related factors that influence the vulnerability of older adults to flood impacts, highlighting the specific risks and challenges faced by this demographic during flood events.",
+        "information": [
+            "older adults"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 2,
+        "uuid": "b37db6bd-9fb9-4551-aa5b-2834a6861eab"
+    },
+    {
+        "label": "Age",
+        "parent_label": "SocioeconomicVulnerabilityFactors",
+        "concept": "Education Level and Age Vulnerability to Floods",
+        "description": "The data indicates that 11.5% of the population over the age of 25 lacks a high school diploma or GED, highlighting a significant educational gap that may influence their vulnerability to flood impacts.",
+        "information": [
+            "11.5% of the population over age 25 do not have a high school diploma or GED."
+        ],
+        "source_type": "government_document",
+        "source_file": "community_Resilience_Indicator_Analysis.md",
+        "source_file_path": "../../data/government\\community_Resilience_Indicator_Analysis.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a55acac1-b377-4f0c-aa28-466d4b6c8416/769ace4111fc1c431dd6dd3370ed83f3aaae158ddd578d9cba155ec70302e4bd.jpg",
+        "source_chunk": 0,
+        "uuid": "52092702-a090-49d7-80d5-e29fae06765e"
+    },
+    {
+        "label": "InitialNotification",
+        "parent_label": "EvacuationProcedure",
+        "concept": "Incident Notification and Management",
+        "description": "The process of notifying individuals, systems, and resources to establish incident command and management structures, which is crucial for effective emergency response. This includes the declaration of evacuation or shelter-in-place orders by the responsible authority based on the specific incident and associated threats or hazards.",
+        "information": [
+            "Depending on the incident and threat/hazard, the responsible authority will declare an evacuation and/or shelter-in-place."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 3,
+        "uuid": "e6982a40-7c8c-4a78-b645-34f677c41ef5"
+    },
+    {
+        "label": "InitialNotification",
+        "parent_label": "EvacuationProcedure",
+        "concept": "Incident Command Notification",
+        "description": "The initial notification process involves alerting relevant individuals, systems, and resources to set up the incident command and management structures. It starts with mobilization, which is triggered by identifying a potential threat or hazard that may necessitate an evacuation or shelter-in-place order.",
+        "information": [
+            "Mobilization: Begins with the identification of a threat or hazard that could lead to an evacuation or shelter-in-place order."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 0,
+        "uuid": "17d5fcef-2021-4f85-b52b-0a028c169d81"
+    },
+    {
+        "label": "CommunityHurt",
+        "parent_label": "SocialImpact",
+        "concept": "Impact of Disasters on Communities",
+        "description": "Disasters lead to evacuations that can have extensive effects across various geographic regions, resulting in long-term social, political, and economic disruptions within affected communities.",
+        "information": [
+            "Evacuations can affect multiple geographic regions and have long-term social, political, and economic impacts."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 1,
+        "uuid": "5a4e2f92-b70d-4d28-ac65-229274dca967"
+    },
+    {
+        "label": "CommunityHurt",
+        "parent_label": "SocialImpact",
+        "concept": "Community Impact of Disasters",
+        "description": "Disasters significantly affect communities, leading to social and economic disruptions. Research indicates that active participation and engagement within community groups can enhance individual well-being and foster resilience, providing benefits before, during, and after disaster events.",
+        "information": [
+            "Research shows that participation and engagement within and across groups in a community has positive individual and community-wide benefits before, during, and after disasters."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 3,
+        "uuid": "68f70075-c511-4ed9-b944-cb0767e60c4d"
+    },
+    {
+        "label": "CommunityHurt",
+        "parent_label": "SocialImpact",
+        "concept": "Impact of Disasters on Communities",
+        "description": "Disasters have a significant impact on communities, leading to social and economic disruptions. They affect individuals and groups in various ways, highlighting the need for understanding the specific consequences and responses to such events.",
+        "information": [
+            "Disasters affect people and communities in different ways."
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "c09e6932-05ca-438e-82c3-663b2ad15312"
+    },
+    {
+        "label": "CommunityHurt",
+        "parent_label": "SocialImpact",
+        "concept": "Impact of Disasters on Communities",
+        "description": "Disasters lead to significant social and economic disruptions within communities. While many individuals and families show resilience in overcoming adversity, they also face vulnerabilities that can result in social, psychological, and emotional distress.",
+        "information": [
+            "Many individuals, households, families and communities have demonstrated resilience in the face of adversity and trauma, but that experience also makes them vulnerable to social, psychological, and emotional distress."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 2,
+        "uuid": "eaa6633e-ac03-4849-9cd6-647a82b83b97"
+    },
+    {
+        "label": "CommunityHurt",
+        "parent_label": "SocialImpact",
+        "concept": "Impact of Disasters on Communities",
+        "description": "Disasters have a significant negative impact on communities, leading to social and economic disruptions. These disruptions can manifest in various forms, affecting the well-being of individuals and the overall functionality of the community.",
+        "information": [
+            "Disasters hurt communities"
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 1,
+        "uuid": "5b72b403-d2c9-429c-b4af-fc9e3abfb69a"
+    },
+    {
+        "label": "CommunityHurt",
+        "parent_label": "SocialImpact",
+        "concept": "Community Impact of Disasters",
+        "description": "Disasters significantly disrupt communities, leading to social and economic challenges. Special attention is required for individuals with access and functional needs, as they face heightened risks during prolonged shelter-in-place situations. Effective restoration of services and safety checks is crucial to ensure their well-being.",
+        "information": [
+            "Individuals with access and functional needs should be a priority for restoration of services and safety checks, as they may be at greater risk throughout a prolonged shelter-in-place order."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 3,
+        "uuid": "d4ac8d25-4896-4b79-b43f-4f0c92578918"
+    },
+    {
+        "label": "Outreach",
+        "parent_label": "CommunityAwarenessInitiatives",
+        "concept": "Disaster Preparedness for Animal Health",
+        "description": "The importance of ensuring animal health prior to disasters is emphasized, highlighting the need for animal owners and jurisdictions to prioritize this aspect. Public information campaigns are suggested as a means to communicate the significance of disaster readiness for animals.",
+        "information": [
+            "Ensuring the good health of animals before a disaster occurs should be a priority for animal owners, and jurisdictions should communicate this priority in public information campaigns for disaster readiness."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 2,
+        "uuid": "0566b780-0c36-4a9c-87f8-72d42d92ca16"
+    },
+    {
+        "label": "Outreach",
+        "parent_label": "CommunityAwarenessInitiatives",
+        "concept": "Community Engagement and Outreach",
+        "description": "Outreach encompasses various engagement efforts aimed at informing and involving the community. This includes organizing public events such as town halls and listening sessions, conducting surveys through diverse methods, and participating in community festivals. Transparency is also a key aspect, achieved through open meetings and sharing summaries of public meetings and reports. The goal of these outreach efforts is to listen to the community's values and understand the changes that matter most to them.",
+        "information": [
+            "Engagement efforts can take many forms, such as holding public events like town halls and listening sessions; conducting surveys through a variety of mechanisms; or doing extensive community outreach like hosting booths at community festivals and attending existing community meetings to meet people where they are.",
+            "Transparency can take the form of open meetings and widespread dissemination of public meeting summaries and reports documenting the work being done.",
+            "Use public events to listen and learn from the community about what they value and changes that are most meaningful to them, not just to educate or persuade them."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 3,
+        "uuid": "7ed66247-76f1-4791-9e09-a246b93b0e14"
+    },
+    {
+        "label": "Non-EnglishSpeakers",
+        "parent_label": "LanguageBarriers",
+        "concept": "Limited English Proficiency (LEP) Individuals",
+        "description": "Individuals who do not speak English or have limited proficiency in the language, often facing challenges in communication within English-speaking environments. This group includes populations with Limited English Proficiency (LEP), highlighting the need for support and resources to facilitate effective communication and integration.",
+        "information": [
+            "populations having LEP"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 3,
+        "uuid": "546df91d-d4fd-4742-8486-7e18ea95d57c"
+    },
+    {
+        "label": "Non-EnglishSpeakers",
+        "parent_label": "LanguageBarriers",
+        "concept": "Non-English Speakers",
+        "description": "Individuals identified as Non-English Speakers, often referred to as having limited English proficiency (LEP), face significant communication challenges in environments where English is the primary language. This group may include immigrants, refugees, and others who have not acquired sufficient English language skills, impacting their ability to access services, education, and employment opportunities.",
+        "information": [
+            "limited English proficiency (LEP)"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 2,
+        "uuid": "d8845391-bbab-4e9d-a341-7cab780c3b6e"
+    },
+    {
+        "label": "Low-lyingCity",
+        "parent_label": "Topography",
+        "concept": "Low-lying City",
+        "description": "A low-lying city is characterized by its geographical location at a low elevation, often close to sea level. This positioning increases its vulnerability to flooding, particularly during heavy rainfall or storm surges. Such cities may require specific urban planning and infrastructure considerations to mitigate flood risks and ensure the safety of their inhabitants.",
+        "information": [
+            "low-lying city"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 0,
+        "uuid": "30fd2d96-86b8-4d22-abdb-a8e3137ff4c4"
+    },
+    {
+        "label": "LocalPrecipitationPatterns",
+        "parent_label": "EnvironmentalContexts",
+        "concept": "Flooding in New Orleans",
+        "description": "New Orleans experiences frequent and severe flooding, which is significantly influenced by local precipitation patterns. The region's rainfall characteristics play a crucial role in determining the likelihood of flooding events.",
+        "information": [
+            "New Orleans regularly faces severe flooding from rain"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 0,
+        "uuid": "09b56f2a-1a77-4b63-a95d-934b2e74dea4"
+    },
+    {
+        "label": "RoadDamage",
+        "parent_label": "InfrastructuralImpact",
+        "concept": "Road Damage from Disasters",
+        "description": "Road damage occurs as a result of disasters, leading to the destruction of transportation infrastructure. This includes the impact on roads, which are essential for connectivity and mobility. The destruction of roads can significantly hinder transportation and emergency response efforts.",
+        "information": [
+            "Disasters destroy property, roads and buildings."
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "16774868-e386-4291-b13e-cd19c2b55bf9"
+    },
+    {
+        "label": "DemographicChange",
+        "parent_label": "SocialImpact",
+        "concept": "Impact of Disasters on Demographics",
+        "description": "Disasters have the potential to significantly alter demographic and social patterns in the regions they affect. This includes shifts in population distribution, changes in community structures, and variations in social dynamics as a result of the disaster's impact.",
+        "information": [
+            "Disasters can change demographic and social patterns"
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 1,
+        "uuid": "0cbe0b1d-5480-4c5a-8ace-92c0ee90999e"
+    },
+    {
+        "label": "Width",
+        "parent_label": "Topography",
+        "concept": "Barren County Topography",
+        "description": "The northern portion of Barren County is situated in the Pennyroyal Plateau, which features sinkhole plain topography. This landscape is marked by numerous depressions at its lower elevations, influencing the area's hydrology and flood potential.",
+        "information": [
+            "The northern portion of Barren County is located in the Pennyroyal Plateau, which consists of sinkhole plain topography.",
+            "This topography is characterized by numerous depressions throughout its lower elevations."
+        ],
+        "source_type": "government_document",
+        "source_file": "General_Hydrologic_Considerations .md",
+        "source_file_path": "../../data/government\\General_Hydrologic_Considerations .md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/25244c6b-bfb8-47a2-8d8d-b5543f015708/6dfca937f3c08c67fc7d760c04c83ef21cc25e668b952a74d876b4a98e25710a.jpg",
+        "source_chunk": 2,
+        "uuid": "15bf5b41-96d8-4c49-9cf5-263947d72695"
+    },
+    {
+        "label": "EvacuationSupportContracts",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Evacuation Support Contracts",
+        "description": "Evacuation Support Contracts refer to federal resources and agreements that provide assistance for state, local, tribal, and territorial evacuations. These contracts may include transportation technical assistance, analysis for evacuation operations, and evaluation of evacuation route conditions, aimed at enhancing the effectiveness and efficiency of evacuation efforts.",
+        "information": [
+            "Federal support and resources to state, local, tribal, and territorial evacuations may include: Transportation technical assistance and analysis for evacuation operations and evacuation route conditions."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 6,
+        "uuid": "e2e68aeb-e1c4-4b93-96d4-7fd6312070b9"
+    },
+    {
+        "label": "SocialNetwork",
+        "parent_label": "CommunityResilienceMeasures",
+        "concept": "Social Connectedness",
+        "description": "The concept of social connectedness emphasizes the importance of building strong, trusting relationships with friends, family, coworkers, and neighbors. This interconnectedness is critical for enhancing resilience within communities, highlighting the role of social networks in supporting individuals during challenging times.",
+        "information": [
+            "Building strong, trusting relationships with friends, family, coworkers, and neighbors strengthens social connectedness, which is critical to resilience."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 0,
+        "uuid": "f1c1b68b-1f97-41d3-96e6-d0512a916ee1"
+    },
+    {
+        "label": "SocialNetwork",
+        "parent_label": "CommunityResilienceMeasures",
+        "concept": "Resilience in Social Networks",
+        "description": "The concept of resilience within social networks emphasizes the importance of understanding the impacts of shocks and stressors on community relationships and interactions. Effective resilience planning involves preparing for various scenarios, including worst-case situations, to enhance the ability of individuals, organizations, and institutions to respond effectively during extreme events.",
+        "information": [
+            "Successful resilience efforts take into account these results of shocks and stressors in addition to the obvious physical and economic impacts.",
+            "Planning for a range of scenarios, including the worst-case scenario, fosters a culture of resilience as people, organizations, and institutions consider how they might respond in an extreme event."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 2,
+        "uuid": "1d071e6d-a30a-43a1-a8b8-47d963cff7ba"
+    },
+    {
+        "label": "EvacuationCompliance",
+        "parent_label": "SocialImpact",
+        "concept": "Evacuation Compliance",
+        "description": "Evacuation compliance refers to the adherence to evacuation orders during emergencies, with a notable statistic indicating that over eight million people were affected by such orders in 2017. This compliance can be enhanced by allowing individuals to evacuate alongside their pets, highlighting the importance of considering animal welfare in emergency management.",
+        "information": [
+            "Over eight million people across the nation were affected by evacuation orders in 2017."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 0,
+        "uuid": "64d30ee0-8ae2-4a84-91a7-27f31fa13d2b"
+    },
+    {
+        "label": "EvacuationCompliance",
+        "parent_label": "SocialImpact",
+        "concept": "Evacuation Compliance with Pets",
+        "description": "Evacuation compliance refers to the adherence to evacuation orders during emergencies. It has been observed that many individuals are reluctant to evacuate if they have to leave their household pets behind, indicating that co-evacuating people with their animals can significantly increase compliance rates.",
+        "information": [
+            "Previous disasters demonstrated that many individuals refuse to evacuate if they are forced to leave their household pets behind."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 3,
+        "uuid": "9a0430f8-b521-48dc-857d-85a38a379cca"
+    },
+    {
+        "label": "EmergencyResponseCosts",
+        "parent_label": "EconomicLoss",
+        "concept": "Emergency Response Costs",
+        "description": "Emergency Response Costs refer to the expenses incurred during immediate actions taken to manage and mitigate the effects of a disaster. These costs are critical as they can lead to significant business losses long after the event has occurred, highlighting the importance of timely and effective emergency response measures.",
+        "information": [
+            "Such changes can lead to business losses long after an event"
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 1,
+        "uuid": "69c2e70e-6d5e-4d54-ac87-a61468243e8b"
+    },
+    {
+        "label": "Well-knownCommunity",
+        "parent_label": "GeographicArea",
+        "concept": "New Orleans",
+        "description": "New Orleans is a well-known community located in the southeastern region of Louisiana, recognized for its vibrant culture, historic architecture, and significant contributions to music, particularly jazz. It serves as a major reference point for tourism and cultural events.",
+        "information": [
+            "New Orleans"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 0,
+        "uuid": "42b2582b-3ccf-46ef-ad07-97ca1ec3707d"
+    },
+    {
+        "label": "Injuries",
+        "parent_label": "HealthImpact",
+        "concept": "Injuries",
+        "description": "Injuries refer to physical harm or damage inflicted on a person's body due to external forces or violence. They can lead to various consequences, including pain, disability, or even death, highlighting the severity and impact of such incidents.",
+        "information": [
+            "They cause injuries and death."
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "eb9858c1-7d79-461c-ab27-353d62de9137"
+    },
+    {
+        "label": "CohesionRelationships",
+        "parent_label": "NeighborhoodCohesion",
+        "concept": "Social Connectedness",
+        "description": "Social connectedness refers to the strong, trusting relationships that individuals build with friends, family, coworkers, and neighbors. This interconnectedness is essential for fostering resilience within communities, as it enhances emotional support and collective well-being.",
+        "information": [
+            "Building strong, trusting relationships with friends, family, coworkers, and neighbors strengthens social connectedness, which is critical to resilience."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 0,
+        "uuid": "35c76480-08fa-424d-bd10-bee4e8e63355"
+    },
+    {
+        "label": "FloodplainManagementTool",
+        "parent_label": "Community",
+        "concept": "Floodplain Management Tools",
+        "description": "Floodplain Management Tools are strategies employed by communities to effectively manage floodplains and mitigate risks associated with flooding. These tools include various funding programs such as the Building Resilient Infrastructure and Communities grant program, which allocated over $1 billion in FY 2021 to support states, tribes, territories, and local communities. Additionally, the Flood Mitigation Assistance grant program provides financial resources aimed at reducing or eliminating flood damages, while the Hazard Mitigation Grant Program focuses on long-term planning and projects for hazard mitigation following major disaster declarations.",
+        "information": [
+            "The Building Resilient Infrastructure and Communities grant program gave more than $1 billion to states, tribes, territories and local communities in FY 2021",
+            "The Flood Mitigation Assistance grant program gives funding to states, tribes, territories and local communities to reduce or eliminate flood damages",
+            "The Hazard Mitigation Grant Program gives funding for long-term hazard mitigation planning and projects following a major disaster declaration"
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 1,
+        "uuid": "5b45d274-e27b-4a12-8543-314ce3215783"
+    },
+    {
+        "label": "EnvironmentalManagement",
+        "parent_label": "DevelopmentType",
+        "concept": "Floodways in Environmental Management",
+        "description": "Floodways serve as a crucial floodplain management tool, enabling communities to regulate development activities that may elevate the Base Flood Elevation (BFE) of riverine areas. This practice is essential for mitigating the impacts of flooding and ensuring sustainable environmental management.",
+        "information": [
+            "Floodways are a floodplain management tool for communities to limit development (i.e., place fill) that causes increases to the riverine BFE."
+        ],
+        "source_type": "government_document",
+        "source_file": "combined_coastal_riverine_floodplain.md",
+        "source_file_path": "../../data/government\\combined_coastal_riverine_floodplain.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/da876495-e067-4d35-8161-213806c08d62/6a2c1773fb8743759045261e42dd62e5860c4e72f5c41f9900bfdbfa8c652572.jpg",
+        "source_chunk": 0,
+        "uuid": "f9c5ca09-56ed-4b91-8df0-18a889f7389e"
+    },
+    {
+        "label": "EnvironmentalManagement",
+        "parent_label": "DevelopmentType",
+        "concept": "Nature-based solutions in environmental management",
+        "description": "Nature-based solutions are strategies that utilize natural or modified ecosystems to tackle societal challenges while offering benefits to both people and the environment. These solutions play a crucial role in environmental management by promoting sustainability and addressing human impacts on ecosystems.",
+        "information": [
+            "Nature-based solutions are actions to protect, sustain, or restore natural or modified ecosystems to address societal challenges, simultaneously providing benefits for people and the environment."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 4,
+        "uuid": "058ed121-f84e-4a09-b9a8-d8cd3a7c1425"
+    },
+    {
+        "label": "SupplementalAssistance",
+        "parent_label": "SpecialConsideration",
+        "concept": "Supplemental Assistance for Public Health",
+        "description": "Supplemental assistance provided to jurisdictions, such as New Orleans, to identify and address the public health, health maintenance, and medical needs of survivors. This includes support for individuals with access and functional needs, ensuring they receive critical transportation assistance during evacuations.",
+        "information": [
+            "New Orleans has taken steps to assist those who may not have access to, or be able to utilize, independent travel in evacuating the area.",
+            "This method supports those with access and functional needs or requiring critical transportation assistance."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 0,
+        "uuid": "2326e5c1-5407-40c3-907b-79d1d389637a"
+    },
+    {
+        "label": "SupplementalAssistance",
+        "parent_label": "SpecialConsideration",
+        "concept": "Public Health Support for Survivors",
+        "description": "Supplemental assistance focuses on identifying and addressing the public health and medical needs of survivors, particularly in underserved and marginalized communities. It emphasizes the importance of developing strategies that respond to the unique challenges faced by these groups, who have historically experienced disproportionate impacts from decisions made by public and private entities.",
+        "information": [
+            "Ensure strategies respond to the needs of underserved and marginalized communities that have historically borne the disproportionate burden of impacts and costs incurred through decisions made by both public and private actors."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 0,
+        "uuid": "677251c7-77cc-4c95-ad99-16e90e48e95e"
+    },
+    {
+        "label": "KonaStorm",
+        "parent_label": "FloodCharacteristic",
+        "concept": "KonaStorm",
+        "description": "KonaStorm is a type of cyclone characterized by its potential to cause significant flooding, especially in the region of Hawaii. This weather phenomenon is notable for its unique formation and impact on local weather patterns.",
+        "information": [
+            "Kona storm (cyclone)"
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "550d20e2-4649-4085-a802-102673ad7de5"
+    },
+    {
+        "label": "CommunityLeaders",
+        "parent_label": "VulnerablePopulation",
+        "concept": "Community Leaders",
+        "description": "Individuals in positions of authority within a community who influence decisions and policies, particularly focusing on the needs of underserved and marginalized communities. They play a crucial role in addressing the disproportionate impacts experienced by these populations due to decisions made by public and private sectors.",
+        "information": [
+            "Ensure strategies respond to the needs of underserved and marginalized communities that have historically borne the disproportionate burden of impacts and costs incurred through decisions made by both public and private actors."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 0,
+        "uuid": "ff531ac5-745e-4f0f-bc88-ef0bd33ca1bd"
+    },
+    {
+        "label": "GeographicRegions",
+        "parent_label": "GeographicFactors",
+        "concept": "Barren County",
+        "description": "Barren County is a geographic region located in the northern portion of the Pennyroyal Plateau, defined by its geographical boundaries. It is an area that can be affected by incidents and evacuations.",
+        "information": [
+            "The northern portion of Barren County is located in the Pennyroyal Plateau."
+        ],
+        "source_type": "government_document",
+        "source_file": "General_Hydrologic_Considerations .md",
+        "source_file_path": "../../data/government\\General_Hydrologic_Considerations .md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/25244c6b-bfb8-47a2-8d8d-b5543f015708/6dfca937f3c08c67fc7d760c04c83ef21cc25e668b952a74d876b4a98e25710a.jpg",
+        "source_chunk": 2,
+        "uuid": "3e86cf1f-af24-49bd-9527-505ab2cd449c"
+    },
+    {
+        "label": "GeographicRegions",
+        "parent_label": "GeographicFactors",
+        "concept": "Geographic Regions Affected by Evacuations",
+        "description": "Geographic regions are defined by their geographical boundaries and can be significantly impacted by evacuations. These evacuations, triggered by various incidents, not only affect the immediate area but also have long-term social, political, and economic consequences on the regions involved.",
+        "information": [
+            "Evacuations, like the incidents that trigger them, can affect multiple geographic regions and have long-term social, political, and economic impacts."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 1,
+        "uuid": "260c0435-cd58-4e43-bc85-2e3c69dcc9eb"
+    },
+    {
+        "label": "GeographicRegions",
+        "parent_label": "GeographicFactors",
+        "concept": "Geographic Regions in the US",
+        "description": "This leaf entity includes specific geographic regions such as North Carolina, Houston in Texas, Provincetown in Massachusetts, and the Port Gamble S’Klallam Tribe. These regions are defined by their geographical boundaries and can be impacted by various incidents and evacuations.",
+        "information": [
+            "North Carolina",
+            "Houston, Texas",
+            "Provincetown, Massachusetts",
+            "Port Gamble S’Klallam Tribe"
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 1,
+        "uuid": "47d70850-c8d4-41a8-8c5f-62d1b24b4e5f"
+    },
+    {
+        "label": "GeographicRegions",
+        "parent_label": "GeographicFactors",
+        "concept": "New Orleans",
+        "description": "New Orleans is a city located in the southeastern region of Louisiana, known for its distinct culture, vibrant music scene, and historical significance. It is situated along the Mississippi River and is characterized by its unique architecture, including French and Spanish influences. The city is also recognized for its annual celebrations, such as Mardi Gras, and its impact on the tourism industry. As a geographic region, New Orleans is susceptible to various incidents, including hurricanes and flooding, making it a critical area for emergency management and evacuation planning.",
+        "information": [
+            "New Orleans"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 0,
+        "uuid": "2c551860-6371-4d0b-89aa-7ce770dabe41"
+    },
+    {
+        "label": "InvolvementInLocalIssues",
+        "parent_label": "NeighborhoodCohesion",
+        "concept": "Community Engagement in Local Issues",
+        "description": "Active participation in local issues such as crime, economic challenges, and environmental concerns is crucial for building community resilience. This involves consistent and meaningful engagement in decision-making processes, including budgeting, policy development, and community planning, which fosters trust and social capital.",
+        "information": [
+            "Consistent, robust, and meaningful engagement and participatory decision-making in all phases of resilience activities, including formal processes, such as budgeting, policy development, and community planning, strengthens trust, social capital, and ultimately resilience."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 2,
+        "uuid": "11c3b8c7-b10d-49e7-8ea8-e7c1f6dd0976"
+    },
+    {
+        "label": "InvolvementInLocalIssues",
+        "parent_label": "NeighborhoodCohesion",
+        "concept": "Community Engagement in Local Issues",
+        "description": "Active participation in local issues such as crime, economic challenges, and environmental concerns is crucial for building community resilience. This involves collaboration among diverse community leaders and ensuring that all voices, particularly those from underserved communities, are included in the decision-making process. Creating opportunities for community members to engage fully and fostering an open-minded approach are essential for effective involvement.",
+        "information": [
+            "The principle of collaboration is central to resilience, as is the importance of consistently including all voices, especially those of underserved communities and those most impacted by shocks and stressors.",
+            "Work with diverse community leaders to make participants feel welcome to engage in the process.",
+            "Create opportunities for community members to be fully involved and always have an open mind when engaging with different groups."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 3,
+        "uuid": "f658dde7-f6d3-4799-bf40-3d4e20f85cae"
+    },
+    {
+        "label": "DevelopmentSpeed",
+        "parent_label": "DangerFactor",
+        "concept": "Flood Development Speed",
+        "description": "The DevelopmentSpeed refers to the rate at which a flood can develop, often influenced by primary events like heavy rainfall. This concept encompasses the cascading effects of such events, where localized flooding can lead to more severe consequences, including roadways being washed away or dams overtopping, resulting in major flooding incidents.",
+        "information": [
+            "Cascading disaster (or incident): A primary event (trigger), such as heavy rainfall, followed by a chain of consequences that may range from modest (such as localized flooding leading to debris blocking roadways) to significant (such as roadways washed away or a dam overtopping leading to major flooding)."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 5,
+        "uuid": "477fd45f-ce10-4d46-910d-7b83fd922b8b"
+    },
+    {
+        "label": "PersistentPoverty",
+        "parent_label": "Poverty",
+        "concept": "Persistent Poverty",
+        "description": "Persistent poverty is characterized by a prolonged state of economic hardship faced by individuals or communities, often exacerbated by limited access to resources and support systems. This condition can lead to a significant decline in quality of life and well-being, particularly in the aftermath of disasters, where families may find themselves trapped in a cycle of poverty for months or even years.",
+        "information": [
+            "Those with less access to resources are often left scrambling for months or years after a disaster.",
+            "Without support, disasters push struggling families deeper into poverty."
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "c1ef54ce-bf78-4d0a-a17a-19a5e2136973"
+    },
+    {
+        "label": "StreamFlow",
+        "parent_label": "FloodCharacteristic",
+        "concept": "Stream Flow and Flooding",
+        "description": "Stream flow refers to the movement of water within a stream or river channel. It plays a significant role in contributing to flooding, particularly in changing environments. Flooding occurs when water bodies, such as streams, lakes, or depressions, exceed their capacity and overflow, submerging adjacent areas.",
+        "information": [
+            "A flood results when a stream, lake, or depression runs out of its confines and submerges surrounding areas."
+        ],
+        "source_type": "government_document",
+        "source_file": "General_Hydrologic_Considerations .md",
+        "source_file_path": "../../data/government\\General_Hydrologic_Considerations .md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/25244c6b-bfb8-47a2-8d8d-b5543f015708/6dfca937f3c08c67fc7d760c04c83ef21cc25e668b952a74d876b4a98e25710a.jpg",
+        "source_chunk": 0,
+        "uuid": "76c245cb-45c1-42ba-894c-53cc74fb09cd"
+    },
+    {
+        "label": "StrugglingFamilies",
+        "parent_label": "Poverty",
+        "concept": "Struggling Families",
+        "description": "Families in a small city in the desert southwest are facing economic difficulties, particularly food insecurity, exacerbated by high unemployment rates since the COVID-19 pandemic. These families are at risk of falling deeper into poverty without adequate support.",
+        "information": [
+            "Many residents of a small city in the desert southwest have experienced food insecurity since the COVID-19 pandemic due to high unemployment."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 4,
+        "uuid": "1551bbcf-6e35-4c19-939f-8870abfd396b"
+    },
+    {
+        "label": "StrugglingFamilies",
+        "parent_label": "Poverty",
+        "concept": "Struggling Families",
+        "description": "Struggling Families are those experiencing economic hardships, characterized by limited access to financial resources. These families are often at risk of descending further into poverty without adequate support systems in place.",
+        "information": [
+            "limited access to financial resources"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 2,
+        "uuid": "0e4487df-3fb7-4b51-80ef-29ba3587c319"
+    },
+    {
+        "label": "StrugglingFamilies",
+        "parent_label": "Poverty",
+        "concept": "Struggling Families",
+        "description": "Struggling families are those facing economic hardships, particularly low- and moderate-income households. They are at significant risk of descending further into poverty, especially in the aftermath of disasters, which exacerbate their financial challenges. Support systems are crucial for these families to prevent deeper economic distress.",
+        "information": [
+            "The costs are most severe for low- and moderate-income families.",
+            "Without support, disasters push struggling families deeper into poverty."
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "41075b54-593a-4b26-8969-6adc1b6c2d06"
+    },
+    {
+        "label": "StrugglingFamilies",
+        "parent_label": "Poverty",
+        "concept": "Struggling Families",
+        "description": "Struggling families are those facing economic hardships that may lead to poverty. They often experience challenges such as homelessness, limited access to resources, and difficulties in meeting basic needs like food and shelter. These families are at risk of further financial decline without adequate support and intervention.",
+        "information": [
+            "People who are experiencing homelessness have limited resources to evacuate, stockpile food, store medications, and shelter-in-place."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 1,
+        "uuid": "b50e410f-8903-42e2-9d28-8a6584e6de7a"
+    },
+    {
+        "label": "ReunificationSystems",
+        "parent_label": "WarningSystem",
+        "concept": "Reunification Systems",
+        "description": "Reunification Systems facilitate the process of reuniting individuals, including adults, children, and animals, who have been displaced. They play a crucial role in helping survivors establish contact with their families and friends. Additionally, these systems enhance interoperability between various tracking, reunification, and sheltering systems, ensuring a more efficient response in times of crisis.",
+        "information": [
+            "Increase interoperability between tracking, reunification, and sheltering systems"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 7,
+        "uuid": "40ee7bfb-2064-4040-9037-5336d4530d40"
+    },
+    {
+        "label": "UrbanFlood",
+        "parent_label": "TypesOfFloods",
+        "concept": "Urban Flooding",
+        "description": "Urban flooding occurs in metropolitan areas primarily due to inadequate drainage systems or excessive rainfall. It can lead to significant property damage, infrastructure challenges, and poses risks to public safety. Effective urban planning and drainage management are crucial in mitigating the impacts of urban floods.",
+        "information": [
+            "Flood"
+        ],
+        "source_type": "government_document",
+        "source_file": "community_Resilience_Indicator_Analysis.md",
+        "source_file_path": "../../data/government\\community_Resilience_Indicator_Analysis.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a55acac1-b377-4f0c-aa28-466d4b6c8416/769ace4111fc1c431dd6dd3370ed83f3aaae158ddd578d9cba155ec70302e4bd.jpg",
+        "source_chunk": 1,
+        "uuid": "093630d1-2285-4d18-842f-0a5977120ab1"
+    },
+    {
+        "label": "HealthOrMedicalNeeds",
+        "parent_label": "SpecialConsideration",
+        "concept": "Individuals with Health or Medical Needs",
+        "description": "This entity includes individuals requiring ongoing health support, particularly during emergencies such as evacuation and relocation. It encompasses various groups, including people with disabilities, older adults, and those with limited English proficiency (LEP), as well as individuals facing challenges related to transportation and financial resources. These factors contribute to their unique health and medical needs during crisis situations.",
+        "information": [
+            "Individuals having access and functional needs may include, but are not limited to, people with disabilities, older adults, and populations having LEP, limited access to transportation, and/or limited access to financial resources to prepare for, respond to, and recover from the emergency."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 3,
+        "uuid": "e314fbe6-5b39-46f7-9168-193322dd6dc6"
+    },
+    {
+        "label": "HealthOrMedicalNeeds",
+        "parent_label": "SpecialConsideration",
+        "concept": "Individuals with Health or Medical Needs",
+        "description": "This entity encompasses a diverse group of individuals requiring ongoing health support, particularly during situations such as evacuation and relocation. It includes individuals with disabilities, such as those who are blind, deaf, or hard of hearing, as well as those with speech and language disabilities. Additionally, it covers individuals facing mental health conditions, learning disabilities, intellectual disabilities, developmental disabilities, and chemical sensitivities. The entity highlights the necessity for tailored health support services to address the unique needs of these individuals.",
+        "information": [
+            "individuals with disabilities",
+            "individuals who are blind",
+            "individuals who are deaf",
+            "individuals who are hard of hearing",
+            "individuals with speech and language disabilities",
+            "individuals with mental health conditions",
+            "individuals with learning disabilities",
+            "individuals with intellectual disabilities",
+            "individuals with developmental disabilities",
+            "individuals with chemical sensitivities"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 2,
+        "uuid": "9d2e99ab-63cb-4d74-8488-f6001f2c7d71"
+    },
+    {
+        "label": "DisasterInformation",
+        "parent_label": "WarningSystem",
+        "concept": "Disaster Preparedness and Response Information",
+        "description": "Disaster Information encompasses the strategies and resources provided to communities to enhance their preparedness and response to disasters. This includes identifying safe shelter options that are resilient to threats and hazards, and ensuring that displaced residents are sheltered or evacuated to locations close to their impacted communities. This approach aims to minimize the burden on host jurisdictions and facilitate effective recovery operations.",
+        "information": [
+            "Identify suitable shelter options that are not susceptible to incident threats/hazards",
+            "In a widespread catastrophic event, shelter or evacuate displaced residents who are unable to return to their permanent residence as close to the impact community as possible (preferably within the impact state) to reduce the burden on host jurisdictions, the individuals and to facilitate recovery operations."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 7,
+        "uuid": "f21c7b1c-818f-4e98-af03-439305fd8e2e"
+    },
+    {
+        "label": "ResiliencePractices",
+        "parent_label": "Community",
+        "concept": "Resilience Practices for Equity",
+        "description": "Resilience practices focus on enhancing equity and addressing chronic stressors that contribute to inequity. By implementing these practices, individuals and communities can strengthen their resilience, ultimately benefiting the nation as a whole.",
+        "information": [
+            "Taking steps to increase equity, and address chronic stressors that often further drive inequity, strengthens resilience of those individuals, their community, and the entire nation."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 2,
+        "uuid": "2b2f0dd4-584f-4c95-b0ef-cd88a0163b85"
+    },
+    {
+        "label": "ResiliencePractices",
+        "parent_label": "Community",
+        "concept": "Community Resilience Practices",
+        "description": "Strengthening resilience involves a comprehensive strategy that engages the entire community in dedicated efforts to enhance resilience against various challenges.",
+        "information": [
+            "Strengthening resilience requires a multi-pronged approach and dedicated effort across the whole community."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 0,
+        "uuid": "ff5d6489-77fc-40a4-b14a-8a642a99ffa4"
+    },
+    {
+        "label": "ResiliencePractices",
+        "parent_label": "Community",
+        "concept": "Resilience Practices for Underserved Populations",
+        "description": "Resilience practices focus on enhancing the ability of communities, particularly underserved populations, to withstand and recover from challenges. These efforts aim to provide support, resources, and opportunities that empower these groups, ensuring they are not left behind in resilience initiatives.",
+        "information": [
+            "Resilience efforts also give chances to reach out to underserved populations"
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 1,
+        "uuid": "b262ac8d-edac-4ead-ae5b-17cfe81b0b24"
+    },
+    {
+        "label": "ResiliencePractices",
+        "parent_label": "Community",
+        "concept": "Collective Resilience Practices",
+        "description": "Resilience practices involve a collaborative effort across various sectors, including government, private, non-profit, and community levels. Key principles include addressing all threats and hazards, focusing on human-centered approaches, ensuring equity, fostering adaptability, promoting collaboration, and maintaining sustainability. The goal is to create a resilient society, economy, built environment, and natural environment through effective planning, policies, and community engagement.",
+        "information": [
+            "Strengthening resilience requires collective effort from organizations across all systems, sectors, and disciplines, across all levels of governments, the private sector, non-profit organizations, and academia, as well as communities, families, and individuals.",
+            "To successfully build resilience, everyone must understand the role they play, and the nation must come together to work towards a shared vision of the following: A resilient people, A resilient society, A resilient economy, A resilient built environment, A resilient natural environment.",
+            "Concentrating on the seven principles—all threats and hazards, human-centered, equitable, adaptive, collaborative, sustainable, and interdependent—and effectively applying and integrating a systems thinking approach and the six elements of people, planning, policies, projects and programs, financing, and measurement and evaluation, will enable the community to identify and implement effective solutions and strengthen the community’s resilience."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 5,
+        "uuid": "0dedae0a-ff51-4a26-b702-f35e8b7f9e37"
+    },
+    {
+        "label": "BlackPersons",
+        "parent_label": "Race",
+        "concept": "Black Persons",
+        "description": "Individuals belonging to the Black racial group, often facing systemic inequities and vulnerabilities, particularly due to the legacy of racism and other structural or systemic barriers.",
+        "information": [
+            "The legacy of racism or other structural or systemic barriers."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 2,
+        "uuid": "117808e7-637d-4000-8145-340725434052"
+    },
+    {
+        "label": "ContinuousImprovement",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Continuous Improvement in Evacuation Plans",
+        "description": "Continuous improvement measures for evacuation plans are essential for jurisdictions to ensure their effectiveness. Communities are encouraged to develop operational-level plans that are based on their existing capabilities. These plans should be regularly revised, including specific annexes for evacuation and shelter-in-place, to adapt to changing strategic planning and capabilities.",
+        "information": [
+            "Communities must develop operational-level plans based on existing capabilities and revise those plans, and the specific annexes for evacuation and shelter-in-place, as strategic planning continues and capabilities change."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 1,
+        "uuid": "b267d134-a21b-4055-98f0-853dc1d3c54e"
+    },
+    {
+        "label": "EngineeringPractices",
+        "parent_label": "DevelopmentType",
+        "concept": "Sustainable Engineering Practices",
+        "description": "Sustainable engineering practices involve the integration of natural features and processes into the built environment, focusing on methods and techniques that promote safe, efficient, and environmentally friendly development. This includes sustainable planning, design, and environmental management.",
+        "information": [
+            "These solutions include sustainable planning, design, environmental management, and engineering practices that include natural features or processes, including into the built environment."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 4,
+        "uuid": "625e8177-34e2-48c1-aea4-c1587097735a"
+    },
+    {
+        "label": "EngineeringPractices",
+        "parent_label": "DevelopmentType",
+        "concept": "Robust Infrastructure Systems",
+        "description": "Infrastructure systems are characterized by their robustness, security, adaptability, and integration of nature-based solutions. These systems are designed to support economic growth and innovation, ensuring safe, efficient, and sustainable development in engineering practices.",
+        "information": [
+            "Infrastructure systems are robust, secure, adaptable, integrate nature-based solutions, and support economic growth and innovation."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 0,
+        "uuid": "1e212076-6ad2-4345-936a-61991d320432"
+    },
+    {
+        "label": "EngineeringPractices",
+        "parent_label": "DevelopmentType",
+        "concept": "Future-conditions hydrology in urban development",
+        "description": "Future-conditions hydrology refers to the methods and techniques employed by communities facing urban growth and changes to regulate watershed development effectively. This practice ensures that engineering solutions are safe, efficient, and sustainable, addressing the challenges posed by increasing urbanization.",
+        "information": [
+            "Communities experiencing urban growth and other changes often use future-conditions hydrology in regulating watershed development."
+        ],
+        "source_type": "government_document",
+        "source_file": "General_Hydrologic_Considerations .md",
+        "source_file_path": "../../data/government\\General_Hydrologic_Considerations .md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/25244c6b-bfb8-47a2-8d8d-b5543f015708/6dfca937f3c08c67fc7d760c04c83ef21cc25e668b952a74d876b4a98e25710a.jpg",
+        "source_chunk": 1,
+        "uuid": "0f4772c1-c36a-4eb4-bd67-d577eb667905"
+    },
+    {
+        "label": "RiverFlood",
+        "parent_label": "TypesOfFloods",
+        "concept": "Oroville Dam Flooding",
+        "description": "In February, significant flooding occurred near the Oroville Dam in California, leading to the evacuation of over 180,000 residents due to the overflow of riverbanks caused by excessive rainfall or snowmelt.",
+        "information": [
+            "Flooding in February near the Oroville Dam in California caused an evacuation of over 180,000 people."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 0,
+        "uuid": "ddd6bb4d-dff7-45bd-a5a0-ba716fb66197"
+    },
+    {
+        "label": "Floodway",
+        "parent_label": "GeographicArea",
+        "concept": "Floodway",
+        "description": "Floodways are designated areas identified through riverine flood modeling analysis, which often extend into coastal floodplains. They play a crucial role in managing flood risks and ensuring the safety of surrounding areas by directing floodwaters and minimizing damage during flood events.",
+        "information": [
+            "Flood"
+        ],
+        "source_type": "government_document",
+        "source_file": "community_Resilience_Indicator_Analysis.md",
+        "source_file_path": "../../data/government\\community_Resilience_Indicator_Analysis.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a55acac1-b377-4f0c-aa28-466d4b6c8416/769ace4111fc1c431dd6dd3370ed83f3aaae158ddd578d9cba155ec70302e4bd.jpg",
+        "source_chunk": 1,
+        "uuid": "329dc7c4-1bdd-42fc-9ec6-4f22fde5abf5"
+    },
+    {
+        "label": "WaterQualityImprovement",
+        "parent_label": "CommunityImpact",
+        "concept": "None",
+        "description": "None",
+        "information": [
+            "In most cases, though, worse losses and bigger impacts mean it takes longer to recover"
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 1,
+        "uuid": "3e4ec470-85a7-406f-aa1a-5a775193c4c3"
+    },
+    {
+        "label": "WaterQualityImprovement",
+        "parent_label": "CommunityImpact",
+        "concept": "Water Quality Improvement Measures",
+        "description": "Measures taken to enhance water quality in a community, ensuring safety and cleanliness for use. The importance of having and communicating these plans is highlighted to mitigate risks for animals, animal owners, caretakers, the public, and first responders.",
+        "information": [
+            "Failure to have and communicate such plans creates preventable risks for animals, animal owners and caretakers, the public, and first responders."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 2,
+        "uuid": "a8d99afe-5453-40db-9c0d-94ffd98ababc"
+    },
+    {
+        "label": "SaveLives",
+        "parent_label": "DuringFloodResponse",
+        "concept": "Flood Life-Saving Actions",
+        "description": "The SaveLives initiative focuses on actions taken during the mobilization phase to prevent loss of human life during or after flood incidents. This includes strategic planning, resource allocation, and community engagement to ensure effective response and recovery efforts.",
+        "information": [
+            "Mobilization Phase Actions"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 5,
+        "uuid": "922f7ee3-90d3-473d-b284-fee1ba7af36a"
+    },
+    {
+        "label": "SaveLives",
+        "parent_label": "DuringFloodResponse",
+        "concept": "Flood Incident Life Saving",
+        "description": "The act of preventing loss of human life during or after a flood incident, which includes protective actions taken post-incident to safeguard individuals.",
+        "information": [
+            "Post-incident protective actions occur during and/or after an incident."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 1,
+        "uuid": "50b807fa-280b-4264-a0fb-8a14aa4d9d2f"
+    },
+    {
+        "label": "CoastalAreas",
+        "parent_label": "GeographicFactors",
+        "concept": "Coastal Floodplain",
+        "description": "The coastal floodplain encompasses regions where land meets the ocean, particularly areas that experience wave effects and are susceptible to stillwater flooding due to storm surges and other coastal processes. This mapping is guided by specific documentation, highlighting the vulnerability of these regions to natural disasters.",
+        "information": [
+            "The coastal floodplain, which includes areas that experience wave effects as well as areas that are at risk of stillwater flooding from storm surge and other coastal processes, are mapped as described in Guidance Document No. 39: Coastal Floodplain Mapping."
+        ],
+        "source_type": "government_document",
+        "source_file": "combined_coastal_riverine_floodplain.md",
+        "source_file_path": "../../data/government\\combined_coastal_riverine_floodplain.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/da876495-e067-4d35-8161-213806c08d62/6a2c1773fb8743759045261e42dd62e5860c4e72f5c41f9900bfdbfa8c652572.jpg",
+        "source_chunk": 0,
+        "uuid": "c7688f4b-18b0-4144-b841-7857bcbb21f4"
+    },
+    {
+        "label": "CoastalAreas",
+        "parent_label": "GeographicFactors",
+        "concept": "Coastal Areas Vulnerability",
+        "description": "Coastal areas are regions where land meets the ocean, characterized by their high vulnerability to natural disasters. This vulnerability is a significant concern for environmental management and disaster preparedness.",
+        "information": [
+            "Coastal areas are also highly vulnerable to natural disasters."
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "f117d3b6-59b2-4966-accf-620d78285cb7"
+    },
+    {
+        "label": "CoastalAreas",
+        "parent_label": "GeographicFactors",
+        "concept": "Coastal Areas in Massachusetts and Washington",
+        "description": "The candidate leaf entity includes Provincetown, Massachusetts, a coastal town known for its beaches and as a tourist destination, and Port Gamble S’Klallam Tribe, which is located in Washington state near the coast. Both represent significant coastal areas with unique cultural and ecological characteristics, highlighting the vulnerability of coastal regions to natural disasters.",
+        "information": [
+            "Provincetown, Massachusetts",
+            "Port Gamble S’Klallam Tribe"
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 1,
+        "uuid": "7a4fd593-aef2-43fb-a57e-035d37a7e261"
+    },
+    {
+        "label": "DiscriminatoryActions",
+        "parent_label": "SocialImpact",
+        "concept": "Discriminatory Actions Impacting Underserved Communities",
+        "description": "Discriminatory actions refer to the historical and ongoing patterns that disproportionately affect underserved communities in political, economic, and social contexts. These actions lead to significant disparities, particularly in how these communities are prepared to respond to disasters, highlighting the need for targeted interventions and support.",
+        "information": [
+            "Underserved communities experience differences in how prepared they are to respond to disasters."
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "1836165e-47b9-4c37-81b8-07e479d012ac"
+    },
+    {
+        "label": "MassCare",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Mass Care for Evacuees",
+        "description": "MassCare refers to the initial support provided to evacuees during emergencies, focusing on mass care services such as respite and congregate shelters. This includes the coordination of services for evacuations, tracking evacuee movements, providing shelter, food, reunification services, temporary housing, and offering human and personal support services.",
+        "information": [
+            "Information and coordination of mass care services for evacuations, including tracking the movement of evacuees, sheltering, feeding, reunification, temporary housing, and human and personal support services."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 6,
+        "uuid": "76255ecc-046a-452c-93fa-749e62947656"
+    },
+    {
+        "label": "BuildingResilience",
+        "parent_label": "CommunityImpact",
+        "concept": "Building Resilience",
+        "description": "Building resilience involves enhancing the capacity of individuals, communities, and organizations to withstand various long-term stressors, such as deteriorating infrastructure, environmental degradation, extreme weather events exacerbated by climate change, social injustice, lack of affordable housing, food insecurity, and persistent poverty. These factors negatively affect quality of life and well-being, making it essential to improve systems and situations to better cope with shocks and thrive.",
+        "information": [
+            "Long-term strains on our communities (also called stressors), such as deteriorating infrastructure, environmental degradation, extreme weather amplified by climate change, social injustice, lack of affordable housing, food insecurity, and persistent poverty, negatively impact quality of life and well-being, worsen the impacts of shocks, and undermine our ability to thrive."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 0,
+        "uuid": "35196c64-2aec-4876-9eb9-f078b69c0cfd"
+    },
+    {
+        "label": "BuildingResilience",
+        "parent_label": "CommunityImpact",
+        "concept": "Building Resilience",
+        "description": "Building resilience involves equipping individuals, communities, and organizations with the tools and strategies necessary to withstand and recover from disruptions. It highlights the challenges faced by individuals with lower education levels, who encounter significant practical and bureaucratic obstacles in navigating disaster recovery processes.",
+        "information": [
+            "For individuals with lower levels of education,the practical and bureaucratic hurdles to assist in coping with,and recovering from,a disaster are much more difficult to navigate."
+        ],
+        "source_type": "government_document",
+        "source_file": "community_Resilience_Indicator_Analysis.md",
+        "source_file_path": "../../data/government\\community_Resilience_Indicator_Analysis.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a55acac1-b377-4f0c-aa28-466d4b6c8416/769ace4111fc1c431dd6dd3370ed83f3aaae158ddd578d9cba155ec70302e4bd.jpg",
+        "source_chunk": 0,
+        "uuid": "030fcf9a-1351-41c4-85ed-bc9bb3adde4f"
+    },
+    {
+        "label": "BuildingResilience",
+        "parent_label": "CommunityImpact",
+        "concept": "Building Resilience",
+        "description": "Building resilience involves creating systems and processes that allow individuals, communities, and organizations to effectively withstand and recover from disruptions. This includes ensuring that persons with access and functional needs, as well as pet populations, have appropriate accommodations to support their well-being during challenging situations.",
+        "information": [
+            "Ensure persons with access and functional needs, and pet populations have suitable accommodations."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 5,
+        "uuid": "cb04cc77-032d-4bec-9470-54f926f9e88c"
+    },
+    {
+        "label": "EmergencyPreparedness",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Emergency Preparedness",
+        "description": "Emergency preparedness encompasses the planning and organization of evacuation and shelter-in-place strategies to ensure the safety of civilians during hazardous situations. It involves the systematic withdrawal and care of individuals from dangerous areas to secure locations.",
+        "information": [
+            "Evacuation: Organized, phased, and supervised withdrawal, dispersal, or removal of civilians from dangerous or potentially dangerous areas, and their reception and care in safe areas."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 0,
+        "uuid": "06788d07-69e5-4b29-9fdc-cd565d888ded"
+    },
+    {
+        "label": "EmergencyPreparedness",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Emergency Preparedness",
+        "description": "Emergency preparedness encompasses all-hazards strategies, including evacuation and shelter-in-place planning. These operations are crucial for informing Community Lifelines and ensuring effective response during emergencies.",
+        "information": [
+            "Evacuations and shelter-in-place operations can serve as drivers and provide key information to inform Community Lifelines."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 1,
+        "uuid": "8dad4d6f-30da-43d1-8e7c-5cf7186bea92"
+    },
+    {
+        "label": "JurisdictionalCoordination",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Community Evacuation Coordination",
+        "description": "Jurisdictional coordination involves mechanisms that facilitate the safe and efficient evacuation of individuals and animals from affected communities. This approach emphasizes a whole community strategy, ensuring that all stakeholders are involved in planning and executing evacuation efforts across different jurisdictional boundaries, allowing for a structured return once conditions are deemed safe.",
+        "information": [
+            "A whole community approach supports and enables the safe and efficient movement of individuals and animals from an impacted or potentially impacted community, as well as their return once it is safe."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 1,
+        "uuid": "afdff3a7-627c-4d7d-92d6-6d0378613bcb"
+    },
+    {
+        "label": "StrongerBuildings",
+        "parent_label": "DevelopmentType",
+        "concept": "Flood-resistant buildings",
+        "description": "StrongerBuildings refers to structures specifically designed and constructed using materials and architectural techniques that enhance their resilience against flood forces. This includes features such as bulkheads and bridges that help mitigate flood damage and protect the integrity of the building.",
+        "information": [
+            "bulkheads",
+            "bridge"
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 1,
+        "uuid": "589b810a-b67d-4fa2-82ef-4ce13b21a113"
+    },
+    {
+        "label": "Roadways",
+        "parent_label": "InfrastructuralImpact",
+        "concept": "Roadway Impact from Disasters",
+        "description": "The candidate leaf entity discusses the impact of disasters on transportation infrastructure, specifically highlighting the destruction of roads and highways. This emphasizes the importance of roadways in maintaining connectivity and mobility, as their destruction can severely affect transportation and accessibility.",
+        "information": [
+            "Disasters destroy property, roads and buildings."
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "16008420-1cc0-44b7-80e2-3fb6609c0a6c"
+    },
+    {
+        "label": "ResidentsWithoutACar",
+        "parent_label": "Transportation",
+        "concept": "Residents Without a Car",
+        "description": "Individuals who lack access to a personal vehicle, which may hinder their mobility and limit their access to essential resources. This demographic is particularly relevant in the context of emergency management, where understanding their needs for evacuation transportation is crucial for effective planning and resource allocation.",
+        "information": [
+            "Based on projections and demographics of impacted zones, determine type, scale, and resource needs for evacuation sites, to include evacuation transportation."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 5,
+        "uuid": "4d1be0dd-bc97-49df-9932-8a80ccc0958b"
+    },
+    {
+        "label": "ResidentsWithoutACar",
+        "parent_label": "Transportation",
+        "concept": "Residents Without a Car",
+        "description": "Individuals who lack access to a personal vehicle, which may hinder their mobility and limit their access to essential resources. This group faces various logistical barriers including physical and geographical challenges, time constraints, caregiving responsibilities, and transportation issues that can significantly impact their daily lives.",
+        "information": [
+            "Consider possible logistical barriers, such as physical and geographical issues, time constraints, caregiving responsibilities, and transportation problems."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 3,
+        "uuid": "747a2ebe-b5ba-4d17-9c22-a2b847c9d1c8"
+    },
+    {
+        "label": "ResidentsWithoutACar",
+        "parent_label": "Transportation",
+        "concept": "Residents Without a Car",
+        "description": "Residents without a car are individuals who lack access to a personal vehicle, which can significantly impact their mobility and ability to access essential resources. This group may include those with functional needs who face challenges in transportation, highlighting the importance of understanding their specific requirements and the potential barriers they encounter in daily life.",
+        "information": [
+            "Individuals having access and functional needs may include, but are not limited to, limited access to transportation."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 3,
+        "uuid": "3e95b4d3-feb7-43bf-9dc7-d6e6254ed137"
+    },
+    {
+        "label": "ResidentsWithoutACar",
+        "parent_label": "Transportation",
+        "concept": "Residents Without a Car",
+        "description": "Residents Without a Car refers to individuals who lack access to a personal vehicle, which significantly impacts their mobility and ability to access essential resources. This group is often marginalized as they may not receive critical information disseminated through mainstream media, such as radio, television, or the internet, due to their lack of access to these communication channels.",
+        "information": [
+            "Messages communicated through mainstream media sources may not reach them, because many of these individuals have no access to radio, television, or the internet."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 1,
+        "uuid": "1f004fbc-f577-4b17-a4a4-59a05061e0a3"
+    },
+    {
+        "label": "YoungerResidents",
+        "parent_label": "SocioeconomicVulnerabilityFactors",
+        "concept": "Younger Residents",
+        "description": "Younger residents refer to individuals, particularly unaccompanied minors, who are part of a demographic group characterized by their younger age. This group is often analyzed in socioeconomic studies to understand their living conditions, challenges, and needs.",
+        "information": [
+            "unaccompanied minors"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 2,
+        "uuid": "be406689-6b34-4474-ae38-97a09303109b"
+    },
+    {
+        "label": "YoungerResidents",
+        "parent_label": "SocioeconomicVulnerabilityFactors",
+        "concept": "Younger Residents",
+        "description": "Younger residents refer to the demographic group of individuals in a city who are younger in age. The city is facing challenges related to this group, particularly concerning the lack of job opportunities, which poses a risk of them relocating to other areas. This demographic is significant in socioeconomic studies as their employment status can impact local economies and community stability.",
+        "information": [
+            "The city is also concerned about the lack of jobs for younger residents, which may result in them moving out of the city."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 4,
+        "uuid": "dce141e7-79c7-4203-b8b2-09616d77c719"
+    },
+    {
+        "label": "YoungerResidents",
+        "parent_label": "SocioeconomicVulnerabilityFactors",
+        "concept": "Unaccompanied Minors",
+        "description": "Unaccompanied minors are non-emancipated children under the age of 18 who arrive at shelters or evacuation sites without the presence of a parent, legal guardian, or relative. This demographic is often the focus of socioeconomic studies, highlighting their unique vulnerabilities and the need for protective services.",
+        "information": [
+            "Unaccompanied Minor: A non-emancipated child, who is under the age of 18 and is the responsibility of a parent, legal guardian, or relative, who arrives at a shelter or other evacuation site without their parent, legal guardian, or other relative."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 4,
+        "uuid": "170aca3a-9ae5-418f-969f-4d3179da1219"
+    },
+    {
+        "label": "CommunityAssociations",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Community Associations for Evacuation",
+        "description": "Larimer County employs community associations, including the Sheriff’s Posse, Horseman’s Association, and Humane Society, to facilitate the evacuation of household pets and livestock during emergencies.",
+        "information": [
+            "Larimer County utilizes community associations and trained units such as of the Sheriff’s Posse, the Horseman’s Association and the Humane Society to assist in the evacuation of household pets and livestock."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 3,
+        "uuid": "61dde5f1-e575-44f1-b5f7-5ae49659177f"
+    },
+    {
+        "label": "AnimalRescue",
+        "parent_label": "SocialImpact",
+        "concept": "Animal Rescue Efforts",
+        "description": "Animal rescue efforts focus on saving animals from perilous situations, particularly during disasters. These initiatives highlight the importance of allowing individuals to evacuate with their pets, as past disasters have shown that many people are reluctant to leave their homes if they cannot take their animals with them. This underscores the need for effective animal rescue strategies to ensure both human and animal safety during emergencies.",
+        "information": [
+            "Previous disasters demonstrated that many individuals refuse to evacuate if they are forced to leave their household pets behind."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 3,
+        "uuid": "09750657-b1b1-465a-8c60-c62dd8c1da53"
+    },
+    {
+        "label": "CommunityEngagement",
+        "parent_label": "Community",
+        "concept": "Collaborative Community Engagement",
+        "description": "The concept of building a collaborative culture within communities emphasizes the importance of shared awareness among various stakeholders, including departments, organizations, systems, and sectors. This approach fosters collaboration and integration, aiming to address the root causes of vulnerabilities within the community.",
+        "information": [
+            "Building a collaborative culture within communities and across departments, organizations, systems, and sectors not only ensures shared awareness of each other’s priorities, but also creates opportunities for collaboration and integration to tackle root causes of vulnerabilities."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 2,
+        "uuid": "b8fbb227-34ab-406e-9ba2-c87db4566f33"
+    },
+    {
+        "label": "DevelopmentStandards",
+        "parent_label": "DevelopmentType",
+        "concept": "Building Codes and Standards",
+        "description": "Building codes and standards are essential guidelines that ensure the safety and health of the public during the construction and planning of buildings and infrastructure. These standards are specifically designed to mitigate risks associated with structural failures and environmental shocks, thereby promoting safer living and working conditions.",
+        "information": [
+            "Building codes and standards are designed to protect public health and safety and reduce risk from shocks."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 2,
+        "uuid": "49761ba0-f2fe-4754-ae10-3c678948e327"
+    },
+    {
+        "label": "EvacuationRoutesIdentification",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Evacuation Routes Identification",
+        "description": "The process of identifying primary evacuation routes for motorists and pedestrians, which involves the removal of debris and clearance to ensure safe and efficient evacuation during emergencies. This includes collaboration with transportation and engineering experts to assess and establish these routes.",
+        "information": [
+            "Debris removal and clearance of evacuation routes."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 6,
+        "uuid": "64c680ed-72af-4d6a-b5ec-c7b09dab1c1c"
+    },
+    {
+        "label": "EvacuationRoutesIdentification",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Evacuation Routes Identification",
+        "description": "The process of identifying primary evacuation routes for motorists and pedestrians, focusing on reducing the number of people needed for evacuation by creating targeted evacuation zones. This involves coordinating resource allocation across multiple jurisdictions to ensure efficient evacuation operations and effective route planning.",
+        "information": [
+            "Reduce the number of people required to evacuate (e.g., create evacuation zones to target geographic areas susceptible to hazards)",
+            "Coordinate evacuation resource allocation (multiple jurisdictions may depend on or compete for the same resources to support evacuation operations) and evacuation route planning"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 7,
+        "uuid": "ac292b42-2ad1-4bcb-86bb-90bc6577373a"
+    },
+    {
+        "label": "DisasterArea",
+        "parent_label": "GeographicArea",
+        "concept": "Disaster Area",
+        "description": "A geographic region that has been impacted by a natural or man-made disaster, necessitating emergency response and recovery efforts. This includes identifying the best routes for access to the affected area.",
+        "information": [
+            "Best routes to approach the disaster area."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 5,
+        "uuid": "f4e7a743-b0c1-4d26-a32d-ec060a1d58fd"
+    },
+    {
+        "label": "DisasterArea",
+        "parent_label": "GeographicArea",
+        "concept": "Coastal Disaster Areas",
+        "description": "Coastal disaster areas are geographic regions that face threats from natural or man-made disasters, impacting local lifestyles and livelihoods. These areas require significant emergency response and recovery efforts due to their vulnerability to disasters.",
+        "information": [
+            "Coastal disasters threaten our most dear places, our lifestyles, and our livelihoods."
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "e687e269-7b6a-4a60-94ef-3ccaa0c48aaf"
+    },
+    {
+        "label": "CoastalCommunity",
+        "parent_label": "GeographicArea",
+        "concept": "Coastal Community Challenges",
+        "description": "A coastal community is a human settlement situated along coastlines, which faces significant environmental challenges including flooding and erosion. These coastal disasters pose threats to the community's lifestyle and livelihoods, highlighting the vulnerability of such areas.",
+        "information": [
+            "Coastal disasters threaten our most dear places, our lifestyles, and our livelihoods."
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "a6431bb8-6133-4292-98c6-4c9020017cbf"
+    },
+    {
+        "label": "CoastalCommunity",
+        "parent_label": "GeographicArea",
+        "concept": "Coastal Community",
+        "description": "A coastal community is characterized as a human settlement situated near or along coastlines, which often encounters specific environmental challenges including flooding and erosion. The term encompasses various aspects of life, infrastructure, and ecological considerations that are unique to coastal regions.",
+        "information": [
+            "Coastal Hazards"
+        ],
+        "source_type": "government_document",
+        "source_file": "community_Resilience_Indicator_Analysis.md",
+        "source_file_path": "../../data/government\\community_Resilience_Indicator_Analysis.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a55acac1-b377-4f0c-aa28-466d4b6c8416/769ace4111fc1c431dd6dd3370ed83f3aaae158ddd578d9cba155ec70302e4bd.jpg",
+        "source_chunk": 1,
+        "uuid": "aa7125a2-3d5e-4bbd-bb23-6b728d105c9f"
+    },
+    {
+        "label": "StormSurge",
+        "parent_label": "CoastalFlood",
+        "concept": "Storm Surge",
+        "description": "Storm Surge refers to an abnormal rise of water generated by a storm, exceeding the predicted astronomical tides. It is a significant meteorological phenomenon that can lead to flooding and has critical implications for coastal areas during severe weather events.",
+        "information": [
+            "Storm Surge/Flood"
+        ],
+        "source_type": "government_document",
+        "source_file": "community_Resilience_Indicator_Analysis.md",
+        "source_file_path": "../../data/government\\community_Resilience_Indicator_Analysis.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a55acac1-b377-4f0c-aa28-466d4b6c8416/769ace4111fc1c431dd6dd3370ed83f3aaae158ddd578d9cba155ec70302e4bd.jpg",
+        "source_chunk": 1,
+        "uuid": "2b53d1d6-0d42-4272-b2d5-c375621e8a18"
+    },
+    {
+        "label": "AccessibleVehicles",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Accessible Vehicles",
+        "description": "Vehicles designed to accommodate individuals with disabilities, ensuring that evacuation processes are inclusive and accessible for those with access and functional needs.",
+        "information": [
+            "Accommodations to ensure that evacuation assistance is inclusive of individuals with disabilities and others with access and functional needs."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 6,
+        "uuid": "2f3865c2-8885-42d5-bb3f-05c4f5bbe4d7"
+    },
+    {
+        "label": "TransferPoint",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Evacuation Transfer Points",
+        "description": "Transfer points are critical locations where evacuees transition from initial evacuation modes to alternative transportation options, such as buses or ambulances, to reach reception sites or shelters. These points are activated during the Evacuation and Shelter-in-Place phase, requiring coordination with various Emergency Support Functions (ESFs) to ensure effective operations. Key operations include implementing contraflow traffic measures, mobilizing assets like staging areas and roadway support, and clearing primary evacuation routes of damaged vehicles.",
+        "information": [
+            "Activate personnel and transportation partners to support the Evacuation and Shelter-in-Place phase.",
+            "Implement contraflow operations if authorized, in close coordination with: ESF #5—Information and Planning ESF #7—Logistics ESF #13—Public Safety and Security ESF #15-External Affairs.",
+            "Activate mobilized assets, including staging areas, roadway support, and evacuation sites, in conjunction with:",
+            "Coordinate with ESF #13—Public Safety and Security to remove damaged/immobile vehicles from the primary evacuation routes."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 5,
+        "uuid": "1b0cca1f-c34a-4817-b91b-a0243e59a673"
+    },
+    {
+        "label": "TransferPoint",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Transfer Point",
+        "description": "Transfer Points, also known as Assembly and Transfer Centers, are designated locations where evacuees transition from their initial modes of transportation to alternative means of transport. These points facilitate the movement of transportation-assisted evacuees to reception processing sites or shelters, ensuring organized and efficient evacuation operations.",
+        "information": [
+            "Transfer Point (also called Assembly and Transfer Center): If applicable, locations where transportation-assisted evacuees move from their initial evacuation modes of transportation onto other transportation to a reception processing site or a shelter."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 4,
+        "uuid": "29197897-3a82-4ef9-bf58-bb6c786ecf47"
+    },
+    {
+        "label": "SocialClass",
+        "parent_label": "SocioeconomicVulnerabilityFactors",
+        "concept": "Social Class and Disaster Recovery",
+        "description": "Social class significantly influences disaster recovery, as it determines the level of access to resources and support systems available to different communities. Disparities in resource availability can hinder recovery efforts, highlighting the need for targeted assistance to ensure equitable resilience across various social strata.",
+        "information": [
+            "Not all communities have access to the same resources and may need help to ensure that they can start on the path towards resilience."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 5,
+        "uuid": "f45196fa-6f62-4e84-9698-9e315006ceca"
+    },
+    {
+        "label": "SocialClass",
+        "parent_label": "SocioeconomicVulnerabilityFactors",
+        "concept": "Social Class in Disaster Recovery",
+        "description": "Social class significantly influences disaster recovery outcomes by determining access to resources and support systems. Factors such as age, race, gender, disability, and ethnicity further complicate recovery processes, highlighting the importance of social class in the context of disaster management.",
+        "information": [
+            "Age, race, gender, social class, disability, ethnicity and other factors can affect how quickly people recover from a disaster."
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "3d2c5ed8-5dd5-47fe-9aaf-d63803f11e60"
+    },
+    {
+        "label": "CommunicationChallenge",
+        "parent_label": "SocioeconomicVulnerabilityFactors",
+        "concept": "Communication Challenges in Education",
+        "description": "The leaf entity discusses the challenges faced in communication, particularly highlighting that higher levels of education correlate with better health and enhanced abilities to communicate and understand information. This suggests that educational attainment plays a crucial role in overcoming communication barriers.",
+        "information": [
+            "Higher levels of education are associated with health,as well as an improved ability to communicate and comprehend information."
+        ],
+        "source_type": "government_document",
+        "source_file": "community_Resilience_Indicator_Analysis.md",
+        "source_file_path": "../../data/government\\community_Resilience_Indicator_Analysis.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a55acac1-b377-4f0c-aa28-466d4b6c8416/769ace4111fc1c431dd6dd3370ed83f3aaae158ddd578d9cba155ec70302e4bd.jpg",
+        "source_chunk": 0,
+        "uuid": "312be033-aaf8-44a4-98d6-69fa69d4426d"
+    },
+    {
+        "label": "EvacuatingJurisdictions",
+        "parent_label": "DuringFloodResponse",
+        "concept": "Evacuating Jurisdictions",
+        "description": "Evacuating Jurisdictions are designated areas that play a crucial role in organizing and managing evacuation procedures during the flood response phase, ensuring the safety and well-being of affected populations.",
+        "information": [
+            "Evacuation and Shelter-in-Place Phase Actions"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 5,
+        "uuid": "2dfb4fc1-8ed2-4191-9ada-35a7da94b62b"
+    },
+    {
+        "label": "EvacuatingJurisdictions",
+        "parent_label": "DuringFloodResponse",
+        "concept": "Evacuating Jurisdictions",
+        "description": "Evacuating jurisdictions are designated areas that play a crucial role in managing and organizing evacuation efforts during flood response phases. They utilize tracking and manifesting systems to coordinate the safe movement of evacuees, animals, and their belongings, ensuring an organized and efficient evacuation and re-entry process.",
+        "information": [
+            "Tracking and manifesting systems coordinate the movement of evacuees, animals, and their belongings throughout evacuation and re-entry operations."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 6,
+        "uuid": "1171f792-2532-4510-a5cc-d5ace621a58d"
+    },
+    {
+        "label": "EvacuatingJurisdictions",
+        "parent_label": "DuringFloodResponse",
+        "concept": "Evacuating Jurisdictions",
+        "description": "Evacuating jurisdictions are designated areas that are responsible for organizing and managing evacuation efforts during flood response phases. These jurisdictions play a critical role in ensuring public safety by coordinating evacuation operations when a threat necessitates such actions, either in conjunction with or following mobilization phase activities.",
+        "information": [
+            "Evacuation and Shelter-In-Place: Begins when a threat requires evacuation or shelter-in-place operations, either following or concurrent with mobilization phase activities."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 0,
+        "uuid": "9f5e09e6-41c9-4427-aecd-3d84b9b9f1dc"
+    },
+    {
+        "label": "EvacuatingJurisdictions",
+        "parent_label": "DuringFloodResponse",
+        "concept": "Evacuating Jurisdictions",
+        "description": "Evacuating jurisdictions are designated areas responsible for coordinating and managing the evacuation of individuals during flood response phases. These jurisdictions play a crucial role in ensuring the safety of residents by organizing evacuation efforts, which can be initiated spontaneously or through official orders. Evacuations can occur at various stages: before, during, or after a flood incident, highlighting the need for effective planning and response strategies in disaster management.",
+        "information": [
+            "Evacuations may begin with the spontaneous movement of evacuees or an official evacuation order and may occur before (pre-) or during and/or after (post-) an incident."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 1,
+        "uuid": "873c7ccf-ed8f-4fb0-92c5-e8cdd9927249"
+    },
+    {
+        "label": "ElderlyCommunityMember",
+        "parent_label": "SocioeconomicVulnerabilityFactors",
+        "concept": "Elderly Community Member",
+        "description": "Individuals who are part of a community and are characterized by their age, typically being older adults. This group often includes seniors who may engage in community activities, require support services, and contribute to the social fabric of their neighborhoods.",
+        "information": [
+            "older adults"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 3,
+        "uuid": "7fccc9e1-a17f-409a-bc75-7f31712f3574"
+    },
+    {
+        "label": "ElderlyCommunityMember",
+        "parent_label": "SocioeconomicVulnerabilityFactors",
+        "concept": "Elderly Community Member",
+        "description": "Individuals who are classified as older adults, typically defined as those who are in the later stages of life, often characterized by their age and the unique social and health-related needs that arise in this demographic.",
+        "information": [
+            "older adults"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 2,
+        "uuid": "76c77d93-dddc-4786-a3e6-530212e32480"
+    },
+    {
+        "label": "AnimalEvacuationCoordination",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Animal Evacuation Coordination",
+        "description": "The process of organizing and managing the evacuation of animals, particularly household pets and service animals, during emergencies. This includes assessing resource requirements for evacuees with disabilities, health needs, and other access and functional needs.",
+        "information": [
+            "Track resource requirements for those with CTN, persons with disabilities, and others with access and functional needs evacuees, those with health and medical needs, and household pets and service animals."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 5,
+        "uuid": "1f7d698b-dc95-46eb-9002-5346ffbebb75"
+    },
+    {
+        "label": "AnimalEvacuationCoordination",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Animal Evacuation Coordination",
+        "description": "Animal Evacuation Coordination involves the systematic organization and management of evacuating animals, including household pets and service animals, during emergencies. This includes facilitating transportation for livestock and larger animals to designated safe locations, such as fairgrounds, and ensuring that the specific needs of pets and assistance animals are addressed during the evacuation process.",
+        "information": [
+            "These organizations help citizens transport livestock and larger animals to nearby fairgrounds or other spaces that can accommodate the needs of those animals.",
+            "Planners should make accommodations for individuals evacuating with animals and address the specific needs associated with pets and service and assistance animals."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 3,
+        "uuid": "1f9a8b7e-20e6-4967-8398-9bc3b97b9749"
+    },
+    {
+        "label": "AnimalEvacuationCoordination",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Animal Evacuation Coordination",
+        "description": "Animal Evacuation Coordination involves the strategic planning and execution of evacuating animals, including household pets and service animals, during emergencies. It emphasizes the importance of co-evacuating people with their animals to enhance compliance with evacuation orders, improve survivor resilience, and reduce the need for individuals to return to dangerous areas for animal rescue. Effective coordination requires jurisdictions to develop comprehensive plans that address the safe evacuation and sheltering of various types of animals within affected communities.",
+        "information": [
+            "Co-evacuating (and cosheltering, where possible) people with their animals, including household pets and service and assistance animals, increases compliance with evacuation orders, increases survivor resilience, and decreases re-entry to unsafe areas motivated by animal rescue.",
+            "Jurisdictions should have plans in place for the safe and effective evacuation and sheltering of not just common pets, but all types of animals within the impacted communities."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 2,
+        "uuid": "aa78147f-ff4a-423b-bf5b-a30231217a24"
+    },
+    {
+        "label": "NegativeCommunityPerception",
+        "parent_label": "SocialImpact",
+        "concept": "Negative Community Perception",
+        "description": "The concept of Negative Community Perception refers to the lasting damage that can adversely affect how a community is viewed. This perception can stem from various factors, including social issues, economic downturns, or environmental disasters, leading to a decline in community reputation and potentially impacting local development and cohesion.",
+        "information": [
+            "Lasting damage can have a negative impact on views about a community"
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 1,
+        "uuid": "b5d49184-4af1-41ac-a5fa-ad317894b657"
+    },
+    {
+        "label": "PoliticalSubdivision",
+        "parent_label": "GeographicArea",
+        "concept": "Barren County",
+        "description": "Barren County is an administrative division located in the United States, recognized as a political subdivision. It serves as a governance and organizational unit within the larger framework of state administration.",
+        "information": [
+            "Barren County"
+        ],
+        "source_type": "government_document",
+        "source_file": "General_Hydrologic_Considerations .md",
+        "source_file_path": "../../data/government\\General_Hydrologic_Considerations .md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/25244c6b-bfb8-47a2-8d8d-b5543f015708/6dfca937f3c08c67fc7d760c04c83ef21cc25e668b952a74d876b4a98e25710a.jpg",
+        "source_chunk": 2,
+        "uuid": "cfc70c49-2881-4b94-8c3f-2e19867e239a"
+    },
+    {
+        "label": "FloodTiming",
+        "parent_label": "FloodEvent",
+        "concept": "Flood Timing Analysis",
+        "description": "The analysis focuses on determining the peak flow associated with a 100-year flood event for various sinkholes, which is crucial for understanding the timing and likelihood of flooding in those areas.",
+        "information": [
+            "Hydrologic analysis was carried out to establish peak flow for the 100-year event for each of the studied sinkholes."
+        ],
+        "source_type": "government_document",
+        "source_file": "General_Hydrologic_Considerations .md",
+        "source_file_path": "../../data/government\\General_Hydrologic_Considerations .md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/25244c6b-bfb8-47a2-8d8d-b5543f015708/6dfca937f3c08c67fc7d760c04c83ef21cc25e668b952a74d876b4a98e25710a.jpg",
+        "source_chunk": 2,
+        "uuid": "29fad78e-f125-4b36-aed0-86eee020bdab"
+    },
+    {
+        "label": "FloodTiming",
+        "parent_label": "FloodEvent",
+        "concept": "Flood Timing",
+        "description": "The FloodTiming entity refers to the months of August and September, which are identified as the periods when flooding is most likely to occur. This indicates a seasonal pattern of flooding, suggesting that these months may experience higher rainfall or other climatic conditions conducive to flooding.",
+        "information": [
+            "August",
+            "September"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 0,
+        "uuid": "828eb9b7-9a24-474e-8c95-05d1dfd52b9f"
+    },
+    {
+        "label": "FloodTiming",
+        "parent_label": "FloodEvent",
+        "concept": "Flood Timing and Evacuation",
+        "description": "FloodTiming refers to the specific period when flooding is most likely to occur, highlighting the importance of timely evacuation. It is crucial for individuals in threatened areas to recognize signs of impending floods and take spontaneous evacuation measures, especially when they observe incidents or receive unofficial notices of threats.",
+        "information": [
+            "Spontaneous Evacuation: When individuals in threatened areas observe an incident or receive unofficial notice of an actual or perceived threat and, without receiving instructions to do so, elect to evacuate the area."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 4,
+        "uuid": "e0ab22f5-7834-48fd-8bdb-731313546175"
+    },
+    {
+        "label": "FloodTiming",
+        "parent_label": "FloodEvent",
+        "concept": "Evacuation Clearance Time",
+        "description": "Evacuation clearance time refers to the estimated duration required to safely evacuate individuals from an area following an evacuation order. This time frame is critical in flood scenarios, as it determines how quickly people can leave the flood-prone zone before flooding occurs.",
+        "information": [
+            "Evacuation clearance time is the estimated time necessary to safely evacuate people, from the time an evacuation order is given until the time when either the last evacuee leaves the evacuation zone."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 1,
+        "uuid": "a4e7d7f5-0813-41db-8cd4-6662b32d7173"
+    },
+    {
+        "label": "FloodTiming",
+        "parent_label": "FloodEvent",
+        "concept": "Flood Timing",
+        "description": "FloodTiming refers to the specific period when flooding is most likely to occur, which is critical for planning evacuation and shelter-in-place strategies. Understanding the timing of floods can help in preparing communities and ensuring safety during such events.",
+        "information": [
+            "Evacuation and Shelter-in-Place phase."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 5,
+        "uuid": "bc45b007-2596-4352-86ff-e203307ed586"
+    },
+    {
+        "label": "FloodRisk",
+        "parent_label": "FloodEvent",
+        "concept": "",
+        "description": "",
+        "information": [
+            "Natural disasters are becoming more frequent and intense."
+        ],
+        "source_type": "government_document",
+        "source_file": "NATIONAL RESILIENCE GUIDANCE.md",
+        "source_file_path": "../../data/government\\NATIONAL RESILIENCE GUIDANCE.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/d988c342-a546-4106-a5ad-93da5a5029c5/df17d7e30128bd755abc4d8d70a5894562e870fc8f61bca0ab7a9d8c0ecd4d2c.jpg",
+        "source_chunk": 0,
+        "uuid": "ebbfd157-5414-4d44-b7c7-6914828b31cc"
+    },
+    {
+        "label": "WaterCycle",
+        "parent_label": "FloodCharacteristic",
+        "concept": "Water Cycle and Flood Influence",
+        "description": "The Water Cycle refers to the continuous movement of water on, above, and below the Earth's surface. It plays a significant role in influencing flood occurrences, particularly in areas where floodway delineation intersects with coastal floodplains, thereby linking the water cycle to coastal flooding sources.",
+        "information": [
+            "Floodway delineation often extends into the coastal floodplain and ties in with the coastal flooding source."
+        ],
+        "source_type": "government_document",
+        "source_file": "combined_coastal_riverine_floodplain.md",
+        "source_file_path": "../../data/government\\combined_coastal_riverine_floodplain.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/da876495-e067-4d35-8161-213806c08d62/6a2c1773fb8743759045261e42dd62e5860c4e72f5c41f9900bfdbfa8c652572.jpg",
+        "source_chunk": 0,
+        "uuid": "92af002d-9f26-4979-a341-714cc816f49d"
+    },
+    {
+        "label": "Death",
+        "parent_label": "HealthImpact",
+        "concept": "Death",
+        "description": "Death refers to the cessation of all biological functions that sustain a living organism. It is often the result of severe health impacts, leading to the end of life. The extracted sentence highlights the consequences of injuries that can lead to death, emphasizing the severity and finality of this biological process.",
+        "information": [
+            "They cause injuries and death."
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "c0efe6ad-ce38-43eb-8950-2a1b70bb7e34"
+    },
+    {
+        "label": "TrustInWarningSystems",
+        "parent_label": "WarningSystem",
+        "concept": "Trust in Flood Warning Systems",
+        "description": "The TrustInWarningSystems entity represents the level of public confidence in flood warning and alert systems, which is crucial for effective disaster management and public safety. This entity encompasses the perception of reliability, accuracy, and timeliness of the information provided by these systems, which can significantly influence community preparedness and response during flood events.",
+        "information": [
+            "Ensure plan compliance with Federal and state accessibility requirements"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 7,
+        "uuid": "4821e7e6-1c33-4fea-a91c-3cda25d2b566"
+    },
+    {
+        "label": "MeetBasicHumanNeeds",
+        "parent_label": "DuringFloodResponse",
+        "concept": "Basic Human Needs Support",
+        "description": "Efforts focused on providing essential resources such as food, water, and shelter to individuals affected by flood incidents, particularly through initial evacuee support in shelters.",
+        "information": [
+            "Initial evacuee support consists primarily of mass care in respite and congregate evacuee shelters."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 2,
+        "uuid": "97ca26dd-417e-439a-835c-34b24aa98cca"
+    },
+    {
+        "label": "MeetBasicHumanNeeds",
+        "parent_label": "DuringFloodResponse",
+        "concept": "Basic Human Needs in Flood Response",
+        "description": "Efforts focused on ensuring access to essential resources such as food, water, and shelter during or after flood incidents, particularly during the Mass Care Phase of disaster response.",
+        "information": [
+            "Mass Care Phase Actions"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 5,
+        "uuid": "51877370-d677-4791-b643-eb6768a61654"
+    },
+    {
+        "label": "MeetBasicHumanNeeds",
+        "parent_label": "DuringFloodResponse",
+        "concept": "Reunification System for Displaced Survivors",
+        "description": "A reunification system plays a crucial role in helping displaced survivors of flood incidents reconnect with their families, friends, legal guardians, and colleagues. This system is essential for meeting basic human needs by ensuring that individuals can establish contact and support networks during times of crisis.",
+        "information": [
+            "A reunification system helps reunite adults, children, and animals and helps displaced survivors establish contact with family, friends, legal guardians, and colleagues."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 6,
+        "uuid": "cd4874e8-96fd-43f0-8cfc-c38d359be23f"
+    },
+    {
+        "label": "HazardousAreas",
+        "parent_label": "GeographicArea",
+        "concept": "Coastal Hazard Areas",
+        "description": "Geographic regions along coastlines that are at risk of natural disasters such as hurricanes, floods, and erosion, impacting local communities and economies.",
+        "information": [
+            "Coastal disasters threaten our most dear places, our lifestyles, and our livelihoods."
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "96a3c837-504c-4b28-9c96-4ea2a6e3859a"
+    },
+    {
+        "label": "HazardousAreas",
+        "parent_label": "GeographicArea",
+        "concept": "Tsunami",
+        "description": "A tsunami is a series of ocean waves caused by any large and sudden disturbance in or near a body of water, typically resulting from seismic activity such as earthquakes, volcanic eruptions, or landslides. Tsunamis can cause significant destruction in coastal areas, making them a critical concern in hazardous areas where development is restricted to ensure safety.",
+        "information": [
+            "Tsunami"
+        ],
+        "source_type": "government_document",
+        "source_file": "community_Resilience_Indicator_Analysis.md",
+        "source_file_path": "../../data/government\\community_Resilience_Indicator_Analysis.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a55acac1-b377-4f0c-aa28-466d4b6c8416/769ace4111fc1c431dd6dd3370ed83f3aaae158ddd578d9cba155ec70302e4bd.jpg",
+        "source_chunk": 1,
+        "uuid": "7b13f6e3-2e89-46ea-b7e2-f626ee674c4e"
+    },
+    {
+        "label": "PropertyDestruction",
+        "parent_label": "InfrastructuralImpact",
+        "concept": "Property Destruction by Disasters",
+        "description": "Disasters, such as natural calamities, lead to the destruction of property, including roads and buildings. This destruction has significant infrastructural impacts, affecting the overall stability and functionality of communities.",
+        "information": [
+            "Disasters destroy property, roads and buildings."
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 0,
+        "uuid": "6d5a60e2-1b47-4287-afb7-9c6695940afe"
+    },
+    {
+        "label": "TrafficFlowManagement",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Traffic Flow Management during Evacuations",
+        "description": "Traffic Flow Management involves the strategic coordination of traffic during evacuations to ensure efficient movement and safety. This includes supporting public safety measures at various governmental levels, such as crowd control and traffic management, particularly in managing contraflow lanes to facilitate smoother evacuations.",
+        "information": [
+            "Support of state, local, tribal, and territorial public safety and security measures (e.g., crowd control, traffic management, control of contraflow lanes in evacuations)."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 6,
+        "uuid": "d61634f6-cc37-4b54-a83f-ffba17bc3f11"
+    },
+    {
+        "label": "TrafficFlowManagement",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Traffic Flow Management during Evacuations",
+        "description": "Traffic flow management during evacuations involves adjusting traffic signal timing and implementing systems to expedite outbound traffic flow and public transit. This process is coordinated with Emergency Support Functions (ESF) #5, which focuses on Information and Planning, and ESF #13, which pertains to Public Safety and Security, ensuring a smooth and efficient movement of people during critical situations.",
+        "information": [
+            "Adjust traffic signal timing and implement other systems to expedite outbound traffic flow and public transit, in conjunction with: ESF #5-Information and Planning ESF #13—Public Safety and Security."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 5,
+        "uuid": "6c5b7508-3555-447e-b626-4d283a7cde07"
+    },
+    {
+        "label": "TrainedUnits",
+        "parent_label": "EvacuationCapacities",
+        "concept": "Community Trained Units for Evacuation",
+        "description": "Larimer County employs specialized groups, including the Sheriff’s Posse, Horseman’s Association, and Humane Society, to aid in the evacuation of household pets and livestock during emergencies.",
+        "information": [
+            "Larimer County utilizes community associations and trained units such as of the Sheriff’s Posse, the Horseman’s Association and the Humane Society to assist in the evacuation of household pets and livestock."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 3,
+        "uuid": "c3866195-b5e1-47a8-8fe6-4532e5da6243"
+    },
+    {
+        "label": "Location",
+        "parent_label": "GeographicFactors",
+        "concept": "New Orleans",
+        "description": "New Orleans is a city located in the southeastern region of Louisiana, known for its distinct culture, vibrant music scene, and historical significance. It plays a crucial role in evacuation planning due to its geographical location near the Gulf of Mexico, which influences evacuation characteristics and duration during emergencies such as hurricanes.",
+        "information": [
+            "New Orleans"
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 0,
+        "uuid": "bf4ef3e7-df5d-48d4-9276-0fc03a336b28"
+    },
+    {
+        "label": "Location",
+        "parent_label": "GeographicFactors",
+        "concept": "Locations influencing evacuation",
+        "description": "The candidate leaf entity includes specific locations such as North Carolina, Houston, Texas, Provincetown, Massachusetts, and the Port Gamble S’Klallam Tribe, which are relevant to understanding evacuation characteristics and durations in various contexts.",
+        "information": [
+            "North Carolina",
+            "Houston, Texas",
+            "Provincetown, Massachusetts",
+            "Port Gamble S’Klallam Tribe"
+        ],
+        "source_type": "government_document",
+        "source_file": "economic_case_coastal_resilience_guide.md",
+        "source_file_path": "../../data/government\\economic_case_coastal_resilience_guide.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/a9df9a47-0d01-4d80-909e-1b8bc90a1602/75156c7a0429b88e2ad214592124d4a617738a3a48cf2d1b19232002fbc96ba3.jpg",
+        "source_chunk": 1,
+        "uuid": "677b7d47-41a9-46c1-9fb1-4d66c3a8bcab"
+    },
+    {
+        "label": "Evacuees",
+        "parent_label": "VulnerablePopulation",
+        "concept": "Evacuees",
+        "description": "Evacuees are individuals who have been displaced from their homes as a result of emergencies or disasters. They require temporary shelter and assistance, and their needs can vary based on the type and scale of the disaster. Projections and demographic analyses of impacted areas are essential for determining the necessary resources and transportation for effective evacuation.",
+        "information": [
+            "Based on projections and demographics of impacted zones, determine type, scale, and resource needs for evacuation sites, to include evacuation transportation."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 5,
+        "uuid": "75d5c319-1cb8-4cd9-9722-1f02dd7dc545"
+    },
+    {
+        "label": "Evacuees",
+        "parent_label": "VulnerablePopulation",
+        "concept": "Evacuees",
+        "description": "Evacuees are individuals who are displaced from their homes due to emergencies or disasters. They often face challenges such as limited resources for evacuation, food stockpiling, medication storage, and finding temporary shelter. This group includes those experiencing homelessness, highlighting the intersection of displacement and vulnerability in crisis situations.",
+        "information": [
+            "People who are experiencing homelessness have limited resources to evacuate, stockpile food, store medications, and shelter-in-place."
+        ],
+        "source_type": "government_document",
+        "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_file_path": "../../data/government\\planning-considerations-evacuation-and-shelter-in-place.md",
+        "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+        "source_chunk": 1,
+        "uuid": "f9055f48-081d-420c-81e2-8044b12584a7"
+    }
+]

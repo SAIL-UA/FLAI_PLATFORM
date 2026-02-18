@@ -973,6 +973,10 @@ def main_script_logic(user_query):
         conn = None
 
     try:
+        # Initialize pipeline log
+        pipeline_log = {"stages": []}
+        stage1_steps = []
+
         print("="*70, file=sys.stderr)
         print("STAGE 1: RETRIEVING FLOOD CONTEXT DATA", file=sys.stderr)
         print("="*70, file=sys.stderr)
@@ -985,10 +989,18 @@ def main_script_logic(user_query):
             forecast_hours = forecast_request['hours']
             query_unit = forecast_request['query_unit']
             print(f"✓ User requested {forecast_hours}-hour precipitation forecast (query unit: {query_unit}).\n", file=sys.stderr)
+            stage1_steps.append({
+                "label": "Precipitation forecast check",
+                "detail": f"User requested {forecast_hours}-hour precipitation forecast (unit: {query_unit})."
+            })
         else:
             forecast_hours = None
             query_unit = None
             print("✓ No precipitation forecast requested.\n", file=sys.stderr)
+            stage1_steps.append({
+                "label": "Precipitation forecast check",
+                "detail": "No precipitation forecast requested."
+            })
 
         # Step 2: Extract coordinates from user query
         print("[1.2] Extracting locations from query...", file=sys.stderr)
@@ -996,11 +1008,23 @@ def main_script_logic(user_query):
 
         if not geocoded_results:
             print("✗ Could not extract locations from query.", file=sys.stderr)
+            stage1_steps.append({
+                "label": "Location extraction",
+                "detail": "Could not extract locations from query."
+            })
+            pipeline_log["stages"].append({"name": "Retrieving Flood Context Data", "steps": stage1_steps})
             return {
                 "query": user_query,
                 "answer": "I'm sorry, I couldn't identify any specific locations in your query to analyze. Please specify a city, county, or landmark in Alabama (e.g., 'flood risk in Tuscaloosa').",
-                "filtered_context": []
+                "filtered_context": [],
+                "pipeline_log": pipeline_log
             }
+
+        location_names = [r.get("name", "Unknown") for r in geocoded_results]
+        stage1_steps.append({
+            "label": "Location extraction",
+            "detail": f"Extracted: {location_names}"
+        })
 
         # Step 3: Get contextual data from database
         print("\n[1.3] Retrieving contextual data from database...", file=sys.stderr)
@@ -1013,9 +1037,52 @@ def main_script_logic(user_query):
 
         if not retrieval_results:
             print("✗ No contextual data retrieved.", file=sys.stderr)
+            stage1_steps.append({
+                "label": "Database retrieval",
+                "detail": "No contextual data retrieved."
+            })
+            pipeline_log["stages"].append({"name": "Retrieving Flood Context Data", "steps": stage1_steps})
             return None
 
         print(f"\n✓ Successfully retrieved data for {len(retrieval_results)} location(s)", file=sys.stderr)
+
+        # Determine what data types were retrieved
+        data_type_keys = [
+            "county_data", "precipitation_history", "precipitation_forecast",
+            "flood_event_history", "social_vulnerability_index", "river_gauges",
+            "critical_infrastructure", "land_cover"
+        ]
+        retrieved_types = []
+        for loc_data in retrieval_results:
+            for key in data_type_keys:
+                if key in loc_data and key not in retrieved_types:
+                    retrieved_types.append(key)
+
+        stage1_steps.append({
+            "label": "Database retrieval",
+            "detail": f"Retrieved data for {len(retrieval_results)} location(s).",
+            "data_types": retrieved_types
+        })
+
+        # Step 1.4: Retrieve relevant KG context
+        from kg.kg_router import retrieve_kg_context
+        kg_context = retrieve_kg_context(user_query, OPENAI_API_KEY)
+        if kg_context and kg_context.get("matched_classes"):
+            print(f"✓ Matched {len(kg_context['matched_classes'])} ontology classes", file=sys.stderr)
+            for location_data in retrieval_results:
+                location_data["kg_context"] = kg_context
+            stage1_steps.append({
+                "label": "Knowledge Graph",
+                "detail": f"Retrieved {len(kg_context['matched_classes'])} ontology class(es) and {len(kg_context.get('evidence', []))} leaf node(s)."
+            })
+        else:
+            print("  No relevant ontology classes matched.", file=sys.stderr)
+            stage1_steps.append({
+                "label": "Knowledge Graph",
+                "detail": "No relevant ontology classes matched."
+            })
+
+        pipeline_log["stages"].append({"name": "Retrieving Flood Context Data", "steps": stage1_steps})
 
         # Step 4: Intelligently filter relevant information
         print("\n" + "="*70, file=sys.stderr)
@@ -1028,6 +1095,61 @@ def main_script_logic(user_query):
             OPENAI_API_KEY
         )
 
+        # Build stage 2 log from filtering results
+        stage2_steps = []
+        intent = filtered_context.get("intent_analysis", {})
+        intent_mapping = {
+            "county_data": "needs_county_info",
+            "precipitation_history": "needs_precipitation_history",
+            "precipitation_forecast": "needs_precipitation_forecast",
+            "flood_event_history": "needs_flood_history",
+            "social_vulnerability_index": "needs_svi_data",
+            "river_gauges": "needs_river_gauges",
+            "critical_infrastructure": "needs_infrastructure",
+            "land_cover": "needs_land_cover",
+        }
+        needed = [dt for dt, intent_key in intent_mapping.items() if intent.get(intent_key)]
+        not_needed = [dt for dt, intent_key in intent_mapping.items() if not intent.get(intent_key)]
+        stage2_steps.append({
+            "label": "Intent analysis",
+            "detail": f"Needed: {', '.join(needed) if needed else 'none'}. Not needed: {', '.join(not_needed) if not_needed else 'none'}."
+        })
+
+        # Knowledge Graph step in stage 2
+        if kg_context and kg_context.get("matched_classes"):
+            stage2_steps.append({
+                "label": "Knowledge Graph",
+                "detail": f"Matched {len(kg_context['matched_classes'])} ontology class(es), retrieved {len(kg_context.get('evidence', []))} leaf node(s).",
+                "concepts": kg_context.get("concepts", []),
+                "matched_classes": [c["label"] for c in kg_context["matched_classes"]],
+                "graph_paths": kg_context.get("graph_paths", [])
+            })
+        else:
+            stage2_steps.append({
+                "label": "Knowledge Graph",
+                "detail": "No relevant ontology classes matched.",
+                "concepts": kg_context.get("concepts", []) if kg_context else [],
+                "matched_classes": [],
+                "graph_paths": []
+            })
+
+        # Determine kept/removed from filtered results
+        kept_types = []
+        filtered_data_list = filtered_context.get("filtered_data", [])
+        for loc_data in filtered_data_list:
+            for key in data_type_keys:
+                if key in loc_data and key not in kept_types:
+                    kept_types.append(key)
+        removed_types = [t for t in retrieved_types if t not in kept_types]
+
+        stage2_steps.append({
+            "label": "Data filtering",
+            "detail": f"Kept {len(kept_types)} of {len(retrieved_types)} data types.",
+            "kept": kept_types,
+            "removed": removed_types
+        })
+        pipeline_log["stages"].append({"name": "Filtering Relevant Information", "steps": stage2_steps})
+
         # Step 5: Generate final answer using LLM
         print("\n" + "="*70, file=sys.stderr)
         print("STAGE 3: GENERATING ANSWER", file=sys.stderr)
@@ -1038,16 +1160,24 @@ def main_script_logic(user_query):
 
         if not final_answer:
             print("✗ Failed to generate answer.", file=sys.stderr)
+            pipeline_log["stages"].append({"name": "Generating Answer", "steps": [
+                {"label": "LLM generation", "detail": "Failed to generate answer."}
+            ]})
             return None
 
         print("✓ Answer generated successfully.\n", file=sys.stderr)
+
+        pipeline_log["stages"].append({"name": "Generating Answer", "steps": [
+            {"label": "LLM generation", "detail": "Answer generated using GPT-4o."}
+        ]})
 
         return {
             "query": user_query,
             "answer": final_answer,
             "filtered_context": filtered_context,
             "full_retrieval_data": retrieval_results,
-            "county_name": county_name
+            "county_name": county_name,
+            "pipeline_log": pipeline_log
         }
 
     finally:
@@ -1059,25 +1189,424 @@ def main_script_logic(user_query):
             print("="*70, file=sys.stderr)
 
 
+def format_result_readable(result):
+    """Format the pipeline result dictionary into human-readable text."""
+    if not result:
+        return "No result was generated."
+
+    lines = []
+    sep = "=" * 70
+    sub_sep = "-" * 50
+
+    # --- Query ---
+    lines.append(sep)
+    lines.append("QUERY")
+    lines.append(sep)
+    lines.append(f"  {result.get('query', 'N/A')}")
+    lines.append("")
+
+    # --- Answer ---
+    lines.append(sep)
+    lines.append("ANSWER")
+    lines.append(sep)
+    lines.append(result.get("answer", "No answer generated."))
+    lines.append("")
+
+    # --- Location ---
+    full_data = result.get("full_retrieval_data", [])
+    if full_data:
+        lines.append(sep)
+        lines.append("LOCATION")
+        lines.append(sep)
+        for loc in full_data:
+            inp = loc.get("input_location", {})
+            lines.append(f"  Name:        {inp.get('name', 'N/A')}")
+            lines.append(f"  Address:     {inp.get('formatted_address', 'N/A')}")
+            lat = inp.get("latitude", "N/A")
+            lon = inp.get("longitude", "N/A")
+            if isinstance(lat, float):
+                lines.append(f"  Coordinates: {lat:.4f}, {lon:.4f}")
+            else:
+                lines.append(f"  Coordinates: {lat}, {lon}")
+            lines.append(f"  Status:      {loc.get('status', 'OK')}")
+        lines.append("")
+
+    # --- Knowledge Graph Context ---
+    kg = None
+    for loc in full_data:
+        if "kg_context" in loc:
+            kg = loc["kg_context"]
+            break
+    if kg:
+        lines.append(sep)
+        lines.append("KNOWLEDGE GRAPH CONTEXT")
+        lines.append(sep)
+
+        # Concepts
+        concepts = kg.get("concepts", [])
+        if concepts:
+            lines.append("")
+            lines.append("  Concepts Extracted (User Query):")
+            for i, c in enumerate(concepts, 1):
+                lines.append(f"    {i}. {c}")
+
+        # Matched classes
+        matched = kg.get("matched_classes", [])
+        if matched:
+            lines.append("")
+            lines.append("  Matched Ontology Classes:")
+            lines.append(f"    {'#':<4} {'Label':<25} {'Score':<10} {'Triggering Concept'}")
+            lines.append(f"    {'---':<4} {'-----':<25} {'-----':<10} {'------------------'}")
+            for i, cls in enumerate(matched, 1):
+                lines.append(f"    {i:<4} {cls.get('label', 'N/A'):<25} {cls.get('score', 0):<10.4f} {cls.get('triggering_concept', '')}")
+
+        # Evidence
+        evidence = kg.get("evidence", [])
+        if evidence:
+            lines.append("")
+            lines.append("  Evidence Leaf Nodes:")
+            for i, ev in enumerate(evidence, 1):
+                lines.append("")
+                lines.append(f"    {i}. {ev.get('label', 'N/A')} (parent: {ev.get('parent_label', 'N/A')}, grounded: {ev.get('grounded', False)})")
+                lines.append(f"       Concept:     {ev.get('concept', 'N/A')}")
+                lines.append(f"       Description: {ev.get('description', 'N/A')}")
+                info = ev.get("information snippet", [])
+                if info:
+                    lines.append(f"       Information: {'; '.join(str(x) for x in info)}")
+                lines.append(f"       Source:      {ev.get('source_file', 'N/A')}")
+                lines.append(f"       Score:       {ev.get('score', 0):.4f}")
+                lines.append(f"       Trigger:     {ev.get('triggering_concept', '')}")
+
+        # Graph paths
+        paths = kg.get("graph_paths", [])
+        if paths:
+            lines.append("")
+            lines.append("  Graph Paths:")
+            for p in paths:
+                lines.append(f"    - {p}")
+        lines.append("")
+
+    # --- Pipeline Log ---
+    pipeline_log = result.get("pipeline_log", {})
+    stages = pipeline_log.get("stages", [])
+    if stages:
+        lines.append(sep)
+        lines.append("PIPELINE LOG")
+        lines.append(sep)
+        for stage in stages:
+            # Skip "Generating Answer" stage — already shown in stderr
+            if stage.get("name") == "Generating Answer":
+                continue
+            lines.append("")
+            lines.append(f"  >> {stage.get('name', 'Unknown Stage')}")
+            lines.append(f"  {sub_sep}")
+            for step in stage.get("steps", []):
+                label = step.get("label", "")
+                detail = step.get("detail", "")
+                lines.append(f"     [{label}] {detail}")
+
+                # Show extra fields if present
+                if "concepts" in step:
+                    lines.append(f"       Concepts: {step['concepts']}")
+                if "matched_classes" in step:
+                    lines.append(f"       Matched classes: {step['matched_classes']}")
+                if "graph_paths" in step:
+                    lines.append(f"       Graph paths: {step['graph_paths']}")
+                if "kept" in step:
+                    lines.append(f"       Kept: {step['kept']}")
+                if "removed" in step:
+                    lines.append(f"       Removed: {step['removed']}")
+                if "data_types" in step:
+                    lines.append(f"       Data types: {step['data_types']}")
+        lines.append("")
+
+    return "\n".join(lines)
+
+
+def format_result_pdf(result, output_path="flood_report.pdf"):
+    """Generate a styled PDF report from the pipeline result dictionary using fpdf2.
+
+    Sections mirror the human-readable text output:
+    QUERY, ANSWER, LOCATION, KNOWLEDGE GRAPH CONTEXT, PIPELINE LOG.
+    """
+    from fpdf import FPDF
+
+    if not result:
+        return None
+
+    def _safe(text):
+        """Encode text to latin-1 safe string, replacing unsupported chars."""
+        return str(text).encode("latin-1", errors="replace").decode("latin-1")
+
+    def _strip_markdown(text):
+        """Remove common markdown formatting so raw markers don't appear in PDF."""
+        import re
+        lines = []
+        for line in str(text).splitlines():
+            # Strip header markers
+            line = re.sub(r'^#{1,6}\s+', '', line)
+            # Convert bullet lines (- or * at start) to unicode bullet
+            line = re.sub(r'^(\s*)[-*]\s+', r'\1' + '\u2022 ', line)
+            # Remove bold markers **...** and __...__
+            line = re.sub(r'\*\*(.+?)\*\*', r'\1', line)
+            line = re.sub(r'__(.+?)__', r'\1', line)
+            # Remove italic markers *...* and _..._
+            line = re.sub(r'\*(.+?)\*', r'\1', line)
+            line = re.sub(r'(?<!\w)_(.+?)_(?!\w)', r'\1', line)
+            lines.append(line)
+        return '\n'.join(lines)
+
+    pdf = FPDF()
+    pdf.set_auto_page_break(auto=True, margin=20)
+    pdf.set_title("Flood Context Report")
+    pdf.set_author("Flood Information System")
+    pdf.add_page()
+
+    # ---- helpers ----
+    def _check_page_break(h):
+        """Add a new page if the remaining space is less than *h* mm."""
+        if pdf.get_y() + h > pdf.h - pdf.b_margin:
+            pdf.add_page()
+
+    def section_title(text):
+        _check_page_break(12)
+        pdf.set_font("Helvetica", "B", 14)
+        pdf.set_fill_color(30, 58, 138)
+        pdf.set_text_color(255, 255, 255)
+        pdf.cell(0, 10, _safe(text), new_x="LMARGIN", new_y="NEXT", fill=True)
+        pdf.set_text_color(0, 0, 0)
+        pdf.ln(2)
+
+    def sub_title(text):
+        _check_page_break(9)
+        pdf.set_font("Helvetica", "B", 11)
+        pdf.set_text_color(59, 130, 246)
+        pdf.cell(0, 8, _safe(text), new_x="LMARGIN", new_y="NEXT")
+        pdf.set_text_color(0, 0, 0)
+        pdf.ln(1)
+
+    def body(text, indent=0):
+        pdf.set_font("Helvetica", "", 10)
+        if indent:
+            pdf.set_x(pdf.l_margin + indent)
+        pdf.multi_cell(0, 5, _safe(text))
+        pdf.ln(1)
+
+    def mono(text, indent=0):
+        pdf.set_font("Courier", "", 9)
+        if indent:
+            pdf.set_x(pdf.l_margin + indent)
+        pdf.multi_cell(0, 4.5, _safe(text))
+        pdf.ln(1)
+
+    def label_value(label, value, indent=0):
+        _check_page_break(6)
+        pdf.set_font("Helvetica", "B", 10)
+        if indent:
+            pdf.set_x(pdf.l_margin + indent)
+        pdf.cell(45, 6, _safe(f"{label}:"))
+        pdf.set_font("Helvetica", "", 10)
+        pdf.multi_cell(0, 6, _safe(value), new_x="LMARGIN") 
+
+    # ---- QUERY ----
+    section_title("QUERY")
+    body(result.get("query", "N/A"))
+
+    # ---- ANSWER ----
+    section_title("ANSWER")
+    answer = result.get("answer") or "No answer generated."
+    answer = _strip_markdown(str(answer))
+    for paragraph in answer.split("\n\n"):
+        stripped = paragraph.strip()
+        if stripped:
+            body(stripped)
+
+    # ---- LOCATION ----
+    full_data = result.get("full_retrieval_data") or []
+    if full_data and isinstance(full_data, list):
+        section_title("LOCATION")
+        for loc in full_data:
+            if not isinstance(loc, dict):
+                continue
+            inp = loc.get("input_location") or {}
+            label_value("Name", inp.get("name", "N/A"), indent=4)
+            label_value("Address", inp.get("formatted_address", "N/A"), indent=4)
+            lat = inp.get("latitude", "N/A")
+            lon = inp.get("longitude", "N/A")
+            if isinstance(lat, (int, float)) and isinstance(lon, (int, float)):
+                coord = f"{lat:.4f}, {lon:.4f}"
+            else:
+                coord = f"{lat}, {lon}"
+            label_value("Coordinates", coord, indent=4)
+            label_value("Status", loc.get("status", "OK"), indent=4)
+            pdf.ln(2)
+
+    # ---- KNOWLEDGE GRAPH CONTEXT ----
+    kg = None
+    for loc in (full_data if isinstance(full_data, list) else []):
+        if isinstance(loc, dict) and "kg_context" in loc:
+            kg = loc["kg_context"]
+            break
+    if kg:
+        section_title("KNOWLEDGE GRAPH CONTEXT")
+
+        # Concepts
+        concepts = kg.get("concepts", [])
+        if concepts:
+            sub_title("Concepts Extracted (User Query)")
+            for i, c in enumerate(concepts, 1):
+                _check_page_break(6)
+                pdf.set_font("Helvetica", "B", 10)
+                pdf.set_x(pdf.l_margin + 6)
+                num_text = f"  {i}. "
+                pdf.cell(pdf.get_string_width(_safe(num_text)) + 1, 5, _safe(num_text))
+                pdf.set_font("Helvetica", "", 10)
+                pdf.multi_cell(0, 5, _safe(c))
+                pdf.ln(1)
+
+        # Matched ontology classes table
+        matched = kg.get("matched_classes", [])
+        if matched:
+            sub_title("Matched Ontology Classes")
+            ew = pdf.w - pdf.l_margin - pdf.r_margin
+            col_w = [ew * 0.07, ew * 0.38, ew * 0.15, ew * 0.40]
+            pdf.set_font("Helvetica", "B", 9)
+            pdf.set_fill_color(30, 58, 138)
+            pdf.set_text_color(255, 255, 255)
+            headers = ["#", "Label", "Score", "Triggering Concept"]
+            for j, h in enumerate(headers):
+                pdf.cell(col_w[j], 7, h, border=1, fill=True)
+            pdf.ln()
+            pdf.set_text_color(0, 0, 0)
+            pdf.set_font("Helvetica", "", 9)
+            for i, cls in enumerate(matched, 1):
+                lbl = str(cls.get("label", "N/A")).replace("\n", " ")
+                trg = str(cls.get("triggering_concept", "")).replace("\n", " ")
+                row = [
+                    str(i),
+                    _safe(lbl[:35]),
+                    f"{cls.get('score', 0):.4f}",
+                    _safe(trg[:35]),
+                ]
+                for j, val in enumerate(row):
+                    pdf.cell(col_w[j], 6, val, border=1)
+                pdf.ln()
+            pdf.ln(3)
+
+        # Evidence leaf nodes
+        evidence = kg.get("evidence", [])
+        if evidence:
+            sub_title("Evidence Leaf Nodes")
+            for i, ev in enumerate(evidence, 1):
+                _check_page_break(6)
+                pdf.set_font("Helvetica", "B", 10)
+                ev_header = f"  {i}. {ev.get('label', 'N/A')} (parent: {ev.get('parent_label', 'N/A')}, grounded: {ev.get('grounded', False)})"
+                pdf.cell(0, 6, _safe(ev_header), new_x="LMARGIN", new_y="NEXT")
+                label_value("Concept", ev.get('concept', 'N/A'), indent=10)
+                desc = str(ev.get("description") or "N/A")
+                label_value("Description", desc[:200], indent=10)
+                info = ev.get("information snippet", [])
+                if info:
+                    label_value("Information", '; '.join(str(x) for x in info)[:200], indent=10)
+                label_value("Source", ev.get('source_file', 'N/A'), indent=10)
+                label_value("Score", f"{ev.get('score', 0):.4f}", indent=10)
+                label_value("Trigger", ev.get('triggering_concept', ''), indent=10)
+
+        # Graph paths
+        paths = kg.get("graph_paths", [])
+        if paths:
+            sub_title("Graph Paths")
+            for p in paths:
+                _check_page_break(6)
+                path_str = str(p)
+                # Bold the first segment (up to first arrow or separator)
+                parts = path_str.split(" -> ", 1)
+                if len(parts) == 2:
+                    pdf.set_font("Helvetica", "B", 9)
+                    pdf.set_x(pdf.l_margin + 6)
+                    first_part = f"  {parts[0]} -> "
+                    pdf.cell(pdf.get_string_width(_safe(first_part)) + 1, 4.5, _safe(first_part))
+                    pdf.set_font("Courier", "", 9)
+                    pdf.multi_cell(0, 4.5, _safe(parts[1]))
+                    pdf.ln(1)
+                else:
+                    mono(f"  - {p}", indent=6)
+
+    # ---- PIPELINE LOG ----
+    pipeline_log = result.get("pipeline_log") or {}
+    stages = pipeline_log.get("stages") or []
+    if stages:
+        section_title("PIPELINE LOG")
+        for stage in stages:
+            if stage.get("name") == "Generating Answer":
+                continue
+            sub_title(f">> {stage.get('name', 'Unknown Stage')}")
+            for step in stage.get("steps", []):
+                _check_page_break(6)
+                label = step.get("label", "")
+                detail = step.get("detail", "")
+                pdf.set_font("Helvetica", "B", 10)
+                pdf.set_x(pdf.l_margin + 6)
+                pdf.cell(pdf.get_string_width(_safe(f"[{label}] ")) + 1, 5, _safe(f"[{label}] "))
+                pdf.set_font("Helvetica", "", 10)
+                pdf.multi_cell(0, 5, _safe(detail))
+                pdf.ln(1)
+                for extra_key in ("concepts", "matched_classes", "graph_paths", "kept", "removed", "data_types"):
+                    if extra_key in step:
+                        mono(f"  {extra_key}: {step[extra_key]}", indent=10)
+
+    try:
+        pdf.output(output_path)
+    except Exception as e:
+        print(f"ERROR: Failed to write PDF to {output_path}: {e}", file=sys.stderr)
+        return None
+    return output_path
+
+
 if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Flood context pipeline")
+    parser.add_argument("--format", choices=["json", "text", "pdf"], default="text",
+                        help="Output format: 'json' for API consumers, 'text' for human-readable, 'pdf' for PDF report (default: text)")
+    parser.add_argument("--output", default="flood_report.pdf",
+                        help="Output file path for PDF format (default: flood_report.pdf)")
+    args = parser.parse_args()
+
     user_query = ""
     try:
         # 1. Read query from stdin
         user_query = sys.stdin.read().strip()
         if not user_query:
-            print(json.dumps({"error": "Query cannot be empty."}), file=sys.stdout)
+            if args.format == "json":
+                print(json.dumps({"error": "Query cannot be empty."}), file=sys.stdout)
+            else:
+                print("ERROR: Query cannot be empty.", file=sys.stdout)
             sys.exit(1)
 
         # 2. Call your main function
         result = main_script_logic(user_query)
 
-        # 3. Print the *full result* as JSON to stdout
-        print(json.dumps(result, ensure_ascii=False, default=str), file=sys.stdout)
+        # 3. Print output to stdout
+        if args.format == "json":
+            print(json.dumps(result, ensure_ascii=False, default=str), file=sys.stdout)
+        elif args.format == "pdf":
+            pdf_path = format_result_pdf(result, args.output)
+            if pdf_path:
+                print(f"PDF report saved to: {pdf_path}", file=sys.stdout)
+            else:
+                print("ERROR: Failed to generate PDF report.", file=sys.stdout)
+                sys.exit(1)
+        else:
+            print(format_result_readable(result), file=sys.stdout)
 
     except Exception as e:
-        # 4. Print any errors as JSON to stdout
+        # 4. Print error to stdout
         error_message = f"Failed to process query '{user_query}': {type(e).__name__} - {str(e)}"
-        print(json.dumps({"error": error_message}), file=sys.stdout)
+        if args.format == "json":
+            print(json.dumps({"error": error_message}), file=sys.stdout)
+        else:
+            print(f"ERROR: {error_message}", file=sys.stdout)
 
         # 5. Log the full traceback to stderr
         print(f"\n--- Traceback for Error ({type(e).__name__}) ---", file=sys.stderr)

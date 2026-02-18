@@ -1,689 +1,318 @@
-# Flood Information System - Complete Workflow Documentation
+# FLAI AI-ASSIST-MAP: System Workflow
 
-## System Overview
-
-This is an end-to-end AI-powered flood information retrieval and question-answering system that intelligently processes user queries about flood-related information.
-
----
-
-## Complete Pipeline Architecture
+## Overview
 
 ```
-┌─────────────────────────────────────────────────────────────────────┐
-│                        USER INPUT QUERY                              │
-│  Example: "What is the flood history in Tuscaloosa, Alabama?"       │
-└────────────────────────────┬────────────────────────────────────────┘
-                             │
-                             ▼
-┌─────────────────────────────────────────────────────────────────────┐
-│                    STAGE 1: DATA RETRIEVAL                          │
-│                    (get_flood_context.py)                            │
-└─────────────────────────────────────────────────────────────────────┘
-                             │
-        ┌────────────────────┼────────────────────┐
-        │                    │                    │
-        ▼                    ▼                    ▼
-   ┌─────────┐        ┌──────────┐        ┌──────────┐
-   │ Step 1.1│        │ Step 1.2 │        │ Step 1.3 │
-   │Forecast?│        │ Extract  │        │ Retrieve │
-   │ Check   │        │Locations │        │ Context  │
-   └─────────┘        └──────────┘        └──────────┘
-        │                    │                    │
-        └────────────────────┼────────────────────┘
-                             │
-                             ▼
-                  ┌──────────────────────┐
-                  │  Full Retrieval Data │
-                  │  (All information)   │
-                  └──────────┬───────────┘
-                             │
-                             ▼
-┌─────────────────────────────────────────────────────────────────────┐
-│                STAGE 2: INTELLIGENT FILTERING                       │
-│                   (select_function.py)                               │
-└─────────────────────────────────────────────────────────────────────┘
-                             │
-        ┌────────────────────┼────────────────────┐
-        │                    │                    │
-        ▼                    ▼                    ▼
-   ┌─────────┐        ┌──────────┐        ┌──────────┐
-   │ Step 2.1│        │ Step 2.2 │        │ Step 2.3 │
-   │ Intent  │        │  Filter  │        │  Filter  │
-   │Analysis │        │  Flood   │        │   SVI    │
-   └─────────┘        │  Events  │        │Variables │
-                      └──────────┘        └──────────┘
-        │                    │                    │
-        └────────────────────┼────────────────────┘
-                             │
-                             ▼
-                  ┌──────────────────────┐
-                  │  Filtered Context    │
-                  │  (Relevant data only)│
-                  └──────────┬───────────┘
-                             │
-                             ▼
-┌─────────────────────────────────────────────────────────────────────┐
-│                  STAGE 3: ANSWER GENERATION                         │
-│                   (get_flood_context.py)                             │
-└─────────────────────────────────────────────────────────────────────┘
-                             │
-                             ▼
-                      ┌─────────────┐
-                      │  Step 3.1   │
-                      │  GPT-4o     │
-                      │  Generate   │
-                      │  Answer     │
-                      └──────┬──────┘
-                             │
-                             ▼
-┌─────────────────────────────────────────────────────────────────────┐
-│                      FINAL ANSWER TO USER                           │
-│  "Tuscaloosa, Alabama (Tuscaloosa County) has experienced 127      │
-│   historical flood events. The nearest event was 0.52 miles away..."│
-└─────────────────────────────────────────────────────────────────────┘
+User Query
+    |
+    v
++-------------------+     +------------------------+
+| Entry Point       |     | CLI (stdin)            |
+| POST /api/chat    | OR  | get_flood_context.py   |
+| (server.js)       |     |                        |
++-------------------+     +------------------------+
+    |                           |
+    +----------+----------------+
+               |
+               v
+    +-----------------------+
+    | STAGE 1: RETRIEVAL    |
+    | get_flood_context.py  |
+    +-----------------------+
+               |
+               v
+    +-----------------------+
+    | STAGE 2: FILTERING    |
+    | select_function.py    |
+    +-----------------------+
+               |
+               v
+    +-----------------------+
+    | STAGE 3: GENERATION   |
+    | get_flood_context.py  |
+    +-----------------------+
+               |
+               v
+    +-----------------------+
+    | Output                |
+    | JSON (API) or Text    |
+    +-----------------------+
 ```
 
 ---
 
-## STAGE 1: DATA RETRIEVAL (get_flood_context.py)
+## Entry Points
 
-### **Step 1.1: Check for Precipitation Forecast Request**
+### API (server.js)
 
-**Function:** `extract_precipitation_time_request(user_query, openai_api_key)`
-- **Location:** `get_flood_context.py:93-152`
-- **Purpose:** Determine if user wants precipitation forecast and extract time duration
-- **Technology:** GPT-4o with JSON mode
-- **Input:** User query string
-- **Output:**
-  - `Integer` (number of hours) if forecast requested
-  - `None` if no forecast requested
+- **Endpoint**: `POST /api/chat`
+- **Input**: `{ "query": "user question" }`
+- Spawns `python get_flood_context.py --format json` as a subprocess
+- Pipes query to stdin, reads JSON from stdout
+- Returns full result to frontend
 
-**Example:**
-```python
-Query: "What is the rainfall forecast for next 2 hours in Tuscaloosa?"
-Output: 2
+### CLI (get_flood_context.py)
 
-Query: "What is the flood history in Tuscaloosa?"
-Output: None
+```bash
+echo 'your question here' | python get_flood_context.py
 ```
 
-**Process:**
-1. Sends query to GPT-4o with specialized prompt
-2. GPT-4o analyzes if precipitation forecast is requested
-3. Extracts time duration (e.g., "next 2 hours" → 2)
-4. Returns hours or None
+- Reads query from stdin
+- Default output: human-readable text (`--format text`)
+- API output: JSON (`--format json`)
 
 ---
 
-### **Step 1.2: Extract Locations from Query**
+## Stage 1: Retrieving Flood Context Data
 
-**Function:** `extract_coordinates(user_query, maps_client, openai_api_key)`
-- **Location:** `get_flood_context.py:206-247`
-- **Purpose:** Extract location names and geocode them to coordinates
-- **Technology:** GPT-4o + Google Maps Geocoding API
-- **Input:** User query
-- **Output:** List of geocoded location dictionaries
+**File**: `get_flood_context.py` > `main_script_logic()`
 
-**Sub-function:** `extract_locations(user_query, openai_api_key)`
-- **Location:** `get_flood_context.py:155-203`
-- **Purpose:** Use GPT-4o to extract location names
-- **Output:** `{"result": ["Tuscaloosa, Alabama"]}`
+### Step 1.1 — Precipitation Forecast Check
 
-**Example:**
-```python
-Query: "What is the flood history in Tuscaloosa, Alabama?"
+**Function**: `extract_precipitation_time_request()`
+**Service**: OpenAI GPT-4o
 
-Step 1: extract_locations()
-  → {"result": ["Tuscaloosa, Alabama"]}
+Determines whether the user is requesting a precipitation forecast and extracts the time duration.
 
-Step 2: For each location, call Google Maps Geocoding API
-  → Lat: 33.2098, Lng: -87.5692
+- Input: user query
+- Output: `{ "hours": 24, "query_unit": "days" }` or `None`
+- Converts natural language time ("next 7 days") to hours (168)
 
-Output: [
-  {
-    "name": "Tuscaloosa, Alabama",
-    "formatted_address": "Tuscaloosa, AL, USA",
-    "latitude": 33.2098,
-    "longitude": -87.5692
-  }
-]
+### Step 1.2 — Location Extraction & Geocoding
+
+**Functions**: `extract_locations()` → `extract_coordinates()`
+**Services**: OpenAI GPT-4o + Google Geocoding API
+
+1. GPT-4o extracts and consolidates location names from the query
+   - Example: "flood risk near University of Alabama in Tuscaloosa" → `["University of Alabama, Tuscaloosa"]`
+2. Google Geocoding API converts each name to coordinates
+   - Output: `{ name, formatted_address, latitude, longitude }`
+
+### Step 1.3 — Database Retrieval
+
+**Function**: `get_contextual_data_for_locations()`
+**Service**: PostgreSQL + PostGIS (schema: `flai`)
+
+For each geocoded location:
+
+| Sub-step | Function | Table(s) | Data Retrieved |
+|----------|----------|----------|----------------|
+| Timezone | `GoogleMapsClient.get_timezone()` | — (Google API) | Timezone ID and display name |
+| County Info | `get_county_info()` | TCLCounties, TCLStates | FIPS code, county name, state, area |
+| Precipitation History | `get_precipitation_history()` | TBLMonthlyPrecipitation | Monthly rainfall records (year, month, inches) |
+| Precipitation Forecast | `get_precipitation_forecast()` | — (Google Weather API) | Hourly forecast with temperature, probability, amount, condition |
+| Flood History | `get_flood_history()` | TBLFloodEvents, TCLEventTypes | Events sorted by distance, with reverse-geocoded addresses |
+| SVI Data | `get_svi_data()` | TBLSVI, TCLSVIThemes, TCLSVIVariables | Overall ranking, 4 themes, 16 variables |
+| River Gauges | `get_river_gauge_data()` | TBLRiverGauge | Station name, year, gage height (ft), discharge (cfs) |
+| Infrastructure | `get_infrastructure_data()` | TBLInfrastructure | Hospitals, schools, shelters, fire/EMS, police (up to 50) |
+| Land Cover | `get_land_cover_data()` | TBLLandCover | JSONB classification statistics |
+
+If a location is not within a known county, it is marked `"status": "No county found"` and database-dependent steps are skipped.
+
+### Step 1.4 — Knowledge Graph Context
+
+**Function**: `retrieve_kg_context()` in `kg/kg_router.py`
+**Services**: OpenAI GPT-4o + OpenAI Embeddings (text-embedding-3-large) + FAISS
+
 ```
+User Query
+    |
+    v
+[1.4a] extract_query_concepts()       → GPT-4o extracts 2-3 core concepts
+    |
+    v
+[1.4b] match_concepts_to_classes()    → FAISS cosine similarity search
+    |                                    against ontology_classes.index
+    |                                    (threshold: 0.35, k=2 per concept)
+    v
+[1.4c] retrieve_grounded_evidence()   → FAISS search against leaf_nodes.index
+    |                                    (k=20 broad search, then filter
+    |                                    to grounded matches via parent_label)
+    |                                    Case-insensitive URI fragment matching
+    v
+[1.4d] build_graph_paths()            → "Concept → OntologyClass → LeafNode"
+```
+
+**Key assets**:
+- `kg/final_ontology.ttl` — RDF/OWL flood ontology
+- `kg/all_leaf_gov_docu.json` — 147 leaf node concepts from government documents
+- `kg/ontology_classes.index` + `kg/ontology_classes_metadata.pkl` — FAISS index for ontology classes
+- `kg/leaf_nodes.index` + `kg/leaf_metadata.pkl` — FAISS index for leaf nodes
+
+**Fallback**: If no leaf nodes match via parent_label filter, the top-3 ungrounded candidates are used.
+
+The `kg_context` is attached to each `location_data` for use in Stage 2.
 
 ---
 
-### **Step 1.3: Retrieve Contextual Data**
+## Stage 2: Filtering Relevant Information
 
-**Main Function:** `get_contextual_data_for_locations(geocoded_locations, connection, maps_client, forecast_hours)`
-- **Location:** `get_flood_context.py:500-542`
-- **Purpose:** Orchestrate retrieval of all flood-related data
-- **Input:** Geocoded locations, DB connection, forecast hours
-- **Output:** Complete contextual data for each location
+**File**: `select_function.py` > `select_relevant_context()`
 
-**For each location, calls 5 sub-functions:**
+### Step 1 — Intent Analysis
 
-#### **1.3.1: Get County Information**
-**Function:** `get_county_info(connection, lat, lon)`
-- **Location:** `get_flood_context.py:272-292`
-- **Technology:** PostgreSQL + PostGIS spatial query
-- **Purpose:** Find which county contains the coordinates
-- **Query Used:**
-```sql
-SELECT c.fips_county_code, c.County, s.State, c.areaSQMI
-FROM flai.TCLCounties c
-JOIN flai.TCLStates s ON c.idState = s.idState
-WHERE ST_Intersects(c.geometry, ST_Transform(ST_SetSRID(ST_MakePoint(lon, lat), 4326), 5070))
+**Function**: `analyze_query_intent()`
+**Service**: OpenAI GPT-4o
+
+Determines which data types the user's query needs:
+
+| Intent Flag | Triggered By |
+|-------------|-------------|
+| `needs_precipitation_forecast` | "will it rain", "forecast", "future weather" |
+| `needs_precipitation_history` | "rainfall history", "past precipitation" |
+| `needs_flood_history` | "flood events", "past floods", "history" |
+| `needs_svi_data` | "vulnerability", "demographics", "poverty" |
+| `needs_river_gauges` | "river level", "streamflow", "water height" |
+| `needs_infrastructure` | "hospitals", "schools", "shelters" |
+| `needs_land_cover` | "terrain", "vegetation", "urban areas" |
+| `needs_county_info` | "county", "population", "area" |
+
+Also extracts flood event filters: `max_events`, `max_distance_miles`, `recent_only`.
+
+### Step 2 — Knowledge Graph Path
+
+Reads `kg_context` from location data and logs:
+- Extracted concepts
+- Matched ontology classes
+- Evidence leaf nodes (label, parent, grounded status)
+- Graph paths
+
+Passes `kg_context` through to filtered output so the LLM can use it.
+
+### Per-Location Data Filtering
+
+For each location, data types are included or excluded based on intent:
+
 ```
-- **Output:**
-```json
-{
-  "fips_code": "01125",
-  "county_name": "Tuscaloosa",
-  "state_name": "Alabama",
-  "area_sqmi": 1335.22
-}
-```
+Intent says needs_flood_history = true?
+    YES → include flood_event_history
+     NO → exclude flood_event_history
 
-#### **1.3.2: Get Precipitation History**
-**Function:** `get_precipitation_history(connection, fips_code)`
-- **Location:** `get_flood_context.py:295-309`
-- **Purpose:** Retrieve monthly precipitation data for the county
-- **Query Used:**
-```sql
-SELECT year, month, totalPrecipitation_in
-FROM flai.TBLMonthlyPrecipitation
-WHERE fips_county_code = '01125'
-ORDER BY year, month
-```
-- **Output:**
-```json
-[
-  {"year": 2020, "month": 1, "precipitation_in": 5.2},
-  {"year": 2020, "month": 2, "precipitation_in": 4.8},
-  ...
-]
+(same logic for each data type)
 ```
 
-#### **1.3.3: Get Precipitation Forecast** (if requested)
-**Function:** `get_precipitation_forecast(maps_client, lat, lon, hours)`
-- **Location:** `get_flood_context.py:419-497`
-- **Technology:** Google Maps Weather API
-- **Purpose:** Get hourly precipitation forecast
-- **API Endpoint:** `https://weather.googleapis.com/v1/forecast/hours:lookup`
-- **Output:**
-```json
-[
-  {
-    "time": "2025-01-15T14:00:00Z",
-    "precipitation_probability": 25.0,
-    "precipitation_amount_mm": 0.5,
-    "precipitation_amount_in": 0.02,
-    "weather_condition": "Partly Cloudy"
-  },
-  ...
-]
-```
+**Advanced filtering for flood events** (`filter_flood_events()`):
+1. Sort by date (recent first) if `recent_only = true`
+2. Filter by `max_distance_miles`
+3. Limit to `max_events` count
 
-#### **1.3.4: Get Flood Event History**
-**Function:** `get_flood_history(connection, fips_code, maps_client, user_lat, user_lon)`
-- **Location:** `get_flood_context.py:312-372`
-- **Purpose:** Retrieve historical flood events, sorted by distance
-- **Technology:** PostgreSQL + PostGIS + Google Maps Reverse Geocoding
-- **Query Used:**
-```sql
-SELECT
-    et.EventType,
-    e.beginDate,
-    e.warning_zone,
-    c.County,
-    ST_Y(e.geometry) AS latitude,
-    ST_X(e.geometry) AS longitude,
-    ST_Distance(
-        e.geometry::geography,
-        ST_SetSRID(ST_MakePoint(user_lon, user_lat), 4326)::geography
-    ) as distance_meters
-FROM flai.TBLFloodEvents e
-JOIN flai.TCLEventTypes et ON e.idEventType = et.idEventType
-LEFT JOIN flai.TCLCounties c ON e.fips_county_code = c.fips_county_code
-WHERE e.fips_county_code = '01125'
-ORDER BY distance_meters ASC
-```
-- **Output:**
-```json
-[
-  {
-    "type": "Flash Flood",
-    "date": "2021-03-15",
-    "distance_from_query_point_miles": 0.52,
-    "warning_zone": "ALZ023",
-    "county": "Tuscaloosa",
-    "location": {"latitude": 33.2104, "longitude": -87.5698},
-    "nearest_address": "1234 Main St, Tuscaloosa, AL 35401"
-  },
-  ...
-]
-```
+**Advanced filtering for SVI** (`filter_svi_variables()`):
+- Uses GPT-4o to identify which SVI themes/variables are relevant to the specific query
+- Filters the SVI data to include only matched items
+- Threshold-based inclusion (default: 0.3)
 
-#### **1.3.5: Get Social Vulnerability Index (SVI) Data**
-**Function:** `get_svi_data(connection, fips_code, release_year=2022)`
-- **Location:** `get_flood_context.py:375-416`
-- **Purpose:** Retrieve SVI rankings and all 16 variables
-- **Query Used:**
-```sql
-SELECT
-    s.overallNational,
-    s.overallState,
-    t.Theme,
-    v.SVIVariable,
-    s.SVIValue
-FROM flai.TBLSVI s
-JOIN flai.TCLSVIThemes t ON s.idSVITheme = t.idSVITheme
-LEFT JOIN flai.TCLSVIVariables v ON s.idSVIVariable = v.idSVIVariable
-WHERE s.fips_county_code = '01125' AND s.release_year = 2022
-```
-- **Output:**
-```json
-{
-  "release_year": 2022,
-  "overall_ranking": {
-    "national": 0.75,
-    "state": 0.62
-  },
-  "themes": {
-    "Socioeconomic Status": 0.80,
-    "Household Characteristics": 0.65,
-    "Racial & Ethnic Minority Status": 0.55,
-    "Housing Type & Transportation": 0.70
-  },
-  "variables": {
-    "Below 150% Poverty": 0.78,
-    "Unemployed": 0.45,
-    "Housing Cost Burden": 0.62,
-    "No High School Diploma": 0.71,
-    "No Health Insurance": 0.56,
-    "Aged 65 & Older": 0.34,
-    "Aged 17 & Younger": 0.52,
-    "Civilian with a Disability": 0.48,
-    "Single-Parent Households": 0.68,
-    "English Language Proficiency": 0.23,
-    "Racial & Ethnic Minority Status": 0.55,
-    "Multi-Unit Structures": 0.41,
-    "Mobile Homes": 0.59,
-    "Crowding": 0.27,
-    "No Vehicle": 0.65,
-    "Group Quarters": 0.31
-  }
-}
-```
+**KG context inclusion**: Always included in filtered output (not intent-dependent).
 
----
-
-### **Stage 1 Output: Full Retrieval Data**
-
-After Step 1.3 completes, the system has:
-
-```json
-[
-  {
-    "input_location": {
-      "name": "Tuscaloosa, Alabama",
-      "formatted_address": "Tuscaloosa, AL, USA",
-      "latitude": 33.2098,
-      "longitude": -87.5692
-    },
-    "county_data": { /* County info */ },
-    "precipitation_history": [ /* Monthly data */ ],
-    "precipitation_forecast": [ /* Hourly forecast if requested */ ],
-    "flood_event_history": [ /* All flood events, sorted by distance */ ],
-    "social_vulnerability_index": { /* All 16 SVI variables + themes */ }
-  }
-]
-```
-
-**Problem:** This is a LOT of data (potentially thousands of tokens). We need to filter it!
-
----
-
-## STAGE 2: INTELLIGENT FILTERING (select_function.py)
-
-**Main Function:** `select_relevant_context(retrieval_results, user_query, openai_api_key)`
-- **Location:** `select_function.py:281-358`
-- **Purpose:** Filter retrieval results to include only relevant information
-- **Technology:** GPT-4o + OpenAI Embeddings (text-embedding-3-large)
-- **Input:** Full retrieval results, user query
-- **Output:** Filtered context with only relevant data
-
----
-
-### **Step 2.1: Analyze Query Intent**
-
-**Function:** `analyze_query_intent(query, openai_api_key)`
-- **Location:** `select_function.py:31-111`
-- **Purpose:** Determine what types of data the user needs
-- **Technology:** GPT-4o with JSON mode
-- **Input:** User query
-- **Output:** Intent analysis with boolean flags and filters
-
-**Example:**
-```python
-Query: "Why is Tuscaloosa vulnerable to flooding?"
-
-Output: {
-  "needs_precipitation_forecast": false,
-  "needs_precipitation_history": false,
-  "needs_flood_history": true,
-  "needs_svi_data": true,  # ← "Why" triggers SVI
-  "needs_county_info": true,
-  "flood_event_filters": {
-    "max_events": 10,
-    "max_distance_miles": null,
-    "recent_only": false
-  },
-  "svi_relevance_threshold": 0.3
-}
-```
-
-**GPT-4o Decision Logic:**
-- Query contains "why" or "vulnerable" → `needs_svi_data: true`
-- Query mentions "forecast" or "next X hours" → `needs_precipitation_forecast: true`
-- Query mentions "history" or "past" → `needs_flood_history: true`
-- Query mentions demographics/poverty → `needs_svi_data: true`
-
----
-
-### **Step 2.2: Filter Flood Events**
-
-**Function:** `filter_flood_events(flood_events, filters)`
-- **Location:** `select_function.py:241-278`
-- **Purpose:** Apply distance and count limits to flood events
-- **Input:** Full list of flood events, filter criteria
-- **Output:** Filtered list
-
-**Example:**
-```python
-Input: 127 flood events (all in county)
-Filters: {"max_events": 10, "max_distance_miles": null}
-
-Process:
-1. Events already sorted by distance (from Stage 1)
-2. Limit to max_events: 127 → 10 events
-
-Output: 10 nearest flood events
-```
-
----
-
-### **Step 2.3: Filter SVI Variables (Semantic Filtering)**
-
-**Function:** `filter_svi_variables(svi_data, query, openai_api_key, threshold)`
-- **Location:** `select_function.py:155-238`
-- **Purpose:** Keep only SVI variables relevant to the query
-- **Technology:** OpenAI Embeddings (text-embedding-3-large) + Cosine Similarity
-- **Input:** All 16 SVI variables, user query, threshold (default 0.3)
-- **Output:** Filtered SVI variables
-
-**Helper Function 1:** `load_svi_context()`
-- **Location:** `select_function.py:18-25`
-- **Purpose:** Load SVI description file for semantic understanding
-- **File:** `prompts/social_vulnerability_index.txt`
-- **Content:** Detailed description of SVI themes and variables
-
-**Helper Function 2:** `get_embeddings(texts, openai_api_key)`
-- **Location:** `select_function.py:114-137`
-- **Purpose:** Get embeddings using text-embedding-3-large
-- **Model:** `text-embedding-3-large` (3072-dimensional vectors)
-
-**Helper Function 3:** `cosine_similarity(vec1, vec2)`
-- **Location:** `select_function.py:140-152`
-- **Purpose:** Calculate similarity between two embedding vectors
-- **Formula:** `dot(v1, v2) / (||v1|| * ||v2||)`
-
-**Process:**
+### Output
 
 ```python
-Query: "Why is Tuscaloosa vulnerable to flooding?"
-
-Step 1: Load SVI Context
-  → Reads prompts/social_vulnerability_index.txt
-  → Contains descriptions of all 16 variables and 4 themes
-
-Step 2: Prepare texts for embedding
-  Variables: [
-    "Below 150% Poverty: [SVI context description]",
-    "Unemployed: [SVI context description]",
-    "Housing Cost Burden: [SVI context description]",
-    ...all 16 variables...
-  ]
-
-  Query: "Query: Why is Tuscaloosa vulnerable to flooding?\n\nContext: [SVI context]"
-
-Step 3: Get embeddings from OpenAI
-  → Embeds query + 16 variable descriptions
-  → Returns 17 embedding vectors (each 3072-dimensional)
-
-Step 4: Calculate cosine similarity for each variable
-  Similarities:
-    - "Below 150% Poverty": 0.65 ✓ (above threshold)
-    - "Unemployed": 0.42 ✓
-    - "Housing Cost Burden": 0.38 ✓
-    - "No High School Diploma": 0.51 ✓
-    - "No Health Insurance": 0.45 ✓
-    - "Aged 65 & Older": 0.28 ✗ (below 0.3 threshold)
-    - "Aged 17 & Younger": 0.25 ✗
-    - "Civilian with a Disability": 0.47 ✓
-    - "Single-Parent Households": 0.39 ✓
-    - "English Language Proficiency": 0.18 ✗
-    - "Racial & Ethnic Minority Status": 0.55 ✓
-    - "Multi-Unit Structures": 0.22 ✗
-    - "Mobile Homes": 0.56 ✓
-    - "Crowding": 0.33 ✓
-    - "No Vehicle": 0.62 ✓
-    - "Group Quarters": 0.19 ✗
-
-Step 5: Filter by threshold (0.3)
-  Kept: 11/16 variables
-
-Output: {
-  "variables": {
-    "Below 150% Poverty": 0.78,
-    "Unemployed": 0.45,
-    "Housing Cost Burden": 0.62,
-    "No High School Diploma": 0.71,
-    "No Health Insurance": 0.56,
-    "Civilian with a Disability": 0.48,
-    "Single-Parent Households": 0.68,
-    "Racial & Ethnic Minority Status": 0.55,
-    "Mobile Homes": 0.59,
-    "Crowding": 0.27,
-    "No Vehicle": 0.65
-  }
-}
-```
-
-**Why this matters:**
-- Original: 16 variables × many tokens = too much context
-- Filtered: 11 relevant variables = focused context for LLM
-- Removes irrelevant variables like "Aged 17 & Younger" for vulnerability query
-
----
-
-### **Stage 2 Output: Filtered Context**
-
-```json
 {
-  "query": "Why is Tuscaloosa vulnerable to flooding?",
-  "intent_analysis": {
-    "needs_precipitation_forecast": false,
-    "needs_precipitation_history": false,
-    "needs_flood_history": true,
-    "needs_svi_data": true,
-    "needs_county_info": true,
-    "flood_event_filters": {"max_events": 10, ...},
-    "svi_relevance_threshold": 0.3
-  },
-  "filtered_data": [
-    {
-      "input_location": {...},
-      "county_data": {...},
-      "flood_event_history": [ /* Only 10 nearest events */ ],
-      "social_vulnerability_index": {
-        "variables": { /* Only 11 relevant variables */ }
-      }
-      // NOTE: No precipitation_history or precipitation_forecast
-      // because needs_precipitation_* were false
-    }
-  ]
+    "query": "...",
+    "intent_analysis": { ... },
+    "filtered_data": [
+        {
+            "input_location": { ... },
+            "status": "...",
+            "county_data": { ... },          # if needed
+            "precipitation_history": [...],   # if needed
+            "flood_event_history": [...],     # if needed
+            "kg_context": { ... }             # always included
+            # ... other data types as needed
+        }
+    ]
 }
 ```
 
 ---
 
-## STAGE 3: ANSWER GENERATION (get_flood_context.py)
+## Stage 3: Generating Answer
 
-**Function:** `generate_llm_answer(user_query, filtered_context, openai_api_key)`
-- **Location:** `get_flood_context.py:548-597`
-- **Purpose:** Generate natural language answer using GPT-4o
-- **Technology:** GPT-4o
-- **Input:** User query, filtered context
-- **Output:** Natural language answer
+**Function**: `generate_llm_answer()` in `get_flood_context.py`
+**Service**: OpenAI GPT-4o (temperature: 0.1)
 
-**System Prompt:**
-```
-You are an expert flood information assistant. You have access to flood-related data including:
-- Precipitation forecasts and historical data
-- Historical flood events with locations and dates
-- Social Vulnerability Index (SVI) data indicating community risk factors
-- County-level geographic information
+### System Prompt
 
-Your task is to provide clear, accurate, and helpful answers based on the provided data.
-If the data doesn't contain enough information to fully answer the question, acknowledge what you can answer and what information is missing.
-Always cite specific data points when making claims.
-```
+Defines the LLM role as an "expert flood information assistant" with instructions to:
+- Cite specific data points
+- Start with timezone information
+- Follow formatting rules based on query_unit
 
-**User Prompt:**
-```
-User Question: Why is Tuscaloosa vulnerable to flooding?
+### Formatting Rules
 
-Available Data:
-{
-  "filtered_data": [
-    {
-      "county_data": {...},
-      "flood_event_history": [10 events],
-      "social_vulnerability_index": {
-        "variables": {11 relevant variables}
-      }
-    }
-  ]
-}
+| query_unit | Format |
+|-----------|--------|
+| `hours` | List each hour individually with temp, probability, amount |
+| `days` | Group by day with daily summaries and totals |
+| `weeks` | Weekly overview with trends and total precipitation |
+| `None` | General formatting |
 
-Please provide a comprehensive answer to the user's question based on the available data above.
-Structure your response clearly and include specific numbers, dates, and locations when relevant.
-```
+### Input to LLM
 
-**Example Output:**
-```
-Tuscaloosa, Alabama is vulnerable to flooding due to several factors:
+- System prompt with role and formatting instructions
+- User's original question
+- Serialized `filtered_data` as JSON string
 
-Historical Flood Risk:
-Tuscaloosa County (FIPS: 01125) has experienced 127 historical flood events. The 10 nearest events to your query location show a pattern of both flash floods and general flooding, with the closest event occurring just 0.52 miles away on March 15, 2021.
+### Output
 
-Social Vulnerability Factors:
-The county shows elevated vulnerability in several areas (2022 SVI data):
-- Economic Hardship: 78% ranking for poverty (below 150% poverty line) and 62% for housing cost burden indicate many residents may struggle to prepare for or recover from floods
-- Education: 71% ranking for lack of high school diploma may limit awareness and preparedness
-- Housing Vulnerability: Mobile homes (59% ranking) are particularly susceptible to flood damage
-- Transportation Access: 65% ranking for households without vehicles makes evacuation difficult
-
-These socioeconomic factors mean that even with the same flood risk, Tuscaloosa's population faces greater challenges in flood preparation, evacuation, and recovery compared to less vulnerable communities.
-```
+Natural language answer string returned to the caller.
 
 ---
 
-## FINAL OUTPUT
+## Output Formatting
 
-The system returns a complete result object:
+### CLI (`--format text`, default)
 
-```json
-{
-  "query": "Why is Tuscaloosa vulnerable to flooding?",
-  "answer": "[Natural language answer from GPT-4o]",
-  "filtered_context": {
-    "intent_analysis": {...},
-    "filtered_data": [...]
-  },
-  "full_retrieval_data": [...]
-}
-```
+**Function**: `format_result_readable()`
 
-The user sees:
-```
-======================================================================
-FINAL ANSWER
-======================================================================
+Prints sections:
+1. **QUERY** — the original question
+2. **ANSWER** — the LLM-generated response
+3. **LOCATION** — geocoded location details
+4. **KNOWLEDGE GRAPH CONTEXT** — concepts, matched classes, evidence, graph paths
+5. **PIPELINE LOG** — Stage 1 (Retrieval) and Stage 2 (Filtering) steps
 
-Question: Why is Tuscaloosa vulnerable to flooding?
+### API (`--format json`)
 
-[Natural language answer]
-
-======================================================================
-
-Save detailed results to file? (y/n):
-```
+Returns the full result dictionary as JSON, consumed by `server.js` and forwarded to the frontend.
 
 ---
 
-## Summary Table: Functions by Stage
+## External Services
 
-| Stage | Step | Function Name | File | Lines | Technology |
-|-------|------|---------------|------|-------|------------|
-| **1** | 1.1 | `extract_precipitation_time_request()` | get_flood_context.py | 93-152 | GPT-4o |
-| **1** | 1.2 | `extract_locations()` | get_flood_context.py | 155-203 | GPT-4o |
-| **1** | 1.2 | `extract_coordinates()` | get_flood_context.py | 206-247 | Google Geocoding |
-| **1** | 1.3 | `get_contextual_data_for_locations()` | get_flood_context.py | 500-542 | Orchestrator |
-| **1** | 1.3.1 | `get_county_info()` | get_flood_context.py | 272-292 | PostgreSQL+PostGIS |
-| **1** | 1.3.2 | `get_precipitation_history()` | get_flood_context.py | 295-309 | PostgreSQL |
-| **1** | 1.3.3 | `get_precipitation_forecast()` | get_flood_context.py | 419-497 | Google Weather API |
-| **1** | 1.3.4 | `get_flood_history()` | get_flood_context.py | 312-372 | PostgreSQL+PostGIS+Geocoding |
-| **1** | 1.3.5 | `get_svi_data()` | get_flood_context.py | 375-416 | PostgreSQL |
-| **2** | 2.1 | `analyze_query_intent()` | select_function.py | 31-111 | GPT-4o |
-| **2** | 2.2 | `filter_flood_events()` | select_function.py | 241-278 | Python logic |
-| **2** | 2.3 | `filter_svi_variables()` | select_function.py | 155-238 | Embeddings+Cosine |
-| **2** | 2.3 | `get_embeddings()` | select_function.py | 114-137 | text-embedding-3-large |
-| **2** | 2.3 | `cosine_similarity()` | select_function.py | 140-152 | NumPy |
-| **2** | - | `select_relevant_context()` | select_function.py | 281-358 | Orchestrator |
-| **3** | 3.1 | `generate_llm_answer()` | get_flood_context.py | 548-597 | GPT-4o |
+| Service | Used For | Called By |
+|---------|---------|-----------|
+| **OpenAI GPT-4o** | Location extraction, forecast detection, concept extraction, intent analysis, SVI filtering, answer generation | Multiple functions |
+| **OpenAI Embeddings** (text-embedding-3-large) | KG concept matching, leaf node search | `kg_router.py` |
+| **Google Geocoding API** | Address → coordinates, coordinates → address | `GoogleMapsClient` |
+| **Google Timezone API** | Local timezone lookup | `GoogleMapsClient` |
+| **Google Weather API** | Hourly precipitation forecast | `GoogleMapsClient` |
+| **PostgreSQL + PostGIS** | County info, precipitation history, flood events, SVI, river gauges, infrastructure, land cover | `get_flood_context.py` |
+| **FAISS** | Vector similarity search for ontology and leaf nodes | `kg_router.py` |
 
 ---
 
-## Key Technologies Used
+## Error Handling & Fallbacks
 
-1. **OpenAI GPT-4o**: Query understanding, intent analysis, answer generation
-2. **OpenAI text-embedding-3-large**: Semantic similarity for SVI filtering
-3. **Google Maps Geocoding API**: Convert addresses to coordinates
-4. **Google Maps Weather API**: Hourly precipitation forecasts
-5. **PostgreSQL**: Store flood events, SVI data, precipitation history
-6. **PostGIS**: Spatial queries (ST_Intersects, ST_Distance)
-7. **NumPy**: Vector similarity calculations
-8. **Python**: Orchestration and data processing
-
----
-
-## Token Efficiency Strategy
-
-**Without filtering (Stage 2):**
-- 127 flood events × ~200 tokens each = 25,400 tokens
-- 16 SVI variables × ~50 tokens each = 800 tokens
-- Monthly precipitation history = ~2,000 tokens
-- **Total: ~28,000+ tokens** (exceeds many context windows!)
-
-**With intelligent filtering:**
-- 10 flood events × ~200 tokens = 2,000 tokens
-- 11 relevant SVI variables × ~50 tokens = 550 tokens
-- No precipitation history (not needed for "why vulnerable" query)
-- **Total: ~3,000 tokens** (9× reduction!)
-
-This allows the system to handle complex queries efficiently while staying within LLM context limits.
+| Scenario | Behavior |
+|----------|----------|
+| Database connection failure | Continues without DB; some data will be missing |
+| No locations extracted | Returns error message asking user to specify a location |
+| Location not in a known county | Status set to "No county found"; DB-dependent data skipped |
+| Google Maps API error | Reverse geocoding returns "N/A"; continues |
+| FAISS index files missing | KG retrieval skipped with warning |
+| No grounded leaf node evidence | Falls back to top-3 ungrounded candidates |
+| LLM answer generation failure | Returns `None`; pipeline log records failure |
 
 ---
 
-## End of Documentation
+## Key Files
+
+| File | Purpose |
+|------|---------|
+| `server.js` | Express API server, POST /api/chat endpoint |
+| `AI_assistance_map/get_flood_context.py` | Main pipeline orchestrator (stages 1 & 3) |
+| `AI_assistance_map/select_function.py` | Intent analysis & data filtering (stage 2) |
+| `AI_assistance_map/kg/kg_router.py` | Knowledge graph retrieval |
+| `AI_assistance_map/kg/build_kg_indices.py` | FAISS index builder |
+| `AI_assistance_map/kg/final_ontology.ttl` | RDF/OWL flood ontology |
+| `AI_assistance_map/kg/all_leaf_gov_docu.json` | 147 government document leaf nodes |

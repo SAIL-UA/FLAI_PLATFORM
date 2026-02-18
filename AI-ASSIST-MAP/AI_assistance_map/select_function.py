@@ -8,7 +8,6 @@ from the flood context retrieval results, preparing focused data for LLM process
 
 import json
 import os
-import numpy as np
 from dotenv import load_dotenv
 import openai
 from typing import Dict, List, Any
@@ -121,43 +120,13 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
     print("Using default intent due to analysis error.", file=sys.stderr)
     return default_intent
 
-# --- Helper Functions for Semantic Filtering ---
-
-def get_embedding(text, openai_api_key, model="text-embedding-3-small"):
-    """
-    Get the embedding for a text string using OpenAI's API.
-    """
-    try:
-        client = openai.OpenAI(api_key=openai_api_key)
-        response = client.embeddings.create(
-            input=text.replace("\n", " "),
-            model=model
-        )
-        return response.data[0].embedding
-    except Exception as e:
-        print(f"Error getting embedding: {e}", file=sys.stderr)
-        return []
-
-def cosine_similarity(v1, v2):
-    """
-    Calculate the cosine similarity between two vectors.
-    """
-    if not v1 or not v2:
-        return 0.0
-    try:
-        dot_product = np.dot(v1, v2)
-        norm_v1 = np.linalg.norm(v1)
-        norm_v2 = np.linalg.norm(v2)
-        if norm_v1 == 0 or norm_v2 == 0:
-            return 0.0
-        return dot_product / (norm_v1 * norm_v2)
-    except Exception as e:
-        print(f"Error calculating cosine similarity: {e}", file=sys.stderr)
-        return 0.0
+# --- Helper Function for SVI Filtering ---
 
 def filter_svi_variables(svi_data, user_query, openai_api_key, threshold=0.3):
     """
-    Filters SVI variables based on semantic similarity to the user query.
+    Filters SVI themes and variables using a single GPT-4o call to determine
+    which are relevant to the user's query. The threshold parameter is kept
+    for backward compatibility but is not used (GPT-4o decides relevance directly).
     """
     if not svi_data:
         return {}
@@ -169,42 +138,69 @@ def filter_svi_variables(svi_data, user_query, openai_api_key, threshold=0.3):
         "variables": {}
     }
 
-    # If the query is very general about "vulnerability" or "demographics",
-    # we might want to keep most high-level themes.
-    # For specific queries, we filter more aggressively.
-    
-    # Get query embedding once
-    query_embedding = get_embedding(user_query, openai_api_key)
-    if not query_embedding:
-        print("Warning: Could not get query embedding. returning full SVI data.", file=sys.stderr)
-        return svi_data
+    available_themes = list(svi_data.get("themes", {}).keys())
+    available_variables = list(svi_data.get("variables", {}).keys())
 
-    # Filter Themes
-    if svi_data.get("themes"):
-        for theme, value in svi_data["themes"].items():
-            # Create a descriptive string for the theme
-            theme_text = f"Social Vulnerability Theme: {theme}"
-            theme_embedding = get_embedding(theme_text, openai_api_key)
-            similarity = cosine_similarity(query_embedding, theme_embedding)
-            
-            if similarity >= threshold:
+    if not available_themes and not available_variables:
+        return filtered_svi
+
+    try:
+        client = openai.OpenAI(api_key=openai_api_key)
+
+        svi_context_snippet = SVI_CONTEXT[:1500] if SVI_CONTEXT else ""
+
+        prompt = f"""You are an expert at determining which Social Vulnerability Index (SVI) data is relevant to a user's flood-related query.
+
+{f"Background on SVI:{chr(10)}{svi_context_snippet}{chr(10)}" if svi_context_snippet else ""}
+The user asked: "{user_query}"
+
+Available SVI themes: {json.dumps(available_themes)}
+Available SVI variables: {json.dumps(available_variables)}
+
+Determine which themes and variables are relevant to answering the user's query.
+- For general queries about vulnerability, demographics, or community risk, include most themes and variables.
+- For specific queries (e.g., about transportation, poverty, housing), only include directly relevant ones.
+- If the query has nothing to do with social vulnerability, return empty lists.
+
+Return JSON:
+{{
+    "relevant_themes": ["theme1", "theme2"],
+    "relevant_variables": ["var1", "var2"]
+}}
+
+Only include themes/variables from the available lists above."""
+
+        response = client.chat.completions.create(
+            model="gpt-4o",
+            messages=[
+                {"role": "system", "content": "You select relevant SVI data for flood-related queries."},
+                {"role": "user", "content": prompt}
+            ],
+            response_format={"type": "json_object"},
+            timeout=15.0
+        )
+
+        result = json.loads(response.choices[0].message.content)
+
+        relevant_themes = set(result.get("relevant_themes", []))
+        relevant_variables = set(result.get("relevant_variables", []))
+
+        for theme, value in svi_data.get("themes", {}).items():
+            if theme in relevant_themes:
                 filtered_svi["themes"][theme] = value
-                # print(f"  - Keeping theme '{theme}' (similarity: {similarity:.2f})", file=sys.stderr)
 
-    # Filter Variables
-    if svi_data.get("variables"):
-        for var_name, value in svi_data["variables"].items():
-            # Create a descriptive string for the variable (using SVI context if possible)
-            # We append the variable name to give it context
-            var_text = f"Social Vulnerability Variable: {var_name}"
-            var_embedding = get_embedding(var_text, openai_api_key)
-            similarity = cosine_similarity(query_embedding, var_embedding)
-            
-            if similarity >= threshold:
+        for var_name, value in svi_data.get("variables", {}).items():
+            if var_name in relevant_variables:
                 filtered_svi["variables"][var_name] = value
-                # print(f"  - Keeping variable '{var_name}' (similarity: {similarity:.2f})", file=sys.stderr)
-    
-    return filtered_svi
+
+        print(f"  - GPT-4o selected {len(filtered_svi['themes'])}/{len(available_themes)} themes, "
+              f"{len(filtered_svi['variables'])}/{len(available_variables)} variables.", file=sys.stderr)
+
+        return filtered_svi
+
+    except Exception as e:
+        print(f"Error in GPT-4o SVI filtering, returning full SVI data: {e}", file=sys.stderr)
+        return svi_data
 
 def filter_flood_events(flood_events, filters):
     """
@@ -254,8 +250,31 @@ def select_relevant_context(retrieval_results: List[Dict[str, Any]], user_query:
     print(f"  - Needs Land Cover: {intent.get('needs_land_cover')}", file=sys.stderr)
     print(f"  - Needs County Info: {intent.get('needs_county_info')}", file=sys.stderr)
 
+    # Step 2: Knowledge Graph context
+    # Extract kg_context (query-level, same for all locations)
+    kg_context = None
+    for loc in retrieval_results:
+        if "kg_context" in loc:
+            kg_context = loc["kg_context"]
+            break
+
+    print(f"\n[Step 2] Knowledge Graph Path...", file=sys.stderr)
+    if kg_context and kg_context.get("matched_classes"):
+        print(f"  Concepts: {kg_context.get('concepts', [])}", file=sys.stderr)
+        print(f"  Matched classes: {[c['label'] for c in kg_context['matched_classes']]}", file=sys.stderr)
+        if kg_context.get("evidence"):
+            print(f"  Evidence leaf nodes: {len(kg_context['evidence'])}", file=sys.stderr)
+            for ev in kg_context["evidence"]:
+                print(f"    - {ev['label']} (parent: {ev['parent_label']}, grounded: {ev.get('grounded', False)})", file=sys.stderr)
+        if kg_context.get("graph_paths"):
+            print(f"  Graph paths:", file=sys.stderr)
+            for path in kg_context["graph_paths"]:
+                print(f"    - {path}", file=sys.stderr)
+    else:
+        print("  No relevant ontology classes matched.", file=sys.stderr)
+
     filtered_results = []
-    step_counter = 1 # Start step numbering for filtering
+    step_counter = 2  # Start after Step 1 (intent) and Step 2 (KG)
 
     for i, location_data in enumerate(retrieval_results):
         # Basic check for valid location data structure
@@ -275,6 +294,9 @@ def select_relevant_context(retrieval_results: List[Dict[str, Any]], user_query:
                  if intent.get('needs_precipitation_forecast') and "precipitation_forecast" in location_data:
                      filtered_location["precipitation_forecast"] = location_data["precipitation_forecast"]
                      print("  - Included precipitation forecast (county independent).", file=sys.stderr)
+                 if "kg_context" in location_data:
+                     filtered_location["kg_context"] = location_data["kg_context"]
+                     print("  - Included knowledge graph context.", file=sys.stderr)
                  filtered_results.append(filtered_location)
                  print(f"  - Skipping further data for {location_name} due to status: {location_data['status']}", file=sys.stderr)
                  continue # Skip DB-dependent data for this location
@@ -336,6 +358,11 @@ def select_relevant_context(retrieval_results: List[Dict[str, Any]], user_query:
 
             else:
                  print("  - No SVI data was available to filter.", file=sys.stderr)
+
+        # Always include KG context if available (not DB-dependent)
+        if "kg_context" in location_data:
+            filtered_location["kg_context"] = location_data["kg_context"]
+            print("  - Included knowledge graph context.", file=sys.stderr)
 
         filtered_results.append(filtered_location)
 

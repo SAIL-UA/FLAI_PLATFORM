@@ -1,11 +1,127 @@
-import React from 'react';
+import React, { useState } from 'react';
 // MessageList.tsx
 
-import { Bot, User } from 'lucide-react';
-import { MessageListProps } from './types';
+import { Bot, User, ChevronDown, ChevronRight } from 'lucide-react';
+import { MessageListProps, PipelineLog } from './types';
 import { formatUrlsAsHtml, formatSourcesAsHtml } from '../utils.js';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+
+function ProcessLog({ log, isDarkMode, messageId }: { log: PipelineLog; isDarkMode: boolean; messageId: string }) {
+  const [isOpen, setIsOpen] = useState(false);
+  const [expandedStages, setExpandedStages] = useState<Record<number, boolean>>(() => {
+    // Default all stages to expanded
+    const init: Record<number, boolean> = {};
+    log.stages.forEach((_, i) => { init[i] = true; });
+    return init;
+  });
+
+  const toggleStage = (idx: number) => {
+    setExpandedStages(prev => ({ ...prev, [idx]: !prev[idx] }));
+  };
+
+  return (
+    <div className={`mt-3 text-xs rounded border ${
+      isDarkMode
+        ? 'border-gray-600 bg-gray-800/50'
+        : 'border-gray-300 bg-gray-50'
+    }`}>
+      <button
+        onClick={() => setIsOpen(!isOpen)}
+        className={`w-full flex items-center gap-1.5 px-3 py-2 font-medium transition-colors ${
+          isDarkMode
+            ? 'text-gray-300 hover:text-gray-100'
+            : 'text-gray-600 hover:text-gray-900'
+        }`}
+      >
+        {isOpen ? <ChevronDown className="h-3.5 w-3.5" /> : <ChevronRight className="h-3.5 w-3.5" />}
+        Process Log
+      </button>
+
+      {isOpen && (
+        <div className={`px-3 pb-3 space-y-2 border-t ${
+          isDarkMode ? 'border-gray-600' : 'border-gray-200'
+        }`}>
+          {log.stages.map((stage, stageIdx) => (
+            <div key={stageIdx} className="pt-2">
+              <button
+                onClick={() => toggleStage(stageIdx)}
+                className={`flex items-center gap-1.5 font-semibold mb-1 ${
+                  isDarkMode ? 'text-blue-400' : 'text-blue-600'
+                }`}
+              >
+                {expandedStages[stageIdx] ? <ChevronDown className="h-3 w-3" /> : <ChevronRight className="h-3 w-3" />}
+                {stage.name}
+              </button>
+
+              {expandedStages[stageIdx] && (
+                <div className="ml-4 space-y-1.5">
+                  {stage.steps.map((step, stepIdx) => (
+                    <div key={stepIdx}>
+                      <div className={`font-medium ${isDarkMode ? 'text-gray-300' : 'text-gray-700'}`}>
+                        {step.label}
+                      </div>
+                      <div className={isDarkMode ? 'text-gray-400' : 'text-gray-500'}>
+                        {step.detail}
+                      </div>
+
+                      {step.concepts && step.concepts.length > 0 && (
+                        <div className={`mt-0.5 ${isDarkMode ? 'text-gray-400' : 'text-gray-500'}`}>
+                          Concepts: {step.concepts.join(', ')}
+                        </div>
+                      )}
+
+                      {step.matched_classes && step.matched_classes.length > 0 && (
+                        <div className={`mt-0.5 ${isDarkMode ? 'text-gray-400' : 'text-gray-500'}`}>
+                          Matched classes: {step.matched_classes.join(', ')}
+                        </div>
+                      )}
+
+                      {step.graph_paths && step.graph_paths.length > 0 && (
+                        <div className="mt-1 space-y-0.5">
+                          {step.graph_paths.map((path, pathIdx) => (
+                            <div
+                              key={pathIdx}
+                              className={`font-mono text-[11px] px-1.5 py-0.5 rounded ${
+                                isDarkMode
+                                  ? 'text-green-400 bg-gray-900/50'
+                                  : 'text-green-700 bg-green-50'
+                              }`}
+                            >
+                              {path}
+                            </div>
+                          ))}
+                        </div>
+                      )}
+
+                      {step.data_types && step.data_types.length > 0 && (
+                        <div className={`mt-0.5 ${isDarkMode ? 'text-gray-400' : 'text-gray-500'}`}>
+                          Data types: {step.data_types.join(', ')}
+                        </div>
+                      )}
+
+                      {step.kept && step.kept.length > 0 && (
+                        <div className={`mt-0.5 ${isDarkMode ? 'text-green-400' : 'text-green-600'}`}>
+                          Kept: {step.kept.join(', ')}
+                        </div>
+                      )}
+
+                      {step.removed && step.removed.length > 0 && (
+                        <div className={`mt-0.5 ${isDarkMode ? 'text-red-400' : 'text-red-500'}`}>
+                          Removed: {step.removed.join(', ')}
+                        </div>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
 
 export function MessageList({
   messages,
@@ -115,6 +231,13 @@ export function MessageList({
                     />
                   </div>
                 )}
+              {message.isBot && message.pipelineLog && (
+                <ProcessLog
+                  log={message.pipelineLog}
+                  isDarkMode={isDarkMode}
+                  messageId={message.id}
+                />
+              )}
             </div>
           </div>
         );

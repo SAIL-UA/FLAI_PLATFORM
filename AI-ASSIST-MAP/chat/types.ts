@@ -1,3 +1,23 @@
+export interface PipelineLogStep {
+  label: string;
+  detail: string;
+  data_types?: string[];
+  concepts?: string[];
+  matched_classes?: string[];
+  graph_paths?: string[];
+  kept?: string[];
+  removed?: string[];
+}
+
+export interface PipelineLogStage {
+  name: string;
+  steps: PipelineLogStep[];
+}
+
+export interface PipelineLog {
+  stages: PipelineLogStage[];
+}
+
 export interface Message {
   id: string;
   text: string;
@@ -5,6 +25,7 @@ export interface Message {
   timestamp: Date;
   sources?: string | string[];
   links?: string | string[];
+  pipelineLog?: PipelineLog;
 }
 
 export interface ChatPanelProps {

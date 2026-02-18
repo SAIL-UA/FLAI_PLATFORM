@@ -434,7 +434,7 @@ app.post('/api/chat', (req, res) => {
     console.log(`Executing: ${pythonExecutable} ${scriptPath}`);
     console.log(`Working Directory: ${scriptDirectory}`);
 
-    const pythonProcess = spawn(pythonExecutable, [scriptPath], {
+    const pythonProcess = spawn(pythonExecutable, [scriptPath, '--format', 'json'], {
         cwd: scriptDirectory
     });
 
