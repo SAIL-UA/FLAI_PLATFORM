@@ -52,15 +52,17 @@ docker exec -it alabama-map /bin/bash -c ".venv/bin/python3 AI_assistance_map/co
 
 ### Step C: Populate Knowledge Graph
 Populate the Neo4j database with the ontology and knowledge graph data.
+**Note:** Data is now persisted in a Docker volume (`neo4j_data`), so you only need to run this once (unless you reset the volume).
+
 ```bash
-# 1. Enter the ontology directory
-cd FLAI-ontology_construction-
+# 1. Enter the scripts directory
+cd FLAI-ontology_construction-/kg/scripts
 
 # 2. Run the population script
-python3 kg/scripts/8_populate_neo4j.py
+python3 8_populate_neo4j.py
 
 # 3. Return to root
-cd ..
+cd ../../..
 ```
 
 ### 4. Access the Platform

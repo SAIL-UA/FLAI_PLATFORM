@@ -20,7 +20,10 @@ services:
       # Allow Iframe Embedding (Attempt)
       - NEO4J_server_config_strict__validation_enabled=false
       - NEO4J_browser_allow__framing=true
+      - NEO4J_browser_allow__framing=true
       - NEO4J_dbms_security_http__strict__transport__security__preload=false
+    volumes:
+      - neo4j_data:/data
 
   ##### MILVUS #####
   etcd:
@@ -73,4 +76,6 @@ networks:
 volumes:
   etcd_data:
   minio_data:
+  minio_data:
   milvus_data:
+  neo4j_data:
