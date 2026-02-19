@@ -30,6 +30,20 @@ export interface Message {
   pdf_report_url?: string; // URL to the generated PDF report
 }
 
+export interface ExampleQuestion {
+  category: string;
+  questions: string[];
+}
+
+export interface ExampleQuestionsProps {
+  questions: ExampleQuestion[];
+  expandedCategories: Set<number>;
+  isBotResponding: boolean;
+  onToggleCategory: (index: number) => void;
+  onQuestionClick: (question: string) => void;
+  isDarkMode: boolean;
+}
+
 export interface ChatPanelProps {
   isOpen: boolean;
   onClose: () => void;
@@ -45,6 +59,9 @@ export interface MessageListProps {
 
 
 export interface ChatHeaderProps {
+  showExamples: boolean;
+  onShowExamples: () => void;
+  onShowChat: () => void;
   onClearChat: () => void;
   onClose: () => void;
   isDarkMode: boolean;

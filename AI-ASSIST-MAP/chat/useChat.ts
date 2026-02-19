@@ -5,6 +5,10 @@ export function useChat() {
   const [messages, setMessages] = useState<Message[]>([]);
   const [inputValue, setInputValue] = useState('');
   const [isBotResponding, setIsBotResponding] = useState(false);
+  const [showExamples, setShowExamples] = useState(true);
+  const [expandedCategories, setExpandedCategories] = useState<Set<number>>(
+    new Set()
+  );
   const [lastError, setLastError] = useState<string | null>(null);
 
   // New state for thinking logs
@@ -28,6 +32,13 @@ export function useChat() {
     const timeoutId = setTimeout(scrollToLastBotMessage, 100);
     return () => clearTimeout(timeoutId);
   }, [messages, isBotResponding, thinkingLogs]); // Added thinkingLogs dependency
+
+  // Hide examples effect
+  useEffect(() => {
+    if (messages.length > 0) {
+      setShowExamples(false);
+    }
+  }, [messages.length]);
 
   const handleSendMessage = async (text: string) => {
     if (!text.trim()) return;
@@ -151,6 +162,7 @@ export function useChat() {
 
   const handleClearChat = () => {
     setMessages([]);
+    setShowExamples(true);
     setLastError(null);
     setThinkingLogs([]);
   };
@@ -168,17 +180,40 @@ export function useChat() {
 
 
 
+  const handleToggleCategory = (index: number) => {
+    const newExpanded = new Set(expandedCategories);
+    if (newExpanded.has(index)) {
+      newExpanded.delete(index);
+    } else {
+      newExpanded.add(index);
+    }
+    setExpandedCategories(newExpanded);
+  };
+
+  const handleShowExamples = () => {
+    setShowExamples(true);
+  };
+
+  const handleShowChat = () => {
+    setShowExamples(false);
+  };
+
   return {
     messages,
     inputValue,
     isBotResponding,
     thinkingLogs, // Exported new state
+    showExamples,
+    expandedCategories,
     lastError,
     messagesEndRef,
     lastBotMessageRef,
     setInputValue,
     handleSendMessage,
     handleClearChat,
+    handleToggleCategory,
+    handleShowExamples,
+    handleShowChat,
     handleRetryLastMessage,
   };
 }

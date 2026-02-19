@@ -4,13 +4,18 @@ import React from 'react';
 import {
   Bot,
   RotateCcw,
+  HelpCircle,
   X,
   Moon,
   Sun,
+  MessageCircle,
 } from 'lucide-react';
 import { ChatHeaderProps } from './types';
 
 export function ChatHeader({
+  showExamples,
+  onShowExamples,
+  onShowChat,
   onClearChat,
   onClose,
   isDarkMode,
@@ -54,6 +59,37 @@ export function ChatHeader({
         className="flex items-center space-x-1 group" // ADDED: group for hover effects
         onClick={e => e.stopPropagation()}
       >
+        {!showExamples && (
+          <button
+            onClick={e => {
+              e.stopPropagation();
+              onShowExamples();
+            }}
+            className={`p-2 rounded-full transition-colors ${isDarkMode
+                ? 'hover:bg-white/10 text-gray-300'
+                : 'hover:bg-black/10 text-gray-600'
+              }`}
+            title="Show example questions"
+          >
+            {/* --- ADDED: Hover scale animation --- */}
+            <HelpCircle className="h-5 w-5 transition-transform duration-200 hover:scale-110" />
+          </button>
+        )}
+        {showExamples && (
+          <button
+            onClick={e => {
+              e.stopPropagation();
+              onShowChat();
+            }}
+            className={`p-2 rounded-full transition-colors ${isDarkMode
+                ? 'hover:bg-white/10 text-gray-300'
+                : 'hover:bg-black/10 text-gray-600'
+              }`}
+            title="Back to chat"
+          >
+            <MessageCircle className="h-5 w-5 transition-transform duration-200 hover:scale-110" />
+          </button>
+        )}
 
         <button
           onClick={e => {
