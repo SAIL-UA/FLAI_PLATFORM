@@ -431,8 +431,6 @@ app.post('/api/chat', (req, res) => {
     if (!userQuery) {
         return res.status(400).json({ error: 'Query is required in the request body.' });
     }
-    console.log(`Received chat query: "${userQuery}"`);
-
     // Setup SSE headers
     res.writeHead(200, {
         'Content-Type': 'text/event-stream',
@@ -539,6 +537,55 @@ app.post('/api/chat', (req, res) => {
 
 });
 // --- END NEW CHAT ENDPOINT ---
+
+// --- NOAA FLOOD STATUS ENDPOINT ---
+app.get('/api/noaa-flood', (req, res) => {
+    console.log("Received request for NOAA flood status data...");
+
+    const scriptDirectory = path.resolve('AI_assistance_map');
+    const scriptPath = path.resolve(scriptDirectory, 'get_alabama_flood_status.py');
+    const pythonExecutable = path.resolve('.venv', 'bin', 'python3');
+
+    const pythonProcess = spawn(pythonExecutable, [scriptPath, '--json'], {
+        cwd: scriptDirectory
+    });
+
+    let scriptOutput = '';
+    let scriptErrorBuffer = '';
+
+    pythonProcess.stdout.on('data', (data) => {
+        scriptOutput += data.toString();
+    });
+
+    pythonProcess.stderr.on('data', (data) => {
+        scriptErrorBuffer += data.toString();
+    });
+
+    pythonProcess.on('close', (code) => {
+        if (code !== 0) {
+            console.error(`Python script failed with code ${code}. Stderr: ${scriptErrorBuffer}`);
+            return res.status(500).json({ error: 'Failed to fetch NOAA flood status.' });
+        }
+
+        try {
+            const trimmedOutput = scriptOutput.trim();
+            if (!trimmedOutput) {
+                throw new Error("Empty output from NOAA flood script");
+            }
+            const result = JSON.parse(trimmedOutput);
+            res.json(result);
+        } catch (err) {
+            console.error('Error parsing NOAA flood status output:', err);
+            res.status(500).json({ error: 'Failed to parse NOAA flood status.' });
+        }
+    });
+
+    pythonProcess.on('error', (err) => {
+        console.error('Failed to spawn python for NOAA flood status:', err);
+        res.status(500).json({ error: 'Failed to start NOAA flood status script.' });
+    });
+});
+// --- END NOAA FLOOD STATUS ENDPOINT ---
 
 app.listen(port, () => {
     console.log(`Server running at http://localhost:${port}`);

@@ -76,6 +76,5 @@ networks:
 volumes:
   etcd_data:
   minio_data:
-  minio_data:
   milvus_data:
   neo4j_data:

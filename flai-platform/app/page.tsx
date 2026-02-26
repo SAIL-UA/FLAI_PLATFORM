@@ -57,24 +57,24 @@ export default function Home() {
             <CoreAiHub />
           </motion.div>
 
-          {/* Top Right: Knowledge Graph */}
+          {/* Top Right: Map Assistant */}
           <motion.div
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
             className="md:col-start-3 md:row-start-1"
           >
-            <KnowledgeGraphCard href={knowledgeGraphUrl} />
+            <AiMapCard href={mapUrl} />
           </motion.div>
 
-          {/* Bottom Left: Map Assistant */}
+          {/* Bottom Left: Knowledge Graph */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5, delay: 0.3 }}
             className="md:col-start-1 md:row-start-2"
           >
-            <AiMapCard href={mapUrl} />
+            <KnowledgeGraphCard href={knowledgeGraphUrl} />
           </motion.div>
 
           {/* Bottom Right: Infographic Generator */}
