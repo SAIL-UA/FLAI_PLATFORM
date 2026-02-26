@@ -43,6 +43,7 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
             "needs_precipitation_forecast": True, "needs_precipitation_history": True,
             "needs_flood_history": True, "needs_svi_data": True, "needs_county_info": True,
             "needs_river_gauges": True, "needs_infrastructure": True, "needs_land_cover": True,
+            "needs_elevation_data": True,
             "flood_event_filters": {"max_events": 10, "max_distance_miles": None, "recent_only": False},
             "svi_relevance_threshold": 0.3
         }
@@ -62,7 +63,8 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
         5. River Gauge Data (current/historical water levels & discharge)
         6. Critical Infrastructure (hospitals, schools, shelters, etc.)
         7. Land Cover (vegetation, developed areas, wetlands, etc.)
-        8. County info (names, area).
+        8. Elevation Data (terrain height above sea level)
+        9. County info (names, area).
 
         Analyze this query: "{query}"
 
@@ -74,6 +76,7 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
             "needs_river_gauges": boolean,
             "needs_infrastructure": boolean,
             "needs_land_cover": boolean,
+            "needs_elevation_data": boolean,
             "needs_county_info": boolean, 
             "flood_event_filters": {{"max_events": integer_or_null, "max_distance_miles": float_or_null, "recent_only": boolean}}, 
             "svi_relevance_threshold": float
@@ -86,6 +89,7 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
         - Need River Gauge for "river level"/"streamflow"/"gauge"/"water height".
         - Need Infrastructure for "hospitals"/"schools"/"facilities"/"buildings"/"assets".
         - Need Land Cover for "terrain"/"vegetation"/"urban"/"land use".
+        - Need Elevation Data for "elevation"/"height above sea level"/"terrain"/"topography"/"how high".
         - Use stricter filters for specific questions.
 
         """
@@ -248,6 +252,7 @@ def select_relevant_context(retrieval_results: List[Dict[str, Any]], user_query:
     print(f"  - Needs River Gauges: {intent.get('needs_river_gauges')}", file=sys.stderr)
     print(f"  - Needs Infrastructure: {intent.get('needs_infrastructure')}", file=sys.stderr)
     print(f"  - Needs Land Cover: {intent.get('needs_land_cover')}", file=sys.stderr)
+    print(f"  - Needs Elevation: {intent.get('needs_elevation_data')}", file=sys.stderr)
     print(f"  - Needs County Info: {intent.get('needs_county_info')}", file=sys.stderr)
 
     # Step 2: Knowledge Graph context
@@ -328,6 +333,10 @@ def select_relevant_context(retrieval_results: List[Dict[str, Any]], user_query:
             filtered_location["land_cover"] = location_data["land_cover"]
             print("  - Included land cover data.", file=sys.stderr)
 
+        if intent.get('needs_elevation_data') and "elevation_data" in location_data:
+            filtered_location["elevation_data"] = location_data["elevation_data"]
+            print("  - Included elevation data.", file=sys.stderr)
+
         if intent.get('needs_flood_history') and "flood_event_history" in location_data:
             step_counter += 1
             print(f"\n[Step {step_counter}] Filtering flood events for {location_name}...", file=sys.stderr)
@@ -363,6 +372,11 @@ def select_relevant_context(retrieval_results: List[Dict[str, Any]], user_query:
         if "kg_context" in location_data:
             filtered_location["kg_context"] = location_data["kg_context"]
             print("  - Included knowledge graph context.", file=sys.stderr)
+
+        # Always include real-time NOAA predictions if available
+        if "real_time_noaa_predictions" in location_data:
+            filtered_location["real_time_noaa_predictions"] = location_data["real_time_noaa_predictions"]
+            print("  - Included real-time NOAA predictions.", file=sys.stderr)
 
         filtered_results.append(filtered_location)
 

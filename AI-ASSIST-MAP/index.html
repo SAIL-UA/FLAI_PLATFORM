@@ -113,6 +113,37 @@
                     </div>
                 </div>
 
+                <button class="accordion-header" data-category="elevation">County Elevation</button>
+                <div class="accordion-panel">
+                    <div class="radio-group-vertical">
+                        <label class="radio-label">
+                            <input type="radio" name="elevation-metric" value="_mean" checked>
+                            <span class="radio-custom"></span>
+                            <span>Mean Elevation</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="elevation-metric" value="_median">
+                            <span class="radio-custom"></span>
+                            <span>Median Elevation</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="elevation-metric" value="_max">
+                            <span class="radio-custom"></span>
+                            <span>Max Elevation</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="elevation-metric" value="_min">
+                            <span class="radio-custom"></span>
+                            <span>Min Elevation</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="elevation-metric" value="_stdev">
+                            <span class="radio-custom"></span>
+                            <span>Std Dev (Variability)</span>
+                        </label>
+                    </div>
+                </div>
+
                 <button class="accordion-header" data-category="forecast">Precipitation Prediction</button>
                 <div class="accordion-panel">
                     <div class="control-group">
@@ -144,7 +175,25 @@
                     </div>
                 </div>
 
-
+                <button class="accordion-header" data-category="active-floods">Active Flooding (NOAA)</button>
+                <div class="accordion-panel">
+                    <div class="control-group">
+                        <label>Visible Layers</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="noaa-flood-checkbox" checked>
+                                <span class="checkbox-custom"></span>
+                                <span style="font-weight: 600; color: #d32f2f;">Active Inundation & Reaches <span
+                                        id="noaa-status-badge"
+                                        style="font-size: 0.8em; font-weight: 400; color: #666; margin-left: 4px;">(Loading...)</span></span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="control-group">
+                        <p style="font-size: 0.85em; color: #666; margin: 0;">Real-time inundation extent and at-risk
+                            river reaches from NOAA RFC.</p>
+                    </div>
+                </div>
 
                 <button class="accordion-header" data-category="gauge-history">River Gauge History</button>
                 <div class="accordion-panel">
@@ -254,6 +303,13 @@
         <h4>Land Cover %</h4>
         <div class="precip-gradient" style="background: linear-gradient(to right, #f7fcb9, #31a354);"></div>
         <div class="precip-labels"><span>Low</span><span>High</span></div>
+    </div>
+    <div id="elevation-legend" class="legend" style="display: none;">
+        <h4>Elevation (ft)</h4>
+        <div class="precip-gradient"
+            style="background: linear-gradient(to right, #f2ebd9, #e8d6b3, #dcb98a, #ce9c62, #bc7e3d, #a6611a, #814404, #542800);">
+        </div>
+        <div class="precip-labels"><span>0</span><span>750+</span></div>
     </div>
     <div id="flood-legend" class="legend" style="display: none;">
         <h4>Flood Events</h4>

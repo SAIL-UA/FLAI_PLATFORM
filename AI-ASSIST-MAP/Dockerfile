@@ -41,6 +41,7 @@ COPY svi-data/ ./svi-data/
 COPY river-gauge-data/ ./river-gauge-data/
 COPY infra-data/ ./infra-data/
 COPY landcover-data/ ./landcover-data/
+COPY elevation-data/ ./elevation-data/
 
 # Copy AI assistance module
 COPY AI_assistance_map/ ./AI_assistance_map/

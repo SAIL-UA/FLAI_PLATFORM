@@ -23,6 +23,7 @@ from zoneinfo import ZoneInfo
 from select_function import select_relevant_context
 from generate_pdf_report import generate_pdf_from_dict
 # from generate_markdown_report import generate_markdown_from_dict
+from get_alabama_flood_status import get_alabama_flood_status
 
 # --- LOG CAPTURE SETUP ---
 # Global list to store logs for the PDF report
@@ -508,6 +509,52 @@ def get_land_cover_data(connection, fips_code):
     return results[0][0] # Returns the JSONB object directly
 
 
+# --- Global Cache for Elevation Data ---
+_ELEVATION_DATA_CACHE = None
+
+def get_elevation_data(fips_code):
+    """
+    Retrieves county-level elevation statistics from the GeoJSON file.
+    """
+    global _ELEVATION_DATA_CACHE
+    if _ELEVATION_DATA_CACHE is None:
+        try:
+            # Try to locate the file, prioritizing the Docker path
+            paths_to_try = [
+                "elevation-data/Elevation_per_county.geojson",  # Docker root /app
+                "../elevation-data/Elevation_per_county.geojson", # Local execution from AI_assistance_map
+                os.path.join(os.path.dirname(os.path.dirname(__file__)), "elevation-data", "Elevation_per_county.geojson")
+            ]
+            
+            for path in paths_to_try:
+                if os.path.exists(path):
+                    with open(path, 'r') as f:
+                        _ELEVATION_DATA_CACHE = json.load(f)
+                    break
+                    
+            if _ELEVATION_DATA_CACHE is None:
+                print("Warning: Could not find Elevation_per_county.geojson", file=sys.stderr)
+                return None
+                
+        except Exception as e:
+            print(f"Error loading elevation data: {e}", file=sys.stderr)
+            return None
+            
+    # Search for the feature with matching fips county code (id attribute)
+    for feature in _ELEVATION_DATA_CACHE.get('features', []):
+        props = feature.get('properties', {})
+        if props.get('id') == fips_code or str(props.get('STATE', '')) + str(props.get('COUNTY', '')) == fips_code:
+            return {
+                "mean_elevation_ft": round(props.get('_mean', 0), 2) if props.get('_mean') is not None else None,
+                "median_elevation_ft": round(props.get('_median', 0), 2) if props.get('_median') is not None else None,
+                "min_elevation_ft": round(props.get('_min', 0), 2) if props.get('_min') is not None else None,
+                "max_elevation_ft": round(props.get('_max', 0), 2) if props.get('_max') is not None else None,
+                "stdev_elevation_ft": round(props.get('_stdev', 0), 2) if props.get('_stdev') is not None else None
+            }
+            
+    return None
+
+
 def get_svi_data(connection, fips_code, release_year=2022):
     """
     Retrieves the Social Vulnerability Index (SVI) data for a given county and year.
@@ -831,6 +878,14 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
                 location['name']
             )
 
+        # Get real-time NOAA active flood data (5-day predictive map)
+        noaa_flood_data = None
+        try:
+            print("Fetching real-time NOAA 5-day inundation predictive data...", file=sys.stderr)
+            noaa_flood_data = get_alabama_flood_status()
+        except Exception as e:
+            print(f"Warning: Could not fetch NOAA predictive flood data: {e}", file=sys.stderr)
+
         location_context = {
             "input_location": location,
             "timezone": timezone_id,
@@ -842,7 +897,9 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
             "social_vulnerability_index": get_svi_data(connection, fips_code, release_year=2022),
             "river_gauges": get_river_gauge_data(connection, fips_code),
             "critical_infrastructure": get_infrastructure_data(connection, fips_code),
-            "land_cover": get_land_cover_data(connection, fips_code)
+            "land_cover": get_land_cover_data(connection, fips_code),
+            "elevation_data": get_elevation_data(fips_code),
+            "real_time_noaa_predictions": noaa_flood_data
         }
 
         enriched_data.append(location_context)
@@ -917,15 +974,19 @@ When presenting precipitation forecasts, format them appropriately based on the 
 Always include both precipitation probability AND precipitation amount (in inches)."""
 
         system_prompt = f"""You are an expert flood information assistant. You have access to flood-related data including:
+- Real-time NOAA 5-Day Flood Inundation Predictions (Active flooding and at-risk rivers)
 - Precipitation forecasts and historical data with temperature information
 - Historical flood events with locations and dates
 - Social Vulnerability Index (SVI) data indicating community risk factors
 - County-level geographic information
+- County-level terrestrial elevation statistics (mean, median, min, max, standard deviation in feet above sea level)
 - Timezone information for each location
 
 Your task is to provide clear, accurate, and helpful answers based on the provided data.
 If the data doesn't contain enough information to fully answer the question, acknowledge what you can answer and what information is missing.
 Always cite specific data points when making claims.
+
+IMPORTANT: When discussing the "Real-time NOAA Predictions", note that NOAA is currently rolling this experimental layer out nationwide. For Alabama, it currently primarily features the Chattahoochee River basin. If a user asks about active floods, explicitly mention the specific rivers listed in the `at_risk_reaches` or `stable_reaches` of the `real_time_noaa_predictions` payload.
 
 IMPORTANT: When providing information about a location, you MUST include the timezone information at the beginning of your answer.
 Format the timezone information as: "[Location] belongs to Timezone: [timezone_id] ([timezone_display_name])"

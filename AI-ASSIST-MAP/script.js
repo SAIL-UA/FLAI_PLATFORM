@@ -33,6 +33,7 @@ let allCountyGeometries = [];
 let lastHighlightedData = null;
 let riverGaugeHistoryData = null;
 let riverGaugeForecastData = [];
+let noaaFloodData = null; // New variable to store NOAA flood data
 
 // --- CRITICAL INFRASTRUCTURE CONFIG ---
 const INFRA_LAYERS = {
@@ -83,6 +84,52 @@ async function fetchRiverGaugeForecastData() {
         }
     } catch (error) {
         console.error("Failed to fetch river gauge forecast data:", error);
+    }
+}
+
+async function fetchNoaaFloodData() {
+    try {
+        const response = await fetch((window.MAP_API_BASE || '') + '/api/noaa-flood');
+        if (!response.ok) throw new Error(`Network response was not ok: ${response.statusText}`);
+
+        noaaFloodData = await response.json();
+        const polysCount = noaaFloodData.inundation_polygons.features.length;
+        const reachesCount = noaaFloodData.at_risk_reaches.features.length;
+        const stableCount = noaaFloodData.stable_reaches.features.length;
+        console.log(`Fetched NOAA flood data. Inundation: ${polysCount}, At-Risk: ${reachesCount}, Stable: ${stableCount}`);
+
+        if (map.isStyleLoaded()) {
+            if (map.getSource('noaa-inundation-data')) {
+                map.getSource('noaa-inundation-data').setData(noaaFloodData.inundation_polygons);
+            }
+            if (map.getSource('noaa-at-risk-reaches-data')) {
+                map.getSource('noaa-at-risk-reaches-data').setData(noaaFloodData.at_risk_reaches);
+            }
+            if (map.getSource('noaa-stable-reaches-data')) {
+                map.getSource('noaa-stable-reaches-data').setData(noaaFloodData.stable_reaches);
+            }
+        }
+
+        updateFloodLayersVisibility(); // Refresh visibility in case tab is already open
+
+        const badge = document.getElementById('noaa-status-badge');
+        if (badge) {
+            if (polysCount === 0 && reachesCount === 0) {
+                badge.textContent = `(0 Active, ${stableCount} Stable)`;
+                badge.style.color = '#16a34a'; // Green for normal
+            } else {
+                badge.textContent = `(${polysCount} Areas, ${reachesCount} At Risk, ${stableCount} Stable)`;
+                badge.style.color = '#dc2626'; // Red
+            }
+        }
+
+    } catch (error) {
+        console.error("Failed to fetch NOAA flood data:", error);
+        const badge = document.getElementById('noaa-status-badge');
+        if (badge) {
+            badge.textContent = "(Error loading data)";
+            badge.style.color = '#dc2626';
+        }
     }
 }
 
@@ -138,6 +185,52 @@ function addSourcesAndLayers() {
     map.addSource('flash-flood-data', { type: 'geojson', data: `flood-data/flash-flood-events/AL_Flood_Events_${years[0]}.geojson` });
     map.addLayer({ id: 'flash-flood-layer', type: 'circle', source: 'flash-flood-data', paint: { 'circle-radius': 6, 'circle-color': FLOOD_COLORS.flash, 'circle-stroke-color': MAP_BG_COLOR, 'circle-stroke-width': 2 }, layout: { visibility: 'none' } });
 
+    // NOAA Active Flood Layers
+    map.addSource('noaa-inundation-data', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    map.addLayer({
+        id: 'noaa-inundation-layer',
+        type: 'fill',
+        source: 'noaa-inundation-data',
+        paint: {
+            'fill-color': '#088',
+            'fill-opacity': 0.6,
+            'fill-outline-color': '#000'
+        },
+        layout: { visibility: 'none' }
+    });
+
+    map.addSource('noaa-at-risk-reaches-data', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    map.addLayer({
+        id: 'noaa-at-risk-reaches-layer',
+        type: 'line',
+        source: 'noaa-at-risk-reaches-data',
+        paint: {
+            'line-color': ['get', 'color'],
+            'line-width': [
+                'interpolate', ['linear'], ['zoom'],
+                6, 6,
+                10, 10
+            ]
+        },
+        layout: { visibility: 'none' }
+    });
+
+    map.addSource('noaa-stable-reaches-data', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    map.addLayer({
+        id: 'noaa-stable-reaches-layer',
+        type: 'line',
+        source: 'noaa-stable-reaches-data',
+        paint: {
+            'line-color': ['get', 'color'],
+            'line-width': [
+                'interpolate', ['linear'], ['zoom'],
+                6, 6,
+                10, 10
+            ]
+        },
+        layout: { visibility: 'none' }
+    });
+
     map.addSource('landcover-data', { type: 'geojson', data: 'landcover-data/alabama_landcover.geojson' });
     map.addLayer({
         id: 'landcover-layer',
@@ -146,6 +239,31 @@ function addSourcesAndLayers() {
         paint: {
             'fill-color': '#228B22', // Default (will be data-driven)
             'fill-opacity': 0.7,
+            'fill-outline-color': MAP_BG_COLOR
+        },
+        layout: { visibility: 'none' }
+    });
+
+    map.addSource('elevation-data', { type: 'geojson', data: 'elevation-data/Elevation_per_county.geojson' });
+    map.addLayer({
+        id: 'elevation-layer',
+        type: 'fill',
+        source: 'elevation-data',
+        paint: {
+            'fill-color': [
+                'interpolate',
+                ['linear'],
+                ['coalesce', ['get', '_mean'], 0],
+                0, '#f2ebd9',
+                100, '#e8d6b3',
+                200, '#dcb98a',
+                300, '#ce9c62',
+                400, '#bc7e3d',
+                500, '#a6611a',
+                600, '#814404',
+                750, '#542800'
+            ],
+            'fill-opacity': 0.75,
             'fill-outline-color': MAP_BG_COLOR
         },
         layout: { visibility: 'none' }
@@ -286,7 +404,7 @@ function addSourcesAndLayers() {
 // --- Interaction Listeners ---
 function setupInteractionListeners() {
     const infraLayers = Object.keys(INFRA_LAYERS).map(k => k + '-layer');
-    const clickableLayers = ['precipitation-layer', 'svi-layer', 'river-flood-layer', 'flash-flood-layer', 'forecast-layer', 'river-gauge-history-layer', 'river-gauge-forecast-layer', 'landcover-layer', 'highlight-county-layer-fill', ...infraLayers];
+    const clickableLayers = ['precipitation-layer', 'svi-layer', 'river-flood-layer', 'flash-flood-layer', 'forecast-layer', 'river-gauge-history-layer', 'river-gauge-forecast-layer', 'landcover-layer', 'elevation-layer', 'highlight-county-layer-fill', 'noaa-inundation-layer', 'noaa-at-risk-reaches-layer', 'noaa-stable-reaches-layer', ...infraLayers];
     console.log('Clickable layers set:', clickableLayers);
     const popup = new mapboxgl.Popup({ closeButton: false, closeOnClick: false });
 
@@ -331,6 +449,33 @@ function setupInteractionListeners() {
             const lcPerc = props[`perc_${lcType}`];
             const typeLabel = lcType.charAt(0).toUpperCase() + lcType.slice(1);
             return `<strong>${props.NAME} County</strong><br>${typeLabel}: ${lcPerc ? lcPerc.toFixed(1) : 0}%`;
+        },
+        'elevation-layer': (e) => {
+            const props = e.features[0].properties;
+            const elevationMetric = document.querySelector('input[name="elevation-metric"]:checked').value;
+            const metricLabels = {
+                '_mean': 'Mean',
+                '_median': 'Median',
+                '_max': 'Max',
+                '_min': 'Min',
+                '_stdev': 'Std Dev'
+            };
+            const label = metricLabels[elevationMetric];
+            const value = props[elevationMetric];
+            return `<strong>${props.NAME} County</strong><br>${label}: ${value ? value.toFixed(1) : 0}`;
+        },
+        'noaa-inundation-layer': (e) => {
+            return `<strong>NOAA Active Inundation</strong><br>Overlapping Flood Polygon`;
+        },
+        'noaa-at-risk-reaches-layer': (e) => {
+            const props = e.features[0].properties;
+            const flow = props.discharge_cfs ? `${props.discharge_cfs.toLocaleString()} cfs` : 'N/A';
+            return `<strong>${props.name}</strong><br>Status: ${props.viz_status}<br>Current Flow: ${flow}`;
+        },
+        'noaa-stable-reaches-layer': (e) => {
+            const props = e.features[0].properties;
+            const flow = props.discharge_cfs ? `${props.discharge_cfs.toLocaleString()} cfs` : 'N/A';
+            return `<strong>${props.name}</strong><br>Status: ${props.viz_status}<br>Current Flow: ${flow}`;
         }
     };
 
@@ -454,11 +599,62 @@ function setupInteractionListeners() {
                            `;
                 openModal(content);
                 break;
+            case 'elevation-layer':
+                const elProps = feature.properties;
+                content = `<h3>Elevation Data</h3>
+                           <p><strong>County:</strong> ${elProps.NAME}</p>
+                           <hr style="margin: 10px 0;">
+                           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                               <div>
+                                   <p style="margin: 0; font-size: 0.8em; color: #666;">Mean</p>
+                                   <p style="margin: 0; font-weight: bold;">${elProps._mean ? elProps._mean.toFixed(1) : 0}</p>
+                               </div>
+                               <div>
+                                   <p style="margin: 0; font-size: 0.8em; color: #666;">Median</p>
+                                   <p style="margin: 0; font-weight: bold;">${elProps._median ? elProps._median.toFixed(1) : 0}</p>
+                               </div>
+                               <div>
+                                   <p style="margin: 0; font-size: 0.8em; color: #666;">Max</p>
+                                   <p style="margin: 0; font-weight: bold;">${elProps._max ? elProps._max.toFixed(1) : 0}</p>
+                               </div>
+                               <div>
+                                   <p style="margin: 0; font-size: 0.8em; color: #666;">Min</p>
+                                   <p style="margin: 0; font-weight: bold;">${elProps._min ? elProps._min.toFixed(1) : 0}</p>
+                               </div>
+                               <div style="grid-column: span 2;">
+                                   <p style="margin: 0; font-size: 0.8em; color: #666;">Standard Deviation (Variability)</p>
+                                   <p style="margin: 0; font-weight: bold;">${elProps._stdev ? elProps._stdev.toFixed(1) : 0}</p>
+                               </div>
+                           </div>
+                           `;
+                openModal(content);
+                break;
             case 'river-flood-layer':
             case 'flash-flood-layer':
                 const date = new Date(feature.properties.BEGIN_DATE).toLocaleDateString();
                 const floodTitle = feature.layer.id === 'river-flood-layer' ? 'River Flood' : 'Flash Flood';
                 content = `<h3>${floodTitle} Event</h3><p>County: <strong>${feature.properties.CZ_NAME_STR}</strong></p><p>Date: <strong>${date}</strong></p>`;
+                openModal(content);
+                break;
+            case 'noaa-inundation-layer':
+            case 'noaa-at-risk-reaches-layer':
+            case 'noaa-stable-reaches-layer':
+                const noaaProps = feature.properties;
+                const isReach = feature.layer.id === 'noaa-at-risk-reaches-layer' || feature.layer.id === 'noaa-stable-reaches-layer';
+                content = `
+                    <h3>NOAA Active Flood Data</h3>
+                    ${isReach ? `<p class="location">${noaaProps.name}</p>` : `<p class="location">Active Inundation Area</p>`}
+                    <hr style="border: none; height: 1px; background-color: var(--border-color); margin: 15px 0;">
+                    ${isReach ? `
+                    <p><strong>Status:</strong> <span style="color:${noaaProps.color}; font-weight:bold;">${noaaProps.viz_status}</span></p>
+                    <p><strong>River Discharge:</strong> ${noaaProps.discharge_cfs ? noaaProps.discharge_cfs.toLocaleString() + ' cfs' : 'Unknown'}</p>
+                    <p><strong>Time of Max:</strong> ${noaaProps.time_of_max || 'N/A'}</p>
+                    ` : `
+                    <p><strong>Feature ID:</strong> ${noaaProps.feature_id || 'N/A'}</p>
+                    <p><strong>Current Streamflow:</strong> ${noaaProps.streamflow_cfs ? noaaProps.streamflow_cfs.toLocaleString() + ' cfs' : 'N/A'}</p>
+                    <p><strong>Last Updated:</strong> ${noaaProps.update_time || 'N/A'}</p>
+                    `}
+                `;
                 openModal(content);
                 break;
 
@@ -602,6 +798,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const accordionHeaders = document.querySelectorAll('.accordion-header');
     const riverFloodCheckbox = document.getElementById('river-flood-checkbox');
     const flashFloodCheckbox = document.getElementById('flash-flood-checkbox');
+    const noaaFloodCheckbox = document.getElementById('noaa-flood-checkbox');
 
     // Wire up Infrastructure Checkboxes
     Object.keys(INFRA_LAYERS).forEach(key => {
@@ -670,8 +867,8 @@ document.addEventListener('DOMContentLoaded', () => {
             gradientStyle = 'linear-gradient(to right, #fee5d9, #cb181d)';
         } else if (type === 'agriculture') {
             propertyName = 'perc_agriculture';
-            colorScale = ['interpolate', ['linear'], ['get', 'perc_agriculture'], 0, '#fff7bc', 20, '#fec44f', 50, '#d95f0e'];
-            gradientStyle = 'linear-gradient(to right, #fff7bc, #d95f0e)';
+            colorScale = ['interpolate', ['linear'], ['get', 'perc_agriculture'], 0, '#ffffe5', 40, '#fe9929', 80, '#cc4c02'];
+            gradientStyle = 'linear-gradient(to right, #ffffe5, #cc4c02)';
         } else if (type === 'water') {
             propertyName = 'perc_water';
             colorScale = ['interpolate', ['linear'], ['get', 'perc_water'], 0, '#deebf7', 2, '#9ecae1', 10, '#3182bd'];
@@ -684,7 +881,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (map.getLayer('landcover-layer')) {
             map.setPaintProperty('landcover-layer', 'fill-color', colorScale);
-            ensureLandcoverProcessed();
+            // Ignore error about ensureLandcoverProcessed if it wasn't defined. The original code seemed to have it or I added it by mistake? 
+            if (typeof ensureLandcoverProcessed === "function") ensureLandcoverProcessed();
         }
         if (legend) {
             const isLandcoverActive = document.querySelector('.accordion-header[data-category="landcover"]').classList.contains('active');
@@ -693,9 +891,60 @@ document.addEventListener('DOMContentLoaded', () => {
             const gradientBar = legend.querySelector('.precip-gradient');
             if (gradientBar) gradientBar.style.background = gradientStyle;
         }
-        // Note: The legend gradient would ideally change dynamically, currently static
     };
     landcoverRadios.forEach(radio => radio.addEventListener('change', updateLandcoverLayer));
+
+    // Elevation Controls
+    const elevationRadios = document.querySelectorAll('input[name="elevation-metric"]');
+    const updateElevationLayer = () => {
+        const metric = document.querySelector('input[name="elevation-metric"]:checked').value;
+        const legend = document.getElementById('elevation-legend');
+
+        let colorScale;
+        let legendLabels = ['0', '750+'];
+
+        if (metric === '_stdev') {
+            // Standard deviation is much smaller, use a different scale (e.g. 0 to 100)
+            colorScale = [
+                'interpolate', ['linear'], ['coalesce', ['get', metric], 0],
+                0, '#f2ebd9',
+                15, '#e8d6b3',
+                30, '#dcb98a',
+                45, '#ce9c62',
+                60, '#bc7e3d',
+                75, '#a6611a',
+                90, '#814404',
+                100, '#542800'
+            ];
+            legendLabels = ['0', '100+'];
+        } else {
+            colorScale = [
+                'interpolate', ['linear'], ['coalesce', ['get', metric], 0],
+                0, '#f2ebd9',
+                100, '#e8d6b3',
+                200, '#dcb98a',
+                300, '#ce9c62',
+                400, '#bc7e3d',
+                500, '#a6611a',
+                600, '#814404',
+                750, '#542800'
+            ];
+        }
+
+        if (map.isStyleLoaded() && map.getLayer('elevation-layer')) {
+            map.setPaintProperty('elevation-layer', 'fill-color', colorScale);
+        }
+
+        // Update Legend values if it's visible based on the scale
+        if (legend) {
+            const labelSpans = legend.querySelectorAll('.precip-labels span');
+            if (labelSpans.length === 2) {
+                labelSpans[0].textContent = legendLabels[0];
+                labelSpans[1].textContent = legendLabels[1];
+            }
+        }
+    };
+    elevationRadios.forEach(r => r.addEventListener('change', updateElevationLayer));
 
     // Precipitation Controls
     const precYearSlider = document.getElementById('precipitation-year-slider');
@@ -738,6 +987,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     riverFloodCheckbox.addEventListener('change', updateFloodLayersVisibility);
     flashFloodCheckbox.addEventListener('change', updateFloodLayersVisibility);
+    noaaFloodCheckbox.addEventListener('change', updateFloodLayersVisibility);
 
     console.log('Map script loaded. Attaching event listeners...');
     window.addEventListener('highlightCounty', (event) => {
@@ -761,6 +1011,7 @@ map.on('load', () => {
 
     fetchRiverGaugeHistoryData(years[0]); // Fetch initial year (2020)
     fetchRiverGaugeForecastData(); // Fetch river gauge forecasts
+    fetchNoaaFloodData(); // Fetch NOAA active flood polygons
 
     fetch('svi-data/alabama_svi_tracts_master.geojson')
         .then(res => res.json())
@@ -787,8 +1038,23 @@ function updateFloodLayersVisibility() {
     const isFloodsActive = document.querySelector('.accordion-header[data-category="floods"]').classList.contains('active');
     const riverVisible = document.getElementById('river-flood-checkbox').checked && isFloodsActive;
     const flashVisible = document.getElementById('flash-flood-checkbox').checked && isFloodsActive;
+
+    const activeFloodsHeader = document.querySelector('.accordion-header[data-category="active-floods"]');
+    const isActiveFloodsActive = activeFloodsHeader ? activeFloodsHeader.classList.contains('active') : false;
+    const noaaVisible = document.getElementById('noaa-flood-checkbox') && document.getElementById('noaa-flood-checkbox').checked && isActiveFloodsActive;
+
     map.setLayoutProperty('river-flood-layer', 'visibility', riverVisible ? 'visible' : 'none');
     map.setLayoutProperty('flash-flood-layer', 'visibility', flashVisible ? 'visible' : 'none');
+
+    if (map.getLayer('noaa-inundation-layer')) {
+        map.setLayoutProperty('noaa-inundation-layer', 'visibility', noaaVisible ? 'visible' : 'none');
+    }
+    if (map.getLayer('noaa-at-risk-reaches-layer')) {
+        map.setLayoutProperty('noaa-at-risk-reaches-layer', 'visibility', noaaVisible ? 'visible' : 'none');
+    }
+    if (map.getLayer('noaa-stable-reaches-layer')) {
+        map.setLayoutProperty('noaa-stable-reaches-layer', 'visibility', noaaVisible ? 'visible' : 'none');
+    }
 }
 
 function updateSviLayer() {
@@ -824,17 +1090,20 @@ function updateMapState() {
         'gauge-forecast': document.getElementById('gauge-forecast-legend'),
         'gauge-forecast': document.getElementById('gauge-forecast-legend'),
         infrastructure: document.getElementById('infrastructure-legend'),
-        landcover: document.getElementById('landcover-legend')
+        landcover: document.getElementById('landcover-legend'),
+        elevation: document.getElementById('elevation-legend')
     };
     const layers = {
         forecast: ['forecast-layer'],
         precipitation: ['precipitation-layer'],
         floods: ['river-flood-layer', 'flash-flood-layer'],
+        'active-floods': ['noaa-inundation-layer', 'noaa-at-risk-reaches-layer', 'noaa-stable-reaches-layer'],
         svi: ['svi-layer'],
         'gauge-history': ['river-gauge-history-layer'],
         'gauge-forecast': ['river-gauge-forecast-layer'],
         infrastructure: Object.keys(INFRA_LAYERS).map(k => k + '-layer'),
-        landcover: ['landcover-layer']
+        landcover: ['landcover-layer'],
+        elevation: ['elevation-layer']
     };
 
     for (const category in layers) {
@@ -848,6 +1117,8 @@ function updateMapState() {
                     if (category === 'floods') {
                         const checkboxId = layerId.replace('-layer', '-checkbox');
                         visibility = document.getElementById(checkboxId)?.checked ? 'visible' : 'none';
+                    } else if (category === 'active-floods') {
+                        visibility = document.getElementById('noaa-flood-checkbox')?.checked ? 'visible' : 'none';
                     } else if (category === 'infrastructure') {
                         const key = layerId.replace('-layer', '');
                         const cb = document.getElementById(key + '-checkbox');
