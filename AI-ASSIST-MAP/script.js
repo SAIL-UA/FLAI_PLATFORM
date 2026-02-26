@@ -1273,6 +1273,10 @@ function buildPopupHtmlFromData(context) {
         {
             condition: locationData.land_cover,
             builder: () => buildLandCoverTable(locationData.land_cover)
+        },
+        {
+            condition: locationData.elevation_data,
+            builder: () => buildElevationTable(locationData.elevation_data)
         }
     ];
 
@@ -1293,6 +1297,21 @@ function buildCountyTable(data) {
             <tr><td>State</td><td>${data.state_name || 'N/A'}</td></tr>
             <tr><td>FIPS Code</td><td>${data.fips_code || 'N/A'}</td></tr>
             <tr><td>Area (sq mi)</td><td>${data.area_sqmi?.toFixed(2) || 'N/A'}</td></tr>
+        </table>
+    `;
+}
+
+/** Helper function to build Elevation table */
+function buildElevationTable(data) {
+    if (!data) return '';
+    return `
+        <h4>Elevation Data</h4>
+        <table class="modal-table">
+            <tr><td>Mean</td><td>${data.mean_elevation_ft !== null ? data.mean_elevation_ft + ' ft' : 'N/A'}</td></tr>
+            <tr><td>Median</td><td>${data.median_elevation_ft !== null ? data.median_elevation_ft + ' ft' : 'N/A'}</td></tr>
+            <tr><td>Min</td><td>${data.min_elevation_ft !== null ? data.min_elevation_ft + ' ft' : 'N/A'}</td></tr>
+            <tr><td>Max</td><td>${data.max_elevation_ft !== null ? data.max_elevation_ft + ' ft' : 'N/A'}</td></tr>
+            <tr><td>Std Dev</td><td>${data.stdev_elevation_ft !== null ? data.stdev_elevation_ft + ' ft' : 'N/A'}</td></tr>
         </table>
     `;
 }
