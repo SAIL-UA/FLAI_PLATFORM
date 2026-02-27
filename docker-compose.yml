@@ -115,6 +115,27 @@ services:
     networks:
       - flai_network
 
+  ##### SEED flai_map DB (one-off, idempotent) #####
+  seed-flai-map-db:
+    image: flai_platform-alabama-map:latest
+    container_name: flai-seed-flai-map-db
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      - POSTGRES_HOST=postgres
+      - POSTGRES_DB=flai_map
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        cd /app/AI_assistance_map/collected_data_db
+        /app/.venv/bin/python populate_db.py
+    restart: "no"
+    networks:
+      - flai_network
+
   ##### NEO4J #####
   neo4j:
     image: neo4j:latest
