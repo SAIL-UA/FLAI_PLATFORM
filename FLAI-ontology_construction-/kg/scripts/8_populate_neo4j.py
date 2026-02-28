@@ -1,10 +1,11 @@
 # Import dependencies
 import json
+import os
 from neo4j import GraphDatabase
 import uuid
 
 # Connection details
-uri = "bolt://localhost:7687" # Default Bolt port
+uri = os.getenv("NEO4J_URI", "bolt://localhost:7687") # Default Bolt port
 username = "neo4j"
 password = "flai_ontology"
 
