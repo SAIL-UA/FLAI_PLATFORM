@@ -239,7 +239,7 @@ function addSourcesAndLayers() {
         paint: {
             'fill-color': '#228B22', // Default (will be data-driven)
             'fill-opacity': 0.7,
-            'fill-outline-color': MAP_BG_COLOR
+            'fill-outline-color': '#000'
         },
         layout: { visibility: 'none' }
     });
