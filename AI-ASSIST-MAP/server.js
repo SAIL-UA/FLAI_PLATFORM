@@ -423,6 +423,77 @@ app.get('/api/river-gauge-forecast', async (req, res) => {
     }
 });
 
+// --- LIGHTWEIGHT MAP ACTION ENDPOINT ---
+app.post('/api/chat/map-action', async (req, res) => {
+    const userQuery = req.body.query;
+    if (!userQuery) {
+        return res.status(400).json({ error: 'Query is required.' });
+    }
+
+    const openaiKey = process.env.OPENAI_API_KEY;
+    if (!openaiKey) {
+        return res.status(500).json({ action: 'not_map_action' });
+    }
+
+    const systemPrompt = `You are a map assistant that classifies user queries. You control a map with these data layers:
+
+1. **Precipitation History** – monthly county-level precipitation for Alabama. Parameters: year (2020-2025), month (1-12).
+
+Respond with JSON only (no markdown). Rules:
+- If the user wants to see precipitation and provides both year AND month, respond:
+  {"action":"show_precipitation","params":{"year":<int>,"month":<int>},"message":"Showing precipitation history for <Month> <Year> on the map."}
+- If the user wants precipitation but is missing year or month, respond:
+  {"action":"ask_user","message":"I can show you precipitation history! Available years: 2020–2025, months: January–December. Which year and month would you like to see?"}
+- If year is outside 2020-2025, respond:
+  {"action":"ask_user","message":"Precipitation data is only available for 2020–2025. Please choose a year in that range."}
+- If the query is NOT about controlling a map layer, respond:
+  {"action":"not_map_action"}`;
+
+    try {
+        const response = await fetch('https://api.openai.com/v1/chat/completions', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Authorization': `Bearer ${openaiKey}`,
+            },
+            body: JSON.stringify({
+                model: 'gpt-4o-mini',
+                messages: [
+                    { role: 'system', content: systemPrompt },
+                    { role: 'user', content: userQuery },
+                ],
+                temperature: 0,
+                max_tokens: 200,
+                response_format: { type: 'json_object' },
+            }),
+        });
+
+        if (!response.ok) {
+            console.error('OpenAI API error:', response.status);
+            return res.json({ action: 'not_map_action' });
+        }
+
+        const data = await response.json();
+        const content = data.choices?.[0]?.message?.content?.trim();
+        if (!content) return res.json({ action: 'not_map_action' });
+
+        const parsed = JSON.parse(content);
+
+        // Validate params for show_precipitation
+        if (parsed.action === 'show_precipitation' && parsed.params) {
+            const { year, month } = parsed.params;
+            if (!year || !month || year < 2020 || year > 2025 || month < 1 || month > 12) {
+                return res.json({ action: 'ask_user', message: 'Please specify a valid year (2020–2025) and month (January–December).' });
+            }
+        }
+
+        return res.json(parsed);
+    } catch (err) {
+        console.error('Map action endpoint error:', err.message);
+        return res.json({ action: 'not_map_action' });
+    }
+});
+
 // --- NEW CHAT ENDPOINT ---
 // --- NEW CHAT ENDPOINT (Server-Sent Events) ---
 app.post('/api/chat', (req, res) => {

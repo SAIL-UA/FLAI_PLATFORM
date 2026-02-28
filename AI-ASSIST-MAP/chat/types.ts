@@ -75,3 +75,9 @@ export interface ChatInputProps {
   onSendMessage: (message: string) => void;
   isDarkMode: boolean;
 }
+
+export interface MapAction {
+  action: 'show_precipitation' | 'ask_user' | 'not_map_action';
+  params?: { year?: number; month?: number };
+  message?: string;
+}

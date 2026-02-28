@@ -54,7 +54,7 @@ services:
       - MILVUS_PORT=19530
       - NEO4J_URI=bolt://neo4j:7687
       - POSTGRES_HOST=postgres
-      - POSTGRES_DB=ciroh
+      - POSTGRES_DB=flai_map
       - POSTGRES_USER=postgres
       - POSTGRES_PASSWORD=postgres
     env_file:
@@ -76,6 +76,7 @@ services:
   # PostgreSQL with PostGIS
   postgres:
     image: postgis/postgis:15-3.4
+    platform: linux/amd64
     container_name: flai_postgres
     environment:
       POSTGRES_DB: ciroh
@@ -98,6 +99,7 @@ services:
   ##### CREATE flood_story_db (one-off, idempotent) #####
   create-flood-story-db:
     image: postgres:15
+    platform: linux/amd64
     container_name: flai-create-flood-story-db
     depends_on:
       postgres:
@@ -109,6 +111,27 @@ services:
       - |
         until pg_isready -h postgres -U postgres; do sleep 1; done
         psql -h postgres -U postgres -c "CREATE DATABASE flood_story_db" || true
+    restart: "no"
+    networks:
+      - flai_network
+
+  ##### SEED flai_map DB (one-off, idempotent) #####
+  seed-flai-map-db:
+    image: flai_platform-alabama-map:latest
+    container_name: flai-seed-flai-map-db
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      - POSTGRES_HOST=postgres
+      - POSTGRES_DB=flai_map
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        cd /app/AI_assistance_map/collected_data_db
+        /app/.venv/bin/python populate_db.py
     restart: "no"
     networks:
       - flai_network

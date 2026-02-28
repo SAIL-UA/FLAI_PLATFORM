@@ -1002,6 +1002,66 @@ document.addEventListener('DOMContentLoaded', () => {
         console.log('setPopupData event HEARD! Data:', event.detail.data);
         lastHighlightedData = event.detail.data;
     });
+
+    // --- MAP LAYER CONTROL VIA CHAT ---
+    window.addEventListener('setMapLayer', (event) => {
+        const { layer, year, month } = event.detail;
+        console.log('setMapLayer event HEARD!', { layer, year, month });
+        if (layer === 'precipitation') {
+            showPrecipitationLayer(year, month);
+        }
+    });
+
+    function showPrecipitationLayer(year, month) {
+        // 1. Open sidebar if closed
+        if (!document.body.classList.contains('sidebar-active')) {
+            document.body.classList.add('sidebar-active');
+        }
+
+        // 2. Deactivate current accordion, activate precipitation
+        const currentlyActive = document.querySelector('.accordion-header.active');
+        if (currentlyActive) {
+            currentlyActive.classList.remove('active');
+            currentlyActive.nextElementSibling.classList.remove('active');
+        }
+        const precHeader = document.querySelector('.accordion-header[data-category="precipitation"]');
+        if (precHeader) {
+            precHeader.classList.add('active');
+            precHeader.nextElementSibling.classList.add('active');
+        }
+
+        // 3. Set year slider (value = year directly, e.g. 2020-2025)
+        const precYearSlider = document.getElementById('precipitation-year-slider');
+        if (precYearSlider) {
+            precYearSlider.value = year;
+            document.getElementById('precipitation-year-label').textContent = year;
+        }
+
+        // 4. Set month slider (0-indexed: 0=Jan, 11=Dec)
+        const monthSlider = document.getElementById('month-slider');
+        if (monthSlider) {
+            const monthIndex = month - 1; // Convert 1-indexed to 0-indexed
+            monthSlider.value = monthIndex;
+            const monthName = months[monthIndex];
+            document.getElementById('month-label').textContent = monthName.charAt(0).toUpperCase() + monthName.slice(1);
+        }
+
+        // 5. Update map data source
+        const monthName = months[month - 1];
+        if (map.getSource('precipitation-data')) {
+            map.getSource('precipitation-data').setData(`precipitation-data/${year}/${monthName}.geojson`);
+        }
+
+        // 6. Directly set precipitation layer visible (updateMapState may skip if style still loading)
+        if (map.getLayer('precipitation-layer')) {
+            map.setLayoutProperty('precipitation-layer', 'visibility', 'visible');
+        }
+        const precLegend = document.getElementById('precipitation-legend');
+        if (precLegend) precLegend.style.display = 'block';
+
+        // Also hide other layers/legends that might be active
+        updateMapState();
+    }
 });
 
 map.on('load', () => {

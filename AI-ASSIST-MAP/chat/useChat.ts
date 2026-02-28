@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
-import { Message } from './types';
+import { Message, MapAction } from './types';
 
 export function useChat() {
   const [messages, setMessages] = useState<Message[]>([]);
@@ -58,6 +58,50 @@ export function useChat() {
 
     try {
       const base = (typeof window !== 'undefined' && (window as unknown as { MAP_API_BASE?: string }).MAP_API_BASE) || '';
+
+      // --- Pre-flight: lightweight map-action check ---
+      try {
+        const mapActionRes = await fetch(`${base}/api/chat/map-action`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ query: text.trim() }),
+        });
+        if (mapActionRes.ok) {
+          const mapAction: MapAction = await mapActionRes.json();
+
+          if (mapAction.action === 'show_precipitation' && mapAction.params) {
+            // Dispatch event to map to switch layer
+            window.dispatchEvent(new CustomEvent('setMapLayer', {
+              detail: { layer: 'precipitation', ...mapAction.params }
+            }));
+            const botMsg: Message = {
+              id: (Date.now() + 1).toString(),
+              text: mapAction.message || 'Showing precipitation on the map.',
+              isBot: true,
+              timestamp: new Date(),
+            };
+            setMessages(prev => [...prev, botMsg]);
+            setIsBotResponding(false);
+            return;
+          }
+
+          if (mapAction.action === 'ask_user' && mapAction.message) {
+            const botMsg: Message = {
+              id: (Date.now() + 1).toString(),
+              text: mapAction.message,
+              isBot: true,
+              timestamp: new Date(),
+            };
+            setMessages(prev => [...prev, botMsg]);
+            setIsBotResponding(false);
+            return;
+          }
+          // action === 'not_map_action' -> fall through to existing pipeline
+        }
+      } catch {
+        // Map-action check failed silently; fall through to existing pipeline
+      }
+
       const response = await fetch(`${base}/api/chat`, {
         method: 'POST',
         headers: {

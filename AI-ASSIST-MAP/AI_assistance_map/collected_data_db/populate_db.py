@@ -471,21 +471,21 @@ if __name__ == "__main__":
         )
         print("Connected to database.")
         
-        # Core data (Usually static, can comment out if already populated to save time)
-        # populate_states(conn, "us-states.json")
-        # populate_counties(conn, "counties.geojson")
-        # populate_flood_events(conn, "flood-data")
-        # populate_svi_data(conn, "alabama_svi_tracts_master.geojson", 2022)
-        # populate_precipitation_data(conn, "precipitation-data")
-        
-        # New Layers - Using absolute paths to ensure they are found
-        populate_river_gauge(conn, "/app/river-gauge-data")
-        populate_infrastructure(conn, "/app/infra-data")
-        populate_land_cover(conn, "/app/landcover-data/alabama_landcover.geojson")
-        
-        # User mentioned updated precipitation, so we should re-run this.
-        # It has ON CONFLICT UPDATE logic, so it's safe.
-        populate_precipitation_data(conn, "/app/precipitation-data")
+        # Core data
+        map_root = os.path.join(os.path.dirname(__file__), '..', '..')
+        populate_states(conn, "us-states.json")
+        populate_counties(conn, "counties.geojson")
+        populate_flood_events(conn, "flood-data")
+        populate_svi_data(conn, "alabama_svi_tracts_master.geojson", 2022)
+        populate_precipitation_data(conn, "precipitation-data")
+
+        # New Layers
+        populate_river_gauge(conn, os.path.join(map_root, "river-gauge-data"))
+        populate_infrastructure(conn, os.path.join(map_root, "infra-data"))
+        populate_land_cover(conn, os.path.join(map_root, "landcover-data", "alabama_landcover.geojson"))
+
+        # Re-run precipitation with map root data (has ON CONFLICT UPDATE)
+        populate_precipitation_data(conn, os.path.join(map_root, "precipitation-data"))
         
         conn.close()
         print("Data population complete.")
