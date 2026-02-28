@@ -177,7 +177,6 @@ export default function SocialPage() {
                             </div>
                             <div>
                                 <h1 className="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-600">Social Monitor</h1>
-                                <p className="text-slate-500">Analysis of {totalComments} Relevant Comments</p>
                             </div>
                         </div>
                         <div className="flex gap-3">

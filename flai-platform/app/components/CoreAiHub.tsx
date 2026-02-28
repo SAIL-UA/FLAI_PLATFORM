@@ -6,8 +6,12 @@ export function CoreAiHub() {
             {/* Central "Brain" Visual */}
             <div className="relative mb-6">
                 <div className="absolute inset-0 animate-ping rounded-full bg-cyan-500/20 blur-xl duration-[3s]" />
-                <div className="relative flex h-32 w-32 items-center justify-center rounded-3xl bg-slate-900 border border-cyan-500/30 shadow-[0_0_50px_-10px_rgba(6,182,212,0.3)] backdrop-blur-xl">
-                    <Brain className="h-16 w-16 text-cyan-400 drop-shadow-[0_0_15px_rgba(34,211,238,0.5)]" />
+                <div className="relative flex h-[120px] w-[120px] items-center justify-center rounded-full bg-slate-900 ring-4 ring-cyan-500/50 ring-offset-slate-950 ring-offset-2 shadow-[0_0_50px_-10px_rgba(6,182,212,0.3)] backdrop-blur-xl overflow-hidden">
+                    <img
+                        src="/FLAI_logo_2.jpeg"
+                        alt="FLAI Brain Logo"
+                        className="absolute h-[128px] w-[128px] max-w-none object-cover opacity-90 transition-opacity hover:opacity-100"
+                    />
 
                     {/* Decorative Circuit Lines */}
                     <div className="absolute -top-2 left-1/2 h-4 w-px bg-cyan-500/50" />
@@ -21,8 +25,8 @@ export function CoreAiHub() {
                 <span className="text-cyan-400">FLAI</span> CORE AI
             </h2>
 
-            <div className="flex items-center gap-2 rounded-full border border-cyan-500/20 bg-cyan-950/30 px-4 py-1.5 text-xs font-medium text-cyan-200 backdrop-blur-sm">
-                <ShieldCheck className="h-3.5 w-3.5 text-cyan-400" />
+            <div className="flex items-center gap-1.5 rounded-full border border-cyan-500/20 bg-cyan-950/30 px-3 py-1 text-sm font-medium text-cyan-200 backdrop-blur-sm whitespace-nowrap">
+                <ShieldCheck className="h-4 w-4 text-cyan-400" />
                 MOBILIZING ACTION & BUILDING RESILIENCE
             </div>
 

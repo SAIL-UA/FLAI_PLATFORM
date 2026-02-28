@@ -595,7 +595,8 @@ function setupInteractionListeners() {
                            <small>Forest: ${lcProps.perc_forest ? lcProps.perc_forest.toFixed(1) : 0}%</small><br>
                            <small>Urban: ${lcProps.perc_urban ? lcProps.perc_urban.toFixed(1) : 0}%</small><br>
                            <small>Agriculture: ${lcProps.perc_agriculture ? lcProps.perc_agriculture.toFixed(1) : 0}%</small><br>
-                           <small>Water: ${lcProps.perc_water ? lcProps.perc_water.toFixed(1) : 0}%</small>
+                           <small>Water: ${lcProps.perc_water ? lcProps.perc_water.toFixed(1) : 0}%</small><br>
+                           <small>Barren: ${lcProps.perc_barren ? lcProps.perc_barren.toFixed(1) : 0}%</small>
                            `;
                 openModal(content);
                 break;

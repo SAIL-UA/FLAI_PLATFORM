@@ -30,21 +30,21 @@ export default function Home() {
         <div className="mb-4 flex items-center gap-4 text-emerald-400">
 
           <h1 className="text-xl md:text-3xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400 drop-shadow-sm">
-            FLAI PLATFORM: <span className="text-slate-200">AI-Enhanced Flood Storytelling & Resilience</span>
+            FLAI PLATFORM: <span className="text-slate-200">Bridging The Gap Between Scientific Data & Community Action</span>
           </h1>
         </div>
 
         {/* Hub & Spoke Grid Layout */}
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3 md:grid-rows-2 lg:gap-8 min-h-[600px]">
 
-          {/* Top Left: Social Analysis */}
+          {/* Top Left: Knowledge Graph */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
             className="md:col-start-1 md:row-start-1"
           >
-            <SocialMonitorCard href="/social" />
+            <KnowledgeGraphCard href={knowledgeGraphUrl} />
           </motion.div>
 
           {/* Center: CORE AI HUB */}
@@ -67,14 +67,14 @@ export default function Home() {
             <AiMapCard href={mapUrl} />
           </motion.div>
 
-          {/* Bottom Left: Knowledge Graph */}
+          {/* Bottom Left: Social Analysis */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5, delay: 0.3 }}
             className="md:col-start-1 md:row-start-2"
           >
-            <KnowledgeGraphCard href={knowledgeGraphUrl} />
+            <SocialMonitorCard href="/social" />
           </motion.div>
 
           {/* Bottom Right: Infographic Generator */}
