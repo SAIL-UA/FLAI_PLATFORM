@@ -61,9 +61,12 @@ services:
       - .env
     restart: unless-stopped
     depends_on:
-      - standalone
-      - neo4j
-      - postgres
+      standalone:
+        condition: service_started
+      neo4j:
+        condition: service_started
+      create-flai-map-db:
+        condition: service_completed_successfully
     networks:
       - flai_network
     healthcheck:
@@ -115,13 +118,37 @@ services:
     networks:
       - flai_network
 
+  ##### CREATE flai_map DB (one-off, idempotent) #####
+  create-flai-map-db:
+    image: postgis/postgis:15-3.4
+    platform: linux/amd64
+    container_name: flai-create-flai-map-db
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      PGHOST: postgres
+      PGUSER: postgres
+      PGPASSWORD: postgres
+      POSTGRES_USER: postgres
+    volumes:
+      - ./postgres-init/02-create-flai-map-db.sh:/tmp/02-create-flai-map-db.sh:ro
+    entrypoint: [ "/bin/sh", "-c" ]
+    command:
+      - |
+        until pg_isready -h postgres -U postgres; do sleep 1; done
+        /tmp/02-create-flai-map-db.sh
+    restart: "no"
+    networks:
+      - flai_network
+
   ##### SEED flai_map DB (one-off, idempotent) #####
   seed-flai-map-db:
     image: flai_platform-alabama-map:latest
     container_name: flai-seed-flai-map-db
     depends_on:
-      postgres:
-        condition: service_healthy
+      create-flai-map-db:
+        condition: service_completed_successfully
     environment:
       - POSTGRES_HOST=postgres
       - POSTGRES_DB=flai_map
