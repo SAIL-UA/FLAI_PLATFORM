@@ -1439,8 +1439,8 @@ def format_result_pdf(result, output_path="flood_report.pdf"):
         for line in str(text).splitlines():
             # Strip header markers
             line = re.sub(r'^#{1,6}\s+', '', line)
-            # Convert bullet lines (- or * at start) to unicode bullet
-            line = re.sub(r'^(\s*)[-*]\s+', r'\1' + '\u2022 ', line)
+            # Convert bullet lines (- or * at start) to a plain dash (ASCII-safe for latin-1/Helvetica)
+            line = re.sub(r'^(\s*)[-*]\s+', r'\1' + '- ', line)
             # Remove bold markers **...** and __...__
             line = re.sub(r'\*\*(.+?)\*\*', r'\1', line)
             line = re.sub(r'__(.+?)__', r'\1', line)

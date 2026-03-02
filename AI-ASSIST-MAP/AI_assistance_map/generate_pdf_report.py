@@ -186,7 +186,7 @@ class FloodReportGenerator:
             if bullet_match:
                 # Convert to bullet point with proper indentation
                 content = bullet_match.group(1)
-                converted_lines.append(f'  • {content}')
+                converted_lines.append(f'  \xb7 {content}')
             else:
                 converted_lines.append(line)
 
@@ -395,7 +395,7 @@ class FloodReportGenerator:
                 # Look for text before first <br/> if exists
                 first_line = para_text.split('<br/>')[0] if '<br/>' in para_text else para_text
 
-                if ':' in first_line and len(first_line) < 100 and not first_line.startswith('  •'):
+                if ':' in first_line and len(first_line) < 100 and not first_line.startswith('  \xb7'):
                     # It's a header - make it bold if not already
                     if not first_line.startswith('<b>'):
                         para_text = para_text.replace(first_line, f'<b>{first_line}</b>', 1)
