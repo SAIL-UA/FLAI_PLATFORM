@@ -18,9 +18,9 @@ export function CoreAiHub() {
 
       <h2 className="mb-3 text-3xl md:text-4xl font-bold tracking-tight text-white drop-shadow-md">
         <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-teal-300">
-          FLAI
+          Flood Language
         </span>{" "}
-        CORE AI
+        AI
       </h2>
 
       {/* Upward Arrow */}
