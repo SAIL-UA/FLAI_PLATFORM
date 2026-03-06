@@ -485,7 +485,7 @@ function setupInteractionListeners() {
     const popup = new mapboxgl.Popup({ closeButton: false, closeOnClick: false });
 
     const hoverLayers = {
-        'precipitation-layer': (e) => `<strong>${e.features[0].properties.name} County</strong>`,
+        'precipitation-layer': (e) => `<strong>${e.features[0].properties.COUNTY || e.features[0].properties.name || 'Unknown'}</strong>`,
         'svi-layer': (e) => {
             const props = e.features[0].properties;
             const themeSelect = document.getElementById('svi-theme-select');
@@ -502,7 +502,7 @@ function setupInteractionListeners() {
         'forecast-layer': (e) => {
             const props = e.features[0].properties;
             const value = props.predicted_precipitation_inches.toFixed(2);
-            return `<h3>${props.name} County</h3><p>Forecast Value: <strong>${value}</strong></p>`;
+            return `<h3>${props.COUNTY || props.name || 'Unknown'}</h3><p>Forecast Value: <strong>${value} in</strong></p>`;
         },
 
         'river-gauge-history-layer': (e) => {
@@ -646,14 +646,14 @@ function setupInteractionListeners() {
                 break;
             case 'forecast-layer':
                 const forecastValue = feature.properties.predicted_precipitation_inches;
-                content = `<h3>${feature.properties.name}</h3><p>Forecast Value: <strong>${forecastValue.toFixed(2)} in</strong></p>${createVisualizerHTML(forecastValue, "forecast")}`;
+                content = `<h3>${feature.properties.COUNTY || feature.properties.name || 'Unknown'}</h3><p>Forecast Value: <strong>${forecastValue.toFixed(2)} in</strong></p>${createVisualizerHTML(forecastValue, "forecast")}`;
                 openModal(content);
                 break;
             case 'precipitation-layer':
                 const precipValue = feature.properties.total_precipitation_inches;
                 const currentYear = document.getElementById('precipitation-year-label').textContent;
                 const currentMonth = document.getElementById('month-label').textContent;
-                content = `<h3>${feature.properties.name}</h3>
+                content = `<h3>${feature.properties.COUNTY || feature.properties.name || 'Unknown'}</h3>
                            <p><strong>Period:</strong> ${currentMonth} ${currentYear}</p>
                            <p>Total Precipitation: <strong>${precipValue.toFixed(2)} in</strong></p>
                            ${createVisualizerHTML(precipValue, "precipitation")}`;
