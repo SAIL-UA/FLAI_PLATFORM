@@ -133,12 +133,39 @@ async function fetchNoaaFloodData() {
     }
 }
 
+// Merge forecast API results onto county geometries so fills align with borders
+function mergeForecastOntoCounties(forecastDaysRaw, countyFeatures) {
+    return forecastDaysRaw.map(dayGeo => {
+        // Build lookup: FIPS -> predicted value
+        const lookup = {};
+        for (const f of dayGeo.features) {
+            const fips = (f.properties.fips_code || '').replace('FIPS:', '');
+            lookup[fips] = f.properties.predicted_precipitation_inches || 0;
+        }
+        return {
+            type: 'FeatureCollection',
+            features: countyFeatures.map(county => ({
+                type: 'Feature',
+                geometry: county.geometry,
+                properties: {
+                    ...county.properties,
+                    predicted_precipitation_inches: lookup[county.properties.FIPS] || 0
+                }
+            }))
+        };
+    });
+}
+
 async function fetchForecastData() {
     try {
-        const response = await fetch((window.MAP_API_BASE || '') + '/api/forecast');
+        const [response, countyFeatures] = await Promise.all([
+            fetch((window.MAP_API_BASE || '') + '/api/forecast'),
+            getCountyGeometry()
+        ]);
         if (!response.ok) throw new Error(`Network response was not ok: ${response.statusText}`);
 
-        forecastData = await response.json();
+        const rawForecast = await response.json();
+        forecastData = mergeForecastOntoCounties(rawForecast, countyFeatures);
 
         if (map.isStyleLoaded() && !map.getSource('forecast-data')) {
             map.addSource('forecast-data', { type: 'geojson', data: forecastData[0] });
@@ -148,12 +175,15 @@ async function fetchForecastData() {
                 source: 'forecast-data',
                 paint: {
                     'fill-color': ['interpolate', ['linear'], ['coalesce', ['get', 'predicted_precipitation_inches'], 0],
-                        0.5, '#edf8fb',
-                        0.65, '#74a9cf',
-                        0.8, '#023858'
+                        0, '#edf8fb',
+                        0.25, '#b2e2e2',
+                        0.5, '#74a9cf',
+                        1, '#2b8cbe',
+                        2, '#045a8d',
+                        4, '#023858'
                     ],
                     'fill-opacity': 0.75,
-                    'fill-outline-color': MAP_BG_COLOR
+                    'fill-outline-color': 'transparent'
                 },
                 layout: { 'visibility': 'none' }
             }, 'river-flood-layer');
@@ -167,14 +197,60 @@ async function fetchForecastData() {
     }
 }
 
+// Cache for county geometry used by precipitation layer
+let _countyGeoPromise = null;
+function getCountyGeometry() {
+    if (allCountyGeometries && allCountyGeometries.length > 0) {
+        return Promise.resolve(allCountyGeometries);
+    }
+    if (!_countyGeoPromise) {
+        _countyGeoPromise = fetch('svi-data/alabama_svi_tracts_master.geojson')
+            .then(r => r.json())
+            .then(geo => geo.features);
+    }
+    return _countyGeoPromise;
+}
+
+// Merge precipitation values onto county geometries so fills align with borders
+async function loadPrecipitationData(year, month) {
+    try {
+        const [precipResp, countyFeatures] = await Promise.all([
+            fetch(`precipitation-data/${year}/${month}.geojson`).then(r => r.json()),
+            getCountyGeometry()
+        ]);
+        // Build lookup: FIPS -> precipitation value
+        const lookup = {};
+        for (const f of precipResp.features) {
+            const fips = (f.properties.fips_code || '').replace('FIPS:', '');
+            lookup[fips] = f.properties.total_precipitation_inches || 0;
+        }
+        const merged = {
+            type: 'FeatureCollection',
+            features: countyFeatures.map(county => ({
+                type: 'Feature',
+                geometry: county.geometry,
+                properties: {
+                    ...county.properties,
+                    total_precipitation_inches: lookup[county.properties.FIPS] || 0
+                }
+            }))
+        };
+        if (map.getSource('precipitation-data')) {
+            map.getSource('precipitation-data').setData(merged);
+        }
+    } catch (err) {
+        console.error('Error loading precipitation data:', err);
+    }
+}
+
 // --- MAP LAYERS & SOURCES ---
 function addSourcesAndLayers() {
     if (map.getLayer('background-tint')) return;
 
     map.addLayer({ id: 'background-tint', type: 'background', paint: { 'background-color': MAP_BG_COLOR, 'background-opacity': 0.7 } }, 'land-structure-line');
 
-    map.addSource('precipitation-data', { type: 'geojson', data: `precipitation-data/${years[0]}/${months[0]}.geojson` });
-    map.addLayer({ id: 'precipitation-layer', type: 'fill', source: 'precipitation-data', paint: { 'fill-color': ['interpolate', ['linear'], ['coalesce', ['get', 'total_precipitation_inches'], 0], 0, '#ffffcc', 2, '#c7e9b4', 5, '#7fcdbb', 8, '#41b6c4', 12, '#2c7fb8', 20, '#253494'], 'fill-opacity': 0.7, 'fill-outline-color': MAP_BG_COLOR }, layout: { visibility: 'none' } });
+    map.addSource('precipitation-data', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    map.addLayer({ id: 'precipitation-layer', type: 'fill', source: 'precipitation-data', paint: { 'fill-color': ['interpolate', ['linear'], ['coalesce', ['get', 'total_precipitation_inches'], 0], 0, '#ffffcc', 2, '#c7e9b4', 5, '#7fcdbb', 8, '#41b6c4', 12, '#2c7fb8', 20, '#253494'], 'fill-opacity': 0.7, 'fill-outline-color': 'transparent' }, layout: { visibility: 'none' } });
 
     map.addSource('svi-data', { type: 'geojson', data: 'svi-data/alabama_svi_tracts_master.geojson' });
     map.addLayer({ id: 'svi-layer', type: 'fill', source: 'svi-data', paint: { 'fill-color': ['interpolate', ['linear'], ['coalesce', ['get', 'RPL_THEMES_state'], 0], 0, '#4d9221', 0.5, '#f1b621', 1, '#c51b7d'], 'fill-opacity': 0.75, 'fill-outline-color': MAP_BG_COLOR }, layout: { visibility: 'none' } });
@@ -763,10 +839,9 @@ function createVisualizerHTML(value, type) {
         gradientClass = 'precip-gradient';
         labels = ['0 in', '100+ in'];
     } else if (type === 'forecast') {
-        const min = 0.5, max = 0.8;
-        percentage = Math.max(0, Math.min(((value - min) / (max - min)), 1)) * 100;
+        percentage = Math.min(value / 4, 1) * 100;
         gradientClass = 'forecast-gradient';
-        labels = ['~0.5', '~0.8+'];
+        labels = ['0 in', '4+ in'];
     } else if (type === 'gauge-height') {
         percentage = Math.min(value / 30, 1) * 100;
         gradientClass = 'gauge-height-gradient';
@@ -816,6 +891,12 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             header.classList.toggle('active');
             header.nextElementSibling.classList.toggle('active');
+            // Load precipitation data on first accordion open
+            if (header.dataset.category === 'precipitation' && header.classList.contains('active')) {
+                const m = months[parseInt(document.getElementById('month-slider').value)];
+                const y = parseInt(document.getElementById('precipitation-year-slider').value);
+                loadPrecipitationData(y, m);
+            }
             updateMapState();
             closeModal(); // Close any open modal/popup when changing categories
         });
@@ -954,9 +1035,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const y = parseInt(precYearSlider.value);
         document.getElementById('month-label').textContent = m.charAt(0).toUpperCase() + m.slice(1);
         document.getElementById('precipitation-year-label').textContent = y;
-        if (map.getSource('precipitation-data')) {
-            map.getSource('precipitation-data').setData(`precipitation-data/${y}/${m}.geojson`);
-        }
+        loadPrecipitationData(y, m);
     };
     monthSlider.addEventListener('input', updatePrecipitation);
     if (precYearSlider) precYearSlider.addEventListener('input', updatePrecipitation);
@@ -1048,9 +1127,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // 5. Update map data source
         const monthName = months[month - 1];
-        if (map.getSource('precipitation-data')) {
-            map.getSource('precipitation-data').setData(`precipitation-data/${year}/${monthName}.geojson`);
-        }
+        loadPrecipitationData(year, monthName);
 
         // 6. Directly set precipitation layer visible (updateMapState may skip if style still loading)
         if (map.getLayer('precipitation-layer')) {

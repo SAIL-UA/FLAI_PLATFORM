@@ -128,8 +128,12 @@ app.get('/api/forecast', async (req, res) => {
         const results = await Promise.all(promises);
         console.log(`Successfully fetched data from Google for ${results.filter(r => r).length} of 67 counties.`);
 
+        // Use actual number of forecast days returned by the API (may be less than 10)
+        const maxDays = Math.max(...results.filter(r => r?.forecastDays).map(r => r.forecastDays.length), 0);
+        console.log(`Google Weather API returned up to ${maxDays} forecast days.`);
+
         const forecastDays = [];
-        for (let dayIndex = 0; dayIndex < 10; dayIndex++) {
+        for (let dayIndex = 0; dayIndex < maxDays; dayIndex++) {
 
             const dayFeatures = results.map((countyData, featureIndex) => {
                 const feature = geojsonTemplate.features[featureIndex];
@@ -138,26 +142,18 @@ app.get('/api/forecast', async (req, res) => {
                 if (countyData && countyData.forecastDays && countyData.forecastDays.length > dayIndex) {
                     const dayForecast = countyData.forecastDays[dayIndex];
 
-                    // --- THIS IS THE CORRECTED PARSING LOGIC ---
                     let total_precip_inches = 0;
 
-                    // Add daytime precipitation if it exists
-                    if (dayForecast.daytimeForecast?.precipitation?.qpf?.inches) {
-                        total_precip_inches += dayForecast.daytimeForecast.precipitation.qpf.inches;
+                    // Add daytime precipitation (qpf.quantity is inches when unitsSystem=IMPERIAL)
+                    if (dayForecast.daytimeForecast?.precipitation?.qpf?.quantity) {
+                        total_precip_inches += dayForecast.daytimeForecast.precipitation.qpf.quantity;
                     }
-                    // Add nighttime precipitation if it exists
-                    if (dayForecast.nighttimeForecast?.precipitation?.qpf?.inches) {
-                        total_precip_inches += dayForecast.nighttimeForecast.precipitation.qpf.inches;
+                    // Add nighttime precipitation
+                    if (dayForecast.nighttimeForecast?.precipitation?.qpf?.quantity) {
+                        total_precip_inches += dayForecast.nighttimeForecast.precipitation.qpf.quantity;
                     }
 
-                    if (total_precip_inches > 0) {
-                        valueForMap = total_precip_inches;
-                    } else if (dayForecast.maxTemperature && dayForecast.minTemperature) {
-                        // **FALLBACK**: If no rain, use average temperature
-                        const avgTemp = (dayForecast.maxTemperature.degrees + dayForecast.minTemperature.degrees) / 2;
-                        valueForMap = avgTemp / 100; // Scale to fit color ramp (e.g., 75°F -> 0.75)
-                    }
-                    // --- END OF CORRECTED LOGIC ---
+                    valueForMap = total_precip_inches;
                 }
 
                 return {

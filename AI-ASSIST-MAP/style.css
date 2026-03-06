@@ -400,9 +400,8 @@ body.sidebar-active .legend {
     background: linear-gradient(to right, #ffffcc, #a1dab4, #41b6c4, #2c7fb8, #253494);
 }
 
-/* --- UPDATED ---: A more natural blue gradient for the forecast. */
 .forecast-gradient {
-    background: linear-gradient(to right, #edf8fb, #74a9cf, #023858);
+    background: linear-gradient(to right, #edf8fb, #b2e2e2, #74a9cf, #2b8cbe, #045a8d, #023858);
 }
 
 /* River gauge water level gradient: green (low) -> yellow -> red -> purple (very high) */
