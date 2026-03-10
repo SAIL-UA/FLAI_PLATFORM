@@ -1,6 +1,255 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { useEffect, useRef, useCallback, useState } from "react";
+import { Unplug, MessageCircleWarning, MapPinOff, Brain, Radio, MessageSquareText, FileBarChart2 } from "lucide-react";
+
+/* ═══════════════════════════════════════════════
+   INTERACTIVE PARTICLE NETWORK CANVAS
+   - Nodes drift like water currents
+   - Mouse proximity creates connections + repels
+   - Click spawns a ripple burst
+   ═══════════════════════════════════════════════ */
+function ParticleNetwork() {
+  const canvasRef = useRef<HTMLCanvasElement>(null);
+  const mouse = useRef({ x: -1000, y: -1000 });
+  const ripples = useRef<{ x: number; y: number; t: number; r: number }[]>([]);
+
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return;
+
+    let w = (canvas.width = window.innerWidth);
+    let h = (canvas.height = document.documentElement.scrollHeight);
+    let animId: number;
+
+    const COUNT = Math.min(120, Math.floor((w * h) / 12000));
+    const CONNECT_DIST = 160;
+    const MOUSE_DIST = 200;
+
+    type P = { x: number; y: number; vx: number; vy: number; r: number; hue: number };
+    const particles: P[] = Array.from({ length: COUNT }, () => ({
+      x: Math.random() * w,
+      y: Math.random() * h,
+      vx: (Math.random() - 0.5) * 0.4,
+      vy: (Math.random() - 0.3) * 0.3, // slight downward drift
+      r: 1.2 + Math.random() * 1.8,
+      hue: 170 + Math.random() * 40, // cyan-teal range
+    }));
+
+    const draw = () => {
+      ctx.clearRect(0, 0, w, h);
+
+      // scroll offset for mouse
+      const scrollY = window.scrollY;
+      const mx = mouse.current.x;
+      const my = mouse.current.y + scrollY;
+
+      // Update & draw particles
+      for (let i = 0; i < particles.length; i++) {
+        const p = particles[i];
+
+        // Mouse repulsion
+        const dmx = p.x - mx;
+        const dmy = p.y - my;
+        const distM = Math.sqrt(dmx * dmx + dmy * dmy);
+        if (distM < MOUSE_DIST && distM > 0) {
+          const force = (1 - distM / MOUSE_DIST) * 0.8;
+          p.vx += (dmx / distM) * force;
+          p.vy += (dmy / distM) * force;
+        }
+
+        // Damping
+        p.vx *= 0.98;
+        p.vy *= 0.98;
+
+        p.x += p.vx;
+        p.y += p.vy;
+
+        // Wrap
+        if (p.x < -20) p.x = w + 20;
+        if (p.x > w + 20) p.x = -20;
+        if (p.y < -20) p.y = h + 20;
+        if (p.y > h + 20) p.y = -20;
+
+        // Draw particle
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = `hsla(${p.hue}, 70%, 65%, 0.6)`;
+        ctx.fill();
+      }
+
+      // Draw connections
+      ctx.lineWidth = 0.5;
+      for (let i = 0; i < particles.length; i++) {
+        for (let j = i + 1; j < particles.length; j++) {
+          const dx = particles[i].x - particles[j].x;
+          const dy = particles[i].y - particles[j].y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+          if (dist < CONNECT_DIST) {
+            const alpha = (1 - dist / CONNECT_DIST) * 0.15;
+            ctx.beginPath();
+            ctx.moveTo(particles[i].x, particles[i].y);
+            ctx.lineTo(particles[j].x, particles[j].y);
+            ctx.strokeStyle = `hsla(185, 60%, 55%, ${alpha})`;
+            ctx.stroke();
+          }
+        }
+
+        // Mouse connections
+        const dmx2 = particles[i].x - mx;
+        const dmy2 = particles[i].y - my;
+        const distM2 = Math.sqrt(dmx2 * dmx2 + dmy2 * dmy2);
+        if (distM2 < MOUSE_DIST) {
+          const alpha = (1 - distM2 / MOUSE_DIST) * 0.25;
+          ctx.beginPath();
+          ctx.moveTo(particles[i].x, particles[i].y);
+          ctx.lineTo(mx, my);
+          ctx.strokeStyle = `hsla(185, 80%, 70%, ${alpha})`;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+          ctx.lineWidth = 0.5;
+        }
+      }
+
+      // Ripples
+      const now = Date.now();
+      ripples.current = ripples.current.filter((r) => now - r.t < 800);
+      for (const rip of ripples.current) {
+        const age = (now - rip.t) / 800;
+        const radius = rip.r + age * 120;
+        ctx.beginPath();
+        ctx.arc(rip.x, rip.y, radius, 0, Math.PI * 2);
+        ctx.strokeStyle = `hsla(185, 80%, 70%, ${0.4 * (1 - age)})`;
+        ctx.lineWidth = 2 * (1 - age);
+        ctx.stroke();
+        // Second ring
+        ctx.beginPath();
+        ctx.arc(rip.x, rip.y, radius * 0.6, 0, Math.PI * 2);
+        ctx.strokeStyle = `hsla(260, 60%, 65%, ${0.2 * (1 - age)})`;
+        ctx.lineWidth = 1.5 * (1 - age);
+        ctx.stroke();
+      }
+
+      animId = requestAnimationFrame(draw);
+    };
+
+    const onResize = () => {
+      w = canvas.width = window.innerWidth;
+      h = canvas.height = document.documentElement.scrollHeight;
+    };
+
+    const onMouse = (e: MouseEvent) => {
+      mouse.current = { x: e.clientX, y: e.clientY };
+    };
+
+    const onClick = (e: MouseEvent) => {
+      ripples.current.push({
+        x: e.clientX,
+        y: e.clientY + window.scrollY,
+        t: Date.now(),
+        r: 5,
+      });
+      // Push nearby particles outward
+      const sx = e.clientX;
+      const sy = e.clientY + window.scrollY;
+      for (const p of particles) {
+        const dx = p.x - sx;
+        const dy = p.y - sy;
+        const dist = Math.sqrt(dx * dx + dy * dy);
+        if (dist < 200 && dist > 0) {
+          const force = (1 - dist / 200) * 4;
+          p.vx += (dx / dist) * force;
+          p.vy += (dy / dist) * force;
+        }
+      }
+    };
+
+    const resizeObs = new ResizeObserver(onResize);
+    resizeObs.observe(document.body);
+    window.addEventListener("mousemove", onMouse);
+    window.addEventListener("click", onClick);
+    animId = requestAnimationFrame(draw);
+
+    return () => {
+      cancelAnimationFrame(animId);
+      resizeObs.disconnect();
+      window.removeEventListener("mousemove", onMouse);
+      window.removeEventListener("click", onClick);
+    };
+  }, []);
+
+  return (
+    <canvas
+      ref={canvasRef}
+      className="pointer-events-none fixed inset-0 z-0"
+      style={{ opacity: 0.5 }}
+    />
+  );
+}
+
+/* ═══════════════════════════════════════════════
+   FLOATING GRADIENT BLOBS (CSS-only, parallax)
+   ═══════════════════════════════════════════════ */
+function FloatingBlobs() {
+  return (
+    <div className="pointer-events-none fixed inset-0 z-0 overflow-hidden">
+      {/* Slow-drifting blobs via CSS animation */}
+      <div className="absolute -top-[300px] left-[10%] h-[600px] w-[600px] rounded-full bg-cyan-500/[0.04] blur-[100px] animate-[drift_25s_ease-in-out_infinite]" />
+      <div className="absolute top-[40%] -right-[200px] h-[500px] w-[500px] rounded-full bg-violet-500/[0.05] blur-[120px] animate-[drift_30s_ease-in-out_infinite_reverse]" />
+      <div className="absolute bottom-[10%] left-[20%] h-[400px] w-[400px] rounded-full bg-teal-500/[0.04] blur-[100px] animate-[drift_20s_ease-in-out_infinite_2s]" />
+      <div className="absolute top-[20%] right-[30%] h-[350px] w-[350px] rounded-full bg-rose-500/[0.03] blur-[100px] animate-[drift_22s_ease-in-out_infinite_reverse_1s]" />
+    </div>
+  );
+}
+
+/* ═══════════════════════════════════════════════
+   ANIMATED COUNTER (counts up on scroll)
+   ═══════════════════════════════════════════════ */
+function AnimatedStat({ value, suffix = "" }: { value: string; suffix?: string }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const [displayed, setDisplayed] = useState("0");
+  const hasAnimated = useRef(false);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const obs = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting && !hasAnimated.current) {
+          hasAnimated.current = true;
+          // Parse numeric part
+          const numeric = parseFloat(value.replace(/[^0-9.]/g, ""));
+          const isFloat = value.includes(".");
+          const duration = 1200;
+          const start = performance.now();
+          const tick = (now: number) => {
+            const t = Math.min((now - start) / duration, 1);
+            const eased = 1 - Math.pow(1 - t, 3); // ease-out cubic
+            const current = numeric * eased;
+            setDisplayed(
+              isFloat ? current.toFixed(2) : Math.floor(current).toString()
+            );
+            if (t < 1) requestAnimationFrame(tick);
+          };
+          requestAnimationFrame(tick);
+        }
+      },
+      { threshold: 0.5 }
+    );
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, [value]);
+
+  return (
+    <span ref={ref}>
+      {displayed}
+      {suffix}
+    </span>
+  );
+}
 
 /* ─── animation helpers ─── */
 const fadeUp = (delay = 0) => ({
@@ -50,171 +299,230 @@ const PUBLICATIONS = [
 ];
 
 const ARCH_MODULES: {
-  label: string;
+  icon: React.ReactNode;
   title: string;
   accent: string;
-  bg: string;
+  iconBg: string;
+  glow: string;
   border: string;
   desc: string;
 }[] = [
   {
-    label: "A",
+    icon: <Brain size={24} />,
     title: "Knowledge Graph",
     accent: "text-cyan-400",
-    bg: "from-cyan-500/10 to-cyan-500/0",
-    border: "border-cyan-500/30",
+    iconBg: "bg-cyan-500/10 ring-cyan-500/25",
+    glow: "shadow-cyan-500/20",
+    border: "border-cyan-500/30 hover:border-cyan-400/50",
     desc: "Human-in-the-loop ontology grounds flood-risk explorations in validated concepts. Seed ontology expanded with LLM extraction and expert refinement.",
   },
   {
-    label: "B",
+    icon: <Radio size={24} />,
     title: "Social Surveillance",
     accent: "text-amber-400",
-    bg: "from-amber-500/10 to-amber-500/0",
-    border: "border-amber-500/30",
+    iconBg: "bg-amber-500/10 ring-amber-500/25",
+    glow: "shadow-amber-500/20",
+    border: "border-amber-500/30 hover:border-amber-400/50",
     desc: "Gathers public discussion to identify trust gaps, barriers, and lived experiences. Extracts semantic triplets to enrich the Knowledge Graph.",
   },
   {
-    label: "C",
+    icon: <MessageSquareText size={24} />,
     title: "Conversational AI",
     accent: "text-emerald-400",
-    bg: "from-emerald-500/10 to-emerald-500/0",
-    border: "border-emerald-500/30",
+    iconBg: "bg-emerald-500/10 ring-emerald-500/25",
+    glow: "shadow-emerald-500/20",
+    border: "border-emerald-500/30 hover:border-emerald-400/50",
     desc: "Shifts users from passive map-viewing to conversational exploration. Aggregates diverse data layers in real time to answer complex queries.",
   },
   {
-    label: "D",
+    icon: <FileBarChart2 size={24} />,
     title: "Infographic Generator",
     accent: "text-violet-400",
-    bg: "from-violet-500/10 to-violet-500/0",
-    border: "border-violet-500/30",
+    iconBg: "bg-violet-500/10 ring-violet-500/25",
+    glow: "shadow-violet-500/20",
+    border: "border-violet-500/30 hover:border-violet-400/50",
     desc: "Elevates raw data into cohesive narratives for printable public communication. All content is anchored in FLAI KG for accuracy.",
   },
 ];
 
+/* ═══════════════════════════════════════════════
+   MOUSE GLOW — follows cursor on hover sections
+   ═══════════════════════════════════════════════ */
+function useMouseGlow() {
+  const ref = useRef<HTMLDivElement>(null);
+  const [pos, setPos] = useState({ x: 0, y: 0, visible: false });
+
+  const onMove = useCallback((e: React.MouseEvent) => {
+    const rect = ref.current?.getBoundingClientRect();
+    if (!rect) return;
+    setPos({ x: e.clientX - rect.left, y: e.clientY - rect.top, visible: true });
+  }, []);
+
+  const onLeave = useCallback(() => {
+    setPos((p) => ({ ...p, visible: false }));
+  }, []);
+
+  return { ref, pos, onMove, onLeave };
+}
+
 /* ─── page ─── */
 export default function ResearchPage() {
+  const archGlow = useMouseGlow();
+
   return (
-    <main className="relative min-h-screen bg-slate-950 text-slate-200 overflow-x-hidden">
+    <main className="relative min-h-screen bg-[#070b14] text-slate-200 overflow-x-hidden">
+      {/* Global keyframes */}
+      <style>{`
+        @keyframes drift {
+          0%, 100% { transform: translate(0, 0) scale(1); }
+          25% { transform: translate(40px, -30px) scale(1.05); }
+          50% { transform: translate(-20px, 20px) scale(0.95); }
+          75% { transform: translate(30px, 40px) scale(1.02); }
+        }
+        @keyframes shimmer {
+          0% { background-position: -200% 0; }
+          100% { background-position: 200% 0; }
+        }
+      `}</style>
+
+      {/* Background layers */}
+      <ParticleNetwork />
+      <FloatingBlobs />
+
+      {/* Noise texture overlay */}
+      <div className="pointer-events-none fixed inset-0 z-[1] opacity-[0.015]"
+        style={{
+          backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")`,
+          backgroundSize: "128px 128px",
+        }}
+      />
+
       {/* ━━━━━ HERO ━━━━━ */}
-      <section className="relative flex min-h-[85vh] items-center justify-center overflow-hidden">
-        {/* Animated gradient orbs */}
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[700px] w-[700px] rounded-full bg-cyan-500/15 blur-[120px] animate-pulse" />
-          <div className="absolute bottom-0 right-1/4 h-[400px] w-[400px] rounded-full bg-teal-500/10 blur-[100px]" />
-          <div className="absolute top-1/3 left-0 h-[300px] w-[300px] rounded-full bg-violet-500/8 blur-[100px]" />
-        </div>
+      <section className="relative z-10 flex min-h-screen items-center justify-center overflow-hidden">
+        {/* Radial gradient spotlight */}
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_40%,rgba(6,182,212,0.08),transparent_70%)]" />
 
-        {/* Grid pattern */}
-        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,#0e7490_0.5px,transparent_0.5px),linear-gradient(to_bottom,#0e7490_0.5px,transparent_0.5px)] bg-[size:40px_40px] opacity-[0.04]" />
-
-        {/* Diagonal accent line */}
-        <div className="pointer-events-none absolute inset-0 overflow-hidden">
-          <div className="absolute -top-20 -right-20 h-[600px] w-[1px] rotate-[35deg] bg-gradient-to-b from-transparent via-cyan-500/30 to-transparent" />
-          <div className="absolute -bottom-20 -left-20 h-[400px] w-[1px] rotate-[35deg] bg-gradient-to-b from-transparent via-teal-500/20 to-transparent" />
-        </div>
-
-        <div className="relative z-10 mx-auto max-w-4xl px-6 text-center">
+        <div className="relative mx-auto max-w-4xl px-6 text-center">
           <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8 }}
+            initial={{ opacity: 0, y: 40 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
           >
-            <p className="mb-6 font-mono text-xs uppercase tracking-[0.3em] text-cyan-400/70">
+            <img
+              src="/FLAI_logo_2-removebg-preview.png"
+              alt="FLAI Logo"
+              className="mx-auto mb-8 h-28 w-28 drop-shadow-[0_0_30px_rgba(6,182,212,0.3)] md:h-36 md:w-36"
+            />
+            <p className="mb-6 font-mono text-xs uppercase tracking-[0.3em] text-cyan-400/60">
               Research Project
             </p>
             <h1 className="text-4xl font-extrabold leading-[1.1] tracking-tight md:text-6xl lg:text-7xl">
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-teal-300 to-emerald-400">
+              <span
+                className="text-transparent bg-clip-text"
+                style={{
+                  backgroundImage: "linear-gradient(135deg, #22d3ee, #2dd4bf, #a78bfa, #22d3ee)",
+                  backgroundSize: "300% 100%",
+                  animation: "shimmer 8s linear infinite",
+                }}
+              >
                 AI-Enhanced
               </span>
               <br />
               <span className="text-slate-100">Flood Storytelling</span>
             </h1>
-            <p className="mx-auto mt-8 max-w-xl text-lg leading-relaxed text-slate-400 md:text-xl">
+            <p className="mx-auto mt-8 max-w-xl text-lg leading-relaxed text-slate-400/90 md:text-xl">
               Mobilizing action and building resilience in underserved
               communities through narrative-driven AI.
             </p>
-            <div className="mx-auto mt-6 flex items-center justify-center gap-2 text-sm text-slate-500">
-              <span className="h-px w-8 bg-slate-700" />
+            <div className="mx-auto mt-6 flex items-center justify-center gap-3 text-sm text-slate-500">
+              <span className="h-px w-8 bg-gradient-to-r from-transparent to-slate-700" />
               The University of Alabama
-              <span className="h-px w-8 bg-slate-700" />
+              <span className="h-px w-8 bg-gradient-to-l from-transparent to-slate-700" />
             </div>
           </motion.div>
 
           {/* Scroll indicator */}
           <motion.div
             initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 1.2 }}
-            className="mt-16"
+            animate={{ opacity: 0.5 }}
+            transition={{ delay: 1.5 }}
+            className="mt-20 flex flex-col items-center gap-2"
           >
-            <div className="mx-auto h-10 w-[1px] bg-gradient-to-b from-slate-600 to-transparent" />
+            <span className="text-[10px] uppercase tracking-[0.2em] text-slate-600">
+              scroll
+            </span>
+            <div className="h-12 w-px bg-gradient-to-b from-slate-600 to-transparent" />
           </motion.div>
         </div>
       </section>
 
-      {/* ━━━━━ MOTIVATION ━━━━━ full-bleed split */}
-      <section className="relative">
-        <div className="absolute inset-0 bg-gradient-to-b from-slate-950 via-slate-900/50 to-slate-950" />
+      {/* ━━━━━ MOTIVATION ━━━━━ */}
+      <section className="relative z-10">
+        {/* Section-specific atmosphere */}
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-rose-950/[0.06] to-transparent" />
+
         <div className="relative mx-auto grid max-w-7xl gap-0 md:grid-cols-2">
-          {/* Left — bold statement */}
           <motion.div
             {...fadeUp(0)}
             className="flex items-center px-8 py-20 md:px-16 md:py-32"
           >
             <div>
-              <p className="mb-4 font-mono text-[10px] font-bold uppercase tracking-[0.3em] text-cyan-500">
+              <p className="mb-4 font-mono text-[10px] font-bold uppercase tracking-[0.3em] text-rose-400/70">
                 The Problem
               </p>
               <h2 className="text-3xl font-extrabold leading-tight text-slate-100 md:text-4xl lg:text-5xl">
                 Warnings don&rsquo;t
                 <br />
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-400 to-amber-400">
+                <span
+                  className="text-transparent bg-clip-text"
+                  style={{
+                    backgroundImage: "linear-gradient(135deg, #fb7185, #f59e0b)",
+                  }}
+                >
                   save lives.
                 </span>
                 <br />
-                <span className="text-slate-400">Stories do.</span>
+                <span className="text-slate-500">Stories do.</span>
               </h2>
             </div>
           </motion.div>
 
-          {/* Right — details */}
           <motion.div
             {...fadeUp(0.15)}
-            className="flex items-center border-l border-slate-800/50 px-8 py-20 md:px-16 md:py-32"
+            className="flex items-center border-l border-white/[0.04] px-8 py-20 md:px-16 md:py-32"
           >
             <div className="space-y-6 text-slate-400 leading-relaxed">
-              <p className="text-slate-300">
+              <p className="text-lg text-slate-300/90 md:text-xl">
                 Current flood warning systems leave communities vulnerable due
                 to a critical breakdown in risk communication. Despite robust
                 scientific data, warnings fail to translate into protective
                 behavior.
               </p>
-              <div className="space-y-3">
+              <div className="space-y-4">
                 {[
                   {
-                    icon: "~",
-                    color: "text-rose-400 bg-rose-500/10 border-rose-500/20",
+                    icon: <Unplug size={20} />,
+                    color: "text-rose-400 bg-rose-500/10 border-rose-500/20 shadow-rose-500/10",
                     text: "Fragmented data siloed across agencies",
                   },
                   {
-                    icon: "!",
-                    color:
-                      "text-amber-400 bg-amber-500/10 border-amber-500/20",
+                    icon: <MessageCircleWarning size={20} />,
+                    color: "text-amber-400 bg-amber-500/10 border-amber-500/20 shadow-amber-500/10",
                     text: "Technical jargon that fails to resonate",
                   },
                   {
-                    icon: "?",
-                    color: "text-slate-400 bg-slate-500/10 border-slate-500/20",
+                    icon: <MapPinOff size={20} />,
+                    color: "text-slate-400 bg-slate-500/10 border-slate-600/20 shadow-slate-500/10",
                     text: "No localized, actionable context",
                   },
                 ].map((item) => (
                   <div key={item.text} className="flex items-center gap-4">
                     <span
-                      className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border font-mono text-sm font-bold ${item.color}`}
+                      className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border shadow-lg ${item.color}`}
                     >
                       {item.icon}
                     </span>
-                    <span className="text-sm">{item.text}</span>
+                    <span className="text-base md:text-lg">{item.text}</span>
                   </div>
                 ))}
               </div>
@@ -223,67 +531,71 @@ export default function ResearchPage() {
         </div>
       </section>
 
-      {/* ━━━━━ APPROACH — pipeline visual ━━━━━ */}
-      <section className="relative py-24 md:py-32">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute top-0 left-0 h-full w-full bg-[radial-gradient(ellipse_80%_50%_at_50%_-20%,rgba(6,182,212,0.08),transparent)]" />
-        </div>
+      {/* ━━━━━ APPROACH ━━━━━ */}
+      <section className="relative z-10 py-24 md:py-32">
+        {/* Teal atmosphere */}
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_0%,rgba(20,184,166,0.06),transparent)]" />
 
         <div className="relative mx-auto max-w-6xl px-6">
           <motion.div {...fadeUp(0)} className="mb-16 text-center">
-            <p className="mb-3 font-mono text-[10px] font-bold uppercase tracking-[0.3em] text-teal-500">
+            <p className="mb-3 font-mono text-[10px] font-bold uppercase tracking-[0.3em] text-teal-400/70">
               Our Approach
             </p>
             <h2 className="text-3xl font-extrabold text-slate-100 md:text-4xl">
               From data silos to actionable knowledge
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-slate-400">
-              FLAI bridges the information-to-action gap through a closed-loop
-              pipeline: listen, explore, broadcast.
+            <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-400/80 md:text-xl">
+              A closed-loop pipeline: listen, explore, broadcast.
             </p>
           </motion.div>
 
-          {/* Three-step pipeline */}
           <div className="relative grid gap-6 md:grid-cols-3">
-            {/* Connecting line (desktop) */}
-            <div className="pointer-events-none absolute top-1/2 left-[16.6%] right-[16.6%] hidden h-px bg-gradient-to-r from-cyan-500/0 via-cyan-500/40 to-cyan-500/0 md:block" />
+            {/* Connecting line */}
+            <div className="pointer-events-none absolute top-1/2 left-[16.6%] right-[16.6%] hidden h-px md:block">
+              <div className="h-full w-full bg-gradient-to-r from-cyan-500/0 via-cyan-500/30 to-cyan-500/0" />
+              {/* Animated traveling dot */}
+              <div
+                className="absolute top-0 h-1 w-8 -translate-y-1/2 rounded-full bg-cyan-400/60 blur-[2px]"
+                style={{ animation: "shimmer 3s linear infinite" }}
+              />
+            </div>
 
-            {[
-              {
-                step: "01",
-                title: "Listen",
-                color: "cyan",
-                desc: "Social Media Analysis maps community sentiment, identifies confusion, and captures lived experiences in real time.",
-              },
-              {
-                step: "02",
-                title: "Explore",
-                color: "teal",
-                desc: "Conversational AI Geospatial Assistant synthesizes map layers on demand through plain-language dialogue.",
-              },
-              {
-                step: "03",
-                title: "Broadcast",
-                color: "emerald",
-                desc: "Automated Infographic Generator produces clear, tailored public warnings grounded in verified data.",
-              },
-            ].map((item, i) => (
+            {(
+              [
+                {
+                  step: "01",
+                  title: "Listen",
+                  accent: "cyan",
+                  desc: "Social Media Analysis maps community sentiment, identifies confusion, and captures lived experiences in real time.",
+                },
+                {
+                  step: "02",
+                  title: "Explore",
+                  accent: "teal",
+                  desc: "Conversational AI Geospatial Assistant synthesizes map layers on demand through plain-language dialogue.",
+                },
+                {
+                  step: "03",
+                  title: "Broadcast",
+                  accent: "emerald",
+                  desc: "Automated Infographic Generator produces clear, tailored public warnings grounded in verified data.",
+                },
+              ] as const
+            ).map((item, i) => (
               <motion.div
                 key={item.step}
                 {...fadeUp(i * 0.12)}
                 className="group relative"
               >
-                <div className="relative overflow-hidden rounded-2xl border border-slate-700/50 bg-slate-900/60 p-8 backdrop-blur-sm transition-all duration-300 hover:border-slate-600/80 hover:bg-slate-900/80">
-                  {/* Glow on hover */}
-                  <div
-                    className={`absolute inset-0 bg-gradient-to-b ${
-                      i === 0
-                        ? "from-cyan-500/5"
-                        : i === 1
-                          ? "from-teal-500/5"
-                          : "from-emerald-500/5"
-                    } to-transparent opacity-0 transition-opacity group-hover:opacity-100`}
-                  />
+                <div
+                  className={`relative h-full overflow-hidden rounded-2xl border border-white/[0.06] bg-white/[0.02] p-8 backdrop-blur-sm transition-all duration-500 hover:bg-white/[0.04] hover:shadow-lg ${
+                    i === 0
+                      ? "hover:shadow-cyan-500/10 hover:border-cyan-500/20"
+                      : i === 1
+                        ? "hover:shadow-teal-500/10 hover:border-teal-500/20"
+                        : "hover:shadow-emerald-500/10 hover:border-emerald-500/20"
+                  }`}
+                >
                   <div className="relative">
                     <span className="font-mono text-[11px] font-bold tracking-wider text-slate-600">
                       {item.step}
@@ -299,7 +611,7 @@ export default function ResearchPage() {
                     >
                       {item.title}
                     </h3>
-                    <p className="mt-3 text-sm leading-relaxed text-slate-400">
+                    <p className="mt-3 text-base leading-relaxed text-slate-400/80">
                       {item.desc}
                     </p>
                   </div>
@@ -308,28 +620,26 @@ export default function ResearchPage() {
             ))}
           </div>
 
-          {/* Goal callout */}
           <motion.div {...fadeUp(0.3)} className="mt-12 text-center">
-            <div className="mx-auto inline-flex items-center gap-3 rounded-full border border-cyan-500/20 bg-cyan-500/5 px-6 py-3">
-              <div className="h-2 w-2 rounded-full bg-cyan-400 shadow-[0_0_8px_rgba(6,182,212,0.6)]" />
-              <p className="text-sm text-cyan-300">
+            <div className="mx-auto inline-flex items-center gap-3 rounded-full border border-cyan-500/15 bg-cyan-500/[0.04] px-6 py-3 backdrop-blur-sm">
+              <div className="h-2 w-2 rounded-full bg-cyan-400 shadow-[0_0_12px_rgba(6,182,212,0.8)] animate-pulse" />
+              <p className="text-base text-cyan-300/80">
                 <span className="font-semibold">Goal:</span> Empower
-                decision-makers to visualize localized risks and mobilize
-                equitable community resilience in real time.
+                decision-makers to mobilize equitable community resilience in
+                real time.
               </p>
             </div>
           </motion.div>
         </div>
       </section>
 
-      {/* ━━━━━ CORE ARCHITECTURE — 2x2 grid with distinct colors ━━━━━ */}
-      <section className="relative py-24 md:py-32">
-        <div className="absolute inset-0 bg-gradient-to-b from-slate-950 via-slate-900/30 to-slate-950" />
-        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,#0e7490_0.5px,transparent_0.5px),linear-gradient(to_bottom,#0e7490_0.5px,transparent_0.5px)] bg-[size:40px_40px] opacity-[0.03]" />
+      {/* ━━━━━ CORE ARCHITECTURE ━━━━━ */}
+      <section className="relative z-10 py-24 md:py-32">
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-violet-950/[0.04] to-transparent" />
 
         <div className="relative mx-auto max-w-6xl px-6">
           <motion.div {...fadeUp(0)} className="mb-16 text-center">
-            <p className="mb-3 font-mono text-[10px] font-bold uppercase tracking-[0.3em] text-cyan-500">
+            <p className="mb-3 font-mono text-[10px] font-bold uppercase tracking-[0.3em] text-violet-400/70">
               System Design
             </p>
             <h2 className="text-3xl font-extrabold text-slate-100 md:text-4xl">
@@ -337,27 +647,38 @@ export default function ResearchPage() {
             </h2>
           </motion.div>
 
-          <div className="grid gap-5 md:grid-cols-2">
+          {/* Mouse-glow container */}
+          <div
+            ref={archGlow.ref}
+            onMouseMove={archGlow.onMove}
+            onMouseLeave={archGlow.onLeave}
+            className="relative grid gap-5 md:grid-cols-2"
+          >
+            {/* Mouse follow glow */}
+            {archGlow.pos.visible && (
+              <div
+                className="pointer-events-none absolute z-10 h-[300px] w-[300px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-cyan-500/[0.04] blur-[60px] transition-opacity duration-300"
+                style={{ left: archGlow.pos.x, top: archGlow.pos.y }}
+              />
+            )}
+
             {ARCH_MODULES.map((mod, i) => (
-              <motion.div key={mod.label} {...fadeUp(i * 0.08)}>
+              <motion.div key={mod.title} {...fadeUp(i * 0.08)}>
                 <div
-                  className={`group relative h-full overflow-hidden rounded-2xl border ${mod.border} bg-slate-900/50 p-1 transition-all duration-300 hover:shadow-lg`}
+                  className={`group relative h-full overflow-hidden rounded-2xl border bg-white/[0.02] p-1 transition-all duration-500 hover:shadow-xl ${mod.border} hover:${mod.glow}`}
                 >
-                  <div
-                    className={`absolute inset-0 bg-gradient-to-br ${mod.bg}`}
-                  />
-                  <div className="relative h-full rounded-xl bg-slate-950/50 p-6">
+                  <div className="relative h-full rounded-xl bg-[#070b14]/60 p-6 backdrop-blur-sm">
                     <div className="flex items-center gap-4 mb-4">
                       <span
-                        className={`flex h-10 w-10 items-center justify-center rounded-xl bg-slate-800/80 font-mono text-lg font-black ${mod.accent}`}
+                        className={`flex h-12 w-12 items-center justify-center rounded-xl ring-1 ${mod.iconBg} ${mod.accent}`}
                       >
-                        {mod.label}
+                        {mod.icon}
                       </span>
                       <h3 className="text-lg font-bold text-slate-100">
                         {mod.title}
                       </h3>
                     </div>
-                    <p className="text-sm leading-relaxed text-slate-400">
+                    <p className="text-base leading-relaxed text-slate-400/80">
                       {mod.desc}
                     </p>
                   </div>
@@ -366,24 +687,24 @@ export default function ResearchPage() {
             ))}
           </div>
 
-          {/* Stats bar */}
+          {/* Stats with animated counters */}
           <motion.div
             {...fadeUp(0.3)}
-            className="mt-10 grid grid-cols-3 overflow-hidden rounded-2xl border border-slate-700/40"
+            className="mt-10 grid grid-cols-3 overflow-hidden rounded-2xl border border-white/[0.06] bg-white/[0.02] backdrop-blur-sm"
           >
             {[
-              { stat: "350+", label: "Ontology classes", sub: "LLM + expert validated" },
-              { stat: "54k+", label: "Relations extracted", sub: "from social media" },
-              { stat: "0.89", label: "Relationship Richness", sub: "RR score" },
+              { value: "350", suffix: "+", label: "Ontology classes", sub: "LLM + expert validated" },
+              { value: "54000", suffix: "+", label: "Relations extracted", sub: "from social media", display: "54k" },
+              { value: "0.89", suffix: "", label: "Relationship Richness", sub: "RR score" },
             ].map((item, i) => (
               <div
                 key={item.label}
                 className={`relative px-6 py-8 text-center ${
-                  i < 2 ? "border-r border-slate-700/40" : ""
-                } bg-slate-900/30`}
+                  i < 2 ? "border-r border-white/[0.06]" : ""
+                }`}
               >
                 <p className="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-teal-300 md:text-4xl">
-                  {item.stat}
+                  <AnimatedStat value={item.value} suffix={item.suffix} />
                 </p>
                 <p className="mt-1 text-sm font-semibold text-slate-300">
                   {item.label}
@@ -395,11 +716,11 @@ export default function ResearchPage() {
         </div>
       </section>
 
-      {/* ━━━━━ CONTRIBUTIONS — large numbered timeline ━━━━━ */}
-      <section className="relative py-24 md:py-32">
+      {/* ━━━━━ CONTRIBUTIONS ━━━━━ */}
+      <section className="relative z-10 py-24 md:py-32">
         <div className="relative mx-auto max-w-3xl px-6">
           <motion.div {...fadeUp(0)} className="mb-16 text-center">
-            <p className="mb-3 font-mono text-[10px] font-bold uppercase tracking-[0.3em] text-emerald-500">
+            <p className="mb-3 font-mono text-[10px] font-bold uppercase tracking-[0.3em] text-emerald-400/70">
               Key Contributions
             </p>
             <h2 className="text-3xl font-extrabold text-slate-100 md:text-4xl">
@@ -408,25 +729,25 @@ export default function ResearchPage() {
           </motion.div>
 
           <div className="relative">
-            {/* Vertical line */}
-            <div className="absolute left-6 top-0 bottom-0 w-px bg-gradient-to-b from-cyan-500/40 via-teal-500/20 to-transparent md:left-8" />
+            {/* Vertical line with gradient */}
+            <div className="absolute left-6 top-0 bottom-0 w-px bg-gradient-to-b from-cyan-500/30 via-violet-500/20 to-transparent md:left-8" />
 
             {[
               {
                 text: "A novel Human-in-the-Loop Knowledge Graph as the semantic brain for community-level flood resilience.",
-                color: "border-cyan-500/40 text-cyan-400",
+                color: "border-cyan-500/40 text-cyan-400 shadow-cyan-500/20",
               },
               {
                 text: "Social Media Surveillance pipeline to extract user interests, barriers, and lived experiences.",
-                color: "border-amber-500/40 text-amber-400",
+                color: "border-amber-500/40 text-amber-400 shadow-amber-500/20",
               },
               {
                 text: "Dual AI Storytelling Modes\u2014Conversational Assistant and Automated Infographic Generator\u2014bridging technical flood data with plain-language narratives.",
-                color: "border-emerald-500/40 text-emerald-400",
+                color: "border-emerald-500/40 text-emerald-400 shadow-emerald-500/20",
               },
               {
                 text: "End-to-end platform connecting KGs and LLMs to transform scattered flood data into actionable, localized knowledge for underserved communities.",
-                color: "border-violet-500/40 text-violet-400",
+                color: "border-violet-500/40 text-violet-400 shadow-violet-500/20",
               },
             ].map((item, i) => (
               <motion.div
@@ -435,11 +756,11 @@ export default function ResearchPage() {
                 className="relative flex gap-6 pb-12 last:pb-0 md:gap-8"
               >
                 <div
-                  className={`relative z-10 flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 bg-slate-950 font-mono text-lg font-black md:h-16 md:w-16 md:text-xl ${item.color}`}
+                  className={`relative z-10 flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 bg-[#070b14] font-mono text-lg font-black shadow-lg md:h-16 md:w-16 md:text-xl ${item.color}`}
                 >
                   {i + 1}
                 </div>
-                <p className="pt-2 text-slate-300 leading-relaxed md:pt-4 md:text-lg">
+                <p className="pt-2 text-base text-slate-300/90 leading-relaxed md:pt-4 md:text-lg">
                   {item.text}
                 </p>
               </motion.div>
@@ -448,12 +769,12 @@ export default function ResearchPage() {
         </div>
       </section>
 
-      {/* ━━━━━ PUBLICATIONS — minimal cards ━━━━━ */}
-      <section className="relative py-24 md:py-32">
-        <div className="absolute inset-0 bg-gradient-to-b from-slate-950 via-slate-900/30 to-slate-950" />
+      {/* ━━━━━ PUBLICATIONS ━━━━━ */}
+      <section className="relative z-10 py-24 md:py-32">
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-cyan-950/[0.04] to-transparent" />
         <div className="relative mx-auto max-w-4xl px-6">
           <motion.div {...fadeUp(0)} className="mb-12 text-center">
-            <p className="mb-3 font-mono text-[10px] font-bold uppercase tracking-[0.3em] text-violet-500">
+            <p className="mb-3 font-mono text-[10px] font-bold uppercase tracking-[0.3em] text-violet-400/70">
               Publications
             </p>
             <h2 className="text-3xl font-extrabold text-slate-100 md:text-4xl">
@@ -464,18 +785,18 @@ export default function ResearchPage() {
           <div className="space-y-4">
             {PUBLICATIONS.map((pub, i) => (
               <motion.div key={pub.title} {...fadeUp(i * 0.1)}>
-                <div className="group rounded-xl border border-slate-700/40 bg-slate-900/40 p-6 transition-all duration-200 hover:border-slate-600/60 hover:bg-slate-900/60">
+                <div className="group rounded-xl border border-white/[0.06] bg-white/[0.02] p-6 backdrop-blur-sm transition-all duration-300 hover:border-violet-500/20 hover:bg-white/[0.04] hover:shadow-lg hover:shadow-violet-500/5">
                   <div className="flex items-start gap-4">
-                    <div className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-violet-500/10 text-xs font-bold text-violet-400">
+                    <div className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-violet-500/10 text-xs font-bold text-violet-400 ring-1 ring-violet-500/20">
                       {i + 1}
                     </div>
                     <div>
-                      <p className="font-semibold leading-snug text-slate-200 group-hover:text-slate-100">
+                      <p className="text-base font-semibold leading-snug text-slate-200 group-hover:text-slate-100 md:text-lg">
                         {pub.title}
                       </p>
-                      <p className="mt-2 text-sm text-slate-500">
+                      <p className="mt-2 text-base text-slate-500">
                         {pub.authors} &mdash;{" "}
-                        <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-700 bg-slate-800/60 px-2.5 py-0.5 text-xs text-slate-400">
+                        <span className="inline-flex items-center gap-1.5 rounded-full border border-white/[0.06] bg-white/[0.03] px-2.5 py-0.5 text-xs text-slate-400">
                           {pub.venue}
                         </span>
                       </p>
@@ -488,11 +809,13 @@ export default function ResearchPage() {
         </div>
       </section>
 
-      {/* ━━━━━ RESEARCH TEAM — PIs featured, RAs grid ━━━━━ */}
-      <section className="relative py-24 md:py-32">
+      {/* ━━━━━ RESEARCH TEAM ━━━━━ */}
+      <section className="relative z-10 py-24 md:py-32">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_40%_at_50%_100%,rgba(6,182,212,0.05),transparent)]" />
+
         <div className="relative mx-auto max-w-5xl px-6">
           <motion.div {...fadeUp(0)} className="mb-16 text-center">
-            <p className="mb-3 font-mono text-[10px] font-bold uppercase tracking-[0.3em] text-teal-500">
+            <p className="mb-3 font-mono text-[10px] font-bold uppercase tracking-[0.3em] text-teal-400/70">
               The People
             </p>
             <h2 className="text-3xl font-extrabold text-slate-100 md:text-4xl">
@@ -500,24 +823,23 @@ export default function ResearchPage() {
             </h2>
           </motion.div>
 
-          {/* PIs — large featured cards */}
+          {/* PIs */}
           <div className="mb-10 grid gap-6 md:grid-cols-2">
             {TEAM.pis.map((pi, i) => (
               <motion.div key={pi.name} {...fadeUp(i * 0.1)}>
-                <div className="relative overflow-hidden rounded-2xl border border-slate-700/50 bg-slate-900/50 p-1">
-                  <div
-                    className={`absolute inset-0 bg-gradient-to-br ${
-                      i === 0
-                        ? "from-cyan-500/8 to-transparent"
-                        : "from-teal-500/8 to-transparent"
-                    }`}
-                  />
-                  <div className="relative flex items-center gap-5 rounded-xl bg-slate-950/50 p-6">
+                <div
+                  className={`group relative overflow-hidden rounded-2xl border bg-white/[0.02] p-1 transition-all duration-500 hover:shadow-lg ${
+                    i === 0
+                      ? "border-cyan-500/20 hover:border-cyan-400/40 hover:shadow-cyan-500/10"
+                      : "border-teal-500/20 hover:border-teal-400/40 hover:shadow-teal-500/10"
+                  }`}
+                >
+                  <div className="relative flex items-center gap-5 rounded-xl bg-[#070b14]/60 p-6 backdrop-blur-sm">
                     <div
-                      className={`flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl text-2xl font-black ${
+                      className={`flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl text-2xl font-black ring-1 ${
                         i === 0
-                          ? "bg-cyan-500/10 text-cyan-300 border border-cyan-500/20"
-                          : "bg-teal-500/10 text-teal-300 border border-teal-500/20"
+                          ? "bg-cyan-500/10 text-cyan-300 ring-cyan-500/20"
+                          : "bg-teal-500/10 text-teal-300 ring-teal-500/20"
                       }`}
                     >
                       {pi.name
@@ -538,15 +860,15 @@ export default function ResearchPage() {
             ))}
           </div>
 
-          {/* RAs — compact inline */}
+          {/* RAs */}
           <motion.div {...fadeUp(0.2)}>
             <div className="flex flex-wrap justify-center gap-3">
               {TEAM.ras.map((name) => (
                 <div
                   key={name}
-                  className="flex items-center gap-2.5 rounded-full border border-slate-700/40 bg-slate-900/40 px-4 py-2 transition-colors hover:border-slate-600/60 hover:bg-slate-800/40"
+                  className="flex items-center gap-2.5 rounded-full border border-white/[0.06] bg-white/[0.02] px-4 py-2 backdrop-blur-sm transition-all duration-300 hover:border-white/[0.12] hover:bg-white/[0.04]"
                 >
-                  <div className="flex h-7 w-7 items-center justify-center rounded-full bg-slate-800 text-[10px] font-bold text-slate-400">
+                  <div className="flex h-7 w-7 items-center justify-center rounded-full bg-white/[0.06] text-[10px] font-bold text-slate-400">
                     {name
                       .split(" ")
                       .map((n) => n[0])
@@ -561,7 +883,7 @@ export default function ResearchPage() {
       </section>
 
       {/* ━━━━━ FOOTER ━━━━━ */}
-      <footer className="relative border-t border-slate-800/50 py-12">
+      <footer className="relative z-10 border-t border-white/[0.04] py-12">
         <motion.div {...fadeIn()} className="text-center">
           <p className="text-xs text-slate-600">
             FLAI Project &middot; Department of Computer Science &middot; The
