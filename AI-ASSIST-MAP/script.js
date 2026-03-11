@@ -95,8 +95,7 @@ async function fetchNoaaFloodData() {
         noaaFloodData = await response.json();
         const polysCount = noaaFloodData.inundation_polygons.features.length;
         const reachesCount = noaaFloodData.at_risk_reaches.features.length;
-        const stableCount = noaaFloodData.stable_reaches.features.length;
-        console.log(`Fetched NOAA flood data. Inundation: ${polysCount}, At-Risk: ${reachesCount}, Stable: ${stableCount}`);
+        console.log(`Fetched NOAA flood data. Inundation: ${polysCount}, At-Risk: ${reachesCount}`);
 
         if (map.isStyleLoaded()) {
             if (map.getSource('noaa-inundation-data')) {
@@ -105,9 +104,6 @@ async function fetchNoaaFloodData() {
             if (map.getSource('noaa-at-risk-reaches-data')) {
                 map.getSource('noaa-at-risk-reaches-data').setData(noaaFloodData.at_risk_reaches);
             }
-            if (map.getSource('noaa-stable-reaches-data')) {
-                map.getSource('noaa-stable-reaches-data').setData(noaaFloodData.stable_reaches);
-            }
         }
 
         updateFloodLayersVisibility(); // Refresh visibility in case tab is already open
@@ -115,10 +111,10 @@ async function fetchNoaaFloodData() {
         const badge = document.getElementById('noaa-status-badge');
         if (badge) {
             if (polysCount === 0 && reachesCount === 0) {
-                badge.textContent = `(0 Active, ${stableCount} Stable)`;
+                badge.textContent = '(No Active Flooding)';
                 badge.style.color = '#16a34a'; // Green for normal
             } else {
-                badge.textContent = `(${polysCount} Areas, ${reachesCount} At Risk, ${stableCount} Stable)`;
+                badge.textContent = `(${polysCount} Areas, ${reachesCount} At Risk)`;
                 badge.style.color = '#dc2626'; // Red
             }
         }
@@ -291,21 +287,6 @@ function addSourcesAndLayers() {
         layout: { visibility: 'none' }
     });
 
-    map.addSource('noaa-stable-reaches-data', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
-    map.addLayer({
-        id: 'noaa-stable-reaches-layer',
-        type: 'line',
-        source: 'noaa-stable-reaches-data',
-        paint: {
-            'line-color': ['get', 'color'],
-            'line-width': [
-                'interpolate', ['linear'], ['zoom'],
-                6, 6,
-                10, 10
-            ]
-        },
-        layout: { visibility: 'none' }
-    });
 
     map.addSource('landcover-data', { type: 'geojson', data: 'landcover-data/alabama_landcover.geojson' });
     map.addLayer({
@@ -480,7 +461,7 @@ function addSourcesAndLayers() {
 // --- Interaction Listeners ---
 function setupInteractionListeners() {
     const infraLayers = Object.keys(INFRA_LAYERS).map(k => k + '-layer');
-    const clickableLayers = ['precipitation-layer', 'svi-layer', 'river-flood-layer', 'flash-flood-layer', 'forecast-layer', 'river-gauge-history-layer', 'river-gauge-forecast-layer', 'landcover-layer', 'elevation-layer', 'highlight-county-layer-fill', 'noaa-inundation-layer', 'noaa-at-risk-reaches-layer', 'noaa-stable-reaches-layer', ...infraLayers];
+    const clickableLayers = ['precipitation-layer', 'svi-layer', 'river-flood-layer', 'flash-flood-layer', 'forecast-layer', 'river-gauge-history-layer', 'river-gauge-forecast-layer', 'landcover-layer', 'elevation-layer', 'highlight-county-layer-fill', 'noaa-inundation-layer', 'noaa-at-risk-reaches-layer', ...infraLayers];
     console.log('Clickable layers set:', clickableLayers);
     const popup = new mapboxgl.Popup({ closeButton: false, closeOnClick: false });
 
@@ -544,11 +525,6 @@ function setupInteractionListeners() {
             return `<strong>NOAA Active Inundation</strong><br>Overlapping Flood Polygon`;
         },
         'noaa-at-risk-reaches-layer': (e) => {
-            const props = e.features[0].properties;
-            const flow = props.discharge_cfs ? `${props.discharge_cfs.toLocaleString()} cfs` : 'N/A';
-            return `<strong>${props.name}</strong><br>Status: ${props.viz_status}<br>Current Flow: ${flow}`;
-        },
-        'noaa-stable-reaches-layer': (e) => {
             const props = e.features[0].properties;
             const flow = props.discharge_cfs ? `${props.discharge_cfs.toLocaleString()} cfs` : 'N/A';
             return `<strong>${props.name}</strong><br>Status: ${props.viz_status}<br>Current Flow: ${flow}`;
@@ -715,9 +691,8 @@ function setupInteractionListeners() {
                 break;
             case 'noaa-inundation-layer':
             case 'noaa-at-risk-reaches-layer':
-            case 'noaa-stable-reaches-layer':
                 const noaaProps = feature.properties;
-                const isReach = feature.layer.id === 'noaa-at-risk-reaches-layer' || feature.layer.id === 'noaa-stable-reaches-layer';
+                const isReach = feature.layer.id === 'noaa-at-risk-reaches-layer';
                 content = `
                     <h3>NOAA Active Flood Data</h3>
                     ${isReach ? `<p class="location">${noaaProps.name}</p>` : `<p class="location">Active Inundation Area</p>`}
@@ -1190,9 +1165,6 @@ function updateFloodLayersVisibility() {
     if (map.getLayer('noaa-at-risk-reaches-layer')) {
         map.setLayoutProperty('noaa-at-risk-reaches-layer', 'visibility', noaaVisible ? 'visible' : 'none');
     }
-    if (map.getLayer('noaa-stable-reaches-layer')) {
-        map.setLayoutProperty('noaa-stable-reaches-layer', 'visibility', noaaVisible ? 'visible' : 'none');
-    }
 }
 
 function updateSviLayer() {
@@ -1235,7 +1207,7 @@ function updateMapState() {
         forecast: ['forecast-layer'],
         precipitation: ['precipitation-layer'],
         floods: ['river-flood-layer', 'flash-flood-layer'],
-        'active-floods': ['noaa-inundation-layer', 'noaa-at-risk-reaches-layer', 'noaa-stable-reaches-layer'],
+        'active-floods': ['noaa-inundation-layer', 'noaa-at-risk-reaches-layer'],
         svi: ['svi-layer'],
         'gauge-history': ['river-gauge-history-layer'],
         'gauge-forecast': ['river-gauge-forecast-layer'],

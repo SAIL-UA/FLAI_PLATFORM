@@ -1,11 +1,56 @@
 import json
+import os
 import requests
+from shapely.geometry import shape, mapping
+from shapely.ops import unary_union
+
+
+def _load_alabama_boundary():
+    """Load Alabama's boundary polygon from us-states.json."""
+    states_path = os.path.join(
+        os.path.dirname(__file__),
+        "collected_data_db",
+        "us-states.json"
+    )
+    with open(states_path) as f:
+        states = json.load(f)
+    for feat in states.get("features", []):
+        props = feat.get("properties") or {}
+        name = props.get("NAME", "") or props.get("name", "")
+        if name == "Alabama":
+            return shape(feat["geometry"])
+    raise RuntimeError("Alabama boundary not found in us-states.json")
+
+
+def _clip_features_to_boundary(features, boundary):
+    """
+    Clip a list of GeoJSON features to the Alabama boundary.
+    - Polygons/MultiPolygons are intersected (clipped).
+    - LineStrings/MultiLineStrings are intersected (trimmed).
+    - Features fully outside are dropped.
+    """
+    clipped = []
+    for feat in features:
+        try:
+            geom = shape(feat["geometry"])
+            if not geom.is_valid:
+                geom = geom.buffer(0)
+            intersection = geom.intersection(boundary)
+            if intersection.is_empty:
+                continue
+            feat = dict(feat)
+            feat["geometry"] = mapping(intersection)
+            clipped.append(feat)
+        except Exception:
+            continue
+    return clipped
 
 
 def get_alabama_flood_status():
     """
     Queries NOAA's RFC 5-Day Inundation Extent MapServer for all of Alabama
-    using a bounding box spatial filter — no input required.
+    using a bounding box spatial filter, then clips results to Alabama's
+    actual state boundary — no input required.
 
     Returns a dict with three GeoJSON FeatureCollections plus a summary:
       - inundation_polygons : Layer 0 — areas where water physically overtops land (EXPERIMENTAL)
@@ -18,7 +63,10 @@ def get_alabama_flood_status():
     """
     BASE_URL = "https://maps.water.noaa.gov/server/rest/services/rfc/rfc_based_5day_max_inundation_extent/MapServer"
 
-    # Alabama bounding box (WGS84)
+    # Load Alabama boundary for clipping
+    alabama_boundary = _load_alabama_boundary()
+
+    # Alabama bounding box (WGS84) — used for initial query
     ALABAMA_BBOX = json.dumps({
         "xmin": -88.47,
         "ymin": 30.14,
@@ -79,38 +127,34 @@ def get_alabama_flood_status():
 
     # --- Layer 0: Inundation polygons (where water physically overtops land) ---
     layer0 = query_layer(0, out_fields="feature_id,streamflow_cfs,update_time")
+    layer0 = _clip_features_to_boundary(layer0, alabama_boundary)
     result["inundation_polygons"]["features"] = layer0
 
     # --- Layer 3: At-risk river reaches (Action, Minor, Moderate, Major) ---
-    # --- Layer 3: At-risk river reaches (Action, Minor, Moderate, Major) ---
     layer3 = query_layer(3, out_fields="name,viz_status,time_of_max,discharge_cfs")
+    layer3 = _clip_features_to_boundary(layer3, alabama_boundary)
+    # Strict color coding — only keep recognized at-risk statuses
+    filtered_layer3 = []
     for feature in layer3:
         props = feature.get("properties") or {}
-        status = props.get("viz_status", "Action")
-        props["color"] = STATUS_COLORS.get(status, STATUS_COLORS["Action"])
+        status = props.get("viz_status", "")
+        if status not in STATUS_COLORS or status == "Normal":
+            continue  # drop normal/unknown/undetermined reaches
+        props["color"] = STATUS_COLORS[status]
         feature["properties"] = props
-    result["at_risk_reaches"]["features"] = layer3
+        filtered_layer3.append(feature)
+    result["at_risk_reaches"]["features"] = filtered_layer3
 
-    # --- Layer 4: Stable river reaches (below Action stage) ---
-    layer4 = query_layer(4, out_fields="name,viz_status,time_of_max,discharge_cfs")
-    for feature in layer4:
-        props = feature.get("properties") or {}
-        # Layer 4 rivers are always below Action stage — normalize any
-        # unpopulated or ambiguous status (null, "Undetermined") to "Normal"
-        if not props.get("viz_status") or props["viz_status"] == "Undetermined":
-            props["viz_status"] = "Normal"
-        props["color"] = STATUS_COLORS["Normal"]
-        feature["properties"] = props
-    result["stable_reaches"]["features"] = layer4
+    # Layer 4 (stable/normal reaches) — no longer returned, empty collection kept
+    # for backward compatibility
 
     # --- Summary ---
-    total_rivers = len(layer3) + len(layer4)
     result["summary"] = {
         "inundation_polygons_count": len(layer0),
-        "at_risk_reaches_count":     len(layer3),
-        "stable_reaches_count":      len(layer4),
-        "total_monitored_reaches":   total_rivers,
-        "alabama_flood_status":      "ACTIVE" if layer3 else "NORMAL"
+        "at_risk_reaches_count":     len(filtered_layer3),
+        "stable_reaches_count":      0,
+        "total_monitored_reaches":   len(filtered_layer3),
+        "alabama_flood_status":      "ACTIVE" if filtered_layer3 else "NORMAL"
     }
 
     return result
