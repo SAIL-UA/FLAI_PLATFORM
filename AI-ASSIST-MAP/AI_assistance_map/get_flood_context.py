@@ -18,6 +18,7 @@ import requests
 import sys
 import time
 import traceback
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from select_function import select_relevant_context
@@ -399,7 +400,7 @@ def get_flood_history(connection, fips_code, maps_client, user_lat, user_lon):
     """
     Retrieves a detailed list of historical flood events for a given county,
     calculates the distance from a user-specified point, and sorts the results
-    by proximity (nearest first).
+    by proximity (nearest first). Limited to 30 closest events.
     """
     query = """
         SELECT
@@ -417,7 +418,8 @@ def get_flood_history(connection, fips_code, maps_client, user_lat, user_lon):
         JOIN flai.TCLEventTypes et ON e.idEventType = et.idEventType
         LEFT JOIN flai.TCLCounties c ON e.fips_county_code = c.fips_county_code
         WHERE e.fips_county_code = %s
-        ORDER BY distance_meters ASC;
+        ORDER BY distance_meters ASC
+        LIMIT 30;
     """
     params = (user_lon, user_lat, fips_code)
     results = execute_query(connection, query, params=params, fetch=True)
@@ -426,7 +428,7 @@ def get_flood_history(connection, fips_code, maps_client, user_lat, user_lon):
     if not results:
         return event_list
 
-    print(f"Found {len(results)} historical flood events. Sorting by distance and reverse geocoding...", file=sys.stderr)
+    print(f"Found {len(results)} historical flood events (limited to 30 closest).", file=sys.stderr)
     for row in results:
         lat = row[4]
         lon = row[5]
@@ -434,12 +436,6 @@ def get_flood_history(connection, fips_code, maps_client, user_lat, user_lon):
 
         # Convert meters to miles
         distance_miles = distance_meters * 0.000621371
-
-        address = "N/A"
-        if lat and lon:
-            geo_data = maps_client.reverse_geocode(lat, lon)
-            if geo_data and geo_data.get('results'):
-                address = geo_data['results'][0]['formatted_address']
 
         event_details = {
             "type": row[0],
@@ -450,8 +446,7 @@ def get_flood_history(connection, fips_code, maps_client, user_lat, user_lon):
             "location": {
                 "latitude": lat,
                 "longitude": lon
-            },
-            "nearest_address": address
+            }
         }
         event_list.append(event_details)
 
@@ -878,27 +873,47 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
                 location['name']
             )
 
-        # Get real-time NOAA active flood data (5-day predictive map)
-        noaa_flood_data = None
-        try:
-            print("Fetching real-time NOAA 5-day inundation predictive data...", file=sys.stderr)
-            noaa_flood_data = get_alabama_flood_status()
-        except Exception as e:
-            print(f"Warning: Could not fetch NOAA predictive flood data: {e}", file=sys.stderr)
+        # Fetch NOAA data in parallel with DB queries using ThreadPoolExecutor
+        print("Fetching NOAA + DB data in parallel...", file=sys.stderr)
+        t_all = time.time()
+
+        def _fetch_noaa():
+            try:
+                return get_alabama_flood_status()
+            except Exception as e:
+                print(f"Warning: Could not fetch NOAA predictive flood data: {e}", file=sys.stderr)
+                return None
+
+        with ThreadPoolExecutor(max_workers=3) as executor:
+            future_noaa = executor.submit(_fetch_noaa)
+            future_flood = executor.submit(get_flood_history, connection, fips_code, maps_client, lat, lon)
+
+            # These are fast DB queries, run sequentially
+            precip_hist = get_precipitation_history(connection, fips_code)
+            svi = get_svi_data(connection, fips_code, release_year=2022)
+            gauges = get_river_gauge_data(connection, fips_code)
+            infra = get_infrastructure_data(connection, fips_code)
+            land = get_land_cover_data(connection, fips_code)
+            elev = get_elevation_data(fips_code)
+
+            noaa_flood_data = future_noaa.result()
+            flood_hist = future_flood.result()
+
+        print(f"  ⏱ All data fetched in {time.time() - t_all:.2f}s", file=sys.stderr)
 
         location_context = {
             "input_location": location,
             "timezone": timezone_id,
             "timezone_display_name": timezone_display_name,
             "county_data": county_info,
-            "precipitation_history": get_precipitation_history(connection, fips_code),
+            "precipitation_history": precip_hist,
             "precipitation_forecast": precipitation_forecast,
-            "flood_event_history": get_flood_history(connection, fips_code, maps_client, lat, lon),
-            "social_vulnerability_index": get_svi_data(connection, fips_code, release_year=2022),
-            "river_gauges": get_river_gauge_data(connection, fips_code),
-            "critical_infrastructure": get_infrastructure_data(connection, fips_code),
-            "land_cover": get_land_cover_data(connection, fips_code),
-            "elevation_data": get_elevation_data(fips_code),
+            "flood_event_history": flood_hist,
+            "social_vulnerability_index": svi,
+            "river_gauges": gauges,
+            "critical_infrastructure": infra,
+            "land_cover": land,
+            "elevation_data": elev,
             "real_time_noaa_predictions": noaa_flood_data
         }
 
@@ -1070,14 +1085,26 @@ def main_script_logic(user_query):
         # Initialize pipeline log
         pipeline_log = {"stages": []}
         stage1_steps = []
+        timings = {}  # Track timing for each step
+
+        pipeline_start = time.time()
 
         print("="*70, file=sys.stderr)
         print("STAGE 1: RETRIEVING FLOOD CONTEXT DATA", file=sys.stderr)
         print("="*70, file=sys.stderr)
 
-        # Step 1: Check if user is requesting precipitation forecast
-        print("\n[1.1] Analyzing query for precipitation forecast request...", file=sys.stderr)
-        forecast_request = extract_precipitation_time_request(user_query, OPENAI_API_KEY)
+        # Steps 1.1 + 1.2: Run precipitation check and location extraction in parallel
+        print("\n[1.1+1.2] Analyzing query + extracting locations (parallel)...", file=sys.stderr)
+        t0 = time.time()
+
+        with ThreadPoolExecutor(max_workers=2) as executor:
+            future_forecast = executor.submit(extract_precipitation_time_request, user_query, OPENAI_API_KEY)
+            future_locations = executor.submit(extract_coordinates, user_query, maps_client, OPENAI_API_KEY)
+
+            forecast_request = future_forecast.result()
+            geocoded_results = future_locations.result()
+
+        timings["1.1+1.2_parallel_extract"] = round(time.time() - t0, 2)
 
         if forecast_request:
             forecast_hours = forecast_request['hours']
@@ -1095,10 +1122,6 @@ def main_script_logic(user_query):
                 "label": "Precipitation forecast check",
                 "detail": "No precipitation forecast requested."
             })
-
-        # Step 2: Extract coordinates from user query
-        print("[1.2] Extracting locations from query...", file=sys.stderr)
-        geocoded_results = extract_coordinates(user_query, maps_client, OPENAI_API_KEY)
 
         if not geocoded_results:
             print("✗ Could not extract locations from query.", file=sys.stderr)
@@ -1120,14 +1143,22 @@ def main_script_logic(user_query):
             "detail": f"Extracted: {location_names}"
         })
 
-        # Step 3: Get contextual data from database
-        print("\n[1.3] Retrieving contextual data from database...", file=sys.stderr)
-        retrieval_results, county_name = get_contextual_data_for_locations(
-            geocoded_results,
-            conn,
-            maps_client,
-            forecast_hours=forecast_hours
-        )
+        # Steps 1.3 + 1.4: Run DB retrieval and KG retrieval in parallel
+        print("\n[1.3+1.4] Retrieving DB data + KG context (parallel)...", file=sys.stderr)
+        t0 = time.time()
+        from kg.kg_router import retrieve_kg_context
+
+        with ThreadPoolExecutor(max_workers=2) as executor:
+            future_db = executor.submit(
+                get_contextual_data_for_locations,
+                geocoded_results, conn, maps_client, forecast_hours
+            )
+            future_kg = executor.submit(retrieve_kg_context, user_query, OPENAI_API_KEY)
+
+            retrieval_results, county_name = future_db.result()
+            kg_context = future_kg.result()
+
+        timings["1.3+1.4_parallel_db_kg"] = round(time.time() - t0, 2)
 
         if not retrieval_results:
             print("✗ No contextual data retrieved.", file=sys.stderr)
@@ -1157,10 +1188,6 @@ def main_script_logic(user_query):
             "detail": f"Retrieved data for {len(retrieval_results)} location(s).",
             "data_types": retrieved_types
         })
-
-        # Step 1.4: Retrieve relevant KG context
-        from kg.kg_router import retrieve_kg_context
-        kg_context = retrieve_kg_context(user_query, OPENAI_API_KEY)
         if kg_context and kg_context.get("matched_classes"):
             print(f"✓ Matched {len(kg_context['matched_classes'])} ontology classes", file=sys.stderr)
             for location_data in retrieval_results:
@@ -1183,11 +1210,13 @@ def main_script_logic(user_query):
         print("STAGE 2: FILTERING RELEVANT INFORMATION", file=sys.stderr)
         print("="*70, file=sys.stderr)
 
+        t0 = time.time()
         filtered_context = select_relevant_context(
             retrieval_results,
             user_query,
             OPENAI_API_KEY
         )
+        timings["2.0_context_filtering"] = round(time.time() - t0, 2)
 
         # Build stage 2 log from filtering results
         stage2_steps = []
@@ -1250,7 +1279,9 @@ def main_script_logic(user_query):
         print("="*70, file=sys.stderr)
         print("\n[3.1] Generating natural language answer using GPT-4o...", file=sys.stderr)
 
+        t0 = time.time()
         final_answer = generate_llm_answer(user_query, filtered_context, OPENAI_API_KEY, query_unit=query_unit)
+        timings["3.1_llm_answer"] = round(time.time() - t0, 2)
 
         if not final_answer:
             print("✗ Failed to generate answer.", file=sys.stderr)
@@ -1264,6 +1295,17 @@ def main_script_logic(user_query):
         pipeline_log["stages"].append({"name": "Generating Answer", "steps": [
             {"label": "LLM generation", "detail": "Answer generated using GPT-4o."}
         ]})
+
+        total_time = round(time.time() - pipeline_start, 2)
+        timings["TOTAL"] = total_time
+
+        print("\n" + "="*70, file=sys.stderr)
+        print("⏱  PIPELINE TIMING BREAKDOWN", file=sys.stderr)
+        print("="*70, file=sys.stderr)
+        for step, duration in sorted(timings.items()):
+            pct = round(duration / total_time * 100, 1) if total_time > 0 else 0
+            print(f"  {step:40s} {duration:6.2f}s  ({pct}%)", file=sys.stderr)
+        print("="*70, file=sys.stderr)
 
         return {
             "query": user_query,
