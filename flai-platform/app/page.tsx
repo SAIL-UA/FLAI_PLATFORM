@@ -43,6 +43,21 @@ export default function Home() {
           </span>
         </motion.h1>
 
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.3 }}
+          className="mb-4 flex justify-center"
+        >
+          <a
+            href="/research"
+            className="inline-flex items-center gap-2 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-5 py-2 text-sm font-medium text-cyan-300 backdrop-blur-sm transition-all hover:border-cyan-400/50 hover:bg-cyan-500/20 hover:text-cyan-200"
+          >
+            View Research
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </motion.div>
+
         {/* Hub & Spoke Grid Layout with Connection Lines */}
         <div className="relative grid grid-cols-1 gap-6 md:grid-cols-3 md:grid-rows-2 lg:gap-8 min-h-[600px]">
           {/* SVG Connection Lines — Desktop only */}

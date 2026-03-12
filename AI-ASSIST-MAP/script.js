@@ -111,7 +111,7 @@ async function fetchNoaaFloodData() {
         const badge = document.getElementById('noaa-status-badge');
         if (badge) {
             if (polysCount === 0 && reachesCount === 0) {
-                badge.textContent = '(No Active Flooding)';
+                badge.textContent = '(No Flood Inundation)';
                 badge.style.color = '#16a34a'; // Green for normal
             } else {
                 badge.textContent = `(${polysCount} Areas, ${reachesCount} At Risk)`;
@@ -694,7 +694,7 @@ function setupInteractionListeners() {
                 const noaaProps = feature.properties;
                 const isReach = feature.layer.id === 'noaa-at-risk-reaches-layer';
                 content = `
-                    <h3>NOAA Active Flood Data</h3>
+                    <h3>NOAA Flood Inundation Data</h3>
                     ${isReach ? `<p class="location">${noaaProps.name}</p>` : `<p class="location">Active Inundation Area</p>`}
                     <hr style="border: none; height: 1px; background-color: var(--border-color); margin: 15px 0;">
                     ${isReach ? `
