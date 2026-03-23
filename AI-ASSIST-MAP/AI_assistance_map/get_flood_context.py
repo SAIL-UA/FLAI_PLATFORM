@@ -147,6 +147,30 @@ class GoogleMapsClient:
         # The _make_request method handles the API key
         return self._make_request(url, params)
 
+    def get_elevation_batch(self, coordinates):
+        """
+        Gets elevation for a batch of coordinates using Google Elevation API.
+        Args:
+            coordinates: list of (lat, lng) tuples
+        Returns:
+            list of elevation values in feet (same order as input), None for failures.
+        """
+        if not coordinates:
+            return []
+        locations_str = "|".join(f"{lat},{lng}" for lat, lng in coordinates)
+        params = {'locations': locations_str}
+        data = self._make_request(self.ELEVATION_API_URL, params)
+        if not data or 'results' not in data:
+            return [None] * len(coordinates)
+        elevations = []
+        for result in data['results']:
+            elev_meters = result.get('elevation')
+            if elev_meters is not None:
+                elevations.append(round(elev_meters * 3.28084, 2))  # meters → feet
+            else:
+                elevations.append(None)
+        return elevations
+
 
 def extract_precipitation_time_request(user_input, openai_api_key):
     """
@@ -476,7 +500,9 @@ def get_infrastructure_data(connection, fips_code):
     Retrieves critical infrastructure for the county using spatial join.
     """
     query = """
-        SELECT i.name, i.category, i.address, i.city
+        SELECT i.name, i.category, i.address, i.city,
+               ST_Y(i.geometry) as latitude,
+               ST_X(i.geometry) as longitude
         FROM flai.TBLInfrastructure i
         JOIN flai.TCLCounties c ON ST_Intersects(ST_Transform(i.geometry, 5070), c.geometry)
         WHERE c.fips_county_code = %s
@@ -485,7 +511,9 @@ def get_infrastructure_data(connection, fips_code):
     results = execute_query(connection, query, params=(fips_code,), fetch=True)
     if not results: return []
     return [
-        {"name": row[0], "category": row[1], "address": row[2], "city": row[3]}
+        {"name": row[0], "category": row[1], "address": row[2], "city": row[3],
+         "latitude": float(row[4]) if row[4] is not None else None,
+         "longitude": float(row[5]) if row[5] is not None else None}
         for row in results
     ]
 
@@ -539,12 +567,14 @@ def get_elevation_data(fips_code):
     for feature in _ELEVATION_DATA_CACHE.get('features', []):
         props = feature.get('properties', {})
         if props.get('id') == fips_code or str(props.get('STATE', '')) + str(props.get('COUNTY', '')) == fips_code:
+            # GeoJSON stores elevation in meters; convert to feet (1m = 3.28084ft)
+            m_to_ft = 3.28084
             return {
-                "mean_elevation_ft": round(props.get('_mean', 0), 2) if props.get('_mean') is not None else None,
-                "median_elevation_ft": round(props.get('_median', 0), 2) if props.get('_median') is not None else None,
-                "min_elevation_ft": round(props.get('_min', 0), 2) if props.get('_min') is not None else None,
-                "max_elevation_ft": round(props.get('_max', 0), 2) if props.get('_max') is not None else None,
-                "stdev_elevation_ft": round(props.get('_stdev', 0), 2) if props.get('_stdev') is not None else None
+                "mean_elevation_ft": round(props.get('_mean', 0) * m_to_ft, 2) if props.get('_mean') is not None else None,
+                "median_elevation_ft": round(props.get('_median', 0) * m_to_ft, 2) if props.get('_median') is not None else None,
+                "min_elevation_ft": round(props.get('_min', 0) * m_to_ft, 2) if props.get('_min') is not None else None,
+                "max_elevation_ft": round(props.get('_max', 0) * m_to_ft, 2) if props.get('_max') is not None else None,
+                "stdev_elevation_ft": round(props.get('_stdev', 0) * m_to_ft, 2) if props.get('_stdev') is not None else None
             }
             
     return None
@@ -992,14 +1022,41 @@ Always include both precipitation probability AND precipitation amount (in inche
 - Real-time NOAA 5-Day Flood Inundation Predictions (Active flooding and at-risk rivers)
 - Precipitation forecasts and historical data with temperature information
 - Historical flood events with locations and dates
-- Social Vulnerability Index (SVI) data indicating community risk factors
+- Social Vulnerability Index (SVI) data indicating community risk factors (percentile rankings for variables like poverty, disability, no vehicle access, mobile homes, etc.)
+- Critical infrastructure data (hospitals, schools, police stations, shelters, etc. — each record includes name, category, street address, and city)
 - County-level geographic information
 - County-level terrestrial elevation statistics (mean, median, min, max, standard deviation in feet above sea level)
+- Address-level elevation (exact elevation in feet for the queried location and/or individual infrastructure like hospitals, schools, shelters — look for 'elevation_ft' field)
 - Timezone information for each location
 
 Your task is to provide clear, accurate, and helpful answers based on the provided data.
 If the data doesn't contain enough information to fully answer the question, acknowledge what you can answer and what information is missing.
 Always cite specific data points when making claims.
+
+RESPONSE FRAMEWORK — Follow this narrative structure when composing your answer:
+
+1. **Situation Overview** (1-2 sentences): Briefly set the scene — what location, what time frame, and what the user is asking about. Anchor the reader in place and time.
+
+2. **What the Data Shows** (main body): Present findings from the structured data (precipitation, flood history, SVI, river gauges, infrastructure, land cover, elevation, NOAA predictions). Use specific numbers, dates, and locations. This section should be the backbone of the answer.
+
+3. **What Domain Knowledge Adds** (if kg_context is present in the data): Weave in insights from the Knowledge Graph evidence. Reference the ontology concepts and cite source documents from the evidence leaf nodes when available. Use phrasing like "Research in flood science indicates..." or "According to [source_file]..." to clearly attribute these insights.
+
+4. **Broader Context** (only if needed): If the data and knowledge graph do not fully address the question, supplement with general domain knowledge. Clearly signal these portions with phrases like "Based on general understanding..." so the user knows this is not sourced from the provided data.
+
+5. **Key Takeaways** (2-3 bullet points): Summarize the most important points. If there are actionable implications, state them here.
+
+Not every section is required for every query. Skip sections that are not relevant. For simple factual lookups (e.g., "What is the elevation of X county?"), a concise answer is preferred over a forced narrative. For complex analytical queries, follow the full framework.
+
+Source attribution rules:
+- Structured data claims → cite the specific data field and values
+- Knowledge graph claims → attribute with "According to flood domain research..." and cite source_file when available
+- General knowledge claims → signal with "Generally speaking..." or "Based on established understanding..."
+
+When SVI data is available and the user's query explicitly references a demographic or socioeconomic characteristic (e.g., "zero-vehicle households", "elderly populations", "poverty"), ALWAYS cite the specific SVI variable values and percentile rankings in your answer. For example: "Dallas County has a No Vehicle SVI percentile of 0.44, indicating a moderate proportion of households without vehicle access."
+
+When presenting critical infrastructure information, ALWAYS include the full location details for each facility: name, street address, and city (e.g., "Fairhope Police Department at 107 North Section Street, Fairhope"). This helps users identify the exact facility and its location. If the address field is missing or empty for a record, just mention the name and city.
+
+When address-level elevation data is available (look for 'elevation_ft' fields in input_location and/or critical_infrastructure records), use it to make specific comparisons. Compare each point's elevation against the county-level statistics to determine if it is in a low-lying area (e.g., "Hospital X at 45ft is below the county median of 71ft"). If elevation_ft is null for some records, note that elevation could not be determined for those locations.
 
 IMPORTANT: When discussing the "Real-time NOAA Predictions", note that NOAA is currently rolling this experimental layer out nationwide. For Alabama, it currently primarily features the Chattahoochee River basin. If a user asks about active floods, explicitly mention the specific rivers listed in the `at_risk_reaches` or `stable_reaches` of the `real_time_noaa_predictions` payload.
 
@@ -1272,6 +1329,52 @@ def main_script_logic(user_query):
             "removed": removed_types
         })
         pipeline_log["stages"].append({"name": "Filtering Relevant Information", "steps": stage2_steps})
+
+        # Step 2.5: Address-level elevation enrichment
+        if intent.get('needs_address_elevation'):
+            print("\n[2.5] Enriching with address-level elevation...", file=sys.stderr)
+            t0 = time.time()
+            filtered_data_list = filtered_context.get("filtered_data", [])
+
+            # Collect ALL coordinates: query locations + infrastructure
+            all_coords = []  # list of (lat, lng)
+            coord_targets = []  # list of (loc_idx, target_type, record_idx)
+
+            for loc_idx, loc_data in enumerate(filtered_data_list):
+                # 1) Query location itself (already geocoded by extract_coordinates)
+                inp = loc_data.get("input_location", {})
+                lat, lng = inp.get("latitude"), inp.get("longitude")
+                if lat is not None and lng is not None:
+                    all_coords.append((lat, lng))
+                    coord_targets.append((loc_idx, "input_location", None))
+
+                # 2) Infrastructure records (coords from DB geometry)
+                infra = loc_data.get("critical_infrastructure", [])
+                for rec_idx, record in enumerate(infra):
+                    rlat, rlng = record.get("latitude"), record.get("longitude")
+                    if rlat is not None and rlng is not None:
+                        all_coords.append((rlat, rlng))
+                        coord_targets.append((loc_idx, "infrastructure", rec_idx))
+
+            if all_coords:
+                # Single batch Elevation API call for everything
+                elevations = maps_client.get_elevation_batch(all_coords)
+
+                # Distribute results back
+                for i, (loc_idx, target_type, rec_idx) in enumerate(coord_targets):
+                    elev = elevations[i] if i < len(elevations) else None
+                    if target_type == "input_location":
+                        filtered_data_list[loc_idx]["input_location"]["elevation_ft"] = elev
+                    elif target_type == "infrastructure":
+                        filtered_data_list[loc_idx]["critical_infrastructure"][rec_idx]["elevation_ft"] = elev
+
+                print(f"  Fetched elevation for {len(all_coords)} points in 1 batch call.", file=sys.stderr)
+
+            timings["2.5_address_elevation"] = round(time.time() - t0, 2)
+            stage2_steps.append({
+                "label": "Address-level elevation",
+                "detail": f"Fetched elevation for {len(all_coords)} points (query locations + infrastructure)."
+            })
 
         # Step 5: Generate final answer using LLM
         print("\n" + "="*70, file=sys.stderr)

@@ -43,7 +43,7 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
             "needs_precipitation_forecast": True, "needs_precipitation_history": True,
             "needs_flood_history": True, "needs_svi_data": True, "needs_county_info": True,
             "needs_river_gauges": True, "needs_infrastructure": True, "needs_land_cover": True,
-            "needs_elevation_data": True, "needs_real_time_noaa": False,
+            "needs_elevation_data": True, "needs_address_elevation": False, "needs_real_time_noaa": False,
             "flood_event_filters": {"max_events": 10, "max_distance_miles": None, "recent_only": False},
             "svi_relevance_threshold": 0.3
         }
@@ -65,6 +65,7 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
         7. Land Cover (vegetation, developed areas, wetlands, etc.)
         8. Elevation Data (terrain height above sea level)
         9. County info (names, area).
+        10. Address-level elevation (exact elevation of specific buildings/facilities/addresses)
 
         Analyze this query: "{query}"
 
@@ -79,6 +80,7 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
             "needs_elevation_data": boolean,
             "needs_county_info": boolean,
             "needs_real_time_noaa": boolean,
+            "needs_address_elevation": boolean,
             "flood_event_filters": {{"max_events": integer_or_null, "max_distance_miles": float_or_null, "recent_only": boolean}},
             "svi_relevance_threshold": float
         }}
@@ -91,6 +93,9 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
         - Need Infrastructure for "hospitals"/"schools"/"facilities"/"buildings"/"assets".
         - Need Land Cover for "terrain"/"vegetation"/"urban"/"land use".
         - Need Elevation Data for "elevation"/"height above sea level"/"terrain"/"topography"/"how high".
+        - Need Address-Level Elevation when the user asks about elevation, height, or low-lying areas of SPECIFIC infrastructure, buildings, addresses, or locations (e.g., "which hospitals are in low-lying areas", "what is the elevation of Flowers Hospital", "what is the elevation at 123 Main St").
+        - If user asks general "what is the elevation of X county", only set needs_elevation_data=true, NOT needs_address_elevation.
+        - If user asks about specific places/facilities/addresses AND elevation, set BOTH needs_elevation_data=true AND needs_address_elevation=true.
         - Need Real-Time NOAA for "current flooding"/"active floods"/"real-time"/"ongoing"/"right now"/"flood status".
         - Set needs_real_time_noaa to false for historical, economic, demographic, or hypothetical questions.
         - Use stricter filters for specific questions.
@@ -104,7 +109,8 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
                 {"role": "user", "content": prompt}
             ],
             response_format={"type": "json_object"},
-            timeout=15.0
+            timeout=15.0,
+            temperature=0.1
         )
 
         content = response.choices[0].message.content
@@ -167,6 +173,7 @@ Available SVI variables: {json.dumps(available_variables)}
 Determine which themes and variables are relevant to answering the user's query.
 - For general queries about vulnerability, demographics, or community risk, include most themes and variables.
 - For specific queries (e.g., about transportation, poverty, housing), only include directly relevant ones.
+- CRITICAL: If the query explicitly mentions a demographic or socioeconomic characteristic (e.g., "zero-vehicle", "no car", "elderly", "poverty", "disability", "minority", "mobile homes", "uninsured"), you MUST include the corresponding SVI variable(s) even if the broader query is about flooding or weather. For example, "zero-vehicle households" maps to the "No Vehicle" variable.
 - If the query has nothing to do with social vulnerability, return empty lists.
 
 Return JSON:
@@ -289,6 +296,7 @@ def select_relevant_context(retrieval_results: List[Dict[str, Any]], user_query:
     print(f"  - Needs Infrastructure: {intent.get('needs_infrastructure')}", file=sys.stderr)
     print(f"  - Needs Land Cover: {intent.get('needs_land_cover')}", file=sys.stderr)
     print(f"  - Needs Elevation: {intent.get('needs_elevation_data')}", file=sys.stderr)
+    print(f"  - Needs Address-Level Elevation: {intent.get('needs_address_elevation')}", file=sys.stderr)
     print(f"  - Needs Real-Time NOAA: {intent.get('needs_real_time_noaa')}", file=sys.stderr)
     print(f"  - Needs County Info: {intent.get('needs_county_info')}", file=sys.stderr)
 
