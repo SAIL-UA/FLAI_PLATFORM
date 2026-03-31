@@ -580,6 +580,89 @@ def get_elevation_data(fips_code):
     return None
 
 
+# --- Global Cache for BFE Data ---
+_BFE_DATA_CACHE = None
+
+def get_nearest_bfe(lat, lon, max_results=5, max_distance_km=10):
+    """
+    Finds the nearest FEMA Base Flood Elevation cross-sections to a given point.
+    Uses a simple Euclidean approximation for distance ranking (sufficient for nearby features).
+
+    Returns a list of dicts sorted by distance, each containing:
+      - water_name, bfe_ft, streambed_ft, flood_depth_ft, distance_miles, cross_section_letter
+    """
+    global _BFE_DATA_CACHE
+    if _BFE_DATA_CACHE is None:
+        try:
+            paths_to_try = [
+                "bfe-data/alabama_bfe.geojson",
+                "../bfe-data/alabama_bfe.geojson",
+                os.path.join(os.path.dirname(os.path.dirname(__file__)), "bfe-data", "alabama_bfe.geojson")
+            ]
+            for path in paths_to_try:
+                if os.path.exists(path):
+                    with open(path, 'r') as f:
+                        _BFE_DATA_CACHE = json.load(f)
+                    print(f"Loaded BFE data: {len(_BFE_DATA_CACHE['features'])} cross-sections", file=sys.stderr)
+                    break
+            if _BFE_DATA_CACHE is None:
+                print("Warning: Could not find alabama_bfe.geojson", file=sys.stderr)
+                return None
+        except Exception as e:
+            print(f"Error loading BFE data: {e}", file=sys.stderr)
+            return None
+
+    import math
+    # Approximate degrees to km at Alabama's latitude (~32°N)
+    KM_PER_DEG_LAT = 111.0
+    KM_PER_DEG_LON = 111.0 * math.cos(math.radians(32))
+
+    candidates = []
+    for feature in _BFE_DATA_CACHE.get('features', []):
+        coords = feature['geometry']['coordinates']
+        # For MultiLineString, use the midpoint of the first line segment
+        if feature['geometry']['type'] == 'MultiLineString':
+            line = coords[0]
+        else:
+            line = coords
+        mid_idx = len(line) // 2
+        mid_lon, mid_lat = line[mid_idx]
+
+        dlat = (lat - mid_lat) * KM_PER_DEG_LAT
+        dlon = (lon - mid_lon) * KM_PER_DEG_LON
+        dist_km = math.sqrt(dlat**2 + dlon**2)
+
+        if dist_km <= max_distance_km:
+            candidates.append((dist_km, feature))
+
+    # Sort by distance and take top results
+    candidates.sort(key=lambda x: x[0])
+    results = []
+    seen_waters = set()
+    for dist_km, feature in candidates:
+        props = feature['properties']
+        water_name = props.get('WTR_NM', 'Unknown')
+        # Deduplicate: only include one cross-section per water body
+        if water_name in seen_waters:
+            continue
+        seen_waters.add(water_name)
+
+        dist_miles = round(dist_km * 0.621371, 2)
+        results.append({
+            "water_name": water_name,
+            "bfe_ft": props.get('WSEL_REG'),
+            "streambed_ft": props.get('STRMBED_EL'),
+            "flood_depth_ft": props.get('FLOOD_DEPTH'),
+            "distance_miles": dist_miles,
+            "cross_section_letter": props.get('XS_LTR', ''),
+            "datum": props.get('V_DATUM', 'NAVD88')
+        })
+        if len(results) >= max_results:
+            break
+
+    return results if results else None
+
+
 def get_svi_data(connection, fips_code, release_year=2022):
     """
     Retrieves the Social Vulnerability Index (SVI) data for a given county and year.
@@ -925,6 +1008,7 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
             infra = get_infrastructure_data(connection, fips_code)
             land = get_land_cover_data(connection, fips_code)
             elev = get_elevation_data(fips_code)
+            bfe = get_nearest_bfe(lat, lon)
 
             noaa_flood_data = future_noaa.result()
             flood_hist = future_flood.result()
@@ -944,6 +1028,7 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
             "critical_infrastructure": infra,
             "land_cover": land,
             "elevation_data": elev,
+            "base_flood_elevation": bfe,
             "real_time_noaa_predictions": noaa_flood_data
         }
 

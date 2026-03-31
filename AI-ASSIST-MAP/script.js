@@ -438,6 +438,33 @@ function addSourcesAndLayers() {
         }
     }, 'county-mask-layer');
 
+    // --- BASE FLOOD ELEVATION LAYER ---
+    map.addSource('bfe-data', { type: 'geojson', data: 'bfe-data/alabama_bfe.geojson' });
+    map.addLayer({
+        id: 'bfe-layer',
+        type: 'line',
+        source: 'bfe-data',
+        paint: {
+            'line-color': [
+                'interpolate', ['linear'],
+                ['coalesce', ['get', 'FLOOD_DEPTH'], 0],
+                0, '#ffffb2',
+                5, '#fecc5c',
+                10, '#fd8d3c',
+                20, '#f03b20',
+                30, '#bd0026'
+            ],
+            'line-width': [
+                'interpolate', ['linear'], ['zoom'],
+                6, 1.5,
+                10, 3,
+                14, 5
+            ],
+            'line-opacity': 0.85
+        },
+        layout: { visibility: 'none' }
+    });
+
     // --- INFRASTRUCTURE LAYERS ---
     Object.keys(INFRA_LAYERS).forEach(layerId => {
         const config = INFRA_LAYERS[layerId];
@@ -461,7 +488,7 @@ function addSourcesAndLayers() {
 // --- Interaction Listeners ---
 function setupInteractionListeners() {
     const infraLayers = Object.keys(INFRA_LAYERS).map(k => k + '-layer');
-    const clickableLayers = ['precipitation-layer', 'svi-layer', 'river-flood-layer', 'flash-flood-layer', 'forecast-layer', 'river-gauge-history-layer', 'river-gauge-forecast-layer', 'landcover-layer', 'elevation-layer', 'highlight-county-layer-fill', 'noaa-inundation-layer', 'noaa-at-risk-reaches-layer', ...infraLayers];
+    const clickableLayers = ['precipitation-layer', 'svi-layer', 'river-flood-layer', 'flash-flood-layer', 'forecast-layer', 'river-gauge-history-layer', 'river-gauge-forecast-layer', 'landcover-layer', 'elevation-layer', 'highlight-county-layer-fill', 'noaa-inundation-layer', 'noaa-at-risk-reaches-layer', 'bfe-layer', ...infraLayers];
     console.log('Clickable layers set:', clickableLayers);
     const popup = new mapboxgl.Popup({ closeButton: false, closeOnClick: false });
 
@@ -528,6 +555,13 @@ function setupInteractionListeners() {
             const props = e.features[0].properties;
             const flow = props.discharge_cfs ? `${props.discharge_cfs.toLocaleString()} cfs` : 'N/A';
             return `<strong>${props.name}</strong><br>Status: ${props.viz_status}<br>Current Flow: ${flow}`;
+        },
+        'bfe-layer': (e) => {
+            const props = e.features[0].properties;
+            const depth = props.FLOOD_DEPTH != null ? `${props.FLOOD_DEPTH} ft` : 'N/A';
+            const bfe = props.WSEL_REG != null ? `${props.WSEL_REG} ft` : 'N/A';
+            const bed = props.STRMBED_EL != null ? `${props.STRMBED_EL} ft` : 'N/A';
+            return `<strong>${props.WTR_NM}</strong><br>BFE: ${bfe} | Streambed: ${bed}<br>Flood Depth: ${depth}`;
         }
     };
 
@@ -559,7 +593,9 @@ function setupInteractionListeners() {
     map.off('click');
     map.on('click', (e) => {
         console.log('Map clicked at', e.lngLat);
-        const features = map.queryRenderedFeatures(e.point, { layers: clickableLayers });
+        // Use a bounding box for click tolerance (helps with thin line layers like BFE)
+        const bbox = [[e.point.x - 5, e.point.y - 5], [e.point.x + 5, e.point.y + 5]];
+        const features = map.queryRenderedFeatures(bbox, { layers: clickableLayers });
 
         if (!features.length) {
             closeModal(); // Close modal if user clicks empty space
@@ -710,6 +746,38 @@ function setupInteractionListeners() {
                 openModal(content);
                 break;
 
+            case 'bfe-layer':
+                const bfeProps = feature.properties;
+                const bfeDepth = bfeProps.FLOOD_DEPTH != null ? `${bfeProps.FLOOD_DEPTH} ft` : 'N/A';
+                const bfeElev = bfeProps.WSEL_REG != null ? `${bfeProps.WSEL_REG} ft` : 'N/A';
+                const bfeBed = bfeProps.STRMBED_EL != null ? `${bfeProps.STRMBED_EL} ft` : 'N/A';
+                content = `
+                    <h3>${bfeProps.WTR_NM}</h3>
+                    <p class="location">FEMA Flood Cross-Section ${bfeProps.XS_LTR || ''}</p>
+                    <hr style="border: none; height: 1px; background-color: var(--border-color); margin: 15px 0;">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                        <div>
+                            <p style="margin: 0; font-size: 0.8em; color: #666;">Base Flood Elevation</p>
+                            <p style="margin: 0; font-weight: bold; font-size: 1.3em;">${bfeElev}</p>
+                        </div>
+                        <div>
+                            <p style="margin: 0; font-size: 0.8em; color: #666;">Flood Depth</p>
+                            <p style="margin: 0; font-weight: bold; font-size: 1.3em;">${bfeDepth}</p>
+                        </div>
+                        <div>
+                            <p style="margin: 0; font-size: 0.8em; color: #666;">Streambed Elevation</p>
+                            <p style="margin: 0; font-weight: bold;">${bfeBed}</p>
+                        </div>
+                        <div>
+                            <p style="margin: 0; font-size: 0.8em; color: #666;">Datum</p>
+                            <p style="margin: 0; font-weight: bold;">${bfeProps.V_DATUM || 'NAVD88'}</p>
+                        </div>
+                    </div>
+                    <hr style="border: none; height: 1px; background-color: var(--border-color); margin: 15px 0;">
+                    <p style="font-size: 0.8em; color: #888;">DFIRM Panel: ${bfeProps.DFIRM_ID || 'N/A'} | Type: Lettered, Mapped</p>
+                `;
+                openModal(content);
+                break;
             case 'river-gauge-history-layer':
                 const histProps = feature.properties;
                 const histGageHeight = histProps.gageHeight !== null ? `${histProps.gageHeight.toFixed(2)} ${histProps.gageHeightUnit}` : 'N/A';
@@ -1003,6 +1071,50 @@ document.addEventListener('DOMContentLoaded', () => {
     };
     elevationRadios.forEach(r => r.addEventListener('change', updateElevationLayer));
 
+    // BFE Color Mode Controls
+    const bfeRadios = document.querySelectorAll('input[name="bfe-color-mode"]');
+    const updateBfeLayer = () => {
+        const mode = document.querySelector('input[name="bfe-color-mode"]:checked').value;
+        const legend = document.getElementById('bfe-legend');
+        const legendTitle = document.getElementById('bfe-legend-title');
+        const gradient = document.getElementById('bfe-gradient');
+        const labels = document.getElementById('bfe-labels');
+
+        let colorScale;
+        if (mode === 'depth') {
+            colorScale = [
+                'interpolate', ['linear'],
+                ['coalesce', ['get', 'FLOOD_DEPTH'], 0],
+                0, '#ffffb2',
+                5, '#fecc5c',
+                10, '#fd8d3c',
+                20, '#f03b20',
+                30, '#bd0026'
+            ];
+            if (legendTitle) legendTitle.textContent = 'Flood Depth (ft)';
+            if (gradient) gradient.style.background = 'linear-gradient(to right, #ffffb2, #fecc5c, #fd8d3c, #f03b20, #bd0026)';
+            if (labels) labels.innerHTML = '<span>0</span><span>5</span><span>10</span><span>20</span><span>30+</span>';
+        } else {
+            colorScale = [
+                'interpolate', ['linear'],
+                ['coalesce', ['get', 'WSEL_REG'], 0],
+                0, '#edf8fb',
+                100, '#b2e2e2',
+                300, '#66c2a4',
+                600, '#238b45',
+                1000, '#005a32'
+            ];
+            if (legendTitle) legendTitle.textContent = 'BFE Elevation (ft NAVD88)';
+            if (gradient) gradient.style.background = 'linear-gradient(to right, #edf8fb, #b2e2e2, #66c2a4, #238b45, #005a32)';
+            if (labels) labels.innerHTML = '<span>0</span><span>100</span><span>300</span><span>600</span><span>1000+</span>';
+        }
+
+        if (map.getLayer('bfe-layer')) {
+            map.setPaintProperty('bfe-layer', 'line-color', colorScale);
+        }
+    };
+    bfeRadios.forEach(radio => radio.addEventListener('change', updateBfeLayer));
+
     // Precipitation Controls
     const precYearSlider = document.getElementById('precipitation-year-slider');
     const updatePrecipitation = () => {
@@ -1201,7 +1313,8 @@ function updateMapState() {
         'gauge-forecast': document.getElementById('gauge-forecast-legend'),
         infrastructure: document.getElementById('infrastructure-legend'),
         landcover: document.getElementById('landcover-legend'),
-        elevation: document.getElementById('elevation-legend')
+        elevation: document.getElementById('elevation-legend'),
+        bfe: document.getElementById('bfe-legend')
     };
     const layers = {
         forecast: ['forecast-layer'],
@@ -1213,7 +1326,8 @@ function updateMapState() {
         'gauge-forecast': ['river-gauge-forecast-layer'],
         infrastructure: Object.keys(INFRA_LAYERS).map(k => k + '-layer'),
         landcover: ['landcover-layer'],
-        elevation: ['elevation-layer']
+        elevation: ['elevation-layer'],
+        bfe: ['bfe-layer']
     };
 
     for (const category in layers) {

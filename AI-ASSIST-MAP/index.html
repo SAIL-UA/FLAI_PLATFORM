@@ -231,6 +231,28 @@
                         <select id="svi-factor-select"></select>
                     </div>
                 </div>
+                <button class="accordion-header" data-category="bfe">Base Flood Elevation</button>
+                <div class="accordion-panel">
+                    <div class="control-group">
+                        <label>Color Mode</label>
+                        <div class="radio-group-vertical">
+                            <label class="radio-label">
+                                <input type="radio" name="bfe-color-mode" value="depth" checked>
+                                <span class="radio-custom"></span>
+                                <span>Flood Depth (ft)</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="bfe-color-mode" value="elevation">
+                                <span class="radio-custom"></span>
+                                <span>BFE Elevation (ft)</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="control-group">
+                        <p style="font-size: 0.85em; color: #666; margin: 0;">FEMA 1% annual-chance flood cross-sections (Lettered, Mapped). Datum: NAVD88.</p>
+                    </div>
+                </div>
+
                 <button class="accordion-header" data-category="infrastructure">Critical Infrastructure</button>
                 <div class="accordion-panel">
                     <div class="control-group">
@@ -335,6 +357,14 @@
         <div><span class="legend-key" style="background-color: #c0392b;"></span><span>Minor Flood</span></div>
         <div><span class="legend-key" style="background-color: #8e44ad;"></span><span>Moderate Flood</span></div>
         <div><span class="legend-key" style="background-color: #7b2cbf;"></span><span>Major Flood</span></div>
+    </div>
+
+    <div id="bfe-legend" class="legend" style="display: none;">
+        <h4 id="bfe-legend-title">Flood Depth (ft)</h4>
+        <div class="precip-gradient" id="bfe-gradient"
+            style="background: linear-gradient(to right, #ffffb2, #fecc5c, #fd8d3c, #f03b20, #bd0026);">
+        </div>
+        <div class="precip-labels" id="bfe-labels"><span>0</span><span>5</span><span>10</span><span>20</span><span>30+</span></div>
     </div>
 
     <div id="infrastructure-legend" class="legend" style="display: none;">
