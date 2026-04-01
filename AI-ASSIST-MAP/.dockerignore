@@ -32,3 +32,10 @@ Thumbs.db
 
 # Build artifacts
 *.tgz
+dist/
+
+# Raw/source data files not needed in container
+100_year_floodplain.gdb/
+"100-year floodplain"/
+"Base Flood Elevation"/
+floodplain100yr.gdb
