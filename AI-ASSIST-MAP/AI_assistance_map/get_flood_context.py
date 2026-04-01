@@ -580,6 +580,83 @@ def get_elevation_data(fips_code):
     return None
 
 
+# --- Global Cache for 100-Year Floodplain Data ---
+_FLOODPLAIN_DATA_CACHE = None
+_FLOODPLAIN_INDEX = None   # STRtree spatial index
+_FLOODPLAIN_GEOMS = None   # pre-built shapely geometries
+_FLOODPLAIN_PROPS = None   # parallel list of properties
+
+def get_floodplain_data(lat, lon):
+    """
+    Finds which FEMA 100-year floodplain zone(s) a point falls within.
+    Uses a Shapely STRtree spatial index for fast lookup (~1ms vs ~30s brute force).
+
+    Returns a list of dicts (one per polygon containing the point), each with:
+      fld_zone, zone_subty, sfha, static_bfe, depth, study_type, dfirm_id
+    Returns None if outside all floodplain zones or data unavailable.
+    """
+    global _FLOODPLAIN_DATA_CACHE, _FLOODPLAIN_INDEX, _FLOODPLAIN_GEOMS, _FLOODPLAIN_PROPS
+    if _FLOODPLAIN_DATA_CACHE is None:
+        try:
+            paths_to_try = [
+                "floodplain-data/alabama_floodplain_100yr.geojson",
+                "../floodplain-data/alabama_floodplain_100yr.geojson",
+                os.path.join(os.path.dirname(os.path.dirname(__file__)), "floodplain-data", "alabama_floodplain_100yr.geojson")
+            ]
+            for path in paths_to_try:
+                if os.path.exists(path):
+                    with open(path, 'r') as f:
+                        _FLOODPLAIN_DATA_CACHE = json.load(f)
+                    print(f"Loaded floodplain data: {len(_FLOODPLAIN_DATA_CACHE['features'])} zones", file=sys.stderr)
+                    break
+            if _FLOODPLAIN_DATA_CACHE is None:
+                print("Warning: Could not find alabama_floodplain_100yr.geojson", file=sys.stderr)
+                return None
+        except Exception as e:
+            print(f"Error loading floodplain data: {e}", file=sys.stderr)
+            return None
+
+    from shapely.geometry import Point, shape
+    from shapely.strtree import STRtree
+
+    # Build spatial index once on first query
+    if _FLOODPLAIN_INDEX is None:
+        print("Building floodplain spatial index...", file=sys.stderr)
+        import time
+        t = time.time()
+        _FLOODPLAIN_GEOMS = []
+        _FLOODPLAIN_PROPS = []
+        for feature in _FLOODPLAIN_DATA_CACHE.get('features', []):
+            try:
+                _FLOODPLAIN_GEOMS.append(shape(feature['geometry']))
+                _FLOODPLAIN_PROPS.append(feature['properties'])
+            except Exception:
+                _FLOODPLAIN_GEOMS.append(None)
+                _FLOODPLAIN_PROPS.append(None)
+        _FLOODPLAIN_INDEX = STRtree(_FLOODPLAIN_GEOMS)
+        print(f"Floodplain index built in {time.time()-t:.1f}s", file=sys.stderr)
+
+    point = Point(lon, lat)
+    results = []
+    # STRtree.query returns candidate indices whose bounding boxes intersect
+    for idx in _FLOODPLAIN_INDEX.query(point):
+        geom = _FLOODPLAIN_GEOMS[idx]
+        if geom is not None and geom.contains(point):
+            props = _FLOODPLAIN_PROPS[idx]
+            if props:
+                results.append({
+                    "fld_zone": props.get('FLD_ZONE'),
+                    "zone_subtype": props.get('ZONE_SUBTY'),
+                    "sfha": props.get('SFHA_TF') == 'T',
+                    "static_bfe_ft": props.get('STATIC_BFE'),
+                    "depth_ft": props.get('DEPTH'),
+                    "study_type": props.get('STUDY_TYP'),
+                    "dfirm_id": props.get('DFIRM_ID')
+                })
+
+    return results if results else None
+
+
 # --- Global Cache for BFE Data ---
 _BFE_DATA_CACHE = None
 
@@ -1009,6 +1086,7 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
             land = get_land_cover_data(connection, fips_code)
             elev = get_elevation_data(fips_code)
             bfe = get_nearest_bfe(lat, lon)
+            floodplain = get_floodplain_data(lat, lon)
 
             noaa_flood_data = future_noaa.result()
             flood_hist = future_flood.result()
@@ -1029,6 +1107,7 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
             "land_cover": land,
             "elevation_data": elev,
             "base_flood_elevation": bfe,
+            "floodplain_100yr": floodplain,
             "real_time_noaa_predictions": noaa_flood_data
         }
 

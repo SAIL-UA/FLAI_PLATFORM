@@ -43,7 +43,7 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
             "needs_precipitation_forecast": True, "needs_precipitation_history": True,
             "needs_flood_history": True, "needs_svi_data": True, "needs_county_info": True,
             "needs_river_gauges": True, "needs_infrastructure": True, "needs_land_cover": True,
-            "needs_elevation_data": True, "needs_bfe_data": True, "needs_address_elevation": False, "needs_real_time_noaa": False,
+            "needs_elevation_data": True, "needs_bfe_data": True, "needs_address_elevation": False, "needs_floodplain_data": True, "needs_real_time_noaa": False,
             "flood_event_filters": {"max_events": 10, "max_distance_miles": None, "recent_only": False},
             "svi_relevance_threshold": 0.3
         }
@@ -67,6 +67,7 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
         9. Base Flood Elevation / BFE (FEMA 100-year flood water surface elevation at nearby cross-sections, flood depth)
         10. County info (names, area).
         11. Address-level elevation (exact elevation of specific buildings/facilities/addresses)
+        12. 100-Year Floodplain zones (FEMA NFHL polygons — whether a location is inside a flood zone, zone type AE/A/VE/AH/AO, floodway designation, BFE if established)
 
         Analyze this query: "{query}"
 
@@ -83,6 +84,7 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
             "needs_county_info": boolean,
             "needs_real_time_noaa": boolean,
             "needs_address_elevation": boolean,
+            "needs_floodplain_data": boolean,
             "flood_event_filters": {{"max_events": integer_or_null, "max_distance_miles": float_or_null, "recent_only": boolean}},
             "svi_relevance_threshold": float
         }}
@@ -99,6 +101,7 @@ def analyze_query_intent(query: str, openai_api_key: str) -> Dict[str, Any]:
         - Need Address-Level Elevation when the user asks about elevation, height, or low-lying areas of SPECIFIC infrastructure, buildings, addresses, or locations (e.g., "which hospitals are in low-lying areas", "what is the elevation of Flowers Hospital", "what is the elevation at 123 Main St").
         - If user asks general "what is the elevation of X county", only set needs_elevation_data=true, NOT needs_address_elevation.
         - If user asks about specific places/facilities/addresses AND elevation, set BOTH needs_elevation_data=true AND needs_address_elevation=true.
+        - Need 100-Year Floodplain data for "am I in a flood zone"/"flood zone"/"in the floodplain"/"floodplain"/"FEMA zone"/"flood insurance"/"100-year flood"/"flood risk zone"/"floodway"/"SFHA".
         - Need Real-Time NOAA for "current flooding"/"active floods"/"real-time"/"ongoing"/"right now"/"flood status".
         - Set needs_real_time_noaa to false for historical, economic, demographic, or hypothetical questions.
         - Use stricter filters for specific questions.
@@ -301,6 +304,7 @@ def select_relevant_context(retrieval_results: List[Dict[str, Any]], user_query:
     print(f"  - Needs Elevation: {intent.get('needs_elevation_data')}", file=sys.stderr)
     print(f"  - Needs BFE: {intent.get('needs_bfe_data')}", file=sys.stderr)
     print(f"  - Needs Address-Level Elevation: {intent.get('needs_address_elevation')}", file=sys.stderr)
+    print(f"  - Needs Floodplain: {intent.get('needs_floodplain_data')}", file=sys.stderr)
     print(f"  - Needs Real-Time NOAA: {intent.get('needs_real_time_noaa')}", file=sys.stderr)
     print(f"  - Needs County Info: {intent.get('needs_county_info')}", file=sys.stderr)
 
@@ -389,6 +393,11 @@ def select_relevant_context(retrieval_results: List[Dict[str, Any]], user_query:
         if intent.get('needs_bfe_data') and "base_flood_elevation" in location_data and location_data["base_flood_elevation"]:
             filtered_location["base_flood_elevation"] = location_data["base_flood_elevation"]
             print(f"  - Included {len(location_data['base_flood_elevation'])} BFE cross-sections.", file=sys.stderr)
+
+        if intent.get('needs_floodplain_data') and "floodplain_100yr" in location_data:
+            filtered_location["floodplain_100yr"] = location_data["floodplain_100yr"]
+            count = len(location_data["floodplain_100yr"]) if location_data["floodplain_100yr"] else 0
+            print(f"  - Included floodplain data ({count} zone(s) containing location).", file=sys.stderr)
 
         if intent.get('needs_flood_history') and "flood_event_history" in location_data:
             step_counter += 1

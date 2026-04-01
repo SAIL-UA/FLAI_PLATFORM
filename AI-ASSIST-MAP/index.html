@@ -231,6 +231,13 @@
                         <select id="svi-factor-select"></select>
                     </div>
                 </div>
+                <button class="accordion-header" data-category="floodplain">100-Year Floodplain</button>
+                <div class="accordion-panel">
+                    <div class="control-group">
+                        <p style="font-size: 0.85em; color: #666; margin: 0;">FEMA NFHL Special Flood Hazard Areas (1% annual-chance flood). Dashed outline indicates Floodway.</p>
+                    </div>
+                </div>
+
                 <button class="accordion-header" data-category="bfe">Base Flood Elevation</button>
                 <div class="accordion-panel">
                     <div class="control-group">
@@ -357,6 +364,15 @@
         <div><span class="legend-key" style="background-color: #c0392b;"></span><span>Minor Flood</span></div>
         <div><span class="legend-key" style="background-color: #8e44ad;"></span><span>Moderate Flood</span></div>
         <div><span class="legend-key" style="background-color: #7b2cbf;"></span><span>Major Flood</span></div>
+    </div>
+
+    <div id="floodplain-legend" class="legend" style="display: none;">
+        <h4>100-Year Floodplain</h4>
+        <div><span class="legend-key" style="background-color: #d7301f; opacity: 0.7;"></span><span>High Risk — Riverine (AE)</span></div>
+        <div><span class="legend-key" style="background-color: #fc8d59; opacity: 0.7;"></span><span>High Risk — Unmapped (A)</span></div>
+        <div><span class="legend-key" style="background-color: #7f0000; opacity: 0.7;"></span><span>Coastal Wave Hazard (VE)</span></div>
+        <div><span class="legend-key" style="background-color: #fdcc8a; opacity: 0.7;"></span><span>Shallow Flooding (AH/AO)</span></div>
+        <div style="margin-top: 6px; font-size: 0.8em; color: #666;">― ― Floodway (no-build zone)</div>
     </div>
 
     <div id="bfe-legend" class="legend" style="display: none;">

@@ -438,6 +438,39 @@ function addSourcesAndLayers() {
         }
     }, 'county-mask-layer');
 
+    // --- 100-YEAR FLOODPLAIN LAYER ---
+    map.addSource('floodplain-data', { type: 'geojson', data: 'floodplain-data/alabama_floodplain_100yr.geojson' });
+    map.addLayer({
+        id: 'floodplain-layer',
+        type: 'fill',
+        source: 'floodplain-data',
+        paint: {
+            'fill-color': [
+                'match', ['get', 'FLD_ZONE'],
+                'AE', '#d7301f',
+                'A',  '#fc8d59',
+                'VE', '#7f0000',
+                'AH', '#fdcc8a',
+                'AO', '#fef0d9',
+                '#fc8d59'
+            ],
+            'fill-opacity': 0.55
+        },
+        layout: { visibility: 'none' }
+    });
+    map.addLayer({
+        id: 'floodplain-outline-layer',
+        type: 'line',
+        source: 'floodplain-data',
+        filter: ['==', ['get', 'ZONE_SUBTY'], 'FLOODWAY'],
+        paint: {
+            'line-color': '#7f0000',
+            'line-width': 1.5,
+            'line-dasharray': [3, 2]
+        },
+        layout: { visibility: 'none' }
+    });
+
     // --- BASE FLOOD ELEVATION LAYER ---
     map.addSource('bfe-data', { type: 'geojson', data: 'bfe-data/alabama_bfe.geojson' });
     map.addLayer({
@@ -488,7 +521,7 @@ function addSourcesAndLayers() {
 // --- Interaction Listeners ---
 function setupInteractionListeners() {
     const infraLayers = Object.keys(INFRA_LAYERS).map(k => k + '-layer');
-    const clickableLayers = ['precipitation-layer', 'svi-layer', 'river-flood-layer', 'flash-flood-layer', 'forecast-layer', 'river-gauge-history-layer', 'river-gauge-forecast-layer', 'landcover-layer', 'elevation-layer', 'highlight-county-layer-fill', 'noaa-inundation-layer', 'noaa-at-risk-reaches-layer', 'bfe-layer', ...infraLayers];
+    const clickableLayers = ['precipitation-layer', 'svi-layer', 'river-flood-layer', 'flash-flood-layer', 'forecast-layer', 'river-gauge-history-layer', 'river-gauge-forecast-layer', 'landcover-layer', 'elevation-layer', 'highlight-county-layer-fill', 'noaa-inundation-layer', 'noaa-at-risk-reaches-layer', 'bfe-layer', 'floodplain-layer', ...infraLayers];
     console.log('Clickable layers set:', clickableLayers);
     const popup = new mapboxgl.Popup({ closeButton: false, closeOnClick: false });
 
@@ -562,6 +595,11 @@ function setupInteractionListeners() {
             const bfe = props.WSEL_REG != null ? `${props.WSEL_REG} ft` : 'N/A';
             const bed = props.STRMBED_EL != null ? `${props.STRMBED_EL} ft` : 'N/A';
             return `<strong>${props.WTR_NM}</strong><br>BFE: ${bfe} | Streambed: ${bed}<br>Flood Depth: ${depth}`;
+        },
+        'floodplain-layer': (e) => {
+            const props = e.features[0].properties;
+            const isFloodway = props.ZONE_SUBTY === 'FLOODWAY';
+            return `<strong>Zone ${props.FLD_ZONE}${isFloodway ? ' — Floodway' : ''}</strong><br>FEMA 100-Year Floodplain<br>Panel: ${props.DFIRM_ID}`;
         }
     };
 
@@ -595,7 +633,8 @@ function setupInteractionListeners() {
         console.log('Map clicked at', e.lngLat);
         // Use a bounding box for click tolerance (helps with thin line layers like BFE)
         const bbox = [[e.point.x - 5, e.point.y - 5], [e.point.x + 5, e.point.y + 5]];
-        const features = map.queryRenderedFeatures(bbox, { layers: clickableLayers });
+        const existingLayers = clickableLayers.filter(id => map.getLayer(id));
+        const features = map.queryRenderedFeatures(bbox, { layers: existingLayers });
 
         if (!features.length) {
             closeModal(); // Close modal if user clicks empty space
@@ -778,6 +817,47 @@ function setupInteractionListeners() {
                 `;
                 openModal(content);
                 break;
+            case 'floodplain-layer': {
+                const fpProps = feature.properties;
+                const zoneLabels = {
+                    'AE': 'Zone AE — High Risk (with BFE)',
+                    'A':  'Zone A — High Risk (no BFE)',
+                    'VE': 'Zone VE — Coastal High Hazard',
+                    'AH': 'Zone AH — Shallow Ponding',
+                    'AO': 'Zone AO — Sheet Flow'
+                };
+                const zoneLabel = zoneLabels[fpProps.FLD_ZONE] || `Zone ${fpProps.FLD_ZONE}`;
+                const isFloodway = fpProps.ZONE_SUBTY === 'FLOODWAY';
+                const bfeVal = fpProps.STATIC_BFE != null ? `${fpProps.STATIC_BFE} ft (NAVD88)` : 'Not established';
+                const depthVal = fpProps.DEPTH != null ? `${fpProps.DEPTH} ft` : 'N/A';
+                content = `
+                    <h3>FEMA 100-Year Floodplain</h3>
+                    <p class="location">${zoneLabel}${isFloodway ? ' · <strong style="color:#7f0000;">Floodway</strong>' : ''}</p>
+                    <hr style="border: none; height: 1px; background-color: var(--border-color); margin: 15px 0;">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                        <div>
+                            <p style="margin: 0; font-size: 0.8em; color: #666;">Base Flood Elevation</p>
+                            <p style="margin: 0; font-weight: bold; font-size: 1.1em;">${bfeVal}</p>
+                        </div>
+                        <div>
+                            <p style="margin: 0; font-size: 0.8em; color: #666;">Flood Depth</p>
+                            <p style="margin: 0; font-weight: bold; font-size: 1.1em;">${depthVal}</p>
+                        </div>
+                        <div>
+                            <p style="margin: 0; font-size: 0.8em; color: #666;">Study Type</p>
+                            <p style="margin: 0; font-weight: bold;">${fpProps.STUDY_TYP || 'N/A'}</p>
+                        </div>
+                        <div>
+                            <p style="margin: 0; font-size: 0.8em; color: #666;">SFHA</p>
+                            <p style="margin: 0; font-weight: bold;">${fpProps.SFHA_TF === 'T' ? 'Yes' : 'No'}</p>
+                        </div>
+                    </div>
+                    <hr style="border: none; height: 1px; background-color: var(--border-color); margin: 15px 0;">
+                    <p style="font-size: 0.8em; color: #888;">DFIRM Panel: ${fpProps.DFIRM_ID || 'N/A'} | Source: FEMA NFHL</p>
+                `;
+                openModal(content);
+                break;
+            }
             case 'river-gauge-history-layer':
                 const histProps = feature.properties;
                 const histGageHeight = histProps.gageHeight !== null ? `${histProps.gageHeight.toFixed(2)} ${histProps.gageHeightUnit}` : 'N/A';
@@ -1314,7 +1394,8 @@ function updateMapState() {
         infrastructure: document.getElementById('infrastructure-legend'),
         landcover: document.getElementById('landcover-legend'),
         elevation: document.getElementById('elevation-legend'),
-        bfe: document.getElementById('bfe-legend')
+        bfe: document.getElementById('bfe-legend'),
+        floodplain: document.getElementById('floodplain-legend')
     };
     const layers = {
         forecast: ['forecast-layer'],
@@ -1327,7 +1408,8 @@ function updateMapState() {
         infrastructure: Object.keys(INFRA_LAYERS).map(k => k + '-layer'),
         landcover: ['landcover-layer'],
         elevation: ['elevation-layer'],
-        bfe: ['bfe-layer']
+        bfe: ['bfe-layer'],
+        floodplain: ['floodplain-layer', 'floodplain-outline-layer']
     };
 
     for (const category in layers) {
