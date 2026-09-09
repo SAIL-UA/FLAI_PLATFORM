@@ -12,9 +12,7 @@ services:
     depends_on:
       - gateway
       - alabama-map
-      - infographics-backend
-      - infographics-frontend
-      - neo4j
+      - riskscribe
     networks:
       - flai_network
     restart: unless-stopped
@@ -26,8 +24,7 @@ services:
       dockerfile: Dockerfile
       args:
         - NEXT_PUBLIC_MAP_URL=/map
-        - NEXT_PUBLIC_KNOWLEDGE_GRAPH_URL=/knowledgeGraph/browser
-        - NEXT_PUBLIC_INFографиICS_URL=/infographics/login
+        - NEXT_PUBLIC_RISKSCRIBE_URL=/riskscribe
         - OPENAI_API_KEY=${OPENAI_API_KEY}
     container_name: flai-gateway
     environment:
@@ -49,10 +46,6 @@ services:
     environment:
       - NODE_ENV=production
       - PORT=3001
-      # Connect to Milvus/Neo4j hostnames within the network
-      - MILVUS_HOST=standalone
-      - MILVUS_PORT=19530
-      - NEO4J_URI=bolt://neo4j:7687
       - POSTGRES_HOST=postgres
       - POSTGRES_DB=flai_map
       - POSTGRES_USER=postgres
@@ -61,10 +54,6 @@ services:
       - .env
     restart: unless-stopped
     depends_on:
-      standalone:
-        condition: service_started
-      neo4j:
-        condition: service_started
       create-flai-map-db:
         condition: service_completed_successfully
     networks:
@@ -98,25 +87,6 @@ services:
       interval: 10s
       timeout: 5s
       retries: 5
-
-  ##### CREATE flood_story_db (one-off, idempotent) #####
-  create-flood-story-db:
-    image: postgres:15
-    platform: linux/amd64
-    container_name: flai-create-flood-story-db
-    depends_on:
-      postgres:
-        condition: service_healthy
-    environment:
-      PGPASSWORD: postgres
-    entrypoint: [ "/bin/sh", "-c" ]
-    command:
-      - |
-        until pg_isready -h postgres -U postgres; do sleep 1; done
-        psql -h postgres -U postgres -c "CREATE DATABASE flood_story_db" || true
-    restart: "no"
-    networks:
-      - flai_network
 
   ##### CREATE flai_map DB (one-off, idempotent) #####
   create-flai-map-db:
@@ -163,124 +133,31 @@ services:
     networks:
       - flai_network
 
-  ##### NEO4J #####
-  neo4j:
-    image: neo4j:latest
-    container_name: flai_knowledge_graph
-    ports:
-      - "7474:7474"
-      - "7687:7687"
-    environment:
-      - NEO4J_AUTH=neo4j/flai_ontology
-      - NEO4J_PLUGINS=["apoc"]
-      - NEO4J_apoc_export_file_enabled=true
-      - NEO4J_apoc_import_file_enabled=true
-      - NEO4J_apoc_import_file_use__neo4j__config=true
-      - NEO4J_dbms_security_procedures_unrestricted=apoc.*
-      - NEO4J_dbms_security_procedures_allowlist=apoc.*
-      - NEO4J_dbms_routing_enabled=false
-    networks:
-      - flai_network
-
-  ##### POPULATE NEO4J (one-off, idempotent) #####
-  populate-neo4j:
-    image: python:3.11-slim
-    container_name: flai-populate-neo4j
-    depends_on:
-      - neo4j
-    volumes:
-      - ./FLAI-ontology_construction-:/app
-    environment:
-      - NEO4J_URI=bolt://neo4j:7687
-    entrypoint: [ "/bin/sh", "-c" ]
-    command:
-      - |
-        pip install neo4j --no-cache-dir
-        cd /app/kg/scripts
-        echo "Waiting for Neo4j to be ready..."
-        until python -c "import socket; s = socket.socket(); s.connect(('neo4j', 7687))" 2>/dev/null; do sleep 2; done
-        sleep 5
-        echo "Neo4j is up. Running populate script..."
-        python 8_populate_neo4j.py
-    restart: "no"
-    networks:
-      - flai_network
-
-  ##### MILVUS #####
-  etcd:
-    container_name: flai_ontology_milvus_etcd
-    image: quay.io/coreos/etcd:v3.5.5
-    environment:
-      - ETCD_AUTO_COMPACTION_MODE=revision
-      - ETCD_AUTO_COMPACTION_RETENTION=1000
-      - ETCD_QUOTA_BACKEND_BYTES=4294967296
-      - ETCD_SNAPSHOT_COUNT=50000
-    volumes:
-      - etcd_data:/etcd
-    command: etcd -advertise-client-urls=http://127.0.0.1:2379 -listen-client-urls http://0.0.0.0:2379 --data-dir /etcd
-    networks:
-      - flai_network
-
-  minio:
-    container_name: flai_ontology_milvus_minio
-    image: minio/minio:latest
-    environment:
-      MINIO_ROOT_USER: minioadmin
-      MINIO_ROOT_PASSWORD: minioadmin
-    volumes:
-      - minio_data:/minio_data
-    command: minio server /minio_data
-    healthcheck:
-      test: [ "CMD", "curl", "-f", "http://localhost:9000/minio/health/live" ]
-      interval: 30s
-      timeout: 20s
-      retries: 3
-    networks:
-      - flai_network
-
-  standalone:
-    container_name: flai_ontology_milvus_standalone
-    image: milvusdb/milvus:v2.3.9
-    command: [ "milvus", "run", "standalone" ]
-    environment:
-      ETCD_ENDPOINTS: etcd:2379
-      MINIO_ADDRESS: minio:9000
-    volumes:
-      - milvus_data:/var/lib/milvus
-    ports:
-      - "19530:19530"
-      - "9091:9091"
-    depends_on:
-      - "etcd"
-      - "minio"
-    networks:
-      - flai_network
-
-  ##### INFографиICS BACKEND (FastAPI) #####
-  infographics-backend:
+  ##### RISKSCRIBE (Next.js + Python pipeline) #####
+  riskscribe:
     build:
-      context: ./AI_powered_infographic_generator/Backend
+      context: ./riskscribe
       dockerfile: Dockerfile
-    container_name: flai-infographics-backend
+      args:
+        - NEXT_PUBLIC_BASE_PATH=/riskscribe
+        - NEXT_PUBLIC_MAP_URL=/map
+    container_name: flai-riskscribe
     ports:
-      - "8000:8000"
+      - "3002:3002"
     environment:
-      - DATABASE_URL=postgresql://postgres:postgres@postgres:5432/flood_story_db
+      - NODE_ENV=production
+      - POSTGRES_HOST=postgres
+      - POSTGRES_PORT=5432
+      - POSTGRES_DB=flai_map
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
     env_file:
       - .env
+    volumes:
+      - riskscribe_renders:/app/frontend/public/renders
     depends_on:
-      create-flood-story-db:
+      seed-flai-map-db:
         condition: service_completed_successfully
-    networks:
-      - flai_network
-    restart: unless-stopped
-
-  ##### INFографиICS FRONTEND (Vite build served) #####
-  infographics-frontend:
-    build:
-      context: ./AI_powered_infographic_generator/Frontend
-      dockerfile: Dockerfile
-    container_name: flai-infographics-frontend
     networks:
       - flai_network
     restart: unless-stopped
@@ -290,7 +167,5 @@ networks:
     name: flai_network
 
 volumes:
-  etcd_data:
-  minio_data:
-  milvus_data:
   flai_postgres_data:
+  riskscribe_renders:
