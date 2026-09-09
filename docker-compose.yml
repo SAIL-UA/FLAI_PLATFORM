@@ -57,7 +57,8 @@ services:
     networks:
       - flai_network
     healthcheck:
-      test: [ "CMD", "curl", "-f", "http://localhost:3001/" ]
+      # image has no curl; use node's fetch
+      test: [ "CMD", "node", "-e", "fetch('http://localhost:3001/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))" ]
       interval: 30s
       timeout: 10s
       retries: 3
