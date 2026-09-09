@@ -28,6 +28,7 @@ export interface Message {
   pipelineLog?: PipelineLog;
   thinkingLogs?: string[]; // Store thinking logs in the message
   pdf_report_url?: string; // URL to the generated PDF report
+  county?: string;
 }
 
 export interface ExampleQuestion {

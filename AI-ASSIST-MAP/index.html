@@ -34,6 +34,7 @@
 <body>
     <script>
         if (window.location.pathname.startsWith('/map')) window.MAP_API_BASE = '/map';
+        window.RISKSCRIBE_URL = window.location.pathname.startsWith('/map') ? '/riskscribe/' : 'http://localhost:3000/';
     </script>
     <div id="map"></div>
 

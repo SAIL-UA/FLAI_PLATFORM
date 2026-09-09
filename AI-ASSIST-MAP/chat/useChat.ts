@@ -173,6 +173,7 @@ export function useChat() {
                   pipelineLog: data.pipeline_log || undefined,
                   thinkingLogs: accumulatedLogs, // Use local accumulator
                   pdf_report_url: data.pdf_report_url || undefined,
+                  county: data.county_name || undefined,
                 };
                 setMessages(prev => [...prev, botMessage]);
                 // Only clear logs if you want them to disappear. 

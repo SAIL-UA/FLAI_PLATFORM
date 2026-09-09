@@ -490,6 +490,28 @@ Respond with JSON only (no markdown). Rules:
     }
 });
 
+// --- KNOWLEDGE GRAPH CONTEXT (used by RiskScribe's Data step) ---
+app.post('/api/kg-context', (req, res) => {
+    const query = req.body?.query;
+    if (!query) return res.status(400).json({ error: 'Query is required.' });
+    const scriptDirectory = path.resolve('AI_assistance_map');
+    const py = spawn(path.resolve('.venv', 'bin', 'python3'), ['kg/kg_context_cli.py'], { cwd: scriptDirectory });
+    let out = '', err = '';
+    py.stdout.on('data', d => { out += d; });
+    py.stderr.on('data', d => { err += d; });
+    py.on('error', e => res.status(500).json({ error: e.message }));
+    py.on('close', code => {
+        if (res.headersSent) return;
+        try {
+            const json = JSON.parse(out.trim());
+            return res.status(code === 0 ? 200 : 500).json(json);
+        } catch {
+            return res.status(500).json({ error: 'kg-context failed', details: err.slice(-2000) });
+        }
+    });
+    py.stdin.end(query);
+});
+
 // --- NEW CHAT ENDPOINT ---
 // --- NEW CHAT ENDPOINT (Server-Sent Events) ---
 app.post('/api/chat', (req, res) => {

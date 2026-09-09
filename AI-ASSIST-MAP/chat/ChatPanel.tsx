@@ -8,6 +8,8 @@ import { useDarkMode } from './useDarkMode';
 import { usePanelResize } from './usePanelResize';
 import { exampleQuestions } from './data';
 import { ChatLauncher } from './ChatLauncher';
+import { HandoffBar } from './HandoffBar';
+import { buildHandoffUrl } from './handoff';
 
 const ChatPanel: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -80,6 +82,12 @@ const ChatPanel: React.FC = () => {
         )}
         <div ref={messagesEndRef} />
       </div>
+      {messages.length > 0 && (
+        <HandoffBar
+          isDarkMode={isDarkMode}
+          href={buildHandoffUrl(messages, (window as unknown as { RISKSCRIBE_URL?: string }).RISKSCRIBE_URL ?? 'http://localhost:3000/')}
+        />
+      )}
       <ChatInput
         inputValue={inputValue}
         isBotResponding={isBotResponding}
