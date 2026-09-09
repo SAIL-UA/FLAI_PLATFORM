@@ -11,7 +11,7 @@ import { DashboardCard } from "./DashboardCard";
 export function InfographicCard({ href }: { href: string }) {
   return (
     <DashboardCard
-      title="Infographic Generator"
+      title="RiskScribe · Infographic Generator"
       className="h-full min-h-[280px]"
       onClick={() => (window.location.href = href)}
     >
@@ -19,7 +19,7 @@ export function InfographicCard({ href }: { href: string }) {
         {/* Header Banner */}
         <div className="relative mb-2 overflow-hidden rounded-lg bg-gradient-to-br from-slate-800 to-slate-900 border border-slate-700 p-3">
           <div className="mb-3 text-center text-xs font-bold text-white uppercase tracking-wider border-b border-white/10 pb-2">
-            Clear, Personalized Public Alerts
+            Data-grounded infographics from plain-English requests
           </div>
 
           {/* Flow Diagram */}
@@ -71,7 +71,7 @@ export function InfographicCard({ href }: { href: string }) {
               <BarChart size={14} />
             </div>
             <span className="text-xs text-slate-300 font-medium">
-              Actionable Recommendations
+              Facts immutable · design generated
             </span>
           </div>
         </div>

@@ -4,11 +4,9 @@ FROM node:20-alpine AS builder
 WORKDIR /app
 
 ARG NEXT_PUBLIC_MAP_URL=/map
-ARG NEXT_PUBLIC_KNOWLEDGE_GRAPH_URL=/knowledgeGraph/browser
-ARG NEXT_PUBLIC_INFографиICS_URL=/infographics/login
+ARG NEXT_PUBLIC_RISKSCRIBE_URL=/riskscribe
 ENV NEXT_PUBLIC_MAP_URL=$NEXT_PUBLIC_MAP_URL
-ENV NEXT_PUBLIC_KNOWLEDGE_GRAPH_URL=$NEXT_PUBLIC_KNOWLEDGE_GRAPH_URL
-ENV NEXT_PUBLIC_INFографиICS_URL=$NEXT_PUBLIC_INFографиICS_URL
+ENV NEXT_PUBLIC_RISKSCRIBE_URL=$NEXT_PUBLIC_RISKSCRIBE_URL
 
 ARG OPENAI_API_KEY
 ENV OPENAI_API_KEY=$OPENAI_API_KEY
@@ -33,7 +31,6 @@ RUN adduser --system --uid 1001 nextjs
 COPY --from=builder /app/public ./public
 COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
 COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
-COPY --from=builder --chown=nextjs:nodejs /app/data ./data
 
 USER nextjs
 

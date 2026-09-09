@@ -48,22 +48,6 @@ docker compose up --build -d
 | **Flood Map** | `3001` | Interactive geospatial flood risk visualization. |
 | **RiskScribe** | `3002` | Automated flood-risk report generator. |
 
-### **Social Monitor Setup**
-The Social Monitor comes with pre-computed embeddings for the dataset.
-
-**To re-generate or update embeddings** (requires OpenAI API Key):
-1.  Run the embedding script:
-    ```bash
-    cd flai-platform
-    npx tsx scripts/embed_posts.ts
-    ```
-    *   *Input*: `FLAI-webscrapers/reddit/scraped_comments/*.json` & `final_themes_with_sentiment.jsonl`
-    *   *Output*: `flai-platform/data/posts_embeddings.json`
-
-2.  **Environment Variables**: Ensure `OPENAI_API_KEY` is set in the root `.env` file.
-
----
-
 ## 📂 Repository Structure
 
 ```plaintext
