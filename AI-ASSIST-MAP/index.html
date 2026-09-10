@@ -485,6 +485,8 @@
             }
             render();
             window.addEventListener('storage', render);
+            window.addEventListener('pageshow', render);
+            document.addEventListener('visibilitychange', function () { if (!document.hidden) render(); });
             setInterval(probePending, 10000);
         })();
     </script>
