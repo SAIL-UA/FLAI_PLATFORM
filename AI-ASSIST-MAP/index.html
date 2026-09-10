@@ -49,6 +49,20 @@
         Back to Hub
     </a>
 
+    <a id="infographics-pill" href="#" title="Generated infographics"
+        class="fixed top-4 left-[150px] z-50 bg-white/90 backdrop-blur-md px-4 py-2 rounded-full shadow-lg border border-slate-200 text-slate-700 font-medium text-sm flex items-center gap-2 hover:bg-white hover:text-blue-600 transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 3v18h18" />
+            <rect x="7" y="12" width="3" height="6" />
+            <rect x="12" y="8" width="3" height="10" />
+            <rect x="17" y="4" width="3" height="14" />
+        </svg>
+        Infographics
+        <span id="infographics-count" class="hidden ml-1 rounded-full bg-blue-600 px-1.5 text-[11px] font-bold text-white"></span>
+        <span id="infographics-dot" class="hidden h-2 w-2 rounded-full bg-blue-600 animate-pulse"></span>
+    </a>
+
     <header>
         <div class="logo">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
@@ -402,6 +416,78 @@
     <script src="https://api.mapbox.com/mapbox-gl-js/v3.4.0/mapbox-gl.js"></script>
     <script src="script.js"></script>
     <script src="dist/chat-bundle.js"></script>
+    <script>
+        (function () {
+            var pill = document.getElementById('infographics-pill');
+            var countEl = document.getElementById('infographics-count');
+            var dotEl = document.getElementById('infographics-dot');
+            if (!pill) return;
+            try { pill.href = window.RISKSCRIBE_URL + '#history'; } catch (e) {}
+
+            function readHistory() {
+                try {
+                    var raw = JSON.parse(localStorage.getItem('clearvis-history') || '[]');
+                    return Array.isArray(raw) ? raw : [];
+                } catch (e) { return []; }
+            }
+            function seen() {
+                try { return Number(localStorage.getItem('clearvis-history-seen') || 0); } catch (e) { return 0; }
+            }
+            function render() {
+                var entries = readHistory();
+                var rendered = entries.filter(function (e) { return e && e.status === 'rendered'; });
+                var seenTs = seen();
+                var unseen = rendered.filter(function (e) { return e.ts > seenTs; });
+                var pending = entries.filter(function (e) { return e && e.status === 'rendering'; });
+
+                if (rendered.length > 0) {
+                    countEl.textContent = String(rendered.length);
+                    countEl.classList.remove('hidden');
+                } else {
+                    countEl.classList.add('hidden');
+                }
+
+                pill.classList.remove('ring-2', 'ring-blue-500', 'text-blue-700');
+                dotEl.classList.add('hidden');
+                dotEl.classList.remove('bg-blue-600', 'bg-amber-500');
+                pill.title = 'Generated infographics';
+
+                if (unseen.length > 0) {
+                    pill.classList.add('ring-2', 'ring-blue-500', 'text-blue-700');
+                    dotEl.classList.add('bg-blue-600');
+                    dotEl.classList.remove('hidden');
+                } else if (pending.length > 0) {
+                    pill.title = 'Infographic rendering…';
+                    dotEl.classList.add('bg-amber-500');
+                    dotEl.classList.remove('hidden');
+                }
+            }
+            function probePending() {
+                var entries = readHistory();
+                var changed = false;
+                var now = Date.now();
+                var tasks = entries.filter(function (e) {
+                    return e && e.status === 'rendering' && typeof e.renderUrl === 'string' && e.renderUrl.indexOf('/') === 0;
+                }).map(function (e) {
+                    return fetch(e.renderUrl, { method: 'HEAD' }).then(function (res) {
+                        if (res.ok) { e.status = 'rendered'; e.ts = now; changed = true; }
+                        else if (now - e.ts > 20 * 60 * 1000) { e.status = 'render_failed'; changed = true; }
+                    }).catch(function () {
+                        if (now - e.ts > 20 * 60 * 1000) { e.status = 'render_failed'; changed = true; }
+                    });
+                });
+                Promise.all(tasks).then(function () {
+                    if (changed) {
+                        try { localStorage.setItem('clearvis-history', JSON.stringify(entries)); } catch (e) {}
+                    }
+                    render();
+                });
+            }
+            render();
+            window.addEventListener('storage', render);
+            setInterval(probePending, 10000);
+        })();
+    </script>
 </body>
 
 </html>
