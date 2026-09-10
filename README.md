@@ -15,8 +15,8 @@ Follow these steps to run the full platform on a new machine.
 
 ### 1. Clone & Configure
 ```bash
-git clone --recurse-submodules <repository_url>
-cd FLAI
+git clone --recurse-submodules -b riskscribe-platform git@github.com:SAIL-UA/FLAI_PLATFORM.git
+cd FLAI_PLATFORM
 # if already cloned without submodules:
 git submodule update --init
 
@@ -31,12 +31,25 @@ Run the entire stack in the background. Database creation and seeding for the ma
 ```bash
 docker compose up --build -d
 ```
-*Wait a few minutes for all containers to start.*
+*The first build takes about 10 minutes (RiskScribe installs its Python pipeline). Wait a minute after `up` for the containers to start.*
 
 ### 3. Access the Platform
 *   **Main Hub**: [http://localhost/](http://localhost/)
 *   **Flood Map**: [http://localhost/map/](http://localhost/map/)
-*   **RiskScribe**: [http://localhost/riskscribe/](http://localhost/riskscribe/)
+*   **RiskScribe**: [http://localhost/riskscribe](http://localhost/riskscribe)
+
+### 4. Try the map → infographic flow
+1. Open the map, open the chat (bottom-right), ask *"What is the land cover distribution in Mobile County, Alabama?"*.
+2. Click **Build an infographic from this chat →** under the answer. RiskScribe opens with the question prefilled and the chat in a side panel.
+3. **Parse request → Continue to Data** (the Knowledge graph evidence card sits under the PostGIS table) → Chart → Story → Layout → Preview → **Generate infographic**.
+4. Go back to the map with the **Map** button; the **Infographics** pill lights up when a render is ready and opens the gallery.
+
+### 5. Run the end-to-end checks (optional)
+With the stack running:
+```bash
+cd riskscribe/frontend && npm ci && node scripts/platform-e2e.mjs
+```
+45 checks: routing, shared database retrieval, a real render, the handoff, the knowledge-graph card, notifications, and layout down to 1024 px.
 
 ---
 
@@ -56,7 +69,6 @@ FLAI/
 ├── AI-ASSIST-MAP/                   # Node.js/Express Geospatial Map
 ├── riskscribe/                      # Next.js + Python report pipeline (submodule)
 ├── FLAI-webscrapers/                # Social Media Analysis Pipelines
-├── start_all.sh                     # System-wide orchestration script
 └── README.md                        # This file
 ```
 
