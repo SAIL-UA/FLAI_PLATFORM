@@ -440,8 +440,9 @@
                 var unseen = rendered.filter(function (e) { return e.ts > seenTs; });
                 var pending = entries.filter(function (e) { return e && e.status === 'rendering'; });
 
-                if (rendered.length > 0) {
-                    countEl.textContent = String(rendered.length);
+                // badge = infographics not yet viewed; it disappears once the gallery is opened
+                if (unseen.length > 0) {
+                    countEl.textContent = String(unseen.length);
                     countEl.classList.remove('hidden');
                 } else {
                     countEl.classList.add('hidden');
