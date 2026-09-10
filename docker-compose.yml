@@ -140,6 +140,7 @@ services:
       args:
         - NEXT_PUBLIC_BASE_PATH=/riskscribe
         - NEXT_PUBLIC_MAP_URL=/map
+        - NEXT_PUBLIC_HUB_URL=/
     container_name: flai-riskscribe
     ports:
       - "3002:3002"
