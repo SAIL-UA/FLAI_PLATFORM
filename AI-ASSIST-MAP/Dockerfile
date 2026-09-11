@@ -33,6 +33,7 @@ COPY index.html ./
 COPY script.js ./
 COPY style.css ./
 COPY utils.js ./
+COPY ciroh.png ./
 
 # Copy static data directories
 COPY precipitation-data/ ./precipitation-data/

@@ -4,7 +4,7 @@ import { DashboardCard } from "./DashboardCard";
 export function AiMapCard({ href }: { href: string }) {
   return (
     <DashboardCard
-      title="AI Map & Geospatial Assistant"
+      title="FLAI-Geo: Geospatial Intelligence"
       className="h-full min-h-[280px]"
       onClick={() => (window.location.href = href)}
     >

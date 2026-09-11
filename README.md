@@ -58,7 +58,7 @@ cd riskscribe/frontend && npm ci && node scripts/platform-e2e.mjs
 | Module | Port | Description |
 | :--- | :--- | :--- |
 | **Gateway (Hub)** | `3000` | The central landing page and navigation hub. |
-| **Flood Map** | `3001` | Interactive geospatial flood risk visualization. |
+| **FLAI-Geo: Geospatial Intelligence** | `3001` | Interactive geospatial flood risk visualization. |
 | **RiskScribe** | `3002` | Automated flood-risk report generator. |
 
 ## 📂 Repository Structure
