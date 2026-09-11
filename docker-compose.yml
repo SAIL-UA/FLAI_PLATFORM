@@ -151,8 +151,6 @@ services:
       - POSTGRES_DB=flai_map
       - POSTGRES_USER=postgres
       - POSTGRES_PASSWORD=postgres
-      # Final decoration step: restyle each rendered SVG with the OpenAI image model (~1 min extra per render)
-      - RISKSCRIBE_DECORATE=1
     env_file:
       - .env
     volumes:
