@@ -137,6 +137,8 @@ body.sidebar-active #sidebar-toggle {
     background: var(--panel-bg);
     backdrop-filter: blur(10px);
     border-right: 1px solid var(--border-color);
+    overflow-y: auto;
+    box-sizing: border-box;
 }
 
 #sidebar-content h2 {
