@@ -39,9 +39,9 @@
     <div id="map"></div>
 
     <!-- Platform Navigation -->
-    <div class="fixed top-4 left-4 z-50 flex items-center gap-3">
+    <div class="fixed top-4 left-4 z-50 flex items-center gap-2">
     <a href="/"
-        class="bg-white/90 backdrop-blur-md px-4 py-2 rounded-full shadow-lg border border-slate-200 text-slate-700 font-medium text-sm flex items-center gap-2 hover:bg-white hover:text-blue-600 transition-colors">
+        class="bg-white/90 backdrop-blur-md px-3 py-2 rounded-full shadow-lg border border-slate-200 text-slate-700 font-medium text-sm flex items-center gap-2 hover:bg-white hover:text-blue-600 transition-colors">
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="m12 19-7-7 7-7" />
@@ -51,7 +51,7 @@
     </a>
 
     <a id="infographics-pill" href="#" title="Generated infographics"
-        class="bg-white/90 backdrop-blur-md px-4 py-2 rounded-full shadow-lg border border-slate-200 text-slate-700 font-medium text-sm flex items-center gap-2 hover:bg-white hover:text-blue-600 transition-colors">
+        class="bg-white/90 backdrop-blur-md px-3 py-2 rounded-full shadow-lg border border-slate-200 text-slate-700 font-medium text-sm flex items-center gap-2 hover:bg-white hover:text-blue-600 transition-colors">
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M3 3v18h18" />
@@ -451,9 +451,8 @@
                 pill.title = 'Generated infographics';
 
                 if (unseen.length > 0) {
+                    // the count badge is the "new" signal; no extra dot (keeps the pill inside the sidebar)
                     pill.classList.add('ring-2', 'ring-blue-500', 'text-blue-700');
-                    dotEl.classList.add('bg-blue-600');
-                    dotEl.classList.remove('hidden');
                 } else if (pending.length > 0) {
                     pill.title = 'Infographic rendering…';
                     dotEl.classList.add('bg-amber-500');
