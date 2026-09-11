@@ -170,16 +170,20 @@ async function fetchForecastData() {
                 type: 'fill',
                 source: 'forecast-data',
                 paint: {
+                    // Stretched at the low end: a typical 24 h county total is 0–0.3 in, which the old
+                    // ramp painted near-white and made the layer look empty.
                     'fill-color': ['interpolate', ['linear'], ['coalesce', ['get', 'predicted_precipitation_inches'], 0],
-                        0, '#edf8fb',
-                        0.25, '#b2e2e2',
-                        0.5, '#74a9cf',
-                        1, '#2b8cbe',
-                        2, '#045a8d',
-                        4, '#023858'
+                        0, '#deebf7',
+                        0.05, '#c6dbef',
+                        0.1, '#9ecae1',
+                        0.25, '#6baed6',
+                        0.5, '#4292c6',
+                        1, '#2171b5',
+                        2, '#08519c',
+                        4, '#08306b'
                     ],
-                    'fill-opacity': 0.75,
-                    'fill-outline-color': 'transparent'
+                    'fill-opacity': 0.8,
+                    'fill-outline-color': 'rgba(33, 113, 181, 0.6)'
                 },
                 layout: { 'visibility': 'none' }
             }, 'river-flood-layer');

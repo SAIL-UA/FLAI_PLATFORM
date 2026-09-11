@@ -403,7 +403,7 @@ body.sidebar-active .legend {
 }
 
 .forecast-gradient {
-    background: linear-gradient(to right, #edf8fb, #b2e2e2, #74a9cf, #2b8cbe, #045a8d, #023858);
+    background: linear-gradient(to right, #deebf7, #c6dbef, #9ecae1, #6baed6, #4292c6, #2171b5, #08519c, #08306b);
 }
 
 /* River gauge water level gradient: green (low) -> yellow -> red -> purple (very high) */
