@@ -98,7 +98,7 @@ export function InfographicCard({ href }: { href: string }) {
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-900/70 via-transparent to-transparent" />
 
         {/* Output sheet — mini generated infographic */}
-        <div className="absolute bottom-4 right-[-4px] w-[62%] rotate-[-3deg] rounded-md border border-blue-900/40 bg-[#172554] p-2 shadow-xl shadow-black/50 transition-transform duration-500 group-hover:-translate-y-1 group-hover:rotate-[-2deg]">
+        <div className="absolute bottom-[7.5rem] right-[-4px] w-[64%] rotate-[-3deg] rounded-md border border-blue-900/40 bg-[#172554] p-2 shadow-xl shadow-black/50 transition-transform duration-500 group-hover:-translate-y-1 group-hover:rotate-[-2deg]">
           {/* Headline bars */}
           <div className="mb-1.5 flex flex-col gap-1">
             <div className="h-1 w-full rounded-full bg-slate-200/80" />
