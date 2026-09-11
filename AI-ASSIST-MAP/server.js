@@ -103,74 +103,99 @@ function getCountyCenter(feature) {
     };
 }
 
-// Existing /api/forecast endpoint
-app.get('/api/forecast', async (req, res) => {
-    // ...(keep existing endpoint code)...
-    console.log("Received request for 10-day Google Weather forecast...");
+// --- /api/forecast cache (Google Weather per-county precipitation prediction) ---
+// ponytail: single-process in-memory cache, fine for this one server instance.
+let forecastCache = { data: null, timestamp: 0 };
+const FORECAST_CACHE_DURATION = 30 * 60 * 1000; // 30 minutes
+
+async function fetchForecastData() {
+    console.log("Fetching 10-day Google Weather forecast from Google API...");
 
     const apiKey = process.env.GOOGLE_API;
     if (!apiKey) {
-        return res.status(500).json({ error: 'GOOGLE_API key not found on server.' });
+        throw new Error('GOOGLE_API key not found on server.');
+    }
+
+    const geojsonTemplate = JSON.parse(await fs.readFile('precipitation-data/2020/january.geojson', 'utf-8'));
+
+    // Request Imperial units (Fahrenheit, Inches) directly from the API
+    const API_BASE_URL = `https://weather.googleapis.com/v1/forecast/days:lookup?days=10&unitsSystem=IMPERIAL&key=${apiKey}`;
+
+    const promises = geojsonTemplate.features.map(feature => {
+        const centroid = getCentroid(feature.geometry.coordinates);
+        const API_URL = `${API_BASE_URL}&location.latitude=${centroid.lat}&location.longitude=${centroid.lon}`;
+        return fetch(API_URL).then(response => response.ok ? response.json() : null);
+    });
+
+    const results = await Promise.all(promises);
+    console.log(`Successfully fetched data from Google for ${results.filter(r => r).length} of 67 counties.`);
+
+    // Use actual number of forecast days returned by the API (may be less than 10)
+    const maxDays = Math.max(...results.filter(r => r?.forecastDays).map(r => r.forecastDays.length), 0);
+    console.log(`Google Weather API returned up to ${maxDays} forecast days.`);
+
+    const forecastDays = [];
+    for (let dayIndex = 0; dayIndex < maxDays; dayIndex++) {
+
+        const dayFeatures = results.map((countyData, featureIndex) => {
+            const feature = geojsonTemplate.features[featureIndex];
+            let valueForMap = 0;
+
+            if (countyData && countyData.forecastDays && countyData.forecastDays.length > dayIndex) {
+                const dayForecast = countyData.forecastDays[dayIndex];
+
+                let total_precip_inches = 0;
+
+                // Add daytime precipitation (qpf.quantity is inches when unitsSystem=IMPERIAL)
+                if (dayForecast.daytimeForecast?.precipitation?.qpf?.quantity) {
+                    total_precip_inches += dayForecast.daytimeForecast.precipitation.qpf.quantity;
+                }
+                // Add nighttime precipitation
+                if (dayForecast.nighttimeForecast?.precipitation?.qpf?.quantity) {
+                    total_precip_inches += dayForecast.nighttimeForecast.precipitation.qpf.quantity;
+                }
+
+                valueForMap = total_precip_inches;
+            }
+
+            return {
+                ...feature,
+                properties: {
+                    ...feature.properties,
+                    predicted_precipitation_inches: valueForMap,
+                },
+            };
+        });
+
+        forecastDays.push({ type: 'FeatureCollection', features: dayFeatures });
+    }
+
+    console.log("Successfully processed Google Weather data into daily GeoJSONs.");
+    return forecastDays;
+}
+
+async function refreshForecastCache() {
+    try {
+        forecastCache = { data: await fetchForecastData(), timestamp: Date.now() };
+        console.log("Forecast cache refreshed.");
+    } catch (error) {
+        console.error('Error refreshing forecast cache:', error.message);
+    }
+}
+
+// Existing /api/forecast endpoint — serves from cache, refreshed on an interval
+app.get('/api/forecast', async (req, res) => {
+    console.log("Received request for 10-day Google Weather forecast...");
+
+    if (forecastCache.data && (Date.now() - forecastCache.timestamp) < FORECAST_CACHE_DURATION) {
+        console.log("Returning cached forecast data.");
+        return res.json(forecastCache.data);
     }
 
     try {
-        const geojsonTemplate = JSON.parse(await fs.readFile('precipitation-data/2020/january.geojson', 'utf-8'));
-
-        // Request Imperial units (Fahrenheit, Inches) directly from the API
-        const API_BASE_URL = `https://weather.googleapis.com/v1/forecast/days:lookup?days=10&unitsSystem=IMPERIAL&key=${apiKey}`;
-
-        const promises = geojsonTemplate.features.map(feature => {
-            const centroid = getCentroid(feature.geometry.coordinates);
-            const API_URL = `${API_BASE_URL}&location.latitude=${centroid.lat}&location.longitude=${centroid.lon}`;
-            return fetch(API_URL).then(response => response.ok ? response.json() : null);
-        });
-
-        const results = await Promise.all(promises);
-        console.log(`Successfully fetched data from Google for ${results.filter(r => r).length} of 67 counties.`);
-
-        // Use actual number of forecast days returned by the API (may be less than 10)
-        const maxDays = Math.max(...results.filter(r => r?.forecastDays).map(r => r.forecastDays.length), 0);
-        console.log(`Google Weather API returned up to ${maxDays} forecast days.`);
-
-        const forecastDays = [];
-        for (let dayIndex = 0; dayIndex < maxDays; dayIndex++) {
-
-            const dayFeatures = results.map((countyData, featureIndex) => {
-                const feature = geojsonTemplate.features[featureIndex];
-                let valueForMap = 0;
-
-                if (countyData && countyData.forecastDays && countyData.forecastDays.length > dayIndex) {
-                    const dayForecast = countyData.forecastDays[dayIndex];
-
-                    let total_precip_inches = 0;
-
-                    // Add daytime precipitation (qpf.quantity is inches when unitsSystem=IMPERIAL)
-                    if (dayForecast.daytimeForecast?.precipitation?.qpf?.quantity) {
-                        total_precip_inches += dayForecast.daytimeForecast.precipitation.qpf.quantity;
-                    }
-                    // Add nighttime precipitation
-                    if (dayForecast.nighttimeForecast?.precipitation?.qpf?.quantity) {
-                        total_precip_inches += dayForecast.nighttimeForecast.precipitation.qpf.quantity;
-                    }
-
-                    valueForMap = total_precip_inches;
-                }
-
-                return {
-                    ...feature,
-                    properties: {
-                        ...feature.properties,
-                        predicted_precipitation_inches: valueForMap,
-                    },
-                };
-            });
-
-            forecastDays.push({ type: 'FeatureCollection', features: dayFeatures });
-        }
-
-        console.log("Successfully processed Google Weather data into 10 daily GeoJSONs.");
-        res.json(forecastDays);
-
+        await refreshForecastCache();
+        if (!forecastCache.data) throw new Error('No forecast data available.');
+        res.json(forecastCache.data);
     } catch (error) {
         console.error('Error in Google API processing:', error.message);
         res.status(500).json({ error: 'Failed to fetch or process forecast data.' });
@@ -678,4 +703,6 @@ app.get('/api/noaa-flood', (req, res) => {
 
 app.listen(port, () => {
     console.log(`Server running at http://localhost:${port}`);
+    refreshForecastCache(); // warm the precipitation-prediction cache immediately
+    setInterval(refreshForecastCache, FORECAST_CACHE_DURATION);
 });
