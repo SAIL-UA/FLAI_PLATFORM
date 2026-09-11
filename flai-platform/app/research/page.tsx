@@ -38,15 +38,29 @@ const TEAM_MEMBERS = [
 
 const PUBLICATIONS = [
   {
-    title:
-      "Unifying Flood-Risk Communication: Empowering Community Leaders through AI-Enhanced, Contextualized Storytelling",
-    authors: "Gong, J., et al.",
-    venue: "Under review",
+    title: "RiskScribe: Verifiable Generative Visualization for High-Stakes Public Communication",
+    authors: "Fabricio Joel Gutierrez Juarez, Shenglin Li, Margulan Baizhakyp, Jiaqi Gong",
+    venue: "Submitted to AAAI 2027",
   },
   {
-    title: "Flood Ontology Construction through Human\u2013AI Collaboration",
-    authors: "Molnar, Shenglin Li, et al.",
-    venue: "Under review",
+    title:
+      "Operationalizing Generative Spatial Intelligence: A Conversational GeoAI Framework for Flood Risk Communication",
+    authors: "Shenglin Li, Margulan Baizhakyp, Fabricio Gutierrez Juarez, Jiaqi Gong, et al.",
+    venue: "Research Square preprint \u00b7 2026",
+    href: "https://www.researchsquare.com/article/rs-10216628/v1",
+  },
+  {
+    title: "A Semi-Automated Framework for Flood Ontology Construction with an Application in Risk Communication",
+    authors: "Shenglin Li, Jiaqi Gong, et al.",
+    venue: "Water 2025 \u00b7 17(19), 2801",
+    href: "https://www.mdpi.com/2073-4441/17/19/2801",
+  },
+  {
+    title:
+      "Unifying Flood-Risk Communication: Empowering Community Leaders Through AI-Enhanced, Contextualized Storytelling",
+    authors: "Shenglin Li, Jiaqi Gong, et al.",
+    venue: "Hydrology 2025 \u00b7 12(8), 204",
+    href: "https://www.mdpi.com/2306-5338/12/8/204",
   },
 ];
 
@@ -568,7 +582,13 @@ export default function ResearchPage() {
               <motion.div key={pub.title} {...fadeUp(i * 0.1)}>
                 <div className="rounded-xl border border-slate-200 bg-white p-5 transition-shadow hover:shadow-md md:p-6">
                   <p className="text-lg font-semibold leading-snug text-slate-800 md:text-xl">
-                    {pub.title}
+                    {"href" in pub && pub.href ? (
+                      <a href={pub.href} target="_blank" rel="noreferrer" className="hover:text-violet-700 hover:underline">
+                        {pub.title} <span aria-hidden className="text-slate-400">&#8599;</span>
+                      </a>
+                    ) : (
+                      pub.title
+                    )}
                   </p>
                   <p className="mt-2 text-base text-slate-500">
                     {pub.authors} &mdash;{" "}
