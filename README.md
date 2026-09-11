@@ -44,6 +44,9 @@ docker compose up --build -d
 3. **Parse request → Continue to Data** (the Knowledge graph evidence card sits under the PostGIS table) → Chart → Story → Layout → Preview → **Generate infographic**.
 4. Go back to the map with the **Map** button; the **Infographics** pill lights up when a render is ready and opens the gallery.
 
+### Optional: final decoration step (branch `riskscribe-platform-decoration`)
+That branch is identical to `riskscribe-platform` plus `RISKSCRIBE_DECORATE=1` on the `riskscribe` service. With the flag on, every rendered infographic is additionally restyled by the OpenAI image model (`backend/decorate_infographic.py` in RiskScribe, about one extra minute per render); the Preview step then offers a Decorated / Original toggle and PNG + SVG downloads.
+
 ### 5. Run the end-to-end checks (optional)
 With the stack running:
 ```bash
