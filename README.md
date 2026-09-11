@@ -1,7 +1,7 @@
 # **FLAI Platform — Flood Language AI**
 ### *Bridging Hydrological Data and Actionable Communication*
 
-The **FLAI Platform (Flood Language AI)** is an end-to-end intelligence suite designed to enhance flood-risk communication. By integrating **Neuro-Symbolic AI**, **geospatial intelligence**, and **social sentiment analysis**, FLAI transforms complex hydrological models into clear, human-centered, and actionable insights.
+The **FLAI Platform (Flood Language AI)** is an end-to-end intelligence suite designed to enhance flood-risk communication. By integrating **Neuro-Symbolic AI** and **geospatial intelligence**, FLAI transforms complex hydrological models into clear, human-centered, and actionable insights.
 
 ---
 

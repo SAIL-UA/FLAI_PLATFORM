@@ -1,13 +1,13 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
-import { useEffect, useRef, useState, useCallback } from "react";
+import { useEffect, useState } from "react";
 import {
   Unplug,
   MessageCircleWarning,
   MapPinOff,
   Brain,
-  Radio,
   MessageSquareText,
   FileBarChart2,
   Menu,
@@ -24,16 +24,10 @@ const fadeUp = (delay = 0) => ({
 
 /* ─── data ─── */
 const TEAM_MEMBERS = [
-  { name: "Dr. Jiaqi Gong", role: "Project Lead", pi: "PI", photo: "/team/placeholder.jpg" },
-  { name: "Dr. Shenglin Li", role: "NLP & Ontology", pi: "Co-PI", photo: "/team/placeholder.jpg" },
-  { name: "Margulan Baizhakiyp", role: "Research Assistant", pi: "Dr. Jiaqi Gong", photo: "/team/placeholder.jpg" },
-  { name: "Spence Hanegan", role: "Research Assistant", pi: "Dr. Jiaqi Gong", photo: "/team/placeholder.jpg" },
-  { name: "Austin Schrimsher", role: "Research Assistant", pi: "Dr. Jiaqi Gong", photo: "/team/placeholder.jpg" },
-  { name: "Caleb Erickson", role: "Research Assistant", pi: "Dr. Jiaqi Gong", photo: "/team/placeholder.jpg" },
-  { name: "Connor Kulawiak", role: "Research Assistant", pi: "Dr. Shenglin Li", photo: "/team/placeholder.jpg" },
-  { name: "Fabricio Gutierrez Juarez", role: "Research Assistant", pi: "Dr. Shenglin Li", photo: "/team/placeholder.jpg" },
-  { name: "Andrea Ramirez Molina", role: "Research Assistant", pi: "Dr. Shenglin Li", photo: "/team/placeholder.jpg" },
-  { name: "Julian Garcia", role: "Research Assistant", pi: "Dr. Jiaqi Gong", photo: "/team/placeholder.jpg" },
+  { name: "Dr. Jiaqi Gong", role: "Project Lead", pi: "Principal Investigator", photo: "/team/placeholder.jpg" },
+  { name: "Dr. Shenglin Li", role: "NLP & Ontology", pi: "Co-Principal Investigator", photo: "/team/placeholder.jpg" },
+  { name: "Fabricio Joel Gutierrez Juarez", role: "Research Assistant", pi: "Dr. Shenglin Li", photo: "/team/placeholder.jpg" },
+  { name: "Margulan Baizhakyp", role: "Research Assistant", pi: "Dr. Jiaqi Gong", photo: "/team/placeholder.jpg" },
 ];
 
 const PUBLICATIONS = [
@@ -68,48 +62,46 @@ const ARCH_MODULES = [
   {
     icon: <Brain size={22} />,
     label: "A",
-    title: 'Knowledge Graph ("Heart")',
+    title: "Knowledge Graph (backend)",
     color: "text-blue-600",
     bg: "bg-blue-50",
+    image: "/research/kg-evidence.png",
     bullets: [
-      "Serves as the core repository, grounds flood-risk explanations in validated concepts.",
-      "Seed ontology expanded with LLM extraction and expert refinement; normalized structure enables semantic grounding and personalization.",
-    ],
-  },
-  {
-    icon: <Radio size={22} />,
-    label: "B",
-    title: 'Social Media Synthesizer ("Passages")',
-    color: "text-amber-600",
-    bg: "bg-amber-50",
-    bullets: [
-      "Automatically gather public discussion based on users\u2019 interests in flood-related topics from platforms such as Reddit and X/Twitter.",
-      "Performs thematic + sentiment analysis.",
-      "Extracts useful semantic triples to enrich the Knowledge Graph.",
+      "Flood ontology + government-guidance leaf nodes, indexed for semantic retrieval (FAISS); the shared PostGIS store holds the measured facts (land cover, rainfall, SVI, flood events, gauges, infrastructure).",
+      "Both modules call the same evidence router; RiskScribe shows the resulting concept \u2192 class \u2192 source-document paths next to the retrieved data.",
+      "Grounds explanations in validated concepts and keeps generated design separate from immutable facts.",
     ],
   },
   {
     icon: <MessageSquareText size={22} />,
-    label: "C",
-    title: "Storytelling Mode 1: AI-Powered Geospatial Assistant",
+    label: "B",
+    title: "FLAI-Geo: Geospatial Intelligence",
     color: "text-emerald-600",
     bg: "bg-emerald-50",
+    image: "/research/flai-geo.png",
+    href: "/map/",
+    linkLabel: "Open FLAI-Geo \u2192",
     bullets: [
       "Conversational AI assistant enabling users to perform geospatial and conversational exploration using plain language.",
       "Graph Synthesis: Aggregates diverse data layers in real time to answer complex, multi-variable queries.",
       "Combined Reasoning: Leverages the Knowledge Graph to translate raw spatial data into coherent, context-aware advisories.",
+      "One click hands a conversation to RiskScribe to turn it into an infographic.",
     ],
   },
   {
     icon: <FileBarChart2 size={22} />,
-    label: "D",
-    title: "Storytelling Mode 2: Automated Infographic Generator",
+    label: "C",
+    title: "RiskScribe: Infographic Generator",
     color: "text-violet-600",
     bg: "bg-violet-50",
+    image: "/research/riskscribe.png",
+    href: "/riskscribe",
+    linkLabel: "Open RiskScribe \u2192",
     bullets: [
       "Public Broadcasting: Distills raw data into diverse narratives for immediate public consumption (e.g., situation reports, warnings).",
       "Tailored Synthesis: Users customize tone and content, while the generator arranges synthesis across cards and visuals.",
       "Strictly Grounded: All generated content is anchored in the FLAI KG.",
+      "Six steps \u2014 Request, Data, Chart, Story, Layout, Preview \u2014 with ranked, constrained choices; a final decoration step restyles the render while the data stay unchanged.",
     ],
   },
 ];
@@ -135,25 +127,24 @@ const PROBLEMS = [
 const APPROACH_STEPS = [
   {
     step: "01",
-    title: "Listen",
-    desc: "Social Media Analysis maps community sentiment, identifies confusion, and captures lived experiences in real time.",
+    title: "Ground",
+    desc: "The Knowledge Graph grounds every answer in a validated flood ontology and government guidance documents.",
   },
   {
     step: "02",
     title: "Explore",
-    desc: "Conversational AI Geospatial Assistant synthesizes map layers on demand through plain-language dialogue.",
+    desc: "FLAI-Geo, the conversational geospatial assistant, synthesizes map layers on demand through plain-language dialogue.",
   },
   {
     step: "03",
     title: "Broadcast",
-    desc: "Automated Infographic Generator produces clear, tailored public warnings grounded in verified data.",
+    desc: "RiskScribe, the infographic generator, produces clear, tailored public infographics whose facts are immutable and verifiable.",
   },
 ];
 
 const CONTRIBUTIONS = [
   "A novel Human-in-the-Loop Knowledge Graph as the semantic brain for community-level flood resilience.",
-  "Social Media Surveillance pipeline to extract user interests, barriers, and lived experiences.",
-  "Dual AI Storytelling Modes\u2014Conversational Assistant and Automated Infographic Generator\u2014bridging technical flood data with plain-language narratives.",
+  "Dual AI Storytelling Modes\u2014FLAI-Geo, the conversational geospatial assistant, and RiskScribe, the infographic generator\u2014bridging technical flood data with plain-language narratives.",
   "End-to-end platform connecting KGs and LLMs to transform scattered flood data into actionable, localized knowledge for underserved communities.",
 ];
 
@@ -237,109 +228,6 @@ function NavBar() {
         </div>
       )}
     </nav>
-  );
-}
-
-/* ═══════════════════════════════════════════════
-   INFINITE TEAM SLIDER
-   ═══════════════════════════════════════════════ */
-function TeamSlider() {
-  const trackRef = useRef<HTMLDivElement>(null);
-  const animRef = useRef<number>(0);
-  const offsetRef = useRef(0);
-  const speedRef = useRef(0.4); // px per frame
-  const isDragging = useRef(false);
-  const dragStart = useRef(0);
-  const dragOffset = useRef(0);
-  const [, forceRender] = useState(0);
-
-  // Card width + gap
-  const CARD_W = 240;
-  const GAP = 20;
-  const STEP = CARD_W + GAP;
-  const TOTAL = TEAM_MEMBERS.length;
-  const SET_W = TOTAL * STEP;
-
-  useEffect(() => {
-    const tick = () => {
-      if (!isDragging.current) {
-        offsetRef.current -= speedRef.current;
-        // Seamless loop: when we've scrolled one full set, reset
-        if (offsetRef.current <= -SET_W) offsetRef.current += SET_W;
-        if (offsetRef.current > 0) offsetRef.current -= SET_W;
-      }
-      if (trackRef.current) {
-        trackRef.current.style.transform = `translateX(${offsetRef.current}px)`;
-      }
-      animRef.current = requestAnimationFrame(tick);
-    };
-    animRef.current = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(animRef.current);
-  }, [SET_W]);
-
-  const onPointerDown = useCallback((e: React.PointerEvent) => {
-    isDragging.current = true;
-    dragStart.current = e.clientX;
-    dragOffset.current = offsetRef.current;
-    (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
-  }, []);
-
-  const onPointerMove = useCallback((e: React.PointerEvent) => {
-    if (!isDragging.current) return;
-    const dx = e.clientX - dragStart.current;
-    offsetRef.current = dragOffset.current + dx;
-  }, []);
-
-  const onPointerUp = useCallback(() => {
-    isDragging.current = false;
-  }, []);
-
-  // Render 3 copies for seamless looping
-  const cards = [...TEAM_MEMBERS, ...TEAM_MEMBERS, ...TEAM_MEMBERS];
-
-  return (
-    <div
-      className="relative overflow-hidden cursor-grab active:cursor-grabbing select-none"
-      onPointerDown={onPointerDown}
-      onPointerMove={onPointerMove}
-      onPointerUp={onPointerUp}
-      onPointerLeave={onPointerUp}
-    >
-      {/* Fade edges */}
-      <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-blue-50 to-transparent" />
-      <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-blue-50 to-transparent" />
-
-      <div
-        ref={trackRef}
-        className="flex will-change-transform"
-        style={{ gap: GAP, paddingLeft: GAP }}
-      >
-        {cards.map((member, i) => (
-          <div
-            key={`${member.name}-${i}`}
-            className="shrink-0 rounded-xl border border-slate-200 bg-white p-5 transition-shadow hover:shadow-md"
-            style={{ width: CARD_W }}
-          >
-            {/* Photo */}
-            <div className="mx-auto mb-4 flex h-24 w-24 items-center justify-center overflow-hidden rounded-full bg-slate-100">
-              <div className="flex h-full w-full items-center justify-center text-2xl font-bold text-slate-400">
-                {member.name
-                  .split(" ")
-                  .filter((n) => n !== "Dr.")
-                  .map((n) => n[0])
-                  .join("")}
-              </div>
-            </div>
-            {/* Info */}
-            <div className="text-center">
-              <p className="text-base font-bold text-slate-900">{member.name}</p>
-              <p className="mt-0.5 text-sm text-slate-500">{member.role}</p>
-              <p className="mt-1.5 text-xs text-blue-600">PI: {member.pi}</p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
   );
 }
 
@@ -491,30 +379,37 @@ export default function ResearchPage() {
 
           {/* Platform overview screenshot */}
           <motion.div {...fadeUp(0.05)} className="mb-10">
-            <a
+            <Link
               href="/"
               className="group block overflow-hidden rounded-xl border border-slate-200 transition-all hover:border-slate-300 hover:shadow-lg"
             >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/project_page.png"
-                alt="FLAI Platform Overview"
+                src="/research/hub.png"
+                alt="FLAI Platform hub"
                 className="w-full transition-transform duration-300 group-hover:scale-[1.01]"
               />
               <div className="flex items-center justify-between bg-slate-50 px-5 py-3">
                 <span className="text-sm font-medium text-slate-600">
-                  FLAI Platform Overview
+                  FLAI Platform hub &mdash; two modules on one knowledge graph
                 </span>
                 <span className="text-sm font-medium text-blue-600 group-hover:underline">
-                  Open Project Page &rarr;
+                  Open the platform &rarr;
                 </span>
               </div>
-            </a>
+            </Link>
           </motion.div>
 
-          <div className="grid gap-5 md:grid-cols-2">
+          <div className="grid gap-5 md:grid-cols-3">
             {ARCH_MODULES.map((mod, i) => (
               <motion.div key={mod.title} {...fadeUp(i * 0.08)}>
-                <div className="h-full rounded-xl border border-slate-200 bg-white p-6 transition-shadow hover:shadow-md">
+                <div className="flex h-full flex-col rounded-xl border border-slate-200 bg-white p-6 transition-shadow hover:shadow-md">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={mod.image}
+                    alt={mod.title}
+                    className="mb-4 aspect-video w-full rounded-lg border border-slate-200 object-cover object-top"
+                  />
                   <div className="mb-3 flex items-center gap-3">
                     <span
                       className={`flex h-10 w-10 items-center justify-center rounded-lg ${mod.bg} ${mod.color}`}
@@ -531,6 +426,14 @@ export default function ResearchPage() {
                       </li>
                     ))}
                   </ul>
+                  {"href" in mod && mod.href && (
+                    <Link
+                      href={mod.href}
+                      className="mt-4 text-sm font-medium text-blue-600 hover:underline"
+                    >
+                      {mod.linkLabel}
+                    </Link>
+                  )}
                 </div>
               </motion.div>
             ))}
@@ -614,11 +517,36 @@ export default function ResearchPage() {
               Research Team
             </h2>
           </motion.div>
-        </div>
 
-        <motion.div {...fadeUp(0.1)}>
-          <TeamSlider />
-        </motion.div>
+          <motion.div
+            {...fadeUp(0.1)}
+            className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-4"
+          >
+            {TEAM_MEMBERS.map((member) => (
+              <div
+                key={member.name}
+                className="rounded-xl border border-slate-200 bg-white p-5 transition-shadow hover:shadow-md"
+              >
+                {/* Photo */}
+                <div className="mx-auto mb-4 flex h-24 w-24 items-center justify-center overflow-hidden rounded-full bg-slate-100">
+                  <div className="flex h-full w-full items-center justify-center text-2xl font-bold text-slate-400">
+                    {member.name
+                      .split(" ")
+                      .filter((n) => n !== "Dr.")
+                      .map((n) => n[0])
+                      .join("")}
+                  </div>
+                </div>
+                {/* Info */}
+                <div className="text-center">
+                  <p className="text-base font-bold text-slate-900">{member.name}</p>
+                  <p className="mt-0.5 text-sm text-slate-500">{member.role}</p>
+                  <p className="mt-1.5 text-xs text-blue-600">{member.pi.startsWith("Dr.") ? `PI: ${member.pi}` : member.pi}</p>
+                </div>
+              </div>
+            ))}
+          </motion.div>
+        </div>
       </section>
 
       {/* ━━━━━ FOOTER ━━━━━ */}
