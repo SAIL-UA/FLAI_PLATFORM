@@ -163,7 +163,10 @@ async function fetchForecastData() {
         const rawForecast = await response.json();
         forecastData = mergeForecastOntoCounties(rawForecast, countyFeatures);
 
-        if (map.isStyleLoaded() && !map.getSource('forecast-data')) {
+        // Called from map.on('load'); the style is usable here. Do NOT gate on isStyleLoaded():
+        // with the cached endpoint the fetch resolves while tile sources are still loading,
+        // isStyleLoaded() is false, and the layer was silently never added.
+        if (!map.getSource('forecast-data')) {
             map.addSource('forecast-data', { type: 'geojson', data: forecastData[0] });
             map.addLayer({
                 id: 'forecast-layer',
@@ -190,6 +193,7 @@ async function fetchForecastData() {
 
             // Set up listeners again to include the new forecast layer
             setupInteractionListeners();
+            updateMapState(); // apply the currently selected category (user may have clicked before the layer existed)
         }
     } catch (error) {
         console.error("Failed to fetch forecast data:", error);
