@@ -16,6 +16,7 @@ import psycopg2
 import openai
 import requests
 import sys
+import re
 import time
 import traceback
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -1005,7 +1006,7 @@ def get_precipitation_forecast(maps_client, lat, lon, hours, local_tz=None, time
         return []
 
 
-def get_contextual_data_for_locations(geocoded_locations, connection, maps_client, forecast_hours=None):
+def get_contextual_data_for_locations(geocoded_locations, connection, maps_client, forecast_hours=None, include_floodplain=True):
     """
     Main orchestrator function. Takes a list of geocoded locations and
     enriches each with data from the local database.
@@ -1086,7 +1087,8 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
             land = get_land_cover_data(connection, fips_code)
             elev = get_elevation_data(fips_code)
             bfe = get_nearest_bfe(lat, lon)
-            floodplain = get_floodplain_data(lat, lon)
+            # the 23 MB floodplain file is only parsed when the question asks about it
+            floodplain = get_floodplain_data(lat, lon) if include_floodplain else None
 
             noaa_flood_data = future_noaa.result()
             flood_hist = future_flood.result()
@@ -1372,7 +1374,8 @@ def main_script_logic(user_query):
         with ThreadPoolExecutor(max_workers=2) as executor:
             future_db = executor.submit(
                 get_contextual_data_for_locations,
-                geocoded_results, conn, maps_client, forecast_hours
+                geocoded_results, conn, maps_client, forecast_hours,
+                include_floodplain=bool(re.search(r'floodplain|flood plain|flood zone|100[- ]?year|base flood|fema', user_query, re.I))
             )
             future_kg = executor.submit(retrieve_kg_context, user_query, OPENAI_API_KEY)
 
