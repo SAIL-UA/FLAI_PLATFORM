@@ -71,7 +71,6 @@ FLAI/
 ├── flai-platform/                   # Next.js Gateway (The Hub)
 ├── AI-ASSIST-MAP/                   # Node.js/Express Geospatial Map
 ├── riskscribe/                      # Next.js + Python report pipeline (submodule)
-├── FLAI-webscrapers/                # Social Media Analysis Pipelines
 └── README.md                        # This file
 ```
 
