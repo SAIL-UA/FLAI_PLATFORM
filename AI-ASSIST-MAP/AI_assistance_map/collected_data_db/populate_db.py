@@ -314,6 +314,10 @@ def populate_precipitation_data(conn, root_directory):
                     properties = feature.get('properties', {})
                     fips_raw = properties.get('fips_code')
                     precip_mm = properties.get('total_precipitation_mm')
+                    if precip_mm is None:
+                        precip_in = properties.get('total_precipitation_inches')
+                        if precip_in is not None:
+                            precip_mm = precip_in * 25.4
 
                     if not fips_raw or precip_mm is None: continue
                     fips_clean = fips_raw.replace('FIPS:', '').strip()
