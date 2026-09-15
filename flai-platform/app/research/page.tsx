@@ -25,9 +25,9 @@ const fadeUp = (delay = 0) => ({
 /* ─── data ─── */
 const TEAM_MEMBERS = [
   { name: "Dr. Jiaqi Gong", role: "Project Lead", pi: "Principal Investigator", photo: "/team/placeholder.jpg" },
-  { name: "Dr. Shenglin Li", role: "NLP & Ontology", pi: "Co-Principal Investigator", photo: "/team/placeholder.jpg" },
-  { name: "Fabricio Joel Gutierrez Juarez", role: "Research Assistant", pi: "Dr. Shenglin Li", photo: "/team/placeholder.jpg" },
-  { name: "Margulan Baizhakyp", role: "Research Assistant", pi: "Dr. Jiaqi Gong", photo: "/team/placeholder.jpg" },
+  { name: "Dr. Shenglin Li", role: "Technical lead", photo: "/team/placeholder.jpg" },
+  { name: "Fabricio Joel Gutierrez Juarez", role: "Research Assistant", photo: "/team/placeholder.jpg" },
+  { name: "Margulan Baizhakyp", role: "Research Assistant", photo: "/team/placeholder.jpg" },
 ];
 
 const PUBLICATIONS = [
@@ -541,7 +541,7 @@ export default function ResearchPage() {
                 <div className="text-center">
                   <p className="text-base font-bold text-slate-900">{member.name}</p>
                   <p className="mt-0.5 text-sm text-slate-500">{member.role}</p>
-                  <p className="mt-1.5 text-xs text-blue-600">{member.pi.startsWith("Dr.") ? `PI: ${member.pi}` : member.pi}</p>
+                  {"pi" in member && member.pi && <p className="mt-1.5 text-xs text-blue-600">{member.pi}</p>}
                 </div>
               </div>
             ))}
