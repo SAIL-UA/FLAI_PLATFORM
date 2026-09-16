@@ -231,7 +231,15 @@ def populate_svi_data(conn, geojson_file_path, release_year):
             fips_county_code, release_year, idSVITheme, idSVIVariable,
             overallNational, overallState, SVIValue
         )
-        VALUES (%s, %s, %s, %s, %s, %s, %s); 
+        SELECT %s, %s, %s, %s, %s, %s, %s
+        WHERE NOT EXISTS (
+            SELECT 1
+            FROM flai.TBLSVI existing
+            WHERE existing.fips_county_code = %s
+              AND existing.release_year = %s
+              AND existing.idSVITheme = %s
+              AND existing.idSVIVariable IS NOT DISTINCT FROM %s
+        );
     """
 
     with open(geojson_file_path, 'r', encoding='utf-8') as f:
@@ -261,10 +269,14 @@ def populate_svi_data(conn, geojson_file_path, release_year):
             svi_value = properties.get(json_key)
             if svi_value == -999: svi_value = None
             
-            params = (fips, release_year, theme_id, None, overall_national, overall_state, svi_value)
+            values = (fips, release_year, theme_id, None, overall_national, overall_state, svi_value)
+            params = values + (fips, release_year, theme_id, None)
             try:
-                execute_query(conn, insert_query, params)
-                successful_inserts += 1
+                inserted = execute_query(conn, insert_query, params)
+                if inserted:
+                    successful_inserts += inserted
+                else:
+                    skipped_records += 1
             except:
                 skipped_records += 1
 
@@ -273,14 +285,18 @@ def populate_svi_data(conn, geojson_file_path, release_year):
             svi_value = properties.get(code)
             if svi_value == -999: svi_value = None
 
-            params = (fips, release_year, ids['theme_id'], ids['var_id'], overall_national, overall_state, svi_value)
+            values = (fips, release_year, ids['theme_id'], ids['var_id'], overall_national, overall_state, svi_value)
+            params = values + (fips, release_year, ids['theme_id'], ids['var_id'])
             try:
-                execute_query(conn, insert_query, params)
-                successful_inserts += 1
+                inserted = execute_query(conn, insert_query, params)
+                if inserted:
+                    successful_inserts += inserted
+                else:
+                    skipped_records += 1
             except:
                 skipped_records += 1
 
-    print(f"SVI processed. Inserted: {successful_inserts}")
+    print(f"SVI processed. Inserted: {successful_inserts}; skipped: {skipped_records}")
 
 def populate_precipitation_data(conn, root_directory):
     month_map = {
