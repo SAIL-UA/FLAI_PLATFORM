@@ -50,6 +50,9 @@ services:
       - POSTGRES_PASSWORD=postgres
     env_file:
       - .env
+    volumes:
+      # NOAA gauge-forecast cache + generated PDF reports survive rebuilds/restarts
+      - map_results:/app/AI_assistance_map/results
     restart: unless-stopped
     depends_on:
       create-flai-map-db:
@@ -169,3 +172,4 @@ networks:
 volumes:
   flai_postgres_data:
   riskscribe_renders:
+  map_results:
