@@ -712,3 +712,16 @@ body.sidebar-active #modal {
 .modal-table tr:last-child td {
     border-bottom: none;
 }
+/* --- precipitation history chart in the county modal --- */
+.precip-section { margin-top: 6px; }
+.precip-section h4 { margin: 0 0 2px; font-size: 15px; color: #0f172a; }
+.precip-sub { margin: 0 0 8px; font-size: 12px; color: #64748b; }
+.precip-chips { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.precip-chip { flex: 1 1 72px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 6px 8px; font-size: 11.5px; color: #334155; }
+.precip-chip-top { display: flex; justify-content: space-between; gap: 6px; }
+.precip-chip small { color: #94a3b8; }
+.precip-bar { height: 4px; background: #e2e8f0; border-radius: 2px; margin-top: 5px; overflow: hidden; }
+.precip-bar div { height: 100%; border-radius: 2px; }
+.precip-note { margin: 8px 0 0; font-size: 11.5px; color: #475569; }
+#modal.wide { width: 620px; }
+#modal.wide #modal-content { max-height: 80vh; }
