@@ -1638,9 +1638,13 @@ function buildPrecipHistorySection(rowsAll, query, locName) {
     const mark = (i, color, dy) => {
         const r = rows[i]; const px = x(i), py = y(r.precipitation_in);
         const tx = Math.min(Math.max(px, L + 40), L + iw - 40);
-        if (dy < 0 && py < T + 16) dy = 20; // no room above: label below the point
+        // no room above a peak: put the label beside the point instead of over the spike
+        const beside = dy < 0 && py < T + 16;
+        const lx = beside ? (px > L + iw / 2 ? px - 8 : px + 8) : tx;
+        const anchor = beside ? (px > L + iw / 2 ? 'end' : 'start') : 'middle';
+        const ly = beside ? py + 4 : py + dy;
         return `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="4" fill="${color}" stroke="#fff" stroke-width="1.5"/>` +
-               `<text x="${tx.toFixed(1)}" y="${(py + dy).toFixed(1)}" text-anchor="middle" font-size="10.5" font-weight="600" fill="${color}">${label(r)} · ${r.precipitation_in.toFixed(1)} in</text>`;
+               `<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${anchor}" font-size="10.5" font-weight="600" fill="${color}">${label(r)} · ${r.precipitation_in.toFixed(1)} in</text>`;
     };
 
     const svg = `
