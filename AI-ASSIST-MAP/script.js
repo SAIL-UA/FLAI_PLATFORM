@@ -1023,7 +1023,42 @@ function createVisualizerHTML(value, type) {
 const modal = document.getElementById('modal');
 const modalContent = document.getElementById('modal-content');
 const modalCloseBtn = document.getElementById('modal-close-btn');
-function openModal(content) { modalContent.innerHTML = content; modal.classList.toggle('wide', content.includes('precip-section')); modal.classList.remove('hidden'); }
+
+// Hover readout for the precipitation chart: nearest month to the pointer, exact inches.
+function wirePrecipHover(root) {
+    const svg = root.querySelector('svg.precip-svg');
+    if (!svg) return;
+    const pts = JSON.parse(svg.dataset.points || '[]');
+    if (pts.length === 0) return;
+    const L = +svg.dataset.l, iw = +svg.dataset.iw, T = +svg.dataset.t, ih = +svg.dataset.ih, yMax = +svg.dataset.ymax;
+    const W = svg.viewBox.baseVal.width;
+    const g = svg.querySelector('.precip-hover');
+    const guide = g.querySelector('.ph-guide'), dot = g.querySelector('.ph-dot'), box = g.querySelector('.ph-box');
+    const tMonth = g.querySelector('.ph-month'), tValue = g.querySelector('.ph-value');
+    const xOf = i => L + (pts.length === 1 ? iw / 2 : i * iw / (pts.length - 1));
+    const yOf = v => T + ih - (v / yMax) * ih;
+    const show = (clientX) => {
+        const pt = svg.createSVGPoint(); pt.x = clientX; pt.y = 0;
+        const sx = pt.matrixTransform(svg.getScreenCTM().inverse()).x;
+        const step = pts.length === 1 ? iw : iw / (pts.length - 1);
+        const i = Math.max(0, Math.min(pts.length - 1, Math.round((sx - L) / step)));
+        const [year, month, v] = pts[i]; const x = xOf(i), y = yOf(v);
+        guide.setAttribute('x1', x); guide.setAttribute('x2', x);
+        dot.setAttribute('cx', x); dot.setAttribute('cy', y);
+        const bw = 112, bh = 34; let bx = x + 10, by = y - bh - 8;
+        if (bx + bw > W - 4) bx = x - bw - 10;           // flip left near the right edge
+        if (by < 2) by = y + 10;                         // drop below near the top
+        box.setAttribute('x', bx); box.setAttribute('y', by);
+        tMonth.setAttribute('x', bx + 8); tMonth.setAttribute('y', by + 13); tMonth.textContent = `${MONTHS_SHORT[month - 1]} ${year}`;
+        tValue.setAttribute('x', bx + 8); tValue.setAttribute('y', by + 28); tValue.textContent = `${v.toFixed(2)} in`;
+        g.style.display = '';
+    };
+    svg.addEventListener('mousemove', e => show(e.clientX));
+    svg.addEventListener('touchstart', e => { show(e.touches[0].clientX); }, { passive: true });
+    svg.addEventListener('touchmove', e => { show(e.touches[0].clientX); }, { passive: true });
+    svg.addEventListener('mouseleave', () => { g.style.display = 'none'; });
+}
+function openModal(content) { modalContent.innerHTML = content; modal.classList.toggle('wide', content.includes('precip-section')); modal.classList.remove('hidden'); wirePrecipHover(modalContent); }
 function closeModal() { modal.classList.add('hidden'); modal.classList.remove('wide'); modalContent.innerHTML = ''; }
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -1648,7 +1683,7 @@ function buildPrecipHistorySection(rowsAll, query, locName) {
     };
 
     const svg = `
-<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;font-family:Poppins,system-ui,sans-serif" role="img" aria-label="Monthly precipitation, ${rows.length} months">
+<svg class="precip-svg" viewBox="0 0 ${W} ${H}" width="100%" style="display:block;font-family:Poppins,system-ui,sans-serif;touch-action:none" role="img" aria-label="Monthly precipitation, ${rows.length} months" data-l="${L}" data-iw="${iw}" data-t="${T}" data-ih="${ih}" data-ymax="${yMax}" data-points='${JSON.stringify(rows.map(r => [r.year, r.month, +r.precipitation_in.toFixed(2)]))}'>
   ${bands}
   ${ticks}
   <path d="${area}" fill="#3b82f6" fill-opacity="0.14"/>
@@ -1658,6 +1693,14 @@ function buildPrecipHistorySection(rowsAll, query, locName) {
   ${mark(iMax, '#1d4ed8', -9)}
   ${mark(iMin, '#d97706', 16)}
   <text x="${L - 6}" y="${T - 9}" text-anchor="end" font-size="10" fill="#64748b">in</text>
+  <g class="precip-hover" style="display:none;pointer-events:none">
+    <line class="ph-guide" x1="0" x2="0" y1="${T}" y2="${T + ih}" stroke="#0f172a" stroke-width="1" opacity=".35"/>
+    <circle class="ph-dot" r="5" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+    <rect class="ph-box" rx="5" height="34" width="112" fill="#0f172a" opacity=".92"/>
+    <text class="ph-month" font-size="10" fill="#cbd5e1"></text>
+    <text class="ph-value" font-size="12.5" font-weight="700" fill="#fff"></text>
+  </g>
+  <rect x="${L}" y="${T}" width="${iw}" height="${ih}" fill="transparent" style="cursor:crosshair"/>
 </svg>`;
 
     // yearly totals as chips with mini bars
