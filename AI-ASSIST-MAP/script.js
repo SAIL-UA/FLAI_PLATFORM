@@ -1023,8 +1023,8 @@ function createVisualizerHTML(value, type) {
 const modal = document.getElementById('modal');
 const modalContent = document.getElementById('modal-content');
 const modalCloseBtn = document.getElementById('modal-close-btn');
-function openModal(content) { modalContent.innerHTML = content; modal.classList.remove('hidden'); }
-function closeModal() { modal.classList.add('hidden'); modalContent.innerHTML = ''; }
+function openModal(content) { modalContent.innerHTML = content; modal.classList.toggle('wide', content.includes('precip-section')); modal.classList.remove('hidden'); }
+function closeModal() { modal.classList.add('hidden'); modal.classList.remove('wide'); modalContent.innerHTML = ''; }
 
 document.addEventListener('DOMContentLoaded', () => {
     document.body.classList.add('sidebar-active');
@@ -1590,6 +1590,93 @@ function highlightCountyOnMap(countyName) {
  * Main function to build the modal's HTML from the cached data.
  * This mimics the structure of your Markdown/PDF reports.
  */
+// ---- Precipitation history: compact chart for the county modal (no deps, inline SVG) ----
+const MONTHS_SHORT = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+function precipWindowFromQuery(query, rows) {
+    const years = [...new Set((query || '').match(/\b(?:19|20)\d{2}\b/g) || [])].map(Number).sort();
+    if (years.length >= 2) return rows.filter(r => r.year >= years[0] && r.year <= years[years.length - 1]);
+    if (years.length === 1) return rows.filter(r => r.year === years[0]);
+    return rows;
+}
+
+function buildPrecipHistorySection(rowsAll, query, locName) {
+    const rows = precipWindowFromQuery(query, rowsAll)
+        .filter(r => typeof r.precipitation_in === 'number')
+        .sort((a, b) => a.year - b.year || a.month - b.month);
+    if (rows.length === 0) return '';
+
+    const W = 520, H = 210, L = 34, R = 12, T = 26, B = 30;
+    const iw = W - L - R, ih = H - T - B;
+    const maxV = Math.max(...rows.map(r => r.precipitation_in), 1);
+    const yMax = Math.ceil(maxV / 2) * 2;                // round to 2-inch steps
+    const x = i => L + (rows.length === 1 ? iw / 2 : i * iw / (rows.length - 1));
+    const y = v => T + ih - (v / yMax) * ih;
+    const mean = rows.reduce((s, r) => s + r.precipitation_in, 0) / rows.length;
+    const iMax = rows.reduce((b, r, i) => r.precipitation_in > rows[b].precipitation_in ? i : b, 0);
+    const iMin = rows.reduce((b, r, i) => r.precipitation_in < rows[b].precipitation_in ? i : b, 0);
+    const label = r => `${MONTHS_SHORT[r.month - 1]} ${r.year}`;
+
+    const line = rows.map((r, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(r.precipitation_in).toFixed(1)}`).join(' ');
+    const area = `${line} L${x(rows.length - 1).toFixed(1)},${y(0)} L${x(0).toFixed(1)},${y(0)} Z`;
+
+    // year bands + labels
+    const years = [...new Set(rows.map(r => r.year))];
+    const bands = years.map((yr, k) => {
+        const first = rows.findIndex(r => r.year === yr);
+        const last = rows.length - 1 - [...rows].reverse().findIndex(r => r.year === yr);
+        const x0 = first === 0 ? L : (x(first - 1) + x(first)) / 2;
+        const x1 = last === rows.length - 1 ? L + iw : (x(last) + x(last + 1)) / 2;
+        return `<rect x="${x0.toFixed(1)}" y="${T}" width="${(x1 - x0).toFixed(1)}" height="${ih}" fill="${k % 2 ? '#eff6ff' : '#ffffff'}"/>` +
+               `<text x="${((x0 + x1) / 2).toFixed(1)}" y="${T - 9}" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">${yr}</text>`;
+    }).join('');
+
+    const ticks = [0, yMax / 2, yMax].map(v =>
+        `<line x1="${L}" x2="${L + iw}" y1="${y(v)}" y2="${y(v)}" stroke="#e2e8f0" stroke-width="1"/>` +
+        `<text x="${L - 6}" y="${y(v) + 4}" text-anchor="end" font-size="10" fill="#64748b">${v}</text>`).join('');
+
+    const mark = (i, color, dy) => {
+        const r = rows[i]; const px = x(i), py = y(r.precipitation_in);
+        const tx = Math.min(Math.max(px, L + 40), L + iw - 40);
+        if (dy < 0 && py < T + 16) dy = 20; // no room above: label below the point
+        return `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="4" fill="${color}" stroke="#fff" stroke-width="1.5"/>` +
+               `<text x="${tx.toFixed(1)}" y="${(py + dy).toFixed(1)}" text-anchor="middle" font-size="10.5" font-weight="600" fill="${color}">${label(r)} · ${r.precipitation_in.toFixed(1)} in</text>`;
+    };
+
+    const svg = `
+<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;font-family:Poppins,system-ui,sans-serif" role="img" aria-label="Monthly precipitation, ${rows.length} months">
+  ${bands}
+  ${ticks}
+  <path d="${area}" fill="#3b82f6" fill-opacity="0.14"/>
+  <path d="${line}" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="${L}" x2="${L + iw}" y1="${y(mean)}" y2="${y(mean)}" stroke="#0f172a" stroke-dasharray="4 4" stroke-width="1" opacity=".55"/>
+  <text x="${L + iw - 2}" y="${(y(mean) - 4).toFixed(1)}" text-anchor="end" font-size="10" fill="#0f172a" opacity=".7">avg ${mean.toFixed(1)} in</text>
+  ${mark(iMax, '#1d4ed8', -9)}
+  ${mark(iMin, '#d97706', 16)}
+  <text x="${L - 6}" y="${T - 9}" text-anchor="end" font-size="10" fill="#64748b">in</text>
+</svg>`;
+
+    // yearly totals as chips with mini bars
+    const totals = years.map(yr => ({ yr, total: rows.filter(r => r.year === yr).reduce((s, r) => s + r.precipitation_in, 0), n: rows.filter(r => r.year === yr).length }));
+    const maxTotal = Math.max(...totals.map(t => t.total));
+    const minTotal = Math.min(...totals.map(t => t.total));
+    const chips = totals.map(t => {
+        const tone = t.total === maxTotal ? '#1d4ed8' : t.total === minTotal ? '#d97706' : '#64748b';
+        return `<div class="precip-chip"><div class="precip-chip-top"><span style="color:${tone};font-weight:700">${t.yr}</span><span>${t.total.toFixed(1)} in${t.n < 12 ? ` <small>(${t.n} mo)</small>` : ''}</span></div>` +
+               `<div class="precip-bar"><div style="width:${(100 * t.total / maxTotal).toFixed(0)}%;background:${tone}"></div></div></div>`;
+    }).join('');
+
+    const first = rows[0], last = rows[rows.length - 1];
+    return `
+<div class="precip-section">
+  <h4>Monthly precipitation</h4>
+  <p class="precip-sub">${label(first)} – ${label(last)} · ${rows.length} months · monthly totals in inches</p>
+  ${svg}
+  <div class="precip-chips">${chips}</div>
+  <p class="precip-note"><b style="color:#1d4ed8">●</b> wettest ${label(rows[iMax])} (${rows[iMax].precipitation_in.toFixed(1)} in) &nbsp; <b style="color:#d97706">●</b> driest ${label(rows[iMin])} (${rows[iMin].precipitation_in.toFixed(1)} in) &nbsp; dashed = average</p>
+</div>`;
+}
+
 function buildPopupHtmlFromData(context) {
     const locationData = context.filtered_data?.[0];
     if (!locationData) {
@@ -1602,6 +1689,10 @@ function buildPopupHtmlFromData(context) {
         {
             condition: locationData.county_data,
             builder: () => buildCountyTable(locationData.county_data)
+        },
+        {
+            condition: locationData.precipitation_history?.length > 0,
+            builder: () => buildPrecipHistorySection(locationData.precipitation_history, context.query, locName)
         },
         {
             condition: locationData.social_vulnerability_index,
