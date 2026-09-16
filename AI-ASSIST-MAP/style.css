@@ -723,5 +723,5 @@ body.sidebar-active #modal {
 .precip-bar { height: 4px; background: #e2e8f0; border-radius: 2px; margin-top: 5px; overflow: hidden; }
 .precip-bar div { height: 100%; border-radius: 2px; }
 .precip-note { margin: 8px 0 0; font-size: 11.5px; color: #475569; }
-#modal.wide { width: 620px; }
+#modal.wide { width: 620px; z-index: 20; } /* above the map legends */
 #modal.wide #modal-content { max-height: 80vh; }
