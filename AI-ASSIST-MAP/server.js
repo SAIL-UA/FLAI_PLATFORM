@@ -209,16 +209,26 @@ app.get('/api/forecast', async (req, res) => {
 
 // --- RIVER GAUGE FORECAST ENDPOINT ---
 let riverGaugeForecastCache = { data: null, timestamp: 0 };
-const GAUGE_FORECAST_CACHE_DURATION = 30 * 60 * 1000; // 30 minutes
+const GAUGE_FORECAST_CACHE_DURATION = 30 * 60 * 1000; // 30 minutes — governs background refresh only, not availability
+const riverGaugeForecastCachePath = path.join(reportsPath, 'river-gauge-forecast-cache.json');
+let riverGaugeForecastLastError = null;
+let riverGaugeForecastInFlight = null;
 
 // Helper: delay function for throttling
 const delay = (ms) => new Promise(resolve => setTimeout(resolve, ms));
 
-// Helper: fetch with retry and throttle
-async function fetchWithRetry(url, options, retries = 2) {
+// Helper: fetch with retry, throttle, and an abort timeout (NOAA can hang far past undici's default)
+async function fetchWithRetry(url, options = {}, retries = 2, timeoutMs) {
     for (let i = 0; i <= retries; i++) {
+        let timeoutId;
         try {
-            const response = await fetch(url, options);
+            let signal = options.signal;
+            if (timeoutMs) {
+                const controller = new AbortController();
+                timeoutId = setTimeout(() => controller.abort(), timeoutMs);
+                signal = controller.signal;
+            }
+            const response = await fetch(url, { ...options, signal });
             if (response.ok) return response;
             if (response.status === 429 && i < retries) {
                 console.log(`Rate limited, waiting before retry ${i + 1}...`);
@@ -229,18 +239,32 @@ async function fetchWithRetry(url, options, retries = 2) {
         } catch (err) {
             if (i === retries) throw err;
             await delay(1000);
+        } finally {
+            if (timeoutId) clearTimeout(timeoutId);
         }
     }
 }
 
-app.get('/api/river-gauge-forecast', async (req, res) => {
-    console.log("Received request for NOAA river gauge forecast data...");
-
-    // Check cache
-    if (riverGaugeForecastCache.data && (Date.now() - riverGaugeForecastCache.timestamp) < GAUGE_FORECAST_CACHE_DURATION) {
-        console.log("Returning cached river gauge forecast data.");
-        return res.json(riverGaugeForecastCache.data);
+async function loadRiverGaugeForecastCacheFromDisk() {
+    try {
+        const raw = await fs.readFile(riverGaugeForecastCachePath, 'utf-8');
+        const parsed = JSON.parse(raw);
+        if (parsed?.data) {
+            riverGaugeForecastCache = { data: parsed.data, timestamp: parsed.timestamp || 0 };
+            console.log('Loaded persisted river gauge forecast cache from disk (stale is fine).');
+        }
+    } catch (err) {
+        if (err.code !== 'ENOENT') {
+            console.error('Failed to load persisted river gauge forecast cache:', err.message);
+        }
     }
+}
+
+async function refreshRiverGaugeForecastCache() {
+    if (riverGaugeForecastInFlight) return riverGaugeForecastInFlight;
+
+    riverGaugeForecastInFlight = (async () => {
+    console.log("Refreshing NOAA river gauge forecast cache...");
 
     const requestHeaders = {
         'Accept': 'application/json',
@@ -252,7 +276,9 @@ app.get('/api/river-gauge-forecast', async (req, res) => {
         console.log("Fetching all Alabama gauges...");
         const listResponse = await fetchWithRetry(
             'https://api.water.noaa.gov/nwps/v1/gauges?state=AL',
-            { headers: requestHeaders }
+            { headers: requestHeaders },
+            2,
+            90000
         );
 
         if (!listResponse.ok) {
@@ -284,7 +310,9 @@ app.get('/api/river-gauge-forecast', async (req, res) => {
                 try {
                     const sfResponse = await fetchWithRetry(
                         `https://api.water.noaa.gov/nwps/v1/gauges/${gauge.lid}/stageflow`,
-                        { headers: requestHeaders }
+                        { headers: requestHeaders },
+                        2,
+                        30000
                     );
                     if (!sfResponse.ok) return null;
                     const sfData = await sfResponse.json();
@@ -433,15 +461,45 @@ app.get('/api/river-gauge-forecast', async (req, res) => {
             console.log(`  ${dayLabels[i]}: ${forecastDays[i].features.length} gauges`);
         }
 
-        // Cache the result
+        // Cache the result (in memory + on disk, so a restart serves instantly)
         riverGaugeForecastCache = { data: forecastDays, timestamp: Date.now() };
+        riverGaugeForecastLastError = null;
 
-        res.json(forecastDays);
+        try {
+            await fs.mkdir(reportsPath, { recursive: true });
+            await fs.writeFile(riverGaugeForecastCachePath, JSON.stringify(riverGaugeForecastCache), 'utf-8');
+        } catch (writeErr) {
+            console.error('Failed to persist river gauge forecast cache:', writeErr.message);
+        }
 
+        console.log('River gauge forecast cache refreshed.');
     } catch (error) {
-        console.error('Error fetching NOAA forecast data:', error.message);
-        res.status(500).json({ error: 'Failed to fetch river gauge forecast data.' });
+        // Never clear existing cache data on a failed refresh — stale beats nothing.
+        riverGaugeForecastLastError = error.message;
+        console.error('Error refreshing river gauge forecast cache:', error.message);
+    } finally {
+        riverGaugeForecastInFlight = null;
     }
+    })();
+
+    return riverGaugeForecastInFlight;
+}
+
+app.get('/api/river-gauge-forecast', async (req, res) => {
+    if (riverGaugeForecastCache.data) {
+        const ageSeconds = Math.round((Date.now() - riverGaugeForecastCache.timestamp) / 1000);
+        res.setHeader('X-Cache-Age', String(ageSeconds));
+        return res.json(riverGaugeForecastCache.data);
+    }
+
+    if (riverGaugeForecastInFlight) {
+        return res.status(202).json({ status: 'warming' });
+    }
+
+    res.status(503).json({
+        error: 'Failed to fetch river gauge forecast data.',
+        lastError: riverGaugeForecastLastError || 'Not yet fetched.'
+    });
 });
 
 // --- LIGHTWEIGHT MAP ACTION ENDPOINT ---
@@ -701,8 +759,12 @@ app.get('/api/noaa-flood', (req, res) => {
 });
 // --- END NOAA FLOOD STATUS ENDPOINT ---
 
+await loadRiverGaugeForecastCacheFromDisk(); // stale is fine — serves instantly on restart
+
 app.listen(port, () => {
     console.log(`Server running at http://localhost:${port}`);
     refreshForecastCache(); // warm the precipitation-prediction cache immediately
     setInterval(refreshForecastCache, FORECAST_CACHE_DURATION);
+    refreshRiverGaugeForecastCache(); // warm the river-gauge-forecast cache immediately (don't await)
+    setInterval(refreshRiverGaugeForecastCache, GAUGE_FORECAST_CACHE_DURATION);
 });

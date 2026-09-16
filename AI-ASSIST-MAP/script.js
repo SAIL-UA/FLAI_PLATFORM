@@ -71,19 +71,58 @@ async function fetchRiverGaugeHistoryData(year = 2020) {
     }
 }
 
-async function fetchRiverGaugeForecastData() {
+async function fetchRiverGaugeForecastData(attempt = 0) {
+    const MAX_RETRIES = 60; // 60 * 10s = 10 min
+    const legend = document.getElementById('gauge-forecast-legend');
+    const setGaugeForecastStatus = (text) => {
+        if (!legend) return;
+        let el = document.getElementById('gauge-forecast-status');
+        if (text) {
+            if (!el) {
+                el = document.createElement('div');
+                el.id = 'gauge-forecast-status';
+                el.style.cssText = 'font-size:0.8em;color:#666;margin-top:4px;';
+                legend.appendChild(el);
+            }
+            el.textContent = text;
+        } else if (el) {
+            el.remove();
+        }
+    };
+
     try {
         const response = await fetch((window.MAP_API_BASE || '') + '/api/river-gauge-forecast');
+
+        if (response.status === 202) {
+            setGaugeForecastStatus('Loading NOAA gauge forecasts…');
+            if (attempt < MAX_RETRIES) {
+                setTimeout(() => fetchRiverGaugeForecastData(attempt + 1), 10000);
+            } else {
+                console.error('Timed out waiting for river gauge forecast data.');
+                setGaugeForecastStatus('NOAA gauge feed unavailable');
+            }
+            return;
+        }
+
+        if (response.status === 503) {
+            const body = await response.json().catch(() => ({}));
+            console.error('River gauge forecast unavailable:', body.error || response.statusText, body.lastError || '');
+            setGaugeForecastStatus('NOAA gauge feed unavailable');
+            return;
+        }
+
         if (!response.ok) throw new Error(`Network response was not ok: ${response.statusText}`);
 
         riverGaugeForecastData = await response.json();
         console.log(`Fetched river gauge forecasts for ${riverGaugeForecastData.length} days.`);
+        setGaugeForecastStatus(null);
 
-        if (map.isStyleLoaded() && map.getSource('river-gauge-forecast-data') && riverGaugeForecastData.length > 0) {
+        if (map.getSource('river-gauge-forecast-data') && riverGaugeForecastData.length > 0) {
             map.getSource('river-gauge-forecast-data').setData(riverGaugeForecastData[0]);
         }
     } catch (error) {
         console.error("Failed to fetch river gauge forecast data:", error);
+        setGaugeForecastStatus('NOAA gauge feed unavailable');
     }
 }
 
