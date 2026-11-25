@@ -152,8 +152,13 @@ def populate_flood_events(conn, root_directory):
 
     insert_query = """
         INSERT INTO flai.TBLFloodEvents (idEventType, beginDate, warning_zone, geometry)
-        VALUES (%s, %s, %s, ST_SetSRID(ST_GeomFromGeoJSON(%s), 4326))
-        RETURNING 1; 
+        SELECT %s, %s, %s, g.geom
+        FROM (SELECT ST_SetSRID(ST_GeomFromGeoJSON(%s), 4326) AS geom) g
+        WHERE NOT EXISTS (  -- the seed runs on every `docker compose up`; skip events already loaded
+            SELECT 1 FROM flai.TBLFloodEvents e
+            WHERE e.idEventType = %s AND e.beginDate = %s AND ST_Equals(e.geometry, g.geom)
+        )
+        RETURNING 1;
     """
 
     successful_inserts = 0
@@ -179,7 +184,7 @@ def populate_flood_events(conn, root_directory):
                         continue
 
                     geometry_str = json.dumps(geometry_obj)
-                    params = (event_type_id, begin_date_str, warning_zone_name, geometry_str)
+                    params = (event_type_id, begin_date_str, warning_zone_name, geometry_str, event_type_id, begin_date_str)
 
                     result = execute_query(conn, insert_query, params)
                     if result:
