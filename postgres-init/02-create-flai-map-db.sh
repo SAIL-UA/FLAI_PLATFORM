@@ -179,6 +179,143 @@ CREATE TABLE IF NOT EXISTS flai.TBLLandCover (
 );
 CREATE INDEX IF NOT EXISTS tbllandcover_gix ON flai.TBLLandCover USING GIST (geometry);
 
+-- ---------------------------------------------------------------- forecast events (added Nov 2026)
+-- One row per storm case. Event layers are keyed by event_id, so more cases can be added the same way.
+-- Source files and builder: AI-ASSIST-MAP/event-data/<event_id>/ and event-data/build_event_<event_id>.py
+CREATE TABLE IF NOT EXISTS flai.TBLEvent (
+  event_id       TEXT PRIMARY KEY,
+  name           TEXT NOT NULL,
+  state          TEXT,
+  decision_time  TIMESTAMPTZ NOT NULL,
+  window_end     TIMESTAMPTZ NOT NULL,
+  note           TEXT
+);
+
+-- Official text products (NHC advisories, NWS Flood Watches, hurricane local statements) as issued
+CREATE TABLE IF NOT EXISTS flai.TBLEventBulletin (
+  idBulletin    BIGSERIAL PRIMARY KEY,
+  event_id      TEXT NOT NULL REFERENCES flai.TBLEvent(event_id) ON DELETE CASCADE,
+  product_type  TEXT NOT NULL,
+  office        TEXT,
+  issued        TIMESTAMPTZ NOT NULL,
+  source_file   TEXT,
+  body          TEXT NOT NULL,
+  UNIQUE (event_id, product_type, office, issued)
+);
+CREATE INDEX IF NOT EXISTS tbleventbulletin_issued_idx ON flai.TBLEventBulletin(event_id, issued);
+
+-- WPC Excessive Rainfall Outlook polygons in effect at the decision time
+CREATE TABLE IF NOT EXISTS flai.TBLEventOutlook (
+  idOutlook     BIGSERIAL PRIMARY KEY,
+  event_id      TEXT NOT NULL REFERENCES flai.TBLEvent(event_id) ON DELETE CASCADE,
+  day           SMALLINT NOT NULL,
+  category      TEXT NOT NULL,           -- MRGL, SLGT, MDT, HIGH
+  issued        TIMESTAMPTZ NOT NULL,    -- when WPC issued it (PRODISS)
+  valid_start   TIMESTAMPTZ NOT NULL,    -- period it covers (ISSUE to EXPIRE)
+  valid_end     TIMESTAMPTZ NOT NULL,
+  geometry      geometry(MultiPolygon, 4326) NOT NULL,
+  UNIQUE (event_id, day, category, issued)
+);
+CREATE INDEX IF NOT EXISTS tbleventoutlook_gix ON flai.TBLEventOutlook USING GIST (geometry);
+
+-- NWS Flood Watches decoded to counties (VTEC event + UGC zones), with the rainfall wording
+CREATE TABLE IF NOT EXISTS flai.TBLEventFloodWatch (
+  idFloodWatch            BIGSERIAL PRIMARY KEY,
+  event_id                TEXT NOT NULL REFERENCES flai.TBLEvent(event_id) ON DELETE CASCADE,
+  fips_county_code        CHAR(5) NOT NULL,
+  office                  TEXT NOT NULL,
+  event_number            INTEGER NOT NULL,
+  vtec_action             TEXT,
+  start_time              TIMESTAMPTZ,
+  end_time                TIMESTAMPTZ,
+  product_issued          TIMESTAMPTZ NOT NULL,
+  rain_min_in             NUMERIC,
+  rain_max_in             NUMERIC,
+  rain_local_max_in       NUMERIC,
+  in_effect_during_window BOOLEAN NOT NULL,
+  UNIQUE (event_id, fips_county_code, office, event_number)
+);
+
+-- River forecast points (NWPS) with flood stages and the USGS gauge datum (gauge zero, ft NAVD88)
+CREATE TABLE IF NOT EXISTS flai.TBLRiverForecastGauge (
+  lid                     TEXT PRIMARY KEY,
+  usgs_id                 TEXT,
+  nwm_reach_id            TEXT,
+  name                    TEXT NOT NULL,
+  county                  TEXT,
+  wfo                     TEXT,
+  action_stage_ft         NUMERIC,
+  minor_stage_ft          NUMERIC,
+  moderate_stage_ft       NUMERIC,
+  major_stage_ft          NUMERIC,
+  gauge_datum_ft          NUMERIC,
+  gauge_datum_vertical    TEXT,
+  gauge_datum_accuracy_ft NUMERIC,
+  geometry                geometry(Point, 4326) NOT NULL
+);
+CREATE INDEX IF NOT EXISTS tblriverforecastgauge_gix ON flai.TBLRiverForecastGauge USING GIST (geometry);
+
+-- Every forecast point of every issuance (event_id is NULL for routine forecasts saved by the map server)
+CREATE TABLE IF NOT EXISTS flai.TBLRiverForecast (
+  idRiverForecast  BIGSERIAL PRIMARY KEY,
+  event_id         TEXT REFERENCES flai.TBLEvent(event_id) ON DELETE CASCADE,
+  lid              TEXT NOT NULL REFERENCES flai.TBLRiverForecastGauge(lid) ON UPDATE CASCADE,
+  issued           TIMESTAMPTZ NOT NULL,
+  valid            TIMESTAMPTZ NOT NULL,
+  stage_ft         NUMERIC,
+  flow_kcfs        NUMERIC,
+  UNIQUE (lid, issued, valid)
+);
+CREATE INDEX IF NOT EXISTS tblriverforecast_lid_issued_idx ON flai.TBLRiverForecast(lid, issued);
+
+-- ---------------------------------------------------------------- census tracts (added Nov 2026)
+-- 2022 tracts with population (ACS 2018-2022) and CDC SVI 2022 ranked within Alabama and nationally
+CREATE TABLE IF NOT EXISTS flai.TBLTract (
+  geoid             CHAR(11) PRIMARY KEY,
+  fips_county_code  CHAR(5) NOT NULL,
+  name              TEXT,
+  aland_m2          NUMERIC,
+  population        INTEGER,
+  svi_state         NUMERIC,
+  svi_national      NUMERIC,
+  svi_themes        JSONB,
+  release_year      INTEGER NOT NULL,
+  geometry          geometry(MultiPolygon, 4326) NOT NULL
+);
+CREATE INDEX IF NOT EXISTS tbltract_gix ON flai.TBLTract USING GIST (geometry);
+CREATE INDEX IF NOT EXISTS tbltract_county_idx ON flai.TBLTract(fips_county_code);
+
+-- County population (2022), from the CDC SVI county file
+ALTER TABLE flai.TCLCounties ADD COLUMN IF NOT EXISTS population_2022 INTEGER;
+
+-- ---------------------------------------------------------------- FEMA layers already in the map, now in the database (Nov 2026)
+-- 100-year flood hazard zones (floodplain-data/alabama_floodplain_100yr.geojson)
+CREATE TABLE IF NOT EXISTS flai.TBLFloodHazardZone (
+  idFloodHazardZone BIGSERIAL PRIMARY KEY,
+  fld_zone          TEXT NOT NULL,      -- A, AE, AH, AO, VE
+  zone_subtype      TEXT,
+  sfha              BOOLEAN,
+  static_bfe_ft     NUMERIC,
+  depth_ft          NUMERIC,
+  dfirm_id          TEXT,
+  source_citation   TEXT,
+  geometry          geometry(MultiPolygon, 4326) NOT NULL
+);
+CREATE INDEX IF NOT EXISTS tblfloodhazardzone_gix ON flai.TBLFloodHazardZone USING GIST (geometry);
+
+-- FEMA cross sections with the 1%-annual-chance water-surface elevation (bfe-data/alabama_bfe.geojson)
+CREATE TABLE IF NOT EXISTS flai.TBLFloodCrossSection (
+  idFloodCrossSection BIGSERIAL PRIMARY KEY,
+  stream_name         TEXT,
+  wsel_ft             NUMERIC,          -- water-surface elevation of the regulatory flood
+  streambed_ft        NUMERIC,
+  vertical_datum      TEXT,             -- as recorded; mostly NAVD88
+  xs_letter           TEXT,
+  dfirm_id            TEXT,
+  geometry            geometry(MultiLineString, 4326) NOT NULL
+);
+CREATE INDEX IF NOT EXISTS tblfloodcrosssection_gix ON flai.TBLFloodCrossSection USING GIST (geometry);
+
 -- Ontology tables
 CREATE TABLE IF NOT EXISTS classes (
     id SERIAL PRIMARY KEY,

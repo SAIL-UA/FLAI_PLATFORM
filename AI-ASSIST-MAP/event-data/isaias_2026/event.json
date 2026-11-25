@@ -1,0 +1,16 @@
+{
+ "event_id": "isaias_2026",
+ "name": "Hurricane Isaias rainfall flooding, Alabama",
+ "state": "Alabama",
+ "decision_time_utc": "2026-10-09T00:00Z",
+ "window_end_utc": "2026-10-11T00:00Z",
+ "note": "Products issued at or before the decision time: the forecast picture at 7 p.m. CDT Thursday, October 8, 2026.",
+ "layers": [
+  "ero_outlooks.geojson",
+  "flood_watches.geojson",
+  "bulletins.json",
+  "river_gauges.geojson",
+  "river_forecasts.csv"
+ ],
+ "provenance": "catalog_raw.csv"
+}

@@ -1,4 +1,5 @@
 import os
+import glob
 import json
 import psycopg2
 from dotenv import load_dotenv
@@ -486,6 +487,192 @@ def populate_land_cover(conn, file_path):
         
     print(f"Land Cover processed. Inserted: {successful}")
 
+# ---------------------------------------------------------------- forecast events and tracts (added Nov 2026)
+def populate_event(conn, event_dir):
+    """Load one storm case from AI-ASSIST-MAP/event-data/<event_id>/ (built by event-data/build_event_<event_id>.py)."""
+    print(f"Starting event load from {event_dir}...")
+    if not os.path.exists(os.path.join(event_dir, "event.json")):
+        print(f"Error: {event_dir}/event.json not found.")
+        return
+    ev = json.load(open(os.path.join(event_dir, "event.json")))
+    eid = ev["event_id"]
+    execute_query(conn, """
+        INSERT INTO flai.TBLEvent (event_id, name, state, decision_time, window_end, note)
+        VALUES (%s, %s, %s, %s, %s, %s)
+        ON CONFLICT (event_id) DO UPDATE SET name = EXCLUDED.name, state = EXCLUDED.state,
+            decision_time = EXCLUDED.decision_time, window_end = EXCLUDED.window_end, note = EXCLUDED.note;
+    """, (eid, ev["name"], ev.get("state"), ev["decision_time_utc"], ev["window_end_utc"], ev.get("note")))
+
+    n = 0
+    for b in json.load(open(os.path.join(event_dir, "bulletins.json"))):
+        n += execute_query(conn, """
+            INSERT INTO flai.TBLEventBulletin (event_id, product_type, office, issued, source_file, body)
+            VALUES (%s, %s, %s, %s, %s, %s)
+            ON CONFLICT (event_id, product_type, office, issued) DO NOTHING;
+        """, (eid, b["product_type"], b["office"], b["issued_utc"], b["source_file"], b["text"])) or 0
+    print(f"  bulletins inserted: {n}")
+
+    n = 0
+    for f in json.load(open(os.path.join(event_dir, "ero_outlooks.geojson")))["features"]:
+        p = f["properties"]
+        n += execute_query(conn, """
+            INSERT INTO flai.TBLEventOutlook (event_id, day, category, issued, valid_start, valid_end, geometry)
+            VALUES (%s, %s, %s, %s, %s, %s, ST_Multi(ST_SetSRID(ST_GeomFromGeoJSON(%s), 4326)))
+            ON CONFLICT (event_id, day, category, issued) DO NOTHING;
+        """, (eid, p["day"], p["category"], p["issued_utc"], p["valid_start_utc"], p["valid_end_utc"], json.dumps(f["geometry"]))) or 0
+    print(f"  outlook polygons inserted: {n}")
+
+    n = 0
+    for f in json.load(open(os.path.join(event_dir, "flood_watches.geojson")))["features"]:
+        p = f["properties"]
+        n += execute_query(conn, """
+            INSERT INTO flai.TBLEventFloodWatch (event_id, fips_county_code, office, event_number, vtec_action, start_time,
+                end_time, product_issued, rain_min_in, rain_max_in, rain_local_max_in, in_effect_during_window)
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+            ON CONFLICT (event_id, fips_county_code, office, event_number) DO NOTHING;
+        """, (eid, p["fips"], p["office"], p["event_number"], p["vtec_action"], p["start_utc"], p["end_utc"],
+              p["product_issued_utc"], p["rain_min_in"], p["rain_max_in"], p["rain_local_max_in"], p["in_effect_during_window"])) or 0
+    print(f"  flood watch rows inserted: {n}")
+
+    n = 0
+    for f in json.load(open(os.path.join(event_dir, "river_gauges.geojson")))["features"]:
+        p = f["properties"]
+        n += execute_query(conn, """
+            INSERT INTO flai.TBLRiverForecastGauge (lid, usgs_id, nwm_reach_id, name, county, wfo, action_stage_ft,
+                minor_stage_ft, moderate_stage_ft, major_stage_ft, gauge_datum_ft, gauge_datum_vertical,
+                gauge_datum_accuracy_ft, geometry)
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, ST_SetSRID(ST_GeomFromGeoJSON(%s), 4326))
+            ON CONFLICT (lid) DO UPDATE SET usgs_id = EXCLUDED.usgs_id, nwm_reach_id = EXCLUDED.nwm_reach_id,
+                action_stage_ft = EXCLUDED.action_stage_ft, minor_stage_ft = EXCLUDED.minor_stage_ft,
+                moderate_stage_ft = EXCLUDED.moderate_stage_ft, major_stage_ft = EXCLUDED.major_stage_ft,
+                gauge_datum_ft = EXCLUDED.gauge_datum_ft, gauge_datum_vertical = EXCLUDED.gauge_datum_vertical,
+                gauge_datum_accuracy_ft = EXCLUDED.gauge_datum_accuracy_ft;
+        """, (p["lid"], p["usgs_id"], p["nwm_reach_id"], p["name"], p["county"], p["wfo"], p["action_stage_ft"],
+              p["minor_stage_ft"], p["moderate_stage_ft"], p["major_stage_ft"], p["gauge_datum_ft"],
+              p["gauge_datum_vertical"], p["gauge_datum_accuracy_ft"], json.dumps(f["geometry"]))) or 0
+    print(f"  river gauges upserted: {n}")
+
+    import csv
+    n = 0
+    for r in csv.DictReader(open(os.path.join(event_dir, "river_forecasts.csv"))):
+        n += execute_query(conn, """
+            INSERT INTO flai.TBLRiverForecast (event_id, lid, issued, valid, stage_ft, flow_kcfs)
+            VALUES (%s, %s, %s, %s, %s, %s)
+            ON CONFLICT (lid, issued, valid) DO NOTHING;
+        """, (eid, r["lid"], r["issued_utc"], r["valid_utc"], r["stage_ft"] or None, r["flow_kcfs"] or None)) or 0
+    print(f"  river forecast points inserted: {n}")
+
+
+def populate_tracts(conn, geojson_file_path, release_year=2022):
+    """Census tracts with 2022 population and CDC SVI (state and national ranks)."""
+    print(f"Starting tract load from {geojson_file_path}...")
+    if not os.path.exists(geojson_file_path):
+        print(f"Error: File {geojson_file_path} not found.")
+        return
+    n = 0
+    for f in json.load(open(geojson_file_path))["features"]:
+        p = f["properties"]
+        themes = {k: v for k, v in p.items() if k.startswith("RPL_THEME") and k[9:10].isdigit()}
+        n += execute_query(conn, """
+            INSERT INTO flai.TBLTract (geoid, fips_county_code, name, aland_m2, population, svi_state, svi_national,
+                svi_themes, release_year, geometry)
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, ST_Multi(ST_SetSRID(ST_GeomFromGeoJSON(%s), 4326)))
+            ON CONFLICT (geoid) DO UPDATE SET population = EXCLUDED.population, svi_state = EXCLUDED.svi_state,
+                svi_national = EXCLUDED.svi_national, svi_themes = EXCLUDED.svi_themes;
+        """, (p["GEOID"], p["county_fips"], p["NAMELSAD"], p["ALAND_m2"], p["E_TOTPOP"], p["RPL_THEMES_state"],
+              p["RPL_THEMES_national"], json.dumps(themes), release_year, json.dumps(f["geometry"]))) or 0
+    print(f"Tracts processed. Upserted: {n}")
+
+
+def refresh_county_svi_and_population(conn, geojson_file_path, release_year=2022):
+    """populate_svi_data skips rows that exist, so an existing database keeps old values. This updates the
+    overall ranks (the national column was rebuilt from CDC's files in Nov 2026) and county population."""
+    data = json.load(open(geojson_file_path))
+    n = 0
+    for f in data["features"]:
+        p = f["properties"]
+        n += execute_query(conn, """
+            UPDATE flai.TBLSVI SET overallNational = %s, overallState = %s
+            WHERE fips_county_code = %s AND release_year = %s;
+        """, (p.get("RPL_THEMES_national"), p.get("RPL_THEMES_state"), p["FIPS"], release_year)) or 0
+        if p.get("E_TOTPOP") is not None:
+            execute_query(conn, "UPDATE flai.TCLCounties SET population_2022 = %s WHERE fips_county_code = %s;",
+                          (p["E_TOTPOP"], p["FIPS"]))
+    print(f"County SVI ranks refreshed on {n} rows; county population set.")
+
+
+def _num(v):
+    try:
+        f = float(v)
+        return None if f in (-9999, -8888) else f
+    except (TypeError, ValueError):
+        return None
+
+
+def populate_flood_hazard_zones(conn, geojson_file_path):
+    """FEMA 100-year flood hazard zones from the map layer. Skipped if the table already has rows."""
+    print(f"Starting flood hazard zone load from {geojson_file_path}...")
+    if not os.path.exists(geojson_file_path):
+        print(f"Error: File {geojson_file_path} not found.")
+        return
+    if (execute_query(conn, "SELECT count(*) FROM flai.TBLFloodHazardZone;", fetch=True) or [[0]])[0][0]:
+        print("  already loaded; skipped.")
+        return
+    n = 0
+    for f in json.load(open(geojson_file_path))["features"]:
+        p = f["properties"]
+        n += execute_query(conn, """
+            INSERT INTO flai.TBLFloodHazardZone (fld_zone, zone_subtype, sfha, static_bfe_ft, depth_ft, dfirm_id,
+                source_citation, geometry)
+            VALUES (%s, %s, %s, %s, %s, %s, %s, ST_Multi(ST_CollectionExtract(ST_MakeValid(ST_SetSRID(ST_GeomFromGeoJSON(%s), 4326)), 3)));
+        """, (p.get("FLD_ZONE"), p.get("ZONE_SUBTY"), p.get("SFHA_TF") == "T", _num(p.get("STATIC_BFE")),
+              _num(p.get("DEPTH")), p.get("DFIRM_ID"), p.get("SOURCE_CIT"), json.dumps(f["geometry"]))) or 0
+    print(f"Flood hazard zones inserted: {n}")
+
+
+def populate_flood_cross_sections(conn, geojson_file_path):
+    """FEMA cross sections with water-surface elevations. Skipped if the table already has rows."""
+    print(f"Starting cross-section load from {geojson_file_path}...")
+    if not os.path.exists(geojson_file_path):
+        print(f"Error: File {geojson_file_path} not found.")
+        return
+    if (execute_query(conn, "SELECT count(*) FROM flai.TBLFloodCrossSection;", fetch=True) or [[0]])[0][0]:
+        print("  already loaded; skipped.")
+        return
+    n = 0
+    for f in json.load(open(geojson_file_path))["features"]:
+        p = f["properties"]
+        n += execute_query(conn, """
+            INSERT INTO flai.TBLFloodCrossSection (stream_name, wsel_ft, streambed_ft, vertical_datum, xs_letter, dfirm_id, geometry)
+            VALUES (%s, %s, %s, %s, %s, %s, ST_Multi(ST_SetSRID(ST_GeomFromGeoJSON(%s), 4326)));
+        """, (p.get("WTR_NM"), _num(p.get("WSEL_REG")), _num(p.get("STRMBED_EL")), p.get("V_DATUM"), p.get("XS_LTR"),
+              p.get("DFIRM_ID"), json.dumps(f["geometry"]))) or 0
+    print(f"Flood cross sections inserted: {n}")
+
+
+def populate_river_forecast_history(conn, history_dir):
+    """Load forecast issuances saved by the map server (results/river-forecast-history/<LID>/<issuedTime>.json).
+    Gauges not yet in flai.TBLRiverForecastGauge are skipped (load an event's gauges first)."""
+    if not os.path.isdir(history_dir):
+        print(f"No river forecast history at {history_dir}; skipped.")
+        return
+    known = {r[0] for r in (execute_query(conn, "SELECT lid FROM flai.TBLRiverForecastGauge;", fetch=True) or [])}
+    n = 0
+    for path in sorted(glob.glob(os.path.join(history_dir, "*", "*.json"))):
+        rec = json.load(open(path))
+        if rec.get("lid") not in known:
+            continue
+        stage_is_primary = (rec.get("primaryName") or "").lower() == "stage"
+        for pt in rec.get("data") or []:
+            n += execute_query(conn, """
+                INSERT INTO flai.TBLRiverForecast (event_id, lid, issued, valid, stage_ft, flow_kcfs)
+                VALUES (NULL, %s, %s, %s, %s, %s)
+                ON CONFLICT (lid, issued, valid) DO NOTHING;
+            """, (rec["lid"], rec["issuedTime"], pt["validTime"], pt.get("primary") if stage_is_primary else None,
+                  pt.get("secondary") if stage_is_primary else None)) or 0
+    print(f"River forecast history points inserted: {n}")
+
+
 if __name__ == "__main__":
     try:
         conn = psycopg2.connect(
@@ -508,6 +695,16 @@ if __name__ == "__main__":
         populate_river_gauge(conn, os.path.join(map_root, "river-gauge-data"))
         populate_infrastructure(conn, os.path.join(map_root, "infra-data"))
         populate_land_cover(conn, os.path.join(map_root, "landcover-data", "alabama_landcover.geojson"))
+
+        # FEMA layers, forecast events and census tracts (added Nov 2026)
+        populate_flood_hazard_zones(conn, os.path.join(map_root, "floodplain-data", "alabama_floodplain_100yr.geojson"))
+        populate_flood_cross_sections(conn, os.path.join(map_root, "bfe-data", "alabama_bfe.geojson"))
+        populate_tracts(conn, os.path.join(map_root, "census-data", "alabama_tracts_2022.geojson"))
+        for event_dir in sorted(glob.glob(os.path.join(map_root, "event-data", "*", ""))):
+            if os.path.exists(os.path.join(event_dir, "event.json")):
+                populate_event(conn, event_dir)
+        refresh_county_svi_and_population(conn, "alabama_svi_tracts_master.geojson", 2022)
+        populate_river_forecast_history(conn, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results", "river-forecast-history"))
 
         # Re-run precipitation with map root data (has ON CONFLICT UPDATE)
         populate_precipitation_data(conn, os.path.join(map_root, "precipitation-data"))

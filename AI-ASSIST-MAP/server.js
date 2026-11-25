@@ -245,6 +245,37 @@ async function fetchWithRetry(url, options = {}, retries = 2, timeoutMs) {
     }
 }
 
+// Keep every river forecast issuance (added Nov 2026). The cache above is overwritten on each refresh, so
+// without this FLAI could not say what was forecast at a past time. One file per gauge and issuance:
+// reports/river-forecast-history/<LID>/<issuedTime>.json, written once (a repeat of the same issuance is skipped).
+const riverForecastHistoryPath = path.join(reportsPath, 'river-forecast-history');
+
+async function saveRiverForecastHistory(results) {
+    let saved = 0;
+    for (const r of results) {
+        const fc = r?.stageflow?.forecast;
+        if (!fc?.issuedTime || !(fc.data?.length > 0) || !r.gauge?.lid) continue;
+        const dir = path.join(riverForecastHistoryPath, r.gauge.lid);
+        const file = path.join(dir, fc.issuedTime.replace(/:/g, '') + '.json');
+        try {
+            await fs.mkdir(dir, { recursive: true });
+            await fs.writeFile(file, JSON.stringify({
+                lid: r.gauge.lid,
+                usgsId: r.gauge.usgsId || null,
+                retrievedTime: new Date().toISOString(),
+                issuedTime: fc.issuedTime,
+                primaryName: fc.primaryName, primaryUnits: fc.primaryUnits,
+                secondaryName: fc.secondaryName, secondaryUnits: fc.secondaryUnits,
+                data: fc.data
+            }), { flag: 'wx' });   // 'wx' fails if the file exists, so each issuance is stored once
+            saved++;
+        } catch (err) {
+            if (err.code !== 'EEXIST') console.error('Failed to save forecast history for ' + r.gauge.lid + ':', err.message);
+        }
+    }
+    if (saved) console.log('Saved ' + saved + ' new river forecast issuance(s) to history.');
+}
+
 async function loadRiverGaugeForecastCacheFromDisk() {
     try {
         const raw = await fs.readFile(riverGaugeForecastCachePath, 'utf-8');
@@ -340,6 +371,7 @@ async function refreshRiverGaugeForecastCache() {
             return hasForecast || hasObserved;
         });
         console.log(`Got stageflow data for ${validResults.length} gauges`);
+        await saveRiverForecastHistory(validResults);
 
         // Step 3: Process into 3 daily GeoJSONs (Today, Tomorrow, Day After Tomorrow)
         const forecastDays = [];

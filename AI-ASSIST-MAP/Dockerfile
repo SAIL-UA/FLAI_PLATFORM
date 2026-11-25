@@ -45,6 +45,8 @@ COPY landcover-data/ ./landcover-data/
 COPY elevation-data/ ./elevation-data/
 COPY bfe-data/ ./bfe-data/
 COPY floodplain-data/ ./floodplain-data/
+COPY census-data/ ./census-data/
+COPY event-data/ ./event-data/
 
 # Copy AI assistance module
 COPY AI_assistance_map/ ./AI_assistance_map/
