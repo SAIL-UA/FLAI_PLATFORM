@@ -1,0 +1,7 @@
+{
+ "name": "Coastal flash flooding, June 2023",
+ "decision_time_utc": "2023-06-18T12:00Z",
+ "window_hours": 48,
+ "note": "Products issued at or before 7 a.m. CDT Sunday, June 18, 2023.",
+ "tailwater_as_stage": true
+}

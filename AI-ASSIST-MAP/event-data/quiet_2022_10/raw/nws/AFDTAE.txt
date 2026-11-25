@@ -1,0 +1,149 @@
+302 
+FXUS62 KTAE 201056
+AFDTAE
+
+Area Forecast Discussion
+National Weather Service Tallahassee FL
+656 AM EDT Thu Oct 20 2022
+
+...New AVIATION...
+
+.NEAR TERM...
+(Today and tonight)
+Issued at 333 AM EDT Thu Oct 20 2022
+
+A cool and dry air mass will remain in place, with wall-to-wall 
+clear skies. A longwave trough will persist over Georgia.
+Meanwhile, a surface high pressure center will move east along 
+the northern Gulf Coast today, then setting up as a ridge axis 
+tonight that will stretch from the southern Appalachians to the FL
+Panhandle. 
+
+So cold advection will weaken today. After a frosty start this 
+morning for many locales, a day-over-day warming trend will get 
+underway this afternoon, with high temperatures up about 3-5
+degrees from Wednesday. That trend will continue tonight. 
+Temperatures will still be well below normal tonight, but 
+locations getting cold enough for frost will be more isolated. 
+
+&&
+
+.SHORT TERM...
+(Friday through Saturday)
+Issued at 333 AM EDT Thu Oct 20 2022
+
+Rather uneventful weather is expected through this weekend as upper 
+level ridging builds over the southeast states and a dry airmass 
+remains in place. A warming trend is expected with mostly clear 
+skies. Afternoon highs are expected to range from the low 70s to low 
+80s. Lows on Friday night will still be rather cool with favorable 
+radiational cooling conditions, ranging from around 40 in the 
+coolest inland locations to around 50 on the coast.
+
+&&
+
+.LONG TERM...
+(Sunday through Wednesday)
+Issued at 333 AM EDT Thu Oct 20 2022
+
+Some uncertainty exists with the timing and strength of the next 
+cold front by the middle of next week. The 00z GFS pushes a front 
+through on Tuesday while the 12z ECMWF is slower towards the end
+of the week. Ensemble guidance is also mixed, so a low chance of 
+showers and thunderstorms exists towards the middle of next week. 
+Highs are expected to be generally in the low to mid 80s with 
+overnight lows moderating into the mid 50s to low 60s.
+
+&&
+
+.AVIATION...
+(12Z TAFS)
+Issued at 655 AM EDT Thu Oct 20 2022
+
+A very dry air mass will support clear skies at all terminals. No
+fog expected tonight. 
+
+&&
+
+.MARINE...
+Issued at 333 AM EDT Thu Oct 20 2022
+
+Northerly winds will veer to northeasterly this weekend as high 
+pressures moves eastward over the southern Appalachians. Dry
+weather is expected and seas will generally be around 1 to 2 
+feet. By next week winds will continue to veer to southerly ahead 
+of an approaching cold front with a slight chance of showers and 
+thunderstorms by the middle of the week.
+
+&&
+
+.FIRE WEATHER...
+Issued at 333 AM EDT Thu Oct 20 2022
+
+Very low relative humidity and full sunshine are forecast this 
+afternoon for all districts. Critically dry Minimum RH of 18-25 
+percent is expected inland from the immediate coast. A slight 
+warming trend will get underway today, with highs up about 3-5 
+degrees from Wednesday. 
+
+On Friday, another 3-6 degrees of warming are expected. Winds will 
+be light. In fact, they will be light enough to keep afternoon 
+dispersion values poor over Alabama and Chattahoochee Valley fire 
+districts. 
+
+No wetting rain is expected through this weekend. The next small 
+chance of rain is forecast beginning around Tuesday or Wednesday of 
+next week.
+
+Many areas will have had the first frost of the season this morning. 
+Frost-damaged vegetation will cure quickly in the days ahead given 
+the dry and sunny afternoons.
+
+&&
+
+.HYDROLOGY...
+Issued at 333 AM EDT Thu Oct 20 2022
+
+There are no flooding concerns expected over the next 7 days.
+
+&&
+
+.PRELIMINARY POINT TEMPS/POPS...
+Tallahassee   69  39  73  44 /   0   0   0   0 
+Panama City   68  46  73  49 /   0   0   0   0 
+Dothan        67  39  72  43 /   0   0   0   0 
+Albany        67  39  71  42 /   0   0   0   0 
+Valdosta      69  39  72  44 /   0   0   0   0 
+Cross City    72  37  75  42 /   0   0   0   0 
+Apalachicola  68  47  72  51 /   0   0   0   0 
+
+&&
+
+.TAE WATCHES/WARNINGS/ADVISORIES...
+FL...Frost Advisory until 9 AM EDT this morning for FLZ007>019-
+     026>029-034-115-118-127-128-134.
+
+GA...Freeze Warning until 9 AM EDT this morning for GAZ120>126.
+
+     Frost Advisory until 9 AM EDT this morning for GAZ127>131-
+     142>148-155>161.
+
+AL...Freeze Warning until 9 AM EDT this morning for ALZ065>068.
+
+     Frost Advisory until 9 AM EDT this morning for ALZ069.
+
+GM...None.
+&&
+
+$$
+
+NEAR TERM...Haner
+SHORT TERM...DVD
+LONG TERM....DVD
+AVIATION...Haner
+MARINE...DVD
+FIRE WEATHER...Haner
+HYDROLOGY...DVD
+
+
+

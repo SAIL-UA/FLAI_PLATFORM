@@ -1,0 +1,7 @@
+{
+ "name": "Tropical Storm Claudette rainfall, June 2021",
+ "decision_time_utc": "2021-06-18T12:00Z",
+ "window_hours": 48,
+ "note": "Products issued at or before 7 a.m. CDT Friday, June 18, 2021.",
+ "tailwater_as_stage": true
+}

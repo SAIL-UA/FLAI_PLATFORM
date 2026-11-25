@@ -1,0 +1,16 @@
+{
+ "event_id": "claudette_2021_06",
+ "name": "Tropical Storm Claudette rainfall, June 2021",
+ "state": "Alabama",
+ "decision_time_utc": "2021-06-18T12:00Z",
+ "window_end_utc": "2021-06-20T12:00Z",
+ "note": "Products issued at or before 7 a.m. CDT Friday, June 18, 2021.",
+ "layers": [
+  "ero_outlooks.geojson",
+  "flood_watches.geojson",
+  "bulletins.json",
+  "river_gauges.geojson",
+  "river_forecasts.csv"
+ ],
+ "provenance": "catalog_raw.csv"
+}

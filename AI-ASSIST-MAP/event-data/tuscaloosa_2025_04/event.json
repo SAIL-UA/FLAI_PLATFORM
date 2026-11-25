@@ -1,0 +1,16 @@
+{
+ "event_id": "tuscaloosa_2025_04",
+ "name": "Heavy rain and flash flooding, early April 2025",
+ "state": "Alabama",
+ "decision_time_utc": "2025-04-05T12:00Z",
+ "window_end_utc": "2025-04-07T12:00Z",
+ "note": "Products issued at or before 7 a.m. CDT Saturday, April 5, 2025 (Shenglin's example case).",
+ "layers": [
+  "ero_outlooks.geojson",
+  "flood_watches.geojson",
+  "bulletins.json",
+  "river_gauges.geojson",
+  "river_forecasts.csv"
+ ],
+ "provenance": "catalog_raw.csv"
+}

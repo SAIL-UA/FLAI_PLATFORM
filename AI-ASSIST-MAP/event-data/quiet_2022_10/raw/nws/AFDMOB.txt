@@ -1,0 +1,158 @@
+309 
+FXUS64 KMOB 201141
+AFDMOB
+
+Area Forecast Discussion
+National Weather Service Mobile AL
+641 AM CDT Thu Oct 20 2022
+
+...New AVIATION...
+
+.AVIATION...
+(12Z TAFS)
+Issued at 641 AM CDT Thu Oct 20 2022
+
+VFR conditions will prevail through the next 24 hours. Light
+northerly winds today becoming light and variable tonight. /12
+
+&&
+
+.PREV DISCUSSION... /issued 426 AM CDT Thu Oct 20 2022/ 
+
+..New NEAR TERM, SHORT TERM, LONG TERM, MARINE...
+
+NEAR TERM...
+(Now through Friday)
+Issued at 400 AM CDT Thu Oct 20 2022
+
+The deep upper trough axis over the eastern CONUS will gradually 
+shift east and weaken through late this week, with a weak remnant 
+upper low lingering over the Atlantic just off the coast of 
+Georgia by the end of the day Friday. As this occurs, upper riding
+on the backside of the trough will build over our area. 
+Meanwhile, surface high pressure centered along the central Gulf 
+coast early this morning will drift slowly east through late 
+Friday, with a weak return flow setting up and bringing a slight, 
+but steady moisture return to the region as well as moderating 
+temperatures. Although slight moisture return begins, PWATs 
+continue to be below 1.0 inch, and skies will remain mostly clear 
+through the near term period with no rain expected. Highs today 
+are expected to be mostly in the middle 60s across the entire 
+area. Lows tonight will be a little warmer than the past couple of
+nights, ranging from the upper 30s over most of interior 
+southwest Alabama, but in the low to mid 40s over interior 
+southeast Mississippi (where the weak return flow will be 
+beginning to set up as the surface high shifts east) and over the 
+western Florida panhandle. Although no freezing temperatures are 
+expected tonight, there could be some patchy to possibly 
+widespread areas of frost where the slightly colder temperatures 
+will be across portions of interior southwest Alabama. Daytime 
+highs on Friday will trend more toward normal for this time of the
+year, rising into the middle 70s across the entire area. /12
+
+SHORT TERM...
+(Friday night through Sunday night)
+Issued at 400 AM CDT Thu Oct 20 2022
+
+A closed upper low over the NC-Fl Atlantic coast moves off to the
+northeast, with an upper ridge shifting east over the Southeast 
+through the weekend. A surface ridge stretching north along the 
+East Coast shifts slowly east in response to the the approaching 
+upper ridge, with modest south to southeast deep layer flow slowly
+increasing moisture levels over the forecast area. Best moisture 
+return is west of the Alabama River through the Short Term, 
+though, with a bit stronger deep layer flow than east. Guidance is
+advertising a return of patchy light fog along and west of the 
+Mississippi/Alabama state line Friday night.
+
+Temperatures rise from around seasonal norms through the Short Term 
+to a bit above with increasing subsidence and moisture levels. The 
+better moisture return over western portions of the forecast area 
+will lead to a northeast to southwest gradient in overnight low 
+temperatures each night. Friday night, mid to upper 40s are expected 
+northeast of a Waynesboro to Crestview line, with around 50 to the 
+mid 50s southwest and along the coast. By Sunday night, low 
+temperatures ranging from around 50 northeast to mid to upper 50s 
+southwest and along the coast are expected. High temperatures see a 
+more modest increase, from the upper 70s to around 80 Saturday to 
+around 80 across the majority of the forecast area on Sunday.
+/16
+
+LONG TERM...
+(Monday through Thursday)
+Issued at 400 AM CDT Thu Oct 20 2022
+
+An upper level shortwave trough moves east from the Rockies, 
+moving over the Tennessee River Valley and Southeast Tuesday into 
+Wednesday. The deterministic guidance varies, with the GFS 
+advertising a closed upper low becoming negatively tilted as it 
+move east of the Mississippi River, and the ECMWF a weakening 
+upper trough stretching east across these regions. The more 
+vigorous GFS solution is advertising a stronger cold front moving 
+east across the Southeast in response to the passing upper low, 
+whilst the ECMWF is advertising a weaker cold front sagging south 
+across the Southeast before stalling along the northern Gulf coast
+by Thursday. With the ensembles leaning towards the ECMWF 
+solution, the current forecast leans that direction. Temperatures 
+remain at or above seasonal norms through the period, with a 
+slight chance of showers and a few thunderstorms Monday night into
+Wednesday night. 
+/16
+
+MARINE...
+Issued at 400 AM CDT Thu Oct 20 2022
+
+No significant impacts are expected for the marine area through 
+the weekend. A light to moderate offshore flow will continue 
+through Friday, but possibly more variable near the coast this 
+afternoon. Flow then becomes more easterly Friday night and 
+Saturday before an onshore flow develops Saturday night through 
+Monday night, and gradually increases. Little change in seas 
+through the weekend, but seas build slightly during the early part
+of next week. Hazardous conditions for small craft could exist by
+early next week. /12 
+
+FIRE... 
+Issued at 400 AM CDT Thu Oct 20 2022
+
+Afternoon relative humidities drop into the 20-26 percent range over
+the area on Thursday, and may drop to around 25 percent over 
+eastern portions of south central Alabama on Friday. Wind 
+criteria for a Red Flag Warning will not be satisfied, though. 
+However, low relative humidities and dry fuels will persist, 
+resulting in continued fire weather concerns. /29/16
+
+&&
+
+.PRELIMINARY POINT TEMPS/POPS...
+Mobile      70  45  78  53  80  53  81  57 /   0   0   0   0   0   0   0   0 
+Pensacola   70  47  75  55  78  55  80  60 /   0   0   0   0   0   0   0   0 
+Destin      70  51  75  57  79  58  81  63 /   0   0   0   0   0   0   0   0 
+Evergreen   67  37  75  44  78  45  80  49 /   0   0   0   0   0   0   0   0 
+Waynesboro  65  40  75  48  77  48  77  52 /   0   0   0   0   0   0   0   0 
+Camden      65  38  74  46  76  45  77  49 /   0   0   0   0   0   0   0   0 
+Crestview   67  40  75  46  78  48  80  53 /   0   0   0   0   0   0   0   0 
+
+&&
+
+.MOB WATCHES/WARNINGS/ADVISORIES...
+AL...Freeze Warning until 8 AM CDT this morning for ALZ051>060-261-
+     262.
+
+     Frost Advisory until 8 AM CDT this morning for ALZ263-264.
+
+FL...Frost Advisory until 8 AM CDT this morning for FLZ201-203-205.
+
+MS...Freeze Warning until 8 AM CDT this morning for MSZ067-075-076-
+     078-079.
+
+GM...None.
+&&
+
+$$
+
+This product is also available on the web at:
+www.weather.gov/mob
+
+
+

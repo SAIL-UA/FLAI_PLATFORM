@@ -1,0 +1,139 @@
+813 
+FXUS64 KHUN 181121
+AFDHUN
+
+Area Forecast Discussion
+National Weather Service Huntsville AL
+621 AM CDT Sun Jun 18 2023
+
+...New AVIATION...
+
+.NEAR TERM...
+(Today)
+Issued at 337 AM CDT Sun Jun 18 2023
+
+Early morning satellite imagery shows low level moisture
+increasing from west to east across the area as a shortwave
+disturbance moves east across the Central Plains. High pressure
+located over the Ohio Valley will keep northeast flow in place
+through the remainder of the early morning, and dry conditions are
+expected through at least 7-8am. Some patchy fog may develop in
+and near river valleys, but have seen little evidence of this so
+far this morning. 
+
+The forecast for today remains one of lower confidence as a moist
+and moderately unstable airmass will develop over the 
+southeastern US, coupled with abnormally strong mid to synoptic 
+scale flow for this part of the country in mid-June. First, two
+pronounced thunderstorm complexes are currently tracking through
+Oklahoma and Arkansas this morning, and are expected to gradually
+weaken as they track east. Hi-res guidance has consistently shown
+at least one of these complexes entering the forecast area this
+morning and afternoon, but limited daytime heating will likely
+suppress thunderstorm maintenance at least west of I-65. The exact
+track of these complexes becomes important in terms of
+outflow/convergent boundaries that serve as a lifting mechanism
+for additional thunderstorms. The exact location and time for
+redevelopment along these boundaries is what leads us to a low
+confidence forecast in any strong/severe thunderstorms this 
+afternoon, as areas west of I-65 may be in an area of better sfc
+convergence but lower instability, whereas east of I-65 will have
+more time for sfc heating but be more limited in strong sfc
+convergence. Today will very much be a "watch and see" forecast as
+far as strong storms this afternoon, but we believe the greatest
+window for this will be later during the evening and overnight
+hours (more on this in the next section). Highs today will be
+similar to previous days, topping out near 90 degrees with
+increasing cloud cover. 
+
+&&
+
+.SHORT TERM...
+(Tonight through Wednesday)
+Issued at 337 AM CDT Sun Jun 18 2023
+
+By this evening, strong moisture advection will have taken place
+over portions of the SE, with sfc dewpoints reaching the upper
+60s/lower 70s. A moderate to strongly unstable airmass will
+confidently exist along and south of the I-20 corridor, but the
+amount of instability available over the local forecast area will
+largely depend on the aforementioned outflow/cold pool boundaries
+that may be harder to overcome this far north. The Storm 
+Prediction Center has placed the western half of the forecast 
+area in a Slight Risk (Level 2/5) where higher confidence in 
+airmass recovery exists ahead of the next complex of 
+thunderstorms. By this evening, additional redevelopment will 
+likely take place over eastern AR/northern MS. These may 
+initialize as semi-discrete or multicell clusters that eventually 
+congeal into linear/bowing segments farther east overnight. 
+
+Hi-res guidance offers several different solutions to how this 
+plays out, but there has been run to run consistency that a few of
+these storms could be strong/severe as they track into northwest 
+AL. Large hail and damaging winds will be the main severe weather 
+hazards with these storms, as well as the concern for localized 
+flooding as PWAT values climb between 1.8-2". With PWATs in the 
+90th percentile, expect efficient rain producers that could drop 
+an inch or more of rainfall rather quickly as they move east. 
+Doing our best to narrow down a timing window, it looks like 
+storms will move through the area beginning as early as 8pm and 
+ending as late as 4am. Will provide updated timing in the next
+forecast update.
+
+The shortwave responsible for the active weather will eventually
+be stalled over the lower OH River Valley and slowly meander south
+into the Tennessee Valley by Wednesday. This will keep additional
+rounds of showers and storms in the forecast through Wednesday,
+with the highest chances (60-80%) in the afternoon hours. Expect
+cooler high temperatures in the low to mid 80s each day with
+overnight lows in the upper 60s.
+
+&&
+
+.LONG TERM...
+(Wednesday night through Saturday)
+Issued at 337 AM CDT Sun Jun 18 2023
+
+The upper low will continue to shift south through Thursday before
+high pressure over the Atlantic forces a shift back to the north.
+The forecast area will remain in a moist airmass through the
+remainder of the long term period, keeping at least 40-50% rain
+and thunder chances each afternoon. Although large scale support
+for strong/severe storms will be lower in this time period, PWATs
+rising to 2" will continue to support efficient rain producers and
+will have to monitor for flooding in areas that are more heavily 
+impacted by thunderstorms. High temperatures will remain on the 
+cooler side of seasonal norms, and some locations across the high 
+terrain in northeast AL may struggle to make it out of the 70s on 
+Thursday. Overnight lows will be in the mid to upper 60s each 
+night. 
+
+&&
+
+.AVIATION...
+(12Z TAFS)
+Issued at 621 AM CDT Sun Jun 18 2023
+
+Chances for showers and storms will increase today and tonight,
+leading to periods of MVFR/IFR conditions during heavier storm
+activity. SHRA will be more scattered in nature during the day
+today before coverage increases overnight. Damaging winds and
+large hail could occur with these overnight storms. Have handled
+periods of thunderstorms with PROB30 groups for this update. 
+
+&&
+
+.HUN WATCHES/WARNINGS/ADVISORIES...
+AL...None.
+TN...None.
+&&
+
+$$
+
+NEAR TERM...25
+SHORT TERM....25
+LONG TERM....25
+AVIATION...25
+
+
+

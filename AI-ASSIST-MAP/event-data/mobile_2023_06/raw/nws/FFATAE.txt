@@ -1,0 +1,438 @@
+647 
+WGUS62 KTAE 140737
+FFATAE
+
+URGENT - IMMEDIATE BROADCAST REQUESTED
+Flood Watch
+National Weather Service Tallahassee FL
+237 AM CDT Wed Jun 14 2023
+
+ALZ065>069-FLZ007-009-011-GAZ120>131-142>148-155>161-141945-
+/O.NEW.KTAE.FA.A.0005.230614T0737Z-230617T0000Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Coffee-Dale-Henry-Geneva-Houston-North Walton-Holmes-Jackson-Quitman-
+Clay-Randolph-Calhoun-Terrell-Dougherty-Lee-Worth-Turner-Tift-Ben
+Hill-Irwin-Early-Miller-Baker-Mitchell-Colquitt-Cook-Berrien-
+Seminole-Decatur-Grady-Thomas-Brooks-Lowndes-Lanier-
+Including the cities of Cairo, Doverel, Moncrief, Keyton, Graves, 
+Graceville, Capel, Greggs, Sylvester, Malone, Williamsburg, Lockett 
+Crossing, Hoggard Mill, Mayhaw, Pecan, Ashburn, Cotton, 
+Donalsonville, Dothan, Laconte, Union, Ricks Place, Fairchild, 
+Abbeville, East Albany, Brooks Co A/P, Hawkinstown, Harding, Hacoda, 
+Geneva, Pine Valley, Argyle, Weber, Glendale, Alpine Heights, Clarks 
+Mill, Metcalf, Fitzgerald Municipal A/P, Berrien Co A/P, Forrester, 
+Moultrie Municipal A/P, Morgan, Quitman, Gordy, Red Rock, Beamon, 
+Barker Store, Nankin, Empress, Dawson Municipal A/P, Ganer, Gammage, 
+Cobb Crossroads, West Bainbridge, Little Hope, Pretoria, Browntown, 
+Palmyra, Dickey, Blue Springs, Grooverville, Cordrays Mill, Ausmac, 
+Coles, Dixie, Spence Airport, Headland, Cooktown, Barneyville, 
+Seminole State Park, Turner City, Elpino, Thomasville, Fort Rucker, 
+Boykin, Grady Co A/P, Yeomans, Mitchell Co A/P, Screamer, Leesburg, 
+Donaldsonville A/P, Arlington, Bonifay, Babcock, Lynn, Pelham, 
+Pasco, Fitzgerald, Milford, Pine Park, Irwinville, Blakely, Richter 
+Crossroads, Iveys Mill, Center Ridge, Cuba, Ocilla, Cottle, 
+Courthouse, Dill, Holmes County Airport, Walker, Davis Park, Moores 
+Crossroads, Westwood, Mabson, Teeterville, Logan Field Municipal 
+A/P, Decatur Co A/P, Abbeville Municipal A/P, Cuthbert, Geneva 
+Municipal A/P, Moultrie, Hatcher, Wire Bridge, Enterprise, 
+Cottonwood, New Hope, Albany, Cluster Springs, Headland Municipal 
+A/P, Dillon, Ozark, Shivers Mill, Edison, Isabella, Sunsweet, 
+Sneads, Ashford, De Funiak Spring Airport, Battens Crossroads, 
+Simsville, Leonia, Bagby State Park, Hartford, Colquitt, Asbury, 
+Nashville, Blackwell Field A/P, Crossroads, Days Crossroads, Worth, 
+Lakeland, Early Co A/P, Newton, Red Store Crossroads, Herod, Abba, 
+Branchville, Chula, Sylvester Airport, Steinham Store, Fadette, 
+Bellview, Peterson Hill, Massee, Bannockburn, Queensland, Hanover, 
+Jones Crossing, Lawrenceville, De Funiak Springs, Springvale, 
+Ashton, Blackwood, Centerville, Enterprise Municipal A/P, 
+Bainbridge, Springvale Station, Georgetown, Hobby, Beachton, Browns 
+Crossroads, Ewell, Commissary Hill, Camilla, Daleville, Tifton, 
+Dawson, Adel, Marianna, Southwest Ga Regional A/P, Bowens Mill, 
+Waterloo, Douglasville, Valdosta Regional Airport, Alfords, 
+Benevolence, Valdosta, Cook Co A/P, Riverturn, Fort Gaines, and 
+Elmodel Wma
+237 AM CDT Wed Jun 14 2023 /337 AM EDT Wed Jun 14 2023/
+
+...FLOOD WATCH IN EFFECT THROUGH FRIDAY EVENING...
+
+* WHAT...Flash Flooding caused by excessive rainfall is possible.
+
+* WHERE...Portions of southeast Alabama, Panhandle Florida and 
+  Georgia, including the following areas, in southeast Alabama, 
+  Coffee, Dale, Geneva, Henry and Houston. In Panhandle Florida, 
+  Holmes, Jackson and North Walton. In Georgia, Baker, Ben Hill, 
+  Berrien, Brooks, Calhoun, Clay, Colquitt, Cook, Decatur, 
+  Dougherty, Early, Grady, Irwin, Lanier, Lee, Lowndes, Miller, 
+  Mitchell, Quitman, Randolph, Seminole, Terrell, Thomas, Tift, 
+  Turner and Worth.
+
+* WHEN...Through Friday evening.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations. 
+  Flooding may occur in poor drainage and urban areas. Low-water 
+  crossings may be flooded.
+
+* ADDITIONAL DETAILS...
+  - Several inches of rainfall has already fallen in the past two
+    days over the watch area. Additional rainfall of 3 to 6
+    inches with locally higher amounts is forecast from today
+    through Friday.
+  - http://www.weather.gov/safety/flood
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+
+
+
+130 
+WGUS62 KTAE 142149
+FFATAE
+
+Flood Watch
+National Weather Service Tallahassee FL
+449 PM CDT Wed Jun 14 2023
+
+ALZ065>069-FLZ007-009-011-GAZ120>131-142>148-155>161-151500-
+/O.CON.KTAE.FA.A.0005.000000T0000Z-230617T0000Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Coffee-Dale-Henry-Geneva-Houston-North Walton-Holmes-Jackson-Quitman-
+Clay-Randolph-Calhoun-Terrell-Dougherty-Lee-Worth-Turner-Tift-Ben
+Hill-Irwin-Early-Miller-Baker-Mitchell-Colquitt-Cook-Berrien-
+Seminole-Decatur-Grady-Thomas-Brooks-Lowndes-Lanier-
+Including the cities of Coles, Hanover, Beamon, Capel, Crossroads, 
+Lawrenceville, Valdosta, Center Ridge, Jones Crossing, Red Rock, 
+Graceville, Courthouse, Leesburg, Early Co A/P, Teeterville, Shivers 
+Mill, Commissary Hill, Moncrief, Ozark, Morgan, Waterloo, 
+Williamsburg, Lynn, Camilla, Dickey, Metcalf, Abbeville Municipal 
+A/P, Battens Crossroads, Lockett Crossing, Bellview, Moores 
+Crossroads, Greggs, Ocilla, Grooverville, Abba, Benevolence, Fort 
+Gaines, Ashburn, Gammage, Little Hope, Bagby State Park, Union, 
+Bannockburn, Cook Co A/P, Headland, Cuthbert, Cooktown, Cotton, 
+Adel, Graves, Branchville, Cairo, Pelham, De Funiak Spring Airport, 
+Sylvester, Herod, Fitzgerald, Springvale Station, Ricks Place, 
+Albany, Tifton, Elpino, Edison, Daleville, Irwinville, Boykin, 
+Ganer, Newton, Seminole State Park, Decatur Co A/P, Glendale, 
+Westwood, Holmes County Airport, Walker, Moultrie Municipal A/P, 
+Centerville, Days Crossroads, Blue Springs, Harding, Hacoda, Browns 
+Crossroads, Blackwell Field A/P, Dothan, Ashford, Babcock, Iveys 
+Mill, Argyle, Isabella, Dawson, Malone, Palmyra, Mabson, Sylvester 
+Airport, Donaldsonville A/P, Hawkinstown, Elmodel Wma, Berrien Co 
+A/P, Peterson Hill, Geneva Municipal A/P, Leonia, Hoggard Mill, 
+Gordy, Marianna, Blackwood, East Albany, Worth, Pine Valley, Sneads, 
+Browntown, Quitman, Richter Crossroads, Bonifay, Donalsonville, 
+Riverturn, Weber, Georgetown, Logan Field Municipal A/P, Bainbridge, 
+Dill, Keyton, Headland Municipal A/P, Enterprise Municipal A/P, 
+Ewell, Mitchell Co A/P, Enterprise, Davis Park, Grady Co A/P, 
+Pretoria, Pine Park, Dixie, Dawson Municipal A/P, Springvale, 
+Cottonwood, Asbury, Hobby, De Funiak Springs, Cordrays Mill, 
+Simsville, Yeomans, Alpine Heights, Forrester, Nashville, Pasco, 
+Massee, Lakeland, Doverel, Wire Bridge, Screamer, Cottle, Pecan, 
+Sunsweet, Ashton, West Bainbridge, Cuba, Clarks Mill, Alfords, 
+Hartford, Ausmac, Colquitt, Nankin, Empress, Valdosta Regional 
+Airport, New Hope, Barker Store, Abbeville, Beachton, Turner City, 
+Douglasville, Mayhaw, Milford, Bowens Mill, Fort Rucker, 
+Barneyville, Queensland, Cobb Crossroads, Brooks Co A/P, Hatcher, 
+Dillon, Fitzgerald Municipal A/P, Fadette, Steinham Store, Cluster 
+Springs, Chula, Blakely, Spence Airport, Geneva, Arlington, 
+Southwest Ga Regional A/P, Thomasville, Laconte, Fairchild, 
+Moultrie, and Red Store Crossroads
+449 PM CDT Wed Jun 14 2023 /549 PM EDT Wed Jun 14 2023/
+
+...FLOOD WATCH REMAINS IN EFFECT THROUGH FRIDAY EVENING...
+
+* WHAT...Flash Flooding caused by excessive rainfall is possible.
+
+* WHERE...Portions of southeast Alabama, Panhandle Florida and 
+  Georgia, including the following areas, in southeast Alabama, 
+  Coffee, Dale, Geneva, Henry and Houston. In Panhandle Florida, 
+  Holmes, Jackson and North Walton. In Georgia, Baker, Ben Hill, 
+  Berrien, Brooks, Calhoun, Clay, Colquitt, Cook, Decatur, 
+  Dougherty, Early, Grady, Irwin, Lanier, Lee, Lowndes, Miller, 
+  Mitchell, Quitman, Randolph, Seminole, Terrell, Thomas, Tift, 
+  Turner and Worth.
+
+* WHEN...Through Friday evening.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations. 
+  Flooding may occur in poor drainage and urban areas. Low-water 
+  crossings may be flooded.
+
+* ADDITIONAL DETAILS...
+  - Several inches of rainfall has already fallen in the past two
+    days over the watch area. Additional rainfall of 3 to 6
+    inches with locally higher amounts is forecast from today
+    through Friday.
+  - http://www.weather.gov/safety/flood
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+EB
+
+
+
+
+696 
+WGUS62 KTAE 151852
+FFATAE
+
+URGENT - IMMEDIATE BROADCAST REQUESTED
+Flood Watch
+National Weather Service Tallahassee FL
+252 PM EDT Thu Jun 15 2023
+
+FLZ016>019-170000-
+/O.EXA.KTAE.FA.A.0005.000000T0000Z-230617T0000Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Gadsden-Leon-Inland Jefferson-Madison-
+Including the cities of Littman, Lovett, Dills, Wetumpka, Killearn 
+Estates, Jarrott, Maclay State Gardens, Chaires Crossroads, Capps, 
+Quincy, Killearn Lakes, Cherry Lake, Alma, Monticello, Hardin 
+Heights, Chaires, Pinetta, Hopewell, Bradfordville, Tallahassee, 
+Madison, Santa Clara, Hanson, Drifton, Quincy Airport, Capitola, 
+Festus, Chattahoochee, and Casa Blanco
+252 PM EDT Thu Jun 15 2023
+
+...FLOOD WATCH IN EFFECT THROUGH FRIDAY EVENING...
+
+* WHAT...Flooding caused by excessive rainfall is possible.
+
+* WHERE...A portion of Big Bend Florida, including the following 
+  areas, Gadsden, Inland Jefferson, Leon and Madison.
+
+* WHEN...Through Friday evening.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations. 
+  Flooding may occur in poor drainage and urban areas. Low-water 
+  crossings may be flooded.
+
+* ADDITIONAL DETAILS...
+  - Several inches of rainfall has already fallen in the past two
+    days over the watch area. Additional rainfall of 2 to 4
+    inches with locally higher amounts is forecast from today
+    through Friday.
+  - http://www.weather.gov/safety/flood
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+ALZ065>069-FLZ007-009-011-GAZ120>131-142>148-155>161-170000-
+/O.CON.KTAE.FA.A.0005.000000T0000Z-230617T0000Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Coffee-Dale-Henry-Geneva-Houston-North Walton-Holmes-Jackson-Quitman-
+Clay-Randolph-Calhoun-Terrell-Dougherty-Lee-Worth-Turner-Tift-Ben
+Hill-Irwin-Early-Miller-Baker-Mitchell-Colquitt-Cook-Berrien-
+Seminole-Decatur-Grady-Thomas-Brooks-Lowndes-Lanier-
+Including the cities of Barker Store, Blackwell Field A/P, Elpino, 
+Blue Springs, Jones Crossing, Days Crossroads, Bonifay, Coles, 
+Elmodel Wma, Capel, Cobb Crossroads, Cook Co A/P, Ozark, 
+Centerville, Fairchild, Dixie, Newton, Sylvester Airport, Dawson 
+Municipal A/P, Worth, Babcock, Grooverville, East Albany, Waterloo, 
+Ganer, Beachton, Nankin, Walker, Pretoria, Hobby, Grady Co A/P, 
+Benevolence, Sylvester, Tifton, Donalsonville, Nashville, Screamer, 
+Fadette, Cordrays Mill, Keyton, Ashford, Fort Gaines, Hawkinstown, 
+Alfords, Hoggard Mill, Donaldsonville A/P, Camilla, Mabson, Doverel, 
+Geneva, Alpine Heights, Chula, Ashton, Spence Airport, Berrien Co 
+A/P, New Hope, Massee, Quitman, Gammage, Teeterville, Leonia, 
+Hanover, Valdosta Regional Airport, Brooks Co A/P, Mayhaw, Laconte, 
+Steinham Store, Moultrie Municipal A/P, Enterprise Municipal A/P, 
+Lynn, Cairo, Red Rock, Simsville, Shivers Mill, Ocilla, West 
+Bainbridge, Geneva Municipal A/P, Commissary Hill, Yeomans, 
+Graceville, Beamon, Palmyra, Westwood, Cluster Springs, Holmes 
+County Airport, Bagby State Park, Irwinville, Mitchell Co A/P, 
+Browns Crossroads, Boykin, Thomasville, Abbeville, Forrester, 
+Georgetown, Edison, Cuthbert, Enterprise, Douglasville, Ricks Place, 
+Union, Clarks Mill, Malone, Marianna, Moultrie, Graves, Ausmac, 
+Hatcher, Bainbridge, Battens Crossroads, Ashburn, Cottle, De Funiak 
+Spring Airport, Milford, Dawson, Sunsweet, Pasco, Cotton, Valdosta, 
+Bowens Mill, Early Co A/P, Moncrief, Lockett Crossing, Lakeland, 
+Pecan, Gordy, Southwest Ga Regional A/P, Empress, Barneyville, 
+Bellview, Riverturn, Pelham, Abba, Fitzgerald Municipal A/P, 
+Williamsburg, Davis Park, Blakely, Pine Valley, Hacoda, Ewell, 
+Fitzgerald, Greggs, Glendale, Little Hope, Albany, Lawrenceville, 
+Leesburg, Pine Park, Asbury, Cooktown, Courthouse, Logan Field 
+Municipal A/P, Arlington, Peterson Hill, Colquitt, Fort Rucker, 
+Springvale Station, Bannockburn, Seminole State Park, Red Store 
+Crossroads, Center Ridge, De Funiak Springs, Richter Crossroads, 
+Crossroads, Decatur Co A/P, Cottonwood, Iveys Mill, Cuba, Dillon, 
+Metcalf, Headland, Headland Municipal A/P, Dothan, Blackwood, 
+Browntown, Adel, Hartford, Dickey, Springvale, Harding, Wire Bridge, 
+Queensland, Argyle, Herod, Sneads, Daleville, Morgan, Moores 
+Crossroads, Turner City, Weber, Branchville, Dill, Abbeville 
+Municipal A/P, and Isabella
+152 PM CDT Thu Jun 15 2023 /252 PM EDT Thu Jun 15 2023/
+
+...FLOOD WATCH REMAINS IN EFFECT THROUGH FRIDAY EVENING...
+
+* WHAT...Flooding caused by excessive rainfall continues to be 
+  possible.
+
+* WHERE...Portions of southeast Alabama, Panhandle Florida and 
+  Georgia, including the following areas, in southeast Alabama, 
+  Coffee, Dale, Geneva, Henry and Houston. In Panhandle Florida, 
+  Holmes, Jackson and North Walton. In Georgia, Baker, Ben Hill, 
+  Berrien, Brooks, Calhoun, Clay, Colquitt, Cook, Decatur, 
+  Dougherty, Early, Grady, Irwin, Lanier, Lee, Lowndes, Miller, 
+  Mitchell, Quitman, Randolph, Seminole, Terrell, Thomas, Tift, 
+  Turner and Worth.
+
+* WHEN...Through Friday evening.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations. 
+  Flooding may occur in poor drainage and urban areas. Low-water 
+  crossings may be flooded.
+
+* ADDITIONAL DETAILS...
+  - Several inches of rainfall has already fallen in the past two
+    days over the watch area. Additional rainfall of 2 to 4
+    inches with locally higher amounts is forecast from today
+    through Friday.
+  - http://www.weather.gov/safety/flood
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+PC
+
+
+
+
+638 
+WGUS62 KTAE 170910
+FFATAE
+
+URGENT - IMMEDIATE BROADCAST REQUESTED
+Flood Watch
+National Weather Service Tallahassee FL
+410 AM CDT Sat Jun 17 2023
+
+ALZ065>069-FLZ007-009-011-016>019-027>029-034-118-127-128-134-
+GAZ120>131-142>148-155>161-171715-
+/O.NEW.KTAE.FA.A.0006.230617T0910Z-230618T0300Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Coffee-Dale-Henry-Geneva-Houston-North Walton-Holmes-Jackson-Gadsden-
+Leon-Inland Jefferson-Madison-Inland Wakulla-Inland Taylor-Lafayette-
+Inland Dixie-Coastal Jefferson-Coastal Wakulla-Coastal Taylor-
+Coastal Dixie-Quitman-Clay-Randolph-Calhoun-Terrell-Dougherty-Lee-
+Worth-Turner-Tift-Ben Hill-Irwin-Early-Miller-Baker-Mitchell-
+Colquitt-Cook-Berrien-Seminole-Decatur-Grady-Thomas-Brooks-Lowndes-
+Lanier-
+Including the cities of Barker Store, Glendale, Sylvester Airport, 
+Ewell, Irwinville, Alma, Adams Beach, Richter Crossroads, Capitola, 
+Drifton, Lovett, Bradfordville, Leesburg, Hanson, Dill, Bannockburn, 
+Williamsburg, Cooks Hammock, Alfords, Old Town, Cooktown, De Funiak 
+Spring Airport, Wetumpka, Edison, Ausmac, Hoggard Mill, Hobby, 
+Morgan, Capps, Harding, Pine Valley, Santa Clara, Little Hope, 
+Lawrenceville, Dillon, New Hope, Port Leon, Jones Crossing, Peterson 
+Hill, Queensland, Saint Marks, Cherry Lake, Springvale, Sopchoppy, 
+Jena, Cedar Island, Graceville, Pinetta, Fenholloway, Capel, Albany, 
+Enterprise, Union, Asbury, Cross City Airport, Pecan, Pelham, 
+Cluster Springs, Festus, Colquitt, Riverturn, Screamer, Westwood, 
+Mitchell Co A/P, Elpino, Turner City, Ganer, Arlington, 
+Donalsonville, Courthouse, Dothan, Daleville, Ozark, Cuba, Bucell 
+Junction, Ashton, Douglasville, Red Store Crossroads, Shivers Mill, 
+Bainbridge, Grady Co A/P, Fitzgerald Municipal A/P, Greggs, Decatur 
+Co A/P, Babcock, Quincy, Mayhaw, Howell Place, Yeomans, Blackwell 
+Field A/P, Chula, Madison, Hines, Cotton, Malone, Leonia, Cobb 
+Crossroads, Pretoria, Wakulla Springs, Worth, Headland, Battens 
+Crossroads, Cook Co A/P, Doverel, Georgetown, Hartford, Alpine 
+Heights, Littman, Waterloo, Iveys Mill, Moncrief, Econfina, 
+Fairchild, Moores Crossroads, Red Rock, Dickey, Athena, Cottonwood, 
+Springvale Station, Browns Crossroads, Palmyra, East Albany, 
+Ashburn, Moultrie, Davis Park, Tifton, Dawson Municipal A/P, Dawson, 
+Keyton, Days Crossroads, Boykin, Tallahassee, Dills, Hardin Heights, 
+Abbeville, Jarrott, Ocilla, Abbeville Municipal A/P, Shired Island, 
+Nashville, Bonifay, Medart, Clarks Mill, Yellow Jacket, Berrien Co 
+A/P, Beachton, Blakely, Lakeland, Fish Creek, Herod, Moultrie 
+Municipal A/P, Quincy Airport, Simsville, Buckville, Spence Airport, 
+Ricks Place, Branchville, Barneyville, Cairo, Sneads, Mabson, 
+Chaires, Valdosta Regional Airport, Enterprise Municipal A/P, Geneva 
+Municipal A/P, Dekle Beach, Benevolence, Sylvester, Cottle, Perry, 
+Fadette, Buckhorn, Hanover, Brooks Co A/P, Crossroads, Bagby State 
+Park, Metcalf, Teeterville, Valdosta, Day, Casa Blanco, Laconte, 
+Killearn Lakes, Geneva, Blue Springs, Mayo, Quitman, Suwannee, 
+Steinham Store, Headland Municipal A/P, Cross City, Cordrays Mill, 
+Carbur, Horseshoe Beach, Donaldsonville A/P, Panacea, Bellview, 
+Blackwood, Lynn, Cuthbert, Beamon, Camilla, Hatcher, Graves, Elmodel 
+Wma, Midway, Empress, Cabbage Grove, Marianna, Isabella, 
+Chattahoochee, Weber, Fitzgerald, Hilliardville, Wire Bridge, 
+Forrester, Gordy, Pasco, Logan Field Municipal A/P, Walker, Coles, 
+Thomasville, Milford, Boyd, West Bainbridge, Maclay State Gardens, 
+Centerville, Holmes County Airport, Browntown, Adel, Southwest Ga 
+Regional A/P, Lockett Crossing, Jonesboro, Ashford, Hopewell, 
+Gammage, Newton, Monticello, Dixie, Early Co A/P, De Funiak Springs, 
+Commissary Hill, Grooverville, Massee, Hawkinstown, Center Ridge, 
+Chaires Crossroads, Pine Park, Sunsweet, Nankin, Seminole State 
+Park, Bowens Mill, Bethel, Fort Gaines, Fort Rucker, Hacoda, 
+Killearn Estates, Argyle, and Abba
+410 AM CDT Sat Jun 17 2023 /510 AM EDT Sat Jun 17 2023/
+
+...FLOOD WATCH IN EFFECT THROUGH THIS EVENING...
+
+* WHAT...Flooding caused by excessive rainfall is possible.
+
+* WHERE...Portions of southeast Alabama, Florida and Georgia, 
+  including the following areas, in southeast Alabama, Coffee, Dale, 
+  Geneva, Henry and Houston. In Florida, Coastal Dixie, Coastal 
+  Jefferson, Coastal Taylor, Coastal Wakulla, Gadsden, Holmes, 
+  Inland Dixie, Inland Jefferson, Inland Taylor, Inland Wakulla, 
+  Jackson, Lafayette, Leon, Madison and North Walton. In Georgia, 
+  Baker, Ben Hill, Berrien, Brooks, Calhoun, Clay, Colquitt, Cook, 
+  Decatur, Dougherty, Early, Grady, Irwin, Lanier, Lee, Lowndes, 
+  Miller, Mitchell, Quitman, Randolph, Seminole, Terrell, Thomas, 
+  Tift, Turner and Worth.
+
+* WHEN...Through this evening.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations.
+
+* ADDITIONAL DETAILS...
+  - http://www.weather.gov/safety/flood
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+BAS
+
+

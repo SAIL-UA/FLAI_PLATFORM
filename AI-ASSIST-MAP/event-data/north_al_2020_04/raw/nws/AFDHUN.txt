@@ -1,0 +1,157 @@
+339 
+FXUS64 KHUN 111107
+AFDHUN
+
+Area Forecast Discussion
+National Weather Service Huntsville AL
+607 AM CDT Sat Apr 11 2020
+
+.UPDATE...
+For 12Z TAFS.
+
+&&
+
+.NEAR TERM...(Today)
+Issued at 311 AM CDT Sat Apr 11 2020
+
+High pressure over the Southeast will quickly exit the region today.
+As it moves off to the east, we will start to see increasing
+southerly winds later this morning. It will be noticeably breezy
+today, but not significant, and the southerly flow will help to
+advect warmer temperatures into the Tennessee Valley. This will bring
+high temperatures today up to near 70 degrees. We will also start to
+see increasing high clouds this afternoon with the moisture also
+being advected into the region from the southerly flow. 
+
+.SHORT TERM...(Tonight through Monday night)
+Issued at 311 AM CDT Sat Apr 11 2020
+
+Active weather is expected, with a potentially significant severe
+weather outbreak possible on Sunday. All modes of severe weather are
+possible with storms that develop. 
+
+Right now the low pressure system of interest is situated over
+southern California, with a secondary wave over the Rockies in
+northern Mexico and far western Texas. This secondary wave ahead of 
+the main trough will come across the Tennessee Valley late Saturday 
+night into early Sunday morning. This will play a major role in how 
+much we destabilize and the positioning of the warm front for the 
+potentially severe activity later in the day. Right now our high-res 
+models are not in great agreement on the placement of the MCS that 
+develops along this wave. General consensus is that it will move 
+through somewhere between Northern Alabama and Tennessee. The latest 
+GFS run as well as the NAM try to pull this system more into 
+Tennessee, centered over Tennessee. Wherever this MCS rolls through 
+will likely see moderate rainfall and elevated thunderstorms (rooted 
+in instability above a stable layer near the surface). The stable 
+layer near the surface will inhibit much of a wind threat from these 
+storms, though hail can't be ruled out. The rain that falls with this
+system will help to keep temperatures cooler and perhaps hold the 
+warm front mostly south of this area. Cloud contamination could also 
+inhibit severe potential in this area if skies don't completely clear
+out before the next, stronger wave arrives. 
+
+The next wave to watch is the more dynamic upper-level trough that
+swings through Sunday afternoon/evening. High-res models show
+potentially two rounds of strong storms, with a first round during
+the afternoon hours and a second wave moving through during the late
+afternoon through the evening hours. These rounds are where
+destabilization will be key as well as how far north the warm front
+actually lifts. With round after round of showers and storms, we may
+not get enough clearing north of the Tennessee River to have as much
+of a severe threat as areas south. This seems to be in agreement 
+with the thoughts by the Storm Prediction Center with their updated 
+Day 2 Convective Outlook. This does NOT mean we won't see strong 
+storms all the way up into southern Middle Tennessee. It just means 
+there may be more instability to work with south of the Tennessee 
+River. Low-level shear, on the other hand, is tremendous across our 
+entire forecast area. This is what organizes storms and makes any 
+storms that develop stronger. It's the combination/balance of 
+instability, shear, and a strong lifting mechanism that makes storms 
+severe. What may help with the severe potential despite the lesser 
+amount of instability across far northern Alabama and southern Middle
+Tennessee would be enhanced vertical motions due to upper-level jet 
+coupling occurring aloft. 
+
+In general, our thoughts right now based on high-res models would 
+suggest the first round develops along the lifting warm-front and 
+will likely be more of a line feature. With ample shear in place, 
+there is the potential for severe storms embedded in this line, but 
+it probably won't be the biggest threat for the day. That will 
+probably lay with the second round that moves through during the late
+afternoon/evening hours after we have had a chance to advect in
+higher dew points as well as maybe some sky clearing which will help
+to destabilize the region. This line looks to develop as discrete 
+supercells over eastern Mississippi and may merge more into a line 
+across northern Alabama. This will probably be when we will have our 
+best chance for tornadoes, large hail, and damaging winds.
+
+Overall, there is still a lot of uncertainty in the details of the
+forecast for Sunday. We will have to watch where the MCS develops in
+the morning, how far north the warm front lifts with clearing for
+better destabilization, and then how the modes of convection hash
+out. As of now, in our forecast all modes of severe weather are in
+play. Make sure you have plans in place NOW for what you need to do 
+in the event of a Severe Thunderstorm or Tornado Warning. Just a
+reminder, straight-line winds can do nearly as much damage as a
+tornado. Be weather aware throughout the day on Sunday. 
+
+For Monday, we will be behind the front with cool, northerly flow
+again bringing temperatures back down well below normal for this time
+of year. Though we will have clearing skies, highs will only reach
+into the mid-60s and drop down into the upper 30s to low 40s
+overnight Monday night.
+
+.LONG TERM...(Monday night through Friday)
+Issued at 311 AM CDT Sat Apr 11 2020
+
+Not much change since yesterday on overall forecast for next week. An
+upper trough axis (part of the larger scale continental circulation)
+will arrive Tuesday night into early Wednesday. With the main frontal
+boundary well to our south and southeast, any precipitation from this
+wave will be generated in mid levels. Suggested model blends continue
+to forecast a low PoP of -RA or -SHRA with this. High pressure then
+follows behind provide two chilly mornings in the m-u30s with
+possible frost. By late Thursday night into Friday, the high will be
+off the southeast coast and enable southerly flow and modest warm 
+advection to take shape. After highs in the u50s-l60s Tue-Wed, 60s 
+Thu, they may top 70 by Friday.
+
+&&
+
+.AVIATION...(For the 12Z TAFS through 12Z Sunday morning)
+Issued at 607 AM CDT Sat Apr 11 2020
+
+VFR conditions through the day today. Calm winds this morning will
+gradually increase out of the SSE to around 7-8 kt later this
+morning. Will see increasing high clouds starting this afternoon as a
+system approaches from the west. Clouds will gradually lower through
+the evening hours, with showers and thunderstorms possible Sunday
+morning moving into NW alabama after 06Z and progressing eastward.
+Small hail is possible with stronger thunderstorms Sunday morning.
+Better potential for significant severe weather Sunday afternoon and
+evening.
+
+
+&&
+
+.HUN WATCHES/WARNINGS/ADVISORIES...
+AL...Frost Advisory until 8 AM CDT this morning for ALZ001>010-016.
+
+TN...Frost Advisory until 8 AM CDT this morning for TNZ076-096-097.
+
+&&
+
+$$
+
+NEAR TERM...McCoy
+SHORT TERM...McCoy
+LONG TERM...17
+AVIATION...McCoy
+
+
+For more information please visit our website 
+at weather.gov/huntsville.
+
+
+

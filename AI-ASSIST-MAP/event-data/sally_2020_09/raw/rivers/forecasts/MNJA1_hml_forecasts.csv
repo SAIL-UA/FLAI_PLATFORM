@@ -1,0 +1,22 @@
+station,issued[UTC],primaryname,primaryunits,secondaryname,secondaryunits,forecast_valid[UTC],primary_value,secondary_value
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-15 06:00,2.2,0.611
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-15 12:00,2.2,0.611
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-15 18:00,2.2,0.611
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-16 00:00,2.2,0.611
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-16 06:00,2.3,0.649
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-16 12:00,2.6,0.769
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-16 18:00,4.7,1.69
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-17 00:00,10.3,4.53
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-17 06:00,12.3,5.65
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-17 12:00,12.5,5.77
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-17 18:00,13.0,6.06
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-18 00:00,14.1,6.7
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-18 06:00,16.5,8.15
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-18 12:00,20.4,10.6
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-18 18:00,21.8,11.5
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-19 00:00,22.2,11.8
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-19 00:00,22.2,11.8
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-19 06:00,21.1,11.1
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-19 12:00,16.4,8.09
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-19 18:00,14.3,6.82
+MNJA1,2020-09-15 01:00,Stage,ft,Flow,kcfs,2020-09-20 00:00,12.3,5.65

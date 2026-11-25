@@ -1,0 +1,156 @@
+122 
+FXUS62 KTAE 110949
+AFDTAE
+
+Area Forecast Discussion
+National Weather Service Tallahassee FL
+549 AM EDT Sat Apr 11 2020
+
+...SEVERE STORMS LIKELY SUNDAY NIGHT INTO MONDAY...
+
+.AVIATION...
+[Through 12Z Sunday]
+
+VFR conditions expected through almost the end of the TAF period
+where CIGS of 1500-2500ft are likely at all sites. Winds remain
+less than 10kts and gradually shift from northerly to southerly by
+this afternoon. 
+
+&&
+
+.PREV DISCUSSION [323 AM EDT]...
+
+.NEAR TERM [Today Through Tonight]...
+
+Near zonal flow loft with broad surface high pressure keeps the area 
+dry today with temps slightly warmer than yesterday, in the upper 
+70s to lower 80s. Winds start to shift south-southeasterly tonight, 
+ushering in more moisture and higher dew points. We should see some 
+high clouds streaming in today ahead of the next upper low but low 
+level cloudiness won't impact the area until early Sunday morning. 
+Due to the slow moisture return, the fact a warm front will be well 
+to our south and little to no lift, we have significantly reduced 
+POPs for Sat night to near zero. We left in isolated pops coming 
+into the far NW zones by 12z Sunday. Lows will be able to warm into 
+the upper 50s to lower 60s.
+
+
+.SHORT TERM [Sunday through Monday]...
+
+The aforementioned warm front is forecast to lift north of our CWA
+Sunday as a surface low and associated cold front move east across
+the Southern Plains. Once in the warm sector on Sunday, expect 
+windy conditions with gusts over 40 mph at times as the pressure 
+gradient tightens between surface high pressure off the SE U.S. 
+coast and the low pressure system advancing eastward through the 
+Lower Mississippi Valley. Thus, expect a wind advisory to be 
+issued for Sunday. Ahead of the cold front a squall line will 
+develop and models are now in better agreement on timing this 
+feature entering and moving across our FA bringing with it the 
+threat for severe weather. The squall line should enter our 
+southeast Alabama and western Florida Panhandle zones around 
+midnight EDT and gradually move eastward to a line roughly from 
+Tifton GA southwest to near Tallahassee and then on to 
+Apalachicola around daybreak Monday. It will then move through 
+the remainder of our CWA by either late Monday morning or early 
+afternoon. 
+
+SPC's convective outlooks for the Sun-Mon period has changed very
+little and show our entire CWA in either a slight or enhanced risk
+for severe weather. The greatest severe threat along and just
+ahead of the squall line will be damaging thunderstorm winds and
+possibly a few tornadoes. Since this will mostly be an overnight
+event, you should prepare for a way to wake yourself up should a 
+warning be issued at your location.  
+
+In addition to the windy non-thunderstorm conditions on Sunday and
+the severe weather threat, other concerns include rip currents/high
+surf along the coast, and the potential for minor to moderate 
+coastal flooding along Apalachee Bay for the Sunday afternoon/evening
+high tide.
+
+
+.LONG TERM [Monday Night Through Saturday]...
+
+The cold front is forecast to stall just to the east and south of 
+our FA by Monday night. However, models show a few areas of low 
+pressure developing on the boundary keeping rain chances in the 
+forecast at least through Wednesday before surface high pressure 
+builds down from the north shunting the front and moisture further 
+to the south and east. Overall, temperatures will not stray too far 
+from seasonal levels.
+
+
+.MARINE...
+
+Light to moderate winds with low seas today will gradually
+increase to advisory levels on Sunday with occasional gusts 
+possibly as high as gale force Sunday and Sunday night as a strong
+cold front approaches and moves across the local waters. Strong 
+to severe thunderstorms are expected out ahead of the front. Winds
+and seas will diminish by Tuesday.
+
+
+.FIRE WEATHER...
+
+Dry weather continues today with critically low RH values dropping 
+to around 20-24% by this afternoon. Winds remain less than 10 MPH 
+today but shift to the south and really increase through Sunday. 
+Transport winds and 20ft winds could be as high as 40 MPH Sunday 
+afternoon. This will cause dispersion values to be well over 75. 
+Most of Sunday should be dry although a few showers and 
+thunderstorms are possible in western areas. A line of severe storms 
+is expected Sunday night. No fog is expected.
+
+
+.HYDROLOGY...
+
+A couple opportunities for precipitation over the next week. The
+first will be with a dynamic storm system Sunday into Monday. 
+Forecast rainfall amounts have decreased with this system, mainly 
+1-2 inches across the hydrologic service area. The second system 
+is centered on mid-week, with considerable uncertainty in amounts,
+potentially up to 2 inches. Overall, river flooding potential 
+remains low given the expected rainfall.
+
+
+.SPOTTER INFORMATION STATEMENT...
+
+Spotter activation is not requested. However, spotters are always
+encouraged to safely report significant weather conditions when they
+occur (while following all local, state, and CDC guidelines) by
+calling the office or tweeting us @NWSTallahassee.
+
+&&
+
+.PRELIMINARY POINT TEMPS/POPS...
+
+Tallahassee   79  61  84  68  85 /   0  10  10  90  40 
+Panama City   77  67  81  70  81 /   0  10  10  90  20 
+Dothan        76  58  84  67  82 /   0  10  30  90  10 
+Albany        77  59  83  69  83 /   0  20  30  90  10 
+Valdosta      79  61  86  69  82 /   0  10  10  80  70 
+Cross City    82  65  88  70  81 /   0   0  10  40  80 
+Apalachicola  73  67  79  70  80 /   0  10  10  90  50 
+
+&&
+
+.TAE WATCHES/WARNINGS/ADVISORIES...
+FL...None.
+GA...None.
+AL...None.
+GM...None.
+&&
+
+$$
+
+NEAR TERM...LN
+SHORT TERM...Barry
+LONG TERM...Barry
+AVIATION...LN
+MARINE...Barry
+FIRE WEATHER...LN
+HYDROLOGY...LF
+
+
+

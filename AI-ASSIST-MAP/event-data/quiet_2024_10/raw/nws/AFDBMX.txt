@@ -1,0 +1,128 @@
+960 
+FXUS64 KBMX 151133
+AFDBMX
+
+Area Forecast Discussion
+National Weather Service Birmingham AL
+633 AM CDT Tue Oct 15 2024
+
+...New AVIATION...
+
+.SHORT TERM...
+(Today through Wednesday)
+Issued at 319 AM CDT TUE OCT 15 2024
+
+This AM, a cold front is stretched across the gulf coast with 
+surface ridging across E Conus and much colder air across C AL. This 
+colder air will get reinforced this evening as a stronger ridge 
+spreads SWD across the ERN 2/3 of the US. Some tighter surface 
+pressure gradients across C AL this evening will result in winds 
+picking up instead of relaxing with some gusts noted as well. While 
+no rain is expected with this dry airmass, some off/on clouds 
+could scape the area through tonight. This system will help our 
+temperatures cool even further tonight as a 1032mb ridge center 
+sinks into the KS/OK/MO area with NRLY flow into AL. Lows are 
+expected to be 4-6 degrees colder tonight than this AM. After a 
+crisp morning of the upper 30s to mid 40s, Wednesday will be sunny
+with subsidence ruling the day. Look for the lowest high temps 
+this week on Wednesday topping out in the lower to mid 60s.
+
+Now for any hazards...while our airmass is very dry this afternoon, 
+our winds don't become elevated until this evening when our humidity 
+values increase. So our fire danger parameters don't line up right 
+for any red flags for this afternoon. In addition, for tonight while 
+we will see colder temperatures than this AM they may not be cold 
+enough, and the winds should stay up some. So thinking the 
+probability for frost will be low across the NRN areas that are 
+going into the upper 30s by morning. The better frost chances should 
+hold off until Wednesday night with lighter winds and even colder 
+temps expected.
+
+08
+
+&&
+
+.LONG TERM...
+(Wednesday night through next Monday)
+Issued at 319 AM CDT TUE OCT 15 2024
+
+Following yet another reinforcing shot of dry, Continental Polar air 
+during the day on Wednesday, that will set the stage for the coldest 
+temperatures observed so far this season by daybreak Thursday. Ideal 
+radiational cooling conditions will set up as the surface ridge 
+centers just off to our north. The boundary layer should easily 
+decouple with temperatures dropping into the low to mid 30s across 
+the northern half of Central Alabama with dry surface conditions. A 
+few spots could briefly drop down close to the freezing mark in the 
+sheltered valleys in the far northeast counties. Frost formation is 
+expected in these locations, and a Frost Advisory will need to be 
+issued over the next 24 hours. As the longwave trough and closed low 
+exits off the Eastern Seaboard by Thursday, upper level heights 
+begin to rise and the surface airmass will begin to moderate. High 
+temperatures will increase from the upper 60s on Thursday to near 80 
+degrees by Sunday as a sprawling 500mb ridge develops over the 
+eastern CONUS. With the airmass staying dry and very low soil 
+moisture, we can expect a pronounced diurnal curve on the order of
+25 to 35 degrees each day with chilly overnight lows and warm
+afternoon highs. Our dry spell is showing no signs of letting up 
+anytime soon, with zero rain chances continuing through at least 
+the next seven to ten days.
+
+56/GDG
+
+&&
+
+.AVIATION...
+(12Z TAFS)
+Issued at 630 AM CDT TUE OCT 15 2024
+
+VFR TAFs are expected for the 24 hour forecast. There will be some
+VFR cigs (7-15kft) moving across today ahead of a reinforcing cold
+airmass tonight. Look for light/variable to near calm winds now 
+through the morning. During the afternoon gradients tighten with 
+NRLY winds increasing. Some gusts are possible for this evening,
+but begin to taper off after 6z.  
+
+08
+
+&&
+
+.FIRE WEATHER...
+
+Fire weather conditions will need to be closely monitored through
+the forecast period. Another shot of dry air will filter 
+southward today, with minimum RH values dropping between 25 and 30
+percent areawide during the afternoon. 20ft winds will increase 
+between 10 and 15mph, but will be highest during the evening 
+hours today when minimum RH values increase over 40 percent. 
+Therefore, Red Flag conditions are not expected, but KBDI values 
+will continue to run on the high end with very dry soil conditions.
+20ft winds will be lighter on Wednesday, but minimum RH values 
+will drop between 25 and 30 percent areawide once again.
+
+&&
+
+.PRELIMINARY POINT TEMPS/POPS...
+Gadsden     69  38  62  34 /   0   0   0   0 
+Anniston    69  38  62  35 /   0   0   0   0 
+Birmingham  70  41  62  38 /   0   0   0   0 
+Tuscaloosa  73  41  64  37 /   0   0   0   0 
+Calera      73  43  64  40 /   0   0   0   0 
+Auburn      73  43  63  39 /   0   0   0   0 
+Montgomery  76  43  65  39 /   0   0   0   0 
+Troy        76  44  65  39 /   0   0   0   0 
+
+&&
+
+.BMX WATCHES/WARNINGS/ADVISORIES...
+None.
+&&
+
+$$
+
+SHORT TERM...08
+LONG TERM....56/GDG
+AVIATION...08
+
+
+

@@ -1,0 +1,107 @@
+510 
+FXUS64 KMOB 151127
+AFDMOB
+
+Area Forecast Discussion
+National Weather Service Mobile AL
+627 AM CDT Tue Oct 15 2024
+
+...New AVIATION...
+
+.AVIATION...
+(12Z TAFS)
+Issued at 627 AM CDT Tue Oct 15 2024
+
+VFR to MVFR conditions expected through the day with VFR
+conditions prevailing tonight. Northerly winds increase this 
+evening and overnight. /13
+
+&&
+
+.PREV DISCUSSION... /issued 423 AM CDT Tue Oct 15 2024/ 
+
+..New NEAR TERM, SHORT TERM, LONG TERM, MARINE...
+
+NEAR TERM...
+(Now through Wednesday night)
+Issued at 420 AM CDT Tue Oct 15 2024
+
+A large upper level trough will amplify over the eastern states 
+through midweek. This will push the front currently located near 
+the coast well offshore by tonight. A surge of cool, dry air will 
+move into the area today into tonight as sfc high pressure builds 
+into the area. No precip is expected as the atmosphere remains 
+very dry. Highs today will generally be in the upper 70s and low 
+80s. Lows tonight will fall into the low to mid 40s inland to low 
+50s along the coast. Highs on Wednesday will be much cooler, in 
+the mid and upper 60s. Lows Wednesday night will be in the upper 
+30s and low 40s inland to mid and upper 40s along the coast. /13 
+
+SHORT THROUGH LONG TERMS... 
+(Thursday through Monday) 
+Issued at 420 AM CDT Tue Oct 15 2024
+
+An upper level ridge shifts over the eastern Conus in the wake of an 
+exiting upper level shortwave trough, with an embedded weak upper 
+trough remaining over the Southeast. Another ridge building over the 
+Plains over the weekend shifts east to over the eastern Conus into 
+the coming week, maintaining upper level high pressure over the 
+Southeast and keeping high temperatures above seasonable norms. 
+Surface high pressure that has moved over the Ohio River Valley 
+continues to shift east through the weekend into the coming week, 
+with surface winds over the forecast area shifting between 
+northeasterly and easterly. A tight pressure gradient is maintained 
+over the Gulf of Mexico, with a series of surface troughs over the 
+southern Gulf help to maintain the tighter gradient. The airmass 
+over the forecast area and nearby remains dry, with a dry forecast 
+indicated. High temperatures in upper 60s to low 70s on Thursday 
+rise into the upper 70s to low 80s by Monday. Low temperatures 
+ranging from around 40 to near 50 Thursday night rise into the 50s 
+by Monday night.
+
+The tighter pressure gradient over the Gulf combined with the 
+easterly direction at times will bring an increase in swell on area 
+beaches and an increase in the rip risk to moderate to strong 
+through the weekend.
+/16
+
+MARINE...
+Issued at 420 AM CDT Tue Oct 15 2024
+
+A strong offshore flow will develop tonight in the wake of a cold 
+front continuing through Wednesday night. A moderate to occasionally 
+strong easterly flow develops on Thursday and continues through the 
+end of the week as high pressure moves north of the area. /13
+
+&&
+
+.PRELIMINARY POINT TEMPS/POPS...
+Mobile      81  50  68  44  71  47  74  51 /   0   0   0   0   0   0   0   0 
+Pensacola   78  53  69  49  70  51  74  56 /   0   0   0   0   0   0   0   0 
+Destin      80  55  70  50  72  52  75  58 /   0   0   0   0   0   0   0   0 
+Evergreen   80  44  67  38  70  40  74  46 /   0   0   0   0   0   0   0   0 
+Waynesboro  80  44  67  39  69  40  74  45 /   0   0   0   0   0   0   0   0 
+Camden      76  43  65  38  68  39  71  44 /   0   0   0   0   0   0   0   0 
+Crestview   81  47  69  39  71  41  74  48 /   0   0   0   0   0   0   0   0 
+
+&&
+
+.MOB WATCHES/WARNINGS/ADVISORIES...
+AL...None.
+FL...None.
+MS...None.
+GM...Small Craft Advisory from 1 AM to 1 PM CDT Wednesday for 
+     GMZ630>632.
+
+     Small Craft Advisory from 1 AM Wednesday to 10 AM CDT Thursday 
+     for GMZ650-655-670-675.
+
+&&
+
+$$
+
+This product is also available on the web at:
+www.weather.gov/mob
+
+
+

@@ -1,0 +1,166 @@
+659 
+FXUS62 KTAE 161041
+AFDTAE
+
+Area Forecast Discussion
+National Weather Service Tallahassee FL
+641 AM EDT Tue Mar 16 2021
+
+.AVIATION...
+[Through 12Z Wednesday]
+
+Fog is very patchy this morning but clouds are very low with IFR and 
+LIFR conditions at TLH, ECP and DHN. Conditions will improve in the 
+mid morning hours and VFR conditions will return by early afternoon. 
+Rain showers are likely today at DHN, ABY and ECP. Southerly winds 
+will be a bit gusty with gusts up to 20 knots possible at times.
+
+&&
+
+.PREV DISCUSSION [345 AM EDT]...
+
+.NEAR TERM [Through Tonight]...
+
+In the upper levels, weak ridging or nearly zonal flow will be in 
+place today and tonight. At the surface, a stationary boundary will 
+be stalled over Central Georgia and Central Alabama today and 
+tonight. The best chance for showers and thunderstorms today will be 
+in SE Alabama, SW Georgia and the Florida Panhandle with POPs of 50 
+to 70 percent. Overnight, the best chance for showers and 
+thunderstorms will be in SE Alabama and SW Georgia. Upper level 
+support is lacking but with dew points in the mid 60s and deep layer 
+shear around 40 to 50 knots, an isolated severe storm or two cannot 
+be ruled out. SPC has SE Alabama and most of SW Georgia in a 
+marginal risk for severe today. Skies will be cloudy today and 
+tonight. Highs will be in the upper 70s and near 80. Lows will be in 
+the low to mid 60s.
+
+
+.SHORT TERM [Wednesday Through Thursday]...
+
+On Wednesday the chances for showers and thunderstorms increases
+again as a potent low pressure system pushes eastward across the
+northern Gulf Coast states and towards the area. With the warm
+front well to the north over northern AL/GA, our area will be
+positioned within the warm sector, albeit pretty far to the east
+from the main forcing. Showers and thunderstorms will be possible
+Wednesday afternoon, with the best chances across the northern and
+western zones. Some of these storms could be severe, with the
+greatest threat gusty winds and maybe a tornado. 
+
+The main severe threat will likely be overnight Wednesday night
+into Thursday with the main line of convection along the cold
+front. Dynamics look much more favorable for these storms with
+strong divergence aloft and a strengthening 850mb jet. Convection
+earlier in the afternoon should not be widespread enough to hamper
+the environment. With the approach of the line, surface winds are
+forecast to become slightly more southwesterly, losing a bit of
+the directional shear. However, the increasing low level jet will
+more than make up for that, and both deep layer and 0-1km shear 
+are expected to be quite high. This will keep the primary threats
+being damaging wind gusts, small hail, and a few tornadoes. 
+Really can't rule out a strong tornado or two over the northern 
+zones, esp SE AL into SW GA, where the jet dynamics line up a 
+little bit better. A lot of those details will be able to be 
+better refined as we get closer. For timing, expect this line of 
+convection to push into the western zones early Thursday morning 
+before continuing eastward throughout the day. Severe weather will
+be possible across the entire area, but the best chances will 
+likely be across the northern zones during that early morning to 
+around noon time frame. Severe storms will still be possible 
+Thursday afternoon, but chances should decrease as the afternoon 
+goes on. Due to the overnight Wed into Thursday time frame, our
+area is kind of split between the Day 2 and Day 3 outlooks
+although the main severe threat is with that one main line of
+storms. That being said, SPC currently has The Panhandle and SE AL
+in a Slight Risk for severe storms on Wednesday, with Coffee Co,
+AL in the Enhanced. Starting 12z Thursday, pretty much all of our
+area is in at least a Slight Risk, with much of GA in an Enhanced
+Risk for severe weather. 
+
+Conditions on Wednesday will be warm and humid with breezy
+southerly winds. High temperatures are forecast in the low 80s
+with low temperatures Wednesday night in the mid to upper 60s
+thanks to the robust moisture advection surging over the area
+ahead of the front. Highs on Thursday are forecast in the mid to
+upper 70s.
+
+
+.LONG TERM [Thursday Night Through Tuesday]...
+
+The cold front should have cleared the area by Thursday night with
+clear and cool conditions expected in its wake. The long term
+period should remain dry with a return to slightly below normal
+temperatures. A backdoor front heading into the weekend will cool
+things off a few more degrees, making Saturday actually the
+coldest day with high temperatures in the 60s. After that,
+temperatures rebound through the rest of the period, with high
+temperatures warming back into the mid to upper 70s by Tuesday.
+
+
+.MARINE...
+
+Light to moderate onshore winds will increase to at least cautionary
+levels from Wednesday afternoon through Friday night. A wind 
+shift from southwest to northwest will occur from Wednesday night 
+through Thursday night as a cold front pushes across the waters.
+Strong thunderstorms will be possible Wednesday and Thursday.
+
+
+.FIRE WEATHER...
+
+A wet pattern will be in place through Thursday. Patchy fog is 
+likely this morning. High dispersions above 75 are possible in South 
+Central Georgia this afternoon.
+
+
+.HYDROLOGY...
+
+The Suwanee River at Rock Bluff remains in minor flood and should
+fall into action stage sometime Wednesday night into Thursday.
+While a frontal system is forecast to move through the area
+Wednesday through Thursday, rainfall is not expected to be enough
+to cause any flooding issues. Heavier rain to the north could
+result in some rises on area rivers in the long term.
+
+
+.SPOTTER INFORMATION STATEMENT...
+
+Spotter activation is not requested. However, spotters are always
+encouraged to safely report significant weather conditions when they
+occur (while following all local, state, and CDC guidelines) by
+calling the office or tweeting us @NWSTallahassee.
+
+&&
+
+.PRELIMINARY POINT TEMPS/POPS...
+
+Tallahassee   80  64  80  66  78 /  30  30  10  30  90 
+Panama City   74  65  77  67  74 /  50  20  20  70  80 
+Dothan        79  64  82  64  76 /  50  40  40  80  70 
+Albany        79  64  82  66  77 /  50  40  30  40  90 
+Valdosta      81  63  84  63  79 /  20  20  10  10  70 
+Cross City    80  62  82  63  80 /  10  10   0   0  70 
+Apalachicola  73  64  74  66  74 /  40  30  10  40  90 
+
+&&
+
+.TAE WATCHES/WARNINGS/ADVISORIES...
+FL...None.
+GA...None.
+AL...None.
+GM...None.
+&&
+
+$$
+
+NEAR TERM...McD
+SHORT TERM...Merrifield
+LONG TERM...Merrifield
+AVIATION...McD
+MARINE...Merrifield
+FIRE WEATHER...McD
+HYDROLOGY...Merrifield
+
+
+

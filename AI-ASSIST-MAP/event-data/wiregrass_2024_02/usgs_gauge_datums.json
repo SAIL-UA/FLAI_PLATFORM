@@ -1,0 +1,162 @@
+{
+ "02361000": {
+  "gauge_datum_ft": 138.56,
+  "gauge_datum_vertical": "NGVD29",
+  "gauge_datum_accuracy_ft": 0.01
+ },
+ "02362000": {
+  "gauge_datum_ft": 62.8,
+  "gauge_datum_vertical": "NGVD29",
+  "gauge_datum_accuracy_ft": 0.1
+ },
+ "02363000": {
+  "gauge_datum_ft": 246.59,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 0.16
+ },
+ "02364000": {
+  "gauge_datum_ft": 159.15,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 0.16
+ },
+ "02375000": {
+  "gauge_datum_ft": 47.76,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 0.01
+ },
+ "02377570": {
+  "gauge_datum_ft": 13.37,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 0.16
+ },
+ "02378500": {
+  "gauge_datum_ft": 20.2,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 0.16
+ },
+ "02419988": {
+  "gauge_datum_ft": 128.0,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 4.3
+ },
+ "02421000": {
+  "gauge_datum_ft": 150.92,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 0.16
+ },
+ "02421350": {
+  "gauge_datum_ft": 0.0,
+  "gauge_datum_vertical": "NGVD29",
+  "gauge_datum_accuracy_ft": 0.1
+ },
+ "02423425": {
+  "gauge_datum_ft": 405.17,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 0.18
+ },
+ "02424000": {
+  "gauge_datum_ft": 180.81,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 0.01
+ },
+ "02424590": {
+  "gauge_datum_ft": 97.64,
+  "gauge_datum_vertical": "NGVD29",
+  "gauge_datum_accuracy_ft": 0.01
+ },
+ "02425000": {
+  "gauge_datum_ft": 86.91,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 0.16
+ },
+ "02427506": {
+  "gauge_datum_ft": 0.0,
+  "gauge_datum_vertical": "NGVD29",
+  "gauge_datum_accuracy_ft": 0.01
+ },
+ "02428401": {
+  "gauge_datum_ft": 0.0,
+  "gauge_datum_vertical": "NGVD29",
+  "gauge_datum_accuracy_ft": 0.1
+ },
+ "02444161": {
+  "gauge_datum_ft": null,
+  "gauge_datum_vertical": null,
+  "gauge_datum_accuracy_ft": null
+ },
+ "02447026": {
+  "gauge_datum_ft": 0.0,
+  "gauge_datum_vertical": "NGVD29",
+  "gauge_datum_accuracy_ft": 0.01
+ },
+ "02456500": {
+  "gauge_datum_ft": 258.64,
+  "gauge_datum_vertical": "NGVD29",
+  "gauge_datum_accuracy_ft": 0.01
+ },
+ "02465005": {
+  "gauge_datum_ft": 0.0,
+  "gauge_datum_vertical": "NGVD29",
+  "gauge_datum_accuracy_ft": 0.01
+ },
+ "02466030": {
+  "gauge_datum_ft": 0.0,
+  "gauge_datum_vertical": "NGVD29",
+  "gauge_datum_accuracy_ft": 0.01
+ },
+ "02467000": {
+  "gauge_datum_ft": 0.0,
+  "gauge_datum_vertical": "NGVD29",
+  "gauge_datum_accuracy_ft": 0.01
+ },
+ "02467500": {
+  "gauge_datum_ft": 90.4,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 0.16
+ },
+ "02469761": {
+  "gauge_datum_ft": 0.0,
+  "gauge_datum_vertical": "NGVD29",
+  "gauge_datum_accuracy_ft": 0.1
+ },
+ "02470050": {
+  "gauge_datum_ft": null,
+  "gauge_datum_vertical": null,
+  "gauge_datum_accuracy_ft": null
+ },
+ "02470630": {
+  "gauge_datum_ft": -0.1,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 0.16
+ },
+ "02470805": {
+  "gauge_datum_ft": 2.0,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 1.0
+ },
+ "03574500": {
+  "gauge_datum_ft": 570.6,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 0.16
+ },
+ "03575100": {
+  "gauge_datum_ft": 608.73,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 0.16
+ },
+ "03575500": {
+  "gauge_datum_ft": 549.0,
+  "gauge_datum_vertical": "NGVD29",
+  "gauge_datum_accuracy_ft": 0.01
+ },
+ "03577150": {
+  "gauge_datum_ft": 549.0,
+  "gauge_datum_vertical": "NGVD29",
+  "gauge_datum_accuracy_ft": 0.01
+ },
+ "03586500": {
+  "gauge_datum_ft": 537.69,
+  "gauge_datum_vertical": "NAVD88",
+  "gauge_datum_accuracy_ft": 0.01
+ }
+}

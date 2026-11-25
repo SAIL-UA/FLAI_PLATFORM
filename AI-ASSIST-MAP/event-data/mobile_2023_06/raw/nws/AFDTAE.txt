@@ -1,0 +1,209 @@
+355 
+FXUS62 KTAE 181035
+AFDTAE
+
+Area Forecast Discussion
+National Weather Service Tallahassee FL
+635 AM EDT Sun Jun 18 2023
+
+...New AVIATION...
+
+.NEAR TERM...
+(Today and tonight)
+Issued at 410 AM EDT Sun Jun 18 2023
+
+This morning will be a lull between seemingly daily occurrences of 
+MCSs or severe storm complexes. Patchy fog is developing in portions 
+of the area with some visibilities reduced below a mile. Where fog 
+develops, conditions should improve by mid morning.
+
+We will once again look towards the northwest for storms through the 
+day that may move into the area this afternoon, as well as the 
+typical diurnal seabreeze convection as well. Several MCSs are 
+ongoing in OK/AR and and some of the convection in that Plains area 
+may make a run for the northern Gulf coast later today. There is 
+plenty of uncertainty on how convection will evolve today with CAMs 
+diverging on model solutions which leads to the higher uncertainty. 
+The overnight HRRR does try to bring a complex southeast from the 
+ArkLaTex through the day and have accounted for this by raising PoP 
+chances this afternoon and evening. SPC has expanded the enhanced 
+risk (level 3 of 5) to include our southeast Alabama and western 
+Florida panhandle counties, as well as expanded the slight risk 
+(level 2 of 5) eastward towards Tallahassee and Albany. Damaging 
+winds and large hail are the primary hazards with an isolated 
+tornado or two possible as well in the enhanced risk area. Primary 
+timing for severe weather will be mid afternoon into the evening 
+hours. Heavy rainfall and and isolated instances of flooding is also 
+a concern and WPC has a slight risk for excessive rainfall for our 
+western counties and a marginal risk further east encompassing 
+areas from Tallahassee to Albany. 
+
+&&
+
+.SHORT TERM...
+(Monday through Tuesday night)
+Issued at 410 AM EDT Sun Jun 18 2023
+
+A cutoff low is slated to develop over the TN Valley on Monday then 
+slowly sag towards the Deep South. It appears a remnant outflow or 
+frontal boundary tugged by this parent system becomes a focus for 
+renewed/ongoing convection (probable MCS) that drops into the 
+northern portion of the service area (NW to SE storm motion). The 
+environment preceding these storm clusters should remain seasonably 
+moist/unstable with anomalously high deep-layer shear that could 
+approach 40 kts and steep mid-level lapse rates thanks to upper 
+troughing in place. As such, high rain chances are forecast through 
+the short-term period in addition to more potential for severe 
+weather.
+
+The SPC has the entire Tri-state under a Slight Risk (level 2 of 5) 
+in the Day 2 Convective Outlook - valid 12Z Monday to 12Z Tuesday. 
+The primary threats are damaging wind gusts (15%), large hail (5%), 
+and perhaps a tornado or two (2%). Severe weather potential spills 
+over in Tuesday given that the synoptic pattern does not change 
+appreciably. As we have seen over the past few days, predecessor 
+storms have resulted in power outages and downed trees, so those 
+impacts remain a possibility. Heavy rainfall is also still a 
+concern, particularly from training convection. The whole region is 
+broad-brushed with a Slight Risk (level 2 of 4) by the WPC. 
+Instances of flash flooding may occur. 
+
+Aside from thunderstorms, very warm and muggy conditions are 
+expected. High temperatures are forecast to range from the upper 80s 
+to around 90 while lows drop into the low 70s.
+
+&&
+
+.LONG TERM...
+(Wednesday through Saturday)
+Issued at 410 AM EDT Sun Jun 18 2023
+
+The persistent upper low meandering over the northern Gulf for the 
+remainder of the work week will make for continued 
+unsettled/wet/stormy weather. Global models such as the 
+deterministic GFS depict an apparent Rex Block pattern temporarily 
+developing on Wednesday; defined by an upper high initially 
+centered over the Great Lakes while the aforementioned low hovers 
+above us. By late Thursday/early Friday, the high slides off into 
+the mid-Atlantic, which should allow its counterpart to lift north 
+towards the OH Valley. However, rich tropical moisture gets pulled 
+in from the Gulf/Caribbean heading into next week while upper 
+troughing stays put across the Eastern US. Therefore, elevated rain 
+chances are in the forecast through the long-term period. Flooding 
+potential is likely to still be a concern going forward.
+
+The combination of cloudiness and precipitation will make for 
+relatively cooler (but muggy) conditions. High temperatures through 
+Friday are in the 80s before warming up to upper 80s/low 90s 
+Saturday-Sunday. Overnight lows range from the upper 60s to low
+70s.
+
+&&
+
+.AVIATION...
+(12Z TAFS)
+Issued at 631 AM EDT Sun Jun 18 2023
+
+Immediate concern is patchy fog that indeed developed through SE 
+AL and SW GA with DHN/ABY both with LIFR conds. Tough to see how 
+the fog develops with high level cirrus from upstream 
+thunderstorms. Models have the fog dissipating by 14Z and VFR 
+returning. The next concern is convection through the day and this
+evening. CAMs appear not to be handling the situation very well
+with the ongoing MCS and tracking it southeast. If it indeed holds
+together then TAFs will need to account for this, especially
+DHN/ECP. Otherwise, TAFs are written for afternoon and early
+evening convection then dissipating towards midnight.
+
+&&
+
+.MARINE...
+Issued at 410 AM EDT Sun Jun 18 2023
+
+More rounds of robust thunderstorms are expected to move offshore 
+from the west to northwest into early next week with a general 
+eastward motion. Convection will be capable of producing strong 
+gusty winds, hail, waterspouts, torrential rain, and frequent 
+lightning. Timing for the next batch of storms is this afternoon. 
+Otherwise, generally southwest winds persist at or below 15 knots 
+away from storms through Monday. Cautionary boating conditions are 
+possible heading into mid week.
+
+&&
+
+.FIRE WEATHER...
+Issued at 410 AM EDT Sun Jun 18 2023
+
+A persistent stormy/wet pattern precludes fire concerns over the 
+next few days. Strong to severe storms remain possible heading into 
+midweek. Main threats are strong/gusty/erratic winds and frequent 
+lightning.
+
+&&
+
+.HYDROLOGY...
+Issued at 410 AM EDT Sun Jun 18 2023
+
+Wet weather remains in place through at least early to mid next 
+week. Currently, widespread 4-6 inches are forecast the next 7 days, 
+with 6-8 inches along the Nature Coast. Locally higher amounts 
+possible. Values are subject to change as they are dependent on the 
+synoptic evolution of a cutoff low and how much they system can tap 
+into Gulf moisture.
+
+What this does mean is that flooding concerns remain at play given 
+saturated soils from periods heavy rainfall dating back to last 
+week. Flash Flood Guidance by the SERFC depicts about 2-3" of 
+rainfall in a 1-hr period generally along and north of I-10 and 
+roughly 3-4.5" in a 3-hr period to produce flash flooding. Lower 
+thresholds are in place for urban, low-lying, and poor-drainage 
+areas.
+
+In terms of riverine flooding, area hydrograph and observations show 
+swollen rivers. Many rivers are either rising to or in action stage, 
+including the Fenholloway Ochlockonee, Ichawanochaway, Flint, 
+Choctawhatchee, Pea, Apalachicola, and Aucilla rivers. Lamont 
+(LAMF1) flirts with minor flood stage on Monday. Pending how the 
+rain pans out, more flood warnings likely loom in our future. 
+
+&&
+
+.SPOTTER INFORMATION STATEMENT...
+
+Spotter activation is requested. Spotters should safely report 
+significant weather conditions and/or damage by calling the 
+office or tweeting us @NWSTallahassee.
+
+&&
+
+.PRELIMINARY POINT TEMPS/POPS...
+Tallahassee   92  73  89  73 /  50  50  90  80 
+Panama City   88  76  87  75 /  50  40  80  80 
+Dothan        90  71  87  71 /  50  50  90  70 
+Albany        90  71  86  70 /  40  50  90  80 
+Valdosta      90  71  88  70 /  40  50  90  80 
+Cross City    91  72  89  72 /  40  50  70  80 
+Apalachicola  88  77  86  75 /  50  50  70  80 
+
+&&
+
+.TAE WATCHES/WARNINGS/ADVISORIES...
+FL...High Rip Current Risk through this evening for FLZ108-112-114.
+
+GA...None.
+AL...None.
+GM...None.
+&&
+
+$$
+
+NEAR TERM...Scholl
+SHORT TERM...IG3
+LONG TERM....IG3
+AVIATION...Scholl
+MARINE...IG3
+FIRE WEATHER...IG3
+HYDROLOGY...KR
+
+
+

@@ -1,0 +1,21 @@
+station,issued[UTC],primaryname,primaryunits,secondaryname,secondaryunits,forecast_valid[UTC],primary_value,secondary_value
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-09 18:00,1.9,0.232
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-10 00:00,1.9,0.232
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-10 06:00,1.9,0.232
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-10 12:00,1.9,0.232
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-10 18:00,1.8,0.2
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-11 00:00,1.8,0.2
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-11 06:00,1.8,0.2
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-11 12:00,1.8,0.2
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-11 18:00,1.8,0.2
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-12 00:00,1.8,0.2
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-12 06:00,1.8,0.2
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-12 12:00,1.7,0.163
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-12 18:00,1.7,0.163
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-13 00:00,1.7,0.163
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-13 06:00,1.7,0.163
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-13 12:00,1.7,0.163
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-13 18:00,1.7,0.163
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-14 00:00,1.7,0.163
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-14 06:00,1.7,0.163
+SARA1,2020-04-09 13:01,Stage,ft,Flow,kcfs,2020-04-14 12:00,1.7,0.163

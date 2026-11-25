@@ -1,0 +1,21 @@
+station,issued[UTC],primaryname,primaryunits,secondaryname,secondaryunits,forecast_valid[UTC],primary_value,secondary_value
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-03 18:00,6.3,0.956
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-04 00:00,6.0,0.887
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-04 06:00,5.7,0.82
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-04 12:00,5.4,0.754
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-04 18:00,5.2,0.712
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-05 00:00,4.9,0.65
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-05 06:00,4.7,0.61
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-05 12:00,4.4,0.551
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-05 18:00,4.2,0.513
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-06 00:00,3.9,0.458
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-06 06:00,3.8,0.44
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-06 12:00,3.7,0.422
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-06 18:00,3.6,0.405
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-07 00:00,3.5,0.388
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-07 06:00,3.5,0.388
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-07 12:00,3.4,0.371
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-07 18:00,3.3,0.355
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-08 00:00,3.3,0.355
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-08 06:00,3.2,0.338
+STXA1,2025-04-03 12:45,Stage,ft,Flow,kcfs,2025-04-08 12:00,3.1,0.322

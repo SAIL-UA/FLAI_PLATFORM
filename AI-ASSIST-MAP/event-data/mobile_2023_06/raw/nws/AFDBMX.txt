@@ -1,0 +1,168 @@
+460 
+FXUS64 KBMX 180912
+AFDBMX
+
+Area Forecast Discussion
+National Weather Service Birmingham AL
+412 AM CDT Sun Jun 18 2023
+
+...New SHORT TERM, LONG TERM...
+
+.SHORT TERM...
+(Today through Monday)
+Issued at 410 AM CDT SUN JUN 18 2023
+
+In the lower levels, we continue another day with a tale of two 
+boundaries as a lingering stationary boundary is situated from W-E
+across the Gulf Coast and a weakening cold front that has pushed 
+in from the N into our NE counties. Dew points reflect this with 
+the middle 60s in the NE to lower 70s in the W/S counties of C AL.
+The current cold frontal boundary is expected to fizzle out today
+as the main parent low moves further away. The SRN boundary will 
+eventually win out and begin to push back NWD tonight into Monday 
+as a low over TX rides to the NE across AR toward KY by Monday. 
+
+In the upper levels, a low is situated over ME while a persistent 
+upper ridge remains over Mexico, TX, and the W Gulf. Across AL we 
+continue with a turbulent NW flow. Now through Monday, the upper 
+ridge will remain over the same general area. At the same time, the 
+upper low will cycle NEWD toward Newfoundland. We will remain in an 
+unsettled WNW to NW flow. However, a piece of shortwave energy is 
+expected to break from the mean flow over the Great Plains on Sunday 
+night into Monday and become a closed low over KY/TN by late Monday. 
+
+Through Monday we are expecting a few rounds of convection across C 
+AL as successive shortwaves move through this NW flow today through 
+Monday. We currently have some convection moving across MS headed 
+toward W AL. Hires models are trying to weaken/fizzle this out as it 
+approaches W AL. However, this may leave lingering boundaries moving 
+into the state that may spark up again during the daytime for a 
+second round with heating as the shortwave traverses C AL. After a 
+break behind this potential wave, another wave should move into W AL 
+during the evening. Parameters with this wave of convection look to 
+hold more significant cape and bulk shear for strong to severe 
+nocturnal storms. Will continue with a mention of severe 
+thunderstorms with this high shear/high cape environment. Will 
+likely try to differentiate our severe messaging with a daytime 
+severe graphic, an overnight (higher enhanced threat), and a 
+lingering marginal/slight threat (generally SE) on Monday as the 
+shortwave exits. 
+
+08
+
+&&
+
+.LONG TERM...
+(Monday night through Saturday)
+Issued at 410 AM CDT SUN JUN 18 2023
+
+Monday night.
+
+Latest operational guidance continues to depict the mid- to 
+upper-level shortwave cutting off from the westerlies on Monday. 
+This will coincide with flow aloft becoming more northwesterly
+once again across Central Alabama as the upper-low occludes to 
+our north that afternoon. Lingering convection is progged to 
+transition to the southeast along a cold front moving toward the 
+Gulf Coast into Monday night. A dry slot is expected to move 
+across Central Alabama behind the front. Thus, it's doubtful we'll
+see any further severe impacts at this point in the forecast, 
+though we'll monitor upcoming model runs in case the progression 
+of the front slows down.
+
+Tuesday through Saturday.
+
+A different weather pattern is taking shape for the rest of the 
+upcoming week. This will primarily feature the aforementioned 
+occluded low situated generally between the TN and OH Valleys on
+Tuesday, which is forecast to drift slowly south centering near 
+Central Alabama Wednesday. The presence of this low will foster 
+continued rain chances throughout the period as a Rex block 
+establishes through at least Friday. Convection/PoPs are mainly 
+diurnally driven, as would be more typically expected this time of
+year, generally favoring greatest moisture content & instability.
+I've maintained best PoPs eastward each day, but most places have
+at least a chance at a shower or thunderstorm each day.
+
+The upper-level low meandering over the Deep South will generally 
+limit 0-6 km wind shear below 15 kts, as well as support more 
+saturated vertical profiles. The exception is Tuesday as some 
+guidance (the NAM in particular) indicates the lingering boundary 
+stretched west to east across our southern counties where ~30 kts 
+eff. bulk shear would reside with <4,000 J/kg SBCAPE. However, 
+latest global models suggest the boundary will be to our south, 
+which would displace best forcing/moisture/instability for robust
+updrafts closer to the Gulf Coast & Carolinas. I plan to give 
+this another day before adding to the HWO, considering most 
+guidance is in our favor.
+
+Medium-range suggests the upper-level low will gradually wane 
+toward the end of the week, but sufficient moisture/instability
+will stick around for continued diurnal convection each afternoon
+into the weekend. Temperatures will remain reasonable through the
+period, possibly below normal values mid to late week due to the 
+upper low and enhanced sky cover.
+
+40/Sizemore
+
+&&
+
+.AVIATION...
+(06Z TAFS)
+Issued at 102 AM CDT SUN JUN 18 2023
+
+We are currently in a lull in the convective activity. During that 
+lull, we are expecting some MVFR, IFR and below cigs/vsbys to
+develop. Best chances for low cigs/vsbys will be at MGM/TOI.
+Lesser chance at TCL. With less rainfall on Sat, we have a tad
+less residual moisture. Next, two waves of TSRA activity are 
+expected for this forecast. The first wave is currently across 
+OK/AR and should affect C AL this afternoon. Then after a break, 
+a second wave is expected to move into the W (TCL) during Sun 
+evening and push ESE-WD across C AL during the overnight hours Sun
+night into Mon. While both could have strong to severe storms, 
+the wave moving in toward the end of the TAF period may be 
+significant in regards to wind/hail.
+
+08
+
+&&
+
+.FIRE WEATHER...
+
+Showers and thunderstorms remain in the forecast each day through 
+the forecast period, with varying daily coverage. Minimum RH values 
+each afternoon will remain above critical thresholds, generally 
+staying above 40-50 percent. 20 ft winds are forecast to be 
+southwest this afternoon at 5-10 mph. Some strong to severe
+thunderstorms are possible. Winds become southerly tonight with
+additional strong to severe thunderstorms and locally heavy 
+rainfall possible.
+
+
+&&
+
+.PRELIMINARY POINT TEMPS/POPS...
+Gadsden     89  67  83  67 /  40  80  80  40 
+Anniston    89  69  84  69 /  40  80  80  50 
+Birmingham  90  70  85  69 /  60  80  70  30 
+Tuscaloosa  87  71  87  69 /  60  80  60  20 
+Calera      87  71  85  70 /  60  80  70  30 
+Auburn      87  69  81  69 /  50  80  80  50 
+Montgomery  90  71  85  70 /  50  80  80  40 
+Troy        90  71  86  70 /  50  70  80  50 
+
+&&
+
+.BMX WATCHES/WARNINGS/ADVISORIES...
+None.
+&&
+
+$$
+
+SHORT TERM...08
+LONG TERM....40/Sizemore
+AVIATION...08
+
+
+

@@ -1,0 +1,16 @@
+{
+ "event_id": "mobile_2023_06",
+ "name": "Coastal flash flooding, June 2023",
+ "state": "Alabama",
+ "decision_time_utc": "2023-06-18T12:00Z",
+ "window_end_utc": "2023-06-20T12:00Z",
+ "note": "Products issued at or before 7 a.m. CDT Sunday, June 18, 2023.",
+ "layers": [
+  "ero_outlooks.geojson",
+  "flood_watches.geojson",
+  "bulletins.json",
+  "river_gauges.geojson",
+  "river_forecasts.csv"
+ ],
+ "provenance": "catalog_raw.csv"
+}
