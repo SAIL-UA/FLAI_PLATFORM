@@ -4,11 +4,15 @@ Turned on with the env var FLAI_AS_OF_EVENT=<event_id> (e.g. isaias_2026). Then 
 skips the live Google forecast and NOAA calls, drops history dated after the decision time, and attaches
 the products that were in effect at the decision time instead. Nothing issued after it is returned.
 """
+import json
 import os
 
 ERO_ORDER = {"MRGL": 1, "SLGT": 2, "MDT": 3, "HIGH": 4}
 ERO_NAME = {"MRGL": "Marginal (at least 5%)", "SLGT": "Slight (at least 15%)",
             "MDT": "Moderate (at least 40%)", "HIGH": "High (at least 70%)"}
+
+
+COUNTY_CWA = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "county_cwa.json")))  # from NWS zones
 
 
 def event_id():
@@ -128,7 +132,8 @@ def county_snapshot(conn, ev, fips):
         "flood_watches": [_watch_dict(w) for w in watches],
         "river_forecasts": _river_forecasts(conn, ev["event_id"], dt, we, fips),
         "county_population_2022": pop[0][2] if pop else None,
-        "official_bulletins": _bulletins(conn, ev["event_id"], dt, {w[1] for w in watches}),
+        # NHC, plus the county's own forecast office and any office with a watch for it
+        "official_bulletins": _bulletins(conn, ev["event_id"], dt, {w[1] for w in watches} | {COUNTY_CWA.get(fips)}),
     }
 
 
