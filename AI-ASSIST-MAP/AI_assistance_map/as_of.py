@@ -112,8 +112,9 @@ def _bulletins(conn, eid, decision_time, offices=None):
 
 
 def _watch_dict(w):
-    return {"office": w[1], "start_utc": w[2].isoformat(), "end_utc": w[3].isoformat(),
-            "issued_utc": w[4].isoformat(), "rain_in": {"min": _f(w[5]), "max": _f(w[6]), "local_max": _f(w[7])},
+    iso = lambda t: t.isoformat() if t else None   # start is empty when the watch was already in effect
+    return {"office": w[1], "start_utc": iso(w[2]) or "already in effect", "end_utc": iso(w[3]),
+            "issued_utc": iso(w[4]), "rain_in": {"min": _f(w[5]), "max": _f(w[6]), "local_max": _f(w[7])},
             "in_effect_during_window": w[8]}
 
 
