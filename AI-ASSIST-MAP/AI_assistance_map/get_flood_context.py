@@ -26,6 +26,7 @@ from select_function import select_relevant_context
 from generate_pdf_report import generate_pdf_from_dict
 # from generate_markdown_report import generate_markdown_from_dict
 from get_alabama_flood_status import get_alabama_flood_status
+import as_of
 
 # --- LOG CAPTURE SETUP ---
 # Global list to store logs for the PDF report
@@ -1013,6 +1014,10 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
     """
     enriched_data = []
     first_county_name = None
+    # As-of mode (FLAI_AS_OF_EVENT): answer from a frozen event case instead of live forecasts
+    as_of_event = as_of.get_event(connection, as_of.event_id()) if as_of.event_id() else None
+    if as_of_event:
+        print(f"AS-OF MODE: {as_of_event['event_id']} at {as_of_event['decision_time_utc']} (live forecast/NOAA calls off)", file=sys.stderr)
 
     for location in geocoded_locations:
         lat = location['latitude']
@@ -1040,10 +1045,10 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
 
         if not county_info:
             print(f"Location '{location['name']}' is not within a known county. Skipping.\n", file=sys.stderr)
-            enriched_data.append({
-                "input_location": location,
-                "status": "No county found"
-            })
+            entry = {"input_location": location, "status": "No county found"}
+            if as_of_event:  # e.g. a statewide question: give the county-by-county picture
+                entry["event_snapshot_statewide"] = as_of.statewide_snapshot(connection, as_of_event)
+            enriched_data.append(entry)
             continue
 
         fips_code = county_info['fips_code']
@@ -1053,7 +1058,7 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
 
         # Get precipitation forecast if requested
         precipitation_forecast = []
-        if forecast_hours:
+        if forecast_hours and not as_of_event:
             precipitation_forecast = get_precipitation_forecast(
                 maps_client,
                 lat,
@@ -1069,6 +1074,8 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
         t_all = time.time()
 
         def _fetch_noaa():
+            if as_of_event:
+                return None
             try:
                 return get_alabama_flood_status()
             except Exception as e:
@@ -1095,6 +1102,13 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
 
         print(f"  ⏱ All data fetched in {time.time() - t_all:.2f}s", file=sys.stderr)
 
+        event_snapshot = None
+        if as_of_event:
+            cutoff = as_of_event["_decision_time"]
+            flood_hist = [e for e in (flood_hist or []) if e["date"] < cutoff.date().isoformat()]
+            precip_hist = [r for r in (precip_hist or []) if (r["year"], r["month"]) < (cutoff.year, cutoff.month)]
+            event_snapshot = as_of.county_snapshot(connection, as_of_event, fips_code)
+
         location_context = {
             "input_location": location,
             "timezone": timezone_id,
@@ -1112,6 +1126,9 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
             "floodplain_100yr": floodplain,
             "real_time_noaa_predictions": noaa_flood_data
         }
+        if event_snapshot:
+            location_context["event_snapshot"] = event_snapshot
+            location_context.pop("real_time_noaa_predictions")
 
         enriched_data.append(location_context)
         print("Successfully fetched all data.\n", file=sys.stderr)
@@ -1248,6 +1265,17 @@ IMPORTANT: Start your answer by stating the timezone information for the queried
 "[Location] belongs to Timezone: [timezone_id] ([timezone_display_name])"
 
 Then provide the detailed answer to the user's question following the formatting requirements specified in the system prompt."""
+
+        if as_of.event_id():
+            system_prompt += """
+
+AS-OF MODE: The data includes `event_snapshot` (or `event_snapshot_statewide`): the official products in effect at a past
+decision time. Treat the decision time as "now" and the event window as "the next hours/days". Use only these products for
+the forecast: Excessive Rainfall Outlook categories and the share of the county they cover, Flood Watches with their
+rainfall ranges, river forecast crests against flood stages, and the official bulletins. Never mention or guess anything
+issued after the decision time. If products conflict, use the newest one and say so. If something needed is missing,
+say it is missing. State the decision time in local time at the start. For a public message, end with what residents
+should know and do, consistent with the official products, and point coastal residents to official surge warnings."""
 
         response = client.chat.completions.create(
             model="gpt-4o",

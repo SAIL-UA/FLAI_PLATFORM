@@ -343,6 +343,10 @@ def select_relevant_context(retrieval_results: List[Dict[str, Any]], user_query:
         location_name = location_data.get("input_location", {}).get("name", f"Location {i+1}")
         print(f"\n--- Filtering data for: {location_name} ---", file=sys.stderr)
         filtered_location = {"input_location": location_data["input_location"]}
+        # As-of mode: the event snapshot is the point of the question, so it is never filtered out
+        for key in ("event_snapshot", "event_snapshot_statewide"):
+            if key in location_data:
+                filtered_location[key] = location_data[key]
 
         # Always include status if present
         if 'status' in location_data:
