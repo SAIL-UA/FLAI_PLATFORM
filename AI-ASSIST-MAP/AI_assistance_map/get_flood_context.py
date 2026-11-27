@@ -808,6 +808,7 @@ def get_svi_data(connection, fips_code, release_year=2022):
                                  "percent_moe_points": n(e[3]), "national_percentile_rank": n(e[4])}
         svi_data["county_estimates"] = out
         svi_data["overall_ranking_note"] = "overall_ranking.national is the RPL_THEMES rank among United States counties; .state among Alabama counties."
+    svi_data["themes_and_variables_rank_among"] = "Alabama counties (state percentile ranks, 0 to 1)"
     return svi_data
 
 

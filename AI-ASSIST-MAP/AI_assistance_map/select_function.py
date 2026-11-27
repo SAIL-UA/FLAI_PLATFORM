@@ -150,12 +150,8 @@ def filter_svi_variables(svi_data, user_query, openai_api_key, threshold=0.3):
     if not svi_data:
         return {}
 
-    filtered_svi = {
-        "release_year": svi_data.get("release_year"),
-        "overall_ranking": svi_data.get("overall_ranking"),
-        "themes": {},
-        "variables": {}
-    }
+    # everything except the theme/variable ranks passes through (overall ranks, county_estimates, notes)
+    filtered_svi = {**{k: v for k, v in svi_data.items() if k not in ("themes", "variables")}, "themes": {}, "variables": {}}
 
     available_themes = list(svi_data.get("themes", {}).keys())
     available_variables = list(svi_data.get("variables", {}).keys())
