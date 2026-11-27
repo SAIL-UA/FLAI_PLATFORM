@@ -5,6 +5,16 @@ Each folder holds one storm case: the official products as they stood at a fixed
 | Event | Decision time | Folder |
 |---|---|---|
 | Hurricane Isaias rainfall flooding, Alabama | 2026-10-09 00:00 UTC (7 p.m. CDT Thursday, October 8), 48-hour window | `isaias_2026/` |
+| Dallas County flash flood warning (Shenglin case 2) | 2024-09-14 03:30 UTC (10:30 p.m. CDT), to warning end 06:15 UTC | `dallas_ffw_2024_09/` |
+| Birmingham-area flash flood warning (Shenglin case 3) | 2021-10-07 01:30 UTC (8:30 p.m. CDT), to warning end 03:15 UTC | `birmingham_ffw_2021_10/` |
+| Alabama River flood at Selma (Shenglin case 4) | 2020-03-06 11:00 UTC (5 a.m. CST), 96-hour window | `selma_river_2020_03/` |
+
+The nine other cases in `cases.json` and the three above are fetched with `fetch_event.py` and built with
+`build_event_isaias_2026.py --event <id>`. Since Nov 27, 2026 the fetch also keeps NWS flash flood warnings and
+statements (FFW, FFS) and flood warnings and statements (FLW, FLS); the as-of layer (`AI_assistance_map/as_of.py`)
+decodes their VTEC and reports each warning's status at the decision time. The 12 bulletins in Shenglin's three
+evidence packets are identical to our fetch (ignoring the sequence line); our fetch also has products his packets
+leave out, e.g. Flood Advisories in effect at the decision time (FA.Y.0120 Dallas, FA.Y.0191 Jefferson).
 
 ## Contents of an event folder
 
