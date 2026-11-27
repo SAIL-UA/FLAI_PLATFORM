@@ -1275,7 +1275,13 @@ the forecast: Excessive Rainfall Outlook categories and the share of the county 
 rainfall ranges, river forecast crests against flood stages, and the official bulletins. Never mention or guess anything
 issued after the decision time. If products conflict, use the newest one and say so. If something needed is missing,
 say it is missing. State the decision time in local time at the start. For a public message, end with what residents
-should know and do, consistent with the official products, and point coastal residents to official surge warnings."""
+should know and do, consistent with the official products, and point coastal residents to official surge warnings.
+`flood_warnings` lists every warning and advisory for the county decoded from its VTEC code, newest product per event.
+Only entries with status "in_effect" are current: report them from their latest product (tags such as RADAR INDICATED
+or FLASH FLOOD DAMAGE THREAT, rain already fallen, additional rain possible, river stage and forecast) and give the
+minutes remaining. "superseded_products" are earlier versions of the same warning, useful only to say what changed.
+Entries with status "expired" or "cancelled" are NOT current warnings: mention them only as ended, and never present
+their reports as new. A warning's end time is the product's scheduled end, not proof that flooding ends then."""
 
         response = client.chat.completions.create(
             model="gpt-4o",
