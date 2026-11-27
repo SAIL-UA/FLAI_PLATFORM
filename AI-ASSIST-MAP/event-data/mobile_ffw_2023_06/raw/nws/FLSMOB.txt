@@ -1,0 +1,1794 @@
+651 
+WGUS84 KMOB 150818
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+318 AM CDT Thu Jun 15 2023
+
+ALC013-041-099-131-151115-
+/O.NEW.KMOB.FA.Y.0062.230615T0818Z-230615T1115Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Butler AL-Crenshaw AL-Monroe AL-Wilcox AL-
+318 AM CDT Thu Jun 15 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 615 AM CDT THIS MORNING...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...A portion of south central Alabama, including the 
+  following counties, Butler, Crenshaw, Monroe and Wilcox.
+
+* WHEN...Until 615 AM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+  Water over roadways.
+
+* ADDITIONAL DETAILS...
+  - At 317 AM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. Minor flooding is ongoing or expected to begin
+    shortly in the advisory area. Between 1.5 and 3 inches of
+    rain have fallen.
+  - Some locations that will experience flooding include...
+    Greenville, Camden, Vredenburgh, Yellow Bluff, Pine Apple,
+    Petrey, Highland Home, Mount Moriah, Monterey, Awin,
+    Ridgeville, Forest Home, Furman, Butler Springs, Saucer,
+    Allenton, Snow Hill, McBrydes, Herbert and Old Texas.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3186 8756 3218 8736 3204 8718 3205 8686
+      3196 8686 3196 8650 3196 8641 3197 8630
+      3197 8629 3197 8628 3197 8627 3197 8620
+      3179 8620 3175 8721
+
+
+$$
+
+JFP
+
+
+
+
+827 
+WGUS84 KMOB 151402
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+902 AM CDT Thu Jun 15 2023
+
+ALC013-025-035-039-041-099-131-151715-
+/O.NEW.KMOB.FA.Y.0063.230615T1402Z-230615T1715Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Butler AL-Clarke AL-Conecuh AL-Covington AL-Crenshaw AL-Monroe AL-
+Wilcox AL-
+902 AM CDT Thu Jun 15 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 1215 PM CDT THIS AFTERNOON...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...Portions of south central Alabama and southwest Alabama, 
+  including the following counties, in south central Alabama, 
+  Butler, Conecuh, Covington, Crenshaw, Monroe and Wilcox. In 
+  southwest Alabama, Clarke.
+
+* WHEN...Until 1215 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+  Rises in small streams and normally dry arroyos.
+
+* ADDITIONAL DETAILS...
+  - At 901 AM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. Minor flooding is ongoing or expected to begin
+    shortly in the advisory area. Between 2 and 4 inches of rain
+    have fallen.
+  - Some locations that will experience flooding include...
+    Greenville, Thomasville, Luverne, Camden, Georgiana, Pine
+    Hill, Brantley, McKenzie, Red Level, Rutledge, Beatrice,
+    Dozier, Vredenburgh, Gantt, Glenwood, Yellow Bluff, Pine
+    Apple, Petrey, Highland Home and Butler Springs.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3201 8762 3213 8762 3213 8752 3227 8750
+      3220 8733 3205 8717 3205 8686 3196 8686
+      3196 8641 3205 8641 3205 8630 3197 8630
+      3193 8618 3154 8614 3153 8619 3144 8619
+      3138 8658 3198 8792
+
+
+$$
+
+
+
+
+340 
+WGUS84 KMOB 151922
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+222 PM CDT Thu Jun 15 2023
+
+ALC035-099-152230-
+/O.NEW.KMOB.FA.Y.0064.230615T1922Z-230615T2230Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Conecuh AL-Monroe AL-
+222 PM CDT Thu Jun 15 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 530 PM CDT THIS AFTERNOON...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...A portion of south central Alabama, including the 
+  following counties, Conecuh and Monroe.
+
+* WHEN...Until 530 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+  Overflowing poor drainage areas.
+
+* ADDITIONAL DETAILS...
+  - At 222 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. Minor flooding is ongoing or expected to begin
+    shortly in the advisory area.
+  - Some locations that will experience flooding include...
+    Frisco City, Castleberry, Excel, Repton, I65 And US 84, Halls
+    Crossroads, Ollie, Drewry, Range, Mexia Crossing, Mexboro,
+    Megargel, West Monroeville, Goodway, Lenox, Mexia, Bermuda,
+    Nichburg, Manistee and Belleville.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3150 8761 3153 8761 3155 8758 3146 8698
+      3126 8703 3126 8708 3132 8761 3141 8761
+      3143 8757 3148 8756 3148 8757
+
+
+$$
+
+
+
+
+367 
+WGUS84 KMOB 152059
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+359 PM CDT Thu Jun 15 2023
+
+ALC039-053-FLC033-091-113-160000-
+/O.NEW.KMOB.FA.Y.0065.230615T2059Z-230616T0000Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Covington AL-Escambia AL-Escambia FL-Okaloosa FL-Santa Rosa FL-
+359 PM CDT Thu Jun 15 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 7 PM CDT THIS EVENING...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...Portions of south central Alabama and northwest Florida, 
+  including the following counties, in south central Alabama, 
+  Covington and Escambia. In northwest Florida, Escambia, Okaloosa 
+  and Santa Rosa.
+
+* WHEN...Until 700 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+  Overflowing poor drainage areas.
+
+* ADDITIONAL DETAILS...
+  - At 358 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. Minor flooding is ongoing or expected to begin
+    shortly in the advisory area.
+  - Some locations that will experience flooding include...
+    Brewton, Century, Flomaton, East Brewton, Jay, Pollard,
+    Riverview, I65 And AL 113, Bratt, I65 And AL 21, Rock Hill,
+    Dixonville, Roberts, Kirkland, Sellersville, McLellan,
+    Fidelis, Damascus, Mount Carmel and Belandville.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3125 8752 3126 8744 3123 8677 3119 8676
+      3118 8676 3119 8670 3123 8670 3122 8648
+      3092 8647 3094 8745
+
+
+$$
+
+
+
+
+142 
+WGUS84 KMOB 160543
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+1243 AM CDT Fri Jun 16 2023
+
+ALC003-160845-
+/O.NEW.KMOB.FA.Y.0066.230616T0543Z-230616T0845Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Baldwin AL-
+1243 AM CDT Fri Jun 16 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 345 AM CDT EARLY THIS MORNING...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...A portion of southwest Alabama, including the following 
+  county, Baldwin.
+
+* WHEN...Until 345 AM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 1243 AM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. Minor flooding is ongoing or expected to begin
+    shortly in the advisory area. Between 1 and 3 inches of rain
+    have fallen.
+  - Additional rainfall amounts of 1 to 3 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Lillian, Seminole, Perdido Heights and Paradise Beach.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3050 8743 3049 8743 3048 8743 3047 8742
+      3045 8740 3046 8738 3042 8736 3041 8739
+      3040 8740 3040 8743 3039 8743 3054 8758
+      3055 8744 3054 8744 3051 8745
+
+
+$$
+
+JEH
+
+
+
+
+263 
+WGUS84 KMOB 160545
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+1245 AM CDT Fri Jun 16 2023
+
+ALC003-097-160900-
+/O.NEW.KMOB.FA.Y.0067.230616T0545Z-230616T0900Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Baldwin AL-Mobile AL-
+1245 AM CDT Fri Jun 16 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 4 AM CDT EARLY THIS MORNING...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...A portion of southwest Alabama, including the following 
+  counties, Baldwin and Mobile.
+
+* WHEN...Until 400 AM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 1245 AM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. Minor flooding is ongoing or expected to begin
+    shortly in the advisory area. Between 1 and 3 inches of rain
+    have fallen.
+  - Additional rainfall amounts of 1 to 3 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Downtown Mobile, Midtown Mobile, Prichard, Spanish Fort,
+    Loxley, Malbis, Bridgehead, Rosinton, Plateau, Mertz, Elsanor
+    and Tacon.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3066 8815 3075 8811 3067 8774 3055 8744
+      3054 8757 3068 8802 3063 8805
+
+
+$$
+
+JEH
+
+
+
+
+646 
+WGUS84 KMOB 160548
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+1248 AM CDT Fri Jun 16 2023
+
+FLC033-160900-
+/O.NEW.KMOB.FA.Y.0068.230616T0548Z-230616T0900Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Escambia FL-
+1248 AM CDT Fri Jun 16 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 4 AM CDT EARLY THIS MORNING...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...A portion of northwest Florida, including the following 
+  county, Escambia.
+
+* WHEN...Until 400 AM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 1247 AM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. Minor flooding is ongoing or expected to begin
+    shortly in the advisory area. Between 1 and 3 inches of rain
+    have fallen.
+  - Additional rainfall amounts of 2 to 4 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Seaglades, Chanticleer, Perdido Bay and Quinavista.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3029 8744 3031 8744 3039 8743 3042 8736
+      3039 8734 3038 8737 3033 8734 3032 8734
+      3031 8734
+
+
+$$
+
+JEH
+
+
+
+
+953 
+WGUS84 KMOB 160554
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+1254 AM CDT Fri Jun 16 2023
+
+FLC033-113-160900-
+/O.NEW.KMOB.FA.Y.0069.230616T0554Z-230616T0900Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Escambia FL-Santa Rosa FL-
+1254 AM CDT Fri Jun 16 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 4 AM CDT EARLY THIS MORNING...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...A portion of northwest Florida, including the following 
+  counties, Escambia and Santa Rosa.
+
+* WHEN...Until 400 AM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 1254 AM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. Minor flooding is ongoing or expected to begin
+    shortly in the advisory area. Between 2 and 4 inches of rain
+    have fallen.
+  - Additional rainfall amounts of 2 to 4 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Pace, Bagdad, Navarre, Pea Ridge, Floridatown, Navarre Beach,
+    Galt City, Harp, Mulat, Ward Basin, Pine Bluff, Woodlawn
+    Beach, Holley, Harper, Cottage Hill and Quintette.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3061 8738 3071 8737 3069 8716 3069 8717
+      3047 8680 3041 8680 3040 8679 3041 8678
+      3041 8677 3040 8675 3041 8672 3040 8668
+      3040 8669 3034 8697 3061 8725
+
+
+$$
+
+JEH
+
+
+
+
+653 
+WGUS84 KMOB 170205
+FLSMOB
+
+Flood Statement
+National Weather Service Mobile AL
+905 PM CDT Fri Jun 16 2023
+
+...The Flood Warning continues for the following rivers in Florida...
+Alabama...
+
+  Escambia River Near Century affecting Escambia County.
+
+For the Escambia River...including Century...Minor flooding is 
+forecast.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Motorists should not attempt to drive around barricades or drive 
+cars through flooded areas.
+
+Additional information is available at www.weather.gov.
+
+The next statement will be issued when updates occur.
+
+&&
+
+
+ALC053-FLC033-180215-
+/O.EXT.KMOB.FL.W.0028.230619T1200Z-230620T0000Z/
+/CTYF1.1.ER.230619T1200Z.230619T1200Z.230619T1800Z.UU/
+905 PM CDT Fri Jun 16 2023
+
+...FLOOD WARNING NOW IN EFFECT FROM MONDAY MORNING TO MONDAY 
+EVENING...
+
+* WHAT...Minor flooding is forecast.
+
+* WHERE...Escambia River Near Century.
+
+* WHEN...From Monday morning to Monday evening.
+
+* IMPACTS...At 17.0 feet, Considerable flooding of lowlands.
+
+* ADDITIONAL DETAILS...
+  - At 8:05 PM CDT Friday the stage was 13.4 feet.
+  - Forecast...The river is expected to rise to a crest of 17.0
+    feet Monday morning. It will then fall below flood stage
+    early Monday afternoon.
+  - Flood stage is 17.0 feet.
+
+
+&&
+
+LAT...LON 3100 8718 3100 8715 3090 8728 3077 8729
+      3077 8733 3093 8731
+
+
+$$
+
+
+
+
+252 
+WGUS84 KMOB 170217
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+917 PM CDT Fri Jun 16 2023
+
+ALC023-025-099-131-170515-
+/O.NEW.KMOB.FA.Y.0070.230617T0217Z-230617T0515Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw AL-Clarke AL-Monroe AL-Wilcox AL-
+917 PM CDT Fri Jun 16 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 1215 AM CDT SATURDAY...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...Portions of south central Alabama and southwest Alabama, 
+  including the following counties, in south central Alabama, Monroe 
+  and Wilcox. In southwest Alabama, Choctaw and Clarke.
+
+* WHEN...Until 1215 AM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 915 PM CDT, Doppler radar indicated thunderstorms
+    producing very heavy rain over the advisory area. Minor
+    flooding is ongoing or expected to begin shortly in the
+    advisory area. Between 1 and 2 inches of rain with localized
+    totals between 2 and 3 inches have fallen.
+  - Some locations that will experience flooding include...
+    Thomasville, Camden, Butler, Grove Hill, Pine Hill, Lisman,
+    Silas, Coffeeville, Pennington, Vredenburgh, Fulton,
+    Gilbertown, Yellow Bluff, Toxey, Pine Apple, Glover,
+    Tallahatta Springs, Roundhill, Atkeison and Finley Crossing.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3173 8825 3182 8847 3231 8842 3230 8793
+      3228 8802 3218 8801 3208 8804 3205 8812
+      3199 8810 3201 8762 3213 8762 3213 8752
+      3227 8750 3227 8745 3220 8733 3205 8718
+      3203 8690 3189 8691 3166 8778
+
+
+$$
+
+21/CLL
+
+
+
+
+115 
+WGUS84 KMOB 170415
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+1115 PM CDT Fri Jun 16 2023
+
+ALC129-MSC041-111-153-170715-
+/O.NEW.KMOB.FA.Y.0071.230617T0415Z-230617T0715Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Washington AL-Greene MS-Perry MS-Wayne MS-
+1115 PM CDT Fri Jun 16 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 215 AM CDT SATURDAY...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...Portions of southwest Alabama and southeast Mississippi, 
+  including the following counties, in southwest Alabama, 
+  Washington. In southeast Mississippi, Greene, Perry and Wayne.
+
+* WHEN...Until 215 AM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 1113 PM CDT, Doppler radar indicated thunderstorms
+    producing very heavy rainfall in the advisory area. Minor
+    flooding is ongoing or expected to begin shortly in the
+    advisory area.
+  - Some locations that will experience flooding include...
+    Richton, Leakesville, Deer Park, State Line, Fruitdale,
+    Bothwell, Old Avera, Avera, Clark, Piave, Sand Hill,
+    Smithtown, Jonathan, Knobtown, Byrd, Bradley, Hillman,
+    Brewer, Dueitt and Yellow Pine.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3174 8894 3159 8873 3128 8819 3116 8828
+      3114 8833 3113 8833 3111 8835 3111 8843
+      3107 8843 3104 8848 3125 8893 3143 8914
+      3143 8894
+
+
+$$
+
+21/CLL
+
+
+
+
+189 
+WGUS84 KMOB 170606
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+106 AM CDT Sat Jun 17 2023
+
+ALC003-FLC033-170915-
+/O.NEW.KMOB.FA.Y.0072.230617T0606Z-230617T0915Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Baldwin AL-Escambia FL-
+106 AM CDT Sat Jun 17 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 415 AM CDT EARLY THIS MORNING...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...Portions of southwest Alabama and northwest Florida, 
+  including the following counties, in southwest Alabama, Baldwin. 
+  In northwest Florida, Escambia.
+
+* WHEN...Until 415 AM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 104 AM CDT, Doppler radar indicated thunderstorms
+    producing heavy rainfall over the advisory area. Many
+    locations remain saturated from recent heavy to extreme
+    rainfall, so these storms could quickly produce localized
+    flooding of urban and low lying areas.
+  - Some locations that will experience flooding include...
+    Pensacola, Brent, West Pensacola, Warrington, Fairhope,
+    Foley, Orange Beach, Goulding, Robertsdale, Point Clear,
+    Lillian, Myrtle Grove, Magnolia Springs, Bon Secour,
+    Summerdale, Silverhill, Perdido Beach, Elberta, Pensacola
+    Beach and Fort Morgan.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3021 8804 3035 8799 3036 8797 3037 8799
+      3054 8794 3063 8772 3053 8740 3047 8710
+      3044 8709 3046 8707 3046 8704 3040 8704
+      3040 8709 3036 8720 3034 8718 3038 8711
+      3037 8712 3038 8704 3033 8704
+
+
+$$
+
+21/CLL
+
+
+
+
+895 
+WGUS84 KMOB 171441
+FLSMOB
+
+Flood Statement
+National Weather Service Mobile AL
+941 AM CDT Sat Jun 17 2023
+
+...The Flood Warning is extended for the following rivers in 
+Alabama...Florida...
+
+  Escambia River Near Century affecting Escambia County.
+
+For the Escambia River...including Century...Minor flooding is 
+forecast.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Motorists should not attempt to drive around barricades or drive 
+cars through flooded areas.
+
+Additional information is available at www.weather.gov.
+
+The next statement will be issued when updates occur.
+
+&&
+
+
+ALC053-FLC033-181445-
+/O.EXT.KMOB.FL.W.0028.230619T0200Z-000000T0000Z/
+/CTYF1.1.ER.230619T0200Z.230620T0000Z.000000T0000Z.UU/
+941 AM CDT Sat Jun 17 2023
+
+...FLOOD WARNING NOW IN EFFECT FROM SUNDAY EVENING UNTIL FURTHER 
+NOTICE...
+
+* WHAT...Minor flooding is forecast.
+
+* WHERE...Escambia River Near Century.
+
+* WHEN...From Sunday evening until further notice.
+
+* IMPACTS...At 17.0 feet, Considerable flooding of lowlands.
+
+* ADDITIONAL DETAILS...
+  - At 9:05 AM CDT Saturday the stage was 14.8 feet.
+  - Forecast...The river is expected to rise above flood stage
+    late tomorrow evening and continue rising to a crest of 17.8
+    feet Monday evening.
+  - Flood stage is 17.0 feet.
+
+
+&&
+
+LAT...LON 3100 8718 3100 8715 3090 8728 3077 8729
+      3077 8733 3093 8731
+
+
+$$
+
+MM
+
+
+
+
+125 
+WGUS84 KMOB 172014
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+314 PM CDT Sat Jun 17 2023
+
+MSC153-172315-
+/O.NEW.KMOB.FA.Y.0073.230617T2014Z-230617T2315Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Wayne MS-
+314 PM CDT Sat Jun 17 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 615 PM CDT THIS EVENING...
+
+* WHAT...Urban and small stream flooding caused by excessive 
+  rainfall is expected.
+
+* WHERE...A portion of southeast Mississippi, including the 
+  following county, Wayne.
+
+* WHEN...Until 615 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 313 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause urban and small stream
+    flooding. Between 1 and 2 inches of rain have fallen.
+  - Additional rainfall amounts of 1 to 3 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Waynesboro, Clara, Buckatunna, Woodwards, Whistler,
+    Winchester, West King, Boice, Chicora, Hollis Creek,
+    Strengthford, Smithtown, Denham, Hiwannee, Belmont, Battles,
+    Eucutta, Lightsey and Eret.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3185 8868 3171 8846 3144 8845 3143 8894
+      3182 8894
+
+
+$$
+
+MM
+
+
+
+
+958 
+WGUS84 KMOB 172213
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+513 PM CDT Sat Jun 17 2023
+
+ALC097-MSC039-180115-
+/O.NEW.KMOB.FA.Y.0074.230617T2213Z-230618T0115Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Mobile AL-George MS-
+513 PM CDT Sat Jun 17 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 815 PM CDT THIS EVENING...
+
+* WHAT...Urban and small stream flooding caused by excessive 
+  rainfall is expected.
+
+* WHERE...Portions of southwest Alabama and southeast Mississippi, 
+  including the following counties, in southwest Alabama, Mobile. In 
+  southeast Mississippi, George.
+
+* WHEN...Until 815 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 513 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause urban and small stream
+    flooding. Between 1 and 3 inches of rain have fallen.
+  - Additional rainfall amounts of 1 to 3 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Midtown Mobile, Tillmans Corner, Theodore, Grand Bay,
+    Lucedale, Bayou La Batre, Dauphin Island, Tanner Williams,
+    Semmes, Mobile Regional Airport, Wilmer, I10 And I65, Coden,
+    Alabama Port, Seven Hills, Dees, Dawes, Meadow Lake, Saint
+    Elmo and Irvington.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3074 8863 3099 8877 3100 8840 3061 8805
+      3018 8806 3024 8835 3038 8841 3039 8839
+      3074 8841
+
+
+$$
+
+MM
+
+
+
+
+111 
+WGUS84 KMOB 172214
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+514 PM CDT Sat Jun 17 2023
+
+MSC039-041-111-180115-
+/O.NEW.KMOB.FA.Y.0075.230617T2214Z-230618T0115Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+George MS-Greene MS-Perry MS-
+514 PM CDT Sat Jun 17 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 815 PM CDT THIS EVENING...
+
+* WHAT...Urban and small stream flooding caused by excessive 
+  rainfall is expected.
+
+* WHERE...A portion of southeast Mississippi, including the 
+  following counties, George, Greene and Perry.
+
+* WHEN...Until 815 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 514 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause urban and small stream
+    flooding. Between 1 and 3 inches of rain have fallen.
+  - Additional rainfall amounts of 1 to 2 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Richton, Leakesville, Beaumont, New Augusta, McLain, Neely,
+    Byrd, Little Creek, Hintonville, Avera, Progress, Bothwell,
+    Sand Hill, Bradley, Ferguson, Brewer, East Side, Jonathan,
+    Leaf and Wingate.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3118 8910 3139 8915 3143 8915 3143 8875
+      3101 8843 3099 8843 3098 8880
+
+
+$$
+
+MM
+
+
+
+
+691 
+WGUS84 KMOB 180043
+FLSMOB
+
+Flood Statement
+National Weather Service Mobile AL
+743 PM CDT Sat Jun 17 2023
+
+...The Flood Warning continues for the following rivers in Florida...
+Alabama...
+
+  Escambia River Near Century affecting Escambia County.
+
+For the Escambia River...including Century...Minor flooding is 
+forecast.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Motorists should not attempt to drive around barricades or drive 
+cars through flooded areas.
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Additional information is available at www.weather.gov.
+
+The next statement will be issued when updates occur.
+
+&&
+
+
+ALC053-FLC033-190045-
+/O.CON.KMOB.FL.W.0028.230619T0200Z-000000T0000Z/
+/CTYF1.1.ER.230619T0200Z.230620T0000Z.000000T0000Z.UU/
+743 PM CDT Sat Jun 17 2023
+
+...FLOOD WARNING REMAINS IN EFFECT FROM SUNDAY EVENING UNTIL FURTHER 
+NOTICE...
+
+* WHAT...Minor flooding is forecast.
+
+* WHERE...Escambia River Near Century.
+
+* WHEN...From Sunday evening until further notice.
+
+* IMPACTS...At 17.0 feet, Considerable flooding of lowlands.
+
+* ADDITIONAL DETAILS...
+  - At 7:05 PM CDT Saturday the stage was 15.6 feet.
+  - Forecast...The river is expected to rise above flood stage
+    late tomorrow evening and continue rising to a crest of 17.8
+    feet Monday evening.
+  - Flood stage is 17.0 feet.
+
+
+&&
+
+LAT...LON 3100 8718 3100 8715 3090 8728 3077 8729
+      3077 8733 3093 8731
+
+
+$$
+
+
+
+
+229 
+WGUS84 KMOB 180115
+FLSMOB
+
+Flood Statement
+National Weather Service Mobile AL
+815 PM CDT Sat Jun 17 2023
+
+...The Flood Warning is extended for the following rivers in 
+Florida...Alabama...
+
+  Escambia River Near Century affecting Escambia County.
+
+For the Escambia River...including Century...Minor flooding is 
+forecast.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Motorists should not attempt to drive around barricades or drive 
+cars through flooded areas.
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Additional information is available at www.weather.gov.
+
+The next statement will be issued when updates occur.
+
+&&
+
+
+ALC053-FLC033-190115-
+/O.EXT.KMOB.FL.W.0028.230621T0600Z-000000T0000Z/
+/CTYF1.1.ER.230621T0600Z.230622T0000Z.000000T0000Z.UU/
+815 PM CDT Sat Jun 17 2023
+
+...FLOOD WARNING NOW IN EFFECT FROM LATE TUESDAY NIGHT UNTIL FURTHER 
+NOTICE...
+
+* WHAT...Minor flooding is forecast.
+
+* WHERE...Escambia River Near Century.
+
+* WHEN...From late Tuesday night until further notice.
+
+* IMPACTS...At 17.0 feet, Considerable flooding of lowlands.
+
+* ADDITIONAL DETAILS...
+  - At 7:05 PM CDT Saturday the stage was 15.6 feet.
+  - Forecast...The river will rise above flood stage early
+    Wednesday morning to 17.2 feet early Thursday morning. It
+    will then fall but remain above flood stage.
+  - Flood stage is 17.0 feet.
+  - Flood History...This crest compares to a previous crest of
+    17.2 feet on 04/27/2019.
+
+
+&&
+
+LAT...LON 3100 8718 3100 8715 3090 8728 3077 8729
+      3077 8733 3093 8731
+
+
+$$
+
+
+
+
+539 
+WGUS84 KMOB 181518
+FLSMOB
+
+Flood Statement
+National Weather Service Mobile AL
+1018 AM CDT Sun Jun 18 2023
+
+...The Flood Warning is extended for the following river in 
+Alabama...Florida...
+
+  Escambia River Near Century affecting Escambia County.
+
+For the Escambia River...including Century...Minor flooding is 
+forecast.
+
+Additional information is available at www.weather.gov.
+
+The next statement will be issued when updates occur.
+
+&&
+
+
+ALC053-FLC033-191530-
+/O.EXT.KMOB.FL.W.0028.230620T1200Z-000000T0000Z/
+/CTYF1.1.ER.230620T1200Z.230622T0000Z.000000T0000Z.UU/
+1018 AM CDT Sun Jun 18 2023
+
+...FLOOD WARNING NOW IN EFFECT FROM TUESDAY MORNING UNTIL FURTHER 
+NOTICE...
+
+* WHAT...Minor flooding is forecast.
+
+* WHERE...Escambia River Near Century.
+
+* WHEN...From Tuesday morning until further notice.
+
+* IMPACTS...At 17.0 feet, considerable flooding of lowlands.
+
+* ADDITIONAL DETAILS...
+  - At 10:05 AM CDT Sunday the stage was 15.9 feet.
+  - Forecast...The river is expected to rise to a crest of 17.6
+    feet Wednesday evening. It will then rise to 17.6 feet
+    Wednesday evening. Additional rises are possible thereafter.
+  - Flood stage is 17.0 feet.
+
+
+&&
+
+LAT...LON 3100 8718 3100 8715 3090 8728 3077 8729
+      3077 8733 3093 8731
+
+
+$$
+
+
+
+
+462 
+WGUS84 KMOB 181519
+FLSMOB
+
+Flood Statement
+National Weather Service Mobile AL
+1019 AM CDT Sun Jun 18 2023
+
+...The Flood Warning is extended for the following river in 
+Mississippi...
+
+  Chickasawhay At Leakesville affecting Wayne, Greene and George 
+  Counties.
+
+For the Chickasawhay River...including Waynesboro, Leakesville...
+Minor flooding is forecast.
+
+Additional information is available at www.weather.gov.
+
+The next statement will be issued when updates occur.
+
+&&
+
+
+MSC039-041-153-191530-
+/O.EXT.KMOB.FL.W.0029.230620T0900Z-000000T0000Z/
+/LEKM6.1.ER.230620T0900Z.230622T1200Z.000000T0000Z.NO/
+1019 AM CDT Sun Jun 18 2023
+
+...FLOOD WARNING NOW IN EFFECT FROM LATE MONDAY NIGHT UNTIL FURTHER 
+NOTICE...
+
+* WHAT...Minor flooding is forecast.
+
+* WHERE...Chickasawhay At Leakesville.
+
+* WHEN...From late Monday night until further notice.
+
+* IMPACTS...At 22.0 feet, flooding of lowlands continues and some 
+  roads in low lying areas become cut off by high water.
+
+* ADDITIONAL DETAILS...
+  - At 9:15 AM CDT Sunday the stage was 18.4 feet.
+  - Forecast...The river is expected to rise above flood stage
+    early Tuesday morning and continue rising to a crest of 23.0
+    feet Thursday morning.
+  - Flood stage is 20.0 feet.
+
+
+&&
+
+LAT...LON 3144 8857 3144 8846 3108 8854 3098 8873
+      3100 8875 3110 8858
+
+
+$$
+
+
+
+
+358 
+WGUS84 KMOB 181604
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+1104 AM CDT Sun Jun 18 2023
+
+ALC003-FLC033-181915-
+/O.NEW.KMOB.FA.Y.0076.230618T1604Z-230618T1915Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Baldwin AL-Escambia FL-
+1104 AM CDT Sun Jun 18 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 215 PM CDT THIS AFTERNOON...
+
+* WHAT...Urban and small stream flooding caused by excessive 
+  rainfall is expected.
+
+* WHERE...Portions of southwest Alabama and northwest Florida, 
+  including the following counties, in southwest Alabama, Baldwin. 
+  In northwest Florida, Escambia.
+
+* WHEN...Until 215 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 1104 AM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause urban and small stream
+    flooding. Between 1 and 3 inches of rain have fallen.
+  - Additional rainfall amounts of 1 to 3 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Pensacola, Ferry Pass, Brent, West Pensacola, Ensley, Daphne,
+    Warrington, Fairhope, Gonzalez, Gulf Shores, Foley, Orange
+    Beach, Goulding, Robertsdale, Point Clear, Loxley, Lillian,
+    Myrtle Grove, Magnolia Springs and Bon Secour.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3066 8790 3061 8725 3057 8722 3061 8723
+      3061 8722 3056 8721 3057 8721 3057 8719
+      3058 8721 3058 8718 3060 8721 3055 8713
+      3036 8720 3032 8719 3020 8785 3021 8803
+
+
+$$
+
+MM
+
+
+
+
+090 
+WGUS84 KMOB 181836
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+136 PM CDT Sun Jun 18 2023
+
+ALC097-182145-
+/O.NEW.KMOB.FA.Y.0077.230618T1836Z-230618T2145Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Mobile AL-
+136 PM CDT Sun Jun 18 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 445 PM CDT THIS AFTERNOON...
+
+* WHAT...Urban and small stream flooding caused by excessive 
+  rainfall is expected.
+
+* WHERE...A portion of southwest Alabama, including the following 
+  county, Mobile.
+
+* WHEN...Until 445 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 136 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause urban and small stream
+    flooding. Between 1 and 2 inches of rain have fallen.
+  - Additional rainfall amounts of 1 to 2 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Midtown Mobile, Downtown Mobile, Prichard, Tillmans Corner,
+    Theodore, Chickasaw, Grand Bay, Bayou La Batre, Dauphin
+    Island, Tanner Williams, Coden, Alabama Port, I10 And I65,
+    Mobile Regional Airport, I65 And I165, Laurendine, Irvington,
+    Fowl River, South Orchard and Dixon Corner.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3076 8841 3077 8802 3076 8802 3075 8799
+      3073 8801 3072 8801 3071 8799 3015 8805
+      3014 8810 3027 8839 3037 8840 3038 8841
+      3039 8839
+
+
+$$
+
+MM
+
+
+
+
+585 
+WGUS84 KMOB 181849
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+149 PM CDT Sun Jun 18 2023
+
+ALC003-FLC033-182115-
+/O.EXT.KMOB.FA.Y.0076.000000T0000Z-230618T2115Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Baldwin AL-Escambia FL-
+149 PM CDT Sun Jun 18 2023
+
+...FLOOD ADVISORY NOW IN EFFECT UNTIL 415 PM CDT THIS AFTERNOON...
+
+* WHAT...Urban and small stream flooding caused by excessive 
+  rainfall continues.
+
+* WHERE...Portions of southwest Alabama and northwest Florida, 
+  including the following counties, in southwest Alabama, Baldwin. 
+  In northwest Florida, Escambia.
+
+* WHEN...Until 415 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 149 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause urban and small stream
+    flooding. Between 1 and 3 inches of rain have fallen.
+  - Additional rainfall amounts of 1 to 3 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Pensacola, Ferry Pass, Brent, West Pensacola, Ensley, Daphne,
+    Warrington, Fairhope, Gonzalez, Gulf Shores, Foley, Orange
+    Beach, Goulding, Robertsdale, Point Clear, Loxley, Lillian,
+    Myrtle Grove, Magnolia Springs and Bon Secour.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3066 8790 3061 8725 3057 8722 3061 8723
+      3061 8722 3056 8721 3057 8721 3057 8719
+      3058 8721 3058 8718 3060 8721 3055 8713
+      3036 8720 3032 8719 3020 8785 3021 8803
+
+
+$$
+
+MM
+
+
+
+
+831 
+WGUS84 KMOB 190115
+FLSMOB
+
+Flood Statement
+National Weather Service Mobile AL
+815 PM CDT Sun Jun 18 2023
+
+...The Flood Warning continues for the following rivers in Alabama...
+Florida...
+
+  Escambia River Near Century affecting Escambia County.
+
+For the Escambia River...including Century...Minor flooding is 
+forecast.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Motorists should not attempt to drive around barricades or drive 
+cars through flooded areas.
+
+Additional information is available at www.weather.gov.
+
+The next statement will be issued when updates occur.
+
+&&
+
+
+ALC053-FLC033-200115-
+/O.CON.KMOB.FL.W.0028.230620T1200Z-000000T0000Z/
+/CTYF1.1.ER.230620T1200Z.230622T0000Z.000000T0000Z.UU/
+815 PM CDT Sun Jun 18 2023
+
+...FLOOD WARNING REMAINS IN EFFECT FROM TUESDAY MORNING UNTIL 
+FURTHER NOTICE...
+
+* WHAT...Minor flooding is forecast.
+
+* WHERE...Escambia River Near Century.
+
+* WHEN...From Tuesday morning until further notice.
+
+* IMPACTS...At 17.0 feet, Considerable flooding of lowlands.
+
+* ADDITIONAL DETAILS...
+  - At 7:05 PM CDT Sunday the stage was 15.8 feet.
+  - Forecast...The river is expected to rise above flood stage
+    Tuesday morning and continue rising to a crest of 17.6 feet
+    Wednesday evening.
+  - Flood stage is 17.0 feet.
+
+
+&&
+
+LAT...LON 3100 8718 3100 8715 3090 8728 3077 8729
+      3077 8733 3093 8731
+
+
+$$
+
+
+
+
+677 
+WGUS84 KMOB 190118
+FLSMOB
+
+Flood Statement
+National Weather Service Mobile AL
+818 PM CDT Sun Jun 18 2023
+
+...The Flood Warning is extended for the following rivers in 
+Mississippi...
+
+  Chickasawhay At Leakesville affecting Wayne, Greene and George 
+  Counties.
+
+For the Chickasawhay River...including Waynesboro, Leakesville...
+Minor flooding is forecast.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Additional information is available at www.weather.gov.
+
+The next statement will be issued when updates occur.
+
+&&
+
+
+MSC039-041-153-200130-
+/O.EXT.KMOB.FL.W.0029.230619T1800Z-000000T0000Z/
+/LEKM6.1.ER.230619T1800Z.230622T1200Z.000000T0000Z.NO/
+818 PM CDT Sun Jun 18 2023
+
+...FLOOD WARNING NOW IN EFFECT FROM MONDAY AFTERNOON UNTIL FURTHER 
+NOTICE...
+
+* WHAT...Minor flooding is forecast.
+
+* WHERE...Chickasawhay At Leakesville.
+
+* WHEN...From Monday afternoon until further notice.
+
+* IMPACTS...At 22.0 feet, Flooding of lowlands continues and some 
+  roads in low lying areas become cut off by high water.
+
+* ADDITIONAL DETAILS...
+  - At 7:15 PM CDT Sunday the stage was 19.2 feet.
+  - Forecast...The river is expected to rise above flood stage
+    early tomorrow afternoon and continue rising to a crest of
+    23.0 feet Thursday morning.
+  - Flood stage is 20.0 feet.
+
+
+&&
+
+LAT...LON 3144 8857 3144 8846 3108 8854 3098 8873
+      3100 8875 3110 8858
+
+
+$$
+
+
+
+
+127 
+WGUS84 KMOB 190119
+FLSMOB
+
+Flood Statement
+National Weather Service Mobile AL
+819 PM CDT Sun Jun 18 2023
+
+...The Flood Warning continues for the following rivers in 
+Mississippi...
+
+  Leaf Near Mclain affecting Greene, George and Perry Counties.
+
+For the Leaf River...including Mclain, New Augusta...Minor flooding 
+is forecast.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Additional information is available at www.weather.gov.
+
+The next statement will be issued when updates occur.
+
+&&
+
+
+MSC039-041-111-200130-
+/O.CON.KMOB.FL.W.0030.000000T0000Z-230623T0600Z/
+/MCLM6.1.ER.230620T0000Z.230622T0000Z.230623T0000Z.NO/
+819 PM CDT Sun Jun 18 2023
+
+...FLOOD WARNING REMAINS IN EFFECT UNTIL LATE THURSDAY NIGHT...
+
+* WHAT...Minor flooding is forecast.
+
+* WHERE...Leaf Near Mclain.
+
+* WHEN...Until late Thursday night.
+
+* IMPACTS...At 18.0 feet, Considerable flooding of agricultural and 
+  lowlands near the river.
+
+* ADDITIONAL DETAILS...
+  - At 7:15 PM CDT Sunday the stage was 17.7 feet.
+  - Forecast...The river is expected to rise above flood stage
+    tomorrow evening to a crest of 18.5 feet Wednesday evening.
+    It will then fall below flood stage Thursday evening.
+  - Flood stage is 18.0 feet.
+
+
+&&
+
+LAT...LON 3116 8892 3123 8892 3116 8877 3100 8871
+      3098 8879 3109 8884
+
+
+$$
+
+
+
+
+204 
+WGUS84 KMOB 190809
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+309 AM CDT Mon Jun 19 2023
+
+ALC023-191015-
+/O.NEW.KMOB.FA.Y.0078.230619T0809Z-230619T1015Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw AL-
+309 AM CDT Mon Jun 19 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 515 AM CDT EARLY THIS MORNING...
+
+* WHAT...Small stream flooding caused by excessive rainfall is 
+  expected.
+
+* WHERE...A portion of southwest Alabama, including the following 
+  county, Choctaw.
+
+* WHEN...Until 515 AM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 309 AM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause small stream flooding. Between
+    1 and 2 inches of rain have fallen.
+  - Additional rainfall amounts of 1 to 2 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Butler, Lisman, Pennington, Little Walker, Cromwell, Jachin,
+    Mollie, Robjohn, Mount Sterling, Halsell, Pushmataha, Pelham,
+    Lavaca, West Butler, Yantley, Edna, Cyril, Naheola,
+    Tompkinsville and Hinton.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3202 8812 3208 8845 3231 8842 3231 8793
+      3228 8793 3229 8795 3230 8794 3230 8796
+      3230 8798 3229 8801 3228 8801 3228 8802
+      3226 8801 3216 8802 3214 8804 3210 8805
+      3208 8804 3206 8807 3207 8809 3206 8811
+
+
+$$
+
+JLH
+
+
+
+
+023 
+WGUS84 KMOB 191459
+FLSMOB
+
+Flood Statement
+National Weather Service Mobile AL
+959 AM CDT Mon Jun 19 2023
+
+...The Flood Warning is cancelled for the following rivers in 
+Mississippi...
+
+  Leaf Near Mclain affecting Perry, George and Greene Counties.
+
+MSC039-041-111-191600-
+/O.CAN.KMOB.FL.W.0030.000000T0000Z-230619T1459Z/
+/MCLM6.1.ER.000000T0000Z.000000T0000Z.000000T0000Z.NO/
+959 AM CDT Mon Jun 19 2023
+
+...FLOOD WARNING IS CANCELLED...
+
+The Flood Warning is cancelled for
+  the Leaf Near Mclain.
+
+* ADDITIONAL DETAILS...
+  - At 9:15 AM CDT Monday the stage was 16.9 feet.
+  - Forecast...The river is expected to rise to a crest of 16.7
+    feet early Thursday morning.
+
+
+&&
+
+LAT...LON 3116 8892 3123 8892 3116 8877 3100 8871
+      3098 8879 3109 8884
+
+
+$$
+
+
+
+
+116 
+WGUS84 KMOB 191500
+FLSMOB
+
+Flood Statement
+National Weather Service Mobile AL
+1000 AM CDT Mon Jun 19 2023
+
+...The Flood Warning is extended for the following river in 
+Mississippi...
+
+  Chickasawhay At Leakesville affecting Wayne, George and Greene 
+  Counties.
+
+For the Chickasawhay River...including Waynesboro, Leakesville...
+Minor flooding is forecast.
+
+Additional information is available at www.weather.gov.
+
+The next statement will be issued when updates occur.
+
+&&
+
+
+MSC039-041-153-201500-
+/O.EXT.KMOB.FL.W.0029.230619T1500Z-000000T0000Z/
+/LEKM6.1.ER.230619T0945Z.230624T1200Z.000000T0000Z.NO/
+1000 AM CDT Mon Jun 19 2023
+
+...FLOOD WARNING NOW IN EFFECT FROM THIS MORNING UNTIL FURTHER 
+NOTICE...
+
+* WHAT...Minor flooding is occurring and minor flooding is forecast.
+
+* WHERE...Chickasawhay At Leakesville.
+
+* WHEN...From this morning until further notice.
+
+* IMPACTS...At 22.0 feet, flooding of lowlands continues and some 
+  roads in low lying areas become cut off by high water.
+
+* ADDITIONAL DETAILS...
+  - At 9:15 AM CDT Monday the stage was 20.4 feet.
+  - Recent Activity...The maximum river stage in the 24 hours
+    ending at 9:15 AM CDT Monday was 20.4 feet.
+  - Forecast...The river is expected to rise to 23.5 feet
+    Saturday morning. Additional rises are possible thereafter.
+  - Flood stage is 20.0 feet.
+
+
+&&
+
+LAT...LON 3144 8857 3144 8846 3108 8854 3098 8873
+      3100 8875 3110 8858
+
+
+$$
+
+
+
+
+271 
+WGUS84 KMOB 191501
+FLSMOB
+
+Flood Statement
+National Weather Service Mobile AL
+1001 AM CDT Mon Jun 19 2023
+
+...The Flood Warning is cancelled for the following river in 
+Alabama...Florida...
+
+  Escambia River Near Century affecting Escambia County.
+
+ALC053-FLC033-191615-
+/O.CAN.KMOB.FL.W.0028.230620T1200Z-230619T1501Z/
+/CTYF1.1.ER.000000T0000Z.000000T0000Z.000000T0000Z.UU/
+1001 AM CDT Mon Jun 19 2023
+
+...FLOOD WARNING IS CANCELLED...
+
+The Flood Warning is cancelled for
+  the Escambia River Near Century.
+
+* ADDITIONAL DETAILS...
+  - At 9:05 AM CDT Monday the stage was 15.8 feet.
+  - Forecast...The river is expected to rise to a crest of 16.8
+    feet early Thursday morning. Additional rainfall may cause
+    the river to rise above flood stage.
+
+
+&&
+
+LAT...LON 3100 8718 3100 8715 3090 8728 3077 8729
+      3077 8733 3093 8731
+
+
+$$
+
+
+

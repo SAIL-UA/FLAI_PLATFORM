@@ -1,0 +1,21 @@
+station,issued[UTC],primaryname,primaryunits,secondaryname,secondaryunits,forecast_valid[UTC],primary_value,secondary_value
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-08 18:00,75.4,5.7
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-09 00:00,75.4,5.7
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-09 06:00,75.6,6.0
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-09 12:00,75.8,6.08
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-09 18:00,75.9,6.12
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-10 00:00,76.0,6.16
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-10 06:00,76.1,6.2
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-10 12:00,76.3,6.28
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-10 18:00,76.5,6.36
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-11 00:00,76.5,6.36
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-11 06:00,76.3,6.28
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-11 12:00,76.0,6.16
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-11 18:00,75.7,6.04
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-12 00:00,75.5,5.85
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-12 06:00,75.4,5.7
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-12 12:00,75.4,5.7
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-12 18:00,75.3,5.55
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-13 00:00,75.3,5.55
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-13 06:00,75.2,5.41
+GNSA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-13 12:00,75.2,5.41

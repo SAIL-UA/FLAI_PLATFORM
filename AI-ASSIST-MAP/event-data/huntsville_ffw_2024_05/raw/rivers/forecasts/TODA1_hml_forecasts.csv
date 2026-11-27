@@ -1,0 +1,21 @@
+station,issued[UTC],primaryname,primaryunits,secondaryname,secondaryunits,forecast_valid[UTC],primary_value,secondary_value
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-08 18:00,96.2,1.4
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-09 00:00,96.2,1.4
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-09 06:00,96.2,1.4
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-09 12:00,96.2,1.4
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-09 18:00,96.3,1.47
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-10 00:00,96.3,1.47
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-10 06:00,96.6,1.7
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-10 12:00,96.9,1.96
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-10 18:00,97.3,2.38
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-11 00:00,97.5,2.61
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-11 06:00,97.7,2.87
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-11 12:00,97.8,3.01
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-11 18:00,97.9,3.16
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-12 00:00,98.0,3.31
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-12 06:00,98.0,3.31
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-12 12:00,98.0,3.31
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-12 18:00,98.0,3.31
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-13 00:00,98.0,3.31
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-13 06:00,98.0,3.31
+TODA1,2024-05-08 13:26,Tailwater,ft,Flow,kcfs,2024-05-13 12:00,98.0,3.31

@@ -1,0 +1,151 @@
+093 
+FXUS64 KBMX 061135
+AFDBMX
+
+Area Forecast Discussion
+National Weather Service Birmingham AL
+535 AM CST Wed Mar 6 2019
+
+.UPDATE...
+For 12Z Aviation.
+
+&&
+
+.SHORT TERM...
+Today and Tonight.
+
+This late season cold snap continues with a strong surface high 
+pressure ridge currently in place over the Central U.S.  Across 
+Central Alabama, we remain with low level northerly flow.  The ridge 
+is expected to begin to push eastward today toward the Deep South. 
+The center of the ridge will be situated over Kentucky, Tennessee, 
+and Alabama by tonight. We are looking at one more cold and below 
+freezing night.  As a result, we will continue with freeze warnings 
+for one more night (with our growing season freeze/frost 
+warning/advisory program).  With that said, we are expecting ample 
+sunshine today.  With the ridge moving closer and cold air advection 
+lessening, we are expecting high temperatures to be a couple of 
+degrees higher than yesterday.  Lows tonight should be a few degrees 
+higher as well, albeit still very cold and below normal for this 
+time of year. 
+
+08
+
+.LONG TERM...
+Thursday through Sunday.
+
+Still on track for cold Thursday morning temperatures, & hopefully 
+our last sub-freezing overnight conditions this period, with mid 20s 
+north to low 30s south as the surface ridge moves over the area. 
+Thursday afternoon will provide a better sense of warming conditions 
+as the airmass modifies & eastward progression of the surface high 
+allows a transition to southerly winds. Afternoon highs in the 50s & 
+60s will be a little more on par for this time of year. A shortwave 
+trough will pass to our north Thursday & interact with moist 
+isentropic ascent, as well as create a confluent axis between 
+anticyclonic flow to our southeast at ~700mb. This will signal 
+increasing rain chances which will favor areas across the northern 
+forecast area through Friday evening. Have also included a slight 
+chance for thunderstorms in these areas on Friday as elevated 
+instability accompanies the associated mid-level jet streak to the 
+north. Though no severe weather is expected with any possible 
+thunderstorms, stronger updrafts may produce small hail given cold 
+temperatures aloft & available deep-layer shear. We've seen a few 
+examples of this recently in isolated sub-severe cases.
+
+A more significant trough is expected to move across the 
+Intermountain West & eject into the Plains on Saturday. Given 
+ongoing return flow across the Southern Plains & lower Mississippi 
+River Valley (MRV), the more amplified trough will quickly establish 
+downstream height rises as theta-e advection ramps up along an 
+intensifying low-level jet (LLJ) west of the MRV. As a result, a 
+broad area of convective weather is expected to develop to our west 
+near the ArkLaTex & quickly move eastward as a transient shortwave 
+rotates around the primary trough axis undergoing negative tilt. 
+Thereafter, the ongoing thunderstorm activity is expected to move 
+along an associated surface front & LLJ axis & enter the western 
+portions of our forecast area as early as late Saturday afternoon. 
+Given the forecast intensity of the LLJ (40-60 kts at 850mb), 
+increased moisture & instability availability, as well westerly deep-
+layer shear vectors of ~40-60 kts, any complex of thunderstorms will 
+maintain possible severe characteristics as they quickly move 
+eastward. Despite losing diabatic heating, overnight SBCAPE values 
+of 250-750 J/kg will be plenty considering the large scale deep-
+layer forcing & ample kinetic wind energy with this system. 
+Therefore, will continue to advertise a Slight Risk across the 
+entire CWA as damaging winds & tornadoes are possible given forecast 
+hodograph curvatures & 0-3 km SRH values as high as 450-600 m2/s2. 
+Felt this was the plan of action for now & will be able to fine-tune 
+the severe risk area as we get closer to the event. Timing will 
+still be generally advertised as Saturday & Saturday night (& 
+possibly into Sunday morning), though changes to this will be 
+sharpened in that coming days also.
+
+Monday and Tuesday.
+
+Would expect a period of quieter weather across the area as the 
+storm system over the weekend exits to our east. Rain chances should 
+stay low Monday & Tuesday with 60s/70s currently forecast for 
+afternoon highs. An active jet stream pattern across the North 
+Pacific suggests that our overall weather activity may continue to 
+stay busy across the CONUS into the long-term period. We'll have to 
+keep an eye on the evolving pattern as we head into next week as 
+long-term guidance has continued to indicate these systems possibly 
+impacting our area as well.
+
+40/Sizemore
+
+
+&&
+
+.AVIATION...
+12Z TAF Discussion.
+
+Surface high pressure will slowly move southward into the Lower
+Mississippi Valley. VFR conditions are anticipated throughout. 
+Winds may vary between west north west and north but will 
+increase between 15-16z to 5-10kts. The surface high will be 
+closer by 00z, therefore winds should go calm after sunset.
+
+16
+
+&&
+
+.FIRE WEATHER...
+
+RH values will fall into the 20-25 percent range this afternoon, 
+but winds will be generally light. Rain may return on Thursday 
+night across the north and then move south through the end of the 
+week. There are no fire weather concerns expected at this time as 
+everything remains saturated.
+
+&&
+
+.PRELIMINARY POINT TEMPS/POPS...
+Gadsden     43  26  55  42  61 /   0   0   0  20  40 
+Anniston    45  26  57  42  65 /   0   0   0  10  40 
+Birmingham  45  28  58  46  65 /   0   0   0  20  40 
+Tuscaloosa  48  28  59  48  67 /   0   0   0  20  30 
+Calera      47  28  58  45  67 /   0   0   0  10  30 
+Auburn      49  29  58  43  68 /   0   0   0  10  10 
+Montgomery  51  30  62  45  73 /   0   0   0  10  10 
+Troy        51  29  62  44  72 /   0   0   0  10   0 
+
+&&
+
+.BMX WATCHES/WARNINGS/ADVISORIES/...
+Freeze Warning until 9 AM CST Thursday for the following 
+counties: Autauga...Barbour...Bibb...Blount...Bullock...
+Calhoun...Chambers...Cherokee...Chilton...Clay...Cleburne...
+Coosa...Dallas...Elmore...Etowah...Fayette...Greene...Hale...
+Jefferson...Lamar...Lee...Lowndes...Macon...Marengo...Marion...
+Montgomery...Perry...Pickens...Pike...Randolph...Russell...
+Shelby...St. Clair...Sumter...Talladega...Tallapoosa...
+Tuscaloosa...Walker...Winston.
+
+&&
+
+$$
+
+
+

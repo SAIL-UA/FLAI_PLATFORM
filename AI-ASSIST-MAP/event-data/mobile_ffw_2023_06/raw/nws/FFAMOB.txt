@@ -1,0 +1,1180 @@
+731 
+WGUS64 KMOB 150244
+FFAMOB
+
+Flood Watch
+National Weather Service Mobile AL
+944 PM CDT Wed Jun 14 2023
+
+ALZ051>060-262-FLZ201-203-205-MSZ067-151100-
+/O.CON.KMOB.FA.A.0003.000000T0000Z-230616T0300Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw-Washington-Clarke-Wilcox-Monroe-Conecuh-Butler-Crenshaw-
+Escambia-Covington-Baldwin Inland-Escambia Inland-Santa Rosa Inland-
+Okaloosa Inland-Wayne-
+Including the cities of Jay, Luverne, Jackson, Flomaton, Grove Hill, 
+Molino, Homewood, Century, Stockton, Monroeville, Crestview, 
+Brantley, Silas, Brewton, Greenville, Opp, Pine Hill, Andalusia, 
+Walnut Hill, Camden, Thomasville, Waynesboro, Lisman, Evergreen, 
+Atmore, Chatom, Millry, Milton, and Butler
+944 PM CDT Wed Jun 14 2023
+
+...FLOOD WATCH REMAINS IN EFFECT THROUGH THURSDAY EVENING...
+
+* WHAT...Flooding caused by excessive rainfall continues to be 
+  possible.
+
+* WHERE...Portions of Alabama, northwest Florida and southeast 
+  Mississippi, including the following areas, in Alabama, Baldwin 
+  Inland, Butler, Choctaw, Clarke, Conecuh, Covington, Crenshaw, 
+  Escambia, Monroe, Washington and Wilcox. In northwest Florida, 
+  Escambia Inland, Okaloosa Inland and Santa Rosa Inland. In 
+  southeast Mississippi, Wayne.
+
+* WHEN...Through Thursday evening.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, roadways, urban areas, and other low-lying and 
+  flood-prone locations.
+
+
+* ADDITIONAL DETAILS...
+  - Multiple rounds of showers and thunderstorms capable of
+    producing torrential rainfall will spread across interior
+    portions of southeast Mississippi, interior southwest and
+    south central Alabama, and the interior western Florida
+    panhandle through Thursday. Widespread rainfall amounts of 2
+    to 4 inches with localized totals over 6 inches will be
+    possible in the Flood Watch area.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+21/CLL
+
+
+
+
+788 
+WGUS64 KMOB 150805
+FFAMOB
+
+URGENT - IMMEDIATE BROADCAST REQUESTED
+Flood Watch
+National Weather Service Mobile AL
+305 AM CDT Thu Jun 15 2023
+
+ALZ261-263>266-FLZ202-204-206-151615-
+/O.EXA.KMOB.FA.A.0003.000000T0000Z-230616T0300Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Mobile Inland-Mobile Central-Baldwin Central-Mobile Coastal-Baldwin
+Coastal-Escambia Coastal-Santa Rosa Coastal-Okaloosa Coastal-
+Including the cities of Ensley, Seminole, Pensacola Beach, Fort 
+Walton Beach, Spanish Fort, Beulah, Fairhope, Gulf Breeze, Theodore, 
+Citronelle, Mobile, Prichard, Dauphin Island, Wright, Eglin AFB, 
+Fort Morgan, Fort Pickens, Grand Bay, Foley, Valparaiso, Perdido 
+Bay, Niceville, Orange Beach, Bayou La Batre, Pensacola, Destin, Bay 
+Minette, Navarre, Gulf Shores, Saraland, Bagdad, and Daphne
+305 AM CDT Thu Jun 15 2023
+
+...FLOOD WATCH IN EFFECT THROUGH THIS EVENING...
+
+* WHAT...Flooding caused by excessive rainfall is possible.
+
+* WHERE...Portions of southwest Alabama and northwest Florida, 
+  including the following areas, in southwest Alabama, Baldwin 
+  Central, Baldwin Coastal, Mobile Central, Mobile Coastal and 
+  Mobile Inland. In northwest Florida, Escambia Coastal, Okaloosa 
+  Coastal and Santa Rosa Coastal.
+
+* WHEN...Through this evening.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, roadways, urban areas, and other low-lying and 
+  flood-prone locations.
+
+* ADDITIONAL DETAILS...
+  - Showers and thunderstorms will increase in coverage across
+    coastal portions of southwest Alabama and the western Florida
+    panhandle this morning, with additional rounds of showers and
+    storms possible through the afternoon and evening hours. Very
+    heavy rainfall amounts of 2 to 4 inches with localized totals
+    in excess of 6 inches will be possible through this evening,
+    which could result in flash flooding.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+ALZ051>060-262-FLZ201-203-205-MSZ067-151615-
+/O.CON.KMOB.FA.A.0003.000000T0000Z-230616T0300Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw-Washington-Clarke-Wilcox-Monroe-Conecuh-Butler-Crenshaw-
+Escambia-Covington-Baldwin Inland-Escambia Inland-Santa Rosa Inland-
+Okaloosa Inland-Wayne-
+Including the cities of Walnut Hill, Evergreen, Opp, Brantley, 
+Crestview, Century, Milton, Millry, Stockton, Molino, Luverne, 
+Silas, Camden, Chatom, Jackson, Lisman, Jay, Andalusia, Grove Hill, 
+Atmore, Butler, Flomaton, Brewton, Monroeville, Pine Hill, 
+Thomasville, Waynesboro, Greenville, and Homewood
+305 AM CDT Thu Jun 15 2023
+
+...FLOOD WATCH REMAINS IN EFFECT THROUGH THIS EVENING...
+
+* WHAT...Flooding caused by excessive rainfall remains possible.
+
+* WHERE...Portions of Alabama, northwest Florida and southeast 
+  Mississippi, including the following areas, in Alabama, Baldwin 
+  Inland, Butler, Choctaw, Clarke, Conecuh, Covington, Crenshaw, 
+  Escambia, Monroe, Washington and Wilcox. In northwest Florida, 
+  Escambia Inland, Okaloosa Inland and Santa Rosa Inland. In 
+  southeast Mississippi, Wayne.
+
+* WHEN...Through this evening.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, roadways, urban areas, and other low-lying and 
+  flood-prone locations.
+
+* ADDITIONAL DETAILS...
+  - Additional rounds of showers and thunderstorms capable of
+    producing torrential rainfall will continue to impact
+    interior portions of southeast Mississippi, southwest and
+    south central Alabama, and the western Florida panhandle
+    through this evening. Additional rainfall amounts of 2 to 4
+    inches with localized totals over 6 inches will remain
+    possible, which could result in flash flooding.
+
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+21/CLL
+
+
+
+
+979 
+WGUS64 KMOB 151841
+FFAMOB
+
+Flood Watch
+National Weather Service Mobile AL
+141 PM CDT Thu Jun 15 2023
+
+ALZ051>060-261>266-FLZ201>206-MSZ067-160245-
+/O.CON.KMOB.FA.A.0003.000000T0000Z-230616T0300Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw-Washington-Clarke-Wilcox-Monroe-Conecuh-Butler-Crenshaw-
+Escambia-Covington-Mobile Inland-Baldwin Inland-Mobile Central-
+Baldwin Central-Mobile Coastal-Baldwin Coastal-Escambia Inland-
+Escambia Coastal-Santa Rosa Inland-Santa Rosa Coastal-Okaloosa
+Inland-Okaloosa Coastal-Wayne-
+Including the cities of Butler, Flomaton, Grand Bay, Mobile, Foley, 
+Stockton, Molino, Fairhope, Saraland, Ensley, Gulf Shores, 
+Waynesboro, Crestview, Andalusia, Grove Hill, Prichard, Daphne, 
+Beulah, Bay Minette, Monroeville, Orange Beach, Jackson, Fort Walton 
+Beach, Gulf Breeze, Pine Hill, Citronelle, Dauphin Island, 
+Thomasville, Luverne, Bayou La Batre, Atmore, Milton, Chatom, 
+Niceville, Navarre, Lisman, Walnut Hill, Destin, Valparaiso, Fort 
+Pickens, Opp, Brewton, Pensacola, Perdido Bay, Evergreen, Jay, 
+Wright, Camden, Century, Greenville, Brantley, Seminole, Bagdad, 
+Homewood, Fort Morgan, Silas, Pensacola Beach, Eglin AFB, Theodore, 
+Spanish Fort, and Millry
+141 PM CDT Thu Jun 15 2023
+
+...FLOOD WATCH REMAINS IN EFFECT UNTIL 10 PM CDT THIS EVENING...
+
+* WHAT...Flooding caused by excessive rainfall continues to be 
+  possible.
+
+* WHERE...Portions of Alabama, northwest Florida and southeast 
+  Mississippi, including the following areas, in Alabama, Baldwin 
+  Central, Baldwin Coastal, Baldwin Inland, Butler, Choctaw, Clarke, 
+  Conecuh, Covington, Crenshaw, Escambia, Mobile Central, Mobile 
+  Coastal, Mobile Inland, Monroe, Washington and Wilcox. In 
+  northwest Florida, Escambia Coastal, Escambia Inland, Okaloosa 
+  Coastal, Okaloosa Inland, Santa Rosa Coastal and Santa Rosa 
+  Inland. In southeast Mississippi, Wayne.
+
+* WHEN...Until 10 PM CDT this evening.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations. 
+  Flooding may occur in poor drainage and urban areas.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+
+
+
+037 
+WGUS64 KMOB 160244
+FFAMOB
+
+Flood Watch
+National Weather Service Mobile AL
+944 PM CDT Thu Jun 15 2023
+
+ALZ051>060-261>266-FLZ201>206-MSZ067-160345-
+/O.EXP.KMOB.FA.A.0003.000000T0000Z-230616T0300Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw-Washington-Clarke-Wilcox-Monroe-Conecuh-Butler-Crenshaw-
+Escambia-Covington-Mobile Inland-Baldwin Inland-Mobile Central-
+Baldwin Central-Mobile Coastal-Baldwin Coastal-Escambia Inland-
+Escambia Coastal-Santa Rosa Inland-Santa Rosa Coastal-Okaloosa
+Inland-Okaloosa Coastal-Wayne-
+Including the cities of Ensley, Prichard, Millry, Bay Minette, 
+Chatom, Fairhope, Fort Walton Beach, Theodore, Lisman, Wright, 
+Greenville, Butler, Brantley, Fort Pickens, Bagdad, Pine Hill, 
+Citronelle, Opp, Camden, Brewton, Century, Jay, Homewood, Grove 
+Hill, Spanish Fort, Milton, Gulf Shores, Foley, Gulf Breeze, 
+Navarre, Dauphin Island, Orange Beach, Grand Bay, Atmore, Silas, 
+Eglin AFB, Pensacola Beach, Monroeville, Beulah, Crestview, 
+Seminole, Fort Morgan, Niceville, Stockton, Daphne, Molino, Jackson, 
+Saraland, Waynesboro, Pensacola, Destin, Perdido Bay, Valparaiso, 
+Evergreen, Mobile, Andalusia, Flomaton, Luverne, Thomasville, Walnut 
+Hill, and Bayou La Batre
+944 PM CDT Thu Jun 15 2023
+
+...FLOOD WATCH WILL EXPIRE AT 10 PM CDT THIS EVENING...
+
+The Flood Watch will expire for portions of Alabama, northwest 
+Florida and southeast Mississippi, including the following areas, in 
+Alabama, Baldwin Central, Baldwin Coastal, Baldwin Inland, Butler, 
+Choctaw, Clarke, Conecuh, Covington, Crenshaw, Escambia, Mobile 
+Central, Mobile Coastal, Mobile Inland, Monroe, Washington and 
+Wilcox. In northwest Florida, Escambia Coastal, Escambia Inland, 
+Okaloosa Coastal, Okaloosa Inland, Santa Rosa Coastal and Santa Rosa 
+Inland. In southeast Mississippi, Wayne.
+
+The flooding threat is expect to continue for coastal areas for the 
+next hour or two. However, given the localized nature of the 
+flooding anticipated, the watch will be allowed to expire. 
+Therefore, the Flood Watch will expire at 10 PM CDT this evening.
+
+$$
+
+JEH
+
+
+
+
+673 
+WGUS64 KMOB 160606
+FFAMOB
+
+URGENT - IMMEDIATE BROADCAST REQUESTED
+Flood Watch
+National Weather Service Mobile AL
+Issued by National Weather Service New Orleans LA
+106 AM CDT Fri Jun 16 2023
+
+ALZ051>060-261>266-FLZ201>206-MSZ067-161800-
+/O.NEW.KMOB.FA.A.0004.230616T0606Z-230617T0000Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw-Washington-Clarke-Wilcox-Monroe-Conecuh-Butler-Crenshaw-
+Escambia-Covington-Mobile Inland-Baldwin Inland-Mobile Central-
+Baldwin Central-Mobile Coastal-Baldwin Coastal-Escambia Inland-
+Escambia Coastal-Santa Rosa Inland-Santa Rosa Coastal-Okaloosa
+Inland-Okaloosa Coastal-Wayne-
+Including the cities of Milton, Brantley, Gulf Breeze, Fairhope, 
+Seminole, Jackson, Beulah, Waynesboro, Orange Beach, Grand Bay, 
+Niceville, Thomasville, Bay Minette, Homewood, Bagdad, Butler, 
+Perdido Bay, Mobile, Brewton, Theodore, Dauphin Island, Millry, 
+Evergreen, Crestview, Pensacola Beach, Atmore, Lisman, Spanish Fort, 
+Bayou La Batre, Foley, Opp, Monroeville, Greenville, Prichard, Fort 
+Pickens, Stockton, Luverne, Jay, Saraland, Daphne, Fort Morgan, 
+Molino, Camden, Pine Hill, Andalusia, Valparaiso, Fort Walton Beach, 
+Flomaton, Silas, Grove Hill, Gulf Shores, Destin, Wright, Chatom, 
+Pensacola, Citronelle, Walnut Hill, Century, Eglin AFB, Ensley, and 
+Navarre
+106 AM CDT Fri Jun 16 2023
+
+...FLOOD WATCH IN EFFECT THROUGH THIS EVENING...
+
+* WHAT...Flooding caused by excessive rainfall is possible.
+
+* WHERE...Portions of Alabama, northwest Florida and southeast 
+  Mississippi, including the following areas, in Alabama, Baldwin 
+  Central, Baldwin Coastal, Baldwin Inland, Butler, Choctaw, Clarke, 
+  Conecuh, Covington, Crenshaw, Escambia, Mobile Central, Mobile 
+  Coastal, Mobile Inland, Monroe, Washington and Wilcox. In 
+  northwest Florida, Escambia Coastal, Escambia Inland, Okaloosa 
+  Coastal, Okaloosa Inland, Santa Rosa Coastal and Santa Rosa 
+  Inland. In southeast Mississippi, Wayne.
+
+* WHEN...Through this evening.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations. 
+  Flooding may occur in poor drainage and urban areas.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+LIX-Frye
+
+
+
+
+529 
+WGUS64 KMOB 162020
+FFAMOB
+
+URGENT - IMMEDIATE BROADCAST REQUESTED
+Flood Watch
+National Weather Service Mobile AL
+320 PM CDT Fri Jun 16 2023
+
+ALZ051>060-261>266-FLZ201>206-MSZ067-170430-
+/O.EXT.KMOB.FA.A.0004.000000T0000Z-230618T0000Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw-Washington-Clarke-Wilcox-Monroe-Conecuh-Butler-Crenshaw-
+Escambia-Covington-Mobile Inland-Baldwin Inland-Mobile Central-
+Baldwin Central-Mobile Coastal-Baldwin Coastal-Escambia Inland-
+Escambia Coastal-Santa Rosa Inland-Santa Rosa Coastal-Okaloosa
+Inland-Okaloosa Coastal-Wayne-
+Including the cities of Beulah, Crestview, Dauphin Island, Gulf 
+Breeze, Theodore, Lisman, Ensley, Pensacola, Butler, Homewood, 
+Bagdad, Fairhope, Saraland, Jackson, Fort Pickens, Perdido Bay, 
+Silas, Millry, Fort Walton Beach, Andalusia, Opp, Pensacola Beach, 
+Valparaiso, Orange Beach, Bayou La Batre, Brewton, Thomasville, 
+Brantley, Luverne, Mobile, Daphne, Prichard, Atmore, Century, 
+Molino, Jay, Monroeville, Bay Minette, Seminole, Wright, Grove Hill, 
+Chatom, Spanish Fort, Navarre, Waynesboro, Evergreen, Greenville, 
+Gulf Shores, Citronelle, Foley, Grand Bay, Fort Morgan, Walnut Hill, 
+Milton, Eglin AFB, Destin, Flomaton, Pine Hill, Stockton, Camden, 
+and Niceville
+320 PM CDT Fri Jun 16 2023
+
+...FLOOD WATCH NOW IN EFFECT THROUGH SATURDAY EVENING...
+
+* WHAT...Flooding caused by excessive rainfall continues to be 
+  possible.
+
+* WHERE...Portions of Alabama, northwest Florida and southeast 
+  Mississippi, including the following areas, in Alabama, Baldwin 
+  Central, Baldwin Coastal, Baldwin Inland, Butler, Choctaw, Clarke, 
+  Conecuh, Covington, Crenshaw, Escambia, Mobile Central, Mobile 
+  Coastal, Mobile Inland, Monroe, Washington and Wilcox. In 
+  northwest Florida, Escambia Coastal, Escambia Inland, Okaloosa 
+  Coastal, Okaloosa Inland, Santa Rosa Coastal and Santa Rosa 
+  Inland. In southeast Mississippi, Wayne.
+
+* WHEN...Through Saturday evening.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations. 
+  Flooding may occur in poor drainage and urban areas.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+
+
+
+517 
+WGUS64 KMOB 170203
+FFAMOB
+
+Flood Watch
+National Weather Service Mobile AL
+903 PM CDT Fri Jun 16 2023
+
+ALZ051>060-261>266-FLZ201>206-MSZ067-171015-
+/O.CON.KMOB.FA.A.0004.000000T0000Z-230618T0000Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw-Washington-Clarke-Wilcox-Monroe-Conecuh-Butler-Crenshaw-
+Escambia-Covington-Mobile Inland-Baldwin Inland-Mobile Central-
+Baldwin Central-Mobile Coastal-Baldwin Coastal-Escambia Inland-
+Escambia Coastal-Santa Rosa Inland-Santa Rosa Coastal-Okaloosa
+Inland-Okaloosa Coastal-Wayne-
+Including the cities of Daphne, Fort Walton Beach, Fairhope, Walnut 
+Hill, Andalusia, Homewood, Fort Morgan, Silas, Thomasville, Mobile, 
+Fort Pickens, Navarre, Wright, Gulf Breeze, Citronelle, Dauphin 
+Island, Grand Bay, Bay Minette, Pensacola Beach, Monroeville, Opp, 
+Chatom, Spanish Fort, Saraland, Atmore, Butler, Jackson, Flomaton, 
+Luverne, Century, Ensley, Seminole, Niceville, Valparaiso, Perdido 
+Bay, Grove Hill, Destin, Evergreen, Brantley, Bayou La Batre, 
+Millry, Orange Beach, Prichard, Molino, Theodore, Bagdad, 
+Waynesboro, Crestview, Milton, Eglin AFB, Brewton, Gulf Shores, Jay, 
+Stockton, Lisman, Beulah, Pine Hill, Pensacola, Foley, Greenville, 
+and Camden
+903 PM CDT Fri Jun 16 2023
+
+...FLOOD WATCH REMAINS IN EFFECT THROUGH SATURDAY EVENING...
+
+* WHAT...Flooding caused by excessive rainfall continues to be 
+  possible.
+
+* WHERE...Portions of Alabama, northwest Florida and southeast 
+  Mississippi, including the following areas, in Alabama, Baldwin 
+  Central, Baldwin Coastal, Baldwin Inland, Butler, Choctaw, Clarke, 
+  Conecuh, Covington, Crenshaw, Escambia, Mobile Central, Mobile 
+  Coastal, Mobile Inland, Monroe, Washington and Wilcox. In 
+  northwest Florida, Escambia Coastal, Escambia Inland, Okaloosa 
+  Coastal, Okaloosa Inland, Santa Rosa Coastal and Santa Rosa 
+  Inland. In southeast Mississippi, Wayne.
+
+* WHEN...Through Saturday evening.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations.
+
+* ADDITIONAL DETAILS...
+  - Additional rounds of showers and thunderstorms capable of
+    producing torrential rainfall will continue to impact
+    interior portions of southeast Mississippi, southwest and
+    south central Alabama, and the western Florida panhandle
+    through this evening. Additional rainfall amounts of 2 to 4
+    inches with localized totals over 6 inches will remain
+    possible, which could result in flash flooding.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+
+
+
+575 
+WGUS64 KMOB 170923
+FFAMOB
+
+URGENT - IMMEDIATE BROADCAST REQUESTED
+Flood Watch
+National Weather Service Mobile AL
+423 AM CDT Sat Jun 17 2023
+
+MSZ075-076-078-079-171730-
+/O.EXB.KMOB.FA.A.0004.000000T0000Z-230619T1200Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Perry-Greene-Stone-George-
+Including the cities of McLain, Leakesville, New Augusta, Wiggins, 
+Richton, Lucedale, and Beaumont
+423 AM CDT Sat Jun 17 2023
+
+...FLOOD WATCH IN EFFECT THROUGH MONDAY MORNING...
+
+* WHAT...Flooding caused by excessive rainfall is possible.
+
+* WHERE...A portion of southeast Mississippi, including the 
+  following counties, George, Greene, Perry and Stone.
+
+* WHEN...Through Monday morning.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations.
+
+* ADDITIONAL DETAILS...
+  - Heavy rains fell across portions of Perry, Greene, Stone, and
+    George counties on Friday evening. Additional rounds of
+    showers and thunderstorms will continue to develop across
+    much of southeast Mississippi through early Monday morning.
+    Storms will be capable of producing torrential downpours,
+    with additional rainfall amounts of 2 to 4 inches with
+    locally higher amounts possible in a short period of time,
+    which could lead to flash flooding.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+ALZ051>060-261>266-FLZ201>206-MSZ067-171730-
+/O.EXT.KMOB.FA.A.0004.000000T0000Z-230619T1200Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw-Washington-Clarke-Wilcox-Monroe-Conecuh-Butler-Crenshaw-
+Escambia-Covington-Mobile Inland-Baldwin Inland-Mobile Central-
+Baldwin Central-Mobile Coastal-Baldwin Coastal-Escambia Inland-
+Escambia Coastal-Santa Rosa Inland-Santa Rosa Coastal-Okaloosa
+Inland-Okaloosa Coastal-Wayne-
+Including the cities of Pine Hill, Lisman, Millry, Valparaiso, Jay, 
+Silas, Grand Bay, Seminole, Thomasville, Fort Morgan, Brantley, 
+Flomaton, Century, Brewton, Prichard, Stockton, Wright, Beulah, Fort 
+Walton Beach, Gulf Breeze, Pensacola, Foley, Daphne, Bayou La Batre, 
+Destin, Theodore, Andalusia, Chatom, Greenville, Bay Minette, 
+Perdido Bay, Opp, Bagdad, Mobile, Butler, Jackson, Fairhope, Ensley, 
+Fort Pickens, Pensacola Beach, Saraland, Eglin AFB, Citronelle, Gulf 
+Shores, Orange Beach, Spanish Fort, Navarre, Waynesboro, Grove Hill, 
+Homewood, Niceville, Atmore, Crestview, Luverne, Evergreen, Molino, 
+Monroeville, Milton, Dauphin Island, Camden, and Walnut Hill
+423 AM CDT Sat Jun 17 2023
+
+...FLOOD WATCH NOW IN EFFECT THROUGH MONDAY MORNING...
+
+* WHAT...Flooding caused by excessive rainfall remains possible.
+
+* WHERE...Portions of Alabama, northwest Florida and southeast 
+  Mississippi, including the following areas, in Alabama, Baldwin 
+  Central, Baldwin Coastal, Baldwin Inland, Butler, Choctaw, Clarke, 
+  Conecuh, Covington, Crenshaw, Escambia, Mobile Central, Mobile 
+  Coastal, Mobile Inland, Monroe, Washington and Wilcox. In 
+  northwest Florida, Escambia Coastal, Escambia Inland, Okaloosa 
+  Coastal, Okaloosa Inland, Santa Rosa Coastal and Santa Rosa 
+  Inland. In southeast Mississippi, Wayne.
+
+* WHEN...Through Monday morning.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations.
+
+* ADDITIONAL DETAILS...
+  - Additional rounds of showers and thunderstorms capable of
+    producing torrential rainfall will continue to impact
+    interior portions of southeast Mississippi, much of southwest
+    and south central Alabama, and the western Florida panhandle
+    through early Monday morning. Storms will be capable of
+    producing torrential downpours, with additional rainfall
+    amounts of 2 to 4 inches with locally higher amounts possible
+    in a short period of time, which could lead to flash
+    flooding.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+
+
+
+735 
+WGUS64 KMOB 171804
+FFAMOB
+
+Flood Watch
+National Weather Service Mobile AL
+104 PM CDT Sat Jun 17 2023
+
+ALZ051>060-261>266-FLZ201>206-MSZ067-075-076-078-079-180215-
+/O.CON.KMOB.FA.A.0004.000000T0000Z-230619T1200Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw-Washington-Clarke-Wilcox-Monroe-Conecuh-Butler-Crenshaw-
+Escambia-Covington-Mobile Inland-Baldwin Inland-Mobile Central-
+Baldwin Central-Mobile Coastal-Baldwin Coastal-Escambia Inland-
+Escambia Coastal-Santa Rosa Inland-Santa Rosa Coastal-Okaloosa
+Inland-Okaloosa Coastal-Wayne-Perry-Greene-Stone-George-
+Including the cities of Foley, Bay Minette, Navarre, Pine Hill, 
+Niceville, Monroeville, Homewood, Gulf Breeze, Opp, Dauphin Island, 
+Century, Wright, Fort Morgan, Orange Beach, Silas, Andalusia, Grand 
+Bay, Evergreen, Walnut Hill, Molino, Lucedale, Brewton, Perdido Bay, 
+New Augusta, Pensacola Beach, Jay, Atmore, Pensacola, Jackson, 
+Milton, Daphne, Destin, Bagdad, Eglin AFB, Richton, Crestview, 
+McLain, Butler, Ensley, Theodore, Thomasville, Prichard, Bayou La 
+Batre, Wiggins, Luverne, Millry, Fairhope, Grove Hill, Camden, 
+Brantley, Gulf Shores, Valparaiso, Waynesboro, Beaumont, Seminole, 
+Leakesville, Mobile, Stockton, Spanish Fort, Saraland, Flomaton, 
+Beulah, Citronelle, Fort Pickens, Greenville, Lisman, Chatom, and 
+Fort Walton Beach
+104 PM CDT Sat Jun 17 2023
+
+...FLOOD WATCH REMAINS IN EFFECT THROUGH MONDAY MORNING...
+
+* WHAT...Flooding caused by excessive rainfall continues to be 
+  possible.
+
+* WHERE...Portions of Alabama, northwest Florida and southeast 
+  Mississippi, including the following areas, in Alabama, Baldwin 
+  Central, Baldwin Coastal, Baldwin Inland, Butler, Choctaw, Clarke, 
+  Conecuh, Covington, Crenshaw, Escambia, Mobile Central, Mobile 
+  Coastal, Mobile Inland, Monroe, Washington and Wilcox. In 
+  northwest Florida, Escambia Coastal, Escambia Inland, Okaloosa 
+  Coastal, Okaloosa Inland, Santa Rosa Coastal and Santa Rosa 
+  Inland. In southeast Mississippi, George, Greene, Perry, Stone and 
+  Wayne.
+
+* WHEN...Through Monday morning.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations.
+
+* ADDITIONAL DETAILS...
+  - Additional rounds of showers and thunderstorms capable of
+    producing torrential rainfall will continue to impact
+    interior portions of southeast Mississippi, much of southwest
+    and south central Alabama, and the western Florida panhandle
+    through early Monday morning. Storms will be capable of
+    producing torrential downpours, with additional rainfall
+    amounts of 2 to 4 inches with locally higher amounts possible
+    in a short period of time, which could lead to flash
+    flooding.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+JFP
+
+
+
+
+326 
+WGUS64 KMOB 180204
+FFAMOB
+
+Flood Watch
+National Weather Service Mobile AL
+904 PM CDT Sat Jun 17 2023
+
+ALZ051>060-261>266-FLZ201>206-MSZ067-075-076-078-079-181030-
+/O.CON.KMOB.FA.A.0004.000000T0000Z-230619T1200Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw-Washington-Clarke-Wilcox-Monroe-Conecuh-Butler-Crenshaw-
+Escambia-Covington-Mobile Inland-Baldwin Inland-Mobile Central-
+Baldwin Central-Mobile Coastal-Baldwin Coastal-Escambia Inland-
+Escambia Coastal-Santa Rosa Inland-Santa Rosa Coastal-Okaloosa
+Inland-Okaloosa Coastal-Wayne-Perry-Greene-Stone-George-
+Including the cities of Crestview, Silas, Century, Camden, Beulah, 
+Milton, Niceville, Wiggins, Opp, Bayou La Batre, Spanish Fort, 
+Pensacola, Citronelle, Foley, Lisman, Prichard, Fairhope, Richton, 
+Gulf Breeze, Navarre, Chatom, Theodore, Daphne, Luverne, Pine Hill, 
+Homewood, Pensacola Beach, Molino, Stockton, Lucedale, Thomasville, 
+Bagdad, Valparaiso, Grove Hill, Fort Morgan, New Augusta, Andalusia, 
+Seminole, Dauphin Island, Bay Minette, Beaumont, Evergreen, Fort 
+Pickens, Jay, Jackson, Destin, Flomaton, Gulf Shores, Orange Beach, 
+Fort Walton Beach, Atmore, McLain, Saraland, Butler, Waynesboro, 
+Brantley, Walnut Hill, Monroeville, Wright, Leakesville, Grand Bay, 
+Mobile, Ensley, Millry, Perdido Bay, Brewton, Greenville, and Eglin 
+AFB
+904 PM CDT Sat Jun 17 2023
+
+...FLOOD WATCH REMAINS IN EFFECT THROUGH MONDAY MORNING...
+
+* WHAT...Flooding caused by excessive rainfall continues to be 
+  possible.
+
+* WHERE...Portions of Alabama, northwest Florida and southeast 
+  Mississippi, including the following areas, in Alabama, Baldwin 
+  Central, Baldwin Coastal, Baldwin Inland, Butler, Choctaw, Clarke, 
+  Conecuh, Covington, Crenshaw, Escambia, Mobile Central, Mobile 
+  Coastal, Mobile Inland, Monroe, Washington and Wilcox. In 
+  northwest Florida, Escambia Coastal, Escambia Inland, Okaloosa 
+  Coastal, Okaloosa Inland, Santa Rosa Coastal and Santa Rosa 
+  Inland. In southeast Mississippi, George, Greene, Perry, Stone and 
+  Wayne.
+
+* WHEN...Through Monday morning.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations.
+
+* ADDITIONAL DETAILS...
+  - Additional rounds of showers and thunderstorms capable of
+    producing torrential rainfall will continue to impact
+    interior portions of southeast Mississippi, much of southwest
+    and south central Alabama, and the western Florida panhandle
+    through early Monday morning. Storms will be capable of
+    producing torrential downpours, with additional rainfall
+    amounts of 2 to 4 inches with locally higher amounts possible
+    in a short period of time, which could lead to flash
+    flooding.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+JEH
+
+
+
+
+284 
+WGUS64 KMOB 181001
+FFAMOB
+
+Flood Watch
+National Weather Service Mobile AL
+501 AM CDT Sun Jun 18 2023
+
+ALZ051>060-261>266-FLZ201>206-MSZ067-075-076-078-079-181815-
+/O.CON.KMOB.FA.A.0004.000000T0000Z-230619T1200Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw-Washington-Clarke-Wilcox-Monroe-Conecuh-Butler-Crenshaw-
+Escambia-Covington-Mobile Inland-Baldwin Inland-Mobile Central-
+Baldwin Central-Mobile Coastal-Baldwin Coastal-Escambia Inland-
+Escambia Coastal-Santa Rosa Inland-Santa Rosa Coastal-Okaloosa
+Inland-Okaloosa Coastal-Wayne-Perry-Greene-Stone-George-
+Including the cities of Gulf Breeze, Pine Hill, Stockton, Walnut 
+Hill, Century, Crestview, Luverne, Thomasville, Greenville, 
+Homewood, Fort Walton Beach, Perdido Bay, Molino, Valparaiso, 
+Andalusia, Saraland, Foley, Beaumont, Navarre, Eglin AFB, New 
+Augusta, Lucedale, Chatom, Theodore, Wiggins, Camden, Spanish Fort, 
+Brewton, Gulf Shores, Pensacola Beach, Bayou La Batre, Daphne, Jay, 
+Leakesville, Prichard, Silas, Ensley, Grove Hill, Flomaton, Lisman, 
+Orange Beach, Milton, Niceville, Fort Pickens, Bagdad, Wright, Bay 
+Minette, Waynesboro, Fort Morgan, Dauphin Island, Millry, 
+Monroeville, Beulah, Jackson, Brantley, Destin, Grand Bay, McLain, 
+Evergreen, Opp, Pensacola, Seminole, Atmore, Mobile, Citronelle, 
+Richton, Fairhope, and Butler
+501 AM CDT Sun Jun 18 2023
+
+...FLOOD WATCH REMAINS IN EFFECT THROUGH MONDAY MORNING...
+
+* WHAT...Flooding caused by excessive rainfall continues to be 
+  possible.
+
+* WHERE...Portions of Alabama, northwest Florida and southeast 
+  Mississippi, including the following areas, in Alabama, Baldwin 
+  Central, Baldwin Coastal, Baldwin Inland, Butler, Choctaw, Clarke, 
+  Conecuh, Covington, Crenshaw, Escambia, Mobile Central, Mobile 
+  Coastal, Mobile Inland, Monroe, Washington and Wilcox. In 
+  northwest Florida, Escambia Coastal, Escambia Inland, Okaloosa 
+  Coastal, Okaloosa Inland, Santa Rosa Coastal and Santa Rosa 
+  Inland. In southeast Mississippi, George, Greene, Perry, Stone and 
+  Wayne.
+
+* WHEN...Through Monday morning.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations.
+
+* ADDITIONAL DETAILS...
+  - An active pattern will continue today and tonight. Additional
+    rounds of showers and thunderstorms capable of producing
+    torrential rainfall will continue to impact interior portions
+    of southeast Mississippi, much of southwest and south central
+    Alabama, and the western Florida panhandle through early
+    Monday morning. Storms will be capable of producing
+    torrential downpours, with additional rainfall amounts of 2
+    to 4 inches with locally higher amounts possible in a short
+    period of time. Excessive runoff from heavy rainfall could
+    lead to flash flooding.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+21/CLL
+
+
+
+
+996 
+WGUS64 KMOB 181809
+FFAMOB
+
+Flood Watch
+National Weather Service Mobile AL
+109 PM CDT Sun Jun 18 2023
+
+ALZ051>060-261>266-FLZ201>206-MSZ067-075-076-078-079-190215-
+/O.CON.KMOB.FA.A.0004.000000T0000Z-230619T1200Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw-Washington-Clarke-Wilcox-Monroe-Conecuh-Butler-Crenshaw-
+Escambia-Covington-Mobile Inland-Baldwin Inland-Mobile Central-
+Baldwin Central-Mobile Coastal-Baldwin Coastal-Escambia Inland-
+Escambia Coastal-Santa Rosa Inland-Santa Rosa Coastal-Okaloosa
+Inland-Okaloosa Coastal-Wayne-Perry-Greene-Stone-George-
+Including the cities of Wiggins, Thomasville, Jay, McLain, Eglin 
+AFB, Daphne, Atmore, Gulf Breeze, Fairhope, Monroeville, Molino, 
+Fort Walton Beach, New Augusta, Foley, Chatom, Grand Bay, Richton, 
+Mobile, Butler, Pensacola Beach, Milton, Greenville, Luverne, 
+Seminole, Citronelle, Evergreen, Dauphin Island, Destin, 
+Leakesville, Spanish Fort, Perdido Bay, Brewton, Lucedale, Bay 
+Minette, Walnut Hill, Millry, Saraland, Century, Fort Pickens, 
+Andalusia, Orange Beach, Crestview, Lisman, Flomaton, Opp, 
+Pensacola, Bayou La Batre, Beulah, Stockton, Beaumont, Navarre, 
+Prichard, Wright, Valparaiso, Niceville, Camden, Theodore, Ensley, 
+Gulf Shores, Bagdad, Pine Hill, Brantley, Waynesboro, Grove Hill, 
+Jackson, Fort Morgan, Silas, and Homewood
+109 PM CDT Sun Jun 18 2023
+
+...FLOOD WATCH REMAINS IN EFFECT THROUGH MONDAY MORNING...
+
+* WHAT...Flooding caused by excessive rainfall continues to be 
+  possible.
+
+* WHERE...Portions of Alabama, northwest Florida and southeast 
+  Mississippi, including the following areas, in Alabama, Baldwin 
+  Central, Baldwin Coastal, Baldwin Inland, Butler, Choctaw, Clarke, 
+  Conecuh, Covington, Crenshaw, Escambia, Mobile Central, Mobile 
+  Coastal, Mobile Inland, Monroe, Washington and Wilcox. In 
+  northwest Florida, Escambia Coastal, Escambia Inland, Okaloosa 
+  Coastal, Okaloosa Inland, Santa Rosa Coastal and Santa Rosa 
+  Inland. In southeast Mississippi, George, Greene, Perry, Stone and 
+  Wayne.
+
+* WHEN...Through Monday morning.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations.
+
+* ADDITIONAL DETAILS...
+  - An active pattern will continue today and tonight. Additional
+    rounds of showers and thunderstorms capable of producing
+    torrential rainfall will continue to impact interior portions
+    of southeast Mississippi, much of southwest and south central
+    Alabama, and the western Florida panhandle through early
+    Monday morning. Storms will be capable of producing
+    torrential downpours, with additional rainfall amounts of 2
+    to 4 inches with locally higher amounts possible in a short
+    period of time. Excessive runoff from heavy rainfall could
+    lead to flash flooding.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+JFP
+
+
+
+
+329 
+WGUS64 KMOB 190200
+FFAMOB
+
+Flood Watch
+National Weather Service Mobile AL
+900 PM CDT Sun Jun 18 2023
+
+ALZ051>060-261>266-FLZ201>206-MSZ067-075-076-078-079-191000-
+/O.CON.KMOB.FA.A.0004.000000T0000Z-230619T1200Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw-Washington-Clarke-Wilcox-Monroe-Conecuh-Butler-Crenshaw-
+Escambia-Covington-Mobile Inland-Baldwin Inland-Mobile Central-
+Baldwin Central-Mobile Coastal-Baldwin Coastal-Escambia Inland-
+Escambia Coastal-Santa Rosa Inland-Santa Rosa Coastal-Okaloosa
+Inland-Okaloosa Coastal-Wayne-Perry-Greene-Stone-George-
+Including the cities of Monroeville, Leakesville, Orange Beach, Fort 
+Pickens, Greenville, Eglin AFB, Ensley, Pensacola Beach, Evergreen, 
+Beaumont, Lucedale, Butler, Andalusia, Fairhope, Flomaton, Fort 
+Morgan, Seminole, Foley, Destin, Waynesboro, Bayou La Batre, New 
+Augusta, Gulf Shores, Dauphin Island, Century, Bagdad, Lisman, 
+Thomasville, Valparaiso, Pensacola, Silas, Mobile, Prichard, McLain, 
+Stockton, Perdido Bay, Saraland, Brewton, Luverne, Navarre, Spanish 
+Fort, Pine Hill, Beulah, Jackson, Camden, Atmore, Grand Bay, Jay, 
+Grove Hill, Millry, Milton, Crestview, Walnut Hill, Wright, Fort 
+Walton Beach, Bay Minette, Molino, Opp, Theodore, Chatom, Daphne, 
+Niceville, Wiggins, Brantley, Richton, Gulf Breeze, Citronelle, and 
+Homewood
+900 PM CDT Sun Jun 18 2023
+
+...FLOOD WATCH REMAINS IN EFFECT UNTIL 7 AM CDT MONDAY...
+
+* WHAT...Flooding caused by excessive rainfall continues to be 
+  possible.
+
+* WHERE...Portions of Alabama, northwest Florida and southeast 
+  Mississippi, including the following areas, in Alabama, Baldwin 
+  Central, Baldwin Coastal, Baldwin Inland, Butler, Choctaw, Clarke, 
+  Conecuh, Covington, Crenshaw, Escambia, Mobile Central, Mobile 
+  Coastal, Mobile Inland, Monroe, Washington and Wilcox. In 
+  northwest Florida, Escambia Coastal, Escambia Inland, Okaloosa 
+  Coastal, Okaloosa Inland, Santa Rosa Coastal and Santa Rosa 
+  Inland. In southeast Mississippi, George, Greene, Perry, Stone and 
+  Wayne.
+
+* WHEN...Until 7 AM CDT Monday.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations.
+
+* ADDITIONAL DETAILS...
+  - An active pattern will continue tonight. Additional rounds of
+    showers and thunderstorms capable of producing torrential
+    rainfall will continue to impact interior portions of
+    southeast Mississippi, much of southwest and south central
+    Alabama, and the western Florida panhandle through early
+    Monday morning. Storms will be capable of producing
+    torrential downpours, with additional rainfall amounts of 2
+    to 4 inches with locally higher amounts possible in a short
+    period of time. Excessive runoff from heavy rainfall could
+    lead to flash flooding.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+
+
+
+689 
+WGUS64 KMOB 190954
+FFAMOB
+
+Flood Watch
+National Weather Service Mobile AL
+454 AM CDT Mon Jun 19 2023
+
+ALZ051>060-261>266-FLZ201>206-MSZ067-075-076-078-079-191200-
+/O.CON.KMOB.FA.A.0004.000000T0000Z-230619T1200Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw-Washington-Clarke-Wilcox-Monroe-Conecuh-Butler-Crenshaw-
+Escambia-Covington-Mobile Inland-Baldwin Inland-Mobile Central-
+Baldwin Central-Mobile Coastal-Baldwin Coastal-Escambia Inland-
+Escambia Coastal-Santa Rosa Inland-Santa Rosa Coastal-Okaloosa
+Inland-Okaloosa Coastal-Wayne-Perry-Greene-Stone-George-
+Including the cities of Brewton, Pensacola Beach, Grand Bay, 
+Prichard, Chatom, Walnut Hill, Crestview, Luverne, Pine Hill, 
+Flomaton, Lisman, Homewood, Saraland, Fort Morgan, Beulah, Jay, 
+Eglin AFB, Beaumont, Milton, Millry, Bagdad, Greenville, Richton, 
+Leakesville, New Augusta, Destin, Fairhope, Century, Grove Hill, 
+Brantley, Mobile, Bay Minette, Waynesboro, Opp, Navarre, Theodore, 
+Niceville, Thomasville, Gulf Shores, Silas, Molino, Gulf Breeze, 
+Stockton, Perdido Bay, Jackson, Seminole, Orange Beach, Fort 
+Pickens, Butler, Wright, Andalusia, Lucedale, Ensley, Wiggins, 
+Atmore, Daphne, Foley, Monroeville, McLain, Valparaiso, Fort Walton 
+Beach, Camden, Bayou La Batre, Dauphin Island, Pensacola, Evergreen, 
+Spanish Fort, and Citronelle
+454 AM CDT Mon Jun 19 2023
+
+...FLOOD WATCH REMAINS IN EFFECT UNTIL 7 AM CDT THIS MORNING...
+
+* WHAT...Flooding caused by excessive rainfall continues to be 
+  possible.
+
+* WHERE...Portions of Alabama, northwest Florida and southeast 
+  Mississippi, including the following areas, in Alabama, Baldwin 
+  Central, Baldwin Coastal, Baldwin Inland, Butler, Choctaw, Clarke, 
+  Conecuh, Covington, Crenshaw, Escambia, Mobile Central, Mobile 
+  Coastal, Mobile Inland, Monroe, Washington and Wilcox. In 
+  northwest Florida, Escambia Coastal, Escambia Inland, Okaloosa 
+  Coastal, Okaloosa Inland, Santa Rosa Coastal and Santa Rosa 
+  Inland. In southeast Mississippi, George, Greene, Perry, Stone and 
+  Wayne.
+
+* WHEN...Until 7 AM CDT this morning.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations.
+
+* ADDITIONAL DETAILS...
+  - Several rounds of moderate to heavy rainfall are expected to
+    impact the area. This activity will be capable of producing
+    torrential rainfall, which may lead to flash flooding. The
+    current watch will expire at 7 AM, though an extension may be
+    needed for our coastal counties.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+
+
+
+936 
+WGUS64 KMOB 191141
+FFAMOB
+
+Flood Watch
+National Weather Service Mobile AL
+641 AM CDT Mon Jun 19 2023
+
+ALZ051>060-261>266-FLZ201>206-MSZ067-075-076-078-079-191245-
+/O.EXP.KMOB.FA.A.0004.000000T0000Z-230619T1200Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Choctaw-Washington-Clarke-Wilcox-Monroe-Conecuh-Butler-Crenshaw-
+Escambia-Covington-Mobile Inland-Baldwin Inland-Mobile Central-
+Baldwin Central-Mobile Coastal-Baldwin Coastal-Escambia Inland-
+Escambia Coastal-Santa Rosa Inland-Santa Rosa Coastal-Okaloosa
+Inland-Okaloosa Coastal-Wayne-Perry-Greene-Stone-George-
+Including the cities of Brewton, Pensacola Beach, Grand Bay, 
+Prichard, Chatom, Walnut Hill, Crestview, Luverne, Pine Hill, 
+Flomaton, Lisman, Homewood, Saraland, Fort Morgan, Beulah, Jay, 
+Eglin AFB, Beaumont, Milton, Millry, Bagdad, Greenville, Richton, 
+Leakesville, New Augusta, Destin, Fairhope, Century, Grove Hill, 
+Brantley, Mobile, Bay Minette, Waynesboro, Opp, Navarre, Theodore, 
+Niceville, Thomasville, Gulf Shores, Silas, Molino, Gulf Breeze, 
+Stockton, Perdido Bay, Jackson, Seminole, Orange Beach, Fort 
+Pickens, Butler, Wright, Andalusia, Lucedale, Ensley, Wiggins, 
+Atmore, Daphne, Foley, Monroeville, McLain, Valparaiso, Fort Walton 
+Beach, Camden, Bayou La Batre, Dauphin Island, Pensacola, Evergreen, 
+Spanish Fort, and Citronelle
+641 AM CDT Mon Jun 19 2023
+
+...FLOOD WATCH WILL EXPIRE AT 7 AM CDT THIS MORNING...
+
+The Flood Watch will expire for portions of Alabama, northwest 
+Florida and southeast Mississippi, including the following areas, in 
+Alabama, Baldwin Central, Baldwin Coastal, Baldwin Inland, Butler, 
+Choctaw, Clarke, Conecuh, Covington, Crenshaw, Escambia, Mobile 
+Central, Mobile Coastal, Mobile Inland, Monroe, Washington and 
+Wilcox. In northwest Florida, Escambia Coastal, Escambia Inland, 
+Okaloosa Coastal, Okaloosa Inland, Santa Rosa Coastal and Santa Rosa 
+Inland. In southeast Mississippi, George, Greene, Perry, Stone and 
+Wayne.
+
+The flooding threat has ended for portions of the area. Therefore, 
+the Flood Watch will expire at 7 AM CDT this morning. A new watch 
+will be issued for the southern portion of the forecast area.
+
+$$
+
+
+
+
+371 
+WGUS64 KMOB 191149
+FFAMOB
+
+URGENT - IMMEDIATE BROADCAST REQUESTED
+Flood Watch
+National Weather Service Mobile AL
+649 AM CDT Mon Jun 19 2023
+
+ALZ056-059-060-261>266-FLZ201>206-192000-
+/O.EXT.KMOB.FA.A.0004.000000T0000Z-230620T0200Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Conecuh-Escambia-Covington-Mobile Inland-Baldwin Inland-Mobile
+Central-Baldwin Central-Mobile Coastal-Baldwin Coastal-Escambia
+Inland-Escambia Coastal-Santa Rosa Inland-Santa Rosa Coastal-
+Okaloosa Inland-Okaloosa Coastal-
+Including the cities of Brewton, Pensacola Beach, Grand Bay, 
+Prichard, Walnut Hill, Crestview, Flomaton, Jay, Eglin AFB, 
+Saraland, Beulah, Fort Morgan, Milton, Bagdad, Destin, Fairhope, 
+Century, Mobile, Bay Minette, Opp, Navarre, Theodore, Niceville, 
+Gulf Shores, Molino, Gulf Breeze, Stockton, Perdido Bay, Seminole, 
+Orange Beach, Fort Pickens, Wright, Andalusia, Ensley, Atmore, 
+Daphne, Foley, Valparaiso, Fort Walton Beach, Bayou La Batre, 
+Dauphin Island, Pensacola, Evergreen, Spanish Fort, and Citronelle
+649 AM CDT Mon Jun 19 2023
+
+...FLOOD WATCH NOW IN EFFECT THROUGH THIS EVENING...
+
+* WHAT...Flooding caused by excessive rainfall continues to be 
+  possible.
+
+* WHERE...Portions of Alabama and northwest Florida, including the 
+  following areas, in Alabama, Baldwin Central, Baldwin Coastal, 
+  Baldwin Inland, Conecuh, Covington, Escambia, Mobile Central, 
+  Mobile Coastal and Mobile Inland. In northwest Florida, Escambia 
+  Coastal, Escambia Inland, Okaloosa Coastal, Okaloosa Inland, Santa 
+  Rosa Coastal and Santa Rosa Inland.
+
+* WHEN...Through this evening.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations.
+
+* ADDITIONAL DETAILS...
+  - An active pattern will continue today and tonight. Additional
+    rounds of showers and thunderstorms capable of producing
+    torrential rainfall will continue to impact portions of
+    southwest and south central Alabama, and the western Florida
+    panhandle through this evening. Storms will be capable of
+    producing torrential downpours, with additional rainfall
+    amounts of 2 to 4 inches with locally higher amounts possible
+    in a short period of time. Excessive runoff from heavy
+    rainfall could lead to flash flooding.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$
+
+
+

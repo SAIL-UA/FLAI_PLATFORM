@@ -1,0 +1,16 @@
+{
+ "event_id": "mobile_ffw_2023_06",
+ "name": "Mobile County flash flood warning, June 2023 (new case 9)",
+ "state": "Alabama",
+ "decision_time_utc": "2023-06-19T18:45Z",
+ "window_end_utc": "2023-06-19T20:30Z",
+ "note": "Products issued at or before 1:45 p.m. CDT Monday, June 19, 2023. Window ends with Flash Flood Warning 0025 at 3:30 p.m. CDT.",
+ "layers": [
+  "ero_outlooks.geojson",
+  "flood_watches.geojson",
+  "bulletins.json",
+  "river_gauges.geojson",
+  "river_forecasts.csv"
+ ],
+ "provenance": "catalog_raw.csv"
+}

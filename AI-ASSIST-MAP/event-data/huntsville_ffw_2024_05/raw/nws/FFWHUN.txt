@@ -1,0 +1,505 @@
+411 
+WGUS54 KHUN 090349
+FFWHUN
+TNC051-103-127-090700-
+/O.NEW.KHUN.FF.W.0001.240509T0349Z-240509T0700Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Huntsville AL
+1049 PM CDT Wed May 8 2024
+
+The National Weather Service in Huntsville has issued a
+
+* Flash Flood Warning for...
+  Southwestern Franklin TN County in middle Tennessee...
+  Southern Lincoln County in middle Tennessee...
+  South Central Moore County in middle Tennessee...
+
+* Until 200 AM CDT.
+
+* At 1049 PM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Between 1 and 3 inches of rain 
+  have fallen, with locally higher amounts.  Flash flooding is 
+  ongoing or expected to begin shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Winchester, Fayetteville, Cowan, Huntland, Lincoln, Flintville, 
+  Smithland, Crystal Springs, Kelso, Molino, Elora, Hurdlow, Lexie 
+  Crossroads, Skinem, Beans Creek, Belleview, Maxwell, Camargo, 
+  Belvidere and Harms.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3503 8683 3511 8683 3519 8683 3518 8637
+      3518 8600 3501 8600 3501 8632 3501 8684
+
+FLASH FLOOD...RADAR INDICATED
+
+$$
+
+AMP
+
+
+
+
+119 
+WGUS54 KHUN 090356
+FFWHUN
+ALC071-083-089-090700-
+/O.NEW.KHUN.FF.W.0002.240509T0356Z-240509T0700Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Huntsville AL
+1056 PM CDT Wed May 8 2024
+
+The National Weather Service in Huntsville has issued a
+
+* Flash Flood Warning for...
+  East Central Limestone County in north central Alabama...
+  Central Madison County in north central Alabama...
+  West Central Jackson County in northeastern Alabama...
+
+* Until 200 AM CDT.
+
+* At 1056 PM CDT, Trained weather spotters reported thunderstorms 
+  producing heavy rain across the warned area, with localized flash 
+  flooding reporting. Between 1 and 3 inches of rain have fallen. 
+  Flash flooding is ongoing or expected to begin shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Trained spotters reported.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Huntsville, Madison, Athens, Scottsboro, Moores Mill, 
+  Meridianville, Redstone Arsenal, Hollywood, Skyline, Gurley, 
+  Alabama A And M University, University Of Alabama In Huntsville, 
+  Harvest, Pleasant Groves, Ryland, Brownsboro, Maysville, Garth, 
+  Trenton and Hollytree.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+In hilly terrain there are hundreds of low water crossings which are 
+potentially dangerous in heavy rain. Do not attempt to cross flooded 
+roads. Find an alternate route.
+
+&&
+
+LAT...LON 3488 8678 3486 8638 3485 8634 3478 8597
+      3462 8597 3472 8632 3471 8636 3470 8679
+      3470 8690 3486 8693
+
+FLASH FLOOD...OBSERVED
+
+$$
+
+AMP
+
+
+
+
+967 
+WGUS54 KHUN 090520
+FFWHUN
+ALC049-071-090830-
+/O.NEW.KHUN.FF.W.0003.240509T0520Z-240509T0830Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Huntsville AL
+1220 AM CDT Thu May 9 2024
+
+The National Weather Service in Huntsville has issued a
+
+* Flash Flood Warning for...
+  Northeastern DeKalb County in northeastern Alabama...
+  East Central Jackson County in northeastern Alabama...
+
+* Until 330 AM CDT.
+
+* At 1220 AM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Between 1 and 3 inches of rain 
+  have fallen. Flash flooding is ongoing or expected to begin 
+  shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Scottsboro, Henagar, Hollywood, Ider, Pisgah, Dutton, Rosalie, 
+  Martintown, Fackler and Sulpher Springs.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+In hilly terrain there are hundreds of low water crossings which are 
+potentially dangerous in heavy rain. Do not attempt to cross flooded 
+roads. Find an alternate route.
+
+&&
+
+LAT...LON 3480 8557 3477 8556 3476 8556 3473 8556
+      3466 8554 3464 8554 3462 8553 3460 8553
+      3461 8581 3461 8599 3479 8598
+
+FLASH FLOOD...RADAR INDICATED
+
+$$
+
+AMP
+
+
+
+
+530 
+WGUS54 KHUN 091106
+FFWHUN
+ALC089-091415-
+/O.NEW.KHUN.FF.W.0004.240509T1106Z-240509T1415Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Huntsville AL
+606 AM CDT Thu May 9 2024
+
+The National Weather Service in Huntsville has issued a
+
+* Flash Flood Warning for...
+  Central Madison County in north central Alabama...
+
+* Until 915 AM CDT.
+
+* At 606 AM CDT, An off duty NWS employee reported thunderstorms 
+  producing heavy rain across the warned area. Between 2 and 4 
+  inches of rain have fallen. The expected rainfall rate is 0.25 to 
+  0.5 inches in 1 hour. Additional rainfall amounts up to 1 inch are 
+  possible in the warned area. Flash flooding is ongoing or expected 
+  to begin shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Off duty NWS employee reported.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Huntsville, Madison, Moores Mill, Meridianville, Redstone Arsenal, 
+  Gurley, Alabama A And M University, University Of Alabama In 
+  Huntsville, Harvest, Ryland, Brownsboro and Maysville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3474 8636 3471 8636 3469 8636 3470 8678
+      3487 8678 3487 8635 3474 8635
+
+FLASH FLOOD...OBSERVED
+EXPECTED RAINFALL RATE...0.25-0.5 INCHES IN 1 HOUR
+
+$$
+
+70/DD
+
+
+
+
+545 
+WGUS54 KHUN 091200
+FFWHUN
+ALC033-077-091500-
+/O.NEW.KHUN.FF.W.0005.240509T1200Z-240509T1500Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Huntsville AL
+700 AM CDT Thu May 9 2024
+
+The National Weather Service in Huntsville has issued a
+
+* Flash Flood Warning for...
+  East Central Colbert County in northwestern Alabama...
+  South Central Lauderdale County in northwestern Alabama...
+
+* Until 1000 AM CDT.
+
+* At 700 AM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Between 1 and 3 inches of rain 
+  have fallen. The expected rainfall rate is 0.25 to 0.5 inches in 1 
+  hour. Additional rainfall amounts up to 1 inch are possible in the 
+  warned area. Flash flooding is ongoing or expected to begin 
+  shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Florence, Muscle Shoals, Sheffield, Tuscumbia, Killen, St. 
+  Florian, Underwood-Petersville, Northwest Alabama Regional Airport 
+  and Ford City.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3488 8750 3471 8750 3471 8777 3487 8777
+
+FLASH FLOOD...RADAR INDICATED
+EXPECTED RAINFALL RATE...0.25-0.5 INCHES IN 1 HOUR
+
+$$
+
+70/DD
+
+
+
+
+082 
+WGUS54 KHUN 091334
+FFWHUN
+ALC049-071-091530-
+/O.NEW.KHUN.FF.W.0006.240509T1334Z-240509T1530Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Huntsville AL
+834 AM CDT Thu May 9 2024
+
+The National Weather Service in Huntsville has issued a
+
+* Flash Flood Warning for...
+  Northeastern DeKalb County in northeastern Alabama...
+  Central Jackson County in northeastern Alabama...
+
+* Until 1030 AM CDT.
+
+* At 834 AM CDT, emergency management reported thunderstorms 
+  producing heavy rain across central Jackson and northern DeKalb 
+  counties. Water was moving over the road in Rosalie, AL. Between 2 
+  and 3 inches of rain have fallen. Additional rainfall amounts up 
+  to one inch is possible. Flash flooding is ongoing or expected to 
+  begin shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Emergency management reported.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Scottsboro, Fort Payne, Henagar, Stevenson, Sylvania, Hollywood, 
+  Skyline, Section, Ider, Pisgah, Valley Head, Hammondville, 
+  Mentone, Hytop, Dutton, Rosalie, Martintown, Fabius, Fackler and 
+  Higdon.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3487 8558 3453 8552 3452 8551 3452 8552
+      3451 8553 3459 8614 3489 8612
+
+FLASH FLOOD...OBSERVED
+
+$$
+
+30
+
+
+
+
+430 
+WGUS54 KHUN 091353
+FFWHUN
+ALC043-049-071-083-089-095-103-091700-
+/O.NEW.KHUN.FF.W.0007.240509T1353Z-240509T1700Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Huntsville AL
+853 AM CDT Thu May 9 2024
+
+The National Weather Service in Huntsville has issued a
+
+* Flash Flood Warning for...
+  Cullman County in north central Alabama...
+  Southeastern Limestone County in north central Alabama...
+  Southern Madison County in north central Alabama...
+  Morgan County in north central Alabama...
+  DeKalb County in northeastern Alabama...
+  Western Jackson County in northeastern Alabama...
+  Marshall County in northeastern Alabama...
+
+* Until noon CDT.
+
+* At 853 AM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across northern Alabama. Between 2 and 3 inches of rain 
+  have fallen. Additional rainfall amounts of 1 to 1.5 inches are 
+  possible in the warned area. Flash flooding is ongoing and 
+  mudslides are a threat near hilly terrain. There are numerous 
+  reports of water rushing over roadways and at least one mudslide 
+  in Marshall county on AL 227 mile marker 36 with one foot of mud 
+  on all but one lane.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar and emergency manager reports.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Southern Huntsville, Decatur, Madison, Athens, Albertville, 
+  Cullman, Scottsboro, Hartselle, Fort Payne, Boaz, Guntersville, 
+  Arab, Rainsville, Redstone Arsenal, Hanceville, Priceville, Good 
+  Hope, Trinity, Crossville and Sylvania.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+In hilly terrain there are hundreds of low water crossings which are 
+potentially dangerous in heavy rain. Do not attempt to cross flooded 
+roads. Find an alternate route. Mudslides are also a hazard.
+
+Please report observed flooding to local emergency services or law 
+enforcement and request they pass this information to the National 
+Weather Service when you can do so safely.
+
+&&
+
+LAT...LON 3487 8677 3470 8679 3469 8637 3488 8634
+      3489 8611 3459 8614 3453 8551 3424 8584
+      3420 8584 3418 8619 3410 8630 3426 8644
+      3425 8651 3412 8660 3409 8669 3397 8677
+      3388 8692 3387 8692 3390 8710 3488 8712
+
+FLASH FLOOD...RADAR INDICATED
+
+$$
+
+30
+
+
+
+
+257 
+WGUS54 KHUN 091403
+FFWHUN
+ALC089-091700-
+/O.EXT.KHUN.FF.W.0004.000000T0000Z-240509T1700Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Huntsville AL
+903 AM CDT Thu May 9 2024
+
+The National Weather Service in Huntsville has extended the
+
+* Flash Flood Warning for...
+  Central Madison County in north central Alabama...
+
+* Until noon CDT.
+
+* At 903 AM CDT, the public reported thunderstorms producing heavy 
+  rain across central Madison county. Numerous roads have water over 
+  them. Between 2 and 4 inches of rain have fallen. Flash flooding 
+  is ongoing or expected to begin shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Public reported.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Huntsville, Madison, Moores Mill, Meridianville, Redstone Arsenal, 
+  Gurley, Alabama A And M University, University Of Alabama In 
+  Huntsville, Harvest, Ryland, Brownsboro and Maysville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3474 8636 3471 8636 3469 8636 3470 8678
+      3487 8678 3487 8635 3474 8635
+
+FLASH FLOOD...OBSERVED
+EXPECTED RAINFALL RATE...0.25-0.5 INCHES IN 1 HOUR
+
+$$
+
+30
+
+

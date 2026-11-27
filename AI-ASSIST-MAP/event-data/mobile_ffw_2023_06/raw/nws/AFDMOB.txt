@@ -1,0 +1,98 @@
+504 
+FXUS64 KMOB 191805
+AFDMOB
+
+Area Forecast Discussion
+National Weather Service Mobile AL
+105 PM CDT Mon Jun 19 2023
+
+...New AVIATION, NEAR TERM...
+
+.AVIATION...
+(18Z TAFS)
+Issued at 103 PM CDT Mon Jun 19 2023
+
+General VFR conditions were noted across most of the forecast 
+area at 17z, with the exception of low MVFR conditions in showers 
+and thunderstorms stretching across southern Mobile and Baldwin 
+counties and near coastal areas. Am expecting this convection to 
+continue into the afternoon hours, with additional showers and 
+thunderstorms forming over the area at this time. Local drop to 
+low end MVFR conditions are expected in the stronger storms. South
+winds 10 to 15 knots are expected through the afternoon, with 
+stronger winds likely near the thunderstorms. A cool front will 
+move south across the area tonight, bringing drier northerly air 
+and VFR conditions. 
+/16 
+&&
+
+.NEAR TERM...
+(Now through Tuesday)
+Issued at 103 PM CDT Mon Jun 19 2023
+
+Looking at the big picture, an upper low organizes over Kentucky 
+today, then pushes south. A weakly organized surface low 
+associated with the upper low moves south from Tennessee to over 
+the Southeast Tuesday, with a cold front moving southeast across 
+the forecast area tonight through Tuesday. The soupy airmass over 
+the forecast area pushes south of the coast tonight into Tuesday, 
+with a significant downturn in rain chances for tonight and 
+Tuesday for land portion of the forecast area. Along and south of 
+the coast is another story, with the cold front stalling along or 
+just south of the coast. 
+
+For this afternoon, the area of showers and thunderstorms over 
+southern Baldwin and Mobile counties are expected to hang tough the 
+next few hours, with this area on the eastern end of a tongue of 
+MLCapes rising to around 4500J/kg, along with effective Bulk Wind 
+Shear values of 40-50kts. As the afternoon progresses and cloud 
+debris from this morning's convection moves off, am expecting 
+the airmass to destabilize forecast area-wide. Upper support has 
+moved off, though with wind shear value north of the coast in the 30-
+40kts range, organized convection is possible. Add in DCapes in the 
+1000-1300J/kg range, damaging downbursts are likely. Steeper mid 
+level lapse rates have shifted south to along and south of the 
+coast, though small hail remains possible, especially with the 
+stronger storms. Tornadoes remain possible this afternoon, 
+especially near left-over boundaries from the convection earlier. 
+Water issues also remain possible, especially south of I-65. 
+
+Temperatures this afternoon are going to be governed by the cloud 
+cover and this afternoon's heating. Mid to upper 80s are expected 
+east of a Butler to Crestview line with cloud debris and rain 
+cooling from the this morning helping to limit heating, upper 80s 
+to mid 90s west. Tonight as the cooler and drier air moves south 
+across the area, upper 60s along and north of highway 84 are 
+expected. with around 70 to low 70s south. Tuesday, the drier 
+airmass and mostly sunny skies will allow temperatures to rise into 
+the around 90 to low 90s.
+
+With a large tidal range and swell from the general southerly flow 
+on the coast, the risk of Rip Currents remains High through mid 
+week.
+/16
+
+
+&&
+
+.MOB WATCHES/WARNINGS/ADVISORIES...
+AL...Flood Watch until 9 PM CDT this evening for ALZ056-059-060-
+     261>266.
+
+     High Rip Current Risk through Tuesday evening for ALZ265-266.
+
+FL...Flood Watch until 9 PM CDT this evening for FLZ201>206.
+
+     High Rip Current Risk through Tuesday evening for FLZ202-204-206.
+
+MS...None.
+GM...None.
+&&
+
+$$
+
+This product is also available on the web at:
+www.weather.gov/mob
+
+
+

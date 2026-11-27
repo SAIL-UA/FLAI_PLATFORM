@@ -1,0 +1,16 @@
+{
+ "event_id": "demopolis_river_2019_03",
+ "name": "Tombigbee River at Demopolis after the crest, March 2019 (new case 7)",
+ "state": "Alabama",
+ "decision_time_utc": "2019-03-06T16:00Z",
+ "window_end_utc": "2019-03-11T02:00Z",
+ "note": "Products issued at or before 10 a.m. CST Wednesday, March 6, 2019. Window to the warning end, 9 p.m. CDT Sunday, March 10 (DST starts March 10).",
+ "layers": [
+  "ero_outlooks.geojson",
+  "flood_watches.geojson",
+  "bulletins.json",
+  "river_gauges.geojson",
+  "river_forecasts.csv"
+ ],
+ "provenance": "catalog_raw.csv"
+}

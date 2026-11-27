@@ -153,8 +153,8 @@ def _range(pat, t):
     m = re.search(pat, t, re.I)
     if not m:
         return None
-    lo, hi = m.group(1), m.group(2) if m.lastindex and m.lastindex > 1 else None
-    return [float(lo), float(hi)] if hi else [0.0, float(lo)]
+    vals = [float(g) for g in m.groups() if g is not None]   # "between X and Y" -> [X, Y]; "up to X" -> [0, X]
+    return vals if len(vals) == 2 else [0.0, vals[0]]
 
 
 def parse_segment(seg, issued):

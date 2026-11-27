@@ -1,0 +1,7 @@
+{
+ "name": "Tuscaloosa just after a flash flood warning ended, April 2025 (new case 8, control)",
+ "decision_time_utc": "2025-04-06T13:45Z",
+ "window_hours": 2.75,
+ "note": "Products issued at or before 8:45 a.m. CDT Sunday, April 6, 2025. Window to the last flood advisory end, 11:30 a.m. CDT.",
+ "tailwater_as_stage": true
+}

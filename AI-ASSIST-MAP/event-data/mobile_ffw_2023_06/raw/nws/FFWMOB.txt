@@ -1,0 +1,1259 @@
+040 
+WGUS54 KMOB 151718
+FFWMOB
+ALC099-131-152030-
+/O.NEW.KMOB.FF.W.0011.230615T1718Z-230615T2030Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+1218 PM CDT Thu Jun 15 2023
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  North Central Monroe County in south central Alabama...
+  Wilcox County in south central Alabama...
+
+* Until 330 PM CDT.
+
+* At 1218 PM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Between 2 and 4 inches of rain 
+  have fallen. Additional rainfall amounts of 1 to 3 inches are 
+  possible in the warned area. Flash flooding is ongoing or expected 
+  to begin shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Camden, Pine Hill, Vredenburgh, Yellow Bluff, Pine Apple, Pebble 
+  Hill, Shawnee, Estelle, Fatama, Rockwest, Dry Forks, Neenah, 
+  Nellie, Rosebud, Darlington, Millers Ferry, Coal Bluff, Chestnut, 
+  Asahel and Nadawah.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+In hilly terrain there are hundreds of low water crossings which are 
+potentially dangerous in heavy rain. Do not attempt to cross flooded 
+roads. Find an alternate route.
+
+&&
+
+LAT...LON 3196 8767 3200 8767 3201 8762 3213 8762
+      3213 8752 3223 8752 3212 8724 3210 8722
+      3209 8719 3205 8717 3205 8707 3196 8687
+      3196 8691 3189 8691 3173 8708
+
+FLASH FLOOD...RADAR INDICATED
+
+$$
+
+
+
+
+305 
+WGUS54 KMOB 151825
+FFWMOB
+ALC013-035-039-041-099-152130-
+/O.NEW.KMOB.FF.W.0012.230615T1825Z-230615T2130Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+125 PM CDT Thu Jun 15 2023
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  Butler County in south central Alabama...
+  Northeastern Conecuh County in south central Alabama...
+  Northern Covington County in south central Alabama...
+  Crenshaw County in south central Alabama...
+  Northeastern Monroe County in south central Alabama...
+
+* Until 430 PM CDT.
+
+* At 125 PM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Between 1 and 3 inches of rain 
+  have fallen. Additional rainfall amounts of 1 to 3 inches are 
+  possible in the warned area. Flash flooding is ongoing or expected 
+  to begin shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Luverne, Georgiana, Brantley, McKenzie, Rutledge, Beatrice, 
+  Dozier, Glenwood, Shell, Brushy Creek, Industry, Avant, East 
+  Chapman, Chapman, Oaky Streak, Bolling, Wald, Shreve, Pigeon Creek 
+  and Brooks.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+In hilly terrain there are hundreds of low water crossings which are 
+potentially dangerous in heavy rain. Do not attempt to cross flooded 
+roads. Find an alternate route.
+
+&&
+
+LAT...LON 3148 8721 3174 8722 3185 8618 3183 8618
+      3181 8620 3179 8620 3179 8615 3166 8615
+      3166 8616 3165 8616 3162 8618 3162 8615
+      3154 8614 3154 8616 3153 8616 3153 8619
+      3144 8619
+
+FLASH FLOOD...RADAR INDICATED
+
+$$
+
+
+
+
+513 
+WGUS54 KMOB 151958
+FFWMOB
+ALC035-039-053-099-152300-
+/O.NEW.KMOB.FF.W.0013.230615T1958Z-230615T2300Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+258 PM CDT Thu Jun 15 2023
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  Conecuh County in south central Alabama...
+  Northwestern Covington County in south central Alabama...
+  Northeastern Escambia County in south central Alabama...
+  South Central Monroe County in south central Alabama...
+
+* Until 600 PM CDT.
+
+* At 258 PM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Flash flooding is ongoing or 
+  expected to begin shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Andalusia, Evergreen, Frisco City, Uriah, River Falls, 
+  Castleberry, Excel, Red Level, Repton, Heath, Gantt, I65 And US 
+  84, Old Sparta, Nymph, Centerville, Rabb, London, Brownville, 
+  Belleville and Old Town.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+In hilly terrain there are hundreds of low water crossings which are 
+potentially dangerous in heavy rain. Do not attempt to cross flooded 
+roads. Find an alternate route.
+
+&&
+
+LAT...LON 3126 8752 3154 8754 3151 8721 3149 8721
+      3145 8640 3121 8639 3123 8677
+
+FLASH FLOOD...RADAR INDICATED
+
+$$
+
+
+
+
+544 
+WGUS54 KMOB 152252
+FFWMOB
+FLC091-160200-
+/O.NEW.KMOB.FF.W.0014.230615T2252Z-230616T0200Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+552 PM CDT Thu Jun 15 2023
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  Northern Okaloosa County in northwestern Florida...
+
+* Until 900 PM CDT.
+
+* At 552 PM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Between 1 and 3 inches of rain 
+  have fallen. The expected rainfall rate is 1 to 3 inches in 1 
+  hour. Flash flooding is ongoing or expected to begin shortly. 
+  Training storms over the town of Crestview will likely lead to 
+  rapid flooding of low lying poor drainage areas in and around 
+  Crestview.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Crestview, Baker, Silver Springs, Milligan, Auburn, Garden City, 
+  Clear Springs, Nubbin Ridge, Cannon Town, Campton, Galliver, 
+  Killingsworth Crossroads, Deerland, Holt, Dorcas and Kellys Mill.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3068 8639 3070 8678 3074 8679 3091 8679
+      3091 8677 3090 8665 3086 8639
+
+FLASH FLOOD...RADAR INDICATED
+EXPECTED RAINFALL RATE...1-3 INCHES IN 1 HOUR
+
+$$
+
+Black
+
+
+
+
+219 
+WGUS54 KMOB 160206
+FFWMOB
+FLC033-160515-
+/O.NEW.KMOB.FF.W.0015.230616T0206Z-230616T0515Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+906 PM CDT Thu Jun 15 2023
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  South Central Escambia County in northwestern Florida...
+
+* Until 1215 AM CDT.
+
+* At 906 PM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Between 1 and 3 inches of rain 
+  have fallen. Additional rainfall amounts of 2 to 4 inches are 
+  possible in the warned area. Flash flooding is ongoing or expected 
+  to begin shortly.
+
+  HAZARD...Life threatening flash flooding. Thunderstorms
+           producing flash flooding.
+
+  SOURCE...Radar.
+
+  IMPACT...Life threatening flash flooding of creeks and streams,
+           urban areas, highways, streets and underpasses.
+
+* Some locations that will experience flash flooding include...
+  Pensacola, Ferry Pass, Brent, West Pensacola, Ensley, Warrington, 
+  Gonzalez, Goulding, Myrtle Grove, Olive, Pine Forest, Bellview, 
+  Avondale, Brownsville, Ramsey Beach, Millview, Beach Haven, Beulah 
+  and Cantonment.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3058 8741 3063 8730 3061 8724 3057 8722
+      3060 8723 3060 8722 3056 8721 3057 8719
+      3057 8718 3058 8721 3058 8719 3055 8716
+      3043 8715 3036 8732 3055 8744
+
+FLASH FLOOD...RADAR INDICATED
+FLASH FLOOD DAMAGE THREAT...CONSIDERABLE
+
+$$
+
+JEH
+
+
+
+
+773 
+WGUS54 KMOB 160243
+FFWMOB
+FLC033-113-160545-
+/O.NEW.KMOB.FF.W.0016.230616T0243Z-230616T0545Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+943 PM CDT Thu Jun 15 2023
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  Southeastern Escambia County in northwestern Florida...
+  South Central Santa Rosa County in northwestern Florida...
+
+* Until 1245 AM CDT.
+
+* At 943 PM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Between 2 and 4 inches of rain 
+  have fallen. The expected rainfall rate is 1 to 3 inches in 1 
+  hour. Flash flooding is ongoing or expected to begin shortly. 
+  Training storms will likely lead to continued flash flooding 
+  across the barrier islands including Gulf Shores and Pensacola 
+  Beach. Heavy rainfall rates could lead to rapid rises in poor 
+  drainage areas.
+
+  HAZARD...Life threatening flash flooding. Thunderstorms
+           producing flash flooding.
+
+  SOURCE...Radar.
+
+  IMPACT...Life threatening flash flooding of creeks and streams,
+           urban areas, highways, streets and underpasses.
+
+* Some locations that will experience flash flooding include...
+  Pensacola, Warrington, Gulf Breeze, Goulding, Oriole Beach, 
+  Pensacola Beach, Villa Sabine, Brownsville, Garcon Point, Beach 
+  Haven and Pleasant Grove.
+
+This includes the following streams and drainages...
+  Carpenter Creek, Pensacola Bay, Bridge Creek and Bellshead Branch.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3047 8716 3041 8703 3034 8697 3030 8720
+      3030 8733 3038 8737
+
+FLASH FLOOD...RADAR INDICATED
+FLASH FLOOD DAMAGE THREAT...CONSIDERABLE
+EXPECTED RAINFALL RATE...1-3 INCHES IN 1 HOUR
+
+$$
+
+Black
+
+
+
+
+143 
+WGUS54 KMOB 160436
+FFWMOB
+FLC033-160815-
+/O.EXT.KMOB.FF.W.0015.000000T0000Z-230616T0815Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+1136 PM CDT Thu Jun 15 2023
+
+The National Weather Service in Mobile has extended the
+
+* Flash Flood Warning for...
+  South Central Escambia County in northwestern Florida...
+
+* Until 315 AM CDT.
+
+* At 1136 PM CDT, This is becoming a rather serious situation across 
+  Pensacola and please heed all warnings and remain off the roads. 
+  local law enforcement and emergency management reported 
+  thunderstorms producing heavy rain across the warned area. Between 
+  6 and 8 inches with locally higher amounts to 10 inches of rain 
+  have fallen. Additional rainfall amounts of 2 to 4 inches are 
+  possible in the warned area. Flash flooding is ongoing especially 
+  across West Pensacola, Warrington, and Downtown Pensacola.
+
+  HAZARD...Life threatening flash flooding. Thunderstorms
+           producing flash flooding.
+
+  SOURCE...Law enforcement reported.
+
+  IMPACT...Life threatening flash flooding of creeks and streams,
+           urban areas, highways, streets and underpasses.
+
+* Some locations that will experience flash flooding include...
+  Pensacola, Ferry Pass, Brent, West Pensacola, Ensley, Warrington, 
+  Gonzalez, Goulding, Myrtle Grove, Olive, Pine Forest, Bellview, 
+  Avondale, Brownsville, Ramsey Beach, Millview, Beach Haven, Beulah 
+  and Cantonment.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3058 8741 3063 8730 3061 8724 3057 8722
+      3060 8723 3060 8722 3056 8721 3057 8719
+      3057 8718 3058 8721 3058 8719 3055 8716
+      3043 8715 3036 8732 3055 8744
+
+FLASH FLOOD...OBSERVED
+FLASH FLOOD DAMAGE THREAT...CONSIDERABLE
+EXPECTED RAINFALL RATE...2-4 INCHES IN 1 HOUR
+
+$$
+
+Black
+
+
+
+
+393 
+WGUS54 KMOB 160505
+FFWMOB
+FLC033-113-160745-
+/O.NEW.KMOB.FF.W.0017.230616T0505Z-230616T0745Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+1205 AM CDT Fri Jun 16 2023
+
+...FLASH FLOOD EMERGENCY FOR WEST PENSACOLA...
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  South Central Escambia County in northwestern Florida...
+  Southwestern Santa Rosa County in northwestern Florida...
+
+* Until 245 AM CDT.
+
+* At 1205 AM CDT, Intense rainfall has resulted in  gauge reports 
+  Between 10 and 12 inches of rain across West Pensacola through 
+  Warrington and into Gulf Breeze Florida.  Additional rainfall 
+  amounts of 3 to 5 inches are possible in the warned area. Flash 
+  flooding is already occurring. Inundation of homes and swift water 
+  rescues in low lying areas will be possible over the next few 
+  hours as flood waters rapidly rise.
+
+  This is a FLASH FLOOD EMERGENCY for West Pensacola. This is a 
+  PARTICULARLY DANGEROUS SITUATION. SEEK HIGHER GROUND NOW!
+
+  HAZARD...Life threatening flash flooding. Thunderstorms
+           producing flash flooding.
+
+  SOURCE...Gauges reported.
+
+  IMPACT...This is a PARTICULARLY DANGEROUS SITUATION. SEEK
+           HIGHER GROUND NOW! Life threatening flash flooding of
+           low water crossings, small creeks and streams, urban
+           areas, highways, streets and underpasses.
+
+* Some locations that will experience flash flooding include...
+  Pensacola, West Pensacola, Warrington, Gulf Breeze, Goulding, 
+  Myrtle Grove, Brownsville and Beach Haven.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Move to higher ground now! This is an extremely dangerous and 
+life-threatening situation. Do not attempt to travel unless you are 
+fleeing an area subject to flooding or under an evacuation order.
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3043 8736 3043 8735 3046 8723 3042 8719
+      3036 8714 3035 8713 3033 8732 3041 8735
+
+FLASH FLOOD...GAUGE INDICATED
+FLASH FLOOD DAMAGE THREAT...CATASTROPHIC
+EXPECTED RAINFALL RATE...2-4 INCHES IN 1 HOUR
+
+$$
+
+Black
+
+
+
+
+402 
+WGUS54 KMOB 160521
+FFWMOB
+FLC033-113-160845-
+/O.EXT.KMOB.FF.W.0016.000000T0000Z-230616T0845Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+1221 AM CDT Fri Jun 16 2023
+
+The National Weather Service in Mobile has extended the
+
+* Flash Flood Warning for...
+  Southeastern Escambia County in northwestern Florida...
+  South Central Santa Rosa County in northwestern Florida...
+
+* Until 345 AM CDT.
+
+* At 1221 AM CDT, This is quickly becoming a LIFE THREATENING 
+  SITUATION across the warned area. The public reported 
+  thunderstorms producing heavy rain across the warned area. Gauge 
+  reports show between 5 and 8 inches of rain have fallen. 
+  Additional rainfall amounts of 1 to 2 inches are possible in the 
+  warned area. Flash flooding is ongoing or expected to begin 
+  shortly.
+
+  HAZARD...Life threatening flash flooding. Thunderstorms
+           producing flash flooding.
+
+  SOURCE...Public reported.
+
+  IMPACT...Life threatening flash flooding of creeks and streams,
+           urban areas, highways, streets and underpasses.
+
+* Some locations that will experience flash flooding include...
+  Pensacola, Warrington, Gulf Breeze, Goulding, Oriole Beach, 
+  Pensacola Beach, Villa Sabine, Brownsville, Garcon Point, Beach 
+  Haven and Pleasant Grove.
+
+This includes the following streams and drainages...
+  Carpenter Creek, Pensacola Bay, Bridge Creek and Bellshead Branch.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3047 8716 3041 8703 3034 8697 3030 8720
+      3030 8733 3038 8737
+
+FLASH FLOOD...OBSERVED
+FLASH FLOOD DAMAGE THREAT...CONSIDERABLE
+EXPECTED RAINFALL RATE...1-3 INCHES IN 1 HOUR
+
+$$
+
+Black
+
+
+
+
+196 
+WGUS54 KMOB 160613
+FFWMOB
+FLC033-161215-
+/O.NEW.KMOB.FF.W.0018.230616T0613Z-230616T1215Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+113 AM CDT Fri Jun 16 2023
+
+...FLASH FLOOD EMERGENCY FOR PENSACOLA METRO AND GULF BREEZE ...
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  South Central Escambia County in northwestern Florida...
+
+* Until 715 AM CDT Friday.
+
+* At 113 AM CDT, Life threatening flooding has spread across 
+  Pensacola and the adjacent barrier islands. Emergency management 
+  reports significant flooding across the area with roads inundated. 
+  Public reports of 3 to 4 feet of water along highway 98 around 
+  Gulf Breeze and the Pensacola ASOS station has recorded over 9 
+  inches the past 6 hours and 3 inches the past hour.  Between 8 and 
+  13 inches of rain have fallen across the entire warned area. 
+  Additional rainfall amounts of 2 to 4 inches are possible in the 
+  warned area. Flash flooding is already occurring.
+
+  This is a FLASH FLOOD EMERGENCY for Pensacola Metro and Gulf 
+  Breeze . This is a PARTICULARLY DANGEROUS SITUATION. SEEK HIGHER 
+  GROUND NOW!
+
+  HAZARD...Life threatening flash flooding. Thunderstorms
+           producing flash flooding.
+
+  SOURCE...Emergency Management and public reported.
+
+  IMPACT...This is a PARTICULARLY DANGEROUS SITUATION. SEEK
+           HIGHER GROUND NOW! Life threatening flash flooding of
+           low water crossings, small creeks and streams, urban
+           areas, highways, streets and underpasses.
+
+* Some locations that will experience flash flooding include...
+  Ferry Pass, Brent, Goulding, Oriole Beach, Olive, Avondale, 
+  Bellview, Ramsey Beach and Millview.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Move to higher ground now! This is an extremely dangerous and 
+life-threatening situation. Do not attempt to travel unless you are 
+fleeing an area subject to flooding or under an evacuation order.
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3046 8738 3048 8732 3055 8721 3053 8717
+      3049 8715 3040 8706 3040 8709 3038 8713
+      3037 8714 3037 8712 3038 8708 3037 8708
+      3038 8704 3035 8714 3045 8723 3041 8735
+
+FLASH FLOOD...OBSERVED
+FLASH FLOOD DAMAGE THREAT...CATASTROPHIC
+EXPECTED RAINFALL RATE...2-3.25 INCHES IN 1 HOUR
+
+$$
+
+Black
+
+
+
+
+312 
+WGUS54 KMOB 160620
+FFWMOB
+ALC003-FLC033-161015-
+/O.NEW.KMOB.FF.W.0019.230616T0620Z-230616T1015Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+120 AM CDT Fri Jun 16 2023
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  Southern Baldwin County in southwestern Alabama...
+  South Central Escambia County in northwestern Florida...
+
+* Until 515 AM CDT.
+
+* At 120 AM CDT, Doppler radar indicated repeated rounds of 
+  thunderstorms producing torrential downpours across the warned 
+  area. Doppler radar indicates that 3 to 6 inches of rain has 
+  already fallen around the communities of Malbis, Loxley, Rosinton, 
+  Robertsdale, and Elsanor, with isolated amounts over 8 inches near 
+  the community of Lillian. Flash flooding is ongoing or expected to 
+  begin shortly.
+
+  HAZARD...Thunderstorms producing life threatening flash
+           flooding.
+
+  SOURCE...Radar.
+
+  IMPACT...Life threatening flash flooding of creeks and streams,
+           urban areas, highways, streets and underpasses.
+
+* Some locations that will experience flash flooding include...
+  Daphne, Robertsdale, Loxley, Lillian, Silverhill, Elsanor, 
+  Rosinton, Seminole, Belforest, Malbis, Perdido Heights, Paradise 
+  Beach and Pleasant Grove.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3072 8790 3069 8768 3056 8743 3035 8734
+      3037 8745 3060 8792
+
+FLASH FLOOD...RADAR INDICATED
+FLASH FLOOD DAMAGE THREAT...CONSIDERABLE
+
+$$
+
+21/CLL
+
+
+
+
+126 
+WGUS54 KMOB 160738
+FFWMOB
+FLC033-113-161045-
+/O.EXT.KMOB.FF.W.0017.000000T0000Z-230616T1045Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+238 AM CDT Fri Jun 16 2023
+
+...FLASH FLOOD EMERGENCY FOR WEST PENSACOLA...
+
+The National Weather Service in Mobile has extended the
+
+* Flash Flood Warning for...
+  South Central Escambia County in northwestern Florida...
+  Southwestern Santa Rosa County in northwestern Florida...
+
+* Until 545 AM CDT.
+
+* At 238 AM CDT, Doppler radar indicated rounds of showers and 
+  thunderstorms continuing to train across Pensacola, West 
+  Pensacola, Warrington, Gulf Breeze, Myrtle Grove, and other nearby 
+  communities. Rainfall gauge reports indicate that between 8 and 15 
+  inches of rain have fallen over the past several hours. An 
+  additional several inches of rainfall will be possible as storms 
+  continue to train across this area for the next one to three 
+  hours. Escambia County Emergency Management reports numerous high 
+  water rescues ongoing early this morning with several structures 
+  inundated with flooding.
+
+  This is a FLASH FLOOD EMERGENCY for West Pensacola. This is a 
+  PARTICULARLY DANGEROUS SITUATION. SEEK HIGHER GROUND NOW!
+
+  HAZARD...Thunderstorms producing life threatening flash
+           flooding.
+
+  SOURCE...Gauges reported.
+
+  IMPACT...This is a PARTICULARLY DANGEROUS SITUATION. SEEK
+           HIGHER GROUND NOW! Life threatening flash flooding of
+           low water crossings, small creeks and streams, urban
+           areas, highways, streets and underpasses.
+
+* Some locations that will experience flash flooding include...
+  Pensacola, West Pensacola, Warrington, Gulf Breeze, Goulding, 
+  Myrtle Grove, Brownsville and Beach Haven.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Move to higher ground now! This is an extremely dangerous and 
+life-threatening situation. Do not attempt to travel unless you are 
+fleeing an area subject to flooding or under an evacuation order.
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3043 8736 3043 8735 3046 8723 3042 8719
+      3036 8714 3035 8713 3033 8732 3041 8735
+
+FLASH FLOOD...GAUGE INDICATED
+FLASH FLOOD DAMAGE THREAT...CATASTROPHIC
+EXPECTED RAINFALL RATE...2-4 INCHES IN 1 HOUR
+
+$$
+
+21/CLL
+
+
+
+
+782 
+WGUS54 KMOB 160841
+FFWMOB
+ALC003-FLC033-161200-
+/O.NEW.KMOB.FF.W.0020.230616T0841Z-230616T1200Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+341 AM CDT Fri Jun 16 2023
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  Southeastern Baldwin County in southwestern Alabama...
+  South Central Escambia County in northwestern Florida...
+
+* Until 700 AM CDT.
+
+* At 341 AM CDT, Doppler radar indicated repeated rounds of 
+  thunderstorms producing torrential downpours over the warned area. 
+  Doppler radar indicates that between 2 and 3 inches of rain has 
+  fallen across much of the warned area and an addition 1 to 3 
+  inches will be possible. Flash flooding is expected to begin 
+  shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Foley, Orange Beach, Magnolia Springs, Summerdale, Perdido Beach, 
+  Elberta, Miflin, Josephine, Caswell, Perdido Bay, Marlow, River 
+  Park, Chanticleer, Clay City, Seaglades, Quinavista and Pleasant 
+  Grove.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3040 8784 3054 8779 3036 8733 3031 8732
+      3026 8761 3034 8777
+
+FLASH FLOOD...RADAR INDICATED
+
+$$
+
+21/CLL
+
+
+
+
+406 
+WGUS54 KMOB 161041
+FFWMOB
+FLC033-113-161215-
+/O.EXT.KMOB.FF.W.0017.000000T0000Z-230616T1215Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+541 AM CDT Fri Jun 16 2023
+
+...FLASH FLOOD EMERGENCY FOR WEST PENSACOLA...
+
+The National Weather Service in Mobile has extended the
+
+* Flash Flood Warning for...
+  South Central Escambia County in northwestern Florida...
+  Southwestern Santa Rosa County in northwestern Florida...
+
+* Until 715 AM CDT.
+
+* At 541 AM CDT, Escambia County Emergency Management officials 
+  continued to report widespread and significant flash flooding in 
+  the vicinity of West Pensacola, Warrington, and Gulf Breeze. 
+  Numerous roadways remain flooded with water entering several 
+  structures. Rain showers continue to develop within the warned 
+  area and it will not take much additional rainfall to exacerbate 
+  the ongoing flooding. Rainfall gauge reports along with doppler 
+  radar estimates indicate that as much as 12 to 16 inches of rain 
+  has fallen overnight. The Flash Flood Emergency has been extended 
+  until 715 AM CDT.
+
+  This is a FLASH FLOOD EMERGENCY for West Pensacola. This is a 
+  PARTICULARLY DANGEROUS SITUATION. SEEK HIGHER GROUND NOW!
+
+  HAZARD...Life threatening flash flooding.
+
+  SOURCE...Gauges reported.
+
+  IMPACT...This is a PARTICULARLY DANGEROUS SITUATION. SEEK
+           HIGHER GROUND NOW! Life threatening flash flooding of
+           low water crossings, small creeks and streams, urban
+           areas, highways, streets and underpasses.
+
+* Some locations that will experience flash flooding include...
+  Pensacola, West Pensacola, Warrington, Gulf Breeze, Goulding, 
+  Myrtle Grove, Brownsville and Beach Haven.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Move to higher ground now! This is an extremely dangerous and 
+life-threatening situation. Do not attempt to travel unless you are 
+fleeing an area subject to flooding or under an evacuation order.
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3043 8736 3043 8735 3046 8723 3042 8719
+      3036 8714 3035 8713 3033 8732 3041 8735
+
+FLASH FLOOD...GAUGE INDICATED
+FLASH FLOOD DAMAGE THREAT...CATASTROPHIC
+EXPECTED RAINFALL RATE...2-4 INCHES IN 1 HOUR
+
+$$
+
+21/CLL
+
+
+
+
+733 
+WGUS54 KMOB 161209
+FFWMOB
+ALC003-FLC033-113-161515-
+/O.NEW.KMOB.FF.W.0021.230616T1209Z-230616T1515Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+709 AM CDT Fri Jun 16 2023
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  Southeastern Baldwin County in southwestern Alabama...
+  South Central Escambia County in northwestern Florida...
+  Southern Santa Rosa County in northwestern Florida...
+
+* Until 1015 AM CDT.
+
+* At 709 AM CDT, Local emergency management has reported significant 
+  flooding from overnight rainfall across the warned area. Between 6 
+  and 12 inches of rain with local areas up to 16 inches have fallen 
+  overnight. New thunderstorms moving into the area will produce 
+  additional rainfall amounts of 2 to 5 inches in the warned area. 
+  Flash flooding is already occurring and will be renewed with the 
+  additional heavy rainfall.
+
+  HAZARD...Life threatening flash flooding. Thunderstorms
+           producing flash flooding.
+
+  SOURCE...Law enforcement reported significant flooding already
+           from overnight excessive rainfall.
+
+  IMPACT...Life threatening flash flooding of creeks and streams,
+           urban areas, highways, streets and underpasses.
+
+* Some locations that will experience flash flooding include...
+  Pensacola, Ferry Pass, Brent, West Pensacola, Ensley, Warrington, 
+  Gonzalez, Foley, Gulf Breeze, Orange Beach, Goulding, Robertsdale, 
+  Loxley, Lillian, Myrtle Grove, Magnolia Springs, Oriole Beach, 
+  Navarre, Summerdale and Silverhill.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3042 8779 3066 8777 3059 8752 3061 8725
+      3041 8685 3036 8713 3030 8729 3028 8760
+      3033 8775
+
+FLASH FLOOD...OBSERVED
+FLASH FLOOD DAMAGE THREAT...CONSIDERABLE
+
+$$
+
+JLH
+
+
+
+
+125 
+WGUS54 KMOB 161251
+FFWMOB
+ALC003-097-161600-
+/O.NEW.KMOB.FF.W.0022.230616T1251Z-230616T1600Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+751 AM CDT Fri Jun 16 2023
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  West Central Baldwin County in southwestern Alabama...
+  Central Mobile County in southwestern Alabama...
+
+* Until 1100 AM CDT.
+
+* At 751 AM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Between 2 and 3 inches of rain 
+  have fallen. Additional rainfall amounts of 2 to 3 inches are 
+  possible in the warned area. Flash flooding is ongoing or expected 
+  to begin shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Downtown Mobile, Midtown Mobile, Prichard, Daphne, Spanish Fort, 
+  I10 And I65, I65 And I165, Mobile Regional Airport, Mertz, 
+  Neshota, Tacon, Plateau, Navco, North Mobile, Whistler, Forest 
+  Hill, Eight Mile, West Hill, Wheelerville and Bridgehead.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3065 8831 3080 8824 3068 8775 3064 8789
+      3054 8784
+
+FLASH FLOOD...RADAR INDICATED
+
+$$
+
+JLH
+
+
+
+
+971 
+WGUS54 KMOB 161349
+FFWMOB
+ALC003-097-161700-
+/O.NEW.KMOB.FF.W.0023.230616T1349Z-230616T1700Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+849 AM CDT Fri Jun 16 2023
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  Southwestern Baldwin County in southwestern Alabama...
+  Southwestern Mobile County in southwestern Alabama...
+
+* Until noon CDT.
+
+* At 849 AM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Between 2 and 4 inches of rain 
+  have fallen. Additional rainfall amounts of 1 to 3 inches are 
+  possible in the warned area. Flash flooding is ongoing or expected 
+  to begin shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Tillmans Corner, Fairhope, Theodore, Bayou La Batre, Point Clear, 
+  Dauphin Island, Bon Secour, Alabama Port, Coden, Faustinas, Mon 
+  Louis, Battles Wharf, Sunny Cove, Smithport, Bayleys Corner, Belle 
+  Fontaine, Barnwell, Delchamps, South Orchard and Hollingers Island.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3065 8831 3054 8784 3064 8789 3067 8776
+      3043 8779 3033 8775 3027 8757 3023 8783
+      3023 8801 3025 8811 3040 8831
+
+FLASH FLOOD...RADAR INDICATED
+
+$$
+
+JLH
+
+
+
+
+495 
+WGUS54 KMOB 170242
+FFWMOB
+ALC023-025-129-170600-
+/O.NEW.KMOB.FF.W.0024.230617T0242Z-230617T0600Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+942 PM CDT Fri Jun 16 2023
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  Choctaw County in southwestern Alabama...
+  Clarke County in southwestern Alabama...
+  Northern Washington County in southwestern Alabama...
+
+* Until 100 AM CDT.
+
+* At 942 PM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Between 2 and 3 inches of rain 
+  have fallen, with an additional 1 to 3 inches likely in some 
+  areas. Flash flooding is expected to begin shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Thomasville, Butler, Grove Hill, Saint Stephens, Whatley, Lisman, 
+  Millry, Silas, Coffeeville, Fulton, Gilbertown, Toxey, West Bend, 
+  Smyer, Cunningham, McEntyre, Tattlersville, Failetown, Woods Bluff 
+  and Womack Hill.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3222 8843 3219 8820 3207 8810 3202 8812
+      3199 8810 3201 8809 3199 8807 3199 8791
+      3194 8767 3188 8767 3170 8757 3155 8757
+      3153 8760 3153 8809 3165 8846
+
+FLASH FLOOD...RADAR INDICATED
+EXPECTED RAINFALL RATE...1.5-3 INCHES IN 1 HOUR
+
+$$
+
+21/CLL
+
+
+
+
+804 
+WGUS54 KMOB 191723
+FFWMOB
+ALC003-097-192030-
+/O.NEW.KMOB.FF.W.0025.230619T1723Z-230619T2030Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+1223 PM CDT Mon Jun 19 2023
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  Southwestern Baldwin County in southwestern Alabama...
+  Southwestern Mobile County in southwestern Alabama...
+
+* Until 330 PM CDT.
+
+* At 1223 PM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Between 1 and 4 inches of rain 
+  have fallen. The expected rainfall rate is 1 to 2 inches in 1 
+  hour. Additional rainfall amounts of 1 to 3 inches are possible in 
+  the warned area. Flash flooding is ongoing or expected to begin 
+  shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Tillmans Corner, Fairhope, Foley, Theodore, Grand Bay, 
+  Robertsdale, Bayou La Batre, Point Clear, Magnolia Springs, Bon 
+  Secour, Summerdale, Silverhill, Alabama Port, Coden, Battles 
+  Wharf, Barnwell, Sunny Cove, Mon Louis, Faustinas and Bayleys 
+  Corner.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3061 8841 3060 8806 3057 8760 3027 8762
+      3039 8840
+
+FLASH FLOOD...RADAR INDICATED
+EXPECTED RAINFALL RATE...1-2 INCHES IN 1 HOUR
+
+$$
+
+MM
+
+
+
