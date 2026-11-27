@@ -1326,7 +1326,7 @@ minutes remaining. "superseded_products" are earlier versions of the same warnin
 Entries with status "expired" or "cancelled" are NOT current warnings: mention them only as ended, and never present
 their reports as new. A warning's end time is the product's scheduled end, not proof that flooding ends then."""
 
-        answer_model = os.getenv("FLAI_ANSWER_MODEL", "gpt-4o")
+        answer_model = os.getenv("FLAI_ANSWER_MODEL", "gpt-5.5")   # gpt-4o scored 65% vs 95% on the Shenglin cases
         response = client.chat.completions.create(
             model=answer_model,
             messages=[
