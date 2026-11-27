@@ -1,0 +1,513 @@
+806 
+WGUS74 KBMX 040331
+FFSBMX
+
+Flash Flood Statement
+National Weather Service Birmingham AL
+1031 PM CDT Sun Oct 3 2021
+
+ALC057-093-040341-
+/O.CAN.KBMX.FF.W.0051.000000T0000Z-211004T0515Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Fayette AL-Marion AL-
+1031 PM CDT Sun Oct 3 2021
+
+...FLASH FLOOD WARNING IS CANCELLED FOR SOUTHEASTERN MARION AND 
+NORTHEASTERN FAYETTE COUNTIES...
+
+Heavy rainfall has ended, and flash flooding is no longer expected 
+to pose an immediate threat. Please continue to heed remaining road 
+closures.
+
+LAT...LON 3377 8726 3377 8711 3373 8697 3368 8697
+      3360 8707 3361 8721 3372 8733
+
+$$
+
+ALC073-127-040515-
+/O.CON.KBMX.FF.W.0051.000000T0000Z-211004T0515Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jefferson AL-Walker AL-
+1031 PM CDT Sun Oct 3 2021
+
+...FLASH FLOOD WARNING REMAINS IN EFFECT UNTIL 1215 AM CDT MONDAY 
+FOR NORTHWESTERN JEFFERSON AND SOUTHEASTERN WALKER COUNTIES...
+
+At 1031 PM CDT, local law enforcement reported thunderstorms 
+producing heavy rain across the warned area. Between 3 and 4 inches 
+of rain have fallen. Additional rainfall amounts up to 0.5 inches 
+are possible in the warned area. Flash flooding is already occurring.
+
+HAZARD...Flash flooding caused by thunderstorms.
+
+SOURCE...Law enforcement reported.
+
+IMPACT...Flash flooding of small creeks and streams, urban areas,
+         highways, streets and underpasses as well as other poor
+         drainage and low-lying areas.
+
+Some locations that will experience flash flooding include...
+  Sumiton, Cordova, Dora, Adamsville, Parrish, West Jefferson, 
+  Burnwell, Beloit, Gorgas Steam Plant, Quinton, Gorgas, Barney, 
+  Miller Steam Plant, Goodsprings and Sayre.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3377 8726 3377 8711 3373 8697 3368 8697
+      3360 8707 3361 8721 3372 8733
+
+FLASH FLOOD...OBSERVED
+
+$$
+
+40/Sizemore
+
+
+
+
+603 
+WGUS74 KBMX 042324
+FFSBMX
+
+Flash Flood Statement
+National Weather Service Birmingham AL
+624 PM CDT Mon Oct 4 2021
+
+ALC085-101-042334-
+/O.EXP.KBMX.FF.W.0055.000000T0000Z-211004T2330Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Lowndes AL-Montgomery AL-
+624 PM CDT Mon Oct 4 2021
+
+...FLASH FLOOD WARNING WILL EXPIRE AT 630 PM CDT THIS EVENING FOR 
+NORTHEASTERN LOWNDES AND NORTHERN MONTGOMERY COUNTIES...
+
+The heavy rain has ended. Flooding is no longer expected to pose a 
+threat. Please continue to heed remaining road closures.
+
+A Flash Flood Watch remains in effect until 100 AM CDT Wednesday for 
+a portion of central Alabama.
+
+LAT...LON 3234 8650 3239 8646 3243 8634 3241 8631
+      3244 8632 3246 8625 3245 8619 3245 8618
+      3244 8619 3242 8611 3241 8605 3242 8603
+      3235 8601 3230 8614 3216 8677 3236 8675
+      3236 8660 3238 8658 3237 8654 3234 8653
+
+$$
+
+25/Owen
+
+
+
+
+218 
+WGUS74 KBMX 042324 RRA
+FFSBMX
+
+Flash Flood Statement
+National Weather Service Birmingham AL
+624 PM CDT Mon Oct 4 2021
+
+ALC081-113-042334-
+/O.EXP.KBMX.FF.W.0054.000000T0000Z-211004T2330Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Lee AL-Russell AL-
+624 PM CDT Mon Oct 4 2021
+
+...FLASH FLOOD WARNING WILL EXPIRE AT 630 PM CDT THIS EVENING FOR 
+SOUTHEASTERN LEE AND NORTHERN RUSSELL COUNTIES...
+
+The heavy rain has ended. Flooding is no longer expected to pose a 
+threat. Please continue to heed remaining road closures.
+
+A Flash Flood Watch remains in effect until 100 AM CDT Wednesday for 
+a portion of central Alabama.
+
+LAT...LON 3256 8544 3262 8509 3258 8507 3255 8504
+      3254 8503 3254 8502 3253 8502 3252 8501
+      3250 8500 3245 8500 3244 8497 3242 8496
+      3241 8498 3239 8497 3239 8498 3238 8499
+      3238 8497 3234 8543
+
+$$
+
+25/Owen
+
+
+
+
+166 
+WGUS74 KBMX 050049
+FFSBMX
+
+Flash Flood Statement
+National Weather Service Birmingham AL
+749 PM CDT Mon Oct 4 2021
+
+ALC021-050059-
+/O.CAN.KBMX.FF.W.0056.000000T0000Z-211005T0100Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Chilton AL-
+749 PM CDT Mon Oct 4 2021
+
+...FLASH FLOOD WARNING IS CANCELLED FOR CENTRAL CHILTON COUNTY...
+
+The heavy rain has ended. Flooding is no longer expected to pose a 
+threat. Please continue to heed remaining road closures.
+
+A Flash Flood Watch remains in effect until 100 AM CDT Wednesday for 
+a portion of central Alabama.
+
+LAT...LON 3286 8650 3284 8650 3277 8680 3278 8687
+      3298 8687 3302 8653 3296 8652 3293 8652
+      3291 8651
+
+$$
+
+25/Owen
+
+
+
+
+363 
+WGUS74 KBMX 051331
+FFSBMX
+
+Flash Flood Statement
+National Weather Service Birmingham AL
+831 AM CDT Tue Oct 5 2021
+
+ALC117-051341-
+/O.CAN.KBMX.FF.W.0059.000000T0000Z-211005T1430Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Shelby AL-
+831 AM CDT Tue Oct 5 2021
+
+...FLASH FLOOD WARNING IS CANCELLED FOR CENTRAL SHELBY COUNTY...
+
+The heavy rain has ended. Flooding is no longer expected to pose a 
+threat. Please continue to heed remaining road closures if present.
+
+A Flash Flood Watch remains in effect until 100 AM CDT Thursday for 
+a portion of central Alabama.
+
+LAT...LON 3350 8658 3316 8651 3310 8685 3327 8697
+      3328 8693 3330 8693 3333 8688 3333 8683
+      3336 8683 3337 8678 3339 8678 3340 8675
+      3342 8675 3342 8672 3343 8672 3343 8670
+      3345 8669 3345 8667 3347 8667 3347 8660
+
+$$
+
+05
+
+
+
+
+998 
+WGUS74 KBMX 051458
+FFSBMX
+
+Flash Flood Statement
+National Weather Service Birmingham AL
+958 AM CDT Tue Oct 5 2021
+
+ALC017-081-051508-
+/O.CAN.KBMX.FF.W.0058.000000T0000Z-211005T1615Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Chambers AL-Lee AL-
+958 AM CDT Tue Oct 5 2021
+
+...FLASH FLOOD WARNING IS CANCELLED FOR EASTERN CHAMBERS AND LEE 
+COUNTIES...
+
+Flood waters have receded. Flooding is no longer expected to pose a 
+threat. Please continue to heed remaining road closures.
+
+A Flash Flood Watch remains in effect until 100 AM CDT Thursday for 
+a portion of central Alabama.
+
+LAT...LON 3310 8523 3286 8518 3285 8515 3281 8517
+      3277 8512 3277 8514 3275 8514 3274 8511
+      3268 8511 3266 8509 3264 8510 3264 8508
+      3262 8509 3258 8507 3251 8500 3251 8506
+      3247 8506 3247 8509 3258 8564
+
+$$
+
+05
+
+
+
+
+259 
+WGUS74 KBMX 060044
+FFSBMX
+
+Flash Flood Statement
+National Weather Service Birmingham AL
+744 PM CDT Tue Oct 5 2021
+
+ALC073-060600-
+/O.CON.KBMX.FF.W.0060.000000T0000Z-211006T0600Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jefferson AL-
+744 PM CDT Tue Oct 5 2021
+
+...FLASH FLOOD WARNING REMAINS IN EFFECT UNTIL 1 AM CDT WEDNESDAY 
+FOR CENTRAL JEFFERSON COUNTY...
+
+At 744 PM CDT, local law enforcement reported thunderstorms 
+producing heavy rain across the warned area. Between 2 and 3 inches 
+of rain have fallen. Additional rainfall amounts of 1 to 2 inches 
+are possible in the warned area. Water rescues have been reported in 
+Ensley and near Valley Creek. Village Creek in Ensley at Avenue W 
+has risen above flood stage.
+
+HAZARD...Flash flooding caused by thunderstorms.
+
+SOURCE...Law enforcement reported.
+
+IMPACT...Flash flooding of small creeks and streams, urban areas,
+         highways, streets and underpasses as well as other poor
+         drainage and low-lying areas.
+
+Some locations that will experience flash flooding include...
+  Birmingham, Hoover, Vestavia Hills, Bessemer, Homewood, Pelham, 
+  Mountain Brook, Trussville, Helena, Hueytown, Gardendale, 
+  Irondale, Fairfield, Fultondale, Center Point, Pleasant Grove, 
+  Clay, Pinson, Tarrant and Midfield.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3332 8689 3332 8694 3339 8699 3379 8699
+      3384 8688 3384 8676 3377 8664 3347 8661
+      3347 8667 3345 8667 3345 8669 3342 8672
+      3342 8675 3340 8675 3339 8678 3337 8678
+      3336 8683 3333 8683 3333 8688
+
+FLASH FLOOD...OBSERVED
+EXPECTED RAINFALL...1.5-2.5 INCHES IN 1 HOUR
+
+$$
+
+32/Davis
+
+
+
+
+592 
+WGUS74 KBMX 060053
+FFSBMX
+
+Flash Flood Statement
+National Weather Service Birmingham AL
+753 PM CDT Tue Oct 5 2021
+
+ALC073-060600-
+/O.CON.KBMX.FF.W.0060.000000T0000Z-211006T0600Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jefferson AL-
+753 PM CDT Tue Oct 5 2021
+
+...FLASH FLOOD WARNING REMAINS IN EFFECT UNTIL 1 AM CDT WEDNESDAY 
+FOR CENTRAL JEFFERSON COUNTY...
+
+At 753 PM CDT, local law enforcement reported thunderstorms 
+producing heavy rain across the warned area. Between 2 and 3 inches 
+of rain have fallen. The expected rainfall rate is 1.5 to 2.5 inches 
+in 1 hour. Additional rainfall amounts of 1 to 2 inches are possible 
+in the warned area. Flash flooding is ongoing or expected to begin 
+shortly.
+
+HAZARD...Life threatening flash flooding. Thunderstorms producing
+         flash flooding.
+
+SOURCE...Law enforcement reported.
+
+IMPACT...Life threatening flash flooding of creeks and streams,
+         urban areas, highways, streets and underpasses.
+
+Some locations that will experience flash flooding include...
+  Birmingham, Hoover, Vestavia Hills, Bessemer, Homewood, Pelham, 
+  Mountain Brook, Helena, Hueytown, Gardendale, Irondale, Fairfield, 
+  Fultondale, Pleasant Grove, Tarrant, Midfield, Adamsville, 
+  Warrior, Brighton and Kimberly.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3332 8689 3332 8694 3339 8699 3379 8699
+      3379 8697 3380 8697 3380 8695 3384 8688
+      3384 8676 3370 8671 3356 8671 3346 8674
+      3344 8675 3343 8678 3337 8678 3336 8683
+      3333 8683 3333 8688
+
+FLASH FLOOD...OBSERVED
+FLASH FLOOD DAMAGE THREAT...CONSIDERABLE
+EXPECTED RAINFALL...1.5-2.5 INCHES IN 1 HOUR
+
+$$
+
+32/Davis
+
+
+
+
+215 
+WGUS74 KBMX 060337
+FFSBMX
+
+Flash Flood Statement
+National Weather Service Birmingham AL
+1037 PM CDT Tue Oct 5 2021
+
+ALC073-060600-
+/O.CON.KBMX.FF.W.0060.000000T0000Z-211006T0600Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jefferson AL-
+1037 PM CDT Tue Oct 5 2021
+
+...FLASH FLOOD WARNING REMAINS IN EFFECT UNTIL 1 AM CDT WEDNESDAY 
+FOR CENTRAL JEFFERSON COUNTY...
+
+At 1037 PM CDT, emergency management reported continued flooding 
+across the warning area.  Between 2 and 4 inches of rain has fallen, 
+but heavy rainfall has diminished. Additional light to moderate rain 
+showers are expected.
+
+HAZARD...Life threatening flash flooding. Thunderstorms producing
+         flash flooding.
+
+SOURCE...Emergency management reported.
+
+IMPACT...Life threatening flash flooding of creeks and streams,
+         urban areas, highways, streets and underpasses.
+
+Some locations that will experience flash flooding include...
+  Birmingham, Hoover, Vestavia Hills, Bessemer, Homewood, Pelham, 
+  Mountain Brook, Helena, Hueytown, Gardendale, Irondale, Fairfield, 
+  Fultondale, Pleasant Grove, Tarrant, Midfield, Adamsville, 
+  Warrior, Brighton and Kimberly.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3332 8689 3332 8694 3339 8699 3379 8699
+      3379 8697 3380 8697 3380 8695 3384 8688
+      3384 8676 3370 8671 3356 8671 3346 8674
+      3344 8675 3343 8678 3337 8678 3336 8683
+      3333 8683 3333 8688
+
+FLASH FLOOD...OBSERVED
+FLASH FLOOD DAMAGE THREAT...CONSIDERABLE
+
+$$
+
+87/Grantham
+
+
+
+
+045 
+WGUS74 KBMX 070114
+FFSBMX
+
+Flash Flood Statement
+National Weather Service Birmingham AL
+814 PM CDT Wed Oct 6 2021
+
+ALC073-117-070315-
+/O.CON.KBMX.FF.W.0063.000000T0000Z-211007T0315Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jefferson AL-Shelby AL-
+814 PM CDT Wed Oct 6 2021
+
+...FLASH FLOOD WARNING REMAINS IN EFFECT UNTIL 1015 PM CDT THIS 
+EVENING FOR JEFFERSON AND NORTHWESTERN SHELBY COUNTIES...
+
+At 814 PM CDT, Doppler radar indicated thunderstorms producing heavy 
+rain across the warned area. Between 3 and 5 inches of rain have 
+fallen. Additional rainfall amounts of 3 to 5 inches are possible in 
+the warned area. Flash flooding is ongoing or expected to begin 
+shortly.
+
+HAZARD...Life threatening flash flooding. Thunderstorms producing
+         flash flooding.
+
+SOURCE...Radar.
+
+IMPACT...Life threatening flash flooding of creeks and streams,
+         urban areas, highways, streets and underpasses.
+
+Some locations that will experience flash flooding include...
+  Birmingham, Hoover, Vestavia Hills, Alabaster, Bessemer, Homewood, 
+  Pelham, Mountain Brook, Trussville, Helena, Hueytown, Gardendale, 
+  Irondale, Fairfield, Chelsea, Fultondale, Sumiton, Center Point, 
+  Pleasant Grove and Clay.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Move to higher ground now. Act quickly to protect your life.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+Stay away or be swept away. River banks and culverts can become 
+unstable and unsafe.
+
+&&
+
+LAT...LON 3374 8703 3384 8689 3384 8678 3376 8663
+      3343 8664 3323 8671 3315 8696 3320 8699
+
+FLASH FLOOD...RADAR INDICATED
+FLASH FLOOD DAMAGE THREAT...CONSIDERABLE
+
+$$
+
+17/KLAWS
+
+
+

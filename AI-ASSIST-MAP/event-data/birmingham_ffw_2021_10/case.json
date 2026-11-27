@@ -1,0 +1,7 @@
+{
+ "name": "Birmingham-area flash flood warning, October 2021 (Shenglin case 3)",
+ "decision_time_utc": "2021-10-07T01:30Z",
+ "window_hours": 1.75,
+ "note": "Products issued at or before 8:30 p.m. CDT Wednesday, October 6, 2021. Window ends with Flash Flood Warning 0063 at 10:15 p.m. CDT.",
+ "tailwater_as_stage": true
+}

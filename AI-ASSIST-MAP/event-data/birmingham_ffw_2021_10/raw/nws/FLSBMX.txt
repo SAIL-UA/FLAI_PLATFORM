@@ -1,0 +1,1239 @@
+465 
+WGUS84 KBMX 040104
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+804 PM CDT Sun Oct 3 2021
+
+ALC057-127-040300-
+/O.NEW.KBMX.FA.Y.0172.211004T0104Z-211004T0300Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Fayette AL-Walker AL-
+804 PM CDT Sun Oct 3 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Flood Advisory for...
+  Central Walker County in central Alabama...
+  Northeastern Fayette County in west central Alabama...
+
+* Until 1000 PM CDT.
+
+* At 804 PM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. Minor flooding is ongoing or expected to begin 
+  shortly in the advisory area. Between 1 and 2 inches of rain have 
+  fallen in the past 6 hours.
+
+* Some locations that will experience flooding include...
+  Jasper, Winfield, Sumiton, Cordova, Dora, Carbon Hill, Berry, 
+  Parrish, Oakman, Glen Allen, Gu-Win, Gorgas, Gorgas Steam Plant, 
+  Beloit, Burnwell, Corona, West Corona, Townley, Holly Grove and 
+  Cedrum Area.
+
+Additional rainfall amounts of 1 to 2 inches are expected over the 
+area. This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+In hilly terrain there are hundreds of low water crossings which are 
+potentially dangerous in heavy rain. Do not attempt to cross flooded 
+roads. Find an alternate route.
+
+&&
+
+LAT...LON 3367 8756 3384 8784 3392 8794 3391 8765
+      3374 8703 3373 8703 3363 8717 3363 8727
+
+$$
+
+75/Linhares
+
+
+
+
+403 
+WGUS84 KBMX 040359
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+1059 PM CDT Sun Oct 3 2021
+
+ALC073-040700-
+/O.NEW.KBMX.FA.Y.0173.211004T0359Z-211004T0700Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jefferson AL-
+1059 PM CDT Sun Oct 3 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  East Central Jefferson County in central Alabama...
+
+* Until 200 AM CDT.
+
+* At 1059 PM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding. 
+  Between 1 and 2 inches of rain have fallen.
+
+* Some locations that will experience flooding include...
+  Birmingham, Mountain Brook, Trussville, Gardendale, Irondale, 
+  Fultondale, Center Point, Clay, Pinson, Tarrant, Birmingham 
+  Airport, Ketona Lakes, Kingston, Alton, B.j.c.c., Grayson Valley, 
+  Five Points South, Chalkville, Regions Field and U.A.B. Campus.
+
+Additional rainfall amounts up to 1 inch are expected over the area. 
+This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Please report observed flooding to local emergency services or law 
+enforcement and request they pass this information to the National 
+Weather Service when you can do so safely.
+
+&&
+
+LAT...LON 3360 8659 3348 8675 3351 8686 3359 8686
+      3368 8672 3368 8660
+
+$$
+
+40/Sizemore
+
+
+
+
+256 
+WGUS84 KBMX 040553
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+1253 AM CDT Mon Oct 4 2021
+
+ALC073-115-117-040900-
+/O.NEW.KBMX.FA.Y.0174.211004T0553Z-211004T0900Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jefferson AL-St. Clair AL-Shelby AL-
+1253 AM CDT Mon Oct 4 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Southeastern Jefferson County in central Alabama...
+  Southwestern St. Clair County in central Alabama...
+  Northeastern Shelby County in central Alabama...
+
+* Until 400 AM CDT.
+
+* At 1253 AM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding. 
+  Between 1 and 2 inches of rain have fallen.
+
+* Some locations that will experience flooding include...
+  Birmingham, Hoover, Vestavia Hills, Bessemer, Homewood, Mountain 
+  Brook, Trussville, Hueytown, Pell City, Irondale, Leeds, Moody, 
+  Fairfield, Pleasant Grove, Tarrant, Lincoln, Midfield, Brighton, 
+  Lipscomb and Barber Motorsports Park.
+
+Additional rainfall amounts up to 1 inch are expected over the area. 
+This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Please report observed flooding to local emergency services or law 
+enforcement and request they pass this information to the National 
+Weather Service when you can do so safely.
+
+&&
+
+LAT...LON 3337 8682 3342 8696 3350 8696 3363 8659
+      3361 8620 3360 8618 3359 8622 3356 8621
+      3355 8619 3354 8619 3352 8623 3350 8623
+      3349 8625 3350 8627 3351 8626 3351 8627
+      3351 8629 3349 8629 3348 8630 3345 8656
+
+$$
+
+40/Sizemore
+
+
+
+
+349 
+WGUS84 KBMX 040650
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+150 AM CDT Mon Oct 4 2021
+
+ALC073-040700-
+/O.CAN.KBMX.FA.Y.0173.000000T0000Z-211004T0700Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jefferson AL-
+150 AM CDT Mon Oct 4 2021
+
+...THE URBAN AND SMALL STREAM FLOOD ADVISORY IS CANCELLED FOR EAST 
+CENTRAL JEFFERSON COUNTY...
+
+The heavy rain has ended. Urban and small stream flooding is no 
+longer expected to pose a threat. Please continue to heed remaining 
+road closures.
+
+LAT...LON 3360 8659 3348 8675 3351 8686 3359 8686
+      3368 8672 3368 8660
+
+$$
+
+40/Sizemore
+
+
+
+
+963 
+WGUS84 KBMX 040902
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+402 AM CDT Mon Oct 4 2021
+
+ALC073-115-117-040912-
+/O.EXP.KBMX.FA.Y.0174.000000T0000Z-211004T0900Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jefferson AL-St. Clair AL-Shelby AL-
+402 AM CDT Mon Oct 4 2021
+
+...THE URBAN AND SMALL STREAM FLOOD ADVISORY HAS EXPIRED FOR 
+SOUTHEASTERN JEFFERSON, SOUTHWESTERN ST. CLAIR AND NORTHEASTERN 
+SHELBY COUNTIES...
+
+The heavy rain has ended. Urban and small stream flooding is no 
+longer expected to pose a threat. Please continue to heed remaining 
+road closures.
+
+LAT...LON 3337 8682 3342 8696 3350 8696 3363 8659
+      3361 8620 3360 8618 3359 8622 3356 8621
+      3355 8619 3354 8619 3352 8623 3350 8623
+      3349 8625 3350 8627 3351 8626 3351 8627
+      3351 8629 3349 8629 3348 8630 3345 8656
+
+$$
+
+40/Sizemore
+
+
+
+
+393 
+WGUS84 KBMX 041437
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+937 AM CDT Mon Oct 4 2021
+
+ALC081-041745-
+/O.NEW.KBMX.FA.Y.0175.211004T1437Z-211004T1745Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Lee AL-
+937 AM CDT Mon Oct 4 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Lee County in east central Alabama...
+
+* Until 1245 PM CDT.
+
+* At 937 AM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding.
+
+* Some locations that will experience flooding include...
+  Auburn, Opelika, Smiths, Smiths Station, Beauregard, Griffen Mill, 
+  Beans Mill, Bleecker, Beulah, Auburn University, Ladonia, 
+  Loachapoka, Mount Jefferson, Robert G. Pitts Airport, Chewacla 
+  State Park and Monterey Heights.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Please report observed flooding to local emergency services or law 
+enforcement and request they pass this information to the National 
+Weather Service when you can do so safely.
+
+&&
+
+LAT...LON 3254 8560 3273 8555 3274 8541 3273 8540
+      3273 8528 3275 8528 3275 8514 3274 8511
+      3272 8512 3269 8512 3266 8509 3264 8510
+      3264 8508 3262 8509 3258 8507 3251 8500
+      3251 8506 3247 8506 3247 8533 3246 8533
+
+$$
+
+56
+
+
+
+
+100 
+WGUS84 KBMX 041651
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+1151 AM CDT Mon Oct 4 2021
+
+ALC113-042000-
+/O.NEW.KBMX.FA.Y.0176.211004T1651Z-211004T2000Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Russell AL-
+1151 AM CDT Mon Oct 4 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Northern Russell County in southeastern Alabama...
+
+* Until 300 PM CDT.
+
+* At 1151 AM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding.
+
+* Some locations that will experience flooding include...
+  Phenix City, Hurtsboro, Russell County Sports Complex, Seale, 
+  Ladonia, Uchee, Parkmanville, Hatchechubbe, Phenix Drag Strip, 
+  Ladonia Sports Complex, Fort Mitchell, Uchee Creek and Fort 
+  Mitchell Activity Center.
+
+Rainfall amounts of 2 to 4 inches are expected over the area over 
+the next few hours. This additional rain will result in minor 
+flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Please report observed flooding to local emergency services or law 
+enforcement and request they pass this information to the National 
+Weather Service when you can do so safely.
+
+&&
+
+LAT...LON 3241 8543 3241 8533 3247 8533 3247 8506
+      3251 8506 3251 8500 3245 8500 3244 8497
+      3242 8496 3241 8498 3239 8497 3239 8499
+      3238 8499 3238 8498 3238 8497 3237 8499
+      3236 8498 3233 8501 3230 8494 3223 8543
+
+$$
+
+56
+
+
+
+
+923 
+WGUS84 KBMX 041744
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+1244 PM CDT Mon Oct 4 2021
+
+ALC085-101-042045-
+/O.NEW.KBMX.FA.Y.0177.211004T1744Z-211004T2045Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Lowndes AL-Montgomery AL-
+1244 PM CDT Mon Oct 4 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Northeastern Lowndes County in south central Alabama...
+  Northern Montgomery County in south central Alabama...
+
+* Until 345 PM CDT.
+
+* At 1244 PM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding.
+
+* Some locations that will experience flooding include...
+  Montgomery, Mosses, White Hall, Lowndesboro, Dannelly Field, 
+  Woodcrest, Hope Hull, Hunter, Maxwell Air Force Base, Hyundai 
+  Motors Of Alabama, Montgomery Riverwalk Stadium, Alabama State 
+  Capitol, Alabama State University, Montgomery Zoo, Boylston, 
+  Pinedale, Gunter Air Force Base, Lagoon Park, Eastdale Mall and 
+  Auburn University In Montgomery.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+Please report observed flooding to local emergency services or law 
+enforcement and request they pass this information to the National 
+Weather Service when you can do so safely.
+
+&&
+
+LAT...LON 3234 8650 3239 8646 3243 8634 3241 8631
+      3244 8632 3246 8625 3245 8618 3243 8619
+      3243 8613 3242 8611 3241 8605 3242 8603
+      3235 8601 3230 8614 3216 8677 3236 8675
+      3236 8660 3238 8658 3237 8654 3234 8653
+
+$$
+
+56
+
+
+
+
+451 
+WGUS84 KBMX 042028
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+328 PM CDT Mon Oct 4 2021
+
+ALC085-101-042038-
+/O.CAN.KBMX.FA.Y.0177.000000T0000Z-211004T2045Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Lowndes AL-Montgomery AL-
+328 PM CDT Mon Oct 4 2021
+
+...THE URBAN AND SMALL STREAM FLOOD ADVISORY FOR NORTHEASTERN 
+LOWNDES AND NORTHERN MONTGOMERY COUNTIES HAS BEEN REPLACED WITH A 
+FLASH FLOOD WARNING...
+
+LAT...LON 3234 8650 3239 8646 3243 8634 3241 8631
+      3244 8632 3246 8625 3245 8618 3243 8619
+      3243 8613 3242 8611 3241 8605 3242 8603
+      3235 8601 3230 8614 3216 8677 3236 8675
+      3236 8660 3238 8658 3237 8654 3234 8653
+
+$$
+
+25/Owen
+
+
+
+
+325 
+WGUS84 KBMX 042140
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+440 PM CDT Mon Oct 4 2021
+
+ALC021-037-050045-
+/O.NEW.KBMX.FA.Y.0178.211004T2140Z-211005T0045Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Chilton AL-Coosa AL-
+440 PM CDT Mon Oct 4 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Flood Advisory for...
+  Central Chilton County in central Alabama...
+  West Central Coosa County in east central Alabama...
+
+* Until 745 PM CDT.
+
+* At 440 PM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. Minor flooding is ongoing or expected to begin 
+  shortly in the advisory area. Between 1 and 2 inches of rain have 
+  fallen.
+
+* Some locations that will experience flooding include...
+  Clanton, Thorsby, Gap Of The Mountain, Lay Lake Dam, Mitchell 
+  Lake, Higgins Ferry Park, Dollar, Lay Lake, I 65 Rest Area, Lomax 
+  and Paint Creek.
+
+Additional rainfall amounts of 1 to 3 inches are expected over the 
+area. This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3280 8664 3279 8670 3281 8671 3291 8673
+      3299 8651 3301 8646 3287 8641
+
+$$
+
+25/Owen
+
+
+
+
+124 
+WGUS84 KBMX 050446
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+1146 PM CDT Mon Oct 4 2021
+
+ALC017-081-050745-
+/O.NEW.KBMX.FA.Y.0179.211005T0446Z-211005T0745Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Chambers AL-Lee AL-
+1146 PM CDT Mon Oct 4 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Southern Chambers County in east central Alabama...
+  Northwestern Lee County in east central Alabama...
+
+* Until 245 AM CDT.
+
+* At 1146 PM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding. 
+  Between 1 and 2 inches of rain have fallen.
+
+* Some locations that will experience flooding include...
+  Auburn, Opelika, Valley, Lanett, La Fayette, Waverly, Lakeview, 
+  Cusseta, Chambers County Lake, Oak Bowery, Sturkie, Huguley, Mount 
+  Jefferson, Lanett Municipal Airport and I 85 Welcome Center At 
+  Lanett.
+
+Additional rainfall amounts of 1 to 2 inches are expected over the 
+area. This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3264 8558 3277 8555 3289 8540 3293 8529
+      3293 8520 3286 8518 3285 8518 3286 8516
+      3284 8516 3283 8517 3282 8517 3271 8531
+      3262 8549
+
+$$
+
+87/Grantham
+
+
+
+
+237 
+WGUS84 KBMX 050827
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+327 AM CDT Tue Oct 5 2021
+
+ALC005-011-081-087-109-113-051130-
+/O.NEW.KBMX.FA.Y.0180.211005T0827Z-211005T1130Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Barbour AL-Bullock AL-Lee AL-Macon AL-Pike AL-Russell AL-
+327 AM CDT Tue Oct 5 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Central Lee County in east central Alabama...
+  Western Barbour County in southeastern Alabama...
+  Eastern Bullock County in southeastern Alabama...
+  Southeastern Macon County in southeastern Alabama...
+  Southeastern Pike County in southeastern Alabama...
+  Western Russell County in southeastern Alabama...
+
+* Until 630 AM CDT.
+
+* At 327 AM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding. 
+  Between 1 and 2 inches of rain have fallen.
+
+* Some locations that will experience flooding include...
+  Auburn, Opelika, Union Springs, Brundidge, Clio, Hurtsboro, 
+  Midway, Clayton, Louisville, Banks, Blue Springs, Guerryton, 
+  Aberfoil, Pickett, Barbour County Public Lake Dam, Comer, Spring 
+  Hill, Boot Hill, Uchee and Society Hill.
+
+Additional rainfall amounts of 1 to 2 inches are expected over the 
+area. This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3162 8594 3228 8565 3269 8548 3267 8533
+      3258 8520 3212 8532 3162 8554
+
+$$
+
+87/Grantham
+
+
+
+
+140 
+WGUS84 KBMX 051027
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+527 AM CDT Tue Oct 5 2021
+
+ALC073-117-051330-
+/O.NEW.KBMX.FA.Y.0181.211005T1027Z-211005T1330Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jefferson AL-Shelby AL-
+527 AM CDT Tue Oct 5 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Southern Jefferson County in central Alabama...
+  Shelby County in central Alabama...
+
+* Until 830 AM CDT.
+
+* At 527 AM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding. 
+  Between 0.5 and 1 inch of rain has fallen.
+
+* Some locations that will experience flooding include...
+  Birmingham, Hoover, Vestavia Hills, Alabaster, Bessemer, Homewood, 
+  Pelham, Mountain Brook, Trussville, Helena, Hueytown, Irondale, 
+  Leeds, Moody, Calera, Fairfield, Chelsea, Montevallo, Childersburg 
+  and Columbiana.
+
+Additional rainfall amounts of 1 to 2 inches are expected over the 
+area. This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3340 8725 3348 8714 3363 8654 3356 8655
+      3355 8648 3350 8648 3350 8638 3339 8638
+      3335 8634 3329 8636 3328 8643 3320 8649
+      3315 8648 3307 8672 3305 8690 3310 8697
+      3316 8697 3317 8703 3325 8703 3331 8716
+
+$$
+
+05
+
+
+
+
+913 
+WGUS84 KBMX 051253
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+753 AM CDT Tue Oct 5 2021
+
+ALC007-065-125-051645-
+/O.NEW.KBMX.FA.Y.0182.211005T1253Z-211005T1645Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Bibb AL-Hale AL-Tuscaloosa AL-
+753 AM CDT Tue Oct 5 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Central Bibb County in central Alabama...
+  Northeastern Hale County in west central Alabama...
+  Southern Tuscaloosa County in west central Alabama...
+
+* Until 1145 AM CDT.
+
+* At 753 AM CDT, Doppler radar indicated heavy rain. This will cause 
+  urban and small stream flooding. Between 1 and 2 inches of rain 
+  have fallen.
+
+* Some locations that will experience flooding include...
+  Tuscaloosa, Northport, Centreville, Holt, Moundville, Lake View, 
+  Brookwood, Coaling, Vance, Woodstock, West Blocton, Coker, Lake 
+  Wildwood, Mercedes Benz Of Alabama, Low Gap, Deerlick Creek 
+  Campgrounds, Eoline, McFarland Mall, University Mall and North 
+  Bibb.
+
+Additional rainfall amounts of 1 to 3 inches are expected over the 
+area. This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3321 8777 3335 8720 3334 8718 3332 8718
+      3331 8716 3330 8713 3329 8713 3329 8709
+      3328 8709 3328 8707 3325 8707 3325 8703
+      3317 8703 3316 8697 3310 8697 3310 8695
+      3308 8695 3308 8693 3307 8693 3287 8750
+
+$$
+
+05
+
+
+
+
+039 
+WGUS84 KBMX 051609
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+1109 AM CDT Tue Oct 5 2021
+
+ALC007-065-125-051619-
+/O.CAN.KBMX.FA.Y.0182.000000T0000Z-211005T1645Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Bibb AL-Hale AL-Tuscaloosa AL-
+1109 AM CDT Tue Oct 5 2021
+
+...THE URBAN AND SMALL STREAM FLOOD ADVISORY IS CANCELLED FOR 
+CENTRAL BIBB, NORTHEASTERN HALE AND SOUTHERN TUSCALOOSA COUNTIES...
+
+The heavy rain has ended. Urban and small stream flooding is no 
+longer expected to pose a threat.
+
+LAT...LON 3321 8777 3335 8720 3334 8718 3332 8718
+      3331 8716 3330 8713 3329 8713 3329 8709
+      3328 8709 3328 8707 3325 8707 3325 8703
+      3317 8703 3316 8697 3310 8697 3310 8695
+      3308 8695 3308 8693 3307 8693 3287 8750
+
+$$
+
+05
+
+
+
+
+353 
+WGUS84 KBMX 052049
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+349 PM CDT Tue Oct 5 2021
+
+ALC093-052245-
+/O.NEW.KBMX.FA.Y.0183.211005T2049Z-211005T2245Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Marion AL-
+349 PM CDT Tue Oct 5 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Northeastern Marion County in northwestern Alabama...
+
+* Until 545 PM CDT.
+
+* At 349 PM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding.
+
+* Some locations that will experience flooding include...
+  Hackleburg, Bear Creek and Tessner.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3431 8778 3420 8772 3419 8782 3431 8793
+      3431 8792 3431 8791 3431 8790 3431 8788
+      3431 8786 3431 8785 3431 8784 3431 8783
+      3431 8782 3431 8781
+
+$$
+
+32/Davis
+
+
+
+
+648 
+WGUS84 KBMX 052109
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+409 PM CDT Tue Oct 5 2021
+
+ALC125-060015-
+/O.NEW.KBMX.FA.Y.0184.211005T2109Z-211006T0015Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Tuscaloosa AL-
+409 PM CDT Tue Oct 5 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Southwestern Tuscaloosa County in west central Alabama...
+
+* Until 715 PM CDT.
+
+* At 409 PM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding. 
+  Between 1 and 2 inches of rain have fallen.
+
+* Some locations that will experience flooding include...
+  Tuscaloosa, Northport, Holt, Coker, Tuscaloosa Regional Airport, 
+  Tuscaloosa Amphitheater, Bryant Denny Stadium, University Mall, 
+  McFarland Mall, Shelton State Community College, Binion Creek 
+  Landing, Samantha, Oliver Lock And Dam, Flatwoods, Stillman 
+  College, University Of Alabama Quad, Palmore Park, Sexton Bend, 
+  Lake Tuscaloosa Dam and Lake Tuscaloosa.
+
+Additional rainfall amounts of 1 to 2 inches are expected over the 
+area. This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3313 8768 3342 8766 3342 8760 3331 8749
+      3315 8751 3308 8759
+
+$$
+
+32/Davis
+
+
+
+
+099 
+WGUS84 KBMX 052343
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+643 PM CDT Tue Oct 5 2021
+
+ALC073-117-060545-
+/O.NEW.KBMX.FA.Y.0185.211005T2343Z-211006T0545Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jefferson AL-Shelby AL-
+643 PM CDT Tue Oct 5 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Jefferson County in central Alabama...
+  Shelby County in central Alabama...
+
+* Until 1245 AM CDT Wednesday.
+
+* At 643 PM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding. 
+  Between 1 and 1.5 inches of rain have fallen.
+
+* Some locations that will experience flooding include...
+  Birmingham, Hoover, Vestavia Hills, Alabaster, Bessemer, Homewood, 
+  Pelham, Mountain Brook, Trussville, Helena, Hueytown, Gardendale, 
+  Irondale, Leeds, Calera, Fairfield, Chelsea, Fultondale, 
+  Montevallo and Columbiana.
+
+Additional rainfall amounts of 1 to 2 inches are expected over the 
+area. This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3325 8703 3325 8706 3335 8712 3363 8712
+      3366 8706 3379 8701 3379 8697 3384 8688
+      3384 8676 3377 8665 3377 8659 3302 8655
+      3306 8662 3307 8661 3307 8688 3305 8690
+      3310 8697 3316 8697 3317 8702
+
+$$
+
+32/Davis
+
+
+
+
+631 
+WGUS84 KBMX 060119
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+819 PM CDT Tue Oct 5 2021
+
+ALC009-127-060715-
+/O.NEW.KBMX.FA.Y.0186.211006T0119Z-211006T0715Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Blount AL-Walker AL-
+819 PM CDT Tue Oct 5 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Southwestern Blount County in central Alabama...
+  East Central Walker County in central Alabama...
+
+* Until 215 AM CDT.
+
+* At 819 PM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding.
+
+* Some locations that will experience flooding include...
+  Sumiton, Dora, Warrior, Trafford, Hayden, County Line, 
+  Arkadelphia, Blount Springs, Quinton, Rickwood Caverns, Smoke Rise 
+  and Empire.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3366 8708 3389 8706 3386 8695 3387 8695
+      3387 8692 3391 8692 3392 8689 3393 8689
+      3394 8682 3396 8682 3397 8677 3382 8672
+      3384 8676 3384 8688 3382 8695 3379 8697
+      3377 8702 3369 8704 3368 8706 3366 8706
+
+$$
+
+32/Davis
+
+
+
+
+343 
+WGUS84 KBMX 060219
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+919 PM CDT Tue Oct 5 2021
+
+ALC075-060615-
+/O.NEW.KBMX.FA.Y.0187.211006T0219Z-211006T0615Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Lamar AL-
+919 PM CDT Tue Oct 5 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Lamar County in west central Alabama...
+
+* Until 115 AM CDT.
+
+* At 919 PM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding.
+
+* Some locations that will experience flooding include...
+  Vernon, Sulligent, Millport, Bedford, Lamar County Airport, Star, 
+  Hightogy, Lamar County Public Lake and Melborne.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3396 8822 3385 8802 3353 8802 3353 8827
+
+$$
+
+32/Davis
+
+
+
+
+426 
+WGUS84 KBMX 060342
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+1042 PM CDT Tue Oct 5 2021
+
+ALC057-093-060645-
+/O.NEW.KBMX.FA.Y.0188.211006T0342Z-211006T0645Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Fayette AL-Marion AL-
+1042 PM CDT Tue Oct 5 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Marion County in northwestern Alabama...
+  Northwestern Fayette County in west central Alabama...
+
+* Until 145 AM CDT.
+
+* At 1042 PM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding. 
+  Between 1 and 2 inches of rain have fallen.
+
+* Some locations that will experience flooding include...
+  Hamilton, Winfield, Haleyville, Guin, Hackleburg, Brilliant, Glen 
+  Allen, Gu-Win, Brinn, Lake Buttahatchee, Weston, Bear Creek, Twin, 
+  Pearces Mill, Piney Grove, Tucker, Pikeville, Rankin Fite Airport, 
+  Tessner and Texas.
+
+Additional rainfall amounts of 1 to 2 inches are expected over the 
+area. This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3432 8813 3431 8763 3391 8764 3373 8766
+      3375 8790 3391 8791 3402 8795
+
+$$
+
+87/Grantham
+
+
+
+
+746 
+WGUS84 KBMX 060724
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+224 AM CDT Wed Oct 6 2021
+
+ALC133-061030-
+/O.NEW.KBMX.FA.Y.0189.211006T0724Z-211006T1030Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Winston AL-
+224 AM CDT Wed Oct 6 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Central Winston County in northwestern Alabama...
+
+* Until 530 AM CDT.
+
+* At 224 AM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding. 
+  Between 1 and 2 inches of rain have fallen.
+
+* Some locations that will experience flooding include...
+  Double Springs, Houston Recreational Area, Corinth Rec Area, 
+  Winston Free State Barn, Moreland, Poplar Springs, Camp McDowell, 
+  Brushy Lake, Smith Lake, Houston, Cane Creek, Winston County 
+  Airport, Mill Creek, Bull Branch, Hullett Branch, Rockhouse Creek, 
+  Curtis Crossroads, Black Pond, Yellow Creek and Little Bear Branch.
+
+Additional rainfall amounts up to 1 inch are expected over the area. 
+This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3430 8727 3418 8724 3402 8723 3400 8740
+      3430 8747
+
+$$
+
+87/Grantham
+
+
+
+
+993 
+WGUS84 KBMX 062316
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+616 PM CDT Wed Oct 6 2021
+
+ALC009-070215-
+/O.NEW.KBMX.FA.Y.0190.211006T2316Z-211007T0215Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Blount AL-
+616 PM CDT Wed Oct 6 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Northeastern Blount County in central Alabama...
+
+* Until 915 PM CDT.
+
+* At 616 PM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding. 
+  Between 1 and 2.5 inches of rain have fallen.
+
+* Some locations that will experience flooding include...
+  Oneonta, Blountsville, Cleveland, Altoona, Snead, Susan Moore, 
+  Walnut Grove, Fairview, Nectar, Rosa, Brooksville, McLarty, 
+  Strawberry, Hendrix, Fowler Spring and Easley.
+
+Additional rainfall amounts of 1 to 2 inches are expected over the 
+area. This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3394 8635 3391 8635 3393 8670 3412 8664
+      3412 8660 3415 8659 3418 8655 3419 8655
+      3421 8655 3422 8654 3423 8652 3425 8651
+      3425 8650 3426 8649 3426 8644 3420 8641
+      3411 8631 3405 8633 3398 8634 3394 8637
+
+$$
+
+17/KLAWS
+
+
+
+
+191 
+WGUS84 KBMX 062343
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+643 PM CDT Wed Oct 6 2021
+
+ALC073-070245-
+/O.NEW.KBMX.FA.Y.0191.211006T2343Z-211007T0245Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jefferson AL-
+643 PM CDT Wed Oct 6 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Northeastern Jefferson County in central Alabama...
+
+* Until 945 PM CDT.
+
+* At 643 PM CDT, emergency management reported heavy rain in the 
+  advisory area due to thunderstorms. This will cause urban and 
+  small stream flooding. Between 1 and 3 inches of rain have fallen.
+
+* Some locations that will experience flooding include...
+  Birmingham, Homewood, Mountain Brook, Trussville, Gardendale, 
+  Irondale, Fultondale, Center Point, Clay, Pinson, Tarrant, 
+  Warrior, Kimberly, Morris, Brookside, Trafford, County Line, 
+  Ketona Lakes, Birmingham Airport and Kingston.
+
+Additional rainfall amounts of 1 to 2 inches are expected over the 
+area. This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3383 8691 3384 8688 3384 8676 3376 8664
+      3364 8659 3345 8680 3356 8692
+
+$$
+
+17/KLAWS
+
+
+

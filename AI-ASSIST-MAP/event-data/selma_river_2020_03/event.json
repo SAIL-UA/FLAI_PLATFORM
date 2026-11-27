@@ -1,0 +1,16 @@
+{
+ "event_id": "selma_river_2020_03",
+ "name": "Alabama River flood at Selma, March 2020 (Shenglin case 4)",
+ "state": "Alabama",
+ "decision_time_utc": "2020-03-06T11:00Z",
+ "window_end_utc": "2020-03-10T11:00Z",
+ "note": "Products issued at or before 5 a.m. CST Friday, March 6, 2020. 96-hour window; daylight saving time starts March 8.",
+ "layers": [
+  "ero_outlooks.geojson",
+  "flood_watches.geojson",
+  "bulletins.json",
+  "river_gauges.geojson",
+  "river_forecasts.csv"
+ ],
+ "provenance": "catalog_raw.csv"
+}

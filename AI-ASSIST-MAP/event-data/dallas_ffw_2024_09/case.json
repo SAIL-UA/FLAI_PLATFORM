@@ -1,0 +1,7 @@
+{
+ "name": "Dallas County flash flood warning, September 2024 (Shenglin case 2)",
+ "decision_time_utc": "2024-09-14T03:30Z",
+ "window_hours": 2.75,
+ "note": "Products issued at or before 10:30 p.m. CDT Friday, September 13, 2024. Window ends with Flash Flood Warning 0018 at 1:15 a.m. CDT.",
+ "tailwater_as_stage": true
+}

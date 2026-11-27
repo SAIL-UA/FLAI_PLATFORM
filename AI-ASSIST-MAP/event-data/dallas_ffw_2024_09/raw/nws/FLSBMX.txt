@@ -1,0 +1,958 @@
+953 
+WGUS84 KBMX 121827
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+127 PM CDT Thu Sep 12 2024
+
+ALC085-101-122130-
+/O.NEW.KBMX.FA.Y.0106.240912T1827Z-240912T2130Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Lowndes AL-Montgomery AL-
+127 PM CDT Thu Sep 12 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 430 PM CDT THIS AFTERNOON...
+
+* WHAT...Urban and small stream flooding caused by excessive 
+  rainfall is expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  counties, Lowndes and Montgomery.
+
+* WHEN...Until 430 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 127 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause urban and small stream
+    flooding. Between 1 and 3 inches of rain have fallen.
+  - Additional rainfall amounts of 1 to 3 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Montgomery, Fort Deposit, Coosada, Pintlala, Hope Hull,
+    Snowdoun, Hyundai Motors Of Alabama, Dannelly Field,
+    Woodcrest, Davenport, Pinedale, Alabama State University,
+    Maxwell Air Force Base, Alabama State Capitol, Montgomery
+    Riverwalk Stadium, Montgomery Zoo, Gunter Air Force Base,
+    Boylston, Eastdale Mall and Lagoon Park.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3241 8631 3244 8632 3249 8631 3247 8629
+      3250 8625 3248 8623 3247 8623 3247 8621
+      3245 8620 3245 8618 3243 8619 3243 8613
+      3242 8613 3242 8611 3205 8634 3205 8641
+      3204 8640 3196 8641 3196 8664 3243 8637
+
+
+$$
+
+32/Davis
+
+
+
+
+875 
+WGUS84 KBMX 121927
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+227 PM CDT Thu Sep 12 2024
+
+ALC051-122230-
+/O.NEW.KBMX.FA.Y.0107.240912T1927Z-240912T2230Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Elmore AL-
+227 PM CDT Thu Sep 12 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 530 PM CDT THIS AFTERNOON...
+
+* WHAT...Urban and small stream flooding caused by excessive 
+  rainfall is expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  county, Elmore.
+
+* WHEN...Until 530 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 227 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause urban and small stream
+    flooding. Between 1 and 3 inches of rain have fallen.
+  - Additional rainfall amounts of 1 to 2 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Wetumpka, Eclectic, Santuck, Dexter, Blue Ridge, Emerald
+    Mountain, Claud and Central.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3266 8594 3242 8611 3243 8613 3247 8621
+      3247 8622 3248 8623 3249 8623 3249 8624
+      3250 8625 3271 8612
+
+
+$$
+
+32/Davis
+
+
+
+
+380 
+WGUS84 KBMX 122109
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+409 PM CDT Thu Sep 12 2024
+
+ALC047-130015-
+/O.NEW.KBMX.FA.Y.0108.240912T2109Z-240913T0015Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Dallas AL-
+409 PM CDT Thu Sep 12 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 715 PM CDT THIS EVENING...
+
+* WHAT...Urban and small stream flooding caused by excessive 
+  rainfall is expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  county, Dallas.
+
+* WHEN...Until 715 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 409 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause urban and small stream
+    flooding. Between 1 and 3 inches of rain have fallen.
+  - Additional rainfall amounts of 1 to 2 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Selma, Valley Grande, Potter Station, Memorial Stadium,
+    Dallas County Horse Arena, Old Cahaba Park, Paul M Grist
+    State Park, Selma University, Summerfield, Skyharbor Airport,
+    Barrett Creek, Hazen, Valley Creek Junction, Whites Bluff and
+    Plantersville.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3225 8726 3249 8712 3249 8711 3253 8709
+      3254 8708 3256 8708 3258 8707 3260 8704
+      3262 8705 3266 8702 3266 8692 3265 8692
+      3263 8691 3258 8690 3223 8716
+
+
+$$
+
+32/Davis
+
+
+
+
+623 
+WGUS84 KBMX 122248
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+548 PM CDT Thu Sep 12 2024
+
+ALC073-130200-
+/O.NEW.KBMX.FA.Y.0109.240912T2248Z-240913T0200Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jefferson AL-
+548 PM CDT Thu Sep 12 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 9 PM CDT THIS EVENING...
+
+* WHAT...Urban and small stream flooding caused by excessive 
+  rainfall is expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  county, Jefferson.
+
+* WHEN...Until 900 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 548 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause urban and small stream
+    flooding.
+  - Some locations that will experience flooding include...
+    Birmingham, Hoover, Vestavia Hills, Bessemer, Homewood,
+    Mountain Brook, Hueytown, Gardendale, Fairfield, Fultondale,
+    Center Point, Pleasant Grove, Tarrant, Midfield, Adamsville,
+    Brighton, Lipscomb, Graysville, Lake View and Sylvan Springs.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3330 8691 3330 8693 3327 8693 3327 8695
+      3327 8697 3325 8698 3325 8707 3328 8707
+      3328 8709 3329 8709 3329 8713 3330 8713
+      3331 8716 3332 8716 3332 8718 3333 8718
+      3369 8689 3363 8666
+
+
+$$
+
+32/Davis
+
+
+
+
+525 
+WGUS84 KBMX 122255
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+555 PM CDT Thu Sep 12 2024
+
+ALC001-130200-
+/O.NEW.KBMX.FA.Y.0110.240912T2255Z-240913T0200Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Autauga AL-
+555 PM CDT Thu Sep 12 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 9 PM CDT THIS EVENING...
+
+* WHAT...Small stream flooding caused by excessive rainfall is 
+  expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  county, Autauga.
+
+* WHEN...Until 900 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 555 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause small stream flooding.
+  - Some locations that will experience flooding include...
+    Billingsley and Dawson Mill.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3249 8688 3250 8689 3257 8690 3266 8690
+      3266 8682 3266 8671 3271 8671 3271 8660
+
+
+$$
+
+32/Davis
+
+
+
+
+437 
+WGUS84 KBMX 122301
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+601 PM CDT Thu Sep 12 2024
+
+ALC125-130215-
+/O.NEW.KBMX.FA.Y.0111.240912T2301Z-240913T0215Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Tuscaloosa AL-
+601 PM CDT Thu Sep 12 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 915 PM CDT THIS EVENING...
+
+* WHAT...Urban and small stream flooding caused by excessive 
+  rainfall is expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  county, Tuscaloosa.
+
+* WHEN...Until 915 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 601 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause urban and small stream
+    flooding.
+  - Some locations that will experience flooding include...
+    Tuscaloosa, Northport, Holt, Bryant Denny Stadium, University
+    Mall, Tuscaloosa Amphitheater, McFarland Mall, Tuscaloosa
+    Regional Airport, University Of Alabama Quad, Stillman
+    College, Oliver Lock And Dam, Palmore Park, Lake Tuscaloosa
+    Dam, Lake Harris and Lake Tuscaloosa.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3315 8746 3315 8762 3327 8762 3327 8748
+
+
+$$
+
+32/Davis
+
+
+
+
+894 
+WGUS84 KBMX 130053
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+753 PM CDT Thu Sep 12 2024
+
+ALC125-130103-
+/O.CAN.KBMX.FA.Y.0111.000000T0000Z-240913T0215Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Tuscaloosa AL-
+753 PM CDT Thu Sep 12 2024
+
+...FLOOD ADVISORY IS CANCELLED...
+
+The Flood Advisory is cancelled for a portion of central Alabama, 
+including the following county, Tuscaloosa.
+
+The heavy rain has ended. Urban and small stream flooding is no 
+longer expected to pose a threat. Please continue to heed remaining 
+road closures.
+
+&&
+
+LAT...LON 3315 8746 3315 8762 3327 8762 3327 8748
+
+
+$$
+
+32/Davis
+
+
+
+
+003 
+WGUS84 KBMX 131019
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+519 AM CDT Fri Sep 13 2024
+
+ALC113-131330-
+/O.NEW.KBMX.FA.Y.0112.240913T1019Z-240913T1330Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Russell AL-
+519 AM CDT Fri Sep 13 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 830 AM CDT THIS MORNING...
+
+* WHAT...Small stream flooding caused by excessive rainfall is 
+  expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  county, Russell.
+
+* WHEN...Until 830 AM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 519 AM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause small stream flooding.
+  - Some locations that will experience flooding include...
+    Fort Mitchell Activity Center, Uchee Creek, Fort Mitchell and
+    Rutherford.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3238 8497 3237 8499 3236 8498 3234 8500
+      3233 8501 3230 8494 3226 8489 3225 8492
+      3224 8491 3222 8493 3222 8497 3221 8498
+      3220 8496 3210 8523 3212 8525 3215 8526
+      3215 8530 3220 8537 3238 8499
+
+
+$$
+
+25/Owen
+
+
+
+
+488 
+WGUS84 KBMX 131843
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+143 PM CDT Fri Sep 13 2024
+
+ALC133-132145-
+/O.NEW.KBMX.FA.Y.0113.240913T1843Z-240913T2145Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Winston AL-
+143 PM CDT Fri Sep 13 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 445 PM CDT THIS AFTERNOON...
+
+* WHAT...Small stream flooding caused by excessive rainfall is 
+  expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  county, Winston.
+
+* WHEN...Until 445 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+  Rises in small streams.
+
+* ADDITIONAL DETAILS...
+  - At 143 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause small stream flooding. Between
+    1 and 2 inches of rain have fallen.
+  - Additional rainfall amounts of 1 to 2 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Double Springs, Winston Free State Barn, Houston Recreational
+    Area, Corinth Rec Area, Ashridge, Poplar Springs, Moreland,
+    Camp McDowell, Ashbank, Smith Lake, Clear Creek, Winston
+    County Airport, Cane Creek, Mill Creek, Black Pond, Curtis
+    Crossroads, Rockhouse Creek, Hullett Branch, Sipsey River Rec
+    Area and Grayson.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+In hilly terrain there are low water crossings which are potentially 
+dangerous in heavy rain. Do not attempt to cross flooded roads. Find 
+an alternate route.
+
+&&
+
+LAT...LON 3400 8737 3400 8742 3400 8746 3400 8750
+      3400 8751 3430 8753 3430 8751 3430 8750
+      3430 8737 3430 8732 3430 8731 3430 8730
+      3399 8729
+
+
+$$
+
+87/Grantham
+
+
+
+
+000 
+WGUS84 KBMX 131939
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+239 PM CDT Fri Sep 13 2024
+
+ALC133-132245-
+/O.NEW.KBMX.FA.Y.0114.240913T1939Z-240913T2245Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Winston AL-
+239 PM CDT Fri Sep 13 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 545 PM CDT THIS AFTERNOON...
+
+* WHAT...Small stream flooding caused by excessive rainfall is 
+  expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  county, Winston.
+
+* WHEN...Until 545 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+  Rises in small streams.
+
+* ADDITIONAL DETAILS...
+  - At 239 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause small stream flooding. Between
+    1 and 2 inches of rain have fallen.
+  - Additional rainfall amounts of 1 to 2 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Arley, Addison, Inmanfield, Helicon, Nesmith, Sardis,
+    Moreland, Brushy Lake, Smith Lake, Houston, Addison Municipal
+    Airport, Addison Town Hall, Panther Branch, Bull Branch,
+    Cutoff Branch, Upshaw, Hullett Branch, Mill Branch and Yellow
+    Creek.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+In hilly terrain there are low water crossings which are potentially 
+dangerous in heavy rain. Do not attempt to cross flooded roads. Find 
+an alternate route.
+
+&&
+
+LAT...LON 3430 8732 3430 8731 3430 8729 3430 8726
+      3430 8722 3430 8720 3430 8716 3430 8712
+      3430 8711 3422 8711 3417 8711 3414 8711
+      3413 8711 3408 8711 3407 8711 3407 8730
+
+
+$$
+
+87/Grantham
+
+
+
+
+240 
+WGUS84 KBMX 132144
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+444 PM CDT Fri Sep 13 2024
+
+ALC009-073-127-140045-
+/O.NEW.KBMX.FA.Y.0115.240913T2144Z-240914T0045Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Blount AL-Jefferson AL-Walker AL-
+444 PM CDT Fri Sep 13 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 745 PM CDT THIS EVENING...
+
+* WHAT...Small stream flooding caused by excessive rainfall is 
+  expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  counties, Blount, Jefferson and Walker.
+
+* WHEN...Until 745 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+  Rises in small streams.
+
+* ADDITIONAL DETAILS...
+  - At 444 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause small stream flooding. Between
+    1 and 2 inches of rain have fallen.
+  - Additional rainfall amounts of 1 to 2 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Sumiton, Dora, Warrior, Hayden, Arkadelphia, Blount Springs,
+    Bangor, Burnwell, Rickwood Caverns, Partridge Crossroads,
+    Smoke Rise, Empire and Sayre.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+In hilly terrain there are low water crossings which are potentially 
+dangerous in heavy rain. Do not attempt to cross flooded roads. Find 
+an alternate route.
+
+&&
+
+LAT...LON 3387 8700 3386 8699 3387 8692 3392 8692
+      3392 8689 3393 8689 3393 8686 3395 8684
+      3394 8682 3396 8682 3397 8677 3400 8676
+      3404 8670 3405 8671 3408 8670 3389 8669
+      3383 8680 3368 8699 3368 8711 3372 8714
+
+
+$$
+
+87/Grantham
+
+
+
+
+425 
+WGUS84 KBMX 132256
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+556 PM CDT Fri Sep 13 2024
+
+ALC101-140100-
+/O.NEW.KBMX.FA.Y.0116.240913T2256Z-240914T0100Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Montgomery AL-
+556 PM CDT Fri Sep 13 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 8 PM CDT THIS EVENING...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  county, Montgomery.
+
+* WHEN...Until 800 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 556 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. Minor flooding is ongoing or expected to begin
+    shortly in the advisory area. Between 1 and 3 inches of rain
+    have fallen over a short period of time.
+  - Some locations that will experience flooding include...
+    Southwestern Montgomery, Dannelly Field, Woodcrest and
+    Hunter.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3232 8648 3232 8647 3233 8648 3234 8648
+      3234 8649 3236 8649 3237 8648 3238 8646
+      3239 8646 3240 8646 3241 8641 3236 8636
+      3228 8636 3226 8643 3226 8645 3227 8646
+      3228 8648 3232 8649
+
+
+$$
+
+89^GSatterwhite
+
+
+
+
+352 
+WGUS84 KBMX 132257
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+557 PM CDT Fri Sep 13 2024
+
+ALC005-011-140100-
+/O.NEW.KBMX.FA.Y.0117.240913T2257Z-240914T0100Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Barbour AL-Bullock AL-
+557 PM CDT Fri Sep 13 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 8 PM CDT THIS EVENING...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  counties, Barbour and Bullock.
+
+* WHEN...Until 800 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 557 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. Minor flooding is ongoing or expected to begin
+    shortly in the advisory area. Between 1 and 3 inches of rain
+    have fallen.
+  - Additional rainfall amounts up to 1 inch are expected over
+    the area. This additional rain will result in minor flooding.
+  - Some locations that will experience flooding include...
+    Union Springs, Midway, Aberfoil, Spring Hill, Beans
+    Crossroads, Three Notch and High Ridge.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3205 8589 3206 8593 3220 8547 3219 8543
+      3215 8543 3214 8533 3205 8527 3197 8588
+
+
+$$
+
+75/Linhares
+
+
+
+
+720 
+WGUS84 KBMX 132316
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+616 PM CDT Fri Sep 13 2024
+
+ALC101-132326-
+/O.CAN.KBMX.FA.Y.0116.000000T0000Z-240914T0100Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Montgomery AL-
+616 PM CDT Fri Sep 13 2024
+
+...FLOOD ADVISORY HAS BEEN REPLACED WITH A FLASH FLOOD WARNING...
+
+The Flood Advisory is replaced by a Flash Flood Warning for a 
+portion of central Alabama, including the following county, 
+Montgomery.
+
+The threat of flooding continues and a Flash Flood Warning is now in 
+effect. Please refer to that bulletin for more information.
+
+&&
+
+LAT...LON 3232 8648 3232 8647 3233 8648 3234 8648
+      3234 8649 3236 8649 3237 8648 3238 8646
+      3239 8646 3240 8646 3241 8641 3236 8636
+      3228 8636 3226 8643 3226 8645 3227 8646
+      3228 8648 3232 8649
+
+
+$$
+
+89^GSatterwhite
+
+
+
+
+622 
+WGUS84 KBMX 132359
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+659 PM CDT Fri Sep 13 2024
+
+ALC007-105-140300-
+/O.NEW.KBMX.FA.Y.0118.240913T2359Z-240914T0300Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Bibb AL-Perry AL-
+659 PM CDT Fri Sep 13 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 10 PM CDT THIS EVENING...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  counties, Bibb and Perry.
+
+* WHEN...Until 1000 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 659 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. Minor flooding is ongoing or expected to begin
+    shortly in the advisory area. Between 1 and 3 inches of rain
+    have fallen.
+  - Some locations that will experience flooding include...
+    Brent, Centreville, West Centreville, Eoline, Heiberger,
+    Ellards, Bibb County Airport and Sprott.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3302 8725 3308 8718 3307 8710 3305 8703
+      3288 8706 3274 8715 3267 8722 3270 8733
+      3278 8736 3295 8731
+
+
+$$
+
+89^GSatterwhite
+
+
+
+
+857 
+WGUS84 KBMX 140048
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+748 PM CDT Fri Sep 13 2024
+
+ALC009-140400-
+/O.NEW.KBMX.FA.Y.0119.240914T0048Z-240914T0400Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Blount AL-
+748 PM CDT Fri Sep 13 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 11 PM CDT THIS EVENING...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  county, Blount.
+
+* WHEN...Until 1100 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 748 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. Minor flooding is ongoing or expected to begin
+    shortly in the advisory area. Between 1 and 3 inches of rain
+    have fallen.
+  - Some locations that will experience flooding include...
+    Blountsville, Cleveland, Fairview, Nectar, Rosa, Fowler
+    Spring, Chamblees Mill and Easley.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3409 8667 3409 8666 3410 8665 3412 8662
+      3411 8661 3412 8660 3413 8660 3415 8657
+      3396 8651 3393 8661 3395 8669 3406 8670
+      3405 8669 3405 8668 3408 8670 3408 8669
+
+
+$$
+
+89^GSatterwhite
+
+
+
+
+135 
+WGUS84 KBMX 140151
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+851 PM CDT Fri Sep 13 2024
+
+ALC021-047-105-140345-
+/O.NEW.KBMX.FA.Y.0120.240914T0151Z-240914T0345Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Chilton AL-Dallas AL-Perry AL-
+851 PM CDT Fri Sep 13 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 1045 PM CDT THIS EVENING...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  counties, Chilton, Dallas and Perry.
+
+* WHEN...Until 1045 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 851 PM CDT, Doppler radar indicated torrential rain due to
+    thunderstorms. Minor flooding is ongoing or expected to begin
+    shortly in the advisory area. Between 1 and 3 inches of rain
+    have fallen.
+  - Some locations that will experience flooding include...
+    Selma, Valley Grande, Selmont-West Selmont, Maplesville,
+    Orrville, Potter Station, Dallas County Horse Arena, Memorial
+    Stadium, Old Cahaba Park, Paul M Grist State Park, Dallas
+    Lake, Parnell, Dannelly Reservoir, Selma University,
+    Summerfield, Skyharbor Airport, Edmund Pettus Bridge, Suttle,
+    Barrett Creek and Selma Drag Strip.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3284 8710 3284 8691 3266 8686 3266 8692
+      3258 8690 3254 8690 3205 8707 3205 8718
+      3209 8719 3210 8722 3212 8724 3212 8726
+      3214 8725 3214 8728 3220 8733 3267 8722
+
+
+$$
+
+75/Linhares
+
+
+

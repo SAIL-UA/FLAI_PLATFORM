@@ -146,11 +146,17 @@ bulletins, state, wording = [], {}, {}
 for path in sorted(glob.glob(os.path.join(RAW, "nhc", "*.txt")) + glob.glob(os.path.join(RAW, "nws", "*.txt"))):
     rel = os.path.relpath(path, RAW)
     kind = "NHC_PUBLIC_ADVISORY" if rel.startswith("nhc/") else {"FFA": "NWS_FLOOD_WATCH", "HLS": "NWS_HURRICANE_LOCAL_STATEMENT",
-           "AFD": "NWS_AREA_FORECAST_DISCUSSION", "HWO": "NWS_HAZARDOUS_WEATHER_OUTLOOK"}[os.path.basename(path)[:3]]
+           "AFD": "NWS_AREA_FORECAST_DISCUSSION", "HWO": "NWS_HAZARDOUS_WEATHER_OUTLOOK",
+           "FFW": "NWS_FLASH_FLOOD_WARNING", "FFS": "NWS_FLASH_FLOOD_STATEMENT", "FLW": "NWS_FLOOD_WARNING",
+           "FLS": "NWS_FLOOD_STATEMENT"}[os.path.basename(path)[:3]]
     office = "NHC" if rel.startswith("nhc/") else os.path.basename(path)[3:6]
     for t, prod in sorted(products(path)):
-        bulletins.append({"event_id": EVENT_ID, "product_type": kind, "office": office, "issued_utc": iso(t),
-                          "source_file": "raw/" + rel, "text": prod})
+        same = [b for b in bulletins if (b["product_type"], b["office"], b["issued_utc"]) == (kind, office, iso(t))]
+        if same:   # two products in the same minute (e.g. two FFS): one row, both texts (the table key is per minute)
+            same[0]["text"] += "\n\n" + prod
+        else:
+            bulletins.append({"event_id": EVENT_ID, "product_type": kind, "office": office, "issued_utc": iso(t),
+                              "source_file": "raw/" + rel, "text": prod})
         if kind != "NWS_FLOOD_WATCH" or t > DECISION:
             continue
         for seg in prod.split("$$"):

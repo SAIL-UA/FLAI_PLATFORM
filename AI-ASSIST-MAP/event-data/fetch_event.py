@@ -7,7 +7,8 @@ Usage (from AI-ASSIST-MAP/):
 cases.json lists each event: id, name, decision_time_utc, window_hours, offices, optional nhc_pil, note.
 Writes event-data/<id>/case.json and raw/ in the same layout as isaias_2026/raw/, plus catalog_raw.csv.
 Only products issued at or before the decision time are kept, so the folder cannot leak later information.
-Sources: Iowa Environmental Mesonet archives of NWS text products, WPC outlooks and NWS river forecasts.
+Sources: Iowa Environmental Mesonet archives of NWS text products (Flood Watches FFA, flash flood warnings FFW and
+statements FFS, flood warnings FLW and statements FLS, latest AFD), WPC outlooks and NWS river forecasts.
 Gauge metadata (flood stages) and forecast zones are copied from isaias_2026/raw (static reference data).
 Needs `pip install pyshp` for the WPC shapefile; everything else is the standard library.
 """
@@ -94,7 +95,8 @@ def main(cases_path, eid):
                         "retrieved_utc": NOW})
 
     for office in case["offices"]:
-        for prefix, latest in (("FFA", False), ("AFD", True)):
+        # watches, warnings and statements: every issuance (the as-of layer picks the latest per event); AFD: latest only
+        for prefix, latest in (("FFA", False), ("FFW", False), ("FFS", False), ("FLW", False), ("FLS", False), ("AFD", True)):
             url, prods = afos(prefix + office, decision, latest)
             if prods:
                 rel = f"nws/{prefix}{office}.txt"
