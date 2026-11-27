@@ -1187,6 +1187,13 @@ def generate_llm_answer(user_query, filtered_context, openai_api_key, query_unit
 
         # Prepare the context as a formatted string
         context_str = json.dumps(filtered_context['filtered_data'], indent=2)
+        # standard NWS/CDC public guidance (guidance/guidance.json) for questions about warnings, actions or messaging
+        if re.search(r"warn|watch|safe|evacuat|public|brief|action|disab|transport|vehicle|shelter|flash flood guidance|FFG",
+                     user_query, re.I):
+            gpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), "guidance", "guidance.json")
+            if os.path.exists(gpath):
+                context_str += ("\n\ngeneral_guidance (standard public guidance pages, current versions; methodological "
+                                "support, not event-specific facts):\n" + json.dumps(json.load(open(gpath)), indent=1))
 
         # Build formatting instructions based on query_unit
         if query_unit == 'hours':
@@ -1278,7 +1285,9 @@ of a given length, a visual plan), provide every one of them in full after or in
 Fill each requested field from the data. Compute derived values the request asks for (differences, ages or minutes
 from the decision time, 90% intervals as value +/- margin of error, unit conversions at 25.4 mm per inch, rates over a
 stated interval) and show the arithmetic briefly; use null only when the data cannot support the value. Quote
-identifiers, tags and times exactly as the products give them.
+identifiers, tags and times exactly as the products give them, in the format the request asks for: a four-digit
+event number is the bare `event_number` ("0067"); a full event ID is the VTEC form ("KBMX.FL.W.0067"). A field that
+counts something is a number (0 when none), not true/false. Flood categories are plain words: minor, moderate, major.
 
 When presenting critical infrastructure information, ALWAYS include the full location details for each facility: name, street address, and city (e.g., "Fairhope Police Department at 107 North Section Street, Fairhope"). This helps users identify the exact facility and its location. If the address field is missing or empty for a record, just mention the name and city.
 
@@ -1323,8 +1332,9 @@ should know and do, consistent with the official products, and point coastal res
 Only entries with status "in_effect" are current: report them from their latest product (tags such as RADAR INDICATED
 or FLASH FLOOD DAMAGE THREAT, rain already fallen, additional rain possible, river stage and forecast) and give the
 minutes remaining. "superseded_products" are earlier versions of the same warning, useful only to say what changed.
-Entries with status "expired" or "cancelled" are NOT current warnings: mention them only as ended, and never present
-their reports as new. A warning's end time is the product's scheduled end, not proof that flooding ends then."""
+`ended_warnings` lists warnings and advisories that expired or were cancelled before the decision time, with
+hours_since_end: they are NOT current warnings; name them as ended (with event ID and age) when the request asks
+about expired or superseded products, and never present their reports as new. A warning's end time is the product's scheduled end, not proof that flooding ends then."""
 
         answer_model = os.getenv("FLAI_ANSWER_MODEL", "gpt-5.5")   # gpt-4o scored 65% vs 95% on the Shenglin cases
         response = client.chat.completions.create(
@@ -1336,6 +1346,9 @@ their reports as new. A warning's end time is the product's scheduled end, not p
             **({"temperature": 0.1} if answer_model.startswith("gpt-4") else {}),   # reasoning models take no temperature
         )
 
+        u = response.usage
+        print(f"ANSWER_USAGE {json.dumps({'model': answer_model, 'prompt_tokens': u.prompt_tokens, 'completion_tokens': u.completion_tokens})}",
+              file=sys.stderr)
         return response.choices[0].message.content
 
     except Exception as e:

@@ -31,6 +31,9 @@ def test_birmingham_current_superseded_expired():
     first = cur["superseded_products"][0]
     assert first["vtec_action"] == "NEW" and first["issued_utc"] == "2021-10-07T00:17:00+00:00"
     assert first["additional_rain_possible_in"] == [1, 3]
+    split = as_of._split_warnings(list(w.values()))
+    assert "KBMX.FF.W.0060" in [x["event"] for x in split["ended_warnings"]]
+    assert all(x["status"] in ("in_effect", "not_yet_in_effect") for x in split["flood_warnings"])
     old = w["KBMX.FF.W.0060"]
     assert old["status"] == "expired" and old["hours_since_end"] == 19.5 and "latest_product_text" not in old
 
@@ -51,6 +54,7 @@ def test_selma_river_statement():
     assert r["observed_stage_ft"] == 46.1 and r["observed_time_utc"] == "2020-03-06T09:00:00+00:00"   # 3 AM CST
     assert r["flood_stage_ft"] == 45.0 and r["forecast_crest_utc"] == "2020-03-10T05:00:00+00:00"
     assert "51.5 feet" in r["forecast_text"] and len(r["impact_statements"]) == 2
+    assert w["event_number"] == "0067" and r["current_category"] == "minor" and r["forecast_category"] == "moderate"
     prev = w["superseded_products"][-1]
     assert prev["issued_utc"] == "2020-03-06T05:26:00+00:00" and prev["river"]["observed_stage_ft"] == 44.7
     assert prev["river"]["observed_time_utc"] == "2020-03-06T04:00:00+00:00"

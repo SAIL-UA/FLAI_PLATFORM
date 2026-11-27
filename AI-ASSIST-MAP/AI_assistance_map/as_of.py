@@ -164,7 +164,7 @@ def parse_segment(seg, issued):
         return None
     act, office, phen, sig, etn, b, e = vt.groups()
     t = re.sub(r"\s+", " ", seg)
-    r = {"event": f"{office}.{phen}.{sig}.{etn}", "product": PHEN.get(f"{phen}.{sig}", f"{phen}.{sig}"),
+    r = {"event": f"{office}.{phen}.{sig}.{etn}", "event_number": etn, "product": PHEN.get(f"{phen}.{sig}", f"{phen}.{sig}"),
          "issued_utc": issued, "vtec_action": act, "begin_utc": _vtime(b), "end_utc": _vtime(e),
          "county_fips": _ugc_fips(seg)}
     for tag, val in re.findall(r"^((?:FLASH FLOOD|FLOOD|FLASH FLOOD DAMAGE THREAT|EXPECTED RAINFALL RATE|TORNADO|HAIL|WIND))\.\.\.(.+?)\s*$", seg, re.M):
@@ -205,6 +205,11 @@ def parse_segment(seg, issued):
             m = re.search(pat, t, re.I)
             if m:
                 river[key] = float(m.group(1)) if key == "flood_stage_ft" else m.group(1).strip()
+        cat = river.get("category_text", "")
+        for key, word in (("current_category", "occurring"), ("forecast_category", "forecast")):
+            m = re.search(r"\b(no|minor|moderate|major) flooding is " + word, cat, re.I)
+            if m:
+                river[key] = m.group(1).lower()
         river["impact_statements"] = [m.strip() for m in re.findall(r"impact\.\.\.(.+?)(?=\* |&&|$)", t, re.I)]
         r["river"] = river
     r["text"] = seg.strip()[:3500]
@@ -290,7 +295,7 @@ def summarize_event(prods, decision_time):
     else:
         status = "in_effect"
     mins = lambda a, b: round((a - b).total_seconds() / 60)
-    out = {"event": cur["event"], "product": cur["product"], "status": status,
+    out = {"event": cur["event"], "event_number": cur["event_number"], "product": cur["product"], "status": status,
            "status_note": {"in_effect": "IN EFFECT at the decision time; use the latest product below.",
                            "not_yet_in_effect": "Issued but starts later: " + _iso(cur["begin_utc"] or begin),
                            "expired": "EXPIRED before the decision time: not a current warning; do not present its reports as new.",
@@ -326,6 +331,13 @@ def _watch_dict(w):
             "in_effect_during_window": w[8]}
 
 
+def _split_warnings(ws):
+    ws = sorted(ws, key=lambda w: w["latest_update_utc"], reverse=True)
+    return {"flood_warnings": sorted([w for w in ws if w["status"] in ("in_effect", "not_yet_in_effect")],
+                                     key=lambda w: w["status"] != "in_effect"),
+            "ended_warnings": [w for w in ws if w["status"] in ("expired", "cancelled")]}
+
+
 def county_snapshot(conn, ev, fips):
     """Products in effect for one county at the decision time."""
     dt, we = ev["_decision_time"], ev["_window_end"]
@@ -340,9 +352,8 @@ def county_snapshot(conn, ev, fips):
         "excessive_rainfall_outlooks": sorted(ero, key=lambda x: (x["day"], -ERO_ORDER.get(x["category"], 0))),
         "flood_watches": [_watch_dict(w) for w in watches],
         "river_forecasts": _river_forecasts(conn, ev["event_id"], dt, we, fips),
-        # current warnings first; expired/cancelled ones are kept, labelled, so they are not mistaken for current ones
-        "flood_warnings": sorted(sorted(flood_warnings(conn, ev["event_id"], dt, fips), key=lambda w: w["latest_update_utc"],
-                                        reverse=True), key=lambda w: w["status"] != "in_effect"),
+        # current (and not yet started) warnings; ended ones are listed apart so they are not mistaken for current ones
+        **_split_warnings(flood_warnings(conn, ev["event_id"], dt, fips)),
         "county_population_2022": pop[0][2] if pop else None,
         # NHC, plus the county's own forecast office and any office with a watch for it
         "official_bulletins": _bulletins(conn, ev["event_id"], dt, {w[1] for w in watches} | {COUNTY_CWA.get(fips)}),
