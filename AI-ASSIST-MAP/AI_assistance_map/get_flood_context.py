@@ -783,6 +783,31 @@ def get_svi_data(connection, fips_code, release_year=2022):
         else:
             svi_data["variables"][variable_name] = svi_value
 
+    # counts behind selected indicators, with denominators and margins of error (table added Nov 2026)
+    est = {r[0]: r[1:] for r in execute_query(connection, """
+        SELECT variable, estimate, moe, percent, percent_moe, national_percentile FROM flai.TBLSVICountyEstimate
+        WHERE fips_county_code = %s AND release_year = %s""", params=(fips_code, release_year), fetch=True) or []}
+    if est:
+        n = lambda v: None if v is None else (int(v) if float(v).is_integer() else float(v))
+        hh = est.get("HH", (None,) * 5)
+        out = {"note": f"CDC/ATSDR SVI {release_year} (ACS 2018-2022 5-year estimates). Counts and percents are county "
+                       "estimates; moe is the ACS 90% margin of error, so the 90% interval is percent +/- percent_moe "
+                       "(percentage points). national_percentile_rank is the rank among all United States counties "
+                       "(0 to 1), not a share of people. Do not add households and people together."}
+        if "NOVEH" in est:
+            e = est["NOVEH"]
+            out["no_vehicle"] = {"households_without_vehicle": n(e[0]), "households_without_vehicle_moe": n(e[1]),
+                                 "denominator": "occupied housing units (households)", "total_households": n(hh[0]),
+                                 "total_households_moe": n(hh[1]), "percent_of_households": n(e[2]),
+                                 "percent_moe_points": n(e[3]), "national_percentile_rank": n(e[4])}
+        if "DISABL" in est:
+            e = est["DISABL"]
+            out["disability"] = {"people_with_disability": n(e[0]), "people_with_disability_moe": n(e[1]),
+                                 "denominator": "civilian noninstitutionalized population (count not in the SVI file; "
+                                                "not total population)", "percent_of_denominator": n(e[2]),
+                                 "percent_moe_points": n(e[3]), "national_percentile_rank": n(e[4])}
+        svi_data["county_estimates"] = out
+        svi_data["overall_ranking_note"] = "overall_ranking.national is the RPL_THEMES rank among United States counties; .state among Alabama counties."
     return svi_data
 
 
@@ -1205,7 +1230,7 @@ Always include both precipitation probability AND precipitation amount (in inche
 - Real-time NOAA 5-Day Flood Inundation Predictions (Active flooding and at-risk rivers)
 - Precipitation forecasts and historical data with temperature information
 - Historical flood events with locations and dates
-- Social Vulnerability Index (SVI) data indicating community risk factors (CDC SVI 2022 percentile ranks among Alabama's 67 counties, 0 to 1, for variables like poverty, disability, no vehicle access, mobile homes, etc.). A percentile rank is NOT a percentage of residents: 0.97 means the county ranks above 97% of Alabama counties, not that 97% of people have that characteristic. The data does not include the actual shares of residents.
+- Social Vulnerability Index (SVI) data indicating community risk factors (CDC SVI 2022 percentile ranks among Alabama's 67 counties, 0 to 1, for variables like poverty, disability, no vehicle access, mobile homes, etc.). A percentile rank is NOT a percentage of residents: 0.97 means the county ranks above 97% of Alabama counties, not that 97% of people have that characteristic. Only `county_estimates` (when present) gives actual counts and shares, with their denominators, ACS margins of error and national county percentile ranks (among all US counties); report those with the denominator and the margin of error.
 - Critical infrastructure data (hospitals, schools, police stations, shelters, etc. — each record includes name, category, street address, and city)
 - County-level geographic information
 - County-level terrestrial elevation statistics (mean, median, min, max, standard deviation in feet above sea level)

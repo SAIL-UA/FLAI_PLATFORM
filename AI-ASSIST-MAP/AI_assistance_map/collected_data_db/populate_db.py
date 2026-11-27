@@ -601,6 +601,27 @@ def refresh_county_svi_and_population(conn, geojson_file_path, release_year=2022
     print(f"County SVI ranks refreshed on {n} rows; county population set.")
 
 
+def populate_svi_county_estimates(conn, geojson_file_path, release_year=2022):
+    """Counts, MOEs, percents and national county ranks for households, no-vehicle households and disability
+    (written by svi-data/build_svi_2022.py from CDC's US county file)."""
+    n = 0
+    for f in json.load(open(geojson_file_path))["features"]:
+        p = f["properties"]
+        for v in ("HH", "NOVEH", "DISABL"):
+            if p.get("E_" + v) is None:
+                continue
+            n += execute_query(conn, """
+                INSERT INTO flai.TBLSVICountyEstimate (fips_county_code, release_year, variable, estimate, moe, percent,
+                    percent_moe, national_percentile, state_percentile)
+                VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
+                ON CONFLICT (fips_county_code, release_year, variable) DO UPDATE SET estimate = EXCLUDED.estimate,
+                    moe = EXCLUDED.moe, percent = EXCLUDED.percent, percent_moe = EXCLUDED.percent_moe,
+                    national_percentile = EXCLUDED.national_percentile, state_percentile = EXCLUDED.state_percentile;
+            """, (p["FIPS"], release_year, v, p["E_" + v], p.get("M_" + v), p.get("EP_" + v), p.get("MP_" + v),
+                  p.get(f"EPL_{v}_national"), p.get(f"EPL_{v}_state"))) or 0
+    print(f"County SVI estimates upserted: {n}")
+
+
 def _num(v):
     try:
         f = float(v)
@@ -704,6 +725,7 @@ if __name__ == "__main__":
             if os.path.exists(os.path.join(event_dir, "event.json")):
                 populate_event(conn, event_dir)
         refresh_county_svi_and_population(conn, "alabama_svi_tracts_master.geojson", 2022)
+        populate_svi_county_estimates(conn, "alabama_svi_tracts_master.geojson", 2022)
         populate_river_forecast_history(conn, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results", "river-forecast-history"))
 
         # Re-run precipitation with map root data (has ON CONFLICT UPDATE)

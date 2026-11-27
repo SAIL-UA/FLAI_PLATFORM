@@ -341,8 +341,8 @@ def county_snapshot(conn, ev, fips):
         "flood_watches": [_watch_dict(w) for w in watches],
         "river_forecasts": _river_forecasts(conn, ev["event_id"], dt, we, fips),
         # current warnings first; expired/cancelled ones are kept, labelled, so they are not mistaken for current ones
-        "flood_warnings": sorted(flood_warnings(conn, ev["event_id"], dt, fips),
-                                 key=lambda w: (w["status"] != "in_effect", -dt.datetime.fromisoformat(w["latest_update_utc"]).timestamp())),
+        "flood_warnings": sorted(sorted(flood_warnings(conn, ev["event_id"], dt, fips), key=lambda w: w["latest_update_utc"],
+                                        reverse=True), key=lambda w: w["status"] != "in_effect"),
         "county_population_2022": pop[0][2] if pop else None,
         # NHC, plus the county's own forecast office and any office with a watch for it
         "official_bulletins": _bulletins(conn, ev["event_id"], dt, {w[1] for w in watches} | {COUNTY_CWA.get(fips)}),

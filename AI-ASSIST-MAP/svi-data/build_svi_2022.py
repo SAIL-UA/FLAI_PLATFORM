@@ -15,8 +15,9 @@ Writes:
       geometry as before, with RPL_THEMES_national now taken from the US county file. Fix of Nov 11, 2026:
       the old national column matched CDC for only 16 of 67 counties and was uncorrelated with the state
       ranks (rank correlation 0.04; CDC's own state and national ranks correlate at 0.98). The state columns
-      were already correct (67 of 67 match). Adds E_TOTPOP (2022 population, ACS 2018-2022) and the national
-      theme ranks. The same file is written to AI_assistance_map/collected_data_db/ for the database loader.
+      were already correct (67 of 67 match). Adds E_TOTPOP (2022 population, ACS 2018-2022), the national
+      theme ranks, and for households (HH), no-vehicle households (NOVEH) and people with a disability (DISABL)
+      the estimate E_, margin of error M_, percent EP_, percent MOE MP_ and national county rank EPL_*_national. The same file is written to AI_assistance_map/collected_data_db/ for the database loader.
   census-data/alabama_tracts_2022.geojson: 1,436 tract polygons with population and SVI (state and national).
 """
 import csv, io, json, os, zipfile
@@ -48,6 +49,12 @@ for f in layer["features"]:
     for t in (1, 2, 3, 4):
         p[f"RPL_THEME{t}_national"] = num(u[f"RPL_THEME{t}"])
     p["E_TOTPOP"] = int(s["E_TOTPOP"])
+    # counts, shares and their ACS margins of error (90%), plus the national county percentile ranks, from the US file
+    for v in ("HH", "NOVEH", "DISABL"):
+        for pre in ("E_", "M_") + (("EP_", "MP_") if v != "HH" else ()):
+            p[pre + v] = num(u[pre + v])
+        if v != "HH":
+            p[f"EPL_{v}_national"] = num(u["EPL_" + v])
     p["SVI_RELEASE"] = 2022
     p["SVI_SOURCE"] = "CDC/ATSDR SVI 2022, state (Alabama_county.csv) and US (SVI_2022_US_county.csv) county files"
 for out in (path, os.path.join(ROOT, "AI_assistance_map", "collected_data_db", "alabama_svi_tracts_master.geojson")):

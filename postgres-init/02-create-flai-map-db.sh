@@ -285,6 +285,21 @@ CREATE TABLE IF NOT EXISTS flai.TBLTract (
 CREATE INDEX IF NOT EXISTS tbltract_gix ON flai.TBLTract USING GIST (geometry);
 CREATE INDEX IF NOT EXISTS tbltract_county_idx ON flai.TBLTract(fips_county_code);
 
+-- County SVI estimates behind selected indicators (added Nov 2026): ACS 2018-2022 count, 90% margin of error,
+-- percent of the indicator's own denominator, its MOE in percentage points, and the national county percentile rank
+CREATE TABLE IF NOT EXISTS flai.TBLSVICountyEstimate (
+  fips_county_code    CHAR(5) NOT NULL,
+  release_year        INTEGER NOT NULL,
+  variable            TEXT NOT NULL,      -- HH, NOVEH, DISABL (CDC SVI variable stems)
+  estimate            NUMERIC,
+  moe                 NUMERIC,
+  percent             NUMERIC,
+  percent_moe         NUMERIC,
+  national_percentile NUMERIC,
+  state_percentile    NUMERIC,
+  PRIMARY KEY (fips_county_code, release_year, variable)
+);
+
 -- County population (2022), from the CDC SVI county file
 ALTER TABLE flai.TCLCounties ADD COLUMN IF NOT EXISTS population_2022 INTEGER;
 
