@@ -283,6 +283,10 @@ def extract_locations(user_input, openai_api_key):
         - User query: 'I want to know the elevation of the Eiffel Tower and the weather in Rome.'
         - Correct output: {{"result": ["Eiffel Tower, Paris", "Rome"]}}
 
+        Example 3 (an area named as parts of several counties: one string per county):
+        - User query: 'the warning area in Jefferson and northwestern Shelby counties, Alabama'
+        - Correct output: {{"result": ["Jefferson County, Alabama", "Shelby County, Alabama"]}}
+
         Now, process the following query:
         User query: '{user_input}'
         """
@@ -1263,6 +1267,19 @@ Source attribution rules:
 
 When SVI data is available and the user's query explicitly references a demographic or socioeconomic characteristic (e.g., "zero-vehicle households", "elderly populations", "poverty"), ALWAYS cite the specific SVI variable values and percentile rankings in your answer. For example: "Dallas County has a No Vehicle SVI percentile rank of 0.44 among Alabama counties, so its share of households without a vehicle is near the middle of the state." Never restate a percentile rank as a percentage of people (wrong: "44% of households have no vehicle").
 
+Base flood elevation: `base_flood_elevation` lists FEMA cross-sections on the nearest streams, not a determination for
+the queried site. Never compare a site's ground elevation (elevation_ft or county statistics) with a cross-section BFE
+to conclude the site is above the BFE, outside the floodplain or safe: the cross-section may be on another stream and
+the numbers are not a site survey. Say such a clearance is not established by the data unless a flood zone record for
+the site itself says so. Likewise a river stage is a gauge reading, not water depth at a property.
+
+Requested outputs: if the user asks for specific named outputs (files such as assessment.json, JSON fields, a story
+of a given length, a visual plan), provide every one of them in full after or instead of the narrative framework.
+Fill each requested field from the data. Compute derived values the request asks for (differences, ages or minutes
+from the decision time, 90% intervals as value +/- margin of error, unit conversions at 25.4 mm per inch, rates over a
+stated interval) and show the arithmetic briefly; use null only when the data cannot support the value. Quote
+identifiers, tags and times exactly as the products give them.
+
 When presenting critical infrastructure information, ALWAYS include the full location details for each facility: name, street address, and city (e.g., "Fairhope Police Department at 107 North Section Street, Fairhope"). This helps users identify the exact facility and its location. If the address field is missing or empty for a record, just mention the name and city.
 
 When address-level elevation data is available (look for 'elevation_ft' fields in input_location and/or critical_infrastructure records), use it to make specific comparisons. Compare each point's elevation against the county-level statistics to determine if it is in a low-lying area (e.g., "Hospital X at 45ft is below the county median of 71ft"). If elevation_ft is null for some records, note that elevation could not be determined for those locations.
@@ -1309,13 +1326,14 @@ minutes remaining. "superseded_products" are earlier versions of the same warnin
 Entries with status "expired" or "cancelled" are NOT current warnings: mention them only as ended, and never present
 their reports as new. A warning's end time is the product's scheduled end, not proof that flooding ends then."""
 
+        answer_model = os.getenv("FLAI_ANSWER_MODEL", "gpt-4o")
         response = client.chat.completions.create(
-            model="gpt-4o",
+            model=answer_model,
             messages=[
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt}
             ],
-            temperature=0.1,
+            **({"temperature": 0.1} if answer_model.startswith("gpt-4") else {}),   # reasoning models take no temperature
         )
 
         return response.choices[0].message.content
