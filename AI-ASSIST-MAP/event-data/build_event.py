@@ -1,10 +1,9 @@
-"""Build the FLAI event layers for Hurricane Isaias (event id: isaias_2026) from the official products as issued.
+"""Build the FLAI event layers for one frozen event case from the official products as issued.
 
 Usage (from AI-ASSIST-MAP/):
-    python3 event-data/build_event_isaias_2026.py [--fetch-datums]
+    python3 event-data/build_event.py --event <event_id> [--fetch-datums]
 
-Inputs (all in event-data/isaias_2026/raw/, copied unchanged from the public archives listed in
-event-data/isaias_2026/catalog.csv):
+Inputs (all in event-data/<event_id>/raw/, written by fetch_event.py and listed in catalog_raw.csv):
     nhc/   NHC public advisory 9A
     nws/   NWS Flood Watches (FFA) and hurricane local statements (HLS) for Mobile, Tallahassee,
            Birmingham and Huntsville; nws/zones/forecast_zones_AL.json to decode watch zones
@@ -12,7 +11,7 @@ event-data/isaias_2026/catalog.csv):
     rivers/forecasts/  NWS river forecasts (HML), every issuance up to the decision time
     rivers/gauges/     NWPS gauge records with flood stages
 
-Outputs (event-data/isaias_2026/):
+Outputs (event-data/<event_id>/):
     event.json                 event id, name, decision time, forecast window, layer list
     ero_outlooks.geojson       outlook polygons in effect at the decision time, with issue and valid times
     flood_watches.geojson      one county polygon per watch (office, event number, start, end, issue time,
@@ -23,22 +22,21 @@ Outputs (event-data/isaias_2026/):
     river_forecasts.csv        every forecast point of every issuance, duplicates removed
 
 Times are UTC. Everything is computed from the raw files; nothing is typed in by hand.
-The same raw files are the evidence archive of the Terminal-Bench-Science task built on FLAI.
 """
 import csv, datetime as dt, glob, json, os, re, sys, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MAP_ROOT = os.path.dirname(HERE)
-# --event <id> builds event-data/<id>/ from its case.json (written by fetch_event.py); default is Isaias.
-EVENT_ID = sys.argv[sys.argv.index("--event") + 1] if "--event" in sys.argv else "isaias_2026"
+# --event <id> builds event-data/<id>/ from its case.json (written by fetch_event.py).
+if "--event" not in sys.argv:
+    sys.exit("usage: build_event.py --event <event_id> [--fetch-datums]")
+EVENT_ID = sys.argv[sys.argv.index("--event") + 1]
 EV = os.path.join(HERE, EVENT_ID)
 RAW = os.path.join(EV, "raw")
-CASE = json.load(open(os.path.join(EV, "case.json"))) if os.path.exists(os.path.join(EV, "case.json")) else {
-    "name": "Hurricane Isaias rainfall flooding, Alabama", "decision_time_utc": "2026-10-09T00:00Z", "window_hours": 48,
-    "note": "Products issued at or before the decision time: the forecast picture at 7 p.m. CDT Thursday, October 8, 2026."}
+CASE = json.load(open(os.path.join(EV, "case.json")))
 DECISION = dt.datetime.strptime(CASE["decision_time_utc"], "%Y-%m-%dT%H:%MZ").replace(tzinfo=dt.timezone.utc)
 WINDOW_END = DECISION + dt.timedelta(hours=CASE["window_hours"])
-# lock-and-dam gauges report "Tailwater"; flood stages there refer to it. Isaias (Terminal-Bench evidence) keeps Stage only.
+# lock-and-dam gauges report "Tailwater"; flood stages there refer to it. Without tailwater_as_stage only Stage is read.
 STAGE_NAMES = ("Stage", "Tailwater") if CASE.get("tailwater_as_stage") else ("Stage",)
 CATS = ["NONE", "MRGL", "SLGT", "MDT", "HIGH"]
 

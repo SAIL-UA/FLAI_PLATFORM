@@ -1,6 +1,6 @@
 """As-of mode: answer as of a past decision time from a frozen event case (flai.TBLEvent* tables).
 
-Turned on with the env var FLAI_AS_OF_EVENT=<event_id> (e.g. isaias_2026). Then get_flood_context.py
+Turned on with the env var FLAI_AS_OF_EVENT=<event_id> (e.g. dallas_ffw_2024_09). Then get_flood_context.py
 skips the live Google forecast and NOAA calls, drops history dated after the decision time, and attaches
 the products that were in effect at the decision time instead. Nothing issued after it is returned.
 """

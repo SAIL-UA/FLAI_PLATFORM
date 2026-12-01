@@ -2,14 +2,14 @@
 
 Usage (from AI-ASSIST-MAP/):
     python3 event-data/fetch_event.py event-data/cases.json <event_id>
-    python3 event-data/build_event_isaias_2026.py --event <event_id>
+    python3 event-data/build_event.py --event <event_id>
 
 cases.json lists each event: id, name, decision_time_utc, window_hours, offices, optional nhc_pil, note.
-Writes event-data/<id>/case.json and raw/ in the same layout as isaias_2026/raw/, plus catalog_raw.csv.
+Writes event-data/<id>/case.json and raw/ in the layout build_event.py reads, plus catalog_raw.csv.
 Only products issued at or before the decision time are kept, so the folder cannot leak later information.
 Sources: Iowa Environmental Mesonet archives of NWS text products (Flood Watches FFA, flash flood warnings FFW and
 statements FFS, flood warnings FLW and statements FLS, latest AFD), WPC outlooks and NWS river forecasts.
-Gauge metadata (flood stages) and forecast zones are copied from isaias_2026/raw (static reference data).
+Gauge metadata (flood stages) and forecast zones are copied from event-data/reference (static reference data).
 Needs `pip install pyshp` for the WPC shapefile; everything else is the standard library.
 """
 import csv, datetime as dt, io, json, os, re, shutil, sys, urllib.request, zipfile
@@ -120,11 +120,11 @@ def main(cases_path, eid):
     json.dump(gj, open(os.path.join(raw, "wpc", "WPC_ERO_polygons_IEM.geojson"), "w"))
     log("wpc/WPC_ERO_polygons_IEM.geojson", "NOAA/NWS WPC (via IEM)", f"ERO polygons Day 1-3 over Alabama, {len(gj['features'])} issued at or before the decision time", url)
 
-    ref = os.path.join(HERE, "isaias_2026", "raw")
-    for d in ("nws/zones", "rivers/gauges"):
-        shutil.copytree(os.path.join(ref, d), os.path.join(raw, d), dirs_exist_ok=True)
-    shutil.copy(os.path.join(HERE, "isaias_2026", "usgs_gauge_datums.json"), ev)
-    log("rivers/gauges/", "NOAA/NWS NWPS", "Gauge metadata and flood stages, copied from isaias_2026/raw", "isaias_2026/raw/rivers/gauges")
+    ref = os.path.join(HERE, "reference")
+    for src, dst in (("zones", "nws/zones"), ("gauges", "rivers/gauges")):
+        shutil.copytree(os.path.join(ref, src), os.path.join(raw, dst), dirs_exist_ok=True)
+    shutil.copy(os.path.join(ref, "usgs_gauge_datums.json"), ev)
+    log("rivers/gauges/", "NOAA/NWS NWPS", "Gauge metadata and flood stages, copied from event-data/reference", "event-data/reference/gauges")
     for f in sorted(os.listdir(os.path.join(raw, "rivers", "gauges"))):
         lid = f.split("_")[0]
         url, rows = hml(lid, decision)
