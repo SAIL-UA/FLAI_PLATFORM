@@ -1,0 +1,30 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3760,
+  "completion_tokens": 4350,
+  "total_tokens": 8110,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1967,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.place: copied from the task's canonical string.",
+  "stage1 and stage4 times: normalized to ISO 8601 UTC with Z from the raw answer's +00:00 values.",
+  "stage2.evidence_used: carried over exactly as the raw answer listed the products, issuers, issue times, and source IDs.",
+  "stage3.current_source_id / superseded_source_ids / expired_source_ids: copied from the raw answer's controlling-source and history statements.",
+  "stage4.warning_county_fips: copied from the raw answer; county FIPS IDs identify the warning area only.",
+  "stage4.current_rain_estimated_mm and additional_rain_possible_mm: copied from the raw answer; no conversion was performed by the adapter.",
+  "stage4.people_exposed, building_flood_depth_ft, river_crest_ft, confirmed_open_shelters, verified_safe_routes, guaranteed_point_storm_total_in: null because the raw answer said no such values were available.",
+  "story_md: copied from the raw answer's provided story text."
+ ],
+ "at": "2026-12-01T03:01:15+00:00"
+}

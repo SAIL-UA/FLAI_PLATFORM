@@ -1,0 +1,8 @@
+{
+  "producer": "CURATED_REFERENCE",
+  "run_type": "REFERENCE_SELFTEST",
+  "case_id": "case_9",
+  "case_version": "1.0",
+  "renderer": "cases_new/build_visuals.py (SVG text layout; PNG by Playwright Chromium)",
+  "notes": "Deterministic reference exemplar for verifier and judge calibration; not an execution or result of FLAI or RiskScribe."
+}

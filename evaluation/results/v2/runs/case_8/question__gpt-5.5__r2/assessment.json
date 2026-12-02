@@ -1,0 +1,86 @@
+{
+ "case_id": "case_8",
+ "stage1": {
+  "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z",
+  "window_end_utc": "2025-04-06T15:45:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham AL (KBMX)",
+    "issue_time_utc": "2025-04-06T11:14:00Z",
+    "product": "Flash Flood Warning",
+    "event_id": "KBMX.FF.W.0009"
+   },
+   {
+    "issuer": "NWS Birmingham AL (KBMX)",
+    "issue_time_utc": "2025-04-06T13:37:00Z",
+    "product": "Flood Advisory replacing/canceling the Tuscaloosa Flash Flood Warning",
+    "event_id": "KBMX.FA.Y.0029; KBMX.FF.W.0009"
+   },
+   {
+    "issuer": "NWS Birmingham AL (KBMX)",
+    "issue_time_utc": "2025-04-06T09:58:00Z",
+    "product": "Flood Watch continuation",
+    "event_id": "KBMX.FA.A.0003"
+   },
+   {
+    "issuer": "NWS Birmingham AL (KBMX)",
+    "issue_time_utc": "2025-04-06T12:42:00Z",
+    "product": "Flash Flood Warning in effect for other counties",
+    "event_id": "KBMX.FF.W.0010"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "At the 8:45 a.m. CDT decision time, the latest Flash Flood Warning that had covered Tuscaloosa County was not in effect; it had been canceled by the 8:37 a.m. CDT NWS Birmingham product.",
+   "The canceled warning was replaced by Flood Advisory KBMX.FA.Y.0029 for Tuscaloosa County, valid until 10:45 a.m. CDT.",
+   "A Flood Watch, KBMX.FA.A.0003, also remained in effect for Tuscaloosa County at the decision time.",
+   "A separate Flash Flood Warning was in effect elsewhere in the Birmingham CWA, but it did not cover Tuscaloosa County."
+  ],
+  "most_recent_ffw_event_id": "KBMX.FF.W.0009",
+  "ffw_cancelled_utc": "2025-04-06T13:37:00Z",
+  "ffw_original_end_utc": "2025-04-06T14:15:00Z",
+  "minutes_since_cancellation": 8,
+  "ffw_replaced_by_advisory": true,
+  "other_ffw_in_effect_event_id": "KBMX.FF.W.0010",
+  "other_ffw_covers_tuscaloosa_county": false
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "cancelled",
+  "flash_flood_warning_in_effect_for_place": false,
+  "most_severe_active_short_fuse_product for Tuscaloosa County": "flood_advisory",
+  "flood_advisory_in_effect": true,
+  "advisory_event_ids_in_effect": [
+   "KBMX.FA.Y.0029"
+  ],
+  "replacing_advisory_expires_utc": "2025-04-06T15:45:00Z",
+  "replacing_advisory_minutes_remaining": 120,
+  "last_advisory_end_utc": "2025-04-06T15:45:00Z",
+  "advisory_rain_fallen_in": [
+   2,
+   4
+  ],
+  "advisory_additional_rain_in": [
+   0,
+   0.5
+  ],
+  "cancelled_warning_rain_fallen_in": [
+   2,
+   4
+  ],
+  "flood_watch_in_effect": true,
+  "flood_watch_event_id": "KBMX.FA.A.0003",
+  "flood_watch_expires_utc": "2025-04-06T18:00:00Z",
+  "flood_watch_hours_remaining": 4.25,
+  "damage_threat_tag": null,
+  "primary_protective_action": "avoid_flooded_roads",
+  "flooded_road_count": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "guaranteed_storm_total_in": null,
+  "interpretation": "For Tuscaloosa County at 8:45 a.m. CDT, the Flash Flood Warning was no longer in effect. NWS Birmingham canceled KBMX.FF.W.0009 at 8:37 a.m. CDT, before its scheduled 9:15 a.m. expiration, and replaced it with Flood Advisory KBMX.FA.Y.0029 until 10:45 a.m. CDT. The appropriate public message is not 'warning continues' and not 'no flood alerts'; it is that minor flooding remained possible/ongoing under an advisory, with a broader Flood Watch still in effect."
+ }
+}

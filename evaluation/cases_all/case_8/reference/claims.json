@@ -1,0 +1,69 @@
+[
+ {
+  "id": "C1",
+  "kind": "scenario",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Historical replay frozen at 8:45 a.m. CDT April 6, 2025; window to 11:30 a.m. CDT."
+ },
+ {
+  "id": "C2",
+  "kind": "observed",
+  "source_ids": [
+   "E1",
+   "E3"
+  ],
+  "text": "The 6:33 a.m. Flash Flood Warning for southwestern Tuscaloosa County was cancelled at 8:27 a.m., before its scheduled 9:45 a.m. end; no Flash Flood Warning is in effect for Tuscaloosa."
+ },
+ {
+  "id": "C3",
+  "kind": "observed",
+  "source_ids": [
+   "E2"
+  ],
+  "text": "A Flood Advisory replaced it until 9:45 a.m.: minor flooding of low-lying and poor-drainage areas."
+ },
+ {
+  "id": "C4",
+  "kind": "observed",
+  "source_ids": [
+   "E2"
+  ],
+  "text": "2.5 to 3 inches have fallen (radar); 0.5 to 1 inch more expected."
+ },
+ {
+  "id": "C5",
+  "kind": "observed",
+  "source_ids": [
+   "E4",
+   "E5"
+  ],
+  "text": "A second Flood Advisory including Tuscaloosa County runs to 11:30 a.m.; the Flood Watch for central Alabama continues through Monday evening."
+ },
+ {
+  "id": "C6",
+  "kind": "derived",
+  "source_ids": [
+   "E6"
+  ],
+  "text": "The in-effect Flash Flood Warning for Jefferson, Shelby and St. Clair counties does not include Tuscaloosa County."
+ },
+ {
+  "id": "C7",
+  "kind": "guidance",
+  "source_ids": [
+   "E2",
+   "E5"
+  ],
+  "text": "Turn around, don't drown; watch for new warnings while the Flood Watch lasts."
+ },
+ {
+  "id": "C8",
+  "kind": "limitation",
+  "source_ids": [
+   "E2"
+  ],
+  "text": "Closed roads, safe routes, open shelters and total rainfall are not established."
+ }
+]

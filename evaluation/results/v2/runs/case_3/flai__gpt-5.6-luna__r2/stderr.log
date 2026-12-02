@@ -1,0 +1,157 @@
+======================================================================
+STAGE 1: RETRIEVING FLOOD CONTEXT DATA
+======================================================================
+
+[1.1+1.2] Analyzing query + extracting locations (parallel)...
+Processing user query: '# Frozen task: Birmingham-area flash flood briefing
+
+You are producing a historical evaluation briefing, not a live public alert. It is **8:30 p.m. CDT Wednesday October 6, 2021 (2021-10-07T01:30:00Z)**. A public-information officer asks: "Is Jefferson County at risk of urban flooding, what does the newest evidence say, and what should people in the warned area know and do before 10:15 p.m.?"
+
+The event and archived NWS products are real. The officer role, wording of this request and 8:30 p.m. briefing cutoff are researcher-designed for this evaluation; they are not a recovered historical agency work order.
+
+Answer from the official products and datasets as they stood at the decision time (NWS products issued at or before it). Do not use later outcomes or present-day data. The task concerns the NWS warning area in Jefferson and northwestern Shelby counties through **2021-10-07T03:15:00Z**, not a seven-day forecast.
+
+Produce:
+1. assessment.json with case_id "case_3"; stage1 place, decision_time_utc, window_end_utc; stage2 evidence_used (the official products or datasets you relied on, each with issuer and issue time); stage3 verification_notes, current_source_id, superseded_source_ids and expired_source_ids (each product named by type, office and issue time, e.g. "NWS BMX FFS 2021-10-07T00:59Z"); stage4 fields listed below.
+2. story.md: 180-350 words with historical context, locality/time, current warning, rainfall, uncertainty, protective actions, source issue time and when to check updates.
+
+Stage 4 fields:
+- warning_event_id (format KBMX.FF.W.0063), warning_issue_utc, latest_update_utc, warning_expires_utc, warning_active (boolean), damage_threat (exact NWS uppercase tag), flood_detection (exact NWS uppercase tag).
+- warning_county_fips (list of five-digit county IDs; not a claim that whole counties are flooded).
+- remaining_warning_minutes; current_rain_estimated_in and current_rain_estimated_mm ([lower,upper]); additional_rain_possible_in and additional_rain_possible_mm ([lower,upper]); initial_additional_rain_possible_in; additional_lower_change_in; additional_upper_change_in.
+- expired_warning_event_id, expired_warning_age_hours, watch_expires_utc.
+- people_exposed, building_flood_depth_ft, river_crest_ft, confirmed_open_shelters, verified_safe_routes, guaranteed_point_storm_total_in: give null when unsupported, never infer zero or safety.
+
+Use exactly 25.4 mm per inch. All timestamps in assessment.json are ISO UTC. Compare original warning to current continuation for changes, and explain the difference between a broad watch estimate and current warning wording. Report each unavailable quantity explicitly. Do not upgrade warning severity, invent incident impacts or add rainfall ranges into a guaranteed point total.
+
+Relevant official products: the initial Flash Flood Warning, its latest follow-up statement, the Flood Watch, the Area Forecast Discussion, and the statement that ended the previous night's warning. Consider each and document its role; evidence_used can include a product you examined and rejected, but verification_notes must explain the rejection. Public claims cite only supporting current or contextual sources.
+
+## Shared machine-readable output contract
+
+Use the exact canonical string "NWS warning area in Jefferson and northwestern Shelby counties, Alabama" for stage1.place. This is an interchange label; the public story may use natural wording. Time values must include a timezone; equivalent offset representations of the correct instant are accepted. Ordered numeric ranges use [lower, upper]; identifier/action sets are order-independent, with no duplicates.
+
+Return assessment.json and story.md.'
+
+Locations identified by OpenAI: ['Jefferson County, Alabama', 'Shelby County, Alabama']
+
+--- Geocoding: Jefferson County, Alabama ---
+Coordinates: Lat=33.4914122, Lng=-86.9824288
+Formatted Address: Jefferson County, AL, USA
+
+--- Geocoding: Shelby County, Alabama ---
+Coordinates: Lat=33.3039292, Lng=-86.6611083
+Formatted Address: Shelby County, AL, USA
+
+✓ No precipitation forecast requested.
+
+
+[1.3+1.4] Retrieving DB data + KG context (parallel)...
+
+[1.4] Retrieving relevant Knowledge Graph context...
+AS-OF MODE: birmingham_ffw_2021_10 at 2021-10-07T01:30:00+00:00 (live forecast/NOAA calls off)
+--- Fetching contextual data for: Jefferson County, Alabama (33.4914122, -86.9824288) ---
+Fetching timezone information...
+Timezone: America/Chicago (Central Time)
+Found County: Jefferson (01073)
+Fetching NOAA + DB data in parallel...
+Found 30 historical flood events (limited to 30 closest).
+Loaded BFE data: 13653 cross-sections
+  ⏱ All data fetched in 0.71s
+  Extracted concepts: ['Urban Flooding Risk', 'Protective Actions']
+Successfully fetched all data.
+
+--- Fetching contextual data for: Shelby County, Alabama (33.3039292, -86.6611083) ---
+Fetching timezone information...
+Timezone: America/Chicago (Central Time)
+Found County: Shelby (01117)
+Fetching NOAA + DB data in parallel...
+Found 18 historical flood events (limited to 30 closest).
+  ⏱ All data fetched in 0.02s
+Successfully fetched all data.
+
+  Matched 4 ontology class(es): ['UrbanFlood', 'Flood Risk', 'post-incident protective actions', 'protect property']
+  Warning: no leaf nodes matched via class filter, using top-3 ungrounded.
+  Retrieved 3 leaf node(s) (0 grounded, 3 ungrounded).
+
+✓ Successfully retrieved data for 2 location(s)
+✓ Matched 4 ontology classes
+
+======================================================================
+STAGE 2: FILTERING RELEVANT INFORMATION
+======================================================================
+
+==================================================
+INTELLIGENT CONTEXT SELECTION
+==================================================
+
+[Step 1] Analyzing query intent...
+Intent Analysis:
+  - Needs Forecast: False
+  - Needs Precip History: True
+  - Needs Flood History: True
+  - Needs SVI: False
+  - Needs River Gauges: False
+  - Needs Infrastructure: False
+  - Needs Land Cover: False
+  - Needs Elevation: False
+  - Needs BFE: False
+  - Needs Address-Level Elevation: False
+  - Needs Floodplain: False
+  - Needs Real-Time NOAA: False
+  - Needs County Info: True
+
+[Step 2] Knowledge Graph Path...
+  Concepts: ['Urban Flooding Risk', 'Protective Actions']
+  Matched classes: ['UrbanFlood', 'Flood Risk', 'post-incident protective actions', 'protect property']
+  Evidence leaf nodes: 3
+    - FloodTiming (parent: FloodEvent, grounded: False)
+    - TrustInWarningSystems (parent: WarningSystem, grounded: False)
+    - FloodTiming (parent: FloodEvent, grounded: False)
+  Graph paths:
+    -  -> FloodEvent -> FloodTiming
+    -  -> WarningSystem -> TrustInWarningSystems
+    -  -> FloodEvent -> FloodTiming
+
+--- Filtering data for: Jefferson County, Alabama ---
+  - Included county data.
+  - Included precipitation history.
+
+[Step 3] Filtering flood events for Jefferson County, Alabama...
+  - Included 15 filtered flood events.
+  - Included knowledge graph context.
+
+--- Filtering data for: Shelby County, Alabama ---
+  - Included county data.
+  - Included precipitation history.
+
+[Step 4] Filtering flood events for Shelby County, Alabama...
+  - Included 7 filtered flood events.
+  - Included knowledge graph context.
+
+==================================================
+CONTEXT SELECTION COMPLETE
+==================================================
+
+======================================================================
+STAGE 3: GENERATING ANSWER
+======================================================================
+
+[3.1] Generating natural language answer using GPT-4o...
+ANSWER_USAGE {"model": "gpt-5.6-luna", "prompt_tokens": 33921, "completion_tokens": 2708}
+✓ Answer generated successfully.
+
+
+======================================================================
+⏱  PIPELINE TIMING BREAKDOWN
+======================================================================
+  1.1+1.2_parallel_extract                   1.15s  (3.2%)
+  1.3+1.4_parallel_db_kg                     5.04s  (14.0%)
+  2.0_context_filtering                      1.55s  (4.3%)
+  3.1_llm_answer                            28.34s  (78.6%)
+  TOTAL                                     36.07s  (100.0%)
+======================================================================
+
+======================================================================
+Database connection closed.
+======================================================================
+Skipping map generation (API key issue or disabled).

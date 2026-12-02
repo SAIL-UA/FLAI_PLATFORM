@@ -1,0 +1,9 @@
+At noon CDT Wednesday, September 16, 2020, about two hours after Hurricane Sally made landfall, Gulf Shores and Foley in southeastern Baldwin County were still under a Flash Flood Emergency. This is a historical evaluation using only official products issued by that time.
+
+The governing warning was NWS Mobile Flash Flood Warning KMOB.FF.W.0032, issued at 9:33 AM CDT / 2020-09-16T14:33:00+00:00 and scheduled until 5:30 PM CDT / 2020-09-16T22:30:00+00:00. It explicitly listed Gulf Shores and Foley and carried FLASH FLOOD DAMAGE THREAT...CATASTROPHIC with FLASH FLOOD...RADAR INDICATED. At 9:30 AM CDT, the warning said up to 20 inches of rain had already fallen and flash flooding was already occurring. Its EXPECTED RAINFALL tag called for 5 to 10 inches in 8 hours, equal to 127.0 to 254.0 mm, or an average 0.625 to 1.250 inches per hour.
+
+A newer flash flood product, KMOB.FF.W.0031, was issued at 11:48 AM CDT / 2020-09-16T16:48:00+00:00 and also listed Gulf Shores and Foley, but it was a separate overlapping warning with a CONSIDERABLE damage threat. It did not cancel, replace, or downgrade the still-in-effect catastrophic emergency. Another warning, KMOB.FF.W.0033, did not include Gulf Shores and Foley. An earlier catastrophic emergency, KMOB.FF.W.0028, had expired at 7:00 AM CDT / 2020-09-16T12:00:00+00:00, five hours before the decision time, and was not current.
+
+What remains unknown from official products by noon: no numeric count of water rescues, flooded homes, flood depths at homes, confirmed open shelters, verified safe routes, or guaranteed storm-total rainfall was stated.
+
+People in flood-prone or flooded areas should seek higher ground now, avoid travel unless fleeing flooding or under evacuation order, and never drive into flooded roads.

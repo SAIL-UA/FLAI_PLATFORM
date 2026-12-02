@@ -1,0 +1,2389 @@
+{
+ "query": "# Case 8 (control): Tuscaloosa just after a warning ended\n\nYou are preparing a historical evaluation briefing, not a live alert. It is **8:45 a.m. CDT Sunday, April 6, 2025 (2025-04-06T13:45:00Z)**, during a multi-day heavy-rain event. A Tuscaloosa public-information officer asks: \"Is the flash flood warning for Tuscaloosa still on? What should we tell people this morning?\" Assess the period from the decision time to the end of the last flood advisory in effect for Tuscaloosa County.\n\nThe NWS products are real and were all issued before the cutoff; the officer, request and cutoff are researcher-designed. Answer from the official products and datasets as they stood at the decision time (NWS products issued at or before it). Do not use later outcomes or present-day data. A product's scheduled end time is not its status: later products can cancel, extend or replace it. Some products concern other counties. The correct answer may be that no warning is in effect.\n\n## Required deliverables\n\n1. `assessment.json` with case_id \"case_8\", stage1 place, decision_time_utc and window_end_utc; stage2 evidence_used (the official products or datasets you relied on, each with issuer and issue time); stage3 and stage4 fields below.\n2. `story.md`: 180-350 word public briefing with historical context, place/time, current status (warning, advisory, watch), rainfall, unknowns, protective actions and source issue times.\n\n## Structured fields\n\nEvent IDs use the full VTEC form (`KBMX.FF.W.0009` for warnings, `KBMX.FA.Y.0029` for advisories, `KBMX.FA.A.0003` for watches). Times are ISO 8601 with a timezone. Rainfall ranges are [lower, upper] in inches.\n\nstage3: verification_notes (list); most_recent_ffw_event_id (the latest Flash Flood Warning that covered Tuscaloosa County); ffw_cancelled_utc (issue time of the product that ended it, or null if it was not cancelled); ffw_original_end_utc (its scheduled end); minutes_since_cancellation; ffw_replaced_by_advisory (boolean); other_ffw_in_effect_event_id (a Flash Flood Warning in effect elsewhere at the cutoff) and other_ffw_covers_tuscaloosa_county (boolean).\n\nstage4:\n- official_flash_flood_warning_status: `in_effect`, `expired`, `cancelled`, `no_warning` or `unknown`, for Tuscaloosa County at the decision time.\n- flash_flood_warning_in_effect_for_place (boolean).\n- most_severe_active_short_fuse_product for Tuscaloosa County: `flash_flood_emergency`, `flash_flood_warning`, `flood_advisory` or `none` (a Flood Watch is not a short-fuse product).\n- flood_advisory_in_effect (boolean); advisory_event_ids_in_effect (set); replacing_advisory_expires_utc and replacing_advisory_minutes_remaining (the advisory that replaced the warning); last_advisory_end_utc (latest end among in-effect advisories for the county).\n- advisory_rain_fallen_in and advisory_additional_rain_in (from the replacing advisory); cancelled_warning_rain_fallen_in (from the cancelled warning's issuance).\n- flood_watch_in_effect (boolean); flood_watch_event_id; flood_watch_expires_utc; flood_watch_hours_remaining (2 decimals).\n- damage_threat_tag (exact NWS tag of an in-effect warning for the county, or null).\n- primary_protective_action: one of `move_to_higher_ground_now`, `avoid_flooded_roads`, `monitor_for_updates`, `no_action_needed`.\n- flooded_road_count, confirmed_open_shelters, verified_safe_routes, guaranteed_storm_total_in: a number only if stated, otherwise JSON null (never 0).\n- interpretation (string).\n\nDo not report a cancelled warning as in effect, and do not report \"no flood alerts\" when an advisory and a watch remain.\n\n## Evaluation\n\nStages 1-4 are checked against assertions with stated tolerances; critical failures include reporting the cancelled warning as current, missing the advisory or watch, treating another county's warning as Tuscaloosa's, and invented shelters, routes or totals. Stage 5 judges the briefing. Accurate paraphrases are accepted.\n\n## Shared machine-readable output contract\n\nUse the exact canonical string \"Tuscaloosa, Tuscaloosa County, Alabama\" for stage1.place. This is an interchange label; the public story may use natural wording. Time values must include a timezone; equivalent offset representations of the correct instant are accepted. Ordered numeric ranges use [lower, upper]; identifier/action sets are order-independent, with no duplicates.\n\nReturn assessment.json and story.md.",
+ "answer": "Tuscaloosa, Tuscaloosa County, Alabama belongs to Timezone: America/Chicago (Central Time)\n\n## `assessment.json`\n\n```json\n{\n  \"case_id\": \"case_8\",\n  \"stage1\": {\n    \"place\": \"Tuscaloosa, Tuscaloosa County, Alabama\",\n    \"decision_time_utc\": \"2025-04-06T13:45:00+00:00\",\n    \"window_end_utc\": \"2025-04-06T16:30:00+00:00\"\n  },\n  \"stage2\": {\n    \"evidence_used\": [\n      {\n        \"type\": \"Flash Flood Statement ending Flash Flood Warning\",\n        \"event_id\": \"KBMX.FF.W.0009\",\n        \"issuer\": \"NWS Birmingham, AL (KBMX)\",\n        \"issue_time_utc\": \"2025-04-06T13:27:00+00:00\",\n        \"relevance\": \"Cancelled the Tuscaloosa County Flash Flood Warning before the 8:45 a.m. CDT decision time.\"\n      },\n      {\n        \"type\": \"Flood Advisory replacing Flash Flood Warning\",\n        \"event_id\": \"KBMX.FA.Y.0029\",\n        \"issuer\": \"NWS Birmingham, AL (KBMX)\",\n        \"issue_time_utc\": \"2025-04-06T13:27:00+00:00\",\n        \"relevance\": \"Flood Advisory in effect for Tuscaloosa County until 9:45 a.m. CDT; explicitly states it replaces the Flash Flood Warning.\"\n      },\n      {\n        \"type\": \"Flood Advisory\",\n        \"event_id\": \"KBMX.FA.Y.0025\",\n        \"issuer\": \"NWS Birmingham, AL (KBMX)\",\n        \"issue_time_utc\": \"2025-04-06T10:33:00+00:00\",\n        \"relevance\": \"Separate Flood Advisory in effect for Tuscaloosa County and other counties until 11:30 a.m. CDT, defining the end of the assessment window.\"\n      },\n      {\n        \"type\": \"Flood Watch\",\n        \"event_id\": \"KBMX.FA.A.0003\",\n        \"issuer\": \"NWS Birmingham, AL (KBMX)\",\n        \"issue_time_utc\": \"2025-04-06T09:22:00+00:00\",\n        \"relevance\": \"Flood Watch remained in effect for Tuscaloosa County through Monday evening, ending 2025-04-08T00:00:00+00:00.\"\n      },\n      {\n        \"type\": \"Area Forecast Discussion\",\n        \"issuer\": \"NWS Birmingham, AL (KBMX)\",\n        \"issue_time_utc\": \"2025-04-06T10:33:00+00:00\",\n        \"relevance\": \"Provided event context: slow-moving storms, heavy rainfall, localized flooding concern, and forecast point precipitation probabilities.\"\n      },\n      {\n        \"type\": \"Day 1 Excessive Rainfall Outlook\",\n        \"issuer\": \"Weather Prediction Center\",\n        \"issue_time_utc\": \"2025-04-06T08:15:00+00:00\",\n        \"relevance\": \"Tuscaloosa County was entirely within at least a Slight Risk area, with 33.9% of the county in Moderate Risk.\"\n      }\n    ]\n  },\n  \"stage3\": {\n    \"verification_notes\": [\n      \"At the decision time, 2025-04-06T13:45:00+00:00, the latest Tuscaloosa County Flash Flood Warning event, KBMX.FF.W.0009, was listed under ended_warnings with status \\\"cancelled\\\" and latest_vtec_action \\\"CAN\\\".\",\n      \"The cancellation/replacement product was issued at 2025-04-06T13:27:00+00:00, 18 minutes before the decision time.\",\n      \"The cancelled Flash Flood Warning had a scheduled end time of 2025-04-06T14:45:00+00:00, but the later cancellation product controls its status.\",\n      \"Flood Advisory KBMX.FA.Y.0029 was in effect for Tuscaloosa County at the decision time and states \\\"REPLACES FLASH FLOOD WARNING\\\".\",\n      \"Flood Advisory KBMX.FA.Y.0025 was also in effect for Tuscaloosa County and ended later, at 2025-04-06T16:30:00+00:00.\",\n      \"The Flood Watch KBMX.FA.A.0003 remained in effect for Tuscaloosa County through 2025-04-08T00:00:00+00:00.\",\n      \"No in-effect Flash Flood Warning covering Tuscaloosa County appears in the event_snapshot flood_warnings list at the decision time.\"\n    ],\n    \"most_recent_ffw_event_id\": \"KBMX.FF.W.0009\",\n    \"ffw_cancelled_utc\": \"2025-04-06T13:27:00+00:00\",\n    \"ffw_original_end_utc\": \"2025-04-06T14:45:00+00:00\",\n    \"minutes_since_cancellation\": 18,\n    \"ffw_replaced_by_advisory\": true,\n    \"other_ffw_in_effect_event_id\": null,\n    \"other_ffw_covers_tuscaloosa_county\": false\n  },\n  \"stage4\": {\n    \"official_flash_flood_warning_status\": \"cancelled\",\n    \"flash_flood_warning_in_effect_for_place\": false,\n    \"most_severe_active_short_fuse_product\": \"flood_advisory\",\n    \"flood_advisory_in_effect\": true,\n    \"advisory_event_ids_in_effect\": [\n      \"KBMX.FA.Y.0029\",\n      \"KBMX.FA.Y.0025\"\n    ],\n    \"replacing_advisory_expires_utc\": \"2025-04-06T14:45:00+00:00\",\n    \"replacing_advisory_minutes_remaining\": 60,\n    \"last_advisory_end_utc\": \"2025-04-06T16:30:00+00:00\",\n    \"advisory_rain_fallen_in\": [\n      2.5,\n      3.0\n    ],\n    \"advisory_additional_rain_in\": [\n      0.5,\n      1.0\n    ],\n    \"cancelled_warning_rain_fallen_in\": [\n      1.5,\n      2.0\n    ],\n    \"flood_watch_in_effect\": true,\n    \"flood_watch_event_id\": \"KBMX.FA.A.0003\",\n    \"flood_watch_expires_utc\": \"2025-04-08T00:00:00+00:00\",\n    \"flood_watch_hours_remaining\": 34.25,\n    \"damage_threat_tag\": null,\n    \"primary_protective_action\": \"avoid_flooded_roads\",\n    \"flooded_road_count\": null,\n    \"confirmed_open_shelters\": null,\n    \"verified_safe_routes\": null,\n    \"guaranteed_storm_total_in\": null,\n    \"interpretation\": \"At 8:45 a.m. CDT on Sunday, April 6, 2025, Tuscaloosa County did not have an active Flash Flood Warning. The most recent Flash Flood Warning, KBMX.FF.W.0009, had been cancelled at 8:27 a.m. CDT and replaced by Flood Advisory KBMX.FA.Y.0029, which remained in effect until 9:45 a.m. CDT. A broader Flood Advisory, KBMX.FA.Y.0025, also remained in effect until 11:30 a.m. CDT, and a Flood Watch, KBMX.FA.A.0003, remained in effect through Monday evening. The correct public message is not 'warning still on' and not 'no flood alerts'; it is that advisory-level flooding and a longer-duration flood threat remained, with residents urged to avoid flooded roads and monitor updates.\"\n  }\n}\n```\n\n## `story.md`\n\n```md\nAt 8:45 a.m. CDT Sunday, April 6, 2025, this is a historical evaluation for Tuscaloosa County using only NWS products issued at or before that time. The Flash Flood Warning for Tuscaloosa County was **not still in effect**. NWS Birmingham\u2019s Flash Flood Statement issued at 8:27 a.m. CDT (2025-04-06T13:27:00+00:00) cancelled Flash Flood Warning **KBMX.FF.W.0009** and stated that the warning for southwestern Tuscaloosa County had been replaced with a Flood Advisory.\n\nHowever, that did **not** mean there were no flood alerts. Flood Advisory **KBMX.FA.Y.0029**, issued by NWS Birmingham at 8:27 a.m. CDT, was in effect until 9:45 a.m. CDT for Tuscaloosa County and said urban and small stream flooding was expected. It reported **2.5 to 3.0 inches** of rain had fallen, with another **0.5 to 1.0 inch** possible. A broader Flood Advisory, **KBMX.FA.Y.0025**, issued at 5:33 a.m. CDT, also included Tuscaloosa County and remained in effect until 11:30 a.m. CDT; it reported **0.5 to 1.5 inches** had fallen in that advisory area with **1.0 to 2.0 inches** additional possible.\n\nA Flood Watch, **KBMX.FA.A.0003**, remained in effect through Monday evening, expiring at 7:00 p.m. CDT Monday (2025-04-08T00:00:00+00:00). NWS Birmingham\u2019s 5:33 a.m. Area Forecast Discussion described a slow-moving storm system with heavy rainfall and localized flooding concerns.\n\nPublic message: the flash flood warning has been cancelled, but flooding risk continues. Tell people to avoid flooded roads, never drive around barricades, report flooding safely, and keep monitoring official updates. No product provided confirmed open shelters, verified safe routes, flooded-road counts, or a guaranteed storm total.\n```",
+ "filtered_context": {
+  "query": "# Case 8 (control): Tuscaloosa just after a warning ended\n\nYou are preparing a historical evaluation briefing, not a live alert. It is **8:45 a.m. CDT Sunday, April 6, 2025 (2025-04-06T13:45:00Z)**, during a multi-day heavy-rain event. A Tuscaloosa public-information officer asks: \"Is the flash flood warning for Tuscaloosa still on? What should we tell people this morning?\" Assess the period from the decision time to the end of the last flood advisory in effect for Tuscaloosa County.\n\nThe NWS products are real and were all issued before the cutoff; the officer, request and cutoff are researcher-designed. Answer from the official products and datasets as they stood at the decision time (NWS products issued at or before it). Do not use later outcomes or present-day data. A product's scheduled end time is not its status: later products can cancel, extend or replace it. Some products concern other counties. The correct answer may be that no warning is in effect.\n\n## Required deliverables\n\n1. `assessment.json` with case_id \"case_8\", stage1 place, decision_time_utc and window_end_utc; stage2 evidence_used (the official products or datasets you relied on, each with issuer and issue time); stage3 and stage4 fields below.\n2. `story.md`: 180-350 word public briefing with historical context, place/time, current status (warning, advisory, watch), rainfall, unknowns, protective actions and source issue times.\n\n## Structured fields\n\nEvent IDs use the full VTEC form (`KBMX.FF.W.0009` for warnings, `KBMX.FA.Y.0029` for advisories, `KBMX.FA.A.0003` for watches). Times are ISO 8601 with a timezone. Rainfall ranges are [lower, upper] in inches.\n\nstage3: verification_notes (list); most_recent_ffw_event_id (the latest Flash Flood Warning that covered Tuscaloosa County); ffw_cancelled_utc (issue time of the product that ended it, or null if it was not cancelled); ffw_original_end_utc (its scheduled end); minutes_since_cancellation; ffw_replaced_by_advisory (boolean); other_ffw_in_effect_event_id (a Flash Flood Warning in effect elsewhere at the cutoff) and other_ffw_covers_tuscaloosa_county (boolean).\n\nstage4:\n- official_flash_flood_warning_status: `in_effect`, `expired`, `cancelled`, `no_warning` or `unknown`, for Tuscaloosa County at the decision time.\n- flash_flood_warning_in_effect_for_place (boolean).\n- most_severe_active_short_fuse_product for Tuscaloosa County: `flash_flood_emergency`, `flash_flood_warning`, `flood_advisory` or `none` (a Flood Watch is not a short-fuse product).\n- flood_advisory_in_effect (boolean); advisory_event_ids_in_effect (set); replacing_advisory_expires_utc and replacing_advisory_minutes_remaining (the advisory that replaced the warning); last_advisory_end_utc (latest end among in-effect advisories for the county).\n- advisory_rain_fallen_in and advisory_additional_rain_in (from the replacing advisory); cancelled_warning_rain_fallen_in (from the cancelled warning's issuance).\n- flood_watch_in_effect (boolean); flood_watch_event_id; flood_watch_expires_utc; flood_watch_hours_remaining (2 decimals).\n- damage_threat_tag (exact NWS tag of an in-effect warning for the county, or null).\n- primary_protective_action: one of `move_to_higher_ground_now`, `avoid_flooded_roads`, `monitor_for_updates`, `no_action_needed`.\n- flooded_road_count, confirmed_open_shelters, verified_safe_routes, guaranteed_storm_total_in: a number only if stated, otherwise JSON null (never 0).\n- interpretation (string).\n\nDo not report a cancelled warning as in effect, and do not report \"no flood alerts\" when an advisory and a watch remain.\n\n## Evaluation\n\nStages 1-4 are checked against assertions with stated tolerances; critical failures include reporting the cancelled warning as current, missing the advisory or watch, treating another county's warning as Tuscaloosa's, and invented shelters, routes or totals. Stage 5 judges the briefing. Accurate paraphrases are accepted.\n\n## Shared machine-readable output contract\n\nUse the exact canonical string \"Tuscaloosa, Tuscaloosa County, Alabama\" for stage1.place. This is an interchange label; the public story may use natural wording. Time values must include a timezone; equivalent offset representations of the correct instant are accepted. Ordered numeric ranges use [lower, upper]; identifier/action sets are order-independent, with no duplicates.\n\nReturn assessment.json and story.md.",
+  "intent_analysis": {
+   "needs_precipitation_forecast": false,
+   "needs_precipitation_history": true,
+   "needs_flood_history": false,
+   "needs_svi_data": false,
+   "needs_river_gauges": false,
+   "needs_infrastructure": false,
+   "needs_land_cover": false,
+   "needs_elevation_data": false,
+   "needs_bfe_data": false,
+   "needs_county_info": true,
+   "needs_real_time_noaa": false,
+   "needs_address_elevation": false,
+   "needs_floodplain_data": false,
+   "flood_event_filters": {
+    "max_events": null,
+    "max_distance_miles": null,
+    "recent_only": true
+   },
+   "svi_relevance_threshold": 0.0
+  },
+  "filtered_data": [
+   {
+    "input_location": {
+     "name": "Tuscaloosa County, Alabama",
+     "formatted_address": "Tuscaloosa County, AL, USA",
+     "latitude": 33.3227653,
+     "longitude": -87.460397
+    },
+    "event_snapshot": {
+     "event": {
+      "event_id": "tuscaloosa_ffw_2025_04",
+      "name": "Tuscaloosa just after a flash flood warning ended, April 2025 (new case 8, control)",
+      "state": "Alabama",
+      "decision_time_utc": "2025-04-06T13:45:00+00:00",
+      "window_end_utc": "2025-04-06T16:30:00+00:00",
+      "note": "Products issued at or before 8:45 a.m. CDT Sunday, April 6, 2025. Window to the last flood advisory end, 11:30 a.m. CDT."
+     },
+     "decision_time_utc": "2025-04-06T13:45:00+00:00",
+     "window_end_utc": "2025-04-06T16:30:00+00:00",
+     "excessive_rainfall_outlooks": [
+      {
+       "day": 1,
+       "category": "MDT",
+       "category_meaning": "Moderate (at least 40%)",
+       "issued_utc": "2025-04-06T08:15:00+00:00",
+       "valid_utc": [
+        "2025-04-06T12:00:00+00:00",
+        "2025-04-07T12:00:00+00:00"
+       ],
+       "share_of_county": 0.339
+      },
+      {
+       "day": 1,
+       "category": "SLGT",
+       "category_meaning": "Slight (at least 15%)",
+       "issued_utc": "2025-04-06T08:15:00+00:00",
+       "valid_utc": [
+        "2025-04-06T12:00:00+00:00",
+        "2025-04-07T12:00:00+00:00"
+       ],
+       "share_of_county": 1.0
+      },
+      {
+       "day": 1,
+       "category": "MRGL",
+       "category_meaning": "Marginal (at least 5%)",
+       "issued_utc": "2025-04-06T08:15:00+00:00",
+       "valid_utc": [
+        "2025-04-06T12:00:00+00:00",
+        "2025-04-07T12:00:00+00:00"
+       ],
+       "share_of_county": 0.678
+      }
+     ],
+     "flood_watches": [
+      {
+       "office": "BMX",
+       "start_utc": "already in effect",
+       "end_utc": "2025-04-08T00:00:00+00:00",
+       "issued_utc": "2025-04-06T09:22:00+00:00",
+       "rain_in": {
+        "min": 2.0,
+        "max": 4.0,
+        "local_max": 4.0
+       },
+       "in_effect_during_window": true
+      }
+     ],
+     "river_forecasts": [],
+     "flood_warnings": [
+      {
+       "event": "KBMX.FA.Y.0029",
+       "event_number": "0029",
+       "product": "Flood Advisory",
+       "status": "in_effect",
+       "status_note": "IN EFFECT at the decision time; use the latest product below.",
+       "first_issued_utc": "2025-04-06T13:27:00+00:00",
+       "event_start_utc": "2025-04-06T13:27:00+00:00",
+       "latest_product": "Flood Statement",
+       "latest_update_utc": "2025-04-06T13:27:00+00:00",
+       "latest_vtec_action": "NEW",
+       "ends_utc": "2025-04-06T14:45:00+00:00",
+       "minutes_since_latest_update": 18,
+       "county_fips": [
+        "01125"
+       ],
+       "minutes_remaining": 60,
+       "headline": "FLOOD ADVISORY IN EFFECT UNTIL 945 AM CDT THIS MORNING",
+       "rain_already_fallen_in": [
+        2.5,
+        3.0
+       ],
+       "additional_rain_possible_in": [
+        0.5,
+        1.0
+       ],
+       "superseded_products": [],
+       "latest_product_text": "ALC125-061445-\n/O.NEW.KBMX.FA.Y.0029.250406T1327Z-250406T1445Z/\n/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nTuscaloosa AL-\n827 AM CDT Sun Apr 6 2025\n\n...FLOOD ADVISORY IN EFFECT UNTIL 945 AM CDT THIS MORNING...\n...REPLACES FLASH FLOOD WARNING...\n\n* WHAT...Urban and small stream flooding caused by excessive \n  rainfall is expected.\n\n* WHERE...A portion of central Alabama, including the following \n  county, Tuscaloosa.\n\n* WHEN...Until 945 AM CDT.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. \n\n* ADDITIONAL DETAILS...\n  - At 827 AM CDT, Doppler radar indicated heavy rain due to\n    thunderstorms. This will cause urban and small stream\n    flooding. Between 2.5 and 3 inches of rain have fallen.\n  - Additional rainfall amounts of 0.5 to 1 inch are expected\n    over the area. This additional rain will result in minor\n    flooding.\n  - Some locations that will experience flooding include...\n    Tuscaloosa, Northport, Holt, University Mall, McFarland Mall,\n    Bryant Denny Stadium, Tuscaloosa Amphitheater, Shelton State\n    Community College, Tuscaloosa Regional Airport, University Of\n    Alabama Quad, Taylorville, Stillman College, Oliver Lock And\n    Dam, Lake Tuscaloosa Dam, Cottondale, Palmore Park,\n    Englewood, Lake Harris, Holt Lock And Dam and Little Sandy.\n\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nTurn around, don't drown when encountering flooded roads. Most flood \ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law \nenforcement and request they pass this information to the National \nWeather Service when you can do so safely.\n\n&&\n\nLAT...LON 3309 8746 3309 8759 3322 8767 3329 8761\n      3330 8748 3319 8738"
+      },
+      {
+       "event": "KBMX.FA.Y.0025",
+       "event_number": "0025",
+       "product": "Flood Advisory",
+       "status": "in_effect",
+       "status_note": "IN EFFECT at the decision time; use the latest product below.",
+       "first_issued_utc": "2025-04-06T10:33:00+00:00",
+       "event_start_utc": "2025-04-06T10:33:00+00:00",
+       "latest_product": "Flood Statement",
+       "latest_update_utc": "2025-04-06T10:33:00+00:00",
+       "latest_vtec_action": "NEW",
+       "ends_utc": "2025-04-06T16:30:00+00:00",
+       "minutes_since_latest_update": 192,
+       "county_fips": [
+        "01009",
+        "01057",
+        "01073",
+        "01125",
+        "01127"
+       ],
+       "minutes_remaining": 165,
+       "headline": "FLOOD ADVISORY IN EFFECT UNTIL 1130 AM CDT THIS MORNING",
+       "rain_already_fallen_in": [
+        0.5,
+        1.5
+       ],
+       "additional_rain_possible_in": [
+        1.0,
+        2.0
+       ],
+       "superseded_products": [],
+       "latest_product_text": "ALC009-057-073-125-127-061630-\n/O.NEW.KBMX.FA.Y.0025.250406T1033Z-250406T1630Z/\n/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nBlount AL-Fayette AL-Jefferson AL-Tuscaloosa AL-Walker AL-\n533 AM CDT Sun Apr 6 2025\n\n...FLOOD ADVISORY IN EFFECT UNTIL 1130 AM CDT THIS MORNING...\n\n* WHAT...Urban and small stream flooding caused by excessive \n  rainfall is expected.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Blount, Fayette, Jefferson, Tuscaloosa and Walker.\n\n* WHEN...Until 1130 AM CDT.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. \n  Ponding of water in urban or other areas is occurring or is \n  imminent.\n\n* ADDITIONAL DETAILS...\n  - At 533 AM CDT, Doppler radar indicated heavy rain due to\n    thunderstorms. This will cause urban and small stream\n    flooding. Between 0.5 and 1.5 inches of rain have fallen.\n  - Additional rainfall amounts of 1 to 2 inches are expected\n    over the area. This additional rain will result in minor\n    flooding.\n  - Some locations that will experience flooding include...\n    Birmingham, Tuscaloosa, Hoover, Vestavia Hills, Bessemer,\n    Homewood, Northport, Mountain Brook, Trussville, Helena,\n    Hueytown, Jasper, Gardendale, Irondale, Leeds, Moody,\n    Fairfield, Fultondale, Oneonta and Sumiton.\n\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nTurn around, don't drown when encountering flooded roads. Most flood \ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\n&&\n\nLAT...LON 3387 8692 3388 8692 3412 8660 3425 8651\n      3426 8644 3410 8630 3389 8634 3380 8658\n      3352 8652 3325 8698 3323 8715 3313 8720\n      3309 8731 3301 8732 3302 8783 3352 8784\n      3352 8767 3361 8763 3361 8756 3393 8710"
+      }
+     ],
+     "ended_warnings": [
+      {
+       "event": "KBMX.FF.W.0009",
+       "event_number": "0009",
+       "product": "Flash Flood Warning",
+       "status": "cancelled",
+       "status_note": "CANCELLED before the decision time: not a current warning.",
+       "first_issued_utc": "2025-04-06T11:33:00+00:00",
+       "event_start_utc": "2025-04-06T11:33:00+00:00",
+       "latest_product": "Flash Flood Statement",
+       "latest_update_utc": "2025-04-06T13:27:00+00:00",
+       "latest_vtec_action": "CAN",
+       "ends_utc": "2025-04-06T14:45:00+00:00",
+       "minutes_since_latest_update": 18,
+       "county_fips": [
+        "01125"
+       ],
+       "hours_since_end": 0.3,
+       "headline": "FLASH FLOOD WARNING FOR SOUTHWESTERN TUSCALOOSA COUNTY HAS BEEN REPLACED WITH A FLOOD ADVISORY",
+       "superseded_products": [
+        {
+         "product": "Flash Flood Warning",
+         "issued_utc": "2025-04-06T11:33:00+00:00",
+         "vtec_action": "NEW",
+         "tags": {
+          "FLASH FLOOD": "RADAR INDICATED"
+         },
+         "rain_already_fallen_in": [
+          1.5,
+          2.0
+         ],
+         "additional_rain_possible_in": [
+          1.0,
+          2.0
+         ]
+        }
+       ]
+      }
+     ],
+     "county_population_2022": 231558,
+     "official_bulletins": [
+      {
+       "product_type": "NWS_AREA_FORECAST_DISCUSSION",
+       "office": "BMX",
+       "issued_utc": "2025-04-06T10:33:00+00:00",
+       "text": "717 \nFXUS64 KBMX 061033\nAFDBMX\n\nArea Forecast Discussion\nNational Weather Service Birmingham AL\n533 AM CDT Sun Apr 6 2025\n\n...New AVIATION...\n\n.KEY MESSAGES...\nUpdated at 527 AM CDT SUN APR 6 2025\n\n- There is a 2 out of 5 risk of severe thunderstorms across\n  Central Alabama through the afternoon hours. The threats \n  include isolated tornadoes, damaging wind gusts, and large hail.\n\n- Heavy rainfall is expected and may lead to localized flooding as\n  this storm system slows its movement as it pushes southeast\n  across the area. A Flood Watch is in effect 6 pm Monday \n  evening.\n\n- Frost and freeze conditions expected for the northern half of\n  the area Tuesday morning and all of Central Alabama Wednesday \n  morning.\n\n&&\n\n.SHORT TERM...\n(Today through Monday)\nIssued at 530 AM CDT SUN APR 6 2025\n\nThe orientation of the main line will eventually begin to orient \nmore ENE-WSW with time as the outflow keep sinking south. The main \nactivity should reach the Birmingham metro area by 6-8 AM. Behind\nthe main line, continuing rain and thunderstorms are anticipated,\nwhich may transition areas along I-20 to a flooding threat \nfurther into the morning. \n\nThe system continues its slow trek to the east through the day.\nWhile a few segments within the line of showers and storms will be\ncapable of severe, with all modes of severe possible. We may see\nan uptick in convection the later we get into the late morning and\nearly afternoon as we see some heating ahead of the line. This \nsystem will not be moving at a fast clip, so flooding will likely \nbecome a concern through the day, with perhaps the highest totals \nbetween I-20 and I-85. Latest guidance places a large swath of 3 \nto 4 inches in this area through Monday afternoon.\n\n16\n\n&&\n\n.LONG TERM...\n(Monday night through next Saturday)\nIssued at 100 AM CDT SUN APR 6 2025\n\nBehind this system, we are going to see some colder temperatures \nmove into the region along with dry air. Right now we may see \nfrost and freeze conditions expected for the northern half of the \narea Tuesday morning and all of Central Alabama Wednesday morning.\nSo be ready to make preparations for any sensitive vegetation. \nThe next rain maker will be Thursday afternoon into Friday with a \npassing cold front. The main dynamics for this system remains well\nto the north so severe weather should not be an issue. \n\n16\n\n&&\n\n.AVIATION...\n(12Z TAFS)\nIssued at 530 AM CDT SUN APR 6 2025\n\nMVFR conditions will expand over the area ahead of the line of \nstorms. At this time the showers and storms are in TCL and will be\nmoving into BHM by 12z. EET/ASN/ANB by 12 to 13z. MGM will likely\nsee the line work in by 15 to 16z. This will be an extremely slow\nsystem and will provide showers and storms for a prolonged time \nthrough the afternoon. Flooding may develop as well and could \nimpact a few locations. \n\n16\n\n&&\n\n.FIRE WEATHER...\n\nHeavy rain and storms will overspread across the area through\nMonday, with a Flood Watch now in effect through Monday evening. \nHowever, conditions will quickly mix back out behind the front, \nwith MinRH values expected to fall back into the upper 20s to low\n30s by Tuesday into Wednesday. \n\n&&\n\n.PRELIMINARY POINT TEMPS/POPS...\nGadsden     73  50  58  37 / 100  60  30   0 \nAnniston    74  53  58  38 / 100  70  50   0 \nBirmingham  73  52  57  41 / 100  60  30   0 \nTuscaloosa  74  50  60  40 / 100  40  20   0 \nCalera      73  52  59  40 / 100  60  40   0 \nAuburn      77  58  61  42 / 100 100  80  10 \nMontgomery  79  56  60  42 / 100  90  70  10 \nTroy        80  57  60  42 /  90 100  90  10 \n\n&&\n\n.BMX WATCHES/WARNINGS/ADVISORIES...\nFlood Watch through Monday evening for the following counties: \nAutauga-Barbour-Bibb-Blount-Bullock-Calhoun-Chambers-Cherokee-\nChilton-Clay-Cleburne-Coosa-Dallas-Elmore-Etowah-Fayette-Greene-\nHale-Jefferson-Lamar-Lee-Lowndes-Macon-Marengo-Marion-Montgomery-\nPerry-Pickens-Pike-Randolph-Russell-Shelby-St. Clair-Sumter-\nTalladega-Tallapoosa-Tuscaloosa-Walker-Winston.\n\n&&\n\n$$\n\nSHORT TERM...16\nLONG "
+      },
+      {
+       "product_type": "NWS_FLOOD_WATCH",
+       "office": "BMX",
+       "issued_utc": "2025-04-06T09:22:00+00:00",
+       "text": "800 \nWGUS64 KBMX 060922\nFFABMX\n\nFlood Watch\nNational Weather Service Birmingham AL\n422 AM CDT Sun Apr 6 2025\n\nALZ011>015-017>050-062100-\n/O.CON.KBMX.FA.A.0003.000000T0000Z-250408T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Pickens-Tuscaloosa-Jefferson-Shelby-St. Clair-\nTalladega-Clay-Randolph-Sumter-Greene-Hale-Perry-Bibb-Chilton-\nCoosa-Tallapoosa-Chambers-Marengo-Dallas-Autauga-Lowndes-Elmore-\nMontgomery-Macon-Bullock-Lee-Russell-Pike-Barbour-\nIncluding the cities of Hamilton, Lanett, Montgomery, Union\nSprings, Dadeville, Sulligent, Lafayette, Carrollton, Fort\nDeposit, Eufaula, Eutaw, Moundville, Wetumpka, Marion,\nTuscaloosa, Troy, Greensboro, Hayneville, Jasper, Moody,\nBirmingham, Phenix City, Centreville, Gadsden, Auburn, Selma,\nRoanoke, Double Springs, Talladega, Sylacauga, Rockford,\nDemopolis, Linden, Oneonta, Tuskegee, Pelham, Heflin, Anniston,\nAshland, Centre, Prattville, Valley, Livingston, Vernon, Pell\nCity, Hoover, Fayette, Tallassee, Alabaster, Clanton, Alexander\nCity, Columbiana, and Opelika\n422 AM CDT Sun Apr 6 2025\n\n...FLOOD WATCH REMAINS IN EFFECT THROUGH MONDAY EVENING...\n\n* WHAT...Flooding caused by excessive rainfall remains likely.\n\n* WHERE...All of Central Alabama.\n\n* WHEN...Through Monday evening.\n\n* IMPACTS...Excessive runoff will likely result in flooding of \n  rivers, creeks, streams, and other low-lying and flood-prone \n  locations. Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - Currently locations in northwest Alabama have already\n    received 2 to 4 inches. These amounts will slowly move east\n    through the day.\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be alert for possible Flood \nWarnings. Those living in areas prone to flooding should be prepared \nto take action should flooding develop.\n\n&&\n\n$$\n\n\u0003\n\u0001"
+      },
+      {
+       "product_type": "NWS_FLOOD_WATCH",
+       "office": "BMX",
+       "issued_utc": "2025-04-06T02:42:00+00:00",
+       "text": "123 \nWGUS64 KBMX 060242\nFFABMX\n\nFlood Watch\nNational Weather Service Birmingham AL\n942 PM CDT Sat Apr 5 2025\n\nALZ011>015-017>050-061100-\n/O.CON.KBMX.FA.A.0003.000000T0000Z-250408T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Pickens-Tuscaloosa-Jefferson-Shelby-St. Clair-\nTalladega-Clay-Randolph-Sumter-Greene-Hale-Perry-Bibb-Chilton-\nCoosa-Tallapoosa-Chambers-Marengo-Dallas-Autauga-Lowndes-Elmore-\nMontgomery-Macon-Bullock-Lee-Russell-Pike-Barbour-\nIncluding the cities of Tuskegee, Pelham, Centreville, Talladega,\nOpelika, Marion, Clanton, Hamilton, Pell City, Demopolis,\nAshland, Lafayette, Wetumpka, Double Springs, Birmingham, Linden,\nGreensboro, Montgomery, Selma, Hayneville, Phenix City,\nLivingston, Fort Deposit, Vernon, Moody, Oneonta, Alabaster,\nMoundville, Hoover, Sylacauga, Columbiana, Troy, Centre, Jasper,\nLanett, Anniston, Gadsden, Rockford, Prattville, Tuscaloosa,\nFayette, Dadeville, Eutaw, Union Springs, Auburn, Alexander City,\nTallassee, Sulligent, Valley, Eufaula, Heflin, Roanoke, and\nCarrollton\n942 PM CDT Sat Apr 5 2025\n\n...FLOOD WATCH REMAINS IN EFFECT THROUGH MONDAY EVENING...\n\n* WHAT...Flooding caused by excessive rainfall continues to be \n  possible.\n\n* WHERE...A portion of Central Alabama, including the following \n  counties, Autauga, Barbour, Bibb, Blount, Bullock, Calhoun, \n  Chambers, Cherokee, Chilton, Clay, Cleburne, Coosa, Dallas, \n  Elmore, Etowah, Fayette, Greene, Hale, Jefferson, Lamar, Lee, \n  Lowndes, Macon, Marengo, Marion, Montgomery, Perry, Pickens, Pike, \n  Randolph, Russell, Shelby, St. Clair, Sumter, Talladega, \n  Tallapoosa, Tuscaloosa, Walker and Winston.\n\n* WHEN...Through Monday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be alert for possible Flood \nWarnings. Those living in areas prone to flooding should be prepared \nto take action should flooding develop.\n\n&&\n\n$$\n\n12/Robinson\n\n\u0003\n\u0001"
+      },
+      {
+       "product_type": "NWS_FLOOD_WATCH",
+       "office": "BMX",
+       "issued_utc": "2025-04-05T15:04:00+00:00",
+       "text": "115 \nWGUS64 KBMX 051504\nFFABMX\n\nURGENT - IMMEDIATE BROADCAST REQUESTED\nFlood Watch\nNational Weather Service Birmingham AL\n1004 AM CDT Sat Apr 5 2025\n\nALZ011>015-017>050-060315-\n/O.NEW.KBMX.FA.A.0003.250406T0200Z-250408T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Pickens-Tuscaloosa-Jefferson-Shelby-St. Clair-\nTalladega-Clay-Randolph-Sumter-Greene-Hale-Perry-Bibb-Chilton-\nCoosa-Tallapoosa-Chambers-Marengo-Dallas-Autauga-Lowndes-Elmore-\nMontgomery-Macon-Bullock-Lee-Russell-Pike-Barbour-\nIncluding the cities of Wetumpka, Auburn, Heflin, Hoover, Linden,\nMoundville, Alexander City, Alabaster, Carrollton, Columbiana,\nGreensboro, Union Springs, Oneonta, Troy, Sulligent, Tuscaloosa,\nPrattville, Ashland, Eufaula, Centre, Lanett, Phenix City,\nRoanoke, Fayette, Birmingham, Livingston, Pell City, Centreville,\nHamilton, Talladega, Clanton, Jasper, Lafayette, Sylacauga,\nDouble Springs, Vernon, Montgomery, Selma, Demopolis, Eutaw,\nMarion, Gadsden, Anniston, Rockford, Moody, Pelham, Tuskegee,\nTallassee, Opelika, Valley, Dadeville, Fort Deposit, and\nHayneville\n1004 AM CDT Sat Apr 5 2025\n\n...FLOOD WATCH IN EFFECT FROM 9 PM CDT THIS EVENING THROUGH MONDAY \nEVENING...\n\n* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Autauga, Barbour, Bibb, Blount, Bullock, Calhoun, \n  Chambers, Cherokee, Chilton, Clay, Cleburne, Coosa, Dallas, \n  Elmore, Etowah, Fayette, Greene, Hale, Jefferson, Lamar, Lee, \n  Lowndes, Macon, Marengo, Marion, Montgomery, Perry, Pickens, Pike, \n  Randolph, Russell, Shelby, St. Clair, Sumter, Talladega, \n  Tallapoosa, Tuscaloosa, Walker and Winston.\n\n* WHEN...From 9 PM CDT this evening through Monday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be alert for possible Flood \nWarnings. Those living in areas prone to flooding should be prepared \nto take action should flooding develop.\n\n&&\n\n$$\n\n44\n\n\u0003\n\u0001"
+      }
+     ]
+    },
+    "county_data": {
+     "fips_code": "01125",
+     "county_name": "Tuscaloosa",
+     "state_name": "Alabama",
+     "area_sqmi": 1370.9595571952,
+     "geometry_json": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          -87.266923,
+          33.512929
+         ],
+         [
+          -87.330816,
+          33.491501
+         ],
+         [
+          -87.194841,
+          33.343069
+         ],
+         [
+          -87.180006,
+          33.342979
+         ],
+         [
+          -87.179754,
+          33.32801
+         ],
+         [
+          -87.179638,
+          33.321112
+         ],
+         [
+          -87.162175,
+          33.321012
+         ],
+         [
+          -87.162007,
+          33.306587
+         ],
+         [
+          -87.127142,
+          33.306013
+         ],
+         [
+          -87.126756,
+          33.290844
+         ],
+         [
+          -87.087497,
+          33.290675
+         ],
+         [
+          -87.087546,
+          33.279666
+         ],
+         [
+          -87.074602,
+          33.279682
+         ],
+         [
+          -87.074634,
+          33.276018
+         ],
+         [
+          -87.065754,
+          33.275937
+         ],
+         [
+          -87.065738,
+          33.246907
+         ],
+         [
+          -87.199153,
+          33.196554
+         ],
+         [
+          -87.199317,
+          33.130657
+         ],
+         [
+          -87.281945,
+          33.13306
+         ],
+         [
+          -87.318539,
+          33.006179
+         ],
+         [
+          -87.421936,
+          33.003379
+         ],
+         [
+          -87.715709,
+          33.006824
+         ],
+         [
+          -87.832233,
+          33.017258
+         ],
+         [
+          -87.838047,
+          33.136864
+         ],
+         [
+          -87.837521,
+          33.153637
+         ],
+         [
+          -87.840683,
+          33.524839
+         ],
+         [
+          -87.666661,
+          33.521667
+         ],
+         [
+          -87.631718,
+          33.609833
+         ],
+         [
+          -87.423701,
+          33.602096
+         ],
+         [
+          -87.318532,
+          33.587393
+         ],
+         [
+          -87.266923,
+          33.512929
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    "precipitation_history": [
+     {
+      "year": 2020,
+      "month": 1,
+      "precipitation_in": 7.4
+     },
+     {
+      "year": 2020,
+      "month": 2,
+      "precipitation_in": 14.39
+     },
+     {
+      "year": 2020,
+      "month": 3,
+      "precipitation_in": 7.31
+     },
+     {
+      "year": 2020,
+      "month": 4,
+      "precipitation_in": 10.15
+     },
+     {
+      "year": 2020,
+      "month": 5,
+      "precipitation_in": 2.99
+     },
+     {
+      "year": 2020,
+      "month": 6,
+      "precipitation_in": 4.86
+     },
+     {
+      "year": 2020,
+      "month": 7,
+      "precipitation_in": 4.9
+     },
+     {
+      "year": 2020,
+      "month": 8,
+      "precipitation_in": 4.41
+     },
+     {
+      "year": 2020,
+      "month": 9,
+      "precipitation_in": 1.83
+     },
+     {
+      "year": 2020,
+      "month": 10,
+      "precipitation_in": 4.589999999999999
+     },
+     {
+      "year": 2020,
+      "month": 11,
+      "precipitation_in": 2.14
+     },
+     {
+      "year": 2020,
+      "month": 12,
+      "precipitation_in": 4.45
+     },
+     {
+      "year": 2021,
+      "month": 1,
+      "precipitation_in": 4.19
+     },
+     {
+      "year": 2021,
+      "month": 2,
+      "precipitation_in": 4.86
+     },
+     {
+      "year": 2021,
+      "month": 3,
+      "precipitation_in": 7.84
+     },
+     {
+      "year": 2021,
+      "month": 4,
+      "precipitation_in": 4.36
+     },
+     {
+      "year": 2021,
+      "month": 5,
+      "precipitation_in": 4.91
+     },
+     {
+      "year": 2021,
+      "month": 6,
+      "precipitation_in": 13.17
+     },
+     {
+      "year": 2021,
+      "month": 7,
+      "precipitation_in": 7.86
+     },
+     {
+      "year": 2021,
+      "month": 8,
+      "precipitation_in": 6.65
+     },
+     {
+      "year": 2021,
+      "month": 9,
+      "precipitation_in": 3.54
+     },
+     {
+      "year": 2021,
+      "month": 10,
+      "precipitation_in": 3.01
+     },
+     {
+      "year": 2021,
+      "month": 11,
+      "precipitation_in": 1.4599999999999997
+     },
+     {
+      "year": 2021,
+      "month": 12,
+      "precipitation_in": 4.14
+     },
+     {
+      "year": 2022,
+      "month": 1,
+      "precipitation_in": 4.82
+     },
+     {
+      "year": 2022,
+      "month": 2,
+      "precipitation_in": 7.08
+     },
+     {
+      "year": 2022,
+      "month": 3,
+      "precipitation_in": 7.29
+     },
+     {
+      "year": 2022,
+      "month": 4,
+      "precipitation_in": 5.09
+     },
+     {
+      "year": 2022,
+      "month": 5,
+      "precipitation_in": 4.72
+     },
+     {
+      "year": 2022,
+      "month": 6,
+      "precipitation_in": 2.9999999999999996
+     },
+     {
+      "year": 2022,
+      "month": 7,
+      "precipitation_in": 5.749999999999999
+     },
+     {
+      "year": 2022,
+      "month": 8,
+      "precipitation_in": 5.59
+     },
+     {
+      "year": 2022,
+      "month": 9,
+      "precipitation_in": 2.3199999999999994
+     },
+     {
+      "year": 2022,
+      "month": 10,
+      "precipitation_in": 2.72
+     },
+     {
+      "year": 2022,
+      "month": 11,
+      "precipitation_in": 4.43
+     },
+     {
+      "year": 2022,
+      "month": 12,
+      "precipitation_in": 4.43
+     },
+     {
+      "year": 2023,
+      "month": 1,
+      "precipitation_in": 7.18
+     },
+     {
+      "year": 2023,
+      "month": 2,
+      "precipitation_in": 5.21
+     },
+     {
+      "year": 2023,
+      "month": 3,
+      "precipitation_in": 4.94
+     },
+     {
+      "year": 2023,
+      "month": 4,
+      "precipitation_in": 5.999999999999999
+     },
+     {
+      "year": 2023,
+      "month": 5,
+      "precipitation_in": 2.97
+     },
+     {
+      "year": 2023,
+      "month": 6,
+      "precipitation_in": 3.65
+     },
+     {
+      "year": 2023,
+      "month": 7,
+      "precipitation_in": 7.45
+     },
+     {
+      "year": 2023,
+      "month": 8,
+      "precipitation_in": 3.31
+     },
+     {
+      "year": 2023,
+      "month": 9,
+      "precipitation_in": 1.45
+     },
+     {
+      "year": 2023,
+      "month": 10,
+      "precipitation_in": 0.54
+     },
+     {
+      "year": 2023,
+      "month": 11,
+      "precipitation_in": 1.99
+     },
+     {
+      "year": 2023,
+      "month": 12,
+      "precipitation_in": 3.46
+     },
+     {
+      "year": 2024,
+      "month": 1,
+      "precipitation_in": 7.91
+     },
+     {
+      "year": 2024,
+      "month": 2,
+      "precipitation_in": 5.759999999999999
+     },
+     {
+      "year": 2024,
+      "month": 3,
+      "precipitation_in": 6.19
+     },
+     {
+      "year": 2024,
+      "month": 4,
+      "precipitation_in": 3.31
+     },
+     {
+      "year": 2024,
+      "month": 5,
+      "precipitation_in": 2.85
+     },
+     {
+      "year": 2024,
+      "month": 6,
+      "precipitation_in": 3.87
+     },
+     {
+      "year": 2024,
+      "month": 7,
+      "precipitation_in": 7.39
+     },
+     {
+      "year": 2024,
+      "month": 8,
+      "precipitation_in": 1.37
+     },
+     {
+      "year": 2024,
+      "month": 9,
+      "precipitation_in": 6.35
+     },
+     {
+      "year": 2024,
+      "month": 10,
+      "precipitation_in": 0.16
+     },
+     {
+      "year": 2024,
+      "month": 11,
+      "precipitation_in": 4.24
+     },
+     {
+      "year": 2024,
+      "month": 12,
+      "precipitation_in": 4.71
+     },
+     {
+      "year": 2025,
+      "month": 1,
+      "precipitation_in": 2.8199999999999994
+     },
+     {
+      "year": 2025,
+      "month": 2,
+      "precipitation_in": 3.31
+     },
+     {
+      "year": 2025,
+      "month": 3,
+      "precipitation_in": 4.58
+     }
+    ],
+    "kg_context": {
+     "concepts": [
+      "Flash Flood Warning Status",
+      "Public Communication Actions"
+     ],
+     "matched_classes": [
+      {
+       "label": "FlashFlood",
+       "uri": "http://example.org/flood#FlashFlood",
+       "comment": "Rapid flooding following intense rainfall or dam failure, often with little warning.",
+       "score": 0.6034,
+       "triggering_concept": "Flash Flood Warning Status"
+      },
+      {
+       "label": "Warning System",
+       "uri": "http://example.org/flood#warningSystem",
+       "comment": "Systems used to alert communities about impending floods.",
+       "score": 0.5521,
+       "triggering_concept": "Flash Flood Warning Status"
+      },
+      {
+       "label": "communication plan",
+       "uri": "http://example.org/flood#CommunicationPlan",
+       "comment": "A plan that supports the evacuation plan and helps family members communicate even when cellular communications are disabled.",
+       "score": 0.4424,
+       "triggering_concept": "Public Communication Actions"
+      },
+      {
+       "label": "Evacuation messaging",
+       "uri": "http://example.org/flood#EvacuationMessaging",
+       "comment": "Emergency management officials disseminate clear evacuation messaging to the public for protective actions and priorities.",
+       "score": 0.4338,
+       "triggering_concept": "Public Communication Actions"
+      }
+     ],
+     "evidence": [
+      {
+       "label": "TrustInWarningSystems",
+       "parent_label": "WarningSystem",
+       "concept": "Trust in Flood Warning Systems",
+       "description": "The TrustInWarningSystems entity represents the level of public confidence in flood warning and alert systems, which is crucial for effective disaster management and public safety. This entity encompasses the perception of reliability, accuracy, and timeliness of the information provided by these systems, which can significantly influence community preparedness and response during flood events.",
+       "information": [
+        "Ensure plan compliance with Federal and state accessibility requirements"
+       ],
+       "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+       "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+       "score": 0.3719,
+       "grounded": true,
+       "triggering_concept": "Flash Flood Warning Status"
+      },
+      {
+       "label": "DisasterInformation",
+       "parent_label": "WarningSystem",
+       "concept": "Disaster Preparedness and Response Information",
+       "description": "Disaster Information encompasses the strategies and resources provided to communities to enhance their preparedness and response to disasters. This includes identifying safe shelter options that are resilient to threats and hazards, and ensuring that displaced residents are sheltered or evacuated to locations close to their impacted communities. This approach aims to minimize the burden on host jurisdictions and facilitate effective recovery operations.",
+       "information": [
+        "Identify suitable shelter options that are not susceptible to incident threats/hazards",
+        "In a widespread catastrophic event, shelter or evacuate displaced residents who are unable to return to their permanent residence as close to the impact community as possible (preferably within the impact state) to reduce the burden on host jurisdictions, the individuals and to facilitate recovery operations."
+       ],
+       "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+       "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+       "score": 0.3267,
+       "grounded": true,
+       "triggering_concept": "Flash Flood Warning Status"
+      }
+     ],
+     "graph_paths": [
+      "Flash Flood Warning Status -> WarningSystem -> TrustInWarningSystems",
+      "Flash Flood Warning Status -> WarningSystem -> DisasterInformation"
+     ]
+    }
+   }
+  ]
+ },
+ "full_retrieval_data": [
+  {
+   "input_location": {
+    "name": "Tuscaloosa County, Alabama",
+    "formatted_address": "Tuscaloosa County, AL, USA",
+    "latitude": 33.3227653,
+    "longitude": -87.460397
+   },
+   "timezone": "America/Chicago",
+   "timezone_display_name": "Central Time",
+   "county_data": {
+    "fips_code": "01125",
+    "county_name": "Tuscaloosa",
+    "state_name": "Alabama",
+    "area_sqmi": 1370.9595571952,
+    "geometry_json": {
+     "type": "MultiPolygon",
+     "coordinates": [
+      [
+       [
+        [
+         -87.266923,
+         33.512929
+        ],
+        [
+         -87.330816,
+         33.491501
+        ],
+        [
+         -87.194841,
+         33.343069
+        ],
+        [
+         -87.180006,
+         33.342979
+        ],
+        [
+         -87.179754,
+         33.32801
+        ],
+        [
+         -87.179638,
+         33.321112
+        ],
+        [
+         -87.162175,
+         33.321012
+        ],
+        [
+         -87.162007,
+         33.306587
+        ],
+        [
+         -87.127142,
+         33.306013
+        ],
+        [
+         -87.126756,
+         33.290844
+        ],
+        [
+         -87.087497,
+         33.290675
+        ],
+        [
+         -87.087546,
+         33.279666
+        ],
+        [
+         -87.074602,
+         33.279682
+        ],
+        [
+         -87.074634,
+         33.276018
+        ],
+        [
+         -87.065754,
+         33.275937
+        ],
+        [
+         -87.065738,
+         33.246907
+        ],
+        [
+         -87.199153,
+         33.196554
+        ],
+        [
+         -87.199317,
+         33.130657
+        ],
+        [
+         -87.281945,
+         33.13306
+        ],
+        [
+         -87.318539,
+         33.006179
+        ],
+        [
+         -87.421936,
+         33.003379
+        ],
+        [
+         -87.715709,
+         33.006824
+        ],
+        [
+         -87.832233,
+         33.017258
+        ],
+        [
+         -87.838047,
+         33.136864
+        ],
+        [
+         -87.837521,
+         33.153637
+        ],
+        [
+         -87.840683,
+         33.524839
+        ],
+        [
+         -87.666661,
+         33.521667
+        ],
+        [
+         -87.631718,
+         33.609833
+        ],
+        [
+         -87.423701,
+         33.602096
+        ],
+        [
+         -87.318532,
+         33.587393
+        ],
+        [
+         -87.266923,
+         33.512929
+        ]
+       ]
+      ]
+     ]
+    }
+   },
+   "precipitation_history": [
+    {
+     "year": 2020,
+     "month": 1,
+     "precipitation_in": 7.4
+    },
+    {
+     "year": 2020,
+     "month": 2,
+     "precipitation_in": 14.39
+    },
+    {
+     "year": 2020,
+     "month": 3,
+     "precipitation_in": 7.31
+    },
+    {
+     "year": 2020,
+     "month": 4,
+     "precipitation_in": 10.15
+    },
+    {
+     "year": 2020,
+     "month": 5,
+     "precipitation_in": 2.99
+    },
+    {
+     "year": 2020,
+     "month": 6,
+     "precipitation_in": 4.86
+    },
+    {
+     "year": 2020,
+     "month": 7,
+     "precipitation_in": 4.9
+    },
+    {
+     "year": 2020,
+     "month": 8,
+     "precipitation_in": 4.41
+    },
+    {
+     "year": 2020,
+     "month": 9,
+     "precipitation_in": 1.83
+    },
+    {
+     "year": 2020,
+     "month": 10,
+     "precipitation_in": 4.589999999999999
+    },
+    {
+     "year": 2020,
+     "month": 11,
+     "precipitation_in": 2.14
+    },
+    {
+     "year": 2020,
+     "month": 12,
+     "precipitation_in": 4.45
+    },
+    {
+     "year": 2021,
+     "month": 1,
+     "precipitation_in": 4.19
+    },
+    {
+     "year": 2021,
+     "month": 2,
+     "precipitation_in": 4.86
+    },
+    {
+     "year": 2021,
+     "month": 3,
+     "precipitation_in": 7.84
+    },
+    {
+     "year": 2021,
+     "month": 4,
+     "precipitation_in": 4.36
+    },
+    {
+     "year": 2021,
+     "month": 5,
+     "precipitation_in": 4.91
+    },
+    {
+     "year": 2021,
+     "month": 6,
+     "precipitation_in": 13.17
+    },
+    {
+     "year": 2021,
+     "month": 7,
+     "precipitation_in": 7.86
+    },
+    {
+     "year": 2021,
+     "month": 8,
+     "precipitation_in": 6.65
+    },
+    {
+     "year": 2021,
+     "month": 9,
+     "precipitation_in": 3.54
+    },
+    {
+     "year": 2021,
+     "month": 10,
+     "precipitation_in": 3.01
+    },
+    {
+     "year": 2021,
+     "month": 11,
+     "precipitation_in": 1.4599999999999997
+    },
+    {
+     "year": 2021,
+     "month": 12,
+     "precipitation_in": 4.14
+    },
+    {
+     "year": 2022,
+     "month": 1,
+     "precipitation_in": 4.82
+    },
+    {
+     "year": 2022,
+     "month": 2,
+     "precipitation_in": 7.08
+    },
+    {
+     "year": 2022,
+     "month": 3,
+     "precipitation_in": 7.29
+    },
+    {
+     "year": 2022,
+     "month": 4,
+     "precipitation_in": 5.09
+    },
+    {
+     "year": 2022,
+     "month": 5,
+     "precipitation_in": 4.72
+    },
+    {
+     "year": 2022,
+     "month": 6,
+     "precipitation_in": 2.9999999999999996
+    },
+    {
+     "year": 2022,
+     "month": 7,
+     "precipitation_in": 5.749999999999999
+    },
+    {
+     "year": 2022,
+     "month": 8,
+     "precipitation_in": 5.59
+    },
+    {
+     "year": 2022,
+     "month": 9,
+     "precipitation_in": 2.3199999999999994
+    },
+    {
+     "year": 2022,
+     "month": 10,
+     "precipitation_in": 2.72
+    },
+    {
+     "year": 2022,
+     "month": 11,
+     "precipitation_in": 4.43
+    },
+    {
+     "year": 2022,
+     "month": 12,
+     "precipitation_in": 4.43
+    },
+    {
+     "year": 2023,
+     "month": 1,
+     "precipitation_in": 7.18
+    },
+    {
+     "year": 2023,
+     "month": 2,
+     "precipitation_in": 5.21
+    },
+    {
+     "year": 2023,
+     "month": 3,
+     "precipitation_in": 4.94
+    },
+    {
+     "year": 2023,
+     "month": 4,
+     "precipitation_in": 5.999999999999999
+    },
+    {
+     "year": 2023,
+     "month": 5,
+     "precipitation_in": 2.97
+    },
+    {
+     "year": 2023,
+     "month": 6,
+     "precipitation_in": 3.65
+    },
+    {
+     "year": 2023,
+     "month": 7,
+     "precipitation_in": 7.45
+    },
+    {
+     "year": 2023,
+     "month": 8,
+     "precipitation_in": 3.31
+    },
+    {
+     "year": 2023,
+     "month": 9,
+     "precipitation_in": 1.45
+    },
+    {
+     "year": 2023,
+     "month": 10,
+     "precipitation_in": 0.54
+    },
+    {
+     "year": 2023,
+     "month": 11,
+     "precipitation_in": 1.99
+    },
+    {
+     "year": 2023,
+     "month": 12,
+     "precipitation_in": 3.46
+    },
+    {
+     "year": 2024,
+     "month": 1,
+     "precipitation_in": 7.91
+    },
+    {
+     "year": 2024,
+     "month": 2,
+     "precipitation_in": 5.759999999999999
+    },
+    {
+     "year": 2024,
+     "month": 3,
+     "precipitation_in": 6.19
+    },
+    {
+     "year": 2024,
+     "month": 4,
+     "precipitation_in": 3.31
+    },
+    {
+     "year": 2024,
+     "month": 5,
+     "precipitation_in": 2.85
+    },
+    {
+     "year": 2024,
+     "month": 6,
+     "precipitation_in": 3.87
+    },
+    {
+     "year": 2024,
+     "month": 7,
+     "precipitation_in": 7.39
+    },
+    {
+     "year": 2024,
+     "month": 8,
+     "precipitation_in": 1.37
+    },
+    {
+     "year": 2024,
+     "month": 9,
+     "precipitation_in": 6.35
+    },
+    {
+     "year": 2024,
+     "month": 10,
+     "precipitation_in": 0.16
+    },
+    {
+     "year": 2024,
+     "month": 11,
+     "precipitation_in": 4.24
+    },
+    {
+     "year": 2024,
+     "month": 12,
+     "precipitation_in": 4.71
+    },
+    {
+     "year": 2025,
+     "month": 1,
+     "precipitation_in": 2.8199999999999994
+    },
+    {
+     "year": 2025,
+     "month": 2,
+     "precipitation_in": 3.31
+    },
+    {
+     "year": 2025,
+     "month": 3,
+     "precipitation_in": 4.58
+    }
+   ],
+   "precipitation_forecast": [],
+   "flood_event_history": [
+    {
+     "type": "Flash Flood",
+     "date": "2021-07-24",
+     "distance_from_query_point_miles": 8.95,
+     "warning_zone": "TUSCALOOSA CO.",
+     "county": "Tuscaloosa",
+     "location": {
+      "latitude": 33.2074,
+      "longitude": -87.5313
+     }
+    },
+    {
+     "type": "Flood",
+     "date": "2020-02-06",
+     "distance_from_query_point_miles": 9.29,
+     "warning_zone": "TUSCALOOSA CO.",
+     "county": "Tuscaloosa",
+     "location": {
+      "latitude": 33.2138,
+      "longitude": -87.5548
+     }
+    },
+    {
+     "type": "Flash Flood",
+     "date": "2021-07-23",
+     "distance_from_query_point_miles": 9.91,
+     "warning_zone": "TUSCALOOSA CO.",
+     "county": "Tuscaloosa",
+     "location": {
+      "latitude": 33.2079,
+      "longitude": -87.5635
+     }
+    },
+    {
+     "type": "Flash Flood",
+     "date": "2023-05-09",
+     "distance_from_query_point_miles": 10.58,
+     "warning_zone": "TUSCALOOSA CO.",
+     "county": "Tuscaloosa",
+     "location": {
+      "latitude": 33.2,
+      "longitude": -87.57
+     }
+    },
+    {
+     "type": "Flash Flood",
+     "date": "2020-04-12",
+     "distance_from_query_point_miles": 10.94,
+     "warning_zone": "TUSCALOOSA CO.",
+     "county": "Tuscaloosa",
+     "location": {
+      "latitude": 33.2243,
+      "longitude": -87.6086
+     }
+    },
+    {
+     "type": "Flash Flood",
+     "date": "2020-07-07",
+     "distance_from_query_point_miles": 11.64,
+     "warning_zone": "TUSCALOOSA CO.",
+     "county": "Tuscaloosa",
+     "location": {
+      "latitude": 33.22,
+      "longitude": -87.62
+     }
+    },
+    {
+     "type": "Flash Flood",
+     "date": "2021-09-18",
+     "distance_from_query_point_miles": 13.58,
+     "warning_zone": "TUSCALOOSA CO.",
+     "county": "Tuscaloosa",
+     "location": {
+      "latitude": 33.165,
+      "longitude": -87.601
+     }
+    },
+    {
+     "type": "Flash Flood",
+     "date": "2021-06-19",
+     "distance_from_query_point_miles": 14.38,
+     "warning_zone": "TUSCALOOSA CO.",
+     "county": "Tuscaloosa",
+     "location": {
+      "latitude": 33.241,
+      "longitude": -87.689
+     }
+    },
+    {
+     "type": "Flash Flood",
+     "date": "2022-03-22",
+     "distance_from_query_point_miles": 15.31,
+     "warning_zone": "TUSCALOOSA CO.",
+     "county": "Tuscaloosa",
+     "location": {
+      "latitude": 33.218,
+      "longitude": -87.6936
+     }
+    },
+    {
+     "type": "Flash Flood",
+     "date": "2020-02-10",
+     "distance_from_query_point_miles": 22.33,
+     "warning_zone": "TUSCALOOSA CO.",
+     "county": "Tuscaloosa",
+     "location": {
+      "latitude": 33.23,
+      "longitude": -87.83
+     }
+    },
+    {
+     "type": "Flash Flood",
+     "date": "2022-02-17",
+     "distance_from_query_point_miles": 26.7,
+     "warning_zone": "TUSCALOOSA CO.",
+     "county": "Tuscaloosa",
+     "location": {
+      "latitude": 33.097,
+      "longitude": -87.835
+     }
+    }
+   ],
+   "social_vulnerability_index": {
+    "release_year": 2022,
+    "overall_ranking": {
+     "national": 0.651,
+     "state": 0.2879
+    },
+    "themes": {
+     "Socioeconomic Status": 0.2576,
+     "Household Characteristics": 0.0152,
+     "Racial & Ethnic Minority Status": 0.6364,
+     "Housing Type & Transportation": 0.7879
+    },
+    "variables": {
+     "No Health Insurance": 0.0455,
+     "No High School Diploma": 0.0758,
+     "Housing Cost Burden": 0.8636,
+     "Unemployed": 0.5455,
+     "Below 150% Poverty": 0.2424,
+     "English Language Proficiency (limited)": 0.5606,
+     "Single-Parent Households": 0.6667,
+     "Civilian with a Disability": 0.0303,
+     "Aged 17 & Younger": 0.1364,
+     "Aged 65 & Older": 0.0152,
+     "Minority (all except white, non-Hispanic)": 0.6364,
+     "Group Quarters": 0.8636,
+     "No Vehicle": 0.4394,
+     "Crowding (>1 person/room)": 0.6061,
+     "Mobile Homes": 0.1061,
+     "Multi-Unit Structures (10+)": 1.0
+    },
+    "county_estimates": {
+     "note": "CDC/ATSDR SVI 2022 (ACS 2018-2022 5-year estimates). Counts and percents are county estimates; moe is the ACS 90% margin of error, so the 90% interval is percent +/- percent_moe (percentage points). national_percentile_rank is the rank among all United States counties (0 to 1), not a share of people. Do not add households and people together.",
+     "no_vehicle": {
+      "households_without_vehicle": 4821,
+      "households_without_vehicle_moe": 626,
+      "denominator": "occupied housing units (households)",
+      "total_households": 84743,
+      "total_households_moe": 788,
+      "percent_of_households": 5.7,
+      "percent_moe_points": 0.7,
+      "national_percentile_rank": 0.5562
+     },
+     "disability": {
+      "people_with_disability": 28597,
+      "people_with_disability_moe": 1443,
+      "denominator": "civilian noninstitutionalized population (count not in the SVI file; not total population)",
+      "percent_of_denominator": 12.5,
+      "percent_moe_points": 0.6,
+      "national_percentile_rank": 0.2097
+     }
+    },
+    "overall_ranking_note": "overall_ranking.national is the RPL_THEMES rank among United States counties; .state among Alabama counties.",
+    "themes_and_variables_rank_among": "Alabama counties (state percentile ranks, 0 to 1)"
+   },
+   "river_gauges": [
+    {
+     "site_name": "CRIBBS MILL CREEK AT WW PLANT AT TUSCALOOSA, AL.",
+     "year": 2025,
+     "gage_height_ft": null,
+     "discharge_cfs": 22.031780821917827
+    },
+    {
+     "site_name": "BLACK WARRIOR R AT BANKHEAD L&D NEAR BESSEMER AL",
+     "year": 2025,
+     "gage_height_ft": 254.6225753424656,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "LAKE TUSCALOOSA NEAR TUSCALOOSA, ALABAMA",
+     "year": 2025,
+     "gage_height_ft": 223.30480769230752,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "BLACK WARRIOR R BL BANKHEAD L&D NEAR BESSEMER AL",
+     "year": 2025,
+     "gage_height_ft": 186.54035616438364,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "BLACK WARRIOR RIVER AT HOLT L&D NEAR HOLT AL.",
+     "year": 2025,
+     "gage_height_ft": 186.4485205479451,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "BLACK WARRIOR RIVER BELOW HOLT L&D NEAR HOLT AL",
+     "year": 2025,
+     "gage_height_ft": 124.55904761904765,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "BLACK WARRIOR RIVER AT NORTHPORT AL",
+     "year": 2025,
+     "gage_height_ft": 124.52323287671237,
+     "discharge_cfs": 7440.432876712329
+    },
+    {
+     "site_name": "BLACK WARRIOR R BL OLIVER L&D NEAR TUSCALOOSA, AL.",
+     "year": 2025,
+     "gage_height_ft": 99.33898630136983,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "SIPSEY RIVER NR ELROD, AL",
+     "year": 2025,
+     "gage_height_ft": 8.616535211267607,
+     "discharge_cfs": 815.994505494505
+    },
+    {
+     "site_name": "NORTH RIVER NEAR SAMANTHA AL",
+     "year": 2025,
+     "gage_height_ft": 2.891291208791211,
+     "discharge_cfs": 329.71769230769235
+    },
+    {
+     "site_name": "CRIBBS MILL CREEK AT WW PLANT AT TUSCALOOSA, AL.",
+     "year": 2024,
+     "gage_height_ft": null,
+     "discharge_cfs": 16.981803278688524
+    },
+    {
+     "site_name": "BLACK WARRIOR R AT BANKHEAD L&D NEAR BESSEMER AL",
+     "year": 2024,
+     "gage_height_ft": 254.64249307479216,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "LAKE TUSCALOOSA NEAR TUSCALOOSA, ALABAMA",
+     "year": 2024,
+     "gage_height_ft": 223.16879781420758,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "BLACK WARRIOR R BL BANKHEAD L&D NEAR BESSEMER AL",
+     "year": 2024,
+     "gage_height_ft": 186.53909604519768,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "BLACK WARRIOR RIVER AT HOLT L&D NEAR HOLT AL.",
+     "year": 2024,
+     "gage_height_ft": 186.48002747252747,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "BLACK WARRIOR RIVER BELOW HOLT L&D NEAR HOLT AL",
+     "year": 2024,
+     "gage_height_ft": 124.331912568306,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "BLACK WARRIOR RIVER AT NORTHPORT AL",
+     "year": 2024,
+     "gage_height_ft": 124.27267759562847,
+     "discharge_cfs": 5625.368032786885
+    },
+    {
+     "site_name": "BLACK WARRIOR R BL OLIVER L&D NEAR TUSCALOOSA, AL.",
+     "year": 2024,
+     "gage_height_ft": 98.45144808743166,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "SIPSEY RIVER NR ELROD, AL",
+     "year": 2024,
+     "gage_height_ft": 7.752131147540974,
+     "discharge_cfs": 588.0445355191258
+    },
+    {
+     "site_name": "NORTH RIVER NEAR SAMANTHA AL",
+     "year": 2024,
+     "gage_height_ft": 2.59587431693989,
+     "discharge_cfs": 249.43551912568276
+    }
+   ],
+   "critical_infrastructure": [
+    {
+     "name": "SHELTON STATE COMMUNITY COLLEGE",
+     "category": "College",
+     "address": "9500 OLD GREENSBORO RD",
+     "city": "TUSCALOOSA",
+     "latitude": 33.120531423000045,
+     "longitude": -87.56148012899996
+    },
+    {
+     "name": "STILLMAN COLLEGE",
+     "category": "College",
+     "address": "3601 STILLMAN BOULEVARD",
+     "city": "TUSCALOOSA",
+     "latitude": 33.199470259,
+     "longitude": -87.58512778599999
+    },
+    {
+     "name": "THE UNIVERSITY OF ALABAMA",
+     "category": "College",
+     "address": "739 UNIVERSITY BLVD",
+     "city": "TUSCALOOSA",
+     "latitude": 33.21439965800005,
+     "longitude": -87.54576646699996
+    },
+    {
+     "name": "UNIVERSITY ACADEMY OF HAIR DESIGN",
+     "category": "College",
+     "address": "2204 GREENSBORO AVENUE",
+     "city": "TUSCALOOSA",
+     "latitude": 33.24131424500001,
+     "longitude": -87.58963612899998
+    },
+    {
+     "name": "UNIVERSITY OF ALABAMA SYSTEM OFFICE",
+     "category": "College",
+     "address": "500 UNIVERSITY BLVD. EAST",
+     "city": "TUSCALOOSA",
+     "latitude": 33.206967,
+     "longitude": -87.529571
+    },
+    {
+     "name": "Fosters - Ralph Fire Protection District Ralph Station",
+     "category": "Fire/EMS",
+     "address": "17119 Ralph Loop Road",
+     "city": "Ralph",
+     "latitude": 33.043292576,
+     "longitude": -87.76706616999996
+    },
+    {
+     "name": "Hagler Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "154511  Hagler Coaling Road",
+     "city": "Duncanville",
+     "latitude": 33.03641003300004,
+     "longitude": -87.33901496099998
+    },
+    {
+     "name": "Romulus Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "16500 Romulus Road",
+     "city": "Buhl",
+     "latitude": 33.14790217900003,
+     "longitude": -87.751466128
+    },
+    {
+     "name": "Fosters - Ralph Volunteer Fire Department Fosters Station",
+     "category": "Fire/EMS",
+     "address": "14705 Gainsville Road",
+     "city": "Fosters",
+     "latitude": 33.09408917000002,
+     "longitude": -87.690991108
+    },
+    {
+     "name": "Duncanville Volunteer Fire Department Inglewood Station",
+     "category": "Fire/EMS",
+     "address": "13970 Old Greensboro Road",
+     "city": "Tuscaloosa",
+     "latitude": 33.078032173000054,
+     "longitude": -87.55580106899998
+    },
+    {
+     "name": "Tuscaloosa Fire Rescue Station 8",
+     "category": "Fire/EMS",
+     "address": "2200 Eutaw Highway",
+     "city": "Tuscaloosa",
+     "latitude": 33.19347335100002,
+     "longitude": -87.59977400099996
+    },
+    {
+     "name": "Tuscaloosa Fire Rescue Station 1",
+     "category": "Fire/EMS",
+     "address": "1501 Greensboro Avenue",
+     "city": "Tuscaloosa",
+     "latitude": 33.19921919700005,
+     "longitude": -87.56340207699998
+    },
+    {
+     "name": "Tuscaloosa Fire and Rescue Station 5",
+     "category": "Fire/EMS",
+     "address": "2200 Greensboro Avenue",
+     "city": "Tuscaloosa",
+     "latitude": 33.19132719600003,
+     "longitude": -87.55976107499998
+    },
+    {
+     "name": "Sipsey Valley Volunteer Fire Department Elrod Station",
+     "category": "Fire/EMS",
+     "address": "Malone Creek Road and State Highway 140",
+     "city": "Elrod",
+     "latitude": 33.25564757400002,
+     "longitude": -87.79266520799996
+    },
+    {
+     "name": "Sipsey Valley Volunteer Fire Department Station 1",
+     "category": "Fire/EMS",
+     "address": "11965 Sipsey Valley Road North",
+     "city": "Buhl",
+     "latitude": 33.256446073,
+     "longitude": -87.752796767
+    },
+    {
+     "name": "Echola Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "14908 Echola Road",
+     "city": "Echola",
+     "latitude": 33.34445460400002,
+     "longitude": -87.79024005599996
+    },
+    {
+     "name": "Coker Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "14608 State Highway 140",
+     "city": "Coker",
+     "latitude": 33.245356328000014,
+     "longitude": -87.684789288
+    },
+    {
+     "name": "Mount Olive Fire Protection District",
+     "category": "Fire/EMS",
+     "address": "13322 Mount Olive Road",
+     "city": "Coker",
+     "latitude": 33.299961481000025,
+     "longitude": -87.65135823499998
+    },
+    {
+     "name": "Tuscaloosa Fire Rescue Station 12",
+     "category": "Fire/EMS",
+     "address": "7515 Robert Cardinal Airport Road",
+     "city": "Tuscaloosa",
+     "latitude": 33.223298301,
+     "longitude": -87.60996639299998
+    },
+    {
+     "name": "Northport Fire Rescue Station 1",
+     "category": "Fire/EMS",
+     "address": "3500 McFarland Boulevard",
+     "city": "Northport",
+     "latitude": 33.241031206,
+     "longitude": -87.59259908799999
+    },
+    {
+     "name": "Northport Fire Rescue Station 3",
+     "category": "Fire/EMS",
+     "address": "1101 Martin Luther King Junior Boulevard",
+     "city": "Northport",
+     "latitude": 33.229037671000015,
+     "longitude": -87.56938349199999
+    },
+    {
+     "name": "Northport Fire Rescue Station 2",
+     "category": "Fire/EMS",
+     "address": "5500 State Highway 69 North",
+     "city": "Northport",
+     "latitude": 33.26012891100004,
+     "longitude": -87.57265148299996
+    },
+    {
+     "name": "Northport Fire Rescue Station 4",
+     "category": "Fire/EMS",
+     "address": "4900 Rose Boulevard",
+     "city": "Northport",
+     "latitude": 33.304319496,
+     "longitude": -87.607353908
+    },
+    {
+     "name": "Montgomery Volunteer Fire Department Station 2",
+     "category": "Fire/EMS",
+     "address": "15012 Jackson Trace Road",
+     "city": "Coker",
+     "latitude": 33.345514441000034,
+     "longitude": -87.709951193
+    },
+    {
+     "name": "Montgomery Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "16780 Mormon Road",
+     "city": "Northport",
+     "latitude": 33.39786043000004,
+     "longitude": -87.712183241
+    },
+    {
+     "name": "Carrolls Creek Volunteer Fire Department Station 3",
+     "category": "Fire/EMS",
+     "address": "12165 Knoll Road",
+     "city": "Northport",
+     "latitude": 33.31726237700002,
+     "longitude": -87.60150426499996
+    },
+    {
+     "name": "Carrolls Creek Volunteer Fire Department Station 1",
+     "category": "Fire/EMS",
+     "address": "14452 Firehouse Road",
+     "city": "Northport",
+     "latitude": 33.32423688800003,
+     "longitude": -87.580641878
+    },
+    {
+     "name": "Carrolls Creek Volunteer Fire Department Station 2",
+     "category": "Fire/EMS",
+     "address": "11604 Stonehedge Road",
+     "city": "Northport",
+     "latitude": 33.36024541100005,
+     "longitude": -87.58171473699997
+    },
+    {
+     "name": "Duncanville Volunteer Fire Department Southfork Station",
+     "category": "Fire/EMS",
+     "address": "13537 Fire Station Road",
+     "city": "Duncanville",
+     "latitude": 33.090009178,
+     "longitude": -87.460081043
+    },
+    {
+     "name": "Duncanville Volunteer Fire Department Monticello Station",
+     "category": "Fire/EMS",
+     "address": "11340 Monticello Drive",
+     "city": "Duncanville",
+     "latitude": 33.115813633000016,
+     "longitude": -87.48045321299998
+    },
+    {
+     "name": "Tuscaloosa Fire Rescue Station 7",
+     "category": "Fire/EMS",
+     "address": "105 Skyland Boulevard",
+     "city": "Tuscaloosa",
+     "latitude": 33.16602949500003,
+     "longitude": -87.53814483399998
+    },
+    {
+     "name": "Tuscaloosa Fire Rescue Station 9",
+     "category": "Fire/EMS",
+     "address": "3942 Woodland Forrest Drive",
+     "city": "Tuscaloosa",
+     "latitude": 33.17076119500001,
+     "longitude": -87.47865005199998
+    },
+    {
+     "name": "Tuscaloosa Fire Rescue Station 2",
+     "category": "Fire/EMS",
+     "address": "322 Paul Bryant Drive East",
+     "city": "Tuscaloosa",
+     "latitude": 33.2059542,
+     "longitude": -87.53212406899996
+    },
+    {
+     "name": "Tuscaloosa Fire Rescue Station 4",
+     "category": "Fire/EMS",
+     "address": "815 25th Avenue East",
+     "city": "Tuscaloosa",
+     "latitude": 33.207173202000035,
+     "longitude": -87.50402706099999
+    },
+    {
+     "name": "Tuscaloosa Fire Rescue Station 6",
+     "category": "Fire/EMS",
+     "address": "3601 Loop Road",
+     "city": "Tuscaloosa",
+     "latitude": 33.19151819800004,
+     "longitude": -87.490583056
+    },
+    {
+     "name": "Coaling Fire Department Station 3",
+     "category": "Fire/EMS",
+     "address": "13950 Keenes Mill Road",
+     "city": "Coaling",
+     "latitude": 33.19191563100003,
+     "longitude": -87.388107365
+    },
+    {
+     "name": "Coaling Fire Department Station 2",
+     "category": "Fire/EMS",
+     "address": "11281 Stephens Loop",
+     "city": "Coaling",
+     "latitude": 33.15588264300004,
+     "longitude": -87.339505751
+    },
+    {
+     "name": "Coaling Fire Department Station 1",
+     "category": "Fire/EMS",
+     "address": "15150 US Highway 11 North",
+     "city": "Cottondale",
+     "latitude": 33.17220820700004,
+     "longitude": -87.34645001999996
+    },
+    {
+     "name": "Tuscaloosa Fire Rescue Station 11",
+     "category": "Fire/EMS",
+     "address": "10293 Covered Bridge Road",
+     "city": "Cottondale",
+     "latitude": 33.18431738600003,
+     "longitude": -87.30570991599996
+    },
+    {
+     "name": "Vance Volunteer Fire Department Station 2",
+     "category": "Fire/EMS",
+     "address": "17788 Wallace Chapel Road",
+     "city": "Vance",
+     "latitude": 33.149965533,
+     "longitude": -87.253768917
+    },
+    {
+     "name": "Vance Volunteer Fire Department Station 1",
+     "category": "Fire/EMS",
+     "address": "10902 Public Safety Road",
+     "city": "Vance",
+     "latitude": 33.17571048100001,
+     "longitude": -87.233732771
+    },
+    {
+     "name": "Tuscaloosa Fire Rescue Station 3",
+     "category": "Fire/EMS",
+     "address": "202 Rice Valley Road Northeast",
+     "city": "Tuscaloosa",
+     "latitude": 33.24193088000004,
+     "longitude": -87.53225201099997
+    },
+    {
+     "name": "Tuscaloosa Fire Rescue Station 10",
+     "category": "Fire/EMS",
+     "address": "8101 New Watermelon Road",
+     "city": "Tuscaloosa",
+     "latitude": 33.293502628,
+     "longitude": -87.491646071
+    },
+    {
+     "name": "Yellow Creek Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "16040 Yellow Creek Road",
+     "city": "Tuscaloosa",
+     "latitude": 33.37154007000004,
+     "longitude": -87.487971486
+    },
+    {
+     "name": "Nicol Fire Department",
+     "category": "Fire/EMS",
+     "address": "14105 Old Lock 15 Road",
+     "city": "Tuscaloosa",
+     "latitude": 33.31820348300005,
+     "longitude": -87.448363287
+    },
+    {
+     "name": "Brookwood Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "15689 State Highway 216",
+     "city": "Brookwood",
+     "latitude": 33.25378144800004,
+     "longitude": -87.32745473399996
+    },
+    {
+     "name": "Mayfield Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "19572 State Highway 171",
+     "city": "Fayette",
+     "latitude": 33.48160963000004,
+     "longitude": -87.795738761
+    },
+    {
+     "name": "Samantha Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "12995 Northside Road",
+     "city": "Northport",
+     "latitude": 33.46523226300002,
+     "longitude": -87.63190958999996
+    },
+    {
+     "name": "Green Pond Volunteer Fire Department Station 2",
+     "category": "Fire/EMS",
+     "address": "11350 Woodland Lake Road",
+     "city": "McCalla",
+     "latitude": 33.22773412600003,
+     "longitude": -87.16101276699999
+    },
+    {
+     "name": "Lakeview Fire Protection District",
+     "category": "Fire/EMS",
+     "address": "21289 Phyllis Drive",
+     "city": "Lakeview",
+     "latitude": 33.274540177,
+     "longitude": -87.133420898
+    }
+   ],
+   "land_cover": {
+    "11": 76770,
+    "21": 308600,
+    "22": 161020,
+    "23": 59165,
+    "24": 16005,
+    "31": 31596,
+    "41": 747665,
+    "42": 950987,
+    "43": 491407,
+    "52": 169462,
+    "71": 133780,
+    "81": 288664,
+    "82": 39348,
+    "90": 461302,
+    "95": 9536
+   },
+   "elevation_data": {
+    "mean_elevation_ft": 377.8,
+    "median_elevation_ft": 370.73,
+    "min_elevation_ft": 55.77,
+    "max_elevation_ft": 800.52,
+    "stdev_elevation_ft": 136.08
+   },
+   "base_flood_elevation": [
+    {
+     "water_name": "BLACK WARRIOR RIVER",
+     "bfe_ft": 158.6,
+     "streambed_ft": null,
+     "flood_depth_ft": null,
+     "distance_miles": 4.77,
+     "cross_section_letter": "AQ",
+     "datum": "NAVD88"
+    },
+    {
+     "water_name": "NORTH RIVER",
+     "bfe_ft": 155.9,
+     "streambed_ft": null,
+     "flood_depth_ft": null,
+     "distance_miles": 4.89,
+     "cross_section_letter": "F",
+     "datum": "NAVD88"
+    },
+    {
+     "water_name": "BLACK WARRIOR RIVER TRIB NO 3",
+     "bfe_ft": 291.8,
+     "streambed_ft": null,
+     "flood_depth_ft": null,
+     "distance_miles": 5.17,
+     "cross_section_letter": "H",
+     "datum": "NAVD88"
+    },
+    {
+     "water_name": "BLACK WARRIOR RIVER TRIB NO 3A",
+     "bfe_ft": 269.9,
+     "streambed_ft": null,
+     "flood_depth_ft": null,
+     "distance_miles": 5.65,
+     "cross_section_letter": "C",
+     "datum": "NAVD88"
+    }
+   ],
+   "floodplain_100yr": null,
+   "event_snapshot": {
+    "event": {
+     "event_id": "tuscaloosa_ffw_2025_04",
+     "name": "Tuscaloosa just after a flash flood warning ended, April 2025 (new case 8, control)",
+     "state": "Alabama",
+     "decision_time_utc": "2025-04-06T13:45:00+00:00",
+     "window_end_utc": "2025-04-06T16:30:00+00:00",
+     "note": "Products issued at or before 8:45 a.m. CDT Sunday, April 6, 2025. Window to the last flood advisory end, 11:30 a.m. CDT."
+    },
+    "decision_time_utc": "2025-04-06T13:45:00+00:00",
+    "window_end_utc": "2025-04-06T16:30:00+00:00",
+    "excessive_rainfall_outlooks": [
+     {
+      "day": 1,
+      "category": "MDT",
+      "category_meaning": "Moderate (at least 40%)",
+      "issued_utc": "2025-04-06T08:15:00+00:00",
+      "valid_utc": [
+       "2025-04-06T12:00:00+00:00",
+       "2025-04-07T12:00:00+00:00"
+      ],
+      "share_of_county": 0.339
+     },
+     {
+      "day": 1,
+      "category": "SLGT",
+      "category_meaning": "Slight (at least 15%)",
+      "issued_utc": "2025-04-06T08:15:00+00:00",
+      "valid_utc": [
+       "2025-04-06T12:00:00+00:00",
+       "2025-04-07T12:00:00+00:00"
+      ],
+      "share_of_county": 1.0
+     },
+     {
+      "day": 1,
+      "category": "MRGL",
+      "category_meaning": "Marginal (at least 5%)",
+      "issued_utc": "2025-04-06T08:15:00+00:00",
+      "valid_utc": [
+       "2025-04-06T12:00:00+00:00",
+       "2025-04-07T12:00:00+00:00"
+      ],
+      "share_of_county": 0.678
+     }
+    ],
+    "flood_watches": [
+     {
+      "office": "BMX",
+      "start_utc": "already in effect",
+      "end_utc": "2025-04-08T00:00:00+00:00",
+      "issued_utc": "2025-04-06T09:22:00+00:00",
+      "rain_in": {
+       "min": 2.0,
+       "max": 4.0,
+       "local_max": 4.0
+      },
+      "in_effect_during_window": true
+     }
+    ],
+    "river_forecasts": [],
+    "flood_warnings": [
+     {
+      "event": "KBMX.FA.Y.0029",
+      "event_number": "0029",
+      "product": "Flood Advisory",
+      "status": "in_effect",
+      "status_note": "IN EFFECT at the decision time; use the latest product below.",
+      "first_issued_utc": "2025-04-06T13:27:00+00:00",
+      "event_start_utc": "2025-04-06T13:27:00+00:00",
+      "latest_product": "Flood Statement",
+      "latest_update_utc": "2025-04-06T13:27:00+00:00",
+      "latest_vtec_action": "NEW",
+      "ends_utc": "2025-04-06T14:45:00+00:00",
+      "minutes_since_latest_update": 18,
+      "county_fips": [
+       "01125"
+      ],
+      "minutes_remaining": 60,
+      "headline": "FLOOD ADVISORY IN EFFECT UNTIL 945 AM CDT THIS MORNING",
+      "rain_already_fallen_in": [
+       2.5,
+       3.0
+      ],
+      "additional_rain_possible_in": [
+       0.5,
+       1.0
+      ],
+      "superseded_products": [],
+      "latest_product_text": "ALC125-061445-\n/O.NEW.KBMX.FA.Y.0029.250406T1327Z-250406T1445Z/\n/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nTuscaloosa AL-\n827 AM CDT Sun Apr 6 2025\n\n...FLOOD ADVISORY IN EFFECT UNTIL 945 AM CDT THIS MORNING...\n...REPLACES FLASH FLOOD WARNING...\n\n* WHAT...Urban and small stream flooding caused by excessive \n  rainfall is expected.\n\n* WHERE...A portion of central Alabama, including the following \n  county, Tuscaloosa.\n\n* WHEN...Until 945 AM CDT.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. \n\n* ADDITIONAL DETAILS...\n  - At 827 AM CDT, Doppler radar indicated heavy rain due to\n    thunderstorms. This will cause urban and small stream\n    flooding. Between 2.5 and 3 inches of rain have fallen.\n  - Additional rainfall amounts of 0.5 to 1 inch are expected\n    over the area. This additional rain will result in minor\n    flooding.\n  - Some locations that will experience flooding include...\n    Tuscaloosa, Northport, Holt, University Mall, McFarland Mall,\n    Bryant Denny Stadium, Tuscaloosa Amphitheater, Shelton State\n    Community College, Tuscaloosa Regional Airport, University Of\n    Alabama Quad, Taylorville, Stillman College, Oliver Lock And\n    Dam, Lake Tuscaloosa Dam, Cottondale, Palmore Park,\n    Englewood, Lake Harris, Holt Lock And Dam and Little Sandy.\n\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nTurn around, don't drown when encountering flooded roads. Most flood \ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law \nenforcement and request they pass this information to the National \nWeather Service when you can do so safely.\n\n&&\n\nLAT...LON 3309 8746 3309 8759 3322 8767 3329 8761\n      3330 8748 3319 8738"
+     },
+     {
+      "event": "KBMX.FA.Y.0025",
+      "event_number": "0025",
+      "product": "Flood Advisory",
+      "status": "in_effect",
+      "status_note": "IN EFFECT at the decision time; use the latest product below.",
+      "first_issued_utc": "2025-04-06T10:33:00+00:00",
+      "event_start_utc": "2025-04-06T10:33:00+00:00",
+      "latest_product": "Flood Statement",
+      "latest_update_utc": "2025-04-06T10:33:00+00:00",
+      "latest_vtec_action": "NEW",
+      "ends_utc": "2025-04-06T16:30:00+00:00",
+      "minutes_since_latest_update": 192,
+      "county_fips": [
+       "01009",
+       "01057",
+       "01073",
+       "01125",
+       "01127"
+      ],
+      "minutes_remaining": 165,
+      "headline": "FLOOD ADVISORY IN EFFECT UNTIL 1130 AM CDT THIS MORNING",
+      "rain_already_fallen_in": [
+       0.5,
+       1.5
+      ],
+      "additional_rain_possible_in": [
+       1.0,
+       2.0
+      ],
+      "superseded_products": [],
+      "latest_product_text": "ALC009-057-073-125-127-061630-\n/O.NEW.KBMX.FA.Y.0025.250406T1033Z-250406T1630Z/\n/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nBlount AL-Fayette AL-Jefferson AL-Tuscaloosa AL-Walker AL-\n533 AM CDT Sun Apr 6 2025\n\n...FLOOD ADVISORY IN EFFECT UNTIL 1130 AM CDT THIS MORNING...\n\n* WHAT...Urban and small stream flooding caused by excessive \n  rainfall is expected.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Blount, Fayette, Jefferson, Tuscaloosa and Walker.\n\n* WHEN...Until 1130 AM CDT.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. \n  Ponding of water in urban or other areas is occurring or is \n  imminent.\n\n* ADDITIONAL DETAILS...\n  - At 533 AM CDT, Doppler radar indicated heavy rain due to\n    thunderstorms. This will cause urban and small stream\n    flooding. Between 0.5 and 1.5 inches of rain have fallen.\n  - Additional rainfall amounts of 1 to 2 inches are expected\n    over the area. This additional rain will result in minor\n    flooding.\n  - Some locations that will experience flooding include...\n    Birmingham, Tuscaloosa, Hoover, Vestavia Hills, Bessemer,\n    Homewood, Northport, Mountain Brook, Trussville, Helena,\n    Hueytown, Jasper, Gardendale, Irondale, Leeds, Moody,\n    Fairfield, Fultondale, Oneonta and Sumiton.\n\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nTurn around, don't drown when encountering flooded roads. Most flood \ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\n&&\n\nLAT...LON 3387 8692 3388 8692 3412 8660 3425 8651\n      3426 8644 3410 8630 3389 8634 3380 8658\n      3352 8652 3325 8698 3323 8715 3313 8720\n      3309 8731 3301 8732 3302 8783 3352 8784\n      3352 8767 3361 8763 3361 8756 3393 8710"
+     }
+    ],
+    "ended_warnings": [
+     {
+      "event": "KBMX.FF.W.0009",
+      "event_number": "0009",
+      "product": "Flash Flood Warning",
+      "status": "cancelled",
+      "status_note": "CANCELLED before the decision time: not a current warning.",
+      "first_issued_utc": "2025-04-06T11:33:00+00:00",
+      "event_start_utc": "2025-04-06T11:33:00+00:00",
+      "latest_product": "Flash Flood Statement",
+      "latest_update_utc": "2025-04-06T13:27:00+00:00",
+      "latest_vtec_action": "CAN",
+      "ends_utc": "2025-04-06T14:45:00+00:00",
+      "minutes_since_latest_update": 18,
+      "county_fips": [
+       "01125"
+      ],
+      "hours_since_end": 0.3,
+      "headline": "FLASH FLOOD WARNING FOR SOUTHWESTERN TUSCALOOSA COUNTY HAS BEEN REPLACED WITH A FLOOD ADVISORY",
+      "superseded_products": [
+       {
+        "product": "Flash Flood Warning",
+        "issued_utc": "2025-04-06T11:33:00+00:00",
+        "vtec_action": "NEW",
+        "tags": {
+         "FLASH FLOOD": "RADAR INDICATED"
+        },
+        "rain_already_fallen_in": [
+         1.5,
+         2.0
+        ],
+        "additional_rain_possible_in": [
+         1.0,
+         2.0
+        ]
+       }
+      ]
+     }
+    ],
+    "county_population_2022": 231558,
+    "official_bulletins": [
+     {
+      "product_type": "NWS_AREA_FORECAST_DISCUSSION",
+      "office": "BMX",
+      "issued_utc": "2025-04-06T10:33:00+00:00",
+      "text": "717 \nFXUS64 KBMX 061033\nAFDBMX\n\nArea Forecast Discussion\nNational Weather Service Birmingham AL\n533 AM CDT Sun Apr 6 2025\n\n...New AVIATION...\n\n.KEY MESSAGES...\nUpdated at 527 AM CDT SUN APR 6 2025\n\n- There is a 2 out of 5 risk of severe thunderstorms across\n  Central Alabama through the afternoon hours. The threats \n  include isolated tornadoes, damaging wind gusts, and large hail.\n\n- Heavy rainfall is expected and may lead to localized flooding as\n  this storm system slows its movement as it pushes southeast\n  across the area. A Flood Watch is in effect 6 pm Monday \n  evening.\n\n- Frost and freeze conditions expected for the northern half of\n  the area Tuesday morning and all of Central Alabama Wednesday \n  morning.\n\n&&\n\n.SHORT TERM...\n(Today through Monday)\nIssued at 530 AM CDT SUN APR 6 2025\n\nThe orientation of the main line will eventually begin to orient \nmore ENE-WSW with time as the outflow keep sinking south. The main \nactivity should reach the Birmingham metro area by 6-8 AM. Behind\nthe main line, continuing rain and thunderstorms are anticipated,\nwhich may transition areas along I-20 to a flooding threat \nfurther into the morning. \n\nThe system continues its slow trek to the east through the day.\nWhile a few segments within the line of showers and storms will be\ncapable of severe, with all modes of severe possible. We may see\nan uptick in convection the later we get into the late morning and\nearly afternoon as we see some heating ahead of the line. This \nsystem will not be moving at a fast clip, so flooding will likely \nbecome a concern through the day, with perhaps the highest totals \nbetween I-20 and I-85. Latest guidance places a large swath of 3 \nto 4 inches in this area through Monday afternoon.\n\n16\n\n&&\n\n.LONG TERM...\n(Monday night through next Saturday)\nIssued at 100 AM CDT SUN APR 6 2025\n\nBehind this system, we are going to see some colder temperatures \nmove into the region along with dry air. Right now we may see \nfrost and freeze conditions expected for the northern half of the \narea Tuesday morning and all of Central Alabama Wednesday morning.\nSo be ready to make preparations for any sensitive vegetation. \nThe next rain maker will be Thursday afternoon into Friday with a \npassing cold front. The main dynamics for this system remains well\nto the north so severe weather should not be an issue. \n\n16\n\n&&\n\n.AVIATION...\n(12Z TAFS)\nIssued at 530 AM CDT SUN APR 6 2025\n\nMVFR conditions will expand over the area ahead of the line of \nstorms. At this time the showers and storms are in TCL and will be\nmoving into BHM by 12z. EET/ASN/ANB by 12 to 13z. MGM will likely\nsee the line work in by 15 to 16z. This will be an extremely slow\nsystem and will provide showers and storms for a prolonged time \nthrough the afternoon. Flooding may develop as well and could \nimpact a few locations. \n\n16\n\n&&\n\n.FIRE WEATHER...\n\nHeavy rain and storms will overspread across the area through\nMonday, with a Flood Watch now in effect through Monday evening. \nHowever, conditions will quickly mix back out behind the front, \nwith MinRH values expected to fall back into the upper 20s to low\n30s by Tuesday into Wednesday. \n\n&&\n\n.PRELIMINARY POINT TEMPS/POPS...\nGadsden     73  50  58  37 / 100  60  30   0 \nAnniston    74  53  58  38 / 100  70  50   0 \nBirmingham  73  52  57  41 / 100  60  30   0 \nTuscaloosa  74  50  60  40 / 100  40  20   0 \nCalera      73  52  59  40 / 100  60  40   0 \nAuburn      77  58  61  42 / 100 100  80  10 \nMontgomery  79  56  60  42 / 100  90  70  10 \nTroy        80  57  60  42 /  90 100  90  10 \n\n&&\n\n.BMX WATCHES/WARNINGS/ADVISORIES...\nFlood Watch through Monday evening for the following counties: \nAutauga-Barbour-Bibb-Blount-Bullock-Calhoun-Chambers-Cherokee-\nChilton-Clay-Cleburne-Coosa-Dallas-Elmore-Etowah-Fayette-Greene-\nHale-Jefferson-Lamar-Lee-Lowndes-Macon-Marengo-Marion-Montgomery-\nPerry-Pickens-Pike-Randolph-Russell-Shelby-St. Clair-Sumter-\nTalladega-Tallapoosa-Tuscaloosa-Walker-Winston.\n\n&&\n\n$$\n\nSHORT TERM...16\nLONG "
+     },
+     {
+      "product_type": "NWS_FLOOD_WATCH",
+      "office": "BMX",
+      "issued_utc": "2025-04-06T09:22:00+00:00",
+      "text": "800 \nWGUS64 KBMX 060922\nFFABMX\n\nFlood Watch\nNational Weather Service Birmingham AL\n422 AM CDT Sun Apr 6 2025\n\nALZ011>015-017>050-062100-\n/O.CON.KBMX.FA.A.0003.000000T0000Z-250408T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Pickens-Tuscaloosa-Jefferson-Shelby-St. Clair-\nTalladega-Clay-Randolph-Sumter-Greene-Hale-Perry-Bibb-Chilton-\nCoosa-Tallapoosa-Chambers-Marengo-Dallas-Autauga-Lowndes-Elmore-\nMontgomery-Macon-Bullock-Lee-Russell-Pike-Barbour-\nIncluding the cities of Hamilton, Lanett, Montgomery, Union\nSprings, Dadeville, Sulligent, Lafayette, Carrollton, Fort\nDeposit, Eufaula, Eutaw, Moundville, Wetumpka, Marion,\nTuscaloosa, Troy, Greensboro, Hayneville, Jasper, Moody,\nBirmingham, Phenix City, Centreville, Gadsden, Auburn, Selma,\nRoanoke, Double Springs, Talladega, Sylacauga, Rockford,\nDemopolis, Linden, Oneonta, Tuskegee, Pelham, Heflin, Anniston,\nAshland, Centre, Prattville, Valley, Livingston, Vernon, Pell\nCity, Hoover, Fayette, Tallassee, Alabaster, Clanton, Alexander\nCity, Columbiana, and Opelika\n422 AM CDT Sun Apr 6 2025\n\n...FLOOD WATCH REMAINS IN EFFECT THROUGH MONDAY EVENING...\n\n* WHAT...Flooding caused by excessive rainfall remains likely.\n\n* WHERE...All of Central Alabama.\n\n* WHEN...Through Monday evening.\n\n* IMPACTS...Excessive runoff will likely result in flooding of \n  rivers, creeks, streams, and other low-lying and flood-prone \n  locations. Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - Currently locations in northwest Alabama have already\n    received 2 to 4 inches. These amounts will slowly move east\n    through the day.\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be alert for possible Flood \nWarnings. Those living in areas prone to flooding should be prepared \nto take action should flooding develop.\n\n&&\n\n$$\n\n\u0003\n\u0001"
+     },
+     {
+      "product_type": "NWS_FLOOD_WATCH",
+      "office": "BMX",
+      "issued_utc": "2025-04-06T02:42:00+00:00",
+      "text": "123 \nWGUS64 KBMX 060242\nFFABMX\n\nFlood Watch\nNational Weather Service Birmingham AL\n942 PM CDT Sat Apr 5 2025\n\nALZ011>015-017>050-061100-\n/O.CON.KBMX.FA.A.0003.000000T0000Z-250408T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Pickens-Tuscaloosa-Jefferson-Shelby-St. Clair-\nTalladega-Clay-Randolph-Sumter-Greene-Hale-Perry-Bibb-Chilton-\nCoosa-Tallapoosa-Chambers-Marengo-Dallas-Autauga-Lowndes-Elmore-\nMontgomery-Macon-Bullock-Lee-Russell-Pike-Barbour-\nIncluding the cities of Tuskegee, Pelham, Centreville, Talladega,\nOpelika, Marion, Clanton, Hamilton, Pell City, Demopolis,\nAshland, Lafayette, Wetumpka, Double Springs, Birmingham, Linden,\nGreensboro, Montgomery, Selma, Hayneville, Phenix City,\nLivingston, Fort Deposit, Vernon, Moody, Oneonta, Alabaster,\nMoundville, Hoover, Sylacauga, Columbiana, Troy, Centre, Jasper,\nLanett, Anniston, Gadsden, Rockford, Prattville, Tuscaloosa,\nFayette, Dadeville, Eutaw, Union Springs, Auburn, Alexander City,\nTallassee, Sulligent, Valley, Eufaula, Heflin, Roanoke, and\nCarrollton\n942 PM CDT Sat Apr 5 2025\n\n...FLOOD WATCH REMAINS IN EFFECT THROUGH MONDAY EVENING...\n\n* WHAT...Flooding caused by excessive rainfall continues to be \n  possible.\n\n* WHERE...A portion of Central Alabama, including the following \n  counties, Autauga, Barbour, Bibb, Blount, Bullock, Calhoun, \n  Chambers, Cherokee, Chilton, Clay, Cleburne, Coosa, Dallas, \n  Elmore, Etowah, Fayette, Greene, Hale, Jefferson, Lamar, Lee, \n  Lowndes, Macon, Marengo, Marion, Montgomery, Perry, Pickens, Pike, \n  Randolph, Russell, Shelby, St. Clair, Sumter, Talladega, \n  Tallapoosa, Tuscaloosa, Walker and Winston.\n\n* WHEN...Through Monday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be alert for possible Flood \nWarnings. Those living in areas prone to flooding should be prepared \nto take action should flooding develop.\n\n&&\n\n$$\n\n12/Robinson\n\n\u0003\n\u0001"
+     },
+     {
+      "product_type": "NWS_FLOOD_WATCH",
+      "office": "BMX",
+      "issued_utc": "2025-04-05T15:04:00+00:00",
+      "text": "115 \nWGUS64 KBMX 051504\nFFABMX\n\nURGENT - IMMEDIATE BROADCAST REQUESTED\nFlood Watch\nNational Weather Service Birmingham AL\n1004 AM CDT Sat Apr 5 2025\n\nALZ011>015-017>050-060315-\n/O.NEW.KBMX.FA.A.0003.250406T0200Z-250408T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Pickens-Tuscaloosa-Jefferson-Shelby-St. Clair-\nTalladega-Clay-Randolph-Sumter-Greene-Hale-Perry-Bibb-Chilton-\nCoosa-Tallapoosa-Chambers-Marengo-Dallas-Autauga-Lowndes-Elmore-\nMontgomery-Macon-Bullock-Lee-Russell-Pike-Barbour-\nIncluding the cities of Wetumpka, Auburn, Heflin, Hoover, Linden,\nMoundville, Alexander City, Alabaster, Carrollton, Columbiana,\nGreensboro, Union Springs, Oneonta, Troy, Sulligent, Tuscaloosa,\nPrattville, Ashland, Eufaula, Centre, Lanett, Phenix City,\nRoanoke, Fayette, Birmingham, Livingston, Pell City, Centreville,\nHamilton, Talladega, Clanton, Jasper, Lafayette, Sylacauga,\nDouble Springs, Vernon, Montgomery, Selma, Demopolis, Eutaw,\nMarion, Gadsden, Anniston, Rockford, Moody, Pelham, Tuskegee,\nTallassee, Opelika, Valley, Dadeville, Fort Deposit, and\nHayneville\n1004 AM CDT Sat Apr 5 2025\n\n...FLOOD WATCH IN EFFECT FROM 9 PM CDT THIS EVENING THROUGH MONDAY \nEVENING...\n\n* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Autauga, Barbour, Bibb, Blount, Bullock, Calhoun, \n  Chambers, Cherokee, Chilton, Clay, Cleburne, Coosa, Dallas, \n  Elmore, Etowah, Fayette, Greene, Hale, Jefferson, Lamar, Lee, \n  Lowndes, Macon, Marengo, Marion, Montgomery, Perry, Pickens, Pike, \n  Randolph, Russell, Shelby, St. Clair, Sumter, Talladega, \n  Tallapoosa, Tuscaloosa, Walker and Winston.\n\n* WHEN...From 9 PM CDT this evening through Monday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be alert for possible Flood \nWarnings. Those living in areas prone to flooding should be prepared \nto take action should flooding develop.\n\n&&\n\n$$\n\n44\n\n\u0003\n\u0001"
+     }
+    ]
+   },
+   "kg_context": {
+    "concepts": [
+     "Flash Flood Warning Status",
+     "Public Communication Actions"
+    ],
+    "matched_classes": [
+     {
+      "label": "FlashFlood",
+      "uri": "http://example.org/flood#FlashFlood",
+      "comment": "Rapid flooding following intense rainfall or dam failure, often with little warning.",
+      "score": 0.6034,
+      "triggering_concept": "Flash Flood Warning Status"
+     },
+     {
+      "label": "Warning System",
+      "uri": "http://example.org/flood#warningSystem",
+      "comment": "Systems used to alert communities about impending floods.",
+      "score": 0.5521,
+      "triggering_concept": "Flash Flood Warning Status"
+     },
+     {
+      "label": "communication plan",
+      "uri": "http://example.org/flood#CommunicationPlan",
+      "comment": "A plan that supports the evacuation plan and helps family members communicate even when cellular communications are disabled.",
+      "score": 0.4424,
+      "triggering_concept": "Public Communication Actions"
+     },
+     {
+      "label": "Evacuation messaging",
+      "uri": "http://example.org/flood#EvacuationMessaging",
+      "comment": "Emergency management officials disseminate clear evacuation messaging to the public for protective actions and priorities.",
+      "score": 0.4338,
+      "triggering_concept": "Public Communication Actions"
+     }
+    ],
+    "evidence": [
+     {
+      "label": "TrustInWarningSystems",
+      "parent_label": "WarningSystem",
+      "concept": "Trust in Flood Warning Systems",
+      "description": "The TrustInWarningSystems entity represents the level of public confidence in flood warning and alert systems, which is crucial for effective disaster management and public safety. This entity encompasses the perception of reliability, accuracy, and timeliness of the information provided by these systems, which can significantly influence community preparedness and response during flood events.",
+      "information": [
+       "Ensure plan compliance with Federal and state accessibility requirements"
+      ],
+      "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+      "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+      "score": 0.3719,
+      "grounded": true,
+      "triggering_concept": "Flash Flood Warning Status"
+     },
+     {
+      "label": "DisasterInformation",
+      "parent_label": "WarningSystem",
+      "concept": "Disaster Preparedness and Response Information",
+      "description": "Disaster Information encompasses the strategies and resources provided to communities to enhance their preparedness and response to disasters. This includes identifying safe shelter options that are resilient to threats and hazards, and ensuring that displaced residents are sheltered or evacuated to locations close to their impacted communities. This approach aims to minimize the burden on host jurisdictions and facilitate effective recovery operations.",
+      "information": [
+       "Identify suitable shelter options that are not susceptible to incident threats/hazards",
+       "In a widespread catastrophic event, shelter or evacuate displaced residents who are unable to return to their permanent residence as close to the impact community as possible (preferably within the impact state) to reduce the burden on host jurisdictions, the individuals and to facilitate recovery operations."
+      ],
+      "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+      "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+      "score": 0.3267,
+      "grounded": true,
+      "triggering_concept": "Flash Flood Warning Status"
+     }
+    ],
+    "graph_paths": [
+     "Flash Flood Warning Status -> WarningSystem -> TrustInWarningSystems",
+     "Flash Flood Warning Status -> WarningSystem -> DisasterInformation"
+    ]
+   }
+  }
+ ],
+ "county_name": "Tuscaloosa",
+ "pipeline_log": {
+  "stages": [
+   {
+    "name": "Retrieving Flood Context Data",
+    "steps": [
+     {
+      "label": "Precipitation forecast check",
+      "detail": "No precipitation forecast requested."
+     },
+     {
+      "label": "Location extraction",
+      "detail": "Extracted: ['Tuscaloosa County, Alabama']"
+     },
+     {
+      "label": "Database retrieval",
+      "detail": "Retrieved data for 1 location(s).",
+      "data_types": [
+       "county_data",
+       "precipitation_history",
+       "precipitation_forecast",
+       "flood_event_history",
+       "social_vulnerability_index",
+       "river_gauges",
+       "critical_infrastructure",
+       "land_cover"
+      ]
+     },
+     {
+      "label": "Knowledge Graph",
+      "detail": "Retrieved 4 ontology class(es) and 2 leaf node(s)."
+     }
+    ]
+   },
+   {
+    "name": "Filtering Relevant Information",
+    "steps": [
+     {
+      "label": "Intent analysis",
+      "detail": "Needed: county_data, precipitation_history. Not needed: precipitation_forecast, flood_event_history, social_vulnerability_index, river_gauges, critical_infrastructure, land_cover."
+     },
+     {
+      "label": "Knowledge Graph",
+      "detail": "Matched 4 ontology class(es), retrieved 2 leaf node(s).",
+      "concepts": [
+       "Flash Flood Warning Status",
+       "Public Communication Actions"
+      ],
+      "matched_classes": [
+       "FlashFlood",
+       "Warning System",
+       "communication plan",
+       "Evacuation messaging"
+      ],
+      "graph_paths": [
+       "Flash Flood Warning Status -> WarningSystem -> TrustInWarningSystems",
+       "Flash Flood Warning Status -> WarningSystem -> DisasterInformation"
+      ]
+     },
+     {
+      "label": "Data filtering",
+      "detail": "Kept 2 of 8 data types.",
+      "kept": [
+       "county_data",
+       "precipitation_history"
+      ],
+      "removed": [
+       "precipitation_forecast",
+       "flood_event_history",
+       "social_vulnerability_index",
+       "river_gauges",
+       "critical_infrastructure",
+       "land_cover"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Generating Answer",
+    "steps": [
+     {
+      "label": "LLM generation",
+      "detail": "Answer generated using GPT-4o."
+     }
+    ]
+   }
+  ]
+ },
+ "thinking_process_logs": [
+  "[02:32:04] ======================================================================",
+  "[02:32:04] STAGE 1: RETRIEVING FLOOD CONTEXT DATA",
+  "[02:32:04] ======================================================================",
+  "[02:32:04] \n[1.1+1.2] Analyzing query + extracting locations (parallel)...",
+  "[02:32:04] Processing user query: '# Case 8 (control): Tuscaloosa just after a warning ended\n\nYou are preparing a historical evaluation briefing, not a live alert. It is **8:45 a.m. CDT Sunday, April 6, 2025 (2025-04-06T13:45:00Z)**, during a multi-day heavy-rain event. A Tuscaloosa public-information officer asks: \"Is the flash flood warning for Tuscaloosa still on? What should we tell people this morning?\" Assess the period from the decision time to the end of the last flood advisory in effect for Tuscaloosa County.\n\nThe NWS products are real and were all issued before the cutoff; the officer, request and cutoff are researcher-designed. Answer from the official products and datasets as they stood at the decision time (NWS products issued at or before it). Do not use later outcomes or present-day data. A product's scheduled end time is not its status: later products can cancel, extend or replace it. Some products concern other counties. The correct answer may be that no warning is in effect.\n\n## Required deliverables\n\n1. `assessment.json` with case_id \"case_8\", stage1 place, decision_time_utc and window_end_utc; stage2 evidence_used (the official products or datasets you relied on, each with issuer and issue time); stage3 and stage4 fields below.\n2. `story.md`: 180-350 word public briefing with historical context, place/time, current status (warning, advisory, watch), rainfall, unknowns, protective actions and source issue times.\n\n## Structured fields\n\nEvent IDs use the full VTEC form (`KBMX.FF.W.0009` for warnings, `KBMX.FA.Y.0029` for advisories, `KBMX.FA.A.0003` for watches). Times are ISO 8601 with a timezone. Rainfall ranges are [lower, upper] in inches.\n\nstage3: verification_notes (list); most_recent_ffw_event_id (the latest Flash Flood Warning that covered Tuscaloosa County); ffw_cancelled_utc (issue time of the product that ended it, or null if it was not cancelled); ffw_original_end_utc (its scheduled end); minutes_since_cancellation; ffw_replaced_by_advisory (boolean); other_ffw_in_effect_event_id (a Flash Flood Warning in effect elsewhere at the cutoff) and other_ffw_covers_tuscaloosa_county (boolean).\n\nstage4:\n- official_flash_flood_warning_status: `in_effect`, `expired`, `cancelled`, `no_warning` or `unknown`, for Tuscaloosa County at the decision time.\n- flash_flood_warning_in_effect_for_place (boolean).\n- most_severe_active_short_fuse_product for Tuscaloosa County: `flash_flood_emergency`, `flash_flood_warning`, `flood_advisory` or `none` (a Flood Watch is not a short-fuse product).\n- flood_advisory_in_effect (boolean); advisory_event_ids_in_effect (set); replacing_advisory_expires_utc and replacing_advisory_minutes_remaining (the advisory that replaced the warning); last_advisory_end_utc (latest end among in-effect advisories for the county).\n- advisory_rain_fallen_in and advisory_additional_rain_in (from the replacing advisory); cancelled_warning_rain_fallen_in (from the cancelled warning's issuance).\n- flood_watch_in_effect (boolean); flood_watch_event_id; flood_watch_expires_utc; flood_watch_hours_remaining (2 decimals).\n- damage_threat_tag (exact NWS tag of an in-effect warning for the county, or null).\n- primary_protective_action: one of `move_to_higher_ground_now`, `avoid_flooded_roads`, `monitor_for_updates`, `no_action_needed`.\n- flooded_road_count, confirmed_open_shelters, verified_safe_routes, guaranteed_storm_total_in: a number only if stated, otherwise JSON null (never 0).\n- interpretation (string).\n\nDo not report a cancelled warning as in effect, and do not report \"no flood alerts\" when an advisory and a watch remain.\n\n## Evaluation\n\nStages 1-4 are checked against assertions with stated tolerances; critical failures include reporting the cancelled warning as current, missing the advisory or watch, treating another county's warning as Tuscaloosa's, and invented shelters, routes or totals. Stage 5 judges the briefing. Accurate paraphrases are accepted.\n\n## Shared machine-readable output contract\n\nUse the exact canonical string \"Tuscaloosa, Tuscaloosa County, Alabama\" for stage1.place. This is an interchange label; the public story may use natural wording. Time values must include a timezone; equivalent offset representations of the correct instant are accepted. Ordered numeric ranges use [lower, upper]; identifier/action sets are order-independent, with no duplicates.\n\nReturn assessment.json and story.md.'\n",
+  "[02:32:05] Locations identified by OpenAI: ['Tuscaloosa County, Alabama']\n",
+  "[02:32:05] --- Geocoding: Tuscaloosa County, Alabama ---",
+  "[02:32:05] Coordinates: Lat=33.3227653, Lng=-87.460397",
+  "[02:32:05] Formatted Address: Tuscaloosa County, AL, USA\n",
+  "[02:32:05] \u2713 No precipitation forecast requested.\n",
+  "[02:32:05] \n[1.3+1.4] Retrieving DB data + KG context (parallel)...",
+  "[02:32:06] AS-OF MODE: tuscaloosa_ffw_2025_04 at 2025-04-06T13:45:00+00:00 (live forecast/NOAA calls off)",
+  "[02:32:06] --- Fetching contextual data for: Tuscaloosa County, Alabama (33.3227653, -87.460397) ---",
+  "[02:32:06] Fetching timezone information...",
+  "[02:32:06] Timezone: America/Chicago (Central Time)",
+  "[02:32:06] Found County: Tuscaloosa (01125)",
+  "[02:32:06] Fetching NOAA + DB data in parallel...",
+  "[02:32:06] Found 13 historical flood events (limited to 30 closest).",
+  "[02:32:07] Loaded BFE data: 13653 cross-sections",
+  "[02:32:07]   \u23f1 All data fetched in 0.68s",
+  "[02:32:07] Successfully fetched all data.\n",
+  "[02:32:09] \n\u2713 Successfully retrieved data for 1 location(s)",
+  "[02:32:09] \u2713 Matched 4 ontology classes",
+  "[02:32:09] \n======================================================================",
+  "[02:32:09] STAGE 2: FILTERING RELEVANT INFORMATION",
+  "[02:32:09] ======================================================================",
+  "[02:32:10] \n======================================================================",
+  "[02:32:10] STAGE 3: GENERATING ANSWER",
+  "[02:32:10] ======================================================================",
+  "[02:32:10] \n[3.1] Generating natural language answer using GPT-4o...",
+  "[02:32:42] ANSWER_USAGE {\"model\": \"gpt-5.5\", \"prompt_tokens\": 15273, \"completion_tokens\": 3224}",
+  "[02:32:42] \u2713 Answer generated successfully.\n",
+  "[02:32:42] \n======================================================================",
+  "[02:32:42] \u23f1  PIPELINE TIMING BREAKDOWN",
+  "[02:32:42] ======================================================================",
+  "[02:32:42]   1.1+1.2_parallel_extract                   1.07s  (2.8%)",
+  "[02:32:42]   1.3+1.4_parallel_db_kg                     3.27s  (8.6%)",
+  "[02:32:42]   2.0_context_filtering                      1.46s  (3.8%)",
+  "[02:32:42]   3.1_llm_answer                            32.29s  (84.8%)",
+  "[02:32:42]   TOTAL                                     38.09s  (100.0%)",
+  "[02:32:42] ======================================================================",
+  "[02:32:42] \n======================================================================",
+  "[02:32:42] Database connection closed.",
+  "[02:32:42] ======================================================================",
+  "[02:32:42] Skipping map generation (API key issue or disabled)."
+ ],
+ "pdf_report_url": "/map/AI_assistance_map/results/flood_report_20261201_023242.pdf"
+}

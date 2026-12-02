@@ -1,0 +1,99 @@
+876 
+WGUS84 KBMX 060124
+FLSBMX
+BULLETIN - IMMEDIATE BROADCAST REQUESTED 
+Flood Statement 
+National Weather Service Birmingham AL
+724 PM CST Thu Mar 5 2020
+
+
+...The flood warning continues for the Alabama River At R.F. Henry 
+Lock and Dam...
+...The flood warning continues for the Alabama River At Montgomery...
+
+.Rises continue along the Alabama River following the rainfall that 
+has occurred this week...and flood warnings remain in effect along 
+the river.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Do not drive cars through flooded areas.  Turn Around...Don't Drown. 
+
+Another statement will be issued by Friday morning...or sooner if 
+conditions warrant.
+
+&&
+
+ALC001-047-051-085-101-061324-
+/O.CON.KBMX.FL.W.0062.000000T0000Z-000000T0000Z/
+/MGMA1.2.ER.200305T0527Z.200307T1800Z.000000T0000Z.NO/
+724 PM CST Thu Mar 5 2020
+
+The Flood Warning continues for
+  The Alabama River At Montgomery.
+* until further notice...or until the Warning is cancelled.
+* AT  6:00 PM Thursday the stage was 39.4 feet. 
+* Minor flooding is occurring and Moderate flooding is forecast.
+* Flood stage is 35.0 feet. 
+* Forecast...The river will continue rising to near 46.4 feet by 
+  early Saturday afternoon then begin falling.
+* Impact...At 45.0 feet...Residential flooding begins in portions of 
+  North Montgomery. Evacuations will likely be need at stages around 
+  50 feet or higher. 
+
+&&
+
+LAT...LON 3248 8631 3236 8630 3239 8638 3232 8654
+          3237 8661 3245 8636         
+
+$$
+
+ALC001-047-085-061324-
+/O.EXT.KBMX.FL.W.0066.200306T2200Z-000000T0000Z/
+/TYLA1.1.ER.200306T2200Z.200308T2300Z.000000T0000Z.NO/
+724 PM CST Thu Mar 5 2020
+
+The Flood Warning continues for
+  The Alabama River At R.F. Henry Lock and Dam.
+* from Friday afternoon until further notice...or until the warning 
+  is cancelled.
+* At  7:00 PM Thursday the stage was 119.4 feet. 
+* Flood stage is 122.0 feet. 
+* Minor flooding is forecast.
+* Forecast...Rise above flood stage by tomorrow afternoon  and 
+  continue to rise to near 131.8 feet by Sunday evening. Additional 
+  rises are possible thereafter.
+* Impact...At 132.0 feet...Portions of Benton begin to flood. Numerous
+  house trailers along the river become flooded if not moved to 
+  higher ground. 
+
+&&
+
+LAT...LON 3232 8677 3229 8682 3244 8687 3244 8682
+          3234 8680 3234 8676         
+
+$$
+
+ALC047-061324-
+/O.EXT.KBMX.FL.W.0067.200306T1536Z-000000T0000Z/
+/SELA1.2.ER.200306T1536Z.200309T2300Z.000000T0000Z.NO/
+724 PM CST Thu Mar 5 2020
+
+The Flood Warning continues for
+  The Alabama River At Selma.
+* from Friday morning until further notice...or until the Warning is 
+  cancelled.
+* AT  6:00 PM Thursday the stage was 44.0 feet. 
+* Moderate flooding is forecast.
+* Flood stage is 45.0 feet. 
+* Forecast...Rise above flood stage by tomorrow late morning  and 
+  continue to rise to near 51.9 feet by Monday evening.
+* Impact...At 52.0 feet...Most of Cahaba...as well as large portions 
+  of Selmont, West Selmont and East Selma...flood. 
+
+&&
+
+LAT...LON 3234 8691 3234 8699 3222 8712 3224 8721
+          3243 8705 3237 8691         
+
+$$

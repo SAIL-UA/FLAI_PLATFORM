@@ -1,0 +1,47 @@
+161 
+WGUS84 KBMX 061525
+FLSBMX
+BULLETIN - IMMEDIATE BROADCAST REQUESTED 
+Flood Statement 
+National Weather Service Birmingham AL
+925 AM CST Wed Mar 6 2019
+
+
+...The flood warning continues for the Tombigbee River At Demopolis 
+Lock and Dam...
+
+.Levels are falling on the lower Tombigbee River at Demopolis Lock 
+and Dam...but minor flooding will persist into Sunday in the area.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Do not drive cars through flooded areas.  Turn Around...Don't Drown. 
+
+Another statement will be issued by Thursday morning...or sooner if 
+conditions warrant.
+
+&&
+
+ALC063-065-091-119-070324-
+/O.EXT.KBMX.FL.W.0016.000000T0000Z-190311T0200Z/
+/DLDA1.2.ER.190221T2016Z.190302T1230Z.190310T1400Z.NO/
+925 AM CST Wed Mar 6 2019
+
+The Flood Warning continues for
+  The Tombigbee River At Demopolis Lock and Dam.
+* until Sunday evening...or until the warning is cancelled.
+* At  8:15 AM Wednesday the stage was 75.8 feet. 
+* Flood stage is 68 feet. 
+* Minor flooding is occurring and Minor flooding is forecast.
+* Forecast...The river will continue to fall to below flood stage by 
+  late Sunday morning.
+* Impact...At 77 feet...Flooding of numerous cabins and trailers 
+  near the river can be expected. Considerable flooding of lowlands 
+  in the area will continue.
+
+&&
+
+LAT...LON 3252 8782 3225 8790 3201 8806 3201 8816
+          3241 8809 3253 8790         
+
+$$

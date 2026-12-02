@@ -1,0 +1,14 @@
+comparison,flai_only_pass,other_only_pass,p_exact_mcnemar
+FLAI (answer: gpt-5.5) vs FLAI (answer: gpt-5.4-mini),114,2,1.63e-31
+FLAI (answer: gpt-5.5) vs gpt-5.5 + evidence packet,1,21,1.1e-05
+"FLAI (answer: gpt-5.5) vs gpt-5.5, question only",345,2,4.21e-100
+FLAI (answer: gpt-5.5) vs gpt-5.4 + evidence packet,6,21,0.00592
+"FLAI (answer: gpt-5.5) vs gpt-5.4, question only",387,2,1.2e-112
+FLAI (answer: gpt-5.5) vs gpt-5.4-mini + evidence packet,37,21,0.0479
+"FLAI (answer: gpt-5.5) vs gpt-5.4-mini, question only",402,2,3.96e-117
+FLAI (answer: gpt-5.5) vs gpt-5.4-nano + evidence packet,68,20,2.77e-07
+"FLAI (answer: gpt-5.5) vs gpt-5.4-nano, question only",419,2,3.28e-122
+FLAI (answer: gpt-5.5) vs gpt-4.1-mini + evidence packet,35,19,0.0402
+"FLAI (answer: gpt-5.5) vs gpt-4.1-mini, question only",368,2,5.71e-107
+FLAI (answer: gpt-5.5) vs gpt-4o + evidence packet,28,21,0.392
+"FLAI (answer: gpt-5.5) vs gpt-4o, question only",396,2,2.46e-115

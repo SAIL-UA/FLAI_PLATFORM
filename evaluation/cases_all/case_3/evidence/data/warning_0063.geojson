@@ -1,0 +1,60 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "source_id": "NWS_FFS_CURRENT",
+        "event_id": "KBMX.FF.W.0063",
+        "issued_utc": "2021-10-07T01:14:00Z",
+        "warning_start_utc": "2021-10-07T00:17:00Z",
+        "expires_utc": "2021-10-07T03:15:00Z",
+        "meaning": "NWS warning polygon, not inundation extent",
+        "derived_method": "LAT...LON integer hundredths converted to decimal longitude (negative west), latitude; ring closed"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.03,
+              33.74
+            ],
+            [
+              -86.89,
+              33.84
+            ],
+            [
+              -86.78,
+              33.84
+            ],
+            [
+              -86.63,
+              33.76
+            ],
+            [
+              -86.64,
+              33.43
+            ],
+            [
+              -86.71,
+              33.23
+            ],
+            [
+              -86.96,
+              33.15
+            ],
+            [
+              -86.99,
+              33.2
+            ],
+            [
+              -87.03,
+              33.74
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

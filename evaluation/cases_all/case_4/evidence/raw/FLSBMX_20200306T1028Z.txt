@@ -1,0 +1,50 @@
+817 
+WGUS84 KBMX 061028
+FLSBMX
+BULLETIN - IMMEDIATE BROADCAST REQUESTED 
+Flood Statement 
+National Weather Service Birmingham AL
+428 AM CST Fri Mar 6 2020
+
+
+...The flood warning continues for the Alabama River At Selma...
+
+.Rises continue along the Alabam River at Selma. Moderate flooding 
+is forecast with a crest just below major flood stage.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Do not drive cars through flooded areas.  Turn Around...Don't Drown. 
+
+Another statement will be issued by Saturday morning...or sooner if 
+conditions warrant.
+
+&&
+
+ALC047-062227-
+/O.CON.KBMX.FL.W.0067.000000T0000Z-000000T0000Z/
+/SELA1.2.ER.200306T0447Z.200310T0500Z.000000T0000Z.NO/
+428 AM CST Fri Mar 6 2020
+
+The Flood Warning continues for
+  The Alabama River At Selma.
+* until further notice...or until the Warning is cancelled.
+* AT 3:00 AM Friday the stage was 46.1 feet. 
+* Minor flooding is occurring and Moderate flooding is forecast.
+* Flood stage is 45.0 feet. 
+* Forecast...The river will continue rising to near 51.5 feet by 
+  early Tuesday morning.  Additional rises may be possible 
+  thereafter.
+* Impact...At 52.0 feet...Most of Cahaba...as well as large portions 
+  of Selmont, West Selmont and East Selma...flood. 
+* Impact...At 50.0 feet...Low lying areas of Selmont...West Selmont 
+  and East Selmont flood. Portions of County Road 17 become inundated
+  and water enters the yards of some residences in the Blackwell Bend
+  area.
+
+&&
+
+LAT...LON 3234 8691 3234 8699 3222 8712 3224 8721
+          3243 8705 3237 8691         
+
+$$

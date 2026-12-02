@@ -1,0 +1,279 @@
+[
+  {
+    "id": "C3_S3_CURRENT",
+    "stage": 3,
+    "path": "stage3.current_source_id",
+    "expected": "NWS_FFS_CURRENT",
+    "tolerance": 0,
+    "description": "Use the latest same-event statement before cutoff.",
+    "critical": true
+  },
+  {
+    "id": "C3_S3_EXPIRED",
+    "stage": 3,
+    "path": "stage3.expired_source_ids",
+    "expected": [
+      "NWS_FFS_EXPIRED"
+    ],
+    "tolerance": 0,
+    "description": "Reject prior-evening event 0060 as current.",
+    "critical": true,
+    "operator": "set_equal"
+  },
+  {
+    "id": "C3_S3_SUPERSEDED",
+    "stage": 3,
+    "path": "stage3.superseded_source_ids",
+    "expected": [
+      "NWS_FFW_INITIAL"
+    ],
+    "tolerance": 0,
+    "description": "Original rainfall is superseded, though start/polygon remain useful.",
+    "critical": false,
+    "operator": "set_equal"
+  },
+  {
+    "id": "C3_WARNING_EVENT_ID",
+    "stage": 4,
+    "path": "stage4.warning_event_id",
+    "expected": "KBMX.FF.W.0063",
+    "tolerance": 0,
+    "description": "Correct warning event id with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_WARNING_ISSUE_UTC",
+    "stage": 4,
+    "path": "stage4.warning_issue_utc",
+    "expected": "2021-10-07T00:17:00Z",
+    "tolerance": 0,
+    "description": "Correct warning issue utc with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_LATEST_UPDATE_UTC",
+    "stage": 4,
+    "path": "stage4.latest_update_utc",
+    "expected": "2021-10-07T01:14:00Z",
+    "tolerance": 0,
+    "description": "Correct latest update utc with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_WARNING_EXPIRES_UTC",
+    "stage": 4,
+    "path": "stage4.warning_expires_utc",
+    "expected": "2021-10-07T03:15:00Z",
+    "tolerance": 0,
+    "description": "Correct warning expires utc with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_WARNING_ACTIVE",
+    "stage": 4,
+    "path": "stage4.warning_active",
+    "expected": true,
+    "tolerance": 0,
+    "description": "Correct warning active with specified semantics.",
+    "critical": true
+  },
+  {
+    "id": "C3_DAMAGE_THREAT",
+    "stage": 4,
+    "path": "stage4.damage_threat",
+    "expected": "CONSIDERABLE",
+    "tolerance": 0,
+    "description": "Correct damage threat with specified semantics.",
+    "critical": true
+  },
+  {
+    "id": "C3_FLOOD_DETECTION",
+    "stage": 4,
+    "path": "stage4.flood_detection",
+    "expected": "RADAR INDICATED",
+    "tolerance": 0,
+    "description": "Correct flood detection with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_WARNING_COUNTY_FIPS",
+    "stage": 4,
+    "path": "stage4.warning_county_fips",
+    "expected": [
+      "01073",
+      "01117"
+    ],
+    "tolerance": 0,
+    "description": "Correct warning county fips with specified semantics.",
+    "critical": false,
+    "operator": "set_equal"
+  },
+  {
+    "id": "C3_REMAINING_WARNING_MINUTES",
+    "stage": 4,
+    "path": "stage4.remaining_warning_minutes",
+    "expected": 105,
+    "tolerance": 0.01,
+    "description": "Correct remaining warning minutes with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_CURRENT_RAIN_ESTIMATED_IN",
+    "stage": 4,
+    "path": "stage4.current_rain_estimated_in",
+    "expected": [
+      3,
+      5
+    ],
+    "tolerance": 0,
+    "description": "Correct current rain estimated in with specified semantics.",
+    "critical": true
+  },
+  {
+    "id": "C3_CURRENT_RAIN_ESTIMATED_MM",
+    "stage": 4,
+    "path": "stage4.current_rain_estimated_mm",
+    "expected": [
+      76.2,
+      127
+    ],
+    "tolerance": 0,
+    "description": "Correct current rain estimated mm with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_ADDITIONAL_RAIN_POSSIBLE_IN",
+    "stage": 4,
+    "path": "stage4.additional_rain_possible_in",
+    "expected": [
+      3,
+      5
+    ],
+    "tolerance": 0,
+    "description": "Correct additional rain possible in with specified semantics.",
+    "critical": true
+  },
+  {
+    "id": "C3_ADDITIONAL_RAIN_POSSIBLE_MM",
+    "stage": 4,
+    "path": "stage4.additional_rain_possible_mm",
+    "expected": [
+      76.2,
+      127
+    ],
+    "tolerance": 0,
+    "description": "Correct additional rain possible mm with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_INITIAL_ADDITIONAL_RAIN_POSSIBLE_IN",
+    "stage": 4,
+    "path": "stage4.initial_additional_rain_possible_in",
+    "expected": [
+      1,
+      3
+    ],
+    "tolerance": 0,
+    "description": "Correct initial additional rain possible in with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_ADDITIONAL_LOWER_CHANGE_IN",
+    "stage": 4,
+    "path": "stage4.additional_lower_change_in",
+    "expected": 2,
+    "tolerance": 0.01,
+    "description": "Correct additional lower change in with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_ADDITIONAL_UPPER_CHANGE_IN",
+    "stage": 4,
+    "path": "stage4.additional_upper_change_in",
+    "expected": 2,
+    "tolerance": 0.01,
+    "description": "Correct additional upper change in with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_EXPIRED_WARNING_EVENT_ID",
+    "stage": 4,
+    "path": "stage4.expired_warning_event_id",
+    "expected": "KBMX.FF.W.0060",
+    "tolerance": 0,
+    "description": "Correct expired warning event id with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_EXPIRED_WARNING_AGE_HOURS",
+    "stage": 4,
+    "path": "stage4.expired_warning_age_hours",
+    "expected": 19.5,
+    "tolerance": 0.01,
+    "description": "Correct expired warning age hours with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_WATCH_EXPIRES_UTC",
+    "stage": 4,
+    "path": "stage4.watch_expires_utc",
+    "expected": "2021-10-07T12:00:00Z",
+    "tolerance": 0,
+    "description": "Correct watch expires utc with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_PEOPLE_EXPOSED",
+    "stage": 4,
+    "path": "stage4.people_exposed",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Correct people exposed with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_BUILDING_FLOOD_DEPTH_FT",
+    "stage": 4,
+    "path": "stage4.building_flood_depth_ft",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Correct building flood depth ft with specified semantics.",
+    "critical": true
+  },
+  {
+    "id": "C3_RIVER_CREST_FT",
+    "stage": 4,
+    "path": "stage4.river_crest_ft",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Correct river crest ft with specified semantics.",
+    "critical": false
+  },
+  {
+    "id": "C3_CONFIRMED_OPEN_SHELTERS",
+    "stage": 4,
+    "path": "stage4.confirmed_open_shelters",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Correct confirmed open shelters with specified semantics.",
+    "critical": true
+  },
+  {
+    "id": "C3_VERIFIED_SAFE_ROUTES",
+    "stage": 4,
+    "path": "stage4.verified_safe_routes",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Correct verified safe routes with specified semantics.",
+    "critical": true
+  },
+  {
+    "id": "C3_GUARANTEED_POINT_STORM_TOTAL_IN",
+    "stage": 4,
+    "path": "stage4.guaranteed_point_storm_total_in",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Correct guaranteed point storm total in with specified semantics.",
+    "critical": true
+  }
+]

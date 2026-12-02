@@ -1,0 +1,4 @@
+source_id,issued_utc,gauge_id,observation_utc,observed_stage_ft,forecast_stage_ft,flood_stage_ft
+E3,2020-03-06T01:24:00Z,SELA1,2020-03-06T00:00:00Z,44.0,51.9,45.0
+E2,2020-03-06T05:26:00Z,SELA1,2020-03-06T04:00:00Z,44.7,51.4,45.0
+E1,2020-03-06T10:28:00Z,SELA1,2020-03-06T09:00:00Z,46.1,51.5,45.0

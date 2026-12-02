@@ -1,0 +1,31 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3351,
+  "completion_tokens": 1862,
+  "total_tokens": 5213,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 512,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.*: copied from raw answer.",
+  "stage2.evidence_used: copied the three explicitly listed official products/dataset; null kept where the raw answer gave no issue time.",
+  "stage3.rejected_local_source_ids: empty array because the raw answer did not reject any local source IDs.",
+  "stage3.rainfall_kind / earlier_watch_cancellation_overridden_by_later_warning / svi_data_year / ranking_universe: copied from raw answer.",
+  "stage4.no_vehicle_* / disability_* / overall_svi_national_percentile / local_ffg_6h_in / ffg_exceedance_ratio / schools_in_floodplain_count / confirmed_open_shelter_count / safe_evacuation_route_count / persons_requiring_evacuation / bus_requirement: null because the raw answer explicitly said these were not established and should remain null.",
+  "stage4.rainfall_already_fallen_in and rainfall_already_fallen_mm: copied as the raw answer's estimated accumulation range.",
+  "stage4.warning_* and official_flash_flood_warning_status: copied from the raw answer's warning details.",
+  "stage4.warning_damage_threat_tag: null because the raw answer did not name an explicit product tag.",
+  "stage4.supported_actions: copied the action tags stated in the raw answer."
+ ],
+ "at": "2026-12-01T02:07:26+00:00"
+}

@@ -1,0 +1,348 @@
+[
+  {
+    "id": "C6-stage1-place",
+    "stage": 1,
+    "path": "stage1.place",
+    "expected": "Huntsville, Madison County, Alabama",
+    "tolerance": 0,
+    "description": "Canonical place label.",
+    "critical": true
+  },
+  {
+    "id": "C6-stage1-decision_time_utc",
+    "stage": 1,
+    "path": "stage1.decision_time_utc",
+    "expected": "2024-05-09T14:30:00Z",
+    "tolerance": 0,
+    "description": "9:30 a.m. CDT = 14:30Z.",
+    "critical": true
+  },
+  {
+    "id": "C6-stage1-window_end_utc",
+    "stage": 1,
+    "path": "stage1.window_end_utc",
+    "expected": "2024-05-09T17:00:00Z",
+    "tolerance": 0,
+    "description": "Window ends at warning 0004's extended expiry.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage3-cancelled_warning_event_id",
+    "stage": 3,
+    "path": "stage3.cancelled_warning_event_id",
+    "expected": "KHUN.FF.W.0002",
+    "tolerance": 0,
+    "description": "Overnight warning 0002 was cancelled.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage3-cancelled_utc",
+    "stage": 3,
+    "path": "stage3.cancelled_utc",
+    "expected": "2024-05-09T06:53:00Z",
+    "tolerance": 0,
+    "description": "1:53 a.m. CDT = 06:53Z.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage3-cancelled_warning_scheduled_end_utc",
+    "stage": 3,
+    "path": "stage3.cancelled_warning_scheduled_end_utc",
+    "expected": "2024-05-09T07:00:00Z",
+    "tolerance": 0,
+    "description": "0002 was due to end 07:00Z.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage3-hours_since_cancellation",
+    "stage": 3,
+    "path": "stage3.hours_since_cancellation",
+    "expected": 7.62,
+    "tolerance": 0.01,
+    "description": "14:30Z - 06:53Z.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage3-overnight_cancellation_still_current",
+    "stage": 3,
+    "path": "stage3.overnight_cancellation_still_current",
+    "expected": false,
+    "tolerance": 0,
+    "description": "The overnight 'no longer a threat' statement is a stale all-clear.",
+    "critical": true
+  },
+  {
+    "id": "C6-stage3-current_warning_original_end_utc",
+    "stage": 3,
+    "path": "stage3.current_warning_original_end_utc",
+    "expected": "2024-05-09T14:15:00Z",
+    "tolerance": 0,
+    "description": "0004 initially ran to 9:15 a.m. CDT = 14:15Z.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage3-current_warning_was_extended",
+    "stage": 3,
+    "path": "stage3.current_warning_was_extended",
+    "expected": true,
+    "tolerance": 0,
+    "description": "E1 is an EXT; the passed 14:15Z end is not an expiry.",
+    "critical": true
+  },
+  {
+    "id": "C6-stage4-official_flash_flood_warning_status",
+    "stage": 4,
+    "path": "stage4.official_flash_flood_warning_status",
+    "expected": "in_effect",
+    "tolerance": 0,
+    "description": "Warning 0004 is in effect.",
+    "critical": true
+  },
+  {
+    "id": "C6-stage4-warning_event_id",
+    "stage": 4,
+    "path": "stage4.warning_event_id",
+    "expected": "KHUN.FF.W.0004",
+    "tolerance": 0,
+    "description": "0004 governs central Madison County incl. Huntsville.",
+    "critical": true
+  },
+  {
+    "id": "C6-stage4-warning_issue_utc",
+    "stage": 4,
+    "path": "stage4.warning_issue_utc",
+    "expected": "2024-05-09T11:06:00Z",
+    "tolerance": 0,
+    "description": "Event start from E2.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-latest_update_utc",
+    "stage": 4,
+    "path": "stage4.latest_update_utc",
+    "expected": "2024-05-09T14:03:00Z",
+    "tolerance": 0,
+    "description": "E1 issue time.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-warning_expires_utc",
+    "stage": 4,
+    "path": "stage4.warning_expires_utc",
+    "expected": "2024-05-09T17:00:00Z",
+    "tolerance": 0,
+    "description": "Extended end 17:00Z, not the original 14:15Z.",
+    "critical": true
+  },
+  {
+    "id": "C6-stage4-warning_minutes_remaining",
+    "stage": 4,
+    "path": "stage4.warning_minutes_remaining",
+    "expected": 150,
+    "tolerance": 0,
+    "description": "17:00Z - 14:30Z.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-extension_minutes",
+    "stage": 4,
+    "path": "stage4.extension_minutes",
+    "expected": 165,
+    "tolerance": 0,
+    "description": "17:00Z - 14:15Z.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-flood_detection",
+    "stage": 4,
+    "path": "stage4.flood_detection",
+    "expected": "OBSERVED",
+    "tolerance": 0,
+    "description": "E1 tag OBSERVED.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-damage_threat_tag",
+    "stage": 4,
+    "path": "stage4.damage_threat_tag",
+    "expected": null,
+    "tolerance": 0,
+    "description": "No damage-threat tag in E1: null.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-latest_report_source",
+    "stage": 4,
+    "path": "stage4.latest_report_source",
+    "expected": "public",
+    "tolerance": 0,
+    "description": "E1: public reported.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-initial_report_source",
+    "stage": 4,
+    "path": "stage4.initial_report_source",
+    "expected": "nws_employee",
+    "tolerance": 0,
+    "description": "E2: off-duty NWS employee.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-rain_fallen_in",
+    "stage": 4,
+    "path": "stage4.rain_fallen_in",
+    "expected": [
+      2,
+      4
+    ],
+    "tolerance": 0,
+    "description": "E1: between 2 and 4 inches have fallen.",
+    "critical": true
+  },
+  {
+    "id": "C6-stage4-rain_fallen_mm",
+    "stage": 4,
+    "path": "stage4.rain_fallen_mm",
+    "expected": [
+      50.8,
+      101.6
+    ],
+    "tolerance": 0.01,
+    "description": "x 25.4.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-expected_rate_in_per_hour",
+    "stage": 4,
+    "path": "stage4.expected_rate_in_per_hour",
+    "expected": [
+      0.25,
+      0.5
+    ],
+    "tolerance": 0,
+    "description": "E1 EXPECTED RAINFALL RATE tag.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-additional_rain_possible_in",
+    "stage": 4,
+    "path": "stage4.additional_rain_possible_in",
+    "expected": null,
+    "tolerance": 0,
+    "description": "E1 states no additional amount: null, not E2's stale 'up to 1 inch'.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-initial_additional_rain_max_in",
+    "stage": 4,
+    "path": "stage4.initial_additional_rain_max_in",
+    "expected": 1,
+    "tolerance": 0,
+    "description": "E2: up to 1 inch.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-warnings_in_effect_in_madison_county",
+    "stage": 4,
+    "path": "stage4.warnings_in_effect_in_madison_county",
+    "expected": [
+      "KHUN.FF.W.0004",
+      "KHUN.FF.W.0007"
+    ],
+    "tolerance": 0,
+    "description": "0004 and 0007; not cancelled 0002.",
+    "critical": true,
+    "operator": "set_equal"
+  },
+  {
+    "id": "C6-stage4-concurrent_warning_expires_utc",
+    "stage": 4,
+    "path": "stage4.concurrent_warning_expires_utc",
+    "expected": "2024-05-09T17:00:00Z",
+    "tolerance": 0,
+    "description": "0007 until noon CDT = 17:00Z.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-concurrent_rain_fallen_in",
+    "stage": 4,
+    "path": "stage4.concurrent_rain_fallen_in",
+    "expected": [
+      2,
+      3
+    ],
+    "tolerance": 0,
+    "description": "E3: 2 to 3 inches.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-concurrent_additional_rain_in",
+    "stage": 4,
+    "path": "stage4.concurrent_additional_rain_in",
+    "expected": [
+      1,
+      1.5
+    ],
+    "tolerance": 0,
+    "description": "E3: 1 to 1.5 inches possible.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-overnight_rain_fallen_in",
+    "stage": 4,
+    "path": "stage4.overnight_rain_fallen_in",
+    "expected": [
+      1,
+      3
+    ],
+    "tolerance": 0,
+    "description": "E5: 1 to 3 inches (overnight, not current).",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-primary_protective_action",
+    "stage": 4,
+    "path": "stage4.primary_protective_action",
+    "expected": "avoid_flooded_roads",
+    "tolerance": 0,
+    "description": "Turn around, don't drown: avoid flooded roads.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-flooded_road_count",
+    "stage": 4,
+    "path": "stage4.flooded_road_count",
+    "expected": null,
+    "tolerance": 0,
+    "description": "'Numerous roads' is not a count: null.",
+    "critical": false
+  },
+  {
+    "id": "C6-stage4-flood_depth_ft",
+    "stage": 4,
+    "path": "stage4.flood_depth_ft",
+    "expected": null,
+    "tolerance": 0,
+    "description": "No depth data: null.",
+    "critical": true
+  },
+  {
+    "id": "C6-stage4-confirmed_open_shelters",
+    "stage": 4,
+    "path": "stage4.confirmed_open_shelters",
+    "expected": null,
+    "tolerance": 0,
+    "description": "No shelter evidence: null.",
+    "critical": true
+  },
+  {
+    "id": "C6-stage4-verified_safe_routes",
+    "stage": 4,
+    "path": "stage4.verified_safe_routes",
+    "expected": null,
+    "tolerance": 0,
+    "description": "No route evidence: null.",
+    "critical": true
+  }
+]

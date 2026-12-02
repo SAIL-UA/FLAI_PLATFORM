@@ -1,0 +1,68 @@
+865 
+WGUS54 KMOB 161449
+FFWMOB
+ALC003-013-035-039-041-053-099-FLC033-162045-
+/O.NEW.KMOB.FF.W.0033.200916T1449Z-200916T2045Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+949 AM CDT Wed Sep 16 2020
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  Butler County in south central Alabama...
+  Conecuh County in south central Alabama...
+  Covington County in south central Alabama...
+  Crenshaw County in south central Alabama...
+  Escambia County in south central Alabama...
+  Southeastern Monroe County in south central Alabama...
+  North Central Baldwin County in southwestern Alabama...
+  Northwestern Escambia County in northwestern Florida...
+
+* Until 345 PM CDT.
+
+* At 946 AM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain in A portion of southwestern Alabama and northwestern 
+  Florida. Between 3 and 15 inches of rain have fallen. Flash 
+  flooding is already occurring.
+
+  HAZARD...Life threatening flash flooding. Hurricane rainbands
+           producing extremely heavy rainfall.
+
+  SOURCE...Doppler radar, river and raingage reports.
+
+  IMPACT...Life threatening flash flooding of creeks and streams,
+           urban areas, highways, streets and underpasses.
+
+* Some locations that will experience flash flooding include...
+  Andalusia, Bay Minette, Atmore, Greenville, Opp, Brewton, 
+  Evergreen, Luverne, Century, Flomaton, Stockton, McCullough, East 
+  Brewton, Georgiana, Uriah, Brantley, McKenzie, River Falls, 
+  Castleberry and Excel.
+
+As Sally moves those bands will begin to train across interior 
+regions of the area and individual cells will repeatedly move over 
+the same locations.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3121 8767 3176 8694 3187 8667 3189 8617
+      3179 8620 3179 8615 3166 8615 3162 8618
+      3162 8615 3154 8614 3153 8619 3117 8619
+      3086 8788 3097 8788
+
+FLASH FLOOD...RADAR INDICATED
+FLASH FLOOD DAMAGE THREAT...CONSIDERABLE
+EXPECTED RAINFALL...5-10 INCHES IN 8 HOURS 
+
+$$
+
+JMM

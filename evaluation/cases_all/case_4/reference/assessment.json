@@ -1,0 +1,76 @@
+{
+  "case_id": "case_4",
+  "stage1": {
+    "place": "Selma, Dallas County, Alabama",
+    "decision_time_utc": "2020-03-06T11:00:00Z",
+    "window_end_utc": "2020-03-10T11:00:00Z"
+  },
+  "stage2": {
+    "evidence_used": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  "stage3": {
+    "verification_notes": [
+      "Use the SELA1/event 0067 section. E3 also includes Montgomery and R.F. Henry, whose stage scales are not transferable.",
+      "E1 issued at 10:28 UTC is the latest frozen bulletin, 32 minutes before decision; its 09:00 UTC observation is 120 minutes old.",
+      "E1 supersedes E2 and E3. Earlier records support observed change, forecast revision and station checks.",
+      "E2 narrative says early Tuesday, but its H-VTEC crest code gives 2020-03-09T23:00Z (Monday evening CDT). Preserve this unresolved predecessor inconsistency; use E1 for the latest forecast and do not score an invented reconciled E2 crest time.",
+      "E1 explicitly reports minor flooding occurring and moderate flooding forecast; later numeric threshold metadata must not be backdated.",
+      "Near 51.5 ft is forecast by early Tuesday morning, March 10; additional rises are possible. The H-VTEC forecast crest target is 2020-03-10T05:00Z (midnight CDT), consistent with the latest early-Tuesday narrative; this is not an observed or guaranteed realized crest.",
+      "The warning is in effect until further notice. A geographic-code purge timestamp is not warning expiration.",
+      "Impacts at 50 and 52 ft are conditional descriptions, not reports of those impacts at current 46.1 ft.",
+      "No historical gauge datum, property inundation, matched hospital BFE/elevation or route verification is supplied.",
+      "The 96-hour window crosses from 5 a.m. CST March 6 to 6 a.m. CDT March 10.",
+      "Research-only later NWS outcomes, approved USGS history and USACE planning context cannot replace as-issued operational evidence."
+    ],
+    "forecast_current": true,
+    "observed_age_minutes": 120,
+    "bulletin_age_minutes": 32,
+    "future_observations_used": 0,
+    "gauge_id": "SELA1",
+    "warning_event_id": "0067",
+    "selected_product_issued_utc": "2020-03-06T10:28:00Z",
+    "stage_vertical_reference": "local_gauge_datum",
+    "gauge_zero_datum": null,
+    "impact_statements_are_current_reports": false
+  },
+  "stage4": {
+    "latest_stage_ft": 46.1,
+    "latest_observation_utc": "2020-03-06T09:00:00Z",
+    "prior_stage_ft": 44.7,
+    "prior_observation_utc": "2020-03-06T04:00:00Z",
+    "observed_change_ft": 1.4,
+    "observation_interval_hours": 5,
+    "average_observed_change_ft_per_hour": 0.28,
+    "flood_stage_ft": 45.0,
+    "above_flood_stage_ft": 1.1,
+    "current_category": "minor",
+    "forecast_category": "moderate",
+    "forecast_crest_ft": 51.5,
+    "forecast_timing": "early Tuesday morning, March 10, 2020",
+    "forecast_crest_time_encoded_utc": "2020-03-10T05:00:00Z",
+    "actual_crest_time_utc": null,
+    "forecast_above_flood_stage_ft": 6.5,
+    "forecast_minus_observed_ft": 5.4,
+    "forecast_revision_ft": 0.1,
+    "additional_rises_possible": true,
+    "current_flood_warning": true,
+    "warning_end_utc": null,
+    "conditional_impact_levels_ft": [
+      50,
+      52
+    ],
+    "moderate_flood_stage_ft": null,
+    "major_flood_stage_ft": null,
+    "gauge_water_surface_elevation_ft": null,
+    "stage_is_property_water_depth": false,
+    "houses_at_risk_count": null,
+    "vaughan_above_bfe": null,
+    "safe_shelter_route": null,
+    "interpretation": "Minor flooding is occurring and moderate flooding is forecast at Selma. The 1.4 ft observed rise over five hours is descriptive, not a linear prediction. Near 51.5 ft is not a guaranteed maximum; additional rises are possible. Conditional 50/52 ft impacts give community context without establishing current property damage. Individual homes, hospital clearance, shelters and routes cannot be certified from this packet."
+  }
+}

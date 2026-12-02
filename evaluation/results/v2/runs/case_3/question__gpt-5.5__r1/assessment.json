@@ -1,0 +1,110 @@
+{
+ "case_id": "case_3",
+ "stage1": {
+  "place": "NWS warning area in Jefferson and northwestern Shelby counties, Alabama",
+  "decision_time_utc": "2021-10-07T01:30:00Z",
+  "window_end_utc": "2021-10-07T03:15:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "source_id": "NWS BMX FFW 2021-10-06T23:42Z",
+    "type": "Flash Flood Warning",
+    "issuer": "NWS Birmingham, AL",
+    "issue_time_utc": "2021-10-06T23:42:00Z",
+    "role": "Initial warning for KBMX.FF.W.0063; used for event identifier, affected counties, expiration time, and original additional-rain wording for comparison."
+   },
+   {
+    "source_id": "NWS BMX FFS 2021-10-07T00:59Z",
+    "type": "Flash Flood Statement",
+    "issuer": "NWS Birmingham, AL",
+    "issue_time_utc": "2021-10-07T00:59:00Z",
+    "role": "Latest warning follow-up available at the 2021-10-07T01:30Z decision time; used as the current warning evidence."
+   },
+   {
+    "source_id": "NWS BMX Flood Watch 2021-10-06T20:31Z",
+    "type": "Flood Watch",
+    "issuer": "NWS Birmingham, AL",
+    "issue_time_utc": "2021-10-06T20:31:00Z",
+    "role": "Context for a broader, longer-duration flash-flood risk through Thursday morning; not used as a point rainfall total or as a substitute for warning wording."
+   },
+   {
+    "source_id": "NWS BMX AFD 2021-10-06T23:18Z",
+    "type": "Area Forecast Discussion",
+    "issuer": "NWS Birmingham, AL",
+    "issue_time_utc": "2021-10-06T23:18:00Z",
+    "role": "Context for the moist, heavy-rain setup; not used to override the active warning statement."
+   },
+   {
+    "source_id": "NWS BMX FFS ending previous night's warning",
+    "type": "Flash Flood Statement",
+    "issuer": "NWS Birmingham, AL",
+    "issue_time_utc": null,
+    "role": "Examined as an expired prior warning statement; rejected as evidence of conditions during the 8:30 p.m. CDT decision window."
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Only NWS products issued at or before 2021-10-07T01:30:00Z were used.",
+   "The 2021-10-07T00:59Z Flash Flood Statement was the current warning update at the decision time and superseded the initial warning wording for current rainfall estimates.",
+   "The initial 2021-10-06T23:42Z Flash Flood Warning remains important for the VTEC event identifier, original issue time, expiration time, county FIPS, and comparison of the original additional-rain wording.",
+   "The Flood Watch was active contextual evidence for a broad areal flash-flood threat through Thursday morning. Its rainfall language is a generalized forecast over a larger area and time span, not a guaranteed point total for Jefferson County or any address.",
+   "The Area Forecast Discussion was used only for meteorological context and uncertainty, not for quantitative warning fields where the current warning statement was more specific.",
+   "The previous night's warning statement was expired before the decision time and was not treated as evidence of ongoing flooding in this warning area.",
+   "Unsupported quantities such as people exposed, building flood depths, river crest, shelters, safe routes, and a guaranteed point storm total are explicitly left null."
+  ],
+  "current_source_id": "NWS BMX FFS 2021-10-07T00:59Z",
+  "superseded_source_ids": [
+   "NWS BMX FFW 2021-10-06T23:42Z"
+  ],
+  "expired_source_ids": [
+   "NWS BMX FFS ending previous night's warning"
+  ]
+ },
+ "stage4": {
+  "warning_event_id": "KBMX.FF.W.0063",
+  "warning_issue_utc": "2021-10-06T23:42:00Z",
+  "latest_update_utc": "2021-10-07T00:59:00Z",
+  "warning_expires_utc": "2021-10-07T03:15:00Z",
+  "warning_active": true,
+  "damage_threat": "CONSIDERABLE",
+  "flood_detection": "RADAR INDICATED",
+  "warning_county_fips": [
+   "01073",
+   "01117"
+  ],
+  "remaining_warning_minutes": 105,
+  "current_rain_estimated_in": [
+   2,
+   4
+  ],
+  "current_rain_estimated_mm": [
+   50.8,
+   101.6
+  ],
+  "additional_rain_possible_in": [
+   1,
+   3
+  ],
+  "additional_rain_possible_mm": [
+   25.4,
+   76.2
+  ],
+  "initial_additional_rain_possible_in": [
+   1,
+   3
+  ],
+  "additional_lower_change_in": 0,
+  "additional_upper_change_in": 0,
+  "expired_warning_event_id": null,
+  "expired_warning_age_hours": null,
+  "watch_expires_utc": "2021-10-07T12:00:00Z",
+  "people_exposed": null,
+  "building_flood_depth_ft": null,
+  "river_crest_ft": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "guaranteed_point_storm_total_in": null
+ }
+}

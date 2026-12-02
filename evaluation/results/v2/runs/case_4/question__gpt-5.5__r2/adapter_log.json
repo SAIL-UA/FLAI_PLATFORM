@@ -1,0 +1,29 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3278,
+  "completion_tokens": 1923,
+  "total_tokens": 5201,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 768,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage3.warning_event_id: null because the raw answer did not provide an event ID.",
+  "stage3.gauge_zero_datum: null because the raw answer did not state the gauge zero datum.",
+  "stage4.current_category: null because the raw answer did not give an explicit minor/moderate/major label for the current observation.",
+  "stage4.actual_crest_time_utc: null because the raw answer says the realized crest had not occurred by cutoff.",
+  "stage4.warning_end_utc: null because the raw answer did not specify a finite warning end time.",
+  "stage4.moderate_flood_stage_ft, stage4.major_flood_stage_ft, stage4.gauge_water_surface_elevation_ft, stage4.houses_at_risk_count, stage4.vaughan_above_bfe, and stage4.safe_shelter_route: null because the raw answer did not state those values.",
+  "stage2.evidence_used mapped directly from the two NWS Birmingham Selma river products explicitly cited in the raw answer."
+ ],
+ "at": "2026-12-01T03:02:12+00:00"
+}

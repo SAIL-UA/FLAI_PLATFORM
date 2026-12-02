@@ -1,0 +1,33 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3493,
+  "completion_tokens": 2466,
+  "total_tokens": 5959,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1024,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.place: copied from task's canonical string",
+  "stage1.decision_time_utc: copied from task-stated instant",
+  "stage1.window_end_utc: copied from raw answer",
+  "stage2.evidence_used: copied only products explicitly named in raw answer",
+  "stage3.cancelled_warning_event_id / cancelled_utc / cancelled_warning_scheduled_end_utc: copied from raw answer",
+  "stage3.hours_since_cancellation: copied as stated in raw answer, not computed",
+  "stage3.overnight_cancellation_still_current: copied as stated in raw answer",
+  "stage3.current_warning_original_end_utc / current_warning_was_extended: copied from raw answer",
+  "stage4.official_flash_flood_warning_status and warning fields: copied from raw answer",
+  "stage4.flood_detection / damage_threat_tag / sources / rainfall / action: copied from raw answer",
+  "stage4.flooded_road_count / flood_depth_ft / confirmed_open_shelters / verified_safe_routes: null because raw answer did not state them"
+ ],
+ "at": "2026-12-01T02:07:48+00:00"
+}

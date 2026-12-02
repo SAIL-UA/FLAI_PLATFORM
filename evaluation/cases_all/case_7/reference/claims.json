@@ -1,0 +1,70 @@
+[
+ {
+  "id": "C1",
+  "kind": "scenario",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Historical replay frozen at 10 a.m. CST March 6, 2019; window to 9 p.m. CDT Sunday March 10."
+ },
+ {
+  "id": "C2",
+  "kind": "observed",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "At 8:15 a.m. CST the Tombigbee at Demopolis Lock and Dam was 75.8 ft, 7.8 ft above the 68 ft flood stage; minor flooding (down from moderate)."
+ },
+ {
+  "id": "C3",
+  "kind": "observed",
+  "source_ids": [
+   "E1",
+   "E2",
+   "E3"
+  ],
+  "text": "Observed stages fell from 82.8 ft (8:15 a.m. March 2) to 77.0 ft (7:15 p.m. March 5) to 75.8 ft; the river crested March 2."
+ },
+ {
+  "id": "C4",
+  "kind": "derived",
+  "source_ids": [
+   "E1",
+   "E2"
+  ],
+  "text": "The river fell 1.2 ft in 13 hours, about 0.09 ft per hour; descriptive, not a projection."
+ },
+ {
+  "id": "C5",
+  "kind": "forecast",
+  "source_ids": [
+   "E1",
+   "E4"
+  ],
+  "text": "Forecast to fall below flood stage by Sunday morning March 10 (coded target 9 a.m. CDT); the warning runs to 9 p.m. CDT Sunday."
+ },
+ {
+  "id": "C6",
+  "kind": "guidance",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Cabins and trailers near the river flood at 77 ft; the river is 1.2 ft below that; lowland flooding continues."
+ },
+ {
+  "id": "C7",
+  "kind": "limitation",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Stage is not water depth at a property; cabins flooded and road closures are not established."
+ },
+ {
+  "id": "C8",
+  "kind": "guidance",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Do not drive through flooded areas; check the next NWS statement Thursday morning."
+ }
+]

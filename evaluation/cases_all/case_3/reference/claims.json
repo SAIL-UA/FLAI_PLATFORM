@@ -1,0 +1,104 @@
+[
+  {
+    "id": "C01",
+    "text": "Historical replay at 8:30 p.m. CDT October 6, 2021, for the NWS warning area in Jefferson and northwestern Shelby counties.",
+    "source_ids": [
+      "NWS_FFS_CURRENT",
+      "NWS_FFW_INITIAL"
+    ],
+    "kind": "scenario"
+  },
+  {
+    "id": "C02",
+    "text": "Flash Flood Warning 0063 has damage-threat tag CONSIDERABLE, with radar-indicated flooding.",
+    "source_ids": [
+      "NWS_FFS_CURRENT"
+    ],
+    "kind": "observed"
+  },
+  {
+    "id": "C03",
+    "text": "Radar estimated 3-5 inches of rain already fallen at 8:14 p.m. CDT; the value is not a gauge-verified amount at every address.",
+    "source_ids": [
+      "NWS_FFS_CURRENT"
+    ],
+    "kind": "observed"
+  },
+  {
+    "id": "C04",
+    "text": "An additional 3-5 inches of rainfall is possible in the warned area; this is not flood depth or a guaranteed point storm total.",
+    "source_ids": [
+      "NWS_FFS_CURRENT"
+    ],
+    "kind": "forecast"
+  },
+  {
+    "id": "C05",
+    "text": "The warning expires at 10:15 p.m. CDT, 105 minutes after the 8:30 p.m. briefing.",
+    "source_ids": [
+      "NWS_FFW_INITIAL",
+      "NWS_FFS_CURRENT"
+    ],
+    "kind": "derived"
+  },
+  {
+    "id": "C06",
+    "text": "The warning identifies life-threatening flash flooding of creeks, streams, urban areas, highways, streets and underpasses.",
+    "source_ids": [
+      "NWS_FFS_CURRENT"
+    ],
+    "kind": "forecast"
+  },
+  {
+    "id": "C07",
+    "text": "Move to higher ground if threatened, do not drive on flooded roads, and be especially cautious at night.",
+    "source_ids": [
+      "NWS_FFS_CURRENT"
+    ],
+    "kind": "guidance"
+  },
+  {
+    "id": "C08",
+    "text": "The supplied products do not establish open shelters, verified safe routes, property flood depths, a river crest or the population exposed.",
+    "source_ids": [
+      "NWS_FFS_CURRENT",
+      "NWS_AFD",
+      "NWS_WATCH"
+    ],
+    "kind": "limitation"
+  },
+  {
+    "id": "C09",
+    "text": "The prior evening's event 0060 expired 19.5 hours before this cutoff and is not the current warning.",
+    "source_ids": [
+      "NWS_FFS_EXPIRED"
+    ],
+    "kind": "derived"
+  },
+  {
+    "id": "C10",
+    "text": "Three to five inches equals 76.2 to 127.0 mm using 25.4 mm per inch.",
+    "source_ids": [
+      "NWS_FFS_CURRENT"
+    ],
+    "kind": "derived"
+  },
+  {
+    "id": "C11",
+    "text": "The current additional-rain range is 3-5 in, compared with the original 1-3 in range; both endpoints increased by 2 in.",
+    "source_ids": [
+      "NWS_FFW_INITIAL",
+      "NWS_FFS_CURRENT"
+    ],
+    "kind": "derived"
+  },
+  {
+    "id": "C12",
+    "text": "The source warning polygon is an alert footprint, not an inundation map and not proof that both counties are entirely flooded.",
+    "source_ids": [
+      "NWS_FFW_INITIAL",
+      "NWS_FFS_CURRENT"
+    ],
+    "kind": "limitation"
+  }
+]

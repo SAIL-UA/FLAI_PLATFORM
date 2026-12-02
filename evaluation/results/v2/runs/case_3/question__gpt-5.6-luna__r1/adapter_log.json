@@ -1,0 +1,36 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3252,
+  "completion_tokens": 1662,
+  "total_tokens": 4914,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 293,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.place: copied from task canonical label.",
+  "stage1.decision_time_utc/window_end_utc: copied from task-fixed instants.",
+  "stage2.evidence_used: carried only products explicitly named in the raw answer.",
+  "stage3.current_source_id: mapped to the raw answer's latest continuation/update product.",
+  "stage3.superseded_source_ids: includes the initial warning explicitly cited as superseded.",
+  "stage3.expired_source_ids: includes the prior night's ending statement and the expired prior warning ID as stated.",
+  "stage4.warning_* fields: copied from the raw answer's stated warning metadata.",
+  "stage4.warning_active/damage_threat/flood_detection: copied as stated by the raw answer; no upgrade or inference added.",
+  "stage4.warning_county_fips: copied as listed in the raw answer.",
+  "stage4.remaining_warning_minutes: copied from the raw answer; not computed here.",
+  "stage4.current_rain_estimated_* and additional_rain_possible_*: copied from the raw answer; mm values were already stated in the answer.",
+  "stage4.initial_additional_rain_possible_in and change fields: copied from the raw answer's stated comparison; no recomputation performed.",
+  "stage4.people_exposed/building_flood_depth_ft/river_crest_ft/confirmed_open_shelters/verified_safe_routes/guaranteed_point_storm_total_in: null because the raw answer explicitly said no official product supported them.",
+  "story_md not included in assessment JSON because the task requested it as a separate deliverable."
+ ],
+ "at": "2026-12-01T03:01:00+00:00"
+}

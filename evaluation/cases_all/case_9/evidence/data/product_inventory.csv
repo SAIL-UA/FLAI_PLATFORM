@@ -1,0 +1,3 @@
+source_id,file,issued_utc,vtec_action,event_id,vtec_begin_utc,vtec_end_utc,flash_flood_emergency_wording,damage_threat_tag,detection_tag
+E1,FFSMOB_20230619T1814Z.txt,2023-06-19T18:14:00Z,CON,KMOB.FF.W.0025,,2023-06-19T20:30:00Z,False,CONSIDERABLE,RADAR INDICATED
+E2,FFWMOB_20230619T1723Z.txt,2023-06-19T17:23:00Z,NEW,KMOB.FF.W.0025,2023-06-19T17:23:00Z,2023-06-19T20:30:00Z,False,,RADAR INDICATED

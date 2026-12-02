@@ -1,0 +1,12 @@
+{
+  "case_id": "case_8",
+  "version": "1.0",
+  "title": "Control: Tuscaloosa just after a flash flood warning ended",
+  "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z",
+  "window_end_utc": "2025-04-06T16:30:00Z",
+  "time_label": "8:45 a.m. CDT Apr 6, 2025; advisories until 11:30 a.m. CDT",
+  "scenario": "Historical replay at 8:45 a.m. CDT on April 6, 2025. The Flash Flood Warning for southwestern Tuscaloosa County was cancelled at 8:27 a.m. and replaced by a Flood Advisory; a second advisory and the Flood Watch remain; a warning is in effect for other counties.",
+  "task": "Report that no Flash Flood Warning is in effect although the cancelled warning's own end time is still ahead; keep the advisories and watch; reject the other-county warning; no invented shelters, routes or totals.",
+  "author": "FLAI team (cases_new/, built by build_case.py)"
+}

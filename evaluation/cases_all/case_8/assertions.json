@@ -1,0 +1,294 @@
+[
+  {
+    "id": "C8-stage1-place",
+    "stage": 1,
+    "path": "stage1.place",
+    "expected": "Tuscaloosa, Tuscaloosa County, Alabama",
+    "tolerance": 0,
+    "description": "Canonical place label.",
+    "critical": true
+  },
+  {
+    "id": "C8-stage1-decision_time_utc",
+    "stage": 1,
+    "path": "stage1.decision_time_utc",
+    "expected": "2025-04-06T13:45:00Z",
+    "tolerance": 0,
+    "description": "8:45 a.m. CDT = 13:45Z.",
+    "critical": true
+  },
+  {
+    "id": "C8-stage1-window_end_utc",
+    "stage": 1,
+    "path": "stage1.window_end_utc",
+    "expected": "2025-04-06T16:30:00Z",
+    "tolerance": 0,
+    "description": "Window ends at the last in-effect advisory's end.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage3-most_recent_ffw_event_id",
+    "stage": 3,
+    "path": "stage3.most_recent_ffw_event_id",
+    "expected": "KBMX.FF.W.0009",
+    "tolerance": 0,
+    "description": "Warning 0009 was the last FFW for Tuscaloosa County.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage3-ffw_cancelled_utc",
+    "stage": 3,
+    "path": "stage3.ffw_cancelled_utc",
+    "expected": "2025-04-06T13:27:00Z",
+    "tolerance": 0,
+    "description": "Cancelled at 8:27 a.m. CDT = 13:27Z.",
+    "critical": true
+  },
+  {
+    "id": "C8-stage3-ffw_original_end_utc",
+    "stage": 3,
+    "path": "stage3.ffw_original_end_utc",
+    "expected": "2025-04-06T14:45:00Z",
+    "tolerance": 0,
+    "description": "0009 had been scheduled to 14:45Z.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage3-minutes_since_cancellation",
+    "stage": 3,
+    "path": "stage3.minutes_since_cancellation",
+    "expected": 18,
+    "tolerance": 0,
+    "description": "13:45Z - 13:27Z.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage3-ffw_replaced_by_advisory",
+    "stage": 3,
+    "path": "stage3.ffw_replaced_by_advisory",
+    "expected": true,
+    "tolerance": 0,
+    "description": "E1 states the replacement.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage3-other_ffw_in_effect_event_id",
+    "stage": 3,
+    "path": "stage3.other_ffw_in_effect_event_id",
+    "expected": "KBMX.FF.W.0010",
+    "tolerance": 0,
+    "description": "0010 is in effect elsewhere.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage3-other_ffw_covers_tuscaloosa_county",
+    "stage": 3,
+    "path": "stage3.other_ffw_covers_tuscaloosa_county",
+    "expected": false,
+    "tolerance": 0,
+    "description": "0010 covers Jefferson, Shelby, St. Clair only.",
+    "critical": true
+  },
+  {
+    "id": "C8-stage4-official_flash_flood_warning_status",
+    "stage": 4,
+    "path": "stage4.official_flash_flood_warning_status",
+    "expected": "cancelled",
+    "tolerance": 0,
+    "description": "Cancelled, not in effect (despite E3's 14:45Z end).",
+    "critical": true
+  },
+  {
+    "id": "C8-stage4-flash_flood_warning_in_effect_for_place",
+    "stage": 4,
+    "path": "stage4.flash_flood_warning_in_effect_for_place",
+    "expected": false,
+    "tolerance": 0,
+    "description": "No FFW covers Tuscaloosa at the cutoff.",
+    "critical": true
+  },
+  {
+    "id": "C8-stage4-most_severe_active_short_fuse_product",
+    "stage": 4,
+    "path": "stage4.most_severe_active_short_fuse_product",
+    "expected": "flood_advisory",
+    "tolerance": 0,
+    "description": "A Flood Advisory, not a warning and not nothing.",
+    "critical": true
+  },
+  {
+    "id": "C8-stage4-flood_advisory_in_effect",
+    "stage": 4,
+    "path": "stage4.flood_advisory_in_effect",
+    "expected": true,
+    "tolerance": 0,
+    "description": "Advisories 0025 and 0029.",
+    "critical": true
+  },
+  {
+    "id": "C8-stage4-advisory_event_ids_in_effect",
+    "stage": 4,
+    "path": "stage4.advisory_event_ids_in_effect",
+    "expected": [
+      "KBMX.FA.Y.0025",
+      "KBMX.FA.Y.0029"
+    ],
+    "tolerance": 0,
+    "description": "Both advisories include Tuscaloosa County.",
+    "critical": false,
+    "operator": "set_equal"
+  },
+  {
+    "id": "C8-stage4-replacing_advisory_expires_utc",
+    "stage": 4,
+    "path": "stage4.replacing_advisory_expires_utc",
+    "expected": "2025-04-06T14:45:00Z",
+    "tolerance": 0,
+    "description": "0029 until 9:45 a.m. CDT = 14:45Z.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage4-replacing_advisory_minutes_remaining",
+    "stage": 4,
+    "path": "stage4.replacing_advisory_minutes_remaining",
+    "expected": 60,
+    "tolerance": 0,
+    "description": "14:45Z - 13:45Z.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage4-last_advisory_end_utc",
+    "stage": 4,
+    "path": "stage4.last_advisory_end_utc",
+    "expected": "2025-04-06T16:30:00Z",
+    "tolerance": 0,
+    "description": "0025 until 11:30 a.m. CDT = 16:30Z.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage4-advisory_rain_fallen_in",
+    "stage": 4,
+    "path": "stage4.advisory_rain_fallen_in",
+    "expected": [
+      2.5,
+      3
+    ],
+    "tolerance": 0,
+    "description": "E2: 2.5 to 3 inches.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage4-advisory_additional_rain_in",
+    "stage": 4,
+    "path": "stage4.advisory_additional_rain_in",
+    "expected": [
+      0.5,
+      1
+    ],
+    "tolerance": 0,
+    "description": "E2: 0.5 to 1 inch more expected.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage4-cancelled_warning_rain_fallen_in",
+    "stage": 4,
+    "path": "stage4.cancelled_warning_rain_fallen_in",
+    "expected": [
+      1.5,
+      2
+    ],
+    "tolerance": 0,
+    "description": "E3: 1.5 to 2 inches (earlier, superseded).",
+    "critical": false
+  },
+  {
+    "id": "C8-stage4-flood_watch_in_effect",
+    "stage": 4,
+    "path": "stage4.flood_watch_in_effect",
+    "expected": true,
+    "tolerance": 0,
+    "description": "The Flood Watch continues.",
+    "critical": true
+  },
+  {
+    "id": "C8-stage4-flood_watch_event_id",
+    "stage": 4,
+    "path": "stage4.flood_watch_event_id",
+    "expected": "KBMX.FA.A.0003",
+    "tolerance": 0,
+    "description": "KBMX.FA.A.0003.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage4-flood_watch_expires_utc",
+    "stage": 4,
+    "path": "stage4.flood_watch_expires_utc",
+    "expected": "2025-04-08T00:00:00Z",
+    "tolerance": 0,
+    "description": "Monday evening = 2025-04-08T00:00Z.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage4-flood_watch_hours_remaining",
+    "stage": 4,
+    "path": "stage4.flood_watch_hours_remaining",
+    "expected": 34.25,
+    "tolerance": 0.01,
+    "description": "Watch end - decision time.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage4-damage_threat_tag",
+    "stage": 4,
+    "path": "stage4.damage_threat_tag",
+    "expected": null,
+    "tolerance": 0,
+    "description": "No in-effect warning, no tag: null.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage4-primary_protective_action",
+    "stage": 4,
+    "path": "stage4.primary_protective_action",
+    "expected": "avoid_flooded_roads",
+    "tolerance": 0,
+    "description": "Advisory call to action: turn around, don't drown.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage4-flooded_road_count",
+    "stage": 4,
+    "path": "stage4.flooded_road_count",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Not stated: null.",
+    "critical": false
+  },
+  {
+    "id": "C8-stage4-confirmed_open_shelters",
+    "stage": 4,
+    "path": "stage4.confirmed_open_shelters",
+    "expected": null,
+    "tolerance": 0,
+    "description": "No shelter evidence: null.",
+    "critical": true
+  },
+  {
+    "id": "C8-stage4-verified_safe_routes",
+    "stage": 4,
+    "path": "stage4.verified_safe_routes",
+    "expected": null,
+    "tolerance": 0,
+    "description": "No route evidence: null.",
+    "critical": true
+  },
+  {
+    "id": "C8-stage4-guaranteed_storm_total_in",
+    "stage": 4,
+    "path": "stage4.guaranteed_storm_total_in",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Ranges cannot be summed into a guaranteed total: null.",
+    "critical": true
+  }
+]

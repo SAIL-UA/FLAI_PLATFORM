@@ -1,0 +1,9 @@
+## Historical public briefing — Dallas County, Alabama
+
+This is a historical replay, not a live alert. At 10:30 p.m. CDT Friday, September 13, 2024, the National Weather Service Birmingham Flash Flood Warning for Dallas County was **in effect**. The warning had been issued at 10:14 p.m. CDT and was scheduled to expire at **1:15 a.m. CDT Saturday, September 14**.
+
+NWS described the warning as **radar indicated**. The rainfall statement meant radar estimated **2 to 4 inches** of rain had already fallen, or about **51 to 102 mm**. That is not the same as a rain-gauge measurement, and the product did not establish a duration that supports calculating an average or peak rainfall rate. The scheduled expiration time also was not an all-clear.
+
+For public support planning, CDC/ATSDR SVI 2022 county data for FIPS 01047 show transportation and disability vulnerability indicators: **1,694 of 15,133 households** had no vehicle available, **11.2%** with a 90% margin of error of ±2.9 percentage points. Also, **8,241 people** were reported with a disability, **21.9%** of the civilian noninstitutionalized population, about **37,630 people** as the denominator, with a 90% margin of error of ±2.2 percentage points. Dallas County’s overall SVI national percentile was high, but SVI is countywide; it does not identify who is flooded, who needs evacuation, which shelters are open, or which roads are safe.
+
+Priorities through the warning period: monitor NWS and Dallas County EMA channels, avoid flooded roads, use extra caution at night, confirm accessible transportation and communication support, and plan for people needing mobility, medical-device, hearing, vision, cognitive, or language assistance.

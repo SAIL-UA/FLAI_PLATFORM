@@ -1,0 +1,42 @@
+[
+  {
+    "file": "research/raw/nws_event_10062021.html",
+    "url": "https://www.weather.gov/bmx/event_10062021",
+    "retrieved_utc": "2026-11-24T21:45:26.862906+00:00",
+    "bytes": 74767,
+    "sha256": "8bd8eb585142c91830b0e9d016adcab6bd367c6aebbdcea80b1b979fd9adbd04",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "file": "research/raw/nws_storm_data_oct2021.pdf",
+    "url": "https://www.weather.gov/media/bmx/stormdat/2021/bmxoct2021.pdf",
+    "retrieved_utc": "2026-11-24T21:45:27.180703+00:00",
+    "bytes": 69300,
+    "sha256": "67cfb8425e323bcc8561abf68313c7cd26045ebe53d76828134665b15d5752c4",
+    "content_type": "application/pdf"
+  },
+  {
+    "file": "research/raw/hoover_flood_damage_dec20_2021.pdf",
+    "url": "https://www.hooveralabama.gov/DocumentCenter/View/6777/Flood-Damage-Report-for-12-20-21Council-Meeting_1",
+    "retrieved_utc": "2026-11-24T21:45:28.125891+00:00",
+    "bytes": 1383478,
+    "sha256": "0fa73a1fa8ab4e3e4ea9a66abd7035704c9d0f69d10e6d0133ed81f8fdf6399a",
+    "content_type": "application/pdf"
+  },
+  {
+    "file": "research/raw/nws_birmingham_office.html",
+    "url": "https://www.weather.gov/bmx/aboutouroffice",
+    "retrieved_utc": "2026-11-24T21:45:28.539993+00:00",
+    "bytes": 123442,
+    "sha256": "2b9710725dc5dbcc2618ec6f212cf15e0062e971fb92c0a7463ed6df6e2c4b03",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "file": "research/raw/FFSBMX_20211007T0144Z_postcutoff.txt",
+    "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202110070144-KBMX-WGUS74-FFSBMX",
+    "retrieved_utc": "2026-11-24T21:45:28.670152+00:00",
+    "bytes": 2394,
+    "sha256": "56297a27ec43f0b21b8af0d2d5b029b4e85757fed8e950f7fc3e97fc9807af5b",
+    "content_type": "text/plain; charset=utf-8"
+  }
+]

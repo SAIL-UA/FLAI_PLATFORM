@@ -1,0 +1,29 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 4084,
+  "completion_tokens": 2608,
+  "total_tokens": 6692,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 908,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.place: copied from task-fixed canonical string and raw answer",
+  "stage1.decision_time_utc / window_end_utc: copied from raw answer ISO times",
+  "stage2.evidence_used: both KBMX Flood Statement products explicitly cited in the raw answer",
+  "stage3.gauge_id and warning_event_id: copied as stated",
+  "stage3 verification_notes: short quotes/paraphrases of the raw answer's own verification statements",
+  "stage3.future_observations_used / impact_statements_are_current_reports / window_crosses_dst_change: copied boolean claims from raw answer",
+  "stage4.latest/prior stage, times, trend, categories, crest, fall-below, warning, and impacts: copied only where stated in the raw answer; null where not stated"
+ ],
+ "at": "2026-12-01T03:04:18+00:00"
+}

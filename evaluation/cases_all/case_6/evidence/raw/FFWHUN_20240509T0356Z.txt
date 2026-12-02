@@ -1,0 +1,64 @@
+119 
+WGUS54 KHUN 090356
+FFWHUN
+ALC071-083-089-090700-
+/O.NEW.KHUN.FF.W.0002.240509T0356Z-240509T0700Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Huntsville AL
+1056 PM CDT Wed May 8 2024
+
+The National Weather Service in Huntsville has issued a
+
+* Flash Flood Warning for...
+  East Central Limestone County in north central Alabama...
+  Central Madison County in north central Alabama...
+  West Central Jackson County in northeastern Alabama...
+
+* Until 200 AM CDT.
+
+* At 1056 PM CDT, Trained weather spotters reported thunderstorms 
+  producing heavy rain across the warned area, with localized flash 
+  flooding reporting. Between 1 and 3 inches of rain have fallen. 
+  Flash flooding is ongoing or expected to begin shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Trained spotters reported.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Huntsville, Madison, Athens, Scottsboro, Moores Mill, 
+  Meridianville, Redstone Arsenal, Hollywood, Skyline, Gurley, 
+  Alabama A And M University, University Of Alabama In Huntsville, 
+  Harvest, Pleasant Groves, Ryland, Brownsboro, Maysville, Garth, 
+  Trenton and Hollytree.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+In hilly terrain there are hundreds of low water crossings which are 
+potentially dangerous in heavy rain. Do not attempt to cross flooded 
+roads. Find an alternate route.
+
+&&
+
+LAT...LON 3488 8678 3486 8638 3485 8634 3478 8597
+      3462 8597 3472 8632 3471 8636 3470 8679
+      3470 8690 3486 8693
+
+FLASH FLOOD...OBSERVED
+
+$$
+
+AMP

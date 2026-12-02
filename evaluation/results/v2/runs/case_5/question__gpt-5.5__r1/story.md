@@ -1,0 +1,7 @@
+At noon CDT Wednesday, September 16, 2020, the official NWS picture for Gulf Shores and Foley was still a life-threatening flash-flood situation. The governing product was NWS Mobile Flash Flood Warning **KMOB.FF.W.0032**, issued at **10:16 AM CDT / 15:16Z** and scheduled until **2:15 PM CDT / 19:15Z**. It explicitly described a **Flash Flood Emergency** for southeastern Baldwin County, with **OBSERVED** flooding and a **CATASTROPHIC** flash-flood damage threat.
+
+That warning reported that **10 to 20 inches of rain had already fallen** in the warned area. It also carried an expected-rainfall tag of **3 to 6 more inches in 2 hours**. Those values should not be added into a guaranteed storm total; they are an observed range and a forecast range from the warning.
+
+A newer overlapping warning, **KMOB.FF.W.0033**, was issued later, at about **11:49 AM CDT / 16:49Z**, and also covered Gulf Shores and Foley. However, it was a different warning with a lower **CONSIDERABLE** damage-threat tag. It did **not** cancel, replace, or downgrade the active emergency in KMOB.FF.W.0032. An earlier flash-flood emergency had already ended and should not be treated as current.
+
+Protective action at this time: people in flood-prone or threatened locations should **move to higher ground now**. Do not drive through flooded roads. Official products available by noon did not establish a verified safe route, shelter count, number of rescues, home-flooding count, flood depth at homes, or guaranteed final storm total.

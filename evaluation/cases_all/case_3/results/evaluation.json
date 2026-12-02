@@ -1,0 +1,17 @@
+{
+  "case_id": "case_3",
+  "verifier_version": "1.0.0",
+  "evaluated_at_utc": "2026-11-24T22:13:09.503593+00:00",
+  "status": "NOT_RUN",
+  "evaluation_scope": "FULL",
+  "score_maximum": 100,
+  "overall_score": null,
+  "stage_scores": null,
+  "submission_hashes": {},
+  "checks": [],
+  "critical_errors": [],
+  "notes": [
+    "Structural checks do not establish semantic correctness or visible readability.",
+    "No FLAI performance score exists without genuine outputs and complete human review."
+  ]
+}

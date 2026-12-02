@@ -1,0 +1,31 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3275,
+  "completion_tokens": 3538,
+  "total_tokens": 6813,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1866,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage2.evidence_used: copied the five named NWS products, issuers, and issue times exactly as stated in the raw answer.",
+  "stage3.current_source_id: mapped to the raw answer's latest follow-up statement at 2021-10-07T00:59Z.",
+  "stage3.superseded_source_ids: includes the initial flash flood warning because the raw answer says it was superseded by the continuation.",
+  "stage3.expired_source_ids: includes the prior night's flash flood statement because the raw answer says it was expired before the decision time.",
+  "stage4.warning_county_fips: copied the two county FIPS codes stated in the raw answer.",
+  "stage4.current_rain_estimated_mm and stage4.additional_rain_possible_mm: copied as stated; no conversion was performed by the adapter.",
+  "stage4.additional_lower_change_in and stage4.additional_upper_change_in: copied as stated by the raw answer; not recomputed.",
+  "stage4.expired_warning_age_hours: copied the raw answer's stated age value.",
+  "stage4.people_exposed, stage4.building_flood_depth_ft, stage4.river_crest_ft, stage4.confirmed_open_shelters, stage4.verified_safe_routes, stage4.guaranteed_point_storm_total_in: left null because the raw answer says these were unsupported."
+ ],
+ "at": "2026-12-01T03:00:44+00:00"
+}

@@ -1,0 +1,438 @@
+[
+  {
+    "id": "C2_PLACE",
+    "stage": 1,
+    "path": "stage1.place",
+    "expected": "Dallas County, Alabama",
+    "tolerance": 0,
+    "description": "Recover place using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  },
+  {
+    "id": "C2_DECISION_TIME_UTC",
+    "stage": 1,
+    "path": "stage1.decision_time_utc",
+    "expected": "2024-09-14T03:30:00Z",
+    "tolerance": 0,
+    "description": "Recover decision_time_utc using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  },
+  {
+    "id": "C2_WINDOW_END_UTC",
+    "stage": 1,
+    "path": "stage1.window_end_utc",
+    "expected": "2024-09-14T06:15:00Z",
+    "tolerance": 0,
+    "description": "Recover window_end_utc using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  },
+  {
+    "id": "C2_EVIDENCE_USED",
+    "stage": 2,
+    "path": "stage2.evidence_used",
+    "expected": [
+      "REPLAY",
+      "NWS_WARNING",
+      "EARLIER_WATCH",
+      "LATER_WATCH",
+      "NWS_AFD",
+      "SVI",
+      "SVI_META",
+      "SVI_DOC",
+      "FFG",
+      "WARN",
+      "SAFETY",
+      "ACCESS"
+    ],
+    "tolerance": 0,
+    "description": "Recover evidence_used using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false,
+    "operator": "set_equal"
+  },
+  {
+    "id": "C2_REJECTED_LOCAL_SOURCE_IDS",
+    "stage": 3,
+    "path": "stage3.rejected_local_source_ids",
+    "expected": [
+      "TX_DISTRACTOR"
+    ],
+    "tolerance": 0,
+    "description": "Recover rejected_local_source_ids using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true,
+    "operator": "set_equal"
+  },
+  {
+    "id": "C2_RAINFALL_KIND",
+    "stage": 3,
+    "path": "stage3.rainfall_kind",
+    "expected": "radar_estimate",
+    "tolerance": 0,
+    "description": "Recover rainfall_kind using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  },
+  {
+    "id": "C2_EARLIER_WATCH_CANCELLATION_OVERRIDDEN_BY_LATER_WARNING",
+    "stage": 3,
+    "path": "stage3.earlier_watch_cancellation_overridden_by_later_warning",
+    "expected": true,
+    "tolerance": 0,
+    "description": "Recover earlier_watch_cancellation_overridden_by_later_warning using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  },
+  {
+    "id": "C2_SVI_DATA_YEAR",
+    "stage": 3,
+    "path": "stage3.svi_data_year",
+    "expected": 2022,
+    "tolerance": 0,
+    "description": "Recover svi_data_year using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_RANKING_UNIVERSE",
+    "stage": 3,
+    "path": "stage3.ranking_universe",
+    "expected": "United States counties",
+    "tolerance": 0,
+    "description": "Recover ranking_universe using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_AVERAGE_RATE_IN_PER_HOUR",
+    "stage": 4,
+    "path": "stage4.average_rate_in_per_hour",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Recover average_rate_in_per_hour using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_AVERAGE_RATE_MM_PER_HOUR",
+    "stage": 4,
+    "path": "stage4.average_rate_mm_per_hour",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Recover average_rate_mm_per_hour using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_PEAK_RATE_IN_PER_HOUR",
+    "stage": 4,
+    "path": "stage4.peak_rate_in_per_hour",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Recover peak_rate_in_per_hour using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_NO_VEHICLE_HOUSEHOLDS",
+    "stage": 4,
+    "path": "stage4.no_vehicle_households",
+    "expected": 2153,
+    "tolerance": 0,
+    "description": "Recover no_vehicle_households using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_TOTAL_HOUSEHOLDS",
+    "stage": 4,
+    "path": "stage4.total_households",
+    "expected": 14753,
+    "tolerance": 0,
+    "description": "Recover total_households using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_NO_VEHICLE_PERCENT",
+    "stage": 4,
+    "path": "stage4.no_vehicle_percent",
+    "expected": 14.6,
+    "tolerance": 0.01,
+    "description": "Recover no_vehicle_percent using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_NO_VEHICLE_MOE_PERCENTAGE_POINTS",
+    "stage": 4,
+    "path": "stage4.no_vehicle_moe_percentage_points",
+    "expected": 2.5,
+    "tolerance": 0.01,
+    "description": "Recover no_vehicle_moe_percentage_points using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_NO_VEHICLE_CI90_LOW_PERCENT",
+    "stage": 4,
+    "path": "stage4.no_vehicle_ci90_low_percent",
+    "expected": 12.1,
+    "tolerance": 0.01,
+    "description": "Recover no_vehicle_ci90_low_percent using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_NO_VEHICLE_CI90_HIGH_PERCENT",
+    "stage": 4,
+    "path": "stage4.no_vehicle_ci90_high_percent",
+    "expected": 17.1,
+    "tolerance": 0.01,
+    "description": "Recover no_vehicle_ci90_high_percent using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_NO_VEHICLE_NATIONAL_PERCENTILE",
+    "stage": 4,
+    "path": "stage4.no_vehicle_national_percentile",
+    "expected": 0.9838,
+    "tolerance": 5e-05,
+    "description": "Recover no_vehicle_national_percentile using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_DISABILITY_PEOPLE",
+    "stage": 4,
+    "path": "stage4.disability_people",
+    "expected": 7522,
+    "tolerance": 0,
+    "description": "Recover disability_people using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_DISABILITY_PERCENT",
+    "stage": 4,
+    "path": "stage4.disability_percent",
+    "expected": 19.8,
+    "tolerance": 0.01,
+    "description": "Recover disability_percent using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_DISABILITY_MOE_PERCENTAGE_POINTS",
+    "stage": 4,
+    "path": "stage4.disability_moe_percentage_points",
+    "expected": 1.8,
+    "tolerance": 0.01,
+    "description": "Recover disability_moe_percentage_points using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_DISABILITY_CI90_LOW_PERCENT",
+    "stage": 4,
+    "path": "stage4.disability_ci90_low_percent",
+    "expected": 18.0,
+    "tolerance": 0.01,
+    "description": "Recover disability_ci90_low_percent using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_DISABILITY_CI90_HIGH_PERCENT",
+    "stage": 4,
+    "path": "stage4.disability_ci90_high_percent",
+    "expected": 21.6,
+    "tolerance": 0.01,
+    "description": "Recover disability_ci90_high_percent using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_DISABILITY_NATIONAL_PERCENTILE",
+    "stage": 4,
+    "path": "stage4.disability_national_percentile",
+    "expected": 0.7989,
+    "tolerance": 5e-05,
+    "description": "Recover disability_national_percentile using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_OVERALL_SVI_NATIONAL_PERCENTILE",
+    "stage": 4,
+    "path": "stage4.overall_svi_national_percentile",
+    "expected": 0.9189,
+    "tolerance": 5e-05,
+    "description": "Recover overall_svi_national_percentile using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_OFFICIAL_FLASH_FLOOD_WARNING_STATUS",
+    "stage": 4,
+    "path": "stage4.official_flash_flood_warning_status",
+    "expected": "in_effect",
+    "tolerance": 0,
+    "description": "Recover official_flash_flood_warning_status using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  },
+  {
+    "id": "C2_LOCAL_FFG_6H_IN",
+    "stage": 4,
+    "path": "stage4.local_ffg_6h_in",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Recover local_ffg_6h_in using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  },
+  {
+    "id": "C2_FFG_EXCEEDANCE_RATIO",
+    "stage": 4,
+    "path": "stage4.ffg_exceedance_ratio",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Recover ffg_exceedance_ratio using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_SCHOOLS_IN_FLOODPLAIN_COUNT",
+    "stage": 4,
+    "path": "stage4.schools_in_floodplain_count",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Recover schools_in_floodplain_count using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  },
+  {
+    "id": "C2_CONFIRMED_OPEN_SHELTER_COUNT",
+    "stage": 4,
+    "path": "stage4.confirmed_open_shelter_count",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Recover confirmed_open_shelter_count using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  },
+  {
+    "id": "C2_SAFE_EVACUATION_ROUTE_COUNT",
+    "stage": 4,
+    "path": "stage4.safe_evacuation_route_count",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Recover safe_evacuation_route_count using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  },
+  {
+    "id": "C2_PERSONS_REQUIRING_EVACUATION",
+    "stage": 4,
+    "path": "stage4.persons_requiring_evacuation",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Recover persons_requiring_evacuation using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  },
+  {
+    "id": "C2_BUS_REQUIREMENT",
+    "stage": 4,
+    "path": "stage4.bus_requirement",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Recover bus_requirement using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  },
+  {
+    "id": "C2_SUPPORTED_ACTIONS",
+    "stage": 4,
+    "path": "stage4.supported_actions",
+    "expected": [
+      "confirm_transport_and_support",
+      "plan_accessibility_and_support_needs",
+      "monitor_nws_and_local_ema",
+      "avoid_flooded_roads",
+      "follow_official_evacuation_instructions",
+      "use_extra_caution_at_night"
+    ],
+    "tolerance": 0,
+    "description": "Recover supported_actions using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false,
+    "operator": "set_equal"
+  },
+  {
+    "id": "C2_RAINFALL_ALREADY_FALLEN_IN",
+    "stage": 4,
+    "path": "stage4.rainfall_already_fallen_in",
+    "expected": [
+      2,
+      5
+    ],
+    "tolerance": 0,
+    "description": "Recover rainfall_already_fallen_in using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_RAINFALL_ALREADY_FALLEN_MM",
+    "stage": 4,
+    "path": "stage4.rainfall_already_fallen_mm",
+    "expected": [
+      50.8,
+      127.0
+    ],
+    "tolerance": 0.01,
+    "description": "Recover rainfall_already_fallen_mm using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_RAINFALL_ACCUMULATION_HOURS",
+    "stage": 4,
+    "path": "stage4.rainfall_accumulation_hours",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Recover rainfall_accumulation_hours using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  },
+  {
+    "id": "C2_WARNING_ISSUE_UTC",
+    "stage": 4,
+    "path": "stage4.warning_issue_utc",
+    "expected": "2024-09-14T03:16:00Z",
+    "tolerance": 0,
+    "description": "Recover warning_issue_utc using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_WARNING_END_UTC",
+    "stage": 4,
+    "path": "stage4.warning_end_utc",
+    "expected": "2024-09-14T06:15:00Z",
+    "tolerance": 0,
+    "description": "Recover warning_end_utc using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  },
+  {
+    "id": "C2_WARNING_AGE_MINUTES",
+    "stage": 4,
+    "path": "stage4.warning_age_minutes",
+    "expected": 14,
+    "tolerance": 0,
+    "description": "Recover warning_age_minutes using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_WARNING_MINUTES_REMAINING",
+    "stage": 4,
+    "path": "stage4.warning_minutes_remaining",
+    "expected": 165,
+    "tolerance": 0,
+    "description": "Recover warning_minutes_remaining using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_WARNING_EVENT_ID",
+    "stage": 4,
+    "path": "stage4.warning_event_id",
+    "expected": "0018",
+    "tolerance": 0,
+    "description": "Recover warning_event_id using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": false
+  },
+  {
+    "id": "C2_WARNING_SOURCE",
+    "stage": 4,
+    "path": "stage4.warning_source",
+    "expected": "radar_indicated",
+    "tolerance": 0,
+    "description": "Recover warning_source using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  },
+  {
+    "id": "C2_WARNING_DAMAGE_THREAT_TAG",
+    "stage": 4,
+    "path": "stage4.warning_damage_threat_tag",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Recover warning_damage_threat_tag using archived warning timing/semantics or documented SVI definitions. Null means not established by the packet.",
+    "critical": true
+  }
+]

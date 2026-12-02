@@ -1,0 +1,64 @@
+307 
+WGUS54 KBMX 140316
+FFWBMX
+ALC007-021-047-105-140615-
+/O.NEW.KBMX.FF.W.0018.240914T0316Z-240914T0615Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Birmingham AL
+1016 PM CDT Fri Sep 13 2024
+
+The National Weather Service in Birmingham has issued a
+
+* Flash Flood Warning for...
+  Southeastern Bibb County in central Alabama...
+  Southwestern Chilton County in central Alabama...
+  Northeastern Perry County in central Alabama...
+  Dallas County in south central Alabama...
+
+* Until 115 AM CDT.
+
+* At 1016 PM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Between 2 and 5 inches of rain 
+  have fallen. Flash flooding is ongoing or expected to begin 
+  shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Selma, Valley Grande, Selmont-West Selmont, Orrville, Potter 
+  Station, Dallas County Horse Arena, Memorial Stadium, Old Cahaba 
+  Park, Paul M Grist State Park, Dallas Lake, Parnell, Belknap, 
+  Dannelly Reservoir, Lawley, Talladega National Forest, 
+  Summerfield, Selma University, Suttle, Edmund Pettus Bridge and 
+  Skyharbor Airport.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3284 8715 3301 8701 3285 8694 3267 8691
+      3266 8692 3265 8691 3205 8702 3205 8718
+      3209 8719 3210 8722 3212 8724 3212 8726
+      3214 8725 3214 8728 3217 8729 3216 8730
+      3218 8732 3220 8732 3249 8725
+
+FLASH FLOOD...RADAR INDICATED
+
+$$
+
+75/Linhares

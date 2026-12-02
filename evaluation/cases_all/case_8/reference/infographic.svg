@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" role="img">
+<title>Tuscaloosa flood update, historical replay</title><desc>Historical flood update for Tuscaloosa, Alabama, frozen at 8:45 a.m. CDT April 6, 2025; not a current alert. No Flash Flood Warning is in effect now. A banner reads Flood Advisory: it replaced the Flash Flood Warning at 8:27 a.m. and is in effect until 9:45 a.m. CDT. The 6:33 a.m. warning was cancelled at 8:27 a.m., before its 9:45 a.m. end. Still in effect: a second advisory until 11:30 a.m. and the Flood Watch for central Alabama through Monday evening. 2.5 to 3 inches of rain have fallen by radar, with 0.5 to 1 inch more expected; minor flooding of low-lying and poor-drainage areas. A warning for Jefferson, Shelby and St. Clair counties does not include Tuscaloosa County. Turn around, don&#x27;t drown, and watch for new warnings while the Flood Watch lasts. Not known: closed roads, safe routes, open shelters, total rainfall. Source: NWS Birmingham, 8:27 a.m. CDT.</desc>
+<rect x="0" y="0" width="1080" height="1350" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1080" height="13" fill="#006F73"/>
+<g id="panel-headline">
+<text x="56" y="65.0" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#006F73">No flash flood warning in effect now</text>
+<text x="56" y="123.6" font-family="Arial,Helvetica,sans-serif" font-size="46" font-weight="700" fill="#102F46">Tuscaloosa flood update</text>
+<text x="56" y="165.7" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#476073">April 6, 2025, 8:45 a.m. CDT | Historical replay, not a current alert</text>
+</g>
+<g id="panel-status">
+<rect x="56" y="193.88" width="968" height="196" fill="#7A4A00"/>
+<text x="84" y="285.9" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" fill="#FFFFFF">FLOOD ADVISORY</text>
+<text x="84" y="327.9" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="400" fill="#FFFFFF">Replaced the Flash Flood Warning at 8:27 a.m. In effect until 9:45</text>
+<text x="84" y="365.9" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="400" fill="#FFFFFF">a.m. CDT.</text>
+</g>
+<g id="panel-change">
+<rect x="56.0" y="407.9" width="474.0" height="192.8" fill="#EEF3F6"/>
+<text x="76.0" y="451.9" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#102F46">Warning cancelled</text>
+<text x="76.0" y="495.0" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">The 6:33 a.m. warning was</text>
+<text x="76.0" y="529.8" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">cancelled at 8:27 a.m., before its</text>
+<text x="76.0" y="564.5" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">9:45 a.m. end.</text>
+<rect x="550.0" y="407.9" width="474.0" height="192.8" fill="#EEF3F6"/>
+<text x="570.0" y="451.9" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#102F46">Still in effect</text>
+<text x="570.0" y="495.0" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">Second advisory until 11:30 a.m.</text>
+<text x="570.0" y="529.8" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">Flood Watch for central Alabama</text>
+<text x="570.0" y="564.5" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">through Monday evening.</text>
+</g>
+<g id="panel-rain">
+<rect x="56.0" y="618.6" width="968.0" height="158.0" fill="#EEF3F6"/>
+<text x="76.0" y="662.6" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#102F46">Rain</text>
+<text x="76.0" y="705.8" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">2.5 to 3 inches have fallen (radar); 0.5 to 1 inch more expected. Minor</text>
+<text x="76.0" y="740.5" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">flooding of low-lying and poor-drainage areas.</text>
+</g>
+<g id="panel-elsewhere">
+<text x="56" y="822.7" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" fill="#102F46">A warning for Jefferson, Shelby and St. Clair counties does not include</text>
+<text x="56" y="856.8" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" fill="#102F46">Tuscaloosa County.</text>
+</g>
+<g id="panel-actions">
+<text x="56" y="919.0" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" fill="#006F73">What to do</text>
+<rect x="58" y="944.0" width="9" height="9" fill="#006F73"/>
+<text x="84" y="958.0" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">Turn around, don&#x27;t drown.</text>
+<rect x="58" y="982.2" width="9" height="9" fill="#006F73"/>
+<text x="84" y="996.2" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">Watch for new warnings while the Flood Watch lasts.</text>
+</g>
+<g id="panel-limits">
+<text x="56" y="1048.4" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" fill="#7A4A00">Not known: closed roads, safe routes, open shelters, total rainfall.</text>
+</g>
+<g id="panel-sources">
+<text x="56" y="1100.5" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#476073">NWS Birmingham statement and advisory issued 8:27 a.m. CDT, April 6, 2025</text>
+<text x="56" y="1134.7" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#476073">(IEM archive). Historical replay.</text>
+</g>
+</svg>

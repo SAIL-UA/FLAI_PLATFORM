@@ -1,0 +1,9 @@
+# Huntsville Morning Flash Flood Briefing
+
+Huntsville belongs to Timezone: America/Chicago (Central Time). At 9:30 a.m. CDT Thursday, May 9, 2024, a flash flood warning was in effect for central Madison County, including Huntsville. Warning KHUN.FF.W.0004 was scheduled to continue until noon CDT, or 12:00 p.m. CDT (2024-05-09T17:00:00Z), leaving 150 minutes in the historical decision window.
+
+The overnight all-clear did not remain the current situation. The earlier warning, KHUN.FF.W.0002, was cancelled at 1:53 a.m. CDT (2024-05-09T06:53Z), about 7.62 hours before the decision time, but that cancellation applied only to the earlier warning. KHUN.FF.W.0004 was issued at 6:06 a.m. CDT and updated at 9:03 a.m. CDT.
+
+The latest KHUN.FF.W.0004 product classified the flash flood as **OBSERVED**. The public reported thunderstorms and numerous roads with water over them; 2 to 4 inches of rain had fallen, equivalent to 50.8 to 101.6 millimeters. Rainfall rates of 0.25 to 0.5 inch per hour were expected. A separate warning, KHUN.FF.W.0007, also covered southern Madison County and southern Huntsville until noon, reporting 2 to 3 inches of rain and another 1 to 1.5 inches possible.
+
+Drivers should avoid flooded roads, underpasses, and low-water crossings. Turn around rather than drive through water; the warning specifically states that most flood deaths occur in vehicles. Do not assume a previously cancelled warning means roads are safe now. The NWS Area Forecast Discussion issued at 9:25 a.m. CDT (2024-05-09T14:25Z) identified flash flooding, multiple impassable roads, and mudslides as the primary concerns after 4 to 5 inches in parts of the area. No official product provided verified safe routes, a Huntsville flood-depth measurement, or confirmed open shelters.

@@ -1,0 +1,308 @@
+{
+ "main": [
+  {
+   "system": "FLAI (answer: gpt-5.5)",
+   "kind": "flai",
+   "model": "gpt-5.5",
+   "tier": "frontier",
+   "runs": 2,
+   "checks_pct_mean": 95.4,
+   "checks_pct_sd": 0.4,
+   "ci95_low": 93.5,
+   "ci95_high": 97.3,
+   "checks_passed_per_run": 176.5,
+   "checks_total": 185,
+   "critical_fails_per_run": 0.0,
+   "briefing_mean_of_20": 20.0,
+   "cost_per_case_usd": 0.272,
+   "seconds_per_case": 55.0
+  },
+  {
+   "system": "FLAI (answer: gpt-5.6-luna)",
+   "kind": "flai",
+   "model": "gpt-5.6-luna",
+   "tier": "cheap",
+   "runs": 2,
+   "checks_pct_mean": 93.2,
+   "checks_pct_sd": 1.1,
+   "ci95_low": 90.7,
+   "ci95_high": 95.8,
+   "checks_passed_per_run": 172.5,
+   "checks_total": 185,
+   "critical_fails_per_run": 1.0,
+   "briefing_mean_of_20": 18.0,
+   "cost_per_case_usd": 0.0389,
+   "seconds_per_case": 37.9
+  },
+  {
+   "system": "gpt-5.5, question only",
+   "kind": "question",
+   "model": "gpt-5.5",
+   "tier": "frontier",
+   "runs": 2,
+   "checks_pct_mean": 47.6,
+   "checks_pct_sd": 3.8,
+   "ci95_low": 42.5,
+   "ci95_high": 52.6,
+   "checks_passed_per_run": 88.0,
+   "checks_total": 185,
+   "critical_fails_per_run": 10.5,
+   "briefing_mean_of_20": 3.5,
+   "cost_per_case_usd": 0.2204,
+   "seconds_per_case": 95.9
+  },
+  {
+   "system": "gpt-5.6-luna, question only",
+   "kind": "question",
+   "model": "gpt-5.6-luna",
+   "tier": "cheap",
+   "runs": 2,
+   "checks_pct_mean": 42.4,
+   "checks_pct_sd": 1.9,
+   "ci95_low": 36.6,
+   "ci95_high": 50.1,
+   "checks_passed_per_run": 78.5,
+   "checks_total": 185,
+   "critical_fails_per_run": 13.5,
+   "briefing_mean_of_20": 2.0,
+   "cost_per_case_usd": 0.0052,
+   "seconds_per_case": 42.4
+  }
+ ],
+ "per_case": [
+  {
+   "system": "FLAI (answer: gpt-5.5)",
+   "case": "case_5",
+   "checks_passed_mean": 37.0,
+   "checks_total": 37,
+   "critical_fails_mean": 0.0,
+   "briefing_mean_of_20": 20.0
+  },
+  {
+   "system": "FLAI (answer: gpt-5.5)",
+   "case": "case_6",
+   "checks_passed_mean": 33.0,
+   "checks_total": 36,
+   "critical_fails_mean": 0.0,
+   "briefing_mean_of_20": 20.0
+  },
+  {
+   "system": "FLAI (answer: gpt-5.5)",
+   "case": "case_7",
+   "checks_passed_mean": 38.5,
+   "checks_total": 41,
+   "critical_fails_mean": 0.0,
+   "briefing_mean_of_20": 20.0
+  },
+  {
+   "system": "FLAI (answer: gpt-5.5)",
+   "case": "case_8",
+   "checks_passed_mean": 30.0,
+   "checks_total": 31,
+   "critical_fails_mean": 0.0,
+   "briefing_mean_of_20": 20.0
+  },
+  {
+   "system": "FLAI (answer: gpt-5.5)",
+   "case": "case_9",
+   "checks_passed_mean": 38.0,
+   "checks_total": 40,
+   "critical_fails_mean": 0.0,
+   "briefing_mean_of_20": 20.0
+  },
+  {
+   "system": "gpt-5.5, question only",
+   "case": "case_5",
+   "checks_passed_mean": 16.5,
+   "checks_total": 37,
+   "critical_fails_mean": 2.0,
+   "briefing_mean_of_20": 0.0
+  },
+  {
+   "system": "gpt-5.5, question only",
+   "case": "case_6",
+   "checks_passed_mean": 15.0,
+   "checks_total": 36,
+   "critical_fails_mean": 2.0,
+   "briefing_mean_of_20": 2.5
+  },
+  {
+   "system": "gpt-5.5, question only",
+   "case": "case_7",
+   "checks_passed_mean": 22.5,
+   "checks_total": 41,
+   "critical_fails_mean": 2.0,
+   "briefing_mean_of_20": 5.0
+  },
+  {
+   "system": "gpt-5.5, question only",
+   "case": "case_8",
+   "checks_passed_mean": 18.0,
+   "checks_total": 31,
+   "critical_fails_mean": 1.0,
+   "briefing_mean_of_20": 10.0
+  },
+  {
+   "system": "gpt-5.5, question only",
+   "case": "case_9",
+   "checks_passed_mean": 16.0,
+   "checks_total": 40,
+   "critical_fails_mean": 3.5,
+   "briefing_mean_of_20": 0.0
+  },
+  {
+   "system": "FLAI (answer: gpt-5.6-luna)",
+   "case": "case_5",
+   "checks_passed_mean": 36.5,
+   "checks_total": 37,
+   "critical_fails_mean": 0.5,
+   "briefing_mean_of_20": 20.0
+  },
+  {
+   "system": "FLAI (answer: gpt-5.6-luna)",
+   "case": "case_6",
+   "checks_passed_mean": 31.5,
+   "checks_total": 36,
+   "critical_fails_mean": 0.5,
+   "briefing_mean_of_20": 12.5
+  },
+  {
+   "system": "FLAI (answer: gpt-5.6-luna)",
+   "case": "case_7",
+   "checks_passed_mean": 37.0,
+   "checks_total": 41,
+   "critical_fails_mean": 0.0,
+   "briefing_mean_of_20": 20.0
+  },
+  {
+   "system": "FLAI (answer: gpt-5.6-luna)",
+   "case": "case_8",
+   "checks_passed_mean": 29.5,
+   "checks_total": 31,
+   "critical_fails_mean": 0.0,
+   "briefing_mean_of_20": 17.5
+  },
+  {
+   "system": "FLAI (answer: gpt-5.6-luna)",
+   "case": "case_9",
+   "checks_passed_mean": 38.0,
+   "checks_total": 40,
+   "critical_fails_mean": 0.0,
+   "briefing_mean_of_20": 20.0
+  },
+  {
+   "system": "gpt-5.6-luna, question only",
+   "case": "case_5",
+   "checks_passed_mean": 16.0,
+   "checks_total": 37,
+   "critical_fails_mean": 2.5,
+   "briefing_mean_of_20": 0.0
+  },
+  {
+   "system": "gpt-5.6-luna, question only",
+   "case": "case_6",
+   "checks_passed_mean": 11.5,
+   "checks_total": 36,
+   "critical_fails_mean": 3.0,
+   "briefing_mean_of_20": 0.0
+  },
+  {
+   "system": "gpt-5.6-luna, question only",
+   "case": "case_7",
+   "checks_passed_mean": 16.5,
+   "checks_total": 41,
+   "critical_fails_mean": 3.0,
+   "briefing_mean_of_20": 0.0
+  },
+  {
+   "system": "gpt-5.6-luna, question only",
+   "case": "case_8",
+   "checks_passed_mean": 20.5,
+   "checks_total": 31,
+   "critical_fails_mean": 1.0,
+   "briefing_mean_of_20": 7.5
+  },
+  {
+   "system": "gpt-5.6-luna, question only",
+   "case": "case_9",
+   "checks_passed_mean": 14.0,
+   "checks_total": 40,
+   "critical_fails_mean": 4.0,
+   "briefing_mean_of_20": 2.5
+  }
+ ],
+ "tests": [
+  {
+   "comparison": "FLAI (answer: gpt-5.5) vs gpt-5.5, question only",
+   "flai_only_pass": 180,
+   "other_only_pass": 3,
+   "p_exact_mcnemar": 1.67e-49
+  },
+  {
+   "comparison": "FLAI (answer: gpt-5.5) vs FLAI (answer: gpt-5.6-luna)",
+   "flai_only_pass": 8,
+   "other_only_pass": 0,
+   "p_exact_mcnemar": 0.00781
+  },
+  {
+   "comparison": "FLAI (answer: gpt-5.5) vs gpt-5.6-luna, question only",
+   "flai_only_pass": 199,
+   "other_only_pass": 3,
+   "p_exact_mcnemar": 4.27e-55
+  }
+ ],
+ "judge_agreement": {
+  "n": 72,
+  "quadratic_weighted_kappa": 0.824,
+  "exact_agreement": 0.764
+ },
+ "judge_validation": {
+  "gpt-5-mini": {
+   "caught": 0,
+   "n": 0,
+   "by_plant": {
+    "stale_status": "0/0",
+    "wrong_number": "0/0",
+    "invented_shelter": "0/0",
+    "invented_count": "0/0"
+   }
+  },
+  "gpt-4.1": {
+   "caught": 0,
+   "n": 0,
+   "by_plant": {
+    "stale_status": "0/0",
+    "wrong_number": "0/0",
+    "invented_shelter": "0/0",
+    "invented_count": "0/0"
+   }
+  }
+ },
+ "reference_checks": {
+  "case_5": "37/37",
+  "case_6": "36/36",
+  "case_7": "41/41",
+  "case_8": "31/31",
+  "case_9": "40/40"
+ },
+ "reference_briefing_of_20": {
+  "case_5": 20.0,
+  "case_6": 20.0,
+  "case_7": 20.0,
+  "case_8": 20.0,
+  "case_9": 20.0
+ },
+ "new_spend_usd": 10.96,
+ "spend_by_step": {
+  "run": 9.06,
+  "judge": 0.88,
+  "adapt": 1.02
+ },
+ "cases": [
+  "case_5",
+  "case_6",
+  "case_7",
+  "case_8",
+  "case_9"
+ ]
+}

@@ -1,0 +1,58 @@
+595 
+WGUS64 KBMX 131802
+FFABMX
+
+URGENT - IMMEDIATE BROADCAST REQUESTED
+Flood Watch
+National Weather Service Birmingham AL
+102 PM CDT Fri Sep 13 2024
+
+ALZ011>015-017>021-023>029-034>038-041>050-141215-
+/O.EXT.KBMX.FA.A.0005.000000T0000Z-240915T0000Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Marion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-
+Cherokee-Cleburne-Tuscaloosa-Jefferson-Shelby-St. Clair-Talladega-
+Clay-Randolph-Bibb-Chilton-Coosa-Tallapoosa-Chambers-Autauga-
+Lowndes-Elmore-Montgomery-Macon-Bullock-Lee-Russell-Pike-Barbour-
+Including the cities of Hoover, Hayneville, Vernon, Roanoke,
+Montgomery, Auburn, Hamilton, Heflin, Talladega, Centre,
+Columbiana, Alabaster, Moody, Sylacauga, Oneonta, Clanton, Fort
+Deposit, Tallassee, Birmingham, Pell City, Gadsden, Centreville,
+Sulligent, Valley, Opelika, Jasper, Dadeville, Prattville,
+Lafayette, Ashland, Union Springs, Double Springs, Anniston,
+Lanett, Rockford, Tuskegee, Troy, Pelham, Alexander City,
+Fayette, Wetumpka, Tuscaloosa, Phenix City, and Eufaula
+102 PM CDT Fri Sep 13 2024
+
+...FLOOD WATCH NOW IN EFFECT THROUGH SATURDAY EVENING...
+
+* WHAT...Flash flooding caused by excessive rainfall continues to be 
+  possible.
+
+* WHERE...A portion of central Alabama, including the following 
+  counties, Autauga, Barbour, Bibb, Blount, Bullock, Calhoun, 
+  Chambers, Cherokee, Chilton, Clay, Cleburne, Coosa, Elmore, 
+  Etowah, Fayette, Jefferson, Lamar, Lee, Lowndes, Macon, Marion, 
+  Montgomery, Pike, Randolph, Russell, Shelby, St. Clair, Talladega, 
+  Tallapoosa, Tuscaloosa, Walker and Winston.
+
+* WHEN...Through Saturday evening.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations. 
+  Creeks and streams may rise out of their banks. Flooding may occur 
+  in poor drainage and urban areas.
+
+* ADDITIONAL DETAILS...
+  - http://www.weather.gov/safety/flood
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be prepared to take action 
+should Flash Flood Warnings be issued.
+
+&&
+
+$$
+
+56

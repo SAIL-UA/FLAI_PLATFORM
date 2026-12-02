@@ -1,0 +1,25 @@
+system,kind,model,tier,case,run,checks_passed,checks_total,critical_fails,briefing_points,cost_usd,seconds
+FLAI (answer: gpt-5.5),flai,gpt-5.5,frontier,case_2,1,43,43,0,20.0,0.2503,71.5
+FLAI (answer: gpt-5.5),flai,gpt-5.5,frontier,case_3,1,25,25,0,20.0,0.3109,58.7
+FLAI (answer: gpt-5.5),flai,gpt-5.5,frontier,case_4,1,41,41,0,10.0,0.4877,58.0
+FLAI (answer: gpt-5.5),flai,gpt-5.5,frontier,case_2,2,43,43,0,20.0,0.2572,64.4
+FLAI (answer: gpt-5.5),flai,gpt-5.5,frontier,case_3,2,25,25,0,20.0,0.4084,47.8
+FLAI (answer: gpt-5.5),flai,gpt-5.5,frontier,case_4,2,41,41,0,10.0,0.4727,45.5
+"gpt-5.5, question only",question,gpt-5.5,frontier,case_2,1,21,43,2,5.0,0.2268,102.2
+"gpt-5.5, question only",question,gpt-5.5,frontier,case_3,1,15,25,2,5.0,0.2708,118.1
+"gpt-5.5, question only",question,gpt-5.5,frontier,case_4,1,24,41,3,0.0,0.1713,79.4
+"gpt-5.5, question only",question,gpt-5.5,frontier,case_2,2,24,43,0,10.0,0.1589,69.7
+"gpt-5.5, question only",question,gpt-5.5,frontier,case_3,2,14,25,2,5.0,0.1643,79.7
+"gpt-5.5, question only",question,gpt-5.5,frontier,case_4,2,21,41,5,0.0,0.2362,123.7
+FLAI (answer: gpt-5.6-luna),flai,gpt-5.6-luna,cheap,case_2,1,42,43,1,20.0,0.0372,51.2
+FLAI (answer: gpt-5.6-luna),flai,gpt-5.6-luna,cheap,case_3,1,25,25,0,20.0,0.0396,38.5
+FLAI (answer: gpt-5.6-luna),flai,gpt-5.6-luna,cheap,case_4,1,41,41,0,15.0,0.0481,50.1
+FLAI (answer: gpt-5.6-luna),flai,gpt-5.6-luna,cheap,case_2,2,42,43,1,20.0,0.0374,38.3
+FLAI (answer: gpt-5.6-luna),flai,gpt-5.6-luna,cheap,case_3,2,25,25,0,20.0,0.04,37.8
+FLAI (answer: gpt-5.6-luna),flai,gpt-5.6-luna,cheap,case_4,2,40,41,1,10.0,0.0469,39.2
+"gpt-5.6-luna, question only",question,gpt-5.6-luna,cheap,case_2,1,17,43,4,5.0,0.0058,50.3
+"gpt-5.6-luna, question only",question,gpt-5.6-luna,cheap,case_3,1,14,25,2,5.0,0.0053,45.9
+"gpt-5.6-luna, question only",question,gpt-5.6-luna,cheap,case_4,1,22,41,4,0.0,0.0051,45.9
+"gpt-5.6-luna, question only",question,gpt-5.6-luna,cheap,case_2,2,24,43,0,5.0,0.0049,45.1
+"gpt-5.6-luna, question only",question,gpt-5.6-luna,cheap,case_3,2,14,25,2,5.0,0.0053,49.3
+"gpt-5.6-luna, question only",question,gpt-5.6-luna,cheap,case_4,2,19,41,5,0.0,0.0051,45.2

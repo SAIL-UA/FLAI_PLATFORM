@@ -1,0 +1,28 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3360,
+  "completion_tokens": 2976,
+  "total_tokens": 6336,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1822,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.*: copied directly from the raw answer.",
+  "stage2.evidence_used: preserved both cited NWS Birmingham Flood Statements and their issue times.",
+  "stage3.*: all values were taken from the raw answer; verification_notes are the raw answer's own statements.",
+  "stage4.crest_time_encoded_utc and fall_below times: copied as stated, without reinterpretation.",
+  "stage4.forecast_crest_ft, gauge_water_surface_elevation_ft, cabins_flooded_count, and road_closure_count: null because the raw answer did not state them.",
+  "stage4.interpretation: copied verbatim from the raw answer."
+ ],
+ "at": "2026-12-01T03:05:25+00:00"
+}

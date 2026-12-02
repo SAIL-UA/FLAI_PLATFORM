@@ -1,0 +1,118 @@
+{
+  "case_id": "case_7",
+  "audience": "Demopolis and Marengo County residents, riverside cabin owners and public information staff",
+  "communication_goal": "Show that the river crested and is falling with minor flooding, when it is forecast to drop below flood stage, and that the 77 ft cabin impact is no longer reached, without implying property depths.",
+  "reading_order": [
+    "headline",
+    "status",
+    "levels",
+    "outlook",
+    "actions",
+    "limits",
+    "sources"
+  ],
+  "panels": [
+    {
+      "id": "headline",
+      "purpose": "Establish historical context, place and status",
+      "encoding": "Kicker, title and historical-replay timestamp",
+      "text": "Falling; minor flooding. Tombigbee River at Demopolis. March 6, 2019, 10 a.m. CST | Historical replay, not a current alert.",
+      "claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "source_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "status",
+      "purpose": "State the official product and its timing",
+      "encoding": "Navy banner with the words FLOOD WARNING and its end",
+      "text": "FLOOD WARNING. In effect until 9 p.m. CDT Sunday, March 10. River crested March 2.",
+      "claim_ids": [
+        "C1",
+        "C5"
+      ],
+      "source_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "levels",
+      "purpose": "Show the observed falling trend against thresholds",
+      "encoding": "Three labelled horizontal bars of observed stage on one 0-90 ft scale with marked flood stage and impact level; no future hydrograph",
+      "text": "Observed stage, gauge DLDA1 March 2, 8:15 a.m.: 82.8 ft (moderate); March 5, 7:15 p.m.: 77.0 ft (moderate); March 6, 8:15 a.m.: 75.8 ft (minor, latest). All observed, shared 0-90 ft stage scale. Dark mark: flood stage 68 ft. Light mark: 77 ft cabin impact level.",
+      "claim_ids": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "source_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "id": "outlook",
+      "purpose": "Give the forecast and conditional impact",
+      "encoding": "Two cards: fall-below forecast and conditional cabin impact",
+      "text": "Forecast: Keep falling; below flood stage by Sunday morning, March 10 (target 9 a.m. CDT). Not a guarantee. Riverside cabins: Flood at 77 ft; the river is 1.2 ft below that. Lowland flooding continues.",
+      "claim_ids": [
+        "C5",
+        "C6"
+      ],
+      "source_ids": [
+        "E1",
+        "E4"
+      ]
+    },
+    {
+      "id": "actions",
+      "purpose": "Give supported protective actions",
+      "encoding": "Bulleted actions",
+      "text": "What to do: Do not drive through flooded areas. Check the next NWS statement, Thursday morning.",
+      "claim_ids": [
+        "C8"
+      ],
+      "source_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "limits",
+      "purpose": "Make unknowns visible",
+      "encoding": "Bold caveat line",
+      "text": "River stage is not water depth at a property. Not known: cabins flooded, road closures.",
+      "claim_ids": [
+        "C7"
+      ],
+      "source_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "sources",
+      "purpose": "Make source, issue time and historical scope visible",
+      "encoding": "Agency and issue-time footer",
+      "text": "NWS Birmingham statements, 9:25 a.m. CST March 6 and 7:45 p.m. CST March 5, 2019 (IEM archive).",
+      "claim_ids": [
+        "C1"
+      ],
+      "source_ids": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "uncertainty_text": "The fall-below time is a forecast target, not a guarantee. The 77 ft impact is conditional. Stage is not property depth; cabin and road counts are not established.",
+  "source_footer": "NWS Birmingham Flood Statements for the Tombigbee River at Demopolis Lock and Dam, 9:25 a.m. CST March 6 and 7:45 p.m. CST March 5, 2019; archived by Iowa Environmental Mesonet. Historical replay frozen at 10 a.m. CST.",
+  "alt_text": "Historical river flood briefing for the Tombigbee River at Demopolis, Alabama, frozen at 10 a.m. CST March 6, 2019; not a current alert. A banner reads Flood Warning, in effect until 9 p.m. CDT Sunday March 10; the river crested March 2. Three bars on one 0 to 90 foot scale show observed stages falling: 82.8 ft on March 2, 77.0 ft on the evening of March 5, and 75.8 ft at 8:15 a.m. March 6, with marks at the 68 ft flood stage and the 77 ft cabin impact level. Flooding is minor, down from moderate. The river is forecast to keep falling and drop below flood stage by Sunday morning, March 10, target 9 a.m. CDT, not a guarantee. Cabins and trailers flood at 77 ft; the river is 1.2 ft below that, but lowland flooding continues. Do not drive through flooded areas; check the next NWS statement Thursday morning. River stage is not water depth at a property; cabins flooded and road closures are not known. Source: NWS Birmingham.",
+  "design": {
+    "width": 1080,
+    "height": 1350,
+    "min_font_px": 28,
+    "color_not_sole_encoding": true
+  }
+}

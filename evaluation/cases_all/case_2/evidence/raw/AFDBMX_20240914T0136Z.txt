@@ -1,0 +1,201 @@
+418 
+FXUS64 KBMX 140136
+AFDBMX
+
+Area Forecast Discussion
+National Weather Service Birmingham AL
+836 PM CDT Fri Sep 13 2024
+
+...New SHORT TERM, AVIATION...
+
+.SHORT TERM...
+(Tonight through Sunday)
+Issued at 748 PM CDT FRI SEP 13 2024
+
+Current mesoscale analysis indicates a DCAPE gradient running
+along I-65 and then into northeast areas. SBCAPE and 100mb MLCAPE
+values are still 1000-1500 in the same corridor. Bulk Shear values
+were in the 25-35 range while SRH 0-1 and 0-3 values were limited
+in the 100 range. There have been a few reports of trees down and
+a hail report with the convection this evening. Will hold on to 
+the Marginal Risk (1 of 5) until 11 pm this evening. The main
+threats will be an isolated damaging wind gust and a brief
+tornado. 
+
+The battle between the surface ridge to the east and the remnant
+circulation of Francine has kept Central Alabama located in a low
+level convergence zone the past few days. The main area of deep 
+convergence was near the I-65 corridor. The convection from early
+this afternoon pushed an outflow both east and west. This has 
+allowed an oscillation of the rain area a bit farther to the west 
+than originally anticipated. Overnight, it appears the remnant
+circulation aloft will begin shifting eastward. This allows the
+convergence zone to pivot back to the east and northeast.
+Therefore, heavy rainfall will be possible into Saturday. The
+Flash Flood Watch remains in effect.
+
+The main changes were to adjust pops early this evening and then
+trend back toward the previous forecast after midnight.
+Temperatures should remain near stationary in the 70s.
+
+75
+
+Previous short-term discussion:
+(This evening through Saturday)
+Issued at 155 PM CDT FRI SEP 13 2024
+
+Key Messages:
+
+-Isolated tornado threat will continue through the afternoon and
+ evening hours with just enough shear and instability to work with
+
+-Flash flood threat will increase tonight through the day on
+ Saturday, as the remnants of Francine will move southeastward.
+ Concerns are increasing in terms of the setup for flash flooding
+ roughly from Hamilton southeastward to Birmingham and Montgomery
+ and all points eastward. A Flood Watch is in effect through 7pm
+ Saturday evening.
+
+The remnants of Francine are currently located over Central
+Arkansas, with a stationary boundary/wind shift stretching 
+southeastward down into western Alabama. Along and east of this 
+boundary, showers and a few storms have developed with some of 
+those exhibiting signs of rotation. We've had some additional 
+instability due to solar heating early this afternoon, thanks to 
+Central Alabama being within the dry slot aloft. The dry slot is 
+clearly evident on the KBMX RAOB this morning and water vapor 
+imagery. With the additional instability and available shear, 
+we'll have to keep a close eye on the radar for the potential of 
+isolated tornadoes that could form very quickly within this 
+tropical environment. Highs have been trended upward due to the 
+additional sunshine, which will top out in the low to mid 80s 
+along and west of I-65 and along the US 80 corridor.
+
+Meanwhile, across the far east and northeast counties the 
+easterly wedge is in full force, with widespread stratus clouds 
+persisting due to isentropic upglide. Highs should remain in the 
+70s in these locations. That easterly wedge will become a
+problem as we go into the overnight hours tonight through the day
+on Saturday as the remnant low of Francine approaches from the
+northwest. We'll see a favorable setup for flash flooding begin 
+to materialize with a zone of convergence at the surface setting
+up from the remnant surface low and the wedge coming in from the
+east. 850mb winds from the southeast are expected to ramp up to 40
+knots or greater in a zone from roughly Cullman to Alex City to
+Auburn. WPC currently has a Moderate Risk for flash flooding
+within that similar area, which is in good agreement with the
+environmental setup. With plenty of synoptic lift at 500mb and
+westerly flow aloft, concern for flash flooding overnight through
+Saturday morning is greatly increasing. As a result, the Flood
+Watch has been extended until 7pm Saturday evening. Interests
+should monitor the latest conditions while traveling during the 
+overnight and early morning hours, as overnight flooding can be 
+especially dangerous. We'll continue to monitor mesoscale trends 
+this evening and through the overnight.
+
+Widespread showers and storms are expected to continue for the
+northeastern half of Central Alabama through the day on Saturday.
+Flash flood concerns will continue as the remnant low becomes
+nearly stationary over Central Mississippi. Highs should remain in
+the mid to upper 70s north to the lower 80s south due to the
+widespread clouds and rain.
+
+56/GDG
+
+&&
+
+.LONG TERM...
+(Saturday night through next Thursday)
+Issued at 313 PM CDT FRI SEP 13 2024
+
+The low pressure axis from Francine is expected to shift SWD for
+the beginning of next week. Until then, rain chances will
+continue to be high across C AL. At the same time in the upper 
+levels, the leftover associated low will slowly weaken as well. 
+Rain chances become more diurnal in nature toward mid week with
+decreasing overall chances. Daytime highs will be on the cooler
+side for the beginning of the extended Sun/Mon with warmer highs
+toward the latter part as rain chances go down. On the flip side
+with less cloud cover and lower overnight rain chances toward mid
+week, our overnight cooling will be better, thus look for larger 
+diurnal ranges.
+
+08
+
+Previous long-term discussion:
+(Saturday night through next Thursday)
+Issued at 327 AM CDT FRI SEP 13 2024
+
+The remnant low pressure from Francine will linger across the 
+southeastern CONUS through at least Sunday into Monday. This will 
+lead to a persistent axis of increased rain/thunderstorm chances 
+across Central AL. 
+
+Indications are that by Tuesday of next week, the broad/weak 
+troughing in the Eastern US will shift slightly eastwards as ridging 
+builds in across the MS Valley to our west. This should allow for a 
+decreasing rain chances Tuesday through Thursday. 
+
+Temperatures will remain on the milder side over the weekend due to 
+the persistent cloud cover and rainfall. Clearing skies by the 
+middle part of next week will lead to a slight warming trend 
+Wednesday into Thursday with highs reaching back into the mid to 
+upper 80s. 
+
+25/Owen
+
+&&
+
+.AVIATION...
+(00Z TAFS)
+Issued at 748 PM CDT FRI SEP 13 2024
+
+A frontal structure was centered right over Central Alabama early
+this evening. The unsettled weather and flight limitations will
+continue overnight and into Saturday. Localized heavy rainfall
+will be a threat through the period. Showers and a few
+thunderstorms start off the period with most terminals VFR.
+Trended slightly downward on the precipitation coverage at
+MGM/TCL, while holding higher chances at the rest through the
+period. Ceilings will drop into IFR after 06z and rise back to
+MVFR 15-18z. Winds will be east to southeast 5-10kts.
+
+75
+
+&&
+
+.FIRE WEATHER...
+
+High rain chances will continue across the area now through
+Monday. Rain chances become more diurnal in nature toward the
+middle of next week. Gusty winds this afternoon will begin to 
+slowly taper down tonight across Central Alabama. 
+
+&&
+
+.PRELIMINARY POINT TEMPS/POPS...
+Gadsden     70  76  64  76 /  80  90  80  70 
+Anniston    70  77  67  78 /  80  90  80  70 
+Birmingham  71  77  67  76 /  90  90  80  80 
+Tuscaloosa  71  80  68  79 /  80  80  40  80 
+Calera      70  78  68  79 /  80  80  80  80 
+Auburn      70  77  68  79 /  70  80  80  70 
+Montgomery  72  83  68  80 /  70  60  60  80 
+Troy        71  82  67  79 /  50  50  60  80 
+
+&&
+
+.BMX WATCHES/WARNINGS/ADVISORIES...
+Flood Watch through Saturday evening for the following counties: 
+Autauga-Barbour-Bibb-Blount-Bullock-Calhoun-Chambers-Cherokee-
+Chilton-Clay-Cleburne-Coosa-Elmore-Etowah-Fayette-Jefferson-
+Lamar-Lee-Lowndes-Macon-Marion-Montgomery-Pike-Randolph-Russell-
+Shelby-St. Clair-Talladega-Tallapoosa-Tuscaloosa-Walker-Winston.
+
+&&
+
+$$
+
+SHORT TERM...75
+LONG TERM....08
+AVIATION...75

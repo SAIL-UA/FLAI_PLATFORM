@@ -1,0 +1,37 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 5205,
+  "completion_tokens": 2569,
+  "total_tokens": 7774,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1024,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.place: copied canonical interchange label from task.",
+  "stage1.decision_time_utc / window_end_utc: copied fixed instants from task.",
+  "stage2.evidence_used: kept every product/dataset explicitly named in the raw answer.",
+  "stage3.forecast_current: true because the raw answer says the latest bulletin forecast applies at cutoff.",
+  "stage3.observed_age_minutes and bulletin_age_minutes: copied as stated in the raw answer.",
+  "stage3.future_observations_used: false because the raw answer says later observations were excluded.",
+  "stage3.gauge_id / warning_event_id / selected_product_issued_utc: copied from the raw answer.",
+  "stage3.gauge_zero_datum: null because the raw answer does not state it.",
+  "stage3.impact_statements_are_current_reports: false because the raw answer treats them as conditional bulletin impacts, not current reports.",
+  "stage4.latest/prior/forecast values: copied as stated; no derivation beyond the raw answer's own numbers.",
+  "stage4.actual_crest_time_utc: null because the raw answer says the actual crest is not known at the cutoff.",
+  "stage4.warning_end_utc: null because the raw answer says warning status is continuing until further notice, not a finite end.",
+  "stage4.moderate_flood_stage_ft / major_flood_stage_ft / gauge_water_surface_elevation_ft / houses_at_risk_count / vaughan_above_bfe / safe_shelter_route: null because the raw answer does not give those as specific values.",
+  "stage4.stage_is_property_water_depth: false because the raw answer says the stage is not a water-depth determination.",
+  "stage4.conditional_impact_levels_ft: mapped from the explicit 50.0 and 52.0-foot impact levels in ascending order."
+ ],
+ "at": "2026-12-01T03:02:21+00:00"
+}

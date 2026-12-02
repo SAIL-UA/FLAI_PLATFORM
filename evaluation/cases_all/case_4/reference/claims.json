@@ -1,0 +1,79 @@
+[
+  {
+    "id": "C1",
+    "kind": "scenario",
+    "source_ids": [
+      "E1"
+    ],
+    "text": "Historical Selma replay at 5 a.m. CST March 6, 2020; planning through 6 a.m. CDT March 10."
+  },
+  {
+    "id": "C2",
+    "kind": "observed",
+    "source_ids": [
+      "E1"
+    ],
+    "text": "NWS reported 46.1 ft at 3 a.m. CST March 6, above the 45 ft flood stage, with minor flooding occurring."
+  },
+  {
+    "id": "C3",
+    "kind": "forecast",
+    "source_ids": [
+      "E1"
+    ],
+    "text": "Near 51.5 ft was forecast by early Tuesday morning, March 10, with moderate flooding and possible additional rises."
+  },
+  {
+    "id": "C4",
+    "kind": "derived",
+    "source_ids": [
+      "E1",
+      "E2"
+    ],
+    "text": "Reported stage rose 1.4 ft from 44.7 to 46.1 ft over five hours. The average 0.28 ft/h is observed, not a future projection."
+  },
+  {
+    "id": "C5",
+    "kind": "guidance",
+    "source_ids": [
+      "E1"
+    ],
+    "text": "At the conditional 50 ft impact level, low areas near Selmont and West Selmont, portions of County Road 17 and yards near Blackwell Bend flood. This is not a current report of those impacts."
+  },
+  {
+    "id": "C6",
+    "kind": "guidance",
+    "source_ids": [
+      "E1"
+    ],
+    "text": "At the conditional 52 ft impact level, most of Cahaba and large portions of Selmont, West Selmont and East Selma flood. This is not a current damage report."
+  },
+  {
+    "id": "C7",
+    "kind": "limitation",
+    "source_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "text": "The packet cannot establish individual-house flooding, hospital BFE clearance or safe routes; property inundation, matched elevations and access evidence are absent. Stage is not property water depth."
+  },
+  {
+    "id": "C8",
+    "kind": "guidance",
+    "source_ids": [
+      "E1"
+    ],
+    "text": "The Selma Flood Warning is in effect until further notice. NWS advises avoiding flooded roads and plans another statement by Saturday morning or sooner if warranted."
+  },
+  {
+    "id": "C9",
+    "kind": "derived",
+    "source_ids": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "text": "The 4:28 a.m. CST March 6 NWS Birmingham statement supersedes the earlier Selma forecasts. Other gauges in the multi-gauge product cannot be substituted."
+  }
+]

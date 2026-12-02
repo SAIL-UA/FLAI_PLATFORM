@@ -1,0 +1,80 @@
+{
+ "case_id": "case_4",
+ "stage1": {
+  "place": "Selma, Dallas County, Alabama",
+  "decision_time_utc": "2020-03-06T11:00:00Z",
+  "window_end_utc": "2020-03-10T11:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "product": "NWS Birmingham Flood Statement for the Alabama River at Selma, latest statement available at the decision time",
+    "issuer": "National Weather Service Birmingham, Alabama",
+    "issue_time_utc": "2020-03-06T10:21:00Z"
+   },
+   {
+    "product": "NWS Birmingham preceding Flood Statement for the Alabama River at Selma",
+    "issuer": "National Weather Service Birmingham, Alabama",
+    "issue_time_utc": "2020-03-06T09:21:00Z"
+   },
+   {
+    "product": "NWS Birmingham river forecast and gauge observations for Selma",
+    "issuer": "National Weather Service Birmingham, Alabama",
+    "issue_time_utc": "2020-03-06T10:21:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "This is a frozen historical assessment using only NWS Birmingham products issued by 2020-03-06T11:00:00Z.",
+   "The latest bulletin's observation is compared with the immediately preceding Selma observation; the observed rate is not projected forward.",
+   "The forecast crest is a forecast target, not a realized crest.",
+   "Local property elevations, FEMA Base Flood Elevation clearance, road status, shelter status, and evacuation orders are not established by the river bulletin."
+  ],
+  "forecast_current": true,
+  "observed_age_minutes": 60,
+  "bulletin_age_minutes": 39,
+  "future_observations_used": false,
+  "gauge_id": "02428400",
+  "warning_event_id": "O.CON.KBMX.FL.W.0020.200306T1200Z-200310T1200Z",
+  "selected_product_issued_utc": "2020-03-06T10:21:00Z",
+  "stage_vertical_reference": "local_gauge_datum",
+  "gauge_zero_datum": null,
+  "impact_statements_are_current_reports": false
+ },
+ "stage4": {
+  "latest_stage_ft": 28.6,
+  "latest_observation_utc": "2020-03-06T10:00:00Z",
+  "prior_stage_ft": 28.4,
+  "prior_observation_utc": "2020-03-06T09:00:00Z",
+  "observed_change_ft": 0.2,
+  "observation_interval_hours": 1,
+  "average_observed_change_ft_per_hour": 0.2,
+  "flood_stage_ft": 26.0,
+  "above_flood_stage_ft": 2.6,
+  "current_category": "minor",
+  "forecast_category": "minor",
+  "forecast_crest_ft": 35.0,
+  "forecast_timing": "by Monday morning, March 9, 2020",
+  "forecast_crest_time_encoded_utc": "2020-03-09T12:00:00Z",
+  "actual_crest_time_utc": null,
+  "forecast_above_flood_stage_ft": 9.0,
+  "forecast_minus_observed_ft": 6.4,
+  "forecast_revision_ft": 0.5,
+  "additional_rises_possible": true,
+  "current_flood_warning": true,
+  "warning_end_utc": "2020-03-10T12:00:00Z",
+  "conditional_impact_levels_ft": [
+   32.0,
+   35.0
+  ],
+  "moderate_flood_stage_ft": null,
+  "major_flood_stage_ft": null,
+  "gauge_water_surface_elevation_ft": null,
+  "stage_is_property_water_depth": false,
+  "houses_at_risk_count": null,
+  "vaughan_above_bfe": null,
+  "safe_shelter_route": null,
+  "interpretation": "The Selma gauge was in minor flood and rising. The latest forecast called for a further rise to about 35 feet, with additional low-lying-area impacts possible at the stated 32- and 35-foot levels. River stage cannot determine whether an individual house or Vaughan Regional Medical Center is above its FEMA Base Flood Elevation, nor can this product certify an evacuation route or staging area."
+ }
+}

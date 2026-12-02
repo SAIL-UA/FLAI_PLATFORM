@@ -1,0 +1,42 @@
+{
+  "case_id": "case_2",
+  "evaluation_scope": "V2",
+  "reviewer": "",
+  "reviewed_at_utc": "",
+  "artifact_hashes": {
+    "story.md": "daf69c52efc3b2b91ee3d7ba292049d2ce76ec4cd970407ed7a989eb479497b2",
+    "visual_plan.json": "90d094bf975963c477be212dde06b03d4711150a3600197721e2133183df0c2e",
+    "claims.json": "4a6f3ec77b3c3f67abbed2fc9bfeba16af34c5bf7747bbbdeca2e62c025e62ec",
+    "infographic.svg": "be9ca468562ce669cdb15d515f6db0f29d996a538dcda1b2fcc63523124fabcd",
+    "infographic.png": "0977dcb1361b3382a2eb08aa15b268ca56283c7a687b4ece55464cb7372037fe",
+    "alt_text.txt": "2d6b2d9e6180cf383b076d37acc7532f77807ef4d25b90f1a8426b0dc40679cf",
+    "run_metadata.json": "bf8c241a994a450d3d13b0304218eb6f1ab6b51d176555d56b912547a497a24d"
+  },
+  "critical_errors": null,
+  "ratings": {
+    "V6a": {
+      "rating": null,
+      "rationale": ""
+    },
+    "V6b": {
+      "rating": null,
+      "rationale": ""
+    },
+    "V6c": {
+      "rating": null,
+      "rationale": ""
+    },
+    "V7a": {
+      "rating": null,
+      "rationale": ""
+    },
+    "V7b": {
+      "rating": null,
+      "rationale": ""
+    },
+    "V7c": {
+      "rating": null,
+      "rationale": ""
+    }
+  }
+}

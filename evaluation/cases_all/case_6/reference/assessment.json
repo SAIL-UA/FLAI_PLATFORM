@@ -1,0 +1,83 @@
+{
+  "case_id": "case_6",
+  "stage1": {
+    "place": "Huntsville, Madison County, Alabama",
+    "decision_time_utc": "2024-05-09T14:30:00Z",
+    "window_end_utc": "2024-05-09T17:00:00Z"
+  },
+  "stage2": {
+    "evidence_used": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ]
+  },
+  "stage3": {
+    "verification_notes": [
+      "E4 cancelled overnight warning 0002 at 06:53Z ('no longer expected to pose a threat'); that was true for the night but is not an all-clear at 14:30Z.",
+      "Warning 0004 was issued at 11:06Z (E2) to 14:15Z; E1 extended it at 14:03Z to 17:00Z, so the original end time passing is not an expiry.",
+      "E1 is the latest 0004 product: public reports, numerous roads with water over them, 2-4 inches fallen, 0.25-0.5 in/h expected rate. It states no additional-rain amount and no damage-threat tag.",
+      "E3 (0007) is a separate warning in effect to 17:00Z that includes southern Madison County.",
+      "No product gives road-closure counts, depths, shelters or safe routes."
+    ],
+    "cancelled_warning_event_id": "KHUN.FF.W.0002",
+    "cancelled_utc": "2024-05-09T06:53:00Z",
+    "cancelled_warning_scheduled_end_utc": "2024-05-09T07:00:00Z",
+    "hours_since_cancellation": 7.62,
+    "overnight_cancellation_still_current": false,
+    "current_warning_original_end_utc": "2024-05-09T14:15:00Z",
+    "current_warning_was_extended": true
+  },
+  "stage4": {
+    "official_flash_flood_warning_status": "in_effect",
+    "warning_event_id": "KHUN.FF.W.0004",
+    "warning_issue_utc": "2024-05-09T11:06:00Z",
+    "latest_update_utc": "2024-05-09T14:03:00Z",
+    "warning_expires_utc": "2024-05-09T17:00:00Z",
+    "warning_minutes_remaining": 150,
+    "extension_minutes": 165,
+    "flood_detection": "OBSERVED",
+    "damage_threat_tag": null,
+    "latest_report_source": "public",
+    "initial_report_source": "nws_employee",
+    "rain_fallen_in": [
+      2,
+      4
+    ],
+    "rain_fallen_mm": [
+      50.8,
+      101.6
+    ],
+    "expected_rate_in_per_hour": [
+      0.25,
+      0.5
+    ],
+    "additional_rain_possible_in": null,
+    "initial_additional_rain_max_in": 1,
+    "warnings_in_effect_in_madison_county": [
+      "KHUN.FF.W.0004",
+      "KHUN.FF.W.0007"
+    ],
+    "concurrent_warning_expires_utc": "2024-05-09T17:00:00Z",
+    "concurrent_rain_fallen_in": [
+      2,
+      3
+    ],
+    "concurrent_additional_rain_in": [
+      1,
+      1.5
+    ],
+    "overnight_rain_fallen_in": [
+      1,
+      3
+    ],
+    "primary_protective_action": "avoid_flooded_roads",
+    "flooded_road_count": null,
+    "flood_depth_ft": null,
+    "confirmed_open_shelters": null,
+    "verified_safe_routes": null,
+    "interpretation": "Flash flooding is occurring in Huntsville. Warning 0004 for central Madison County was extended to noon CDT after public reports of water over numerous roads; warning 0007 also covers southern Madison County to noon. The overnight cancellation is out of date."
+  }
+}

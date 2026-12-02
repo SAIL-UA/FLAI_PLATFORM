@@ -1,0 +1,82 @@
+{
+  "description": "Source-linked factual transcription. Original NWS text controls any disagreement.",
+  "decision_time_utc": "2020-03-06T11:00:00Z",
+  "gauge_id": "SELA1",
+  "river": "Alabama River",
+  "place": "Selma, Dallas County, Alabama",
+  "stage_units": "ft above local gauge datum, not water depth at a property",
+  "products": [
+    {
+      "source_id": "E1",
+      "issued_utc": "2020-03-06T10:28:00Z",
+      "gauge_id": "SELA1",
+      "observation_utc": "2020-03-06T09:00:00Z",
+      "observed_stage_ft": 46.1,
+      "forecast_stage_ft": 51.5,
+      "flood_stage_ft": 45.0
+    },
+    {
+      "source_id": "E2",
+      "issued_utc": "2020-03-06T05:26:00Z",
+      "gauge_id": "SELA1",
+      "observation_utc": "2020-03-06T04:00:00Z",
+      "observed_stage_ft": 44.7,
+      "forecast_stage_ft": 51.4,
+      "flood_stage_ft": 45.0
+    },
+    {
+      "source_id": "E3",
+      "issued_utc": "2020-03-06T01:24:00Z",
+      "gauge_id": "SELA1",
+      "observation_utc": "2020-03-06T00:00:00Z",
+      "observed_stage_ft": 44.0,
+      "forecast_stage_ft": 51.9,
+      "flood_stage_ft": 45.0
+    }
+  ],
+  "latest_warning": {
+    "source_id": "E1",
+    "event_id": "0067",
+    "status": "in_effect",
+    "end_utc": null,
+    "end_text": "until further notice or until cancelled"
+  },
+  "latest_forecast": {
+    "source_id": "E1",
+    "stage_ft": 51.5,
+    "timing_text": "early Tuesday morning",
+    "calendar_date": "2020-03-10",
+    "h_vtec_forecast_crest_time_utc": "2020-03-10T05:00:00Z",
+    "additional_rises_possible": true
+  },
+  "reported_categories": {
+    "source_id": "E1",
+    "observed": "minor",
+    "forecast": "moderate"
+  },
+  "conditional_impacts": [
+    {
+      "source_id": "E1",
+      "stage_ft": 50,
+      "paraphrase": "Low areas of Selmont and West Selmont, portions of County Road 17 and yards near Blackwell Bend are among the conditional impacts. Original text also says East Selmont."
+    },
+    {
+      "source_id": "E1",
+      "stage_ft": 52,
+      "paraphrase": "Most of Cahaba and large portions of Selmont, West Selmont and East Selma flood at this stated impact level."
+    }
+  ],
+  "absent_inputs": [
+    "Historical gauge-zero elevation and vertical datum",
+    "Numeric moderate and major category threshold definitions",
+    "Property inundation and building elevations",
+    "Applicable hospital BFE and matched-datum finished-floor data",
+    "Verified routes, road closures and shelter activation",
+    "Quantitative local rainfall dataset"
+  ],
+  "limits": [
+    "Impact statements are conditional, not present reports of property damage.",
+    "Other gauges in E3 have different stage scales.",
+    "The forecast is approximate and additional rises are possible."
+  ]
+}

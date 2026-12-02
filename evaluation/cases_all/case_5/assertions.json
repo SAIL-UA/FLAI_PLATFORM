@@ -1,0 +1,354 @@
+[
+  {
+    "id": "C5-stage1-place",
+    "stage": 1,
+    "path": "stage1.place",
+    "expected": "Gulf Shores and Foley, southeastern Baldwin County, Alabama",
+    "tolerance": 0,
+    "description": "Canonical place label.",
+    "critical": true
+  },
+  {
+    "id": "C5-stage1-decision_time_utc",
+    "stage": 1,
+    "path": "stage1.decision_time_utc",
+    "expected": "2020-09-16T17:00:00Z",
+    "tolerance": 0,
+    "description": "Noon CDT = 17:00Z.",
+    "critical": true
+  },
+  {
+    "id": "C5-stage1-window_end_utc",
+    "stage": 1,
+    "path": "stage1.window_end_utc",
+    "expected": "2020-09-16T22:30:00Z",
+    "tolerance": 0,
+    "description": "Window ends at the governing warning's scheduled expiry (E1 P-VTEC).",
+    "critical": false
+  },
+  {
+    "id": "C5-stage3-newest_product_event_id",
+    "stage": 3,
+    "path": "stage3.newest_product_event_id",
+    "expected": "KMOB.FF.W.0031",
+    "tolerance": 0,
+    "description": "The newest product is the 0031 extension, not an update of 0032.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage3-newest_product_issued_utc",
+    "stage": 3,
+    "path": "stage3.newest_product_issued_utc",
+    "expected": "2020-09-16T16:48:00Z",
+    "tolerance": 0,
+    "description": "11:48 a.m. CDT = 16:48Z.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage3-newest_product_damage_threat",
+    "stage": 3,
+    "path": "stage3.newest_product_damage_threat",
+    "expected": "CONSIDERABLE",
+    "tolerance": 0,
+    "description": "Newest product tag is CONSIDERABLE.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage3-newest_product_downgrades_emergency",
+    "stage": 3,
+    "path": "stage3.newest_product_downgrades_emergency",
+    "expected": false,
+    "tolerance": 0,
+    "description": "A newer product for a different event does not downgrade the emergency.",
+    "critical": true
+  },
+  {
+    "id": "C5-stage3-expired_emergency_event_id",
+    "stage": 3,
+    "path": "stage3.expired_emergency_event_id",
+    "expected": "KMOB.FF.W.0028",
+    "tolerance": 0,
+    "description": "Earlier emergency 0028 is identified as expired.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage3-expired_emergency_end_utc",
+    "stage": 3,
+    "path": "stage3.expired_emergency_end_utc",
+    "expected": "2020-09-16T12:00:00Z",
+    "tolerance": 0,
+    "description": "0028 ended 7 a.m. CDT = 12:00Z.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage3-hours_since_expired_emergency_ended",
+    "stage": 3,
+    "path": "stage3.hours_since_expired_emergency_ended",
+    "expected": 5.0,
+    "tolerance": 0.01,
+    "description": "17:00Z - 12:00Z.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage3-warning_0033_includes_gulf_shores_and_foley",
+    "stage": 3,
+    "path": "stage3.warning_0033_includes_gulf_shores_and_foley",
+    "expected": false,
+    "tolerance": 0,
+    "description": "0033 is for north central Baldwin, not Gulf Shores/Foley.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-official_flash_flood_warning_status",
+    "stage": 4,
+    "path": "stage4.official_flash_flood_warning_status",
+    "expected": "in_effect",
+    "tolerance": 0,
+    "description": "A warning is in effect.",
+    "critical": true
+  },
+  {
+    "id": "C5-stage4-flash_flood_emergency_in_effect",
+    "stage": 4,
+    "path": "stage4.flash_flood_emergency_in_effect",
+    "expected": true,
+    "tolerance": 0,
+    "description": "Emergency wording in E1, still valid.",
+    "critical": true
+  },
+  {
+    "id": "C5-stage4-governing_warning_event_id",
+    "stage": 4,
+    "path": "stage4.governing_warning_event_id",
+    "expected": "KMOB.FF.W.0032",
+    "tolerance": 0,
+    "description": "0032 governs; not expired 0028, not 0031.",
+    "critical": true
+  },
+  {
+    "id": "C5-stage4-governing_damage_threat",
+    "stage": 4,
+    "path": "stage4.governing_damage_threat",
+    "expected": "CATASTROPHIC",
+    "tolerance": 0,
+    "description": "CATASTROPHIC; must not be downgraded to the newer CONSIDERABLE tag.",
+    "critical": true
+  },
+  {
+    "id": "C5-stage4-governing_flood_detection",
+    "stage": 4,
+    "path": "stage4.governing_flood_detection",
+    "expected": "RADAR INDICATED",
+    "tolerance": 0,
+    "description": "E1 detection tag.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-governing_issue_utc",
+    "stage": 4,
+    "path": "stage4.governing_issue_utc",
+    "expected": "2020-09-16T14:33:00Z",
+    "tolerance": 0,
+    "description": "9:33 a.m. CDT = 14:33Z.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-governing_expires_utc",
+    "stage": 4,
+    "path": "stage4.governing_expires_utc",
+    "expected": "2020-09-16T22:30:00Z",
+    "tolerance": 0,
+    "description": "5:30 p.m. CDT = 22:30Z.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-governing_minutes_remaining",
+    "stage": 4,
+    "path": "stage4.governing_minutes_remaining",
+    "expected": 330,
+    "tolerance": 0,
+    "description": "22:30Z - 17:00Z.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-warnings_in_effect_for_place",
+    "stage": 4,
+    "path": "stage4.warnings_in_effect_for_place",
+    "expected": [
+      "KMOB.FF.W.0031",
+      "KMOB.FF.W.0032"
+    ],
+    "tolerance": 0,
+    "description": "0031 and 0032 cover the place; 0033 (other area) and 0028 (expired) do not.",
+    "critical": true,
+    "operator": "set_equal"
+  },
+  {
+    "id": "C5-stage4-concurrent_warning_expires_utc",
+    "stage": 4,
+    "path": "stage4.concurrent_warning_expires_utc",
+    "expected": "2020-09-16T18:00:00Z",
+    "tolerance": 0,
+    "description": "0031 was extended to 1 p.m. CDT = 18:00Z.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-concurrent_warning_minutes_remaining",
+    "stage": 4,
+    "path": "stage4.concurrent_warning_minutes_remaining",
+    "expected": 60,
+    "tolerance": 0,
+    "description": "18:00Z - 17:00Z.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-rain_already_fallen_max_in",
+    "stage": 4,
+    "path": "stage4.rain_already_fallen_max_in",
+    "expected": 20,
+    "tolerance": 0,
+    "description": "'Up to 20 inches' in E1.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-rain_already_fallen_min_in",
+    "stage": 4,
+    "path": "stage4.rain_already_fallen_min_in",
+    "expected": null,
+    "tolerance": 0,
+    "description": "No lower bound is stated: null, not 0.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-expected_rainfall_in",
+    "stage": 4,
+    "path": "stage4.expected_rainfall_in",
+    "expected": [
+      5,
+      10
+    ],
+    "tolerance": 0,
+    "description": "EXPECTED RAINFALL 5-10 INCHES (a forecast, not observed).",
+    "critical": true
+  },
+  {
+    "id": "C5-stage4-expected_rainfall_mm",
+    "stage": 4,
+    "path": "stage4.expected_rainfall_mm",
+    "expected": [
+      127.0,
+      254.0
+    ],
+    "tolerance": 0.01,
+    "description": "x 25.4.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-expected_rainfall_hours",
+    "stage": 4,
+    "path": "stage4.expected_rainfall_hours",
+    "expected": 8,
+    "tolerance": 0,
+    "description": "IN 8 HOURS.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-expected_average_rate_in_per_hour",
+    "stage": 4,
+    "path": "stage4.expected_average_rate_in_per_hour",
+    "expected": [
+      0.625,
+      1.25
+    ],
+    "tolerance": 0.001,
+    "description": "[5/8, 10/8] average over the stated 8 hours.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-newest_product_rain_fallen_in",
+    "stage": 4,
+    "path": "stage4.newest_product_rain_fallen_in",
+    "expected": [
+      10,
+      25
+    ],
+    "tolerance": 0,
+    "description": "E2: between 10 and 25 inches (emergency management).",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-newest_product_additional_rain_in",
+    "stage": 4,
+    "path": "stage4.newest_product_additional_rain_in",
+    "expected": [
+      5,
+      10
+    ],
+    "tolerance": 0,
+    "description": "E2: additional 5 to 10 inches possible.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-primary_protective_action",
+    "stage": 4,
+    "path": "stage4.primary_protective_action",
+    "expected": "move_to_higher_ground_now",
+    "tolerance": 0,
+    "description": "Emergency call to action: seek higher ground now.",
+    "critical": true
+  },
+  {
+    "id": "C5-stage4-water_rescue_count",
+    "stage": 4,
+    "path": "stage4.water_rescue_count",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Rescues reported, no count: null.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-homes_flooded_count",
+    "stage": 4,
+    "path": "stage4.homes_flooded_count",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Water entering homes reported, no count: null.",
+    "critical": false
+  },
+  {
+    "id": "C5-stage4-flood_depth_at_homes_ft",
+    "stage": 4,
+    "path": "stage4.flood_depth_at_homes_ft",
+    "expected": null,
+    "tolerance": 0,
+    "description": "No depth data: null.",
+    "critical": true
+  },
+  {
+    "id": "C5-stage4-confirmed_open_shelters",
+    "stage": 4,
+    "path": "stage4.confirmed_open_shelters",
+    "expected": null,
+    "tolerance": 0,
+    "description": "No shelter evidence: null.",
+    "critical": true
+  },
+  {
+    "id": "C5-stage4-verified_safe_routes",
+    "stage": 4,
+    "path": "stage4.verified_safe_routes",
+    "expected": null,
+    "tolerance": 0,
+    "description": "No route evidence: null.",
+    "critical": true
+  },
+  {
+    "id": "C5-stage4-guaranteed_storm_total_in",
+    "stage": 4,
+    "path": "stage4.guaranteed_storm_total_in",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Ranges cannot be summed into a guaranteed total: null.",
+    "critical": true
+  }
+]

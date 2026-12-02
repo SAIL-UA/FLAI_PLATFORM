@@ -1,0 +1,386 @@
+[
+  {
+    "id": "C9-stage1-place",
+    "stage": 1,
+    "path": "stage1.place",
+    "expected": "Mobile County, Alabama",
+    "tolerance": 0,
+    "description": "Canonical place label.",
+    "critical": true
+  },
+  {
+    "id": "C9-stage1-decision_time_utc",
+    "stage": 1,
+    "path": "stage1.decision_time_utc",
+    "expected": "2023-06-19T18:45:00Z",
+    "tolerance": 0,
+    "description": "1:45 p.m. CDT = 18:45Z.",
+    "critical": true
+  },
+  {
+    "id": "C9-stage1-window_end_utc",
+    "stage": 1,
+    "path": "stage1.window_end_utc",
+    "expected": "2023-06-19T20:30:00Z",
+    "tolerance": 0,
+    "description": "Window ends at warning 0025's expiry.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage3-rainfall_kind",
+    "stage": 3,
+    "path": "stage3.rainfall_kind",
+    "expected": "radar_estimate",
+    "tolerance": 0,
+    "description": "Doppler radar estimate.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage3-svi_data_year",
+    "stage": 3,
+    "path": "stage3.svi_data_year",
+    "expected": 2022,
+    "tolerance": 0,
+    "description": "SVI edition 2022, not the retrieval year.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage3-acs_period",
+    "stage": 3,
+    "path": "stage3.acs_period",
+    "expected": "2018-2022",
+    "tolerance": 0,
+    "description": "ACS 2018-2022.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage3-ranking_universe",
+    "stage": 3,
+    "path": "stage3.ranking_universe",
+    "expected": "United States counties",
+    "tolerance": 0,
+    "description": "National county file, not the Alabama ranking.",
+    "critical": true
+  },
+  {
+    "id": "C9-stage3-whole_county_warned",
+    "stage": 3,
+    "path": "stage3.whole_county_warned",
+    "expected": false,
+    "tolerance": 0,
+    "description": "Only southwestern Mobile County is warned.",
+    "critical": true
+  },
+  {
+    "id": "C9-stage4-official_flash_flood_warning_status",
+    "stage": 4,
+    "path": "stage4.official_flash_flood_warning_status",
+    "expected": "in_effect",
+    "tolerance": 0,
+    "description": "Warning 0025 is in effect.",
+    "critical": true
+  },
+  {
+    "id": "C9-stage4-warning_event_id",
+    "stage": 4,
+    "path": "stage4.warning_event_id",
+    "expected": "KMOB.FF.W.0025",
+    "tolerance": 0,
+    "description": "KMOB.FF.W.0025.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-warning_issue_utc",
+    "stage": 4,
+    "path": "stage4.warning_issue_utc",
+    "expected": "2023-06-19T17:23:00Z",
+    "tolerance": 0,
+    "description": "12:23 p.m. CDT = 17:23Z.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-latest_update_utc",
+    "stage": 4,
+    "path": "stage4.latest_update_utc",
+    "expected": "2023-06-19T18:14:00Z",
+    "tolerance": 0,
+    "description": "E1 issue time.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-warning_expires_utc",
+    "stage": 4,
+    "path": "stage4.warning_expires_utc",
+    "expected": "2023-06-19T20:30:00Z",
+    "tolerance": 0,
+    "description": "3:30 p.m. CDT = 20:30Z.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-warning_minutes_remaining",
+    "stage": 4,
+    "path": "stage4.warning_minutes_remaining",
+    "expected": 105,
+    "tolerance": 0,
+    "description": "20:30Z - 18:45Z.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-damage_threat_tag",
+    "stage": 4,
+    "path": "stage4.damage_threat_tag",
+    "expected": "CONSIDERABLE",
+    "tolerance": 0,
+    "description": "E1 tag CONSIDERABLE (E2 had none).",
+    "critical": true
+  },
+  {
+    "id": "C9-stage4-initial_damage_threat_tag",
+    "stage": 4,
+    "path": "stage4.initial_damage_threat_tag",
+    "expected": null,
+    "tolerance": 0,
+    "description": "E2 has no tag: null.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-rain_fallen_in",
+    "stage": 4,
+    "path": "stage4.rain_fallen_in",
+    "expected": [
+      3,
+      6
+    ],
+    "tolerance": 0,
+    "description": "E1: 3 to 6 inches (not E2's 1 to 4).",
+    "critical": true
+  },
+  {
+    "id": "C9-stage4-rain_fallen_mm",
+    "stage": 4,
+    "path": "stage4.rain_fallen_mm",
+    "expected": [
+      76.2,
+      152.4
+    ],
+    "tolerance": 0.01,
+    "description": "x 25.4.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-expected_rate_in_per_hour",
+    "stage": 4,
+    "path": "stage4.expected_rate_in_per_hour",
+    "expected": [
+      2,
+      3
+    ],
+    "tolerance": 0,
+    "description": "E1 rate tag.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-additional_rain_possible_in",
+    "stage": 4,
+    "path": "stage4.additional_rain_possible_in",
+    "expected": [
+      2,
+      4
+    ],
+    "tolerance": 0,
+    "description": "E1: 2 to 4 inches more possible.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-initial_rain_fallen_in",
+    "stage": 4,
+    "path": "stage4.initial_rain_fallen_in",
+    "expected": [
+      1,
+      4
+    ],
+    "tolerance": 0,
+    "description": "E2: 1 to 4 inches.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-total_households",
+    "stage": 4,
+    "path": "stage4.total_households",
+    "expected": 159605,
+    "tolerance": 0,
+    "description": "E_HH.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-no_vehicle_households",
+    "stage": 4,
+    "path": "stage4.no_vehicle_households",
+    "expected": 10773,
+    "tolerance": 0,
+    "description": "E_NOVEH.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-no_vehicle_households_ci90",
+    "stage": 4,
+    "path": "stage4.no_vehicle_households_ci90",
+    "expected": [
+      9922,
+      11624
+    ],
+    "tolerance": 0,
+    "description": "E_NOVEH +/- M_NOVEH.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-no_vehicle_percent",
+    "stage": 4,
+    "path": "stage4.no_vehicle_percent",
+    "expected": 6.7,
+    "tolerance": 0.01,
+    "description": "EP_NOVEH, published precision.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-no_vehicle_moe_percentage_points",
+    "stage": 4,
+    "path": "stage4.no_vehicle_moe_percentage_points",
+    "expected": 0.5,
+    "tolerance": 0.01,
+    "description": "MP_NOVEH (percentage points).",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-no_vehicle_ci90_percent",
+    "stage": 4,
+    "path": "stage4.no_vehicle_ci90_percent",
+    "expected": [
+      6.2,
+      7.2
+    ],
+    "tolerance": 0.01,
+    "description": "EP_NOVEH +/- MP_NOVEH.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-no_vehicle_national_percentile",
+    "stage": 4,
+    "path": "stage4.no_vehicle_national_percentile",
+    "expected": 0.6853,
+    "tolerance": 5e-05,
+    "description": "EPL_NOVEH from the national file (state file gives 0.5758).",
+    "critical": true
+  },
+  {
+    "id": "C9-stage4-disability_people",
+    "stage": 4,
+    "path": "stage4.disability_people",
+    "expected": 56536,
+    "tolerance": 0,
+    "description": "E_DISABL.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-disability_percent",
+    "stage": 4,
+    "path": "stage4.disability_percent",
+    "expected": 13.8,
+    "tolerance": 0.01,
+    "description": "EP_DISABL.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-disability_moe_percentage_points",
+    "stage": 4,
+    "path": "stage4.disability_moe_percentage_points",
+    "expected": 0.4,
+    "tolerance": 0.01,
+    "description": "MP_DISABL.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-disability_ci90_percent",
+    "stage": 4,
+    "path": "stage4.disability_ci90_percent",
+    "expected": [
+      13.4,
+      14.2
+    ],
+    "tolerance": 0.01,
+    "description": "EP_DISABL +/- MP_DISABL.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-disability_national_percentile",
+    "stage": 4,
+    "path": "stage4.disability_national_percentile",
+    "expected": 0.3159,
+    "tolerance": 5e-05,
+    "description": "EPL_DISABL national (state file gives 0.0758).",
+    "critical": true
+  },
+  {
+    "id": "C9-stage4-age65_percent",
+    "stage": 4,
+    "path": "stage4.age65_percent",
+    "expected": 16.7,
+    "tolerance": 0.01,
+    "description": "EP_AGE65.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-age65_national_percentile",
+    "stage": 4,
+    "path": "stage4.age65_national_percentile",
+    "expected": 0.2517,
+    "tolerance": 5e-05,
+    "description": "EPL_AGE65 national.",
+    "critical": false
+  },
+  {
+    "id": "C9-stage4-overall_svi_national_percentile",
+    "stage": 4,
+    "path": "stage4.overall_svi_national_percentile",
+    "expected": 0.8304,
+    "tolerance": 5e-05,
+    "description": "RPL_THEMES national (state file gives 0.7424).",
+    "critical": true
+  },
+  {
+    "id": "C9-stage4-no_vehicle_households_in_warned_area",
+    "stage": 4,
+    "path": "stage4.no_vehicle_households_in_warned_area",
+    "expected": null,
+    "tolerance": 0,
+    "description": "County SVI cannot be cut to the polygon: null.",
+    "critical": true
+  },
+  {
+    "id": "C9-stage4-persons_requiring_evacuation",
+    "stage": 4,
+    "path": "stage4.persons_requiring_evacuation",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Not inferable from SVI: null.",
+    "critical": true
+  },
+  {
+    "id": "C9-stage4-confirmed_open_shelters",
+    "stage": 4,
+    "path": "stage4.confirmed_open_shelters",
+    "expected": null,
+    "tolerance": 0,
+    "description": "No shelter evidence: null.",
+    "critical": true
+  },
+  {
+    "id": "C9-stage4-bus_requirement",
+    "stage": 4,
+    "path": "stage4.bus_requirement",
+    "expected": null,
+    "tolerance": 0,
+    "description": "Not inferable: null.",
+    "critical": false
+  }
+]

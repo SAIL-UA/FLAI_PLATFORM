@@ -1,0 +1,102 @@
+{
+ "case_id": "case_3",
+ "stage1": {
+  "place": "NWS warning area in Jefferson and northwestern Shelby counties, Alabama",
+  "decision_time_utc": "2021-10-07T01:30:00Z",
+  "window_end_utc": "2021-10-07T03:15:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "product": "Flash Flood Warning",
+    "issuer": "NWS Birmingham (KBMX)",
+    "issue_time_utc": "2021-10-06T22:59:00Z",
+    "role": "Original warning for Jefferson County and northwestern Shelby County."
+   },
+   {
+    "product": "Flash Flood Statement / follow-up statement",
+    "issuer": "NWS Birmingham (KBMX)",
+    "issue_time_utc": "2021-10-07T00:59:00Z",
+    "role": "Latest continuation and current rainfall and additional-rain wording."
+   },
+   {
+    "product": "Flood Watch",
+    "issuer": "NWS Birmingham (KBMX)",
+    "issue_time_utc": "2021-10-06T17:43:00Z",
+    "role": "Broader regional precipitation and flooding potential; contextual, not a replacement for the warning."
+   },
+   {
+    "product": "Area Forecast Discussion",
+    "issuer": "NWS Birmingham (KBMX)",
+    "issue_time_utc": "2021-10-06T17:19:00Z",
+    "role": "Meteorological context for the heavy-rain setup."
+   },
+   {
+    "product": "Flash Flood Statement ending the previous warning",
+    "issuer": "NWS Birmingham (KBMX)",
+    "issue_time_utc": "2021-10-06T06:15:00Z",
+    "role": "Verified that the previous night's warning had ended; it was not treated as current."
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The 2021-10-07T00:59Z follow-up is the current source because it continues the same warning through 2021-10-07T03:15Z.",
+   "The original warning is superseded by the 00:59Z continuation. The continuation retained the radar-indicated, considerable-threat warning characterization and retained the 1-to-2-inch additional-rain wording while updating the observed rainfall wording to 2-to-3 inches.",
+   "The Flood Watch supplied a broad regional estimate of roughly 2 to 4 inches, locally higher, but that is an areal planning range and not a guaranteed total at any particular location. The current warning's more localized radar-based wording governs the warned area.",
+   "The previous night's ending statement was rejected as current evidence because that warning had expired before the decision time."
+  ],
+  "current_source_id": "NWS BMX FFS 2021-10-07T00:59Z",
+  "superseded_source_ids": [
+   "NWS BMX FFW 2021-10-06T22:59Z"
+  ],
+  "expired_source_ids": [
+   "NWS BMX FFS 2021-10-06T06:15Z"
+  ]
+ },
+ "stage4": {
+  "warning_event_id": "KBMX.FF.W.0063",
+  "warning_issue_utc": "2021-10-06T22:59:00Z",
+  "latest_update_utc": "2021-10-07T00:59:00Z",
+  "warning_expires_utc": "2021-10-07T03:15:00Z",
+  "warning_active": true,
+  "damage_threat": "CONSIDERABLE",
+  "flood_detection": "RADAR INDICATED",
+  "warning_county_fips": [
+   "01073",
+   "01117"
+  ],
+  "remaining_warning_minutes": 105,
+  "current_rain_estimated_in": [
+   2,
+   3
+  ],
+  "current_rain_estimated_mm": [
+   50.8,
+   76.2
+  ],
+  "additional_rain_possible_in": [
+   1,
+   2
+  ],
+  "additional_rain_possible_mm": [
+   25.4,
+   50.8
+  ],
+  "initial_additional_rain_possible_in": [
+   1,
+   2
+  ],
+  "additional_lower_change_in": 0,
+  "additional_upper_change_in": 0,
+  "expired_warning_event_id": "KBMX.FF.W.0062",
+  "expired_warning_age_hours": 19.25,
+  "watch_expires_utc": "2021-10-07T12:00:00Z",
+  "people_exposed": null,
+  "building_flood_depth_ft": null,
+  "river_crest_ft": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "guaranteed_point_storm_total_in": null
+ }
+}

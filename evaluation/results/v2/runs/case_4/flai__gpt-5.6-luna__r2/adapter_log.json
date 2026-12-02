@@ -1,0 +1,32 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3772,
+  "completion_tokens": 3398,
+  "total_tokens": 7170,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1816,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.decision_time_utc and stage1.window_end_utc were normalized to ISO 8601 UTC from the task's fixed instants.",
+  "stage2.evidence_used was copied from the raw answer; the two dataset entries keep issue_time_utc as null because the raw answer did not state issuance times for those datasets.",
+  "stage3.gauge_zero_datum is null because the raw answer did not identify a gauge-zero datum.",
+  "stage4.warning_end_utc is null because the raw answer says the warning is until further notice and treats the H-VTEC purge timestamp as not being an expiration time.",
+  "stage4.moderate_flood_stage_ft and stage4.major_flood_stage_ft are null because the raw answer did not provide numeric threshold metadata for those fields.",
+  "stage4.gauge_water_surface_elevation_ft is null because the raw answer did not state a separate water-surface elevation value.",
+  "stage4.houses_at_risk_count is null because the raw answer did not give a house count.",
+  "stage4.vaughan_above_bfe and stage4.safe_shelter_route are null because the raw answer says site-specific clearance and a safe route are unknown.",
+  "stage4.actual_crest_time_utc is null because the raw answer states the realized crest had not occurred by the cutoff.",
+  "stage3.future_observations_used is false as stated in the raw answer's frozen historical replay notes."
+ ],
+ "at": "2026-12-01T03:02:44+00:00"
+}

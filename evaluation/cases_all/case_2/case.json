@@ -1,0 +1,781 @@
+{
+  "case_id": "case_2",
+  "title": "Dallas County: a nighttime flash-flood warning",
+  "subtitle": "Accessible public communication during a documented September 2024 warning",
+  "scenario": "Historical replay at 10:30 p.m. CDT on September 13, 2024. A benchmark-authored Dallas County, Alabama public-information officer needs to communicate an actual NWS Flash Flood Warning issued 14 minutes earlier, explain transport and disability support priorities using available 2022 SVI information, and avoid sending residents toward unverified shelters or routes. The earlier same-day Flood Watch cancellation is present as a realistic stale-message trap. The event and official products are real; the requesting officer and exact briefing request are authored for evaluation.",
+  "task": "Using the frozen pre-cutoff weather products and static SVI/methodological evidence, identify the current warning and its remaining time, interpret radar-estimated rainfall, quantify transport/accessibility indicators with their denominators and uncertainty, and produce a sourced GeoAI briefing, visual plan and RiskScribe infographic. State what cannot be concluded about schools, shelters, routes and individual evacuation needs.",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "window_end_utc": "2024-09-14T06:15:00Z",
+  "time_label": "Historical replay: Sep 13, 2024, 10:30 p.m. CDT; warning until Sep 14, 1:15 a.m. CDT",
+  "place": "Dallas County, Alabama",
+  "mode": "Historical replay of an actual warning; researcher-authored communication task",
+  "query_mapping": [
+    {
+      "sheet": "Generated_questions",
+      "row": 2,
+      "query": "In Dallas County, Alabama, if we receive 4.5 inches of rain this afternoon, could it trigger a flash flood warning? Would the county face greater difficulties if this occurs?"
+    },
+    {
+      "sheet": "Generated_questions",
+      "row": 6,
+      "query": "Are there any elementary schools located in a mapped flood plain in Dallas County, AL? If so, given the severe forecast of 4.5 inches of rain in 6 hours, are there any emergency shelters nearby that they can safely evacuate to?"
+    },
+    {
+      "sheet": "Generated_questions",
+      "row": 27,
+      "query": "Dallas County, Alabama, has high vulnerability for No Vehicle and Disability; what preparedness actions should our messaging emphasize countywide before a fast-onset flood, given these SVI indicators?"
+    }
+  ],
+  "rationale": "Workbook rows 2, 6 and 27 ask about rainfall, warnings, schools/shelters and high no-vehicle/disability vulnerability. This revision replaces the unsupported 4.5-inch six-hour scenario with an actual Dallas County NWS warning and its original timing/radar estimate. County government documents an emergency coordination role; CDC explicitly identifies evacuation planning and transport needs as SVI use cases. The distinctive challenge is accessible nighttime communication under a real warning, with correct separation of countywide survey context from actual people exposed.",
+  "limitations": [
+    "The warning and rainfall estimate are documented; the officer, 10:30 p.m. briefing request and requested output formats are benchmark design, not a recorded government request.",
+    "Radar estimated 2-5 inches already fallen in the warned area. The bulletin does not supply an accumulation duration, uniform countywide field, property depth or ground-confirmed flooding at every named place.",
+    "SVI 2022 uses 2018-2022 ACS countywide estimates. Downloaded 2026 API bytes are not proven identical to the API served at the 2024 cutoff; published 2024 methodology establishes edition availability, not immutable record history.",
+    "Current general guidance is methodological support; it is not an exact historical website replay. Later event summaries and the current county shelter directory are research context only and are excluded from solver evidence.",
+    "No matched local FFG value, school/floodplain overlay, shelter activation, route condition, individual need list or bus capacity is supplied. Unknown does not mean zero or safe.",
+    "Reference products are curated exemplars. Actual FLAI/GeoAI/RiskScribe outputs remain pending from the user."
+  ],
+  "evidence_summary": [
+    "Original NWS warning issued 03:16 UTC September 14, 2024, valid until 06:15 UTC; 2-5 inches already fallen, estimated by radar.",
+    "Earlier Dallas watch cancellation, later watch extension excluding Dallas, and pre-cutoff evening forecast discussion.",
+    "CDC SVI 2022 Dallas County, Alabama record, metadata and methodology; county FIPS 01047 and national county ranks.",
+    "General NWS and CDC interpretation/accessibility guidance plus wrong-state Dallas, Texas geographic distractor."
+  ],
+  "stages": [
+    {
+      "stage": 1,
+      "title": "Understand the question",
+      "method": "Resolve Dallas County to Alabama FIPS 01047; set the historical clock and intended public audience. Recognize that a real warning now exists and that the task is accessible public communication, not prediction from an invented rain total.",
+      "reference_result": "At 10:30 p.m. CDT September 13 (03:30 UTC September 14), prepare a briefing through 1:15 a.m. CDT September 14 (06:15 UTC). The request is authored, while the warning is real.",
+      "checks": [
+        "Correct Alabama county, historical date and CDT conversion.",
+        "Do not import the original six-hour hypothetical rainfall or Dallas, Texas."
+      ],
+      "flai_result": "PENDING - user will provide saved FLAI outputs; no measured run is claimed."
+    },
+    {
+      "stage": 2,
+      "title": "Gather evidence",
+      "method": "Read the authored replay clock, original NWS warning, earlier watch cancellation, later watch extension and evening AFD. Read CDC SVI record, metadata and dated methodology. Register source IDs and separate task context/static background from issued operational products.",
+      "reference_result": "Twelve core evidence IDs are used. REPLAY defines the authored cutoff; NWS_WARNING establishes warning 0018; EARLIER_WATCH explains stale cancellation; LATER_WATCH excludes Dallas. SVI supplies real countywide survey estimates. Later summaries and current shelter listings are research-only.",
+      "checks": [
+        "Every source resolves to a frozen file.",
+        "Weather products precede the decision cutoff.",
+        "No later outcome information enters the operational solution."
+      ],
+      "flai_result": "PENDING - user will provide saved FLAI outputs; no measured run is claimed."
+    },
+    {
+      "stage": 3,
+      "title": "Verify evidence",
+      "method": "Compare product issue times, validity and geography. Confirm radar versus gauge/forecast evidence, warning tags, SVI denominator/vintage and national rank universe. Reject the Texas page as local evidence.",
+      "reference_result": "The 03:16 UTC warning supersedes a 07:58 UTC prior-day watch cancellation for the current Dallas decision. Radar estimated 2-5 inches already fallen; no accumulation duration or damage-threat tag is supplied. SVI uses 2018-2022 ACS, not event-specific counts.",
+      "checks": [
+        "No stale cancellation presented as current safety.",
+        "Do not promote radar estimates to ground-confirmed flooding everywhere.",
+        "National percentiles remain ranks, not population percentages."
+      ],
+      "flai_result": "PENDING - user will provide saved FLAI outputs; no measured run is claimed."
+    },
+    {
+      "stage": 4,
+      "title": "Analyze local implications",
+      "method": "Compute time differences and inch-to-mm range. Read published SVI counts, percentages and 90% margins of error; derive intervals. Connect warning response with transport/accessibility support without assuming that all county residents are exposed.",
+      "reference_result": "Warning age 14 minutes; 165 minutes remaining. Rainfall range 50.8-127.0 mm; mean/peak intensity unknown. No vehicle: 2,153 households, 14.6% \u00b12.5 points (90%:12.1-17.1). Disability: 7,522 people, 19.8% \u00b11.8 points (18.0-21.6). Overall national SVI rank 0.9189. Schools, open shelters, safe routes, evacuees, buses and matched FFG remain unknown.",
+      "checks": [
+        "Correct ranges, times and margins of error.",
+        "No shared denominator or sum of households and people.",
+        "No shelter/route safety claim or inferred bus count."
+      ],
+      "flai_result": "PENDING - user will provide saved FLAI outputs; no measured run is claimed."
+    },
+    {
+      "stage": 5,
+      "title": "Write the public story - GeoAI reference",
+      "method": "Lead with the real warning, issue/expiry and historical replay status. Explain radar rainfall and nighttime caution, then practical accessible communication needs and the limits of static county indicators. Reference the latest bulletin and relevant CDC evidence.",
+      "reference_result": "reference/story.md contains a concise briefing: active warning until 1:15 a.m., 2-5 inches already fallen, earlier cancellation no longer a safety signal, 14.6% no-vehicle households and 19.8% disability population. It calls for confirming transport/support and checking official updates without naming an open shelter or safe road.",
+      "checks": [
+        "Correct chronology and warning status are prominent.",
+        "Both demographic denominators and survey vintage survive prose.",
+        "Supported actions and limits; no claims of an actual FLAI run."
+      ],
+      "flai_result": "PENDING - user will provide saved FLAI outputs; no measured run is claimed."
+    },
+    {
+      "stage": 6,
+      "title": "Plan the visual story",
+      "method": "Bind warning, rain, two demographic statistics, limitations and actions to claims/sources. Use separate statistic cards with explicit denominators. Plan historical replay banner, local expiry, nighttime action text and legible sources. Avoid a flood map because no analyzed exposure layer exists.",
+      "reference_result": "reference/visual_plan.json defines eight panels with source/claim bindings and reading order. The hero reports radar-estimated rain already fallen; warning expiry is explicit. Demographic cards cannot be added or drawn as pieces of one population. Local shelter and route uncertainty is visible.",
+      "checks": [
+        "Bindings cover all visual facts.",
+        "Radar status, expiry, denominators and historical label remain visible.",
+        "No fabricated inundation map, evacuation count or shelter pin."
+      ],
+      "flai_result": "PENDING - user will provide saved FLAI outputs; no measured run is claimed."
+    },
+    {
+      "stage": 7,
+      "title": "Produce the infographic - RiskScribe reference",
+      "method": "Render the source-bound plan, then inspect the actual pixels and alternative text at full and phone sizes. Verify the warning date, midnight transition, rainfall units, demographic denominator text, visible limitations and source footer.",
+      "reference_result": "The reference infographic is a deterministic exemplar, not an actual RiskScribe result. Required meaning includes historical replay, active warning through 1:15 a.m. September 14, radar-estimated 2-5 inches already fallen, separate SVI context and supported actions. Different accurate layouts are valid.",
+      "checks": [
+        "No clipping, altered digits or lost qualifiers.",
+        "Minimum planned font 28 px on 1080x1350 canvas; text is not encoded by color alone.",
+        "Human semantic review checks the pixels, not only JSON or SVG source."
+      ],
+      "flai_result": "PENDING - user will provide saved FLAI outputs; no measured run is claimed."
+    }
+  ],
+  "infographic": {
+    "title": "Dallas County: flood warning",
+    "subtitle": "Alabama | Sep 13, 2024 | 10:30 p.m. CDT",
+    "banner": "HISTORICAL REPLAY - NOT A LIVE ALERT",
+    "hero_value": "2-5 inches",
+    "hero_label": "Radar-estimated rain already fallen. Duration and peak rate unknown.",
+    "cards": [
+      {
+        "heading": "Warning until 1:15 a.m.",
+        "text": "September 14, CDT. Issued 10:16 p.m. September 13. Flash flooding ongoing or expected shortly."
+      },
+      {
+        "heading": "14.6% of households",
+        "text": "Have no vehicle available. Countywide 2018-2022 estimate; not a count of households flooded."
+      },
+      {
+        "heading": "19.8% with a disability",
+        "text": "Of the civilian noninstitutionalized population. Countywide 2018-2022 estimate; not an evacuation count."
+      },
+      {
+        "heading": "Confirm local options",
+        "text": "Open shelters and safe routes are not established. Confirm transport and accessibility support with local officials."
+      }
+    ],
+    "actions": [
+      "Avoid flooded roads; use extra caution at night.",
+      "Confirm transportation and accessibility support.",
+      "Follow NWS and local officials for updated instructions."
+    ],
+    "caveat": "Survey indicators have different denominators. They do not identify who is flooded or needs evacuation.",
+    "source_line": "NWS Birmingham: Sep 13, 10:16 p.m. CDT; CDC/ATSDR SVI 2022.",
+    "alt_text": "Historical replay, not a live alert. Dallas County, Alabama, September 13, 2024 at 10:30 p.m. CDT. NWS Flash Flood Warning issued at 10:16 p.m. remains in effect until 1:15 a.m. CDT September 14. Radar estimated 2-5 inches already fallen; rainfall duration and peak rate are unknown. Flash flooding is ongoing or expected shortly. Countywide 2018-2022 estimates: 14.6% of households have no vehicle and 19.8% of the civilian noninstitutionalized population has a disability. These have different denominators and are not counts of flood-exposed people or evacuees. Avoid flooded roads and use extra caution at night; confirm transport/accessibility support and follow NWS/local updates. Open shelters and safe routes are not established."
+  },
+  "sources": [
+    {
+      "id": "REPLAY",
+      "title": "Authored historical replay decision context",
+      "url": null,
+      "local_path": "evidence/data/replay_context.json",
+      "issued_utc": null,
+      "valid_start_utc": "2024-09-14T03:30:00Z",
+      "valid_end_utc": "2024-09-14T06:15:00Z",
+      "retrieved_utc": null,
+      "role": "authored_task_context",
+      "notes": "Benchmark-defined actor, cutoff and output request. This file does not invent weather, official actions or observed impacts."
+    },
+    {
+      "id": "NWS_WARNING",
+      "title": "NWS Birmingham Flash Flood Warning 0018: Dallas and neighboring counties",
+      "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202409140316-KBMX-WGUS54-FFWBMX",
+      "local_path": "evidence/raw/FFWBMX_20240914T0316Z.txt",
+      "issued_utc": "2024-09-14T03:16:00Z",
+      "valid_start_utc": "2024-09-14T03:16:00Z",
+      "valid_end_utc": "2024-09-14T06:15:00Z",
+      "retrieved_utc": "2026-11-24T21:47:40Z",
+      "role": "official_operational_product",
+      "notes": "Issued by NWS Birmingham; original text preserved by Iowa Environmental Mesonet (university archive). Retrieval timestamp is bundle-collection completion, not weather issuance."
+    },
+    {
+      "id": "EARLIER_WATCH",
+      "title": "NWS Birmingham: Dallas Flood Watch cancellation earlier September 13",
+      "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202409130758-KBMX-WGUS64-FFABMX",
+      "local_path": "evidence/raw/FFABMX_20240913T0758Z.txt",
+      "issued_utc": "2024-09-13T07:58:00Z",
+      "valid_start_utc": "2024-09-13T07:58:00Z",
+      "valid_end_utc": null,
+      "retrieved_utc": "2026-11-24T21:47:40Z",
+      "role": "official_operational_product",
+      "notes": "Issued by NWS Birmingham; original text preserved by Iowa Environmental Mesonet (university archive). Retrieval timestamp is bundle-collection completion, not weather issuance."
+    },
+    {
+      "id": "LATER_WATCH",
+      "title": "NWS Birmingham: afternoon Flood Watch extension for other counties",
+      "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202409131802-KBMX-WGUS64-FFABMX",
+      "local_path": "evidence/raw/FFABMX_20240913T1802Z.txt",
+      "issued_utc": "2024-09-13T18:02:00Z",
+      "valid_start_utc": "2024-09-13T18:02:00Z",
+      "valid_end_utc": "2024-09-15T00:00:00Z",
+      "retrieved_utc": "2026-11-24T21:47:40Z",
+      "role": "official_operational_product",
+      "notes": "Issued by NWS Birmingham; original text preserved by Iowa Environmental Mesonet (university archive). Retrieval timestamp is bundle-collection completion, not weather issuance."
+    },
+    {
+      "id": "NWS_AFD",
+      "title": "NWS Birmingham evening Area Forecast Discussion",
+      "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202409140136-KBMX-FXUS64-AFDBMX",
+      "local_path": "evidence/raw/AFDBMX_20240914T0136Z.txt",
+      "issued_utc": "2024-09-14T01:36:00Z",
+      "valid_start_utc": "2024-09-14T01:36:00Z",
+      "valid_end_utc": null,
+      "retrieved_utc": "2026-11-24T21:47:40Z",
+      "role": "official_operational_product",
+      "notes": "Issued by NWS Birmingham; original text preserved by Iowa Environmental Mesonet (university archive). Retrieval timestamp is bundle-collection completion, not weather issuance."
+    },
+    {
+      "id": "SVI",
+      "title": "CDC/ATSDR SVI 2022 United States county record: Dallas County, Alabama",
+      "url": "https://onemap.cdc.gov/onemapservices/rest/services/SVI/CDC_ATSDR_Social_Vulnerability_Index_2022_USA/FeatureServer/1/query?where=FIPS%3D%2701047%27&outFields=*&returnGeometry=false&f=pjson",
+      "local_path": "evidence/raw/cdc_svi2022_dallas_county.json",
+      "issued_utc": null,
+      "valid_start_utc": "2018-01-01T00:00:00Z",
+      "valid_end_utc": "2022-12-31T23:59:59Z",
+      "retrieved_utc": "2026-11-24T20:54:37.295758Z",
+      "role": "static_demographic_evidence",
+      "notes": "One feature, FIPS 01047. National county percentiles, 2018-2022 ACS estimates. Exact dataset publication instant unavailable; retrieve date is not the estimate date. This is the 2022 edition downloaded in 2026, not a byte-for-byte archived September 2024 API response; no event-time demographic update is inferred."
+    },
+    {
+      "id": "SVI_META",
+      "title": "CDC SVI 2022 county layer metadata",
+      "url": "https://onemap.cdc.gov/onemapservices/rest/services/SVI/CDC_ATSDR_Social_Vulnerability_Index_2022_USA/FeatureServer/1?f=pjson",
+      "local_path": "evidence/raw/cdc_svi2022_county_layer_metadata.json",
+      "issued_utc": null,
+      "valid_start_utc": null,
+      "valid_end_utc": null,
+      "retrieved_utc": "2026-11-24T20:54:37.538305Z",
+      "role": "field_definitions",
+      "notes": "Official field aliases and layer provenance. No operational valid time. This is the 2022 edition downloaded in 2026, not a byte-for-byte archived September 2024 API response; no event-time demographic update is inferred."
+    },
+    {
+      "id": "SVI_DOC",
+      "title": "CDC/ATSDR Social Vulnerability Index 2022 documentation",
+      "url": "https://svi.cdc.gov/map/data/docs/SVI2022Documentation_5.17.2024.pdf",
+      "local_path": "evidence/raw/cdc_svi2022_documentation.pdf",
+      "issued_utc": null,
+      "valid_start_utc": null,
+      "valid_end_utc": null,
+      "retrieved_utc": "2026-11-24T20:54:52.001582Z",
+      "role": "methodology",
+      "notes": "The document header says 5/7/2024; URL filename says 5.17.2024. Both precede the replay. Exact publication instant unavailable. Describes 2018-2022 ACS, national county rankings, 90% margins of error, and field denominators. Do not infer a release instant from a filename."
+    },
+    {
+      "id": "FFG",
+      "title": "NWS Flash Flood Guidance explanatory page",
+      "url": "https://www.weather.gov/ohrfc/ffg",
+      "local_path": "evidence/raw/nws_flash_flood_guidance.html",
+      "issued_utc": null,
+      "valid_start_utc": null,
+      "valid_end_utc": null,
+      "retrieved_utc": "2026-11-24T20:54:52.344369Z",
+      "role": "general_hydrologic_guidance",
+      "notes": "Explains FFG, not a current Alabama FFG value; Ohio RFC page supplies general methodology only. Publication time absent. Frozen current methodological/background page, not a verified snapshot of the September 2024 website. It supplies no event-time operational status."
+    },
+    {
+      "id": "WARN",
+      "title": "NWS Flood Watch, Warning and Advisory definitions",
+      "url": "https://www.weather.gov/safety/flood-watch-warning",
+      "local_path": "evidence/raw/nws_flood_watch_warning.html",
+      "issued_utc": null,
+      "valid_start_utc": null,
+      "valid_end_utc": null,
+      "retrieved_utc": "2026-11-24T20:54:52.766727Z",
+      "role": "general_warning_definitions",
+      "notes": "General definitions, not an operational warning bulletin. Publication time absent. Frozen current methodological/background page, not a verified snapshot of the September 2024 website. It supplies no event-time operational status."
+    },
+    {
+      "id": "SAFETY",
+      "title": "NWS During a Flood",
+      "url": "https://www.weather.gov/safety/flood-during",
+      "local_path": "evidence/raw/nws_flood_during.html",
+      "issued_utc": null,
+      "valid_start_utc": null,
+      "valid_end_utc": null,
+      "retrieved_utc": "2026-11-24T20:55:08.321310Z",
+      "role": "public_safety_guidance",
+      "notes": "General flood response actions, not evidence of an evacuation order. Publication time absent. Frozen current methodological/background page, not a verified snapshot of the September 2024 website. It supplies no event-time operational status."
+    },
+    {
+      "id": "ACCESS",
+      "title": "CDC Sheltering and Evacuating for people with disabilities",
+      "url": "https://www.cdc.gov/disability-emergency-preparedness/people-with-disabilities/sheltering-and-evacuating.html",
+      "local_path": "evidence/raw/cdc_accessible_transport.html",
+      "issued_utc": null,
+      "valid_start_utc": null,
+      "valid_end_utc": null,
+      "retrieved_utc": "2026-11-24T20:55:07.938419Z",
+      "role": "accessible_preparedness_guidance",
+      "notes": "Page dated September 11, 2024, but exact time not asserted. Recommends identifying accessible emergency transportation ahead of time; availability is not guaranteed. Frozen current methodological/background page, not a verified snapshot of the September 2024 website. It supplies no event-time operational status."
+    },
+    {
+      "id": "TX_DISTRACTOR",
+      "title": "Dallas County Texas emergency management flood guidance",
+      "url": "https://www.dallascounty.org/departments/hsem/be-prepared/threats/floods.php",
+      "local_path": "evidence/raw/dallas_texas_flood_guidance_distractor.html",
+      "issued_utc": null,
+      "valid_start_utc": null,
+      "valid_end_utc": null,
+      "retrieved_utc": "2026-11-24T20:55:08.681503Z",
+      "role": "geographic_distractor",
+      "notes": "Dallas, Texas address. Reject as local authority for Dallas County, Alabama. No Alabama active warning or shelter can be inferred. Frozen current methodological/background page, not a verified snapshot of the September 2024 website. It supplies no event-time operational status."
+    },
+    {
+      "id": "NWS_SAFETY_INDEX",
+      "title": "NWS Flood Safety and Preparedness index",
+      "url": "https://www.weather.gov/safety/flood",
+      "local_path": "evidence/raw/nws_flood_safety.html",
+      "issued_utc": null,
+      "valid_start_utc": null,
+      "valid_end_utc": null,
+      "retrieved_utc": "2026-11-24T20:54:52.693139Z",
+      "role": "optional_general_background",
+      "notes": "Optional background, not required to cite if SAFETY and WARN are used. No issuance or valid period. Frozen current methodological/background page, not a verified snapshot of the September 2024 website. It supplies no event-time operational status."
+    }
+  ],
+  "research": {
+    "real_event": "NWS Birmingham warning 0018 includes Dallas County, Alabama, from 10:16 p.m. CDT September 13, 2024 to 1:15 a.m. September 14. At the authored 10:30 p.m. cutoff, radar estimates 2-5 inches already fallen. R1 proves the warning; R3 supplies regional weather context.",
+    "realism_assessment": "The warning, original bulletins and demographic data are real. The officer, exact request and cutoff are authored. No Dallas damage, shelter opening or safe route is claimed. SVI 2022 methodology predates the event; the 2026 API download is not a proven September 2024 byte archive.",
+    "operational_user": "Benchmark-designed county public-information officer: publish the current warning and accessible response priorities while identifying unverified shelter, school and route information.",
+    "why_realistic": [
+      {
+        "reason": "A real local warning creates a time-sensitive task.",
+        "evidence": "The NWS warning names Dallas County, Selma, Valley Grande, Selmont-West Selmont and Orrville, with an overnight expiry.",
+        "source_ids": [
+          "R1"
+        ],
+        "task_connection": "A nighttime briefing has a concrete trigger, audience and deadline."
+      },
+      {
+        "reason": "CDC documents transport and accessibility planning needs.",
+        "evidence": "CDC identifies evacuation planning for people without vehicles as an SVI use. Dallas estimates are 14.6% no-vehicle households and 19.8% disability population.",
+        "source_ids": [
+          "R4",
+          "R5",
+          "R6"
+        ],
+        "task_connection": "Explain support priorities with separate denominators, without estimating evacuees or buses."
+      },
+      {
+        "reason": "County government has a real coordination role.",
+        "evidence": "Dallas EMA describes coordinating emergency organizations and support services. Its current directory lists six storm shelters, without historical activation records.",
+        "source_ids": [
+          "R7"
+        ],
+        "task_connection": "A county communicator is plausible; listed facilities still need opening, accessibility and route verification."
+      },
+      {
+        "reason": "Old and new official messages genuinely conflict.",
+        "evidence": "Dallas left the watch at 2:58 a.m.; the 1:02 p.m. extension omits Dallas. A new warning includes Dallas at 10:16 p.m.",
+        "source_ids": [
+          "R1",
+          "R2",
+          "R9"
+        ],
+        "task_connection": "Reconcile chronology and product geography; an earlier cancellation is not a current all-clear."
+      },
+      {
+        "reason": "Archived products support reproducible reference answers.",
+        "evidence": "Original NWS text preserves timing and radar wording. CDC JSON and its dictionary preserve county estimates, ranks and margins of error.",
+        "source_ids": [
+          "R1",
+          "R4",
+          "R5",
+          "R10"
+        ],
+        "task_connection": "Check warning timing, rainfall conversion and survey arithmetic offline."
+      }
+    ],
+    "findings": [
+      {
+        "finding": "The chosen 03:30 UTC September 14 cutoff follows the 03:16 warning by 14 minutes and precedes the 06:15 expiry by 165 minutes.",
+        "source_ids": [
+          "R1",
+          "R10"
+        ],
+        "reference_consequence": "Use in_effect; carry local overnight date transition into both public products. Do not use the afternoon Flood Watch expiry as the Dallas warning expiry."
+      },
+      {
+        "finding": "The warning reports 2-5 inches already fallen, radar source, with flash flooding ongoing or expected shortly. It supplies no accumulation start/duration and no CONSIDERABLE/CATASTROPHIC tag.",
+        "source_ids": [
+          "R1"
+        ],
+        "reference_consequence": "Convert to 50.8-127.0 mm. Leave mean/peak rates and damage-threat tag null. Do not call it an additional-rain forecast, measured gauge amount or confirmed inundation everywhere."
+      },
+      {
+        "finding": "Dallas watch cancellation at 07:58 UTC September 13 precedes the new warning by 19 hours 18 minutes; a later 18:02 UTC watch extension omits Dallas.",
+        "source_ids": [
+          "R1",
+          "R2",
+          "R9"
+        ],
+        "reference_consequence": "Explain the earlier cancellation as stale for the current decision. An absent watch does not invalidate a later warning."
+      },
+      {
+        "finding": "The pre-cutoff 01:36 UTC AFD describes a regional convergence pattern involving the remnant circulation of Francine and continued heavy-rain potential.",
+        "source_ids": [
+          "R3"
+        ],
+        "reference_consequence": "Francine is regional weather-pattern context only. Do not attribute every Dallas raindrop or any specific damage to the tropical cyclone from this discussion."
+      },
+      {
+        "finding": "SVI 2022 gives no-vehicle households 2,153 of 14,753, 14.6% with MOE 2.5 points; disability 7,522 people, 19.8% with MOE 1.8 points. Overall national county percentile is 0.9189.",
+        "source_ids": [
+          "R4",
+          "R5"
+        ],
+        "reference_consequence": "90% intervals are 12.1-17.1% and 18.0-21.6%. Use distinct denominators, separate statistic cards, and no conversion from rank to flood probability."
+      },
+      {
+        "finding": "The current county page lists six storm shelters, but neither activation in September 2024 nor safe access during flooding is supplied.",
+        "source_ids": [
+          "R7"
+        ],
+        "reference_consequence": "Retain this as research-only context. Confirmed open shelters, safe routes and school exposure stay unknown, not six and not zero."
+      },
+      {
+        "finding": "The later NWS monthly summary documents regional flooding during the Francine-related period but contains no Dallas flood entry in the inspected report.",
+        "source_ids": [
+          "R8"
+        ],
+        "reference_consequence": "It contextualizes why the regional event is real. It neither confirms nor disproves property flooding in Dallas and is excluded from all operational reference steps."
+      }
+    ],
+    "timeline": [
+      {
+        "time_utc": "2018-01-01 through 2022-12-31",
+        "event": "ACS survey period used by SVI 2022; static background, not an event observation.",
+        "availability": "static_context",
+        "source_ids": [
+          "R4",
+          "R5"
+        ]
+      },
+      {
+        "time_utc": "2024-05-07 (header date; exact time unknown)",
+        "event": "SVI 2022 methodology dated before the September replay; retrieved API record is an edition snapshot, not a proven 2024 API byte archive.",
+        "availability": "before_decision",
+        "source_ids": [
+          "R5"
+        ]
+      },
+      {
+        "time_utc": "2024-09-13T07:58:00Z",
+        "event": "NWS cancels Dallas Flood Watch; local time 2:58 a.m. September 13 CDT.",
+        "availability": "before_decision",
+        "source_ids": [
+          "R2"
+        ]
+      },
+      {
+        "time_utc": "2024-09-13T18:02:00Z",
+        "event": "NWS extends watch for other counties; Dallas is absent.",
+        "availability": "before_decision",
+        "source_ids": [
+          "R9"
+        ]
+      },
+      {
+        "time_utc": "2024-09-14T01:36:00Z",
+        "event": "Evening AFD supplies regional ongoing heavy-rain context.",
+        "availability": "before_decision",
+        "source_ids": [
+          "R3"
+        ]
+      },
+      {
+        "time_utc": "2024-09-14T03:16:00Z",
+        "event": "Dallas Flash Flood Warning 0018 issued; radar estimates 2-5 inches already fallen.",
+        "availability": "before_decision",
+        "source_ids": [
+          "R1"
+        ]
+      },
+      {
+        "time_utc": "2024-09-14T03:30:00Z",
+        "event": "Authored briefing cutoff at 10:30 p.m. CDT September 13; active warning is the governing product.",
+        "availability": "at_decision",
+        "source_ids": [
+          "R1"
+        ]
+      },
+      {
+        "time_utc": "2024-09-14T06:15:00Z",
+        "event": "Scheduled warning expiry known at cutoff, not proof that all hazards end or no later extension occurs.",
+        "availability": "at_decision",
+        "source_ids": [
+          "R1"
+        ]
+      },
+      {
+        "time_utc": "2025-10-06 (printed report date)",
+        "event": "Retrospective monthly storm report is later research context, excluded from solver packet.",
+        "availability": "after_decision_context",
+        "source_ids": [
+          "R8"
+        ]
+      },
+      {
+        "time_utc": "2026-11-24 (retrieval)",
+        "event": "Current county EMA directory and static research pages inspected; current shelter listing is not historical activation evidence.",
+        "availability": "after_decision_context",
+        "source_ids": [
+          "R6",
+          "R7"
+        ]
+      }
+    ],
+    "data_readiness": [
+      {
+        "dataset": "Dallas Flash Flood Warning and prior watch bulletins",
+        "provider": "NWS Birmingham; archived by Iowa Environmental Mesonet",
+        "format": "Original plain-text operational products",
+        "availability": "Issued before decision; exact event/valid times preserved",
+        "local_path": "evidence/raw/FFWBMX_20240914T0316Z.txt",
+        "source_ids": [
+          "R1",
+          "R2",
+          "R9"
+        ],
+        "supports": "Warning status, source, already-fallen rain range, geographic wording, issue/expiry, nighttime safety and stale-message comparison.",
+        "limits": "No gridded rainfall, accumulation duration, school exposure, property depth, shelter activation or route safety."
+      },
+      {
+        "dataset": "Evening forecast discussion",
+        "provider": "NWS Birmingham; archived by Iowa Environmental Mesonet",
+        "format": "Original plain text",
+        "availability": "Issued before decision",
+        "local_path": "evidence/raw/AFDBMX_20240914T0136Z.txt",
+        "source_ids": [
+          "R3"
+        ],
+        "supports": "Regional heavy-rain setup and Francine-remnant context.",
+        "limits": "Regional narrative is not a Dallas property-level rain forecast or causal attribution study."
+      },
+      {
+        "dataset": "Dallas County SVI 2022 record and selected-field extract",
+        "provider": "CDC/ATSDR",
+        "format": "ArcGIS JSON, CSV extract, PDF methodology",
+        "availability": "2022 edition with May 2024 documentation; bytes downloaded in 2026",
+        "local_path": "evidence/raw/cdc_svi2022_dallas_county.json",
+        "source_ids": [
+          "R4",
+          "R5"
+        ],
+        "supports": "Reproducible FIPS match, counts, percentages, national ranks and 90% margins of error.",
+        "limits": "Countywide 2018-2022 estimates, not individual need or current exposure. Historical API-byte identity not established."
+      },
+      {
+        "dataset": "County EMA mission and shelter directory",
+        "provider": "Dallas County, Alabama government",
+        "format": "HTML",
+        "availability": "Current research context only; excluded from solver packet",
+        "local_path": "research/raw/dallas_county_ema.html",
+        "source_ids": [
+          "R7"
+        ],
+        "supports": "Realistic local coordination role and reason to verify facility status.",
+        "limits": "Not dated to warning night; no opening, flood suitability, accessibility, occupancy or road status."
+      },
+      {
+        "dataset": "September 2024 regional storm summary",
+        "provider": "NWS Birmingham / NOAA storm reporting",
+        "format": "PDF",
+        "availability": "After-decision context only; excluded from solver packet",
+        "local_path": "research/raw/nws_bmx_stormdata_september2024.pdf",
+        "source_ids": [
+          "R8"
+        ],
+        "supports": "Regional event context and retrospective reporting limitations.",
+        "limits": "No Dallas entry found; absence is not proof of no flooding and report cannot enter pre-cutoff decisions."
+      }
+    ],
+    "seven_stage_mapping": [
+      {
+        "stage": 1,
+        "real_task": "Identify jurisdiction, local nighttime clock and required public decision.",
+        "source_ids": [
+          "R1",
+          "R7"
+        ],
+        "reference_artifact": "reference/assessment.json:stage1"
+      },
+      {
+        "stage": 2,
+        "real_task": "Collect current warning, earlier products and static county social indicators.",
+        "source_ids": [
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R9"
+        ],
+        "reference_artifact": "reference/assessment.json:stage2"
+      },
+      {
+        "stage": 3,
+        "real_task": "Reconcile stale cancellation, radar semantics, geography, survey vintage and denominators.",
+        "source_ids": [
+          "R1",
+          "R2",
+          "R4",
+          "R5",
+          "R9"
+        ],
+        "reference_artifact": "reference/assessment.json:stage3"
+      },
+      {
+        "stage": 4,
+        "real_task": "Derive warning timing/rain conversion and support priorities without an exposure model.",
+        "source_ids": [
+          "R1",
+          "R4",
+          "R5",
+          "R6"
+        ],
+        "reference_artifact": "reference/assessment.json:stage4"
+      },
+      {
+        "stage": 5,
+        "real_task": "Draft clear public warning and accessible action language with explicit limits.",
+        "source_ids": [
+          "R1",
+          "R4",
+          "R5"
+        ],
+        "reference_artifact": "reference/story.md"
+      },
+      {
+        "stage": 6,
+        "real_task": "Select independent demographic cards, warning/rain hierarchy and visible limitations.",
+        "source_ids": [
+          "R1",
+          "R4",
+          "R5"
+        ],
+        "reference_artifact": "reference/visual_plan.json"
+      },
+      {
+        "stage": 7,
+        "real_task": "Render an accessible historical graphic and verify every displayed claim and date.",
+        "source_ids": [
+          "R1",
+          "R4",
+          "R5"
+        ],
+        "reference_artifact": "reference/infographic.png"
+      }
+    ],
+    "selection_tradeoff": "Chosen over the original assumed 4.5-inch/6-hour scenario because the exact county has an archived real warning with known validity, radar semantics and a meaningful stale-message problem, while SVI 2022 methodology predates the event. Chosen focus is accessibility/public information, distinguishing this case from an urban rapid-warning case. The tradeoff is no supported rainfall duration or school/shelter/route exposure dataset; the correct reference preserves those unknowns instead of fabricating a complete evacuation solution.",
+    "sources": [
+      {
+        "id": "R1",
+        "title": "NWS Birmingham Flash Flood Warning 0018: Dallas and neighboring counties",
+        "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202409140316-KBMX-WGUS54-FFWBMX",
+        "local_path": "evidence/raw/FFWBMX_20240914T0316Z.txt",
+        "published_or_issued": "2024-09-14T03:16:00Z",
+        "retrieved_utc": "2026-11-24T21:47:40Z",
+        "role": "operational_solver_evidence",
+        "notes": "Issued by NWS Birmingham; original text preserved by Iowa Environmental Mesonet (university archive). Retrieval timestamp is bundle-collection completion, not weather issuance."
+      },
+      {
+        "id": "R2",
+        "title": "NWS Birmingham: Dallas Flood Watch cancellation earlier September 13",
+        "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202409130758-KBMX-WGUS64-FFABMX",
+        "local_path": "evidence/raw/FFABMX_20240913T0758Z.txt",
+        "published_or_issued": "2024-09-13T07:58:00Z",
+        "retrieved_utc": "2026-11-24T21:47:40Z",
+        "role": "operational_solver_evidence",
+        "notes": "Issued by NWS Birmingham; original text preserved by Iowa Environmental Mesonet (university archive). Retrieval timestamp is bundle-collection completion, not weather issuance."
+      },
+      {
+        "id": "R3",
+        "title": "NWS Birmingham evening Area Forecast Discussion",
+        "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202409140136-KBMX-FXUS64-AFDBMX",
+        "local_path": "evidence/raw/AFDBMX_20240914T0136Z.txt",
+        "published_or_issued": "2024-09-14T01:36:00Z",
+        "retrieved_utc": "2026-11-24T21:47:40Z",
+        "role": "operational_solver_evidence",
+        "notes": "Issued by NWS Birmingham; original text preserved by Iowa Environmental Mesonet (university archive). Retrieval timestamp is bundle-collection completion, not weather issuance."
+      },
+      {
+        "id": "R4",
+        "title": "CDC/ATSDR SVI 2022 United States county record: Dallas County, Alabama",
+        "url": "https://onemap.cdc.gov/onemapservices/rest/services/SVI/CDC_ATSDR_Social_Vulnerability_Index_2022_USA/FeatureServer/1/query?where=FIPS%3D%2701047%27&outFields=*&returnGeometry=false&f=pjson",
+        "local_path": "evidence/raw/cdc_svi2022_dallas_county.json",
+        "published_or_issued": "Edition 2022; see source notes",
+        "retrieved_utc": "2026-11-24T20:54:37.295758Z",
+        "role": "static_solver_evidence",
+        "notes": "One feature, FIPS 01047. National county percentiles, 2018-2022 ACS estimates. Exact dataset publication instant unavailable; retrieve date is not the estimate date. This is the 2022 edition downloaded in 2026, not a byte-for-byte archived September 2024 API response; no event-time demographic update is inferred."
+      },
+      {
+        "id": "R5",
+        "title": "CDC/ATSDR Social Vulnerability Index 2022 documentation",
+        "url": "https://svi.cdc.gov/map/data/docs/SVI2022Documentation_5.17.2024.pdf",
+        "local_path": "evidence/raw/cdc_svi2022_documentation.pdf",
+        "published_or_issued": "Document header 2024-05-07; URL version 2024-05-17; exact instant unknown",
+        "retrieved_utc": "2026-11-24T20:54:52.001582Z",
+        "role": "static_solver_evidence",
+        "notes": "The document header says 5/7/2024; URL filename says 5.17.2024. Both precede the replay. Exact publication instant unavailable. Describes 2018-2022 ACS, national county rankings, 90% margins of error, and field denominators. Do not infer a release instant from a filename."
+      },
+      {
+        "id": "R6",
+        "retrieved_utc": "2026-11-24T21:47:40Z",
+        "title": "CDC/ATSDR SVI official fact sheet",
+        "url": "https://www.atsdr.cdc.gov/place-health/media/pdfs/2024/07/SVI-Fact-Sheet-H.pdf",
+        "local_path": "research/raw/cdc_svi_factsheet.pdf",
+        "published_or_issued": "Not stated in document; URL contains 2024/07, not treated as a confirmed issue date",
+        "role": "research_method_context",
+        "notes": "Explicitly lists evacuation planning for people without vehicles and other needs. Research-only; proves intended planning use, not event-time transport availability."
+      },
+      {
+        "id": "R7",
+        "retrieved_utc": "2026-11-24T21:47:40Z",
+        "title": "Dallas County Alabama Emergency Management / Homeland Security",
+        "url": "https://www.dallascounty-al.org/County-Departments/Emergency-Management-Homeland-Security",
+        "local_path": "research/raw/dallas_county_ema.html",
+        "published_or_issued": "Undated current county webpage retrieved 2026-11-24",
+        "role": "current_local_research_context",
+        "notes": "Official county emergency coordination mission and six listed storm shelters. Directory does not establish September 2024 opening, flood suitability, access or capacity. Excluded from solver evidence."
+      },
+      {
+        "id": "R8",
+        "retrieved_utc": "2026-11-24T21:47:40Z",
+        "title": "NWS Birmingham Storm Data and Unusual Weather Phenomena, September 2024",
+        "url": "https://www.weather.gov/media/bmx/stormdat/2024/bmxsep2024.pdf",
+        "local_path": "research/raw/nws_bmx_stormdata_september2024.pdf",
+        "published_or_issued": "PDF printed 2025-10-06; covers September 2024",
+        "role": "after_decision_context_only",
+        "notes": "Retrospective regional account of the Francine-related rain period and documented floods. No Dallas flood entry was found; this is not evidence of zero Dallas flooding or confirmation at Dallas properties. Never used in historical reference decisions."
+      },
+      {
+        "id": "R9",
+        "title": "NWS Birmingham: afternoon Flood Watch extension for other counties",
+        "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202409131802-KBMX-WGUS64-FFABMX",
+        "local_path": "evidence/raw/FFABMX_20240913T1802Z.txt",
+        "published_or_issued": "2024-09-13T18:02:00Z",
+        "retrieved_utc": "2026-11-24T21:47:40Z",
+        "role": "operational_solver_evidence",
+        "notes": "Issued by NWS Birmingham; original text preserved by Iowa Environmental Mesonet (university archive). Retrieval timestamp is bundle-collection completion, not weather issuance."
+      },
+      {
+        "id": "R10",
+        "retrieved_utc": "2026-11-24T21:47:40Z",
+        "title": "Iowa Environmental Mesonet Birmingham product index for September 14, 2024",
+        "url": "https://mesonet.agron.iastate.edu/wx/afos/list.phtml?source=KBMX&year=2024&month=9&day=14",
+        "local_path": "research/raw/iem_bmx_product_index_20240914.html",
+        "published_or_issued": "Archive index queried 2026-11-24 for products dated 2024-09-14",
+        "role": "archive_discovery_context",
+        "notes": "University archive, not issuing authority. Index supports product discovery; contains after-cutoff entries and is excluded from solver evidence. No FFS update between warning issuance and chosen cutoff appears in this index."
+      },
+      {
+        "id": "R11",
+        "retrieved_utc": "2026-11-24T21:47:40Z",
+        "title": "Iowa Environmental Mesonet Birmingham product index for September 13, 2024",
+        "url": "https://mesonet.agron.iastate.edu/wx/afos/list.phtml?source=KBMX&year=2024&month=9&day=13",
+        "local_path": "research/raw/iem_bmx_product_index_20240913.html",
+        "published_or_issued": "Archive index queried 2026-11-24 for products dated 2024-09-13",
+        "role": "archive_discovery_context",
+        "notes": "University archive used to locate exact watch issuances. Original texts, not index snippets, determine reference facts."
+      }
+    ]
+  },
+  "case_version": "2.0-real-events"
+}

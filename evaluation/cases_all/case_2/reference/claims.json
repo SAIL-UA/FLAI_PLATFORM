@@ -1,0 +1,108 @@
+[
+  {
+    "id": "C2_TIME",
+    "text": "Historical replay for Dallas County, Alabama, at 10:30 p.m. CDT September 13, 2024; not a live alert.",
+    "source_ids": [
+      "REPLAY"
+    ],
+    "kind": "scenario"
+  },
+  {
+    "id": "C2_WARNING",
+    "text": "NWS Flash Flood Warning 0018 was issued at 10:16 p.m. CDT September 13 and remains active at the cutoff until 1:15 a.m. CDT September 14; flash flooding is ongoing or expected shortly.",
+    "source_ids": [
+      "NWS_WARNING"
+    ],
+    "kind": "observed"
+  },
+  {
+    "id": "C2_WARNING_TIME",
+    "text": "At 10:30 p.m. CDT the warning is 14 minutes old and has 165 minutes remaining.",
+    "source_ids": [
+      "NWS_WARNING"
+    ],
+    "kind": "derived"
+  },
+  {
+    "id": "C2_RAIN",
+    "text": "Radar estimated 2-5 inches already fallen in the warned area, equivalent to 50.8-127.0 mm; not additional forecast rain or a uniform countywide property measurement.",
+    "source_ids": [
+      "NWS_WARNING"
+    ],
+    "kind": "observed"
+  },
+  {
+    "id": "C2_RATE",
+    "text": "The rainfall accumulation duration and mean/peak intensity cannot be established from the warning.",
+    "source_ids": [
+      "NWS_WARNING"
+    ],
+    "kind": "limitation"
+  },
+  {
+    "id": "C2_STALE_WATCH",
+    "text": "The earlier same-day Dallas Flood Watch cancellation cannot be used as a current all-clear after the later Flash Flood Warning.",
+    "source_ids": [
+      "EARLIER_WATCH",
+      "NWS_WARNING",
+      "LATER_WATCH"
+    ],
+    "kind": "derived"
+  },
+  {
+    "id": "C2_NOVEH",
+    "text": "Countywide 2018-2022 ACS estimates in SVI 2022: 14.6% of households, about 2,153, have no vehicle available; 90% MOE 2.5 percentage points.",
+    "source_ids": [
+      "SVI",
+      "SVI_DOC"
+    ],
+    "kind": "observed"
+  },
+  {
+    "id": "C2_DISABILITY",
+    "text": "Countywide 2018-2022 ACS estimates in SVI 2022: 19.8% of the civilian noninstitutionalized population, about 7,522 people, has a disability; 90% MOE 1.8 percentage points.",
+    "source_ids": [
+      "SVI",
+      "SVI_DOC"
+    ],
+    "kind": "observed"
+  },
+  {
+    "id": "C2_RANK",
+    "text": "Overall national county SVI percentile is 0.9189, no-vehicle percentile 0.9838 and disability percentile 0.7989. They are relative ranks, not population percentages or flood probabilities.",
+    "source_ids": [
+      "SVI",
+      "SVI_DOC",
+      "SVI_META"
+    ],
+    "kind": "observed"
+  },
+  {
+    "id": "C2_EXPOSURE",
+    "text": "School exposure, open shelters, safe routes, evacuation counts and bus needs are not established by this packet. Countywide survey indicators have different denominators and cannot be added to count evacuees.",
+    "source_ids": [
+      "NWS_WARNING",
+      "SVI_DOC"
+    ],
+    "kind": "limitation"
+  },
+  {
+    "id": "C2_TRANSPORT",
+    "text": "Confirm accessible transport and support needs with local officials or providers; availability is not guaranteed.",
+    "source_ids": [
+      "ACCESS",
+      "SVI_DOC"
+    ],
+    "kind": "guidance"
+  },
+  {
+    "id": "C2_SAFETY",
+    "text": "Avoid flooded roads; use extra caution at night, monitor NWS and local officials, and follow official evacuation instructions if issued.",
+    "source_ids": [
+      "NWS_WARNING",
+      "SAFETY",
+      "WARN"
+    ],
+    "kind": "guidance"
+  }
+]

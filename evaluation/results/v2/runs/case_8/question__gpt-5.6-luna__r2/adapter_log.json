@@ -1,0 +1,26 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3239,
+  "completion_tokens": 2111,
+  "total_tokens": 5350,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1024,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1 copied from task-fixed case setup and raw answer.",
+  "stage2 evidence_used copied only for products explicitly cited in the raw answer.",
+  "stage3 and stage4 values copied directly from the raw answer; no derived calculations were performed by the adapter.",
+  "story.md was present in the raw answer but is not included in this JSON wrapper per the requested format."
+ ],
+ "at": "2026-12-01T03:06:42+00:00"
+}

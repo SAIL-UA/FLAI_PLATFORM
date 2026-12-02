@@ -1,0 +1,11 @@
+# Historical GeoAI Briefing: Dallas County Flash Flood Warning
+
+**Historical status:** At **10:30 p.m. CDT on Friday, September 13, 2024**, Dallas County was under an active National Weather Service **Flash Flood Warning, event 0018**. The warning was issued at **10:16 p.m. CDT** and was scheduled to expire at **1:15 a.m. CDT on September 14**. Expiration was the product’s scheduled end—not confirmation that flooding had ended.
+
+The warning was **radar indicated**. NWS reported that thunderstorms had produced approximately **2 to 5 inches of rain**, equivalent to **50.8 to 127.0 millimeters**, with flash flooding ongoing or expected shortly. This is a radar-based estimate, not a gauge measurement. No accumulation duration was supplied, so a rainfall rate cannot be calculated. The warning specifically identified risks to small creeks and streams, urban areas, highways, streets, underpasses, poor-drainage areas and other low-lying locations.
+
+Dallas County’s **2022 CDC/ATSDR SVI** data, based on **ACS 2018–2022 five-year estimates**, identify transport and accessibility planning needs. There were **2,153 households without a vehicle out of 14,753 occupied housing units**, or **14.6% ± 2.5 percentage points**—a calculated 90% interval of **12.1%–17.1%**. The no-vehicle national county percentile rank was **0.9838**. The disability estimate was **7,522 people**, or **19.8% ± 1.8 points** of the civilian noninstitutionalized population denominator—not total population; the interval was **18.0%–21.6%**.
+
+Prioritize accessible transportation coordination, two-way accessible alerts, assistance for people with mobility or communication needs, and confirmation of shelter accessibility. The data do not establish open shelters, safe routes, buses required or evacuation totals. Avoid flooded roads, use extra caution at night, follow official evacuation instructions and monitor NWS and local emergency-management updates.
+
+**Sources:** NWS Birmingham Flash Flood Warning 0018; CDC/ATSDR SVI 2022; CDC accessible evacuation guidance.

@@ -1,0 +1,31 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 4427,
+  "completion_tokens": 3650,
+  "total_tokens": 8077,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1375,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1 values copied from the task and raw answer.",
+  "stage2.evidence_used copied from the raw answer; products not mentioned in the raw answer would have been null/omitted, but all listed here were explicitly cited.",
+  "stage3.newest_product_* mapped from the raw answer's description of KMOB.FF.W.0031 as the newest overlapping flash-flood product.",
+  "stage3.expired_emergency_* mapped from the raw answer's description of KMOB.FF.W.0028 as the earlier emergency that had ended before decision time.",
+  "stage3.hours_since_expired_emergency_ended kept as stated in the raw answer.",
+  "stage3.warning_0033_includes_gulf_shores_and_foley is false because the raw answer says KMOB.FF.W.0033 did not list Gulf Shores or Foley.",
+  "stage4.governing_* fields copied from the raw answer's governing warning KMOB.FF.W.0032.",
+  "stage4.rain_already_fallen_min_in is null because the raw answer only stated an upper bound of up to 20 inches already fallen.",
+  "stage4.water_rescue_count, homes_flooded_count, flood_depth_at_homes_ft, confirmed_open_shelters, verified_safe_routes, and guaranteed_storm_total_in are null because the raw answer said no official numeric counts, shelter list, safe-route list, or flood-depth measurement were given."
+ ],
+ "at": "2026-12-01T03:03:58+00:00"
+}

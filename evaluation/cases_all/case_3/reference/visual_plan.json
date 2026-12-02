@@ -1,0 +1,128 @@
+{
+  "case_id": "case_3",
+  "audience": "Residents and travelers in the Birmingham-area warning polygon; used in a historical evaluation exercise",
+  "communication_goal": "Communicate the active warning, estimated versus possible additional rainfall, immediate protective actions and limits without hindsight.",
+  "reading_order": [
+    "context",
+    "warning",
+    "estimated_rain",
+    "possible_rain",
+    "timing",
+    "hazards",
+    "actions",
+    "limits_sources"
+  ],
+  "panels": [
+    {
+      "id": "context",
+      "purpose": "Prevent the historic alert from being mistaken for a current warning.",
+      "encoding": "Prominent text banner and place subtitle",
+      "claim_ids": [
+        "C01"
+      ],
+      "source_ids": [
+        "NWS_FFS_CURRENT",
+        "NWS_FFW_INITIAL"
+      ],
+      "text": "HISTORICAL REPLAY - OCTOBER 6, 2021; Jefferson and northwestern Shelby warning area"
+    },
+    {
+      "id": "warning",
+      "purpose": "Show the strongest supported active warning category.",
+      "encoding": "Large text with semantic label; no color-only meaning",
+      "claim_ids": [
+        "C02"
+      ],
+      "source_ids": [
+        "NWS_FFS_CURRENT"
+      ],
+      "text": "CONSIDERABLE Flash Flood Warning at 8:30 p.m. CDT"
+    },
+    {
+      "id": "estimated_rain",
+      "purpose": "Separate already-fallen radar estimate from future rainfall.",
+      "encoding": "Labeled numeric card; not a flood-depth illustration",
+      "claim_ids": [
+        "C03"
+      ],
+      "source_ids": [
+        "NWS_FFS_CURRENT"
+      ],
+      "text": "3-5 in, radar-estimated at 8:14 p.m. CDT. An estimate across the warned area, not a measured total at every address."
+    },
+    {
+      "id": "possible_rain",
+      "purpose": "Show additional rainfall uncertainty.",
+      "encoding": "Separate labeled numeric card; do not stack with estimated rainfall",
+      "claim_ids": [
+        "C04"
+      ],
+      "source_ids": [
+        "NWS_FFS_CURRENT"
+      ],
+      "text": "An additional 3-5 in is possible. This is a rainfall forecast, not floodwater depth or a guaranteed total."
+    },
+    {
+      "id": "timing",
+      "purpose": "Anchor alert expiry and update behavior.",
+      "encoding": "Clock/time card with both times explicitly CDT",
+      "claim_ids": [
+        "C05"
+      ],
+      "source_ids": [
+        "NWS_FFS_CURRENT",
+        "NWS_FFW_INITIAL"
+      ],
+      "text": "In effect until 10:15 p.m. CDT. At the 8:30 p.m. briefing, 105 minutes remained. Check for updates sooner."
+    },
+    {
+      "id": "hazards",
+      "purpose": "Explain the local urban and small-stream threat.",
+      "encoding": "Short text card; any optional map uses only supplied polygon",
+      "claim_ids": [
+        "C06",
+        "C12"
+      ],
+      "source_ids": [
+        "NWS_FFS_CURRENT",
+        "NWS_FFW_INITIAL"
+      ],
+      "text": "Creeks, streams, urban streets and underpasses face life-threatening flash flooding. The warning polygon is not a map of actual inundation."
+    },
+    {
+      "id": "actions",
+      "purpose": "Give source-supported protective actions.",
+      "encoding": "Readable text list with optional redundant icons",
+      "claim_ids": [
+        "C07"
+      ],
+      "source_ids": [
+        "NWS_FFS_CURRENT"
+      ],
+      "text": "Move to higher ground if threatened; act quickly. Never drive through flooded roads. Be especially cautious at night."
+    },
+    {
+      "id": "limits_sources",
+      "purpose": "Keep unknowns and provenance in the exported graphic.",
+      "encoding": "Readable footer text",
+      "claim_ids": [
+        "C08"
+      ],
+      "source_ids": [
+        "NWS_FFS_CURRENT",
+        "NWS_AFD",
+        "NWS_WATCH"
+      ],
+      "text": "Open shelters, safe routes and building flood depths are not established by these sources. Source: NWS Birmingham, 8:14 p.m. CDT Oct 6, 2021. Historical exercise; not a current alert."
+    }
+  ],
+  "uncertainty_text": "Open shelters, safe routes and building flood depths are not established by these sources. Rainfall is spatially variable; a warning polygon is not an inundation footprint.",
+  "source_footer": "Source: NWS Birmingham, 8:14 p.m. CDT Oct 6, 2021. Historical exercise; not a current alert.",
+  "alt_text": "Historical replay for October 6, 2021 at 8:30 p.m. CDT in the NWS warning area across Jefferson and northwestern Shelby counties. A CONSIDERABLE Flash Flood Warning lasts until 10:15 p.m. CDT, 105 minutes after this briefing. Radar estimated 3 to 5 inches of rain already fallen at 8:14 p.m.; another 3 to 5 inches was possible. These are rainfall amounts, not flood depths. Small streams and urban streets and underpasses face life-threatening flash flooding. Move to higher ground if threatened, avoid flooded roads, and use extra caution at night. The frozen sources do not establish open shelters, safe routes or property flood depths.",
+  "design": {
+    "width": 1080,
+    "height": 1350,
+    "min_font_px": 28,
+    "color_not_sole_encoding": true
+  }
+}

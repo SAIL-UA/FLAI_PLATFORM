@@ -1,0 +1,33 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3737,
+  "completion_tokens": 2625,
+  "total_tokens": 6362,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1024,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1/place and times: copied from the task-fixed setup and the raw answer.",
+  "stage2/evidence_used: carried over exactly as cited in the raw answer.",
+  "stage3.gauge_id: mapped from the raw answer's gauge identifier DLDA1.",
+  "stage3.warning_event_id: carried over from the raw answer's VTEC event ID KBMX.FL.W.0016.",
+  "stage3.bulletin_age_minutes and observed_age_minutes: copied as stated; no recalculation performed.",
+  "stage3.future_observations_used and impact_statements_are_current_reports: set from the raw answer's explicit claims.",
+  "stage3.window_crosses_dst_change: copied from the raw answer's explicit note about the March 10 DST change.",
+  "stage4.latest/prior values, change, interval, trend, categories, crest and fall-below times: copied from the raw answer as stated.",
+  "stage4.crest_stage_ft and forecast_crest_ft: null because the raw answer did not state numeric crest or forecast crest stages.",
+  "stage4.gauge_water_surface_elevation_ft, cabins_flooded_count, and road_closure_count: null because the raw answer did not state those values.",
+  "stage4.stage_is_property_water_depth: false because the raw answer explicitly says the gauge stage is not water depth at a cabin or other property."
+ ],
+ "at": "2026-12-01T03:05:14+00:00"
+}

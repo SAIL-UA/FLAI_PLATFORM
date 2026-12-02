@@ -1,0 +1,9 @@
+## Tombigbee River briefing — March 6, 2019
+
+At 10 a.m. CST Wednesday, March 6, the Tombigbee River at Demopolis Lock and Dam was at **71.7 feet**, based on the latest National Weather Service Birmingham statement issued at 9 a.m. CST. Flood stage is **68.0 feet**, so the river remained 3.7 feet above flood stage and the Flood Warning was still in effect.
+
+The river had already crested—about **73.7 feet at 6 p.m. CST Sunday, March 3**—and was falling. Compared with the preceding statement’s 73.1-foot observation from March 2, the selected observations show a descriptive average change of about **0.015 foot per hour downward**; that rate is not a projection. The current and forecast category in the latest statement is **minor flooding**, whereas the older statement used the moderate category.
+
+The latest encoded forecast has the river falling below flood stage around **noon CST Saturday, March 9**. The warning is scheduled to end at **midnight CST Sunday night/Monday morning, March 11**. This is a forecast, not a guarantee, and the warning remains important until officially canceled.
+
+The bulletin’s impact levels are conditional: impacts begin at 68 feet, additional riverfront-cabin impacts are listed at 70 feet, and another cabin-access impact is listed at 72 feet. Those descriptions do not establish that cabins are currently flooded, and the products give no count of flooded cabins or closed roads. Keep people, vehicles, and belongings away from flooded low areas and river access routes, and follow local officials. Sources: NWS Birmingham statements issued March 6 at 9 a.m. CST and March 2 at 9 a.m. CST.

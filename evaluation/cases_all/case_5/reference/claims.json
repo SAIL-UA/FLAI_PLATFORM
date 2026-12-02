@@ -1,0 +1,69 @@
+[
+ {
+  "id": "C1",
+  "kind": "scenario",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Historical replay frozen at noon CDT September 16, 2020, during Hurricane Sally; window to 5:30 p.m. CDT."
+ },
+ {
+  "id": "C2",
+  "kind": "observed",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Flash Flood Emergency (warning 0032) with FLASH FLOOD DAMAGE THREAT CATASTROPHIC is in effect for Gulf Shores and Foley until 5:30 p.m. CDT."
+ },
+ {
+  "id": "C3",
+  "kind": "observed",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Radar showed up to 20 inches already fallen; flash flooding is occurring; water rescues and water in homes were reported without counts."
+ },
+ {
+  "id": "C4",
+  "kind": "forecast",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "5 to 10 more inches are expected over 8 hours, about 0.6 to 1.3 inches per hour on average."
+ },
+ {
+  "id": "C5",
+  "kind": "derived",
+  "source_ids": [
+   "E1",
+   "E2"
+  ],
+  "text": "The newer 11:48 a.m. product extends a second, broader warning (0031, CONSIDERABLE) to 1 p.m.; it does not cancel or lower the emergency."
+ },
+ {
+  "id": "C6",
+  "kind": "derived",
+  "source_ids": [
+   "E4",
+   "E5"
+  ],
+  "text": "The overnight emergency (0028) ended at 7 a.m.; warning 0033 covers north central Baldwin County, not Gulf Shores or Foley."
+ },
+ {
+  "id": "C7",
+  "kind": "guidance",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Move to higher ground now; do not travel unless fleeing flooding or under an evacuation order; never drive into flooded roads."
+ },
+ {
+  "id": "C8",
+  "kind": "limitation",
+  "source_ids": [
+   "E1",
+   "E2"
+  ],
+  "text": "Open shelters, safe routes, water depth at homes, rescue counts and a final rain total are not established."
+ }
+]

@@ -1,0 +1,60 @@
+[
+ {
+  "id": "C1",
+  "kind": "scenario",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Historical replay frozen at 9:30 a.m. CDT May 9, 2024; window to noon CDT."
+ },
+ {
+  "id": "C2",
+  "kind": "observed",
+  "source_ids": [
+   "E1",
+   "E2"
+  ],
+  "text": "Flash Flood Warning 0004 for central Madison County, including Huntsville, issued 6:06 a.m., was extended at 9:03 a.m. from 9:15 a.m. to noon CDT."
+ },
+ {
+  "id": "C3",
+  "kind": "observed",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Public reports of water over numerous roads; 2 to 4 inches fallen; 0.25 to 0.5 inch per hour expected."
+ },
+ {
+  "id": "C4",
+  "kind": "observed",
+  "source_ids": [
+   "E3"
+  ],
+  "text": "A second warning (0007) covers southern Madison County and nearby counties until noon: 2 to 3 inches fallen, 1 to 1.5 more possible."
+ },
+ {
+  "id": "C5",
+  "kind": "derived",
+  "source_ids": [
+   "E4",
+   "E5"
+  ],
+  "text": "The 1:53 a.m. cancellation of overnight warning 0002 ('no longer expected to pose a threat') is not the current status."
+ },
+ {
+  "id": "C6",
+  "kind": "guidance",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Turn around, don't drown: do not drive through water on roads or underpasses."
+ },
+ {
+  "id": "C7",
+  "kind": "limitation",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Closed-road counts, water depth, safe routes and open shelters are not established."
+ }
+]

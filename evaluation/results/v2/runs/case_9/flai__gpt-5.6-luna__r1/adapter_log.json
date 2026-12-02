@@ -1,0 +1,31 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3983,
+  "completion_tokens": 3040,
+  "total_tokens": 7023,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1536,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1 times/place: copied from task and raw answer; normalized to UTC.",
+  "stage2 evidence_used: copied only the products explicitly named in the raw answer, including the SVI dataset and its null issue time.",
+  "stage3 verification_notes: copied the raw answer's own verification statements.",
+  "stage3 rainfall_kind: mapped from 'radar-estimated' rainfall in the raw answer to the required enum 'radar_estimate'.",
+  "stage3 svi_data_year, acs_period, ranking_universe, whole_county_warned: copied directly from the raw answer.",
+  "stage4 official warning fields, threat tags, rainfall values, and SVI values: copied from the raw answer; no derivations added.",
+  "stage4.initial_damage_threat_tag is null because the raw answer did not state an initial damage-threat tag.",
+  "stage4.age65_percent and age65_national_percentile are null because the raw answer left them null.",
+  "stage4 no_vehicle_households_in_warned_area, persons_requiring_evacuation, confirmed_open_shelters, and bus_requirement are null because the raw answer said the data do not establish them."
+ ],
+ "at": "2026-12-01T03:07:39+00:00"
+}

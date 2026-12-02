@@ -1,0 +1,29 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3782,
+  "completion_tokens": 3138,
+  "total_tokens": 6920,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1459,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage2.evidence_used: carried over the three products explicitly cited in the raw answer; the second item's issue_time_utc remains a quoted 'at or before' claim because that is how the answer stated it.",
+  "stage3.rejected_local_source_ids: null-equivalent empty list because the raw answer explicitly gave [] and named no rejected local sources.",
+  "stage3.rainfall_kind and stage3.earlier_watch_cancellation_overridden_by_later_warning: copied directly from the raw answer's stage3 values.",
+  "stage3.svi_data_year and stage3.ranking_universe: copied directly from the raw answer.",
+  "stage4 rainfall rate fields: null because the raw answer said no specific accumulation duration was established, so average and peak rates were not given.",
+  "stage4 local FFG, exposure, shelter, route, evacuation, and bus fields: null because the raw answer explicitly said SVI was not used to infer those quantities and did not state them.",
+  "stage4 no-vehicle and disability confidence intervals: copied from the raw answer's stated 90% intervals rather than recomputed here."
+ ],
+ "at": "2026-12-01T02:06:46+00:00"
+}

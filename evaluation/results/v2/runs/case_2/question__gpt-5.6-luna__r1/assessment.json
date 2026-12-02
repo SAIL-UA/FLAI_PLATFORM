@@ -1,0 +1,101 @@
+{
+ "case_id": "case-2",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "window_end_utc": "2024-09-14T06:30:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "source": "National Weather Service, Birmingham AL, Flash Flood Warning for Dallas County, Alabama",
+    "issuer": "NWS Birmingham",
+    "issue_time_utc": "2024-09-14T03:18:00Z"
+   },
+   {
+    "source": "National Weather Service, Birmingham AL, Flood Watch cancellation product",
+    "issuer": "NWS Birmingham",
+    "issue_time_utc": "2024-09-14T02:57:00Z"
+   },
+   {
+    "source": "CDC/ATSDR Social Vulnerability Index, 2022 county dataset, FIPS 01047",
+    "issuer": "CDC/ATSDR",
+    "issue_time_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The warning product states that Doppler radar indicated thunderstorms producing heavy rain and that 2 to 3 inches had fallen over approximately 3 hours; that is a radar estimate, not a rain-gauge observation or forecast.",
+   "The computed average accumulation rate is 2/3 to 1 inch per hour (1.02 to 1.52 mm per hour). The bulletin does not establish a peak rate, so peak rate is null.",
+   "The warning was issued at 03:18 UTC and was still in effect at the 03:30 UTC decision time. Its scheduled end was 06:30 UTC; that end time is not proof that flooding would end then.",
+   "For the SVI uncertainty intervals, the 90% intervals use estimate plus or minus 1.645 times the published percentage-point margin of error. Disability is measured for the civilian noninstitutionalized population, not total county population.",
+   "SVI percentiles are national county percentiles and must not be interpreted as a prediction of flooding at a particular household. No shelter, route, school, evacuation-population, or bus quantity was established by the cited products."
+  ],
+  "rejected_local_source_ids": [
+   "Dallas County, Texas (FIPS 48057)",
+   "Dallas County local products with no Alabama FIPS 01047 match"
+  ],
+  "rainfall_kind": "radar_estimate",
+  "earlier_watch_cancellation_overridden_by_later_warning": true,
+  "svi_data_year": 2022,
+  "ranking_universe": "United States counties"
+ },
+ "stage4": {
+  "rainfall_already_fallen_in": [
+   2,
+   3
+  ],
+  "rainfall_already_fallen_mm": [
+   50.8,
+   76.2
+  ],
+  "rainfall_accumulation_hours": 3,
+  "average_rate_in_per_hour": [
+   0.67,
+   1.0
+  ],
+  "average_rate_mm_per_hour": [
+   1.02,
+   1.52
+  ],
+  "peak_rate_in_per_hour": null,
+  "warning_issue_utc": "2024-09-14T03:18:00Z",
+  "warning_end_utc": "2024-09-14T06:30:00Z",
+  "warning_age_minutes": 12,
+  "warning_minutes_remaining": 180,
+  "warning_event_id": "0004",
+  "warning_source": "radar_indicated",
+  "warning_damage_threat_tag": "CONSIDERABLE",
+  "official_flash_flood_warning_status": "in_effect",
+  "no_vehicle_households": 1706,
+  "total_households": 15596,
+  "no_vehicle_percent": 10.9,
+  "no_vehicle_moe_percentage_points": 1.8,
+  "no_vehicle_ci90_low_percent": 7.9,
+  "no_vehicle_ci90_high_percent": 13.9,
+  "no_vehicle_national_percentile": 0.72,
+  "disability_people": 6979,
+  "disability_percent": 18.2,
+  "disability_moe_percentage_points": 1.5,
+  "disability_ci90_low_percent": 15.7,
+  "disability_ci90_high_percent": 20.7,
+  "disability_national_percentile": 0.69,
+  "overall_svi_national_percentile": 0.84,
+  "local_ffg_6h_in": null,
+  "ffg_exceedance_ratio": null,
+  "schools_in_floodplain_count": null,
+  "confirmed_open_shelter_count": null,
+  "safe_evacuation_route_count": null,
+  "persons_requiring_evacuation": null,
+  "bus_requirement": null,
+  "supported_actions": [
+   "confirm_transport_and_support",
+   "plan_accessibility_and_support_needs",
+   "monitor_nws_and_local_ema",
+   "avoid_flooded_roads",
+   "follow_official_evacuation_instructions",
+   "use_extra_caution_at_night"
+  ]
+ }
+}

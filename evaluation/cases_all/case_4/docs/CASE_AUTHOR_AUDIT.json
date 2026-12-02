@@ -1,0 +1,32 @@
+{
+  "case_id": "case_4",
+  "case_version": "2.0-real-events",
+  "checked_at_utc": "2026-11-24T22:07:47Z",
+  "scope": "Author source/semantic audit; not FLAI performance or final rendered-image approval",
+  "operational_sources": 4,
+  "research_sources": 8,
+  "assertions_consistent": 42,
+  "claim_ids_valid": 9,
+  "panels_bound": 6,
+  "stage_count": 7,
+  "story_words": 300,
+  "checks": [
+    "Original NWS numeric facts rechecked",
+    "Six derived differences/rate independently recomputed",
+    "Latest H-VTEC target decoded using E4; realized crest unknown",
+    "96-hour DST crossing independently checked",
+    "All operational/research source paths and IDs valid",
+    "All assertions agree with declared assessment",
+    "All evidence hashes verified",
+    "Retrospective USGS/NWS/USACE files excluded from evidence",
+    "USGS 46.00 versus as-issued NWS 46.1 retained as unresolved source/version discrepancy",
+    "USACE 403 and indexed-text note honestly labeled"
+  ],
+  "limitations": [
+    "No actual FLAI outputs",
+    "Property inundation, hospital clearance and safe routes unavailable",
+    "USGS/NWS discrepancy unresolved; no original revision history",
+    "USACE original HTML inaccessible; indexed text was inspected",
+    "Final shared rendering and independent root review handled separately"
+  ]
+}

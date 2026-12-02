@@ -1,0 +1,11 @@
+# Historical public briefing: Mobile County flash flood warning
+
+Mobile County belongs to Timezone: America/Chicago (Central Time).
+
+At 1:45 p.m. CDT Monday, June 19, 2023, Flash Flood Warning **KMOB.FF.W.0025** was in effect. The latest National Weather Service Mobile product, issued at 1:14 p.m. CDT, continued the warning until **3:30 p.m. CDT**, leaving **105 minutes** in the assessment window. It covered **southwestern Mobile County and southwestern Baldwin County**, not all of Mobile County.
+
+NWS radar indicated thunderstorms producing life-threatening flash flooding. The latest product reported **3-6 inches of rain already fallen**—**76.2-152.4 mm** using 25.4 mm per inch—an expected rainfall rate of **2-3 inches in one hour**, and **2-4 additional inches possible**. The damage-threat tag was **CONSIDERABLE**. Flooding was ongoing or expected shortly, including flooding of creeks, streams, urban areas, highways, streets and underpasses. The earlier 12:23 p.m. warning reported 1-4 inches fallen and 1-3 inches more possible, so the latest product should be used.
+
+For countywide transportation vulnerability, CDC/ATSDR SVI 2022 estimates, based on ACS 2018-2022 data, identify **10,773 households without a vehicle out of 159,605 occupied households**: **6.7%**, with a 90% ACS interval of **6.2%-7.2%**. The national percentile rank is **0.6853**, not 68.53% of households. The SVI also estimates **56,536 people with a disability**, or **13.8% of the civilian noninstitutionalized population**, with a 90% interval of **13.4%-14.2%**; its national percentile rank is **0.3159**.
+
+These are countywide estimates, not counts within the warned area. They do not establish how many people needed evacuation, shelters, buses, or accessible transportation, and the household and person measures cannot be added. Residents should avoid flooded roads, turn around rather than drive through water, move to higher ground when flooding threatens, and follow official instructions. Sources: NWS Mobile warning products and CDC/ATSDR SVI 2022.

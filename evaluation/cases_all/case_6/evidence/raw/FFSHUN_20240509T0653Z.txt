@@ -1,0 +1,29 @@
+922 
+WGUS74 KHUN 090653
+FFSHUN
+
+Flash Flood Statement
+National Weather Service Huntsville AL
+153 AM CDT Thu May 9 2024
+
+ALC071-083-089-090703-
+/O.CAN.KHUN.FF.W.0002.000000T0000Z-240509T0700Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jackson AL-Limestone AL-Madison AL-
+153 AM CDT Thu May 9 2024
+
+...FLASH FLOOD WARNING IS CANCELLED FOR EAST CENTRAL LIMESTONE, 
+CENTRAL MADISON AND WEST CENTRAL JACKSON COUNTIES...
+
+The heavy rain has ended. Flooding is no longer expected to pose a 
+threat. Please continue to heed remaining road closures.
+
+&&
+
+LAT...LON 3488 8678 3486 8638 3485 8634 3478 8597
+      3462 8597 3472 8632 3471 8636 3470 8679
+      3470 8690 3486 8693
+
+$$
+
+AMP

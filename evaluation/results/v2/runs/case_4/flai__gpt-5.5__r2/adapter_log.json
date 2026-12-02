@@ -1,0 +1,36 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 4321,
+  "completion_tokens": 4748,
+  "total_tokens": 9069,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2612,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.place / decision_time_utc / window_end_utc: copied from task-fixed values.",
+  "stage2.evidence_used: carried over the products and datasets explicitly cited in the raw answer; no uncited products added.",
+  "stage3.forecast_current: mapped from the raw answer's claim that the latest Selma product was in effect at decision time.",
+  "stage3.observed_age_minutes and bulletin_age_minutes: copied from the raw answer's own verification statements.",
+  "stage3.future_observations_used: false because the raw answer states no observations after decision time were used.",
+  "stage3.gauge_zero_datum: null because the raw answer did not state a numeric zero datum.",
+  "stage3.impact_statements_are_current_reports: false because the raw answer treats the impact text as conditional forecast guidance, not current reports.",
+  "stage4.latest/prior stage, observations, and change fields: copied directly from the raw answer's stated values.",
+  "stage4.forecast_crest_time_encoded_utc: decoded from the raw answer's stated H-VTEC target and copied as UTC.",
+  "stage4.actual_crest_time_utc: null because the raw answer says the realized crest had not occurred by cutoff.",
+  "stage4.moderate_flood_stage_ft and major_flood_stage_ft: null because the raw answer did not provide those numeric thresholds.",
+  "stage4.gauge_water_surface_elevation_ft, houses_at_risk_count, vaughan_above_bfe, safe_shelter_route: null because the raw answer says these were not established by the available data.",
+  "stage4.conditional_impact_levels_ft: [50.0, 52.0] copied from the raw answer's stated impact levels.",
+  "stage4.warning_end_utc: null because the raw answer says the warning was 'until further notice' with no finite end time."
+ ],
+ "at": "2026-12-01T03:02:05+00:00"
+}

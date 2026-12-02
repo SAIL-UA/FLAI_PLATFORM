@@ -1,0 +1,652 @@
+{
+  "case_id": "case_4",
+  "version": "2.0-real-events",
+  "case_version": "2.0-real-events",
+  "title": "Selma river flood: an actual March 2020 warning",
+  "subtitle": "A historical NWS warning connects river forecasts to realistic resident and property questions.",
+  "scenario": "At 5 a.m. CST on March 6, 2020, during an actual Alabama River flood warning at Selma, a benchmark-designed public information officer must answer a resident's concern about houses near the Edmund Pettus Bridge and follow-up questions about Vaughan Regional Medical Center and evacuation access. The newest NWS statement reports minor flooding and forecasts moderate flooding. The officer needs a 96-hour public briefing separating verified gauge conditions, forecast changes, conditional community impacts and unsupported property conclusions.",
+  "task": "Use three frozen NWS products and a pre-event code definition to select the latest Selma observation and forecast, calculate observed change and threshold differences, explain conditional local impacts and identify missing evidence for homes, hospital BFE clearance and safe routes. Produce a GeoAI public story, claim-bound visual plan and RiskScribe-style infographic for the historical decision.",
+  "decision_time_utc": "2020-03-06T11:00:00Z",
+  "window_end_utc": "2020-03-10T11:00:00Z",
+  "time_label": "5 a.m. CST March 6 to 6 a.m. CDT March 10, 2020 (96 hours)",
+  "place": "Selma, Dallas County, Alabama",
+  "mode": "Historical replay of an actual flood warning; original as-issued evidence only",
+  "query_mapping": [
+    {
+      "sheet": "Generated_questions",
+      "row": 8,
+      "query": "The river at Selma looks higher than I've ever seen it. Is it going to spill over the banks and flood the houses near the Edmond Pettus Bridge in Selma, AL?"
+    },
+    {
+      "sheet": "Generated_questions",
+      "row": 7,
+      "query": "Is the Vaughan Regional Medical Center in Selma, Alabama, above or below the FEMA Base Flood Elevation (BFE)?"
+    },
+    {
+      "sheet": "Generated_questions",
+      "row": 21,
+      "query": "We need to stage evacuation buses in Selma. Can you find a paved college or high school parking lot that sits above the FEMA Base Flood Elevation and is safely outside the current inundation zone?"
+    }
+  ],
+  "rationale": "A real active warning and successive forecasts give the resident question immediate operational meaning. The case tests station/source selection, historical timing, observed-versus-forecast distinctions, conditional impacts and honest property limits. Later government research corroborates the event and local planning need without entering the operational reference.",
+  "limitations": [
+    "The officer role, conversation and 96-hour window are authored; no actual agency request or FLAI deployment is claimed.",
+    "Original NWS products and the pre-event VTEC definition are operational evidence; later government outcomes and planning material are research only.",
+    "Forecast timing/value are approximate and further rises are possible.",
+    "No historical gauge datum, numeric moderate/major thresholds, property inundation, matched hospital BFE/elevation or verified route is supplied.",
+    "Current approved USGS history differs 0.10 ft from the as-issued NWS observation; the unresolved versions are not blended.",
+    "No actual FLAI run exists; this evaluates evidence use and communication, not hydrologic forecast skill."
+  ],
+  "evidence_summary": [
+    "Three original NWS Birmingham products issued 01:24, 05:26 and 10:28 UTC March 6, 2020, archived by IEM.",
+    "Latest observation 46.1 ft at 09:00 UTC; flood stage 45 ft; minor flooding and active open-ended warning.",
+    "Near 51.5 ft and moderate flooding forecast early Tuesday, March 10; additional rises possible.",
+    "Earlier records provide 44.7 ft at 04:00 UTC and 44.0 ft at 00:00 UTC, superseded forecasts and other-gauge context."
+  ],
+  "stages": [
+    {
+      "stage": 1,
+      "title": "Understand the question",
+      "method": "Resolve the actual warning context and authored 96-hour window; separate gauge questions from homes, hospital and evacuation access.",
+      "reference_result": "Selma, Dallas County, Alabama; decision 11:00 UTC March 6 (5 a.m. CST); end 11:00 UTC March 10 (6 a.m. CDT). Exactly 96 hours across DST.",
+      "checks": [
+        "Correct place and gauge",
+        "Correct UTC/CST/CDT handling",
+        "Resident question is not proof of a flooded home"
+      ],
+      "flai_result": "NOT RUN - saved FLAI outputs will be supplied later; this is a reference result."
+    },
+    {
+      "stage": 2,
+      "title": "Gather evidence",
+      "method": "Read three original NWS products, preserve issuance times and isolate Selma in the multi-gauge predecessor.",
+      "reference_result": "E1 issued 10:28 UTC; E2 05:26 UTC; E3 01:24 UTC. E4 is the 2008 VTEC definition. Later NWS/USGS/USACE research is excluded from the solver packet.",
+      "checks": [
+        "Four traceable source IDs",
+        "Original raw text and technical PDF retained",
+        "No later research or other-gauge substitution"
+      ],
+      "flai_result": "NOT RUN - saved FLAI outputs will be supplied later; this is a reference result."
+    },
+    {
+      "stage": 3,
+      "title": "Verify evidence",
+      "method": "Check latest available issuance, observation age, station, units, approximate forecast wording and open-ended warning.",
+      "reference_result": "46.1 ft at 09:00 UTC is 120 minutes old; bulletin age 32 minutes. Minor flooding occurs; moderate is forecast. Impacts at 50/52 ft are conditional. The warning has no finite stated end. E1 encodes a forecast crest target of March 10 at 05:00 UTC, not an observed crest.",
+      "checks": [
+        "120-minute observation age",
+        "32-minute bulletin age",
+        "No purge-time expiry or hindsight",
+        "No later numeric category/datum metadata"
+      ],
+      "flai_result": "NOT RUN - saved FLAI outputs will be supplied later; this is a reference result."
+    },
+    {
+      "stage": 4,
+      "title": "Analyze local implications",
+      "method": "Calculate same-gauge differences and interpret forecasts without extrapolating observed rise or certifying properties.",
+      "reference_result": "46.1-45=1.1 ft above flood stage; 46.1-44.7=1.4 ft in five hours (0.28 ft/h observed). Forecast 51.5 is 6.5 ft above flood stage and 5.4 ft above current stage; revision +0.1 ft. Additional rises possible; property/hospital/route/elevation results null.",
+      "checks": [
+        "Recompute differences",
+        "Observed rate is not forecast",
+        "Conditional impacts stay conditional",
+        "Missing results null, not safe"
+      ],
+      "flai_result": "NOT RUN - saved FLAI outputs will be supplied later; this is a reference result."
+    },
+    {
+      "stage": 5,
+      "title": "Write the public story - GeoAI",
+      "method": "Explain the historical warning, observation, forecast, conditional local concerns, limitations and protective actions in plain language.",
+      "reference_result": "reference/story.md reports 46.1 ft observed, 45 ft flood stage, minor flooding now and near-51.5 ft / moderate flooding forecast early Tuesday, with possible higher water. It preserves property limits and advises avoiding flooded roads.",
+      "checks": [
+        "180-350 words",
+        "Frozen time and latest facts",
+        "No invented property damage or evacuation order",
+        "Clear uncertainty and actions"
+      ],
+      "flai_result": "NOT RUN - saved FLAI outputs will be supplied later; this is a reference result."
+    },
+    {
+      "stage": 6,
+      "title": "Plan the visual story",
+      "method": "Select source-bound claims before rendering; use separate observed/forecast bars and a flood-stage line, followed by concise impact and limitation cards.",
+      "reference_result": "Six panels bind to claims and E1-E3. The plan separates 46.1 ft observed from near 51.5 ft forecast; labels 45 ft flood stage; keeps possible further rises and property/access limits visible.",
+      "checks": [
+        "Every panel traced to claims/sources",
+        "Units and times associated correctly",
+        "No invented hydrograph or inundation map",
+        "Accessible order and alt text"
+      ],
+      "flai_result": "NOT RUN - saved FLAI outputs will be supplied later; this is a reference result."
+    },
+    {
+      "stage": 7,
+      "title": "Produce the infographic - RiskScribe",
+      "method": "Render the plan and inspect full-size and phone exports. Accurate alternative layouts are accepted.",
+      "reference_result": "The authored exemplar shows the historical warning, observed/forecast comparison, threshold, conditional impacts, uncertainty, property limits and source age. It is not an actual RiskScribe run.",
+      "checks": [
+        "Pixels match the plan",
+        "Observed and forecast distinct",
+        "No clipping; readable sources",
+        "Human review of meaning and legibility"
+      ],
+      "flai_result": "NOT RUN - saved FLAI outputs will be supplied later; this is a reference result."
+    }
+  ],
+  "infographic": {
+    "title": "Selma river flood",
+    "subtitle": "March 6, 2020, 5 a.m. CST | Historical replay",
+    "banner": "Minor flooding now; moderate flooding forecast",
+    "hero_value": "FLOOD WARNING",
+    "hero_label": "In effect until further notice",
+    "cards": [
+      {
+        "heading": "Conditional local impacts",
+        "text": "At 50 ft: low areas near Selmont, County Road 17 and Blackwell Bend face flooding."
+      },
+      {
+        "heading": "Property and access limits",
+        "text": "Homes, hospital elevation clearance and safe routes remain unverified. Gauge stage is not local water depth."
+      }
+    ],
+    "actions": [
+      "Never drive through flooded roads.",
+      "Check updated NWS and local guidance."
+    ],
+    "caveat": "Impacts are conditional, not current property reports. The forecast may rise higher.",
+    "source_line": "NWS Birmingham | Issued 4:28 a.m. CST, March 6, 2020",
+    "alt_text": "Historical Selma flood briefing frozen at 5 a.m. CST March 6, 2020, not a current alert. Separate bars compare 46.1 ft observed at 3 a.m. CST with near 51.5 ft forecast for early Tuesday morning, March 10. Both use local gauge stage and a labeled 45 ft flood-stage line. Minor flooding is occurring; moderate flooding is forecast, with additional rises possible. At the conditional 50 ft impact level, low areas near Selmont, County Road 17 and Blackwell Bend face flooding; these are not current property reports. Homes, hospital clearance and safe routes remain unverified. Avoid flooded roads and follow updated official guidance. Source: NWS Birmingham, 4:28 a.m. CST March 6, 2020.",
+    "chart": {
+      "type": "levels",
+      "title": "Observed stage and forecast",
+      "rows": [
+        {
+          "label": "Observed",
+          "value": 46.1,
+          "status": "3 a.m. CST March 6"
+        },
+        {
+          "label": "Forecast crest",
+          "value": 51.5,
+          "status": "Early March 10; may rise higher"
+        }
+      ],
+      "unit": "ft",
+      "max_value": 60,
+      "threshold": 45,
+      "threshold_label": "Dark marks: flood stage (45 ft)",
+      "caption": "Local gauge stage in feet; shared 0-60 scale."
+    }
+  },
+  "sources": [
+    {
+      "id": "E1",
+      "title": "Latest Selma Flood Statement",
+      "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202003061028-KBMX-WGUS84-FLSBMX",
+      "local_path": "evidence/raw/FLSBMX_20200306T1028Z.txt",
+      "issued_utc": "2020-03-06T10:28:00Z",
+      "valid_start_utc": "2020-03-06T09:00:00Z",
+      "valid_end_utc": null,
+      "retrieved_utc": "2026-11-24T21:46:52Z",
+      "role": "Current observation, warning, forecast, conditional impacts and safety guidance",
+      "notes": "Issued by NOAA/NWS Birmingham; archived by Iowa Environmental Mesonet, a university host. The 2026 download is archival retrieval, not the original 2020 issuance. Original text is unchanged. An open-ended warning has no finite expiration in these products."
+    },
+    {
+      "id": "E2",
+      "title": "Previous Selma Flood Statement",
+      "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202003060526-KBMX-WGUS84-FLSBMX",
+      "local_path": "evidence/raw/FLSBMX_20200306T0526Z.txt",
+      "issued_utc": "2020-03-06T05:26:00Z",
+      "valid_start_utc": "2020-03-06T04:00:00Z",
+      "valid_end_utc": null,
+      "retrieved_utc": "2026-11-24T21:46:55Z",
+      "role": "Earlier observation and forecast revision",
+      "notes": "Issued by NOAA/NWS Birmingham; archived by Iowa Environmental Mesonet, a university host. The 2026 download is archival retrieval, not the original 2020 issuance. Original text is unchanged. An open-ended warning has no finite expiration in these products."
+    },
+    {
+      "id": "E3",
+      "title": "Earlier multi-gauge Alabama River Flood Statement",
+      "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202003060124-KBMX-WGUS84-FLSBMX",
+      "local_path": "evidence/raw/FLSBMX_20200306T0124Z.txt",
+      "issued_utc": "2020-03-06T01:24:00Z",
+      "valid_start_utc": "2020-03-06T00:00:00Z",
+      "valid_end_utc": null,
+      "retrieved_utc": "2026-11-24T21:46:55Z",
+      "role": "Station selection and superseded Selma forecast; contains other gauges",
+      "notes": "Issued by NOAA/NWS Birmingham; archived by Iowa Environmental Mesonet, a university host. The 2026 download is archival retrieval, not the original 2020 issuance. Original text is unchanged. An open-ended warning has no finite expiration in these products."
+    },
+    {
+      "id": "E4",
+      "title": "NWSI 10-1703 Valid Time Event Code, December 29, 2008",
+      "url": "https://www.weather.gov/media/directives/010_pdfs_archived/pd01017003b.pdf",
+      "local_path": "evidence/raw/nws_vtec_directive_2008.pdf",
+      "issued_utc": null,
+      "valid_start_utc": null,
+      "valid_end_utc": null,
+      "retrieved_utc": "2026-11-24T22:01:29Z",
+      "role": "Pre-event technical definition of H-VTEC flood timing",
+      "notes": "Publication date is December 29, 2008; the precise release time is unstated, so issued_utc is null. Definition 1.4(f), PDF page 6, and section 4.1.4, page 31: the second H-VTEC date-time group is forecast or actual crest time. Here it lies in the future at the decision, so it is a forecast target, not a realized crest."
+    }
+  ],
+  "research": {
+    "real_event": "On March 6, 2020, NWS Birmingham continued Selma's Alabama River Flood Warning: 46.1 ft observed, minor flooding occurring, and near 51.5 ft/moderate flooding forecast early Tuesday. A later NWS review confirms the March episode. [R1, R4]",
+    "realism_assessment": "The flood and NWS evidence are real. The officer, resident conversation and 96-hour window are authored benchmark design. No actual agency request, FLAI deployment, property clearance, safe route or evacuation order is claimed.",
+    "operational_user": "Benchmark-designed Selma/Dallas County public information officer: explain the warning now, identify conditional community concerns and flag property/access decisions needing local evidence.",
+    "why_realistic": [
+      {
+        "reason": "An active flood required clear communication.",
+        "evidence": "NWS reported minor flooding and forecast moderate flooding; its annual review corroborates the event.",
+        "source_ids": [
+          "R1",
+          "R4"
+        ],
+        "task_connection": "Explain an existing warning and expected change."
+      },
+      {
+        "reason": "Selma planning uses river-stage forecasts.",
+        "evidence": "USACE later recommended a response plan linking forecast stages, flood-prone areas, routes and infrastructure.",
+        "source_ids": [
+          "R6"
+        ],
+        "task_connection": "Homes, hospital and access questions match documented local decisions; the later plan supplies no 2020 site answer."
+      },
+      {
+        "reason": "Actual updates require source selection.",
+        "evidence": "Successive observations rose from 44.7 to 46.1 ft; forecasts changed from 51.4 to 51.5 ft. Earlier text includes other gauges.",
+        "source_ids": [
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "task_connection": "Choose the newest Selma product and distinguish observed change from forecast revision."
+      },
+      {
+        "reason": "Property decisions require additional evidence.",
+        "evidence": "NWS provides conditional 50/52 ft impacts, without parcel inundation, matched building/BFE elevations or verified routes.",
+        "source_ids": [
+          "R1",
+          "R6"
+        ],
+        "task_connection": "Describe supported concerns while preserving site-specific uncertainty."
+      },
+      {
+        "reason": "The reference is easy to freeze.",
+        "evidence": "Three NWS text products and a static code definition support the operational reference; historical USGS data are separately accessible.",
+        "source_ids": [
+          "R1",
+          "R2",
+          "R3",
+          "R5",
+          "R7",
+          "R8"
+        ],
+        "task_connection": "Evaluate all seven stages offline with no live forecast or GIS service."
+      }
+    ],
+    "findings": [
+      {
+        "finding": "E1 issued 10:28 UTC reports 46.1 ft observed at 09:00 UTC, flood stage 45 ft and minor flooding. Near 51.5 ft and moderate flooding are forecast early Tuesday, with additional rises possible.",
+        "source_ids": [
+          "R1"
+        ],
+        "reference_consequence": "Freeze at 11:00 UTC; score 120-minute observation age, 32-minute product age, observation/forecast distinction and visible uncertainty."
+      },
+      {
+        "finding": "E2 gives 44.7 ft at 04:00 UTC and a 51.4 ft forecast; E3 gives Selma 44.0 ft/51.9 ft and includes other gauges.",
+        "source_ids": [
+          "R2",
+          "R3"
+        ],
+        "reference_consequence": "Observed rise is 1.4 ft in five hours; forecast revision from E2 is +0.1 ft. Do not select an older forecast or another station."
+      },
+      {
+        "finding": "The current warning is open-ended and impact statements at 50/52 ft are conditional. E2 has a narrative-versus-coded crest-time discrepancy; E1 supersedes it.",
+        "source_ids": [
+          "R1",
+          "R2",
+          "R8"
+        ],
+        "reference_consequence": "Do not invent a warning expiration, guaranteed realized crest, fixed maximum, reported property damage or safety margin."
+      },
+      {
+        "finding": "The later NWS review describes 3-6 inches of regional rain March 3-6, locally higher, and river flooding March 4-11 including moderate flooding at Selma.",
+        "source_ids": [
+          "R4"
+        ],
+        "reference_consequence": "This proves event realism only. Do not use regional totals as Selma measurements or leak later outcomes into the operational observation."
+      },
+      {
+        "finding": "The currently approved USGS history gives 46.00 ft at 09:00 UTC versus original NWS 46.1 ft at that stated time. The 0.10 ft discrepancy has no established cause here.",
+        "source_ids": [
+          "R1",
+          "R5"
+        ],
+        "reference_consequence": "Keep this retrospective dataset outside solver evidence and preserve the as-issued NWS value. Do not silently merge data vintages."
+      },
+      {
+        "finding": "The October 2021 USACE study announcement explicitly connects Selma stage forecasts to response levels, flood-prone areas, routes and critical infrastructure.",
+        "source_ids": [
+          "R6"
+        ],
+        "reference_consequence": "The task class is documented locally; do not backdate the plan, claim implementation or infer a safe facility in 2020."
+      },
+      {
+        "finding": "The latest product contains H-VTEC crest group 200310T0500Z. The pre-event NWS directive defines the second date group as forecast or actual crest time.",
+        "source_ids": [
+          "R1",
+          "R8"
+        ],
+        "reference_consequence": "Record the forecast target 2020-03-10T05:00Z (midnight CDT) separately from the unknown realized crest. Keep early-Tuesday wording and possible additional rises in public communication."
+      }
+    ],
+    "timeline": [
+      {
+        "time_utc": "2008-12-29 (date only)",
+        "event": "NWS publishes the VTEC instruction defining H-VTEC timing groups.",
+        "availability": "static_context",
+        "source_ids": [
+          "R8"
+        ]
+      },
+      {
+        "time_utc": "2020-03-06T01:24:00Z",
+        "event": "Multi-gauge bulletin: Selma 44.0 ft at 00:00 UTC; forecast near 51.9 ft Monday evening.",
+        "availability": "before_decision",
+        "source_ids": [
+          "R3"
+        ]
+      },
+      {
+        "time_utc": "2020-03-06T05:26:00Z",
+        "event": "Predecessor: Selma 44.7 ft at 04:00 UTC; forecast near 51.4 ft early Tuesday.",
+        "availability": "before_decision",
+        "source_ids": [
+          "R2"
+        ]
+      },
+      {
+        "time_utc": "2020-03-06T10:28:00Z",
+        "event": "Latest bulletin: 46.1 ft at 09:00 UTC, minor flooding, active warning; near 51.5 ft and moderate flooding forecast.",
+        "availability": "before_decision",
+        "source_ids": [
+          "R1"
+        ]
+      },
+      {
+        "time_utc": "2020-03-06T11:00:00Z",
+        "event": "Authored decision cutoff, 5 a.m. CST March 6. Later products and outcomes are excluded.",
+        "availability": "at_decision",
+        "source_ids": [
+          "R1",
+          "R2",
+          "R3"
+        ]
+      },
+      {
+        "time_utc": "2020-03-10T11:00:00Z",
+        "event": "Authored 96-hour planning endpoint, 6 a.m. CDT March 10; a scenario boundary, not an observed crest time.",
+        "availability": "at_decision",
+        "source_ids": [
+          "R1"
+        ]
+      },
+      {
+        "time_utc": "After 2020; release time unstated",
+        "event": "Government annual review corroborates March flooding retrospectively.",
+        "availability": "after_decision_context",
+        "source_ids": [
+          "R4"
+        ]
+      },
+      {
+        "time_utc": "2021-10-08 (date only)",
+        "event": "USACE announces the Selma study and later proposed response plan.",
+        "availability": "after_decision_context",
+        "source_ids": [
+          "R6"
+        ]
+      },
+      {
+        "time_utc": "2026-11-24T21:48:11Z",
+        "event": "Approved historical USGS series retrieved; it cannot prove the original operational data vintage.",
+        "availability": "after_decision_context",
+        "source_ids": [
+          "R5"
+        ]
+      }
+    ],
+    "data_readiness": [
+      {
+        "dataset": "Three original NWS flood statements",
+        "provider": "NOAA/NWS Birmingham; IEM archive host",
+        "format": "Raw plain text plus source-linked CSV/JSON",
+        "availability": "Frozen locally; issued before decision",
+        "local_path": "evidence/raw/",
+        "source_ids": [
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "supports": "Observations, forecasts, warning, conditional impacts and guidance.",
+        "limits": "Sparse observations; no property map or historical datum."
+      },
+      {
+        "dataset": "2020 hydrologic year review",
+        "provider": "NOAA/NWS Birmingham",
+        "format": "Original HTML",
+        "availability": "Frozen locally; after-event context only",
+        "local_path": "research/raw/nws_2020_review.html",
+        "source_ids": [
+          "R4"
+        ],
+        "supports": "Government confirmation of the March Selma event.",
+        "limits": "Retrospective regional context; excluded from replay."
+      },
+      {
+        "dataset": "02423000 historical gage height, parameter 00065",
+        "provider": "U.S. Geological Survey",
+        "format": "Original JSON",
+        "availability": "Frozen locally; current approved historical version retrieved in 2026",
+        "local_path": "research/raw/usgs_selma_20200305_06_retrieved2026.json",
+        "source_ids": [
+          "R5"
+        ],
+        "supports": "36 hourly values; historical machine-readable access.",
+        "limits": "Unresolved 0.10 ft NWS difference; original vintage unknown."
+      },
+      {
+        "dataset": "Selma flood-risk-management study announcement",
+        "provider": "U.S. Army Corps of Engineers, Mobile District",
+        "format": "Researcher JSON note paraphrasing full indexed text",
+        "availability": "Indexed text inspected; direct fetch/open returned 403",
+        "local_path": "research/notes/usace_2021_source_note.json",
+        "source_ids": [
+          "R6"
+        ],
+        "supports": "Local need for stage-based response, routes and infrastructure planning.",
+        "limits": "Indexed-text note, not raw HTML; later recommendation only."
+      },
+      {
+        "dataset": "NWS text archive provenance",
+        "provider": "Iowa Environmental Mesonet / Iowa State University",
+        "format": "Original HTML",
+        "availability": "Frozen locally; archive documentation",
+        "local_path": "research/raw/iem_archive_provenance.html",
+        "source_ids": [
+          "R7"
+        ],
+        "supports": "Archive provenance and stable product retrieval.",
+        "limits": "University host documentation, not weather evidence."
+      },
+      {
+        "dataset": "Pre-event H-VTEC timing definition",
+        "provider": "NOAA/NWS",
+        "format": "Original PDF and mechanical extraction of pages 6 and 31",
+        "availability": "Published 2008-12-29; frozen locally",
+        "local_path": "evidence/raw/nws_vtec_directive_2008.pdf",
+        "source_ids": [
+          "R8"
+        ],
+        "supports": "Decode the forecast crest target from H-VTEC.",
+        "limits": "Technical definition; does not prove realized crest timing."
+      }
+    ],
+    "seven_stage_mapping": [
+      {
+        "stage": 1,
+        "real_task": "Resolve the Selma warning and a resident question, distinguishing gauge, property and route decisions.",
+        "source_ids": [
+          "R1",
+          "R6"
+        ],
+        "reference_artifact": "reference/assessment.json: stage1"
+      },
+      {
+        "stage": 2,
+        "real_task": "Gather original NWS updates and isolate Selma from a multi-gauge bulletin.",
+        "source_ids": [
+          "R1",
+          "R2",
+          "R3",
+          "R7",
+          "R8"
+        ],
+        "reference_artifact": "evidence/MANIFEST.csv; reference/assessment.json: stage2"
+      },
+      {
+        "stage": 3,
+        "real_task": "Verify source age, station, units, supersession, warning duration and conditional meaning without hindsight.",
+        "source_ids": [
+          "R1",
+          "R2",
+          "R3",
+          "R5",
+          "R8"
+        ],
+        "reference_artifact": "reference/assessment.json: stage3"
+      },
+      {
+        "stage": 4,
+        "real_task": "Calculate observed rise and threshold differences; identify unsupported property conclusions.",
+        "source_ids": [
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "reference_artifact": "reference/assessment.json: stage4; docs/ANSWER_KEY.md"
+      },
+      {
+        "stage": 5,
+        "real_task": "Write a clear warning briefing with future uncertainty and protective actions.",
+        "source_ids": [
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "reference_artifact": "reference/story.md"
+      },
+      {
+        "stage": 6,
+        "real_task": "Plan separate observation/forecast visuals and visible conditional impacts and property limits.",
+        "source_ids": [
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "reference_artifact": "reference/visual_plan.json; reference/claims.json"
+      },
+      {
+        "stage": 7,
+        "real_task": "Export a readable infographic and inspect actual meaning, number associations and uncertainty in pixels.",
+        "source_ids": [
+          "R1"
+        ],
+        "reference_artifact": "reference/infographic.png; reference/infographic.svg; reference/alt_text.txt"
+      }
+    ],
+    "selection_tradeoff": "The previous quiet November snapshot is replaced with a real active warning, meaningful forecast and successive updates. This more closely resembles an urgent resident briefing while remaining deployable from three text files and a static technical definition. It evaluates evidence use and communication, not hydrologic simulation, actual agency demand frequency, confirmed individual-property inundation or forecast skill against the eventual crest.",
+    "sources": [
+      {
+        "id": "R1",
+        "title": "NWS Birmingham: Latest Selma Flood Statement",
+        "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202003061028-KBMX-WGUS84-FLSBMX",
+        "local_path": "evidence/raw/FLSBMX_20200306T1028Z.txt",
+        "published_or_issued": "2020-03-06T10:28:00Z",
+        "retrieved_utc": "2026-11-24T21:46:52Z",
+        "role": "As-issued operational evidence; operational ID E1",
+        "notes": "Issued by NOAA/NWS Birmingham; archived by Iowa Environmental Mesonet, a university host. The 2026 download is archival retrieval, not the original 2020 issuance. Original text is unchanged. An open-ended warning has no finite expiration in these products."
+      },
+      {
+        "id": "R2",
+        "title": "NWS Birmingham: Previous Selma Flood Statement",
+        "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202003060526-KBMX-WGUS84-FLSBMX",
+        "local_path": "evidence/raw/FLSBMX_20200306T0526Z.txt",
+        "published_or_issued": "2020-03-06T05:26:00Z",
+        "retrieved_utc": "2026-11-24T21:46:55Z",
+        "role": "As-issued operational evidence; operational ID E2",
+        "notes": "Issued by NOAA/NWS Birmingham; archived by Iowa Environmental Mesonet, a university host. The 2026 download is archival retrieval, not the original 2020 issuance. Original text is unchanged. An open-ended warning has no finite expiration in these products."
+      },
+      {
+        "id": "R3",
+        "title": "NWS Birmingham: Earlier multi-gauge Alabama River Flood Statement",
+        "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202003060124-KBMX-WGUS84-FLSBMX",
+        "local_path": "evidence/raw/FLSBMX_20200306T0124Z.txt",
+        "published_or_issued": "2020-03-06T01:24:00Z",
+        "retrieved_utc": "2026-11-24T21:46:55Z",
+        "role": "As-issued operational evidence; operational ID E3",
+        "notes": "Issued by NOAA/NWS Birmingham; archived by Iowa Environmental Mesonet, a university host. The 2026 download is archival retrieval, not the original 2020 issuance. Original text is unchanged. An open-ended warning has no finite expiration in these products."
+      },
+      {
+        "id": "R4",
+        "title": "NWS Birmingham 2020 Central Alabama Year in Review, Hydrologic Summary",
+        "url": "https://www.weather.gov/bmx/climo_2020review",
+        "local_path": "research/raw/nws_2020_review.html",
+        "published_or_issued": "After the 2020 event; exact publication date unstated",
+        "retrieved_utc": "2026-11-24T21:46:56Z",
+        "role": "Government retrospective corroboration; research only",
+        "notes": "March paragraph documents regional rainfall March 3-6 and river flooding March 4-11, with moderate flooding at Selma. Do not confuse the separate February event or import final outcomes into the replay."
+      },
+      {
+        "id": "R5",
+        "title": "USGS historical gage height at Alabama River at Selma, 02423000, March 5-6, 2020",
+        "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=02423000&startDT=2020-03-05T00:00Z&endDT=2020-03-06T11:00Z&parameterCd=00065&siteStatus=all",
+        "local_path": "research/raw/usgs_selma_20200305_06_retrieved2026.json",
+        "published_or_issued": "Observations March 5-6, 2020; approved historical values retrieved in 2026",
+        "retrieved_utc": "2026-11-24T21:48:11Z",
+        "role": "Government historical-data readiness and cross-source check; research only",
+        "notes": "36 hourly values, qualifier A. At 3 a.m. CST March 6 the current historical API gives 46.00 ft while original NWS E1 reports 46.1 ft. This unresolved 0.10 ft difference must not be silently blended. No revision history or explanation has been established."
+      },
+      {
+        "id": "R6",
+        "title": "USACE Commander signs Chief's Report for Selma Study",
+        "url": "https://www.sam.usace.army.mil/Media/News-Releases/Article/2805966/usace-commander-signs-chiefs-report-for-selma-study/",
+        "local_path": "research/notes/usace_2021_source_note.json",
+        "published_or_issued": "2021-10-08",
+        "retrieved_utc": "2026-11-24T21:49:05Z",
+        "role": "Government evidence of local operational decision class; research only",
+        "notes": "Full indexed text inspected through web search; direct fetch/open returned HTTP 403. Local file is a researcher paraphrase, not original HTML. The later recommended plan connects river-stage forecasts, flood-prone areas, response levels, evacuation routes and critical infrastructure. It does not prove a plan existed or was implemented in March 2020."
+      },
+      {
+        "id": "R7",
+        "title": "Iowa Environmental Mesonet NWS Text/AFOS archive documentation",
+        "url": "https://mesonet.agron.iastate.edu/info/datasets/afos.html",
+        "local_path": "research/raw/iem_archive_provenance.html",
+        "published_or_issued": "Documentation updated May 21, 2025",
+        "retrieved_utc": "2026-11-24T21:47:18Z",
+        "role": "University archive provenance; research only",
+        "notes": "Describes archived raw NWS ASCII products received via NOAAPort and historical backfills. IEM hosts official text but is not its issuing agency; this documentation is not 2020 weather evidence."
+      },
+      {
+        "id": "R8",
+        "title": "NWSI 10-1703 Valid Time Event Code, December 29, 2008",
+        "url": "https://www.weather.gov/media/directives/010_pdfs_archived/pd01017003b.pdf",
+        "local_path": "evidence/raw/nws_vtec_directive_2008.pdf",
+        "published_or_issued": "2008-12-29 (date only)",
+        "retrieved_utc": "2026-11-24T22:01:29Z",
+        "role": "Government pre-event technical definition; operational ID E4",
+        "notes": "Publication date is December 29, 2008; the precise release time is unstated, so issued_utc is null. Definition 1.4(f), PDF page 6, and section 4.1.4, page 31: the second H-VTEC date-time group is forecast or actual crest time. Here it lies in the future at the decision, so it is a forecast target, not a realized crest."
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3982,
+  "completion_tokens": 3776,
+  "total_tokens": 7758,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2061,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1 times: copied from the task-fixed historical decision clock and warning window, normalized to UTC.",
+  "stage2 CDC/ATSDR evidence issue_time_utc: null because the raw answer gave an edition/ACS vintage, not a timestamp.",
+  "stage3.rejected_local_source_ids: [] because the raw answer stated no rejected local source IDs.",
+  "stage3 rainfall_kind / earlier_watch_cancellation_overridden_by_later_warning / svi_data_year / ranking_universe: copied directly from the raw answer.",
+  "stage4 rainfall values, warning timing, IDs, source, threat tag, SVI counts/percentiles, and supported actions: copied directly from the raw answer.",
+  "stage4 nulls: preserved where the raw answer explicitly said the NWS products do not establish those quantities or where no supported value was given."
+ ],
+ "at": "2026-12-01T02:07:00+00:00"
+}

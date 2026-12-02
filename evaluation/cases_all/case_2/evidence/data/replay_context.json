@@ -1,0 +1,17 @@
+{
+  "case_id": "case_2",
+  "place": "Dallas County, Alabama",
+  "county_fips": "01047",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "window_end_utc": "2024-09-14T06:15:00Z",
+  "local_decision": "September 13, 2024 at 10:30 p.m. CDT",
+  "status": "Historical replay, not a live alert",
+  "authored_elements": [
+    "public-information officer role",
+    "exact briefing request",
+    "decision cutoff",
+    "required output formats"
+  ],
+  "real_evidence": "Original issued NWS weather bulletins and CDC SVI 2022 county data; see source registry.",
+  "rainfall_assumption": null
+}

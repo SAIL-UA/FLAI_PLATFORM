@@ -1,0 +1,60 @@
+826 
+WGUS54 KBMX 070017
+FFWBMX
+ALC073-117-070315-
+/O.NEW.KBMX.FF.W.0063.211007T0017Z-211007T0315Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Birmingham AL
+717 PM CDT Wed Oct 6 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Flash Flood Warning for...
+  Jefferson County in central Alabama...
+  Northwestern Shelby County in central Alabama...
+
+* Until 1015 PM CDT.
+
+* At 717 PM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Between 2 and 3 inches of rain 
+  have fallen. Additional rainfall amounts of 1 to 3 inches are 
+  possible in the warned area. Flash flooding is ongoing or expected 
+  to begin shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Birmingham, Hoover, Vestavia Hills, Alabaster, Bessemer, Homewood, 
+  Pelham, Mountain Brook, Trussville, Helena, Hueytown, Gardendale, 
+  Irondale, Fairfield, Chelsea, Fultondale, Sumiton, Center Point, 
+  Pleasant Grove and Clay.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3374 8703 3384 8689 3384 8678 3376 8663
+      3343 8664 3323 8671 3315 8696 3320 8699
+
+FLASH FLOOD...RADAR INDICATED
+
+$$
+
+17/KLAWS

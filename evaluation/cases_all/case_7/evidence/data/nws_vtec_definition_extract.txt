@@ -1,0 +1,88 @@
+Source E4: NWSI 10-1703, December 29, 2008. Mechanical text extraction of PDF pages 6 and 31; full original PDF is frozen.
+
+--- PDF page 6 ---
+NWSI 10-1703   DECEMBER 29, 2008
+6
+Most event-driven products that include the UGC will include the P-VTEC and, in some
+hydrologic products, also the H-VTEC.  To meet future requirements, additional codes will be
+added, as needed, to the VTEC element tables in Appendices A and B, and events will be added
+to the lists in Appendix C.
+1.4 Definitions .
+a. The P-VTEC identifies characteristics of the event(s), including (1) its status,
+type, and tracking number; and (2) the event(s) beginning and ending times.
+b. The H-VTEC string is “triggered by” and is always present when the
+phenomenon code in the P-VTEC is FL for Flood, FA for Areal Flood, FF for
+Flash Flood, or HY for Hydrologic.  The H-VTEC provides a summary of the
+flood event including the immediate cause; and for point-based products, the
+NWS location identifier, flood severity, timing of flood beginning, crest, and end;
+and whether the flood will be at or near a record.  The H-VTEC string occurs on
+the line immediately after the associated triggering P-VTEC string(s).
+c. Event:  A specific combination of phenomenon (e.g., type of weather, flood) and
+level of significance (e.g., Watch, Warning, Advisory, or Statement).  See
+Appendix A for the lists of valid phenomenon and significance level codes (which
+are discussed in Sections 2.1.4 and 2.1.5, respectively), and Appendix C for the
+list of valid events.  Common examples of events include Tornado Warning,
+Winter Storm Watch, Wind Advisory, and Lakeshore Flood Statement.
+d. Event Beginning Time: This is the first date-time group of the P-VTEC string. 
+An event typically begins in a particular area either when issuance criteria are
+forecast to be initially met or exceeded, or when public safety, transportation
+and/or commerce are adversely affected as a direct result of the expected or
+occurring hydrometeorological conditions.  Specific implementations of the Event
+Beginning Time in NWS products may be found in the relevant Product
+Specifications documents.  This time also may be found in plain language in the
+narrative text of the product/segment.  For any actions taken after the event has
+begun in a particular area, the P-VTEC Event Beginning Time will be coded as
+zeros.
+e. Flood Beginning Time:  This is the first date-time group of the H-VTEC string
+and is the time when the forecast point is expected to (or actually did) exceed
+flood stage.  This time also may be found in plain language in the narrative text of
+the product/segment.  For certain hydrologic events (see Section 4.1.4), the H-
+VTEC Flood Beginning Time will be coded as zeros.
+f. Flood Crest Time: This is the second date-time group of the H-VTEC string and
+is the time when the forecast point is expected to (or actually did) reach its flood
+crest.  This time also may be found in plain language in the narrative text of the
+
+--- PDF page 31 ---
+NWSI 10-1703   DECEMBER 29, 2008
+31
+4.1.3 ic (Immediate Cause).  Identifies the immediate cause of the flood.  See Appendix B for
+immediate cause codes.
+4.1.4 yymmddThhnnZB.yymmddThhnnZC.yymmddThhnnZE (Flood Timing).  These
+groups, respectively, identify the actual (or forecast) beginning, crest, and ending times of the
+flooding at the forecast point by year, month, day, hour, and minute in UTC.  For Flood/Flash
+Flood Watches, Areal Flood Advisories, Areal Flood Warnings, and Flash Flood Warnings, these
+groups are coded as zeros (000000T0000Z).
+4.1.4.1 H-VTEC Flood Beginning Time versus P-VTEC Event Beginning Time.  In Flood
+Warnings for Forecast Points, the H-VTEC Flood Beginning Time reflects the time that the
+forecast point is expected to reach (or actually did reach) flood stage while the P-VTEC Event
+Beginning Time reflects the time when the Flood Warning event begins.  These two times, when
+not coded as zeros, are generally the same, except when flooding begins before an initial Flood
+Warning is issued.  In that case, the H-VTEC Flood Beginning Time will be coded with the time
+flooding began (in the past) and the P-VTEC Event Beginning Time will be coded with the time
+the warning is issued (the present time).
+4.1.4.2 H-VTEC Flood Ending Time versus P-VTEC Event Ending Time.  In Flood Warnings
+for Forecast Points, the H-VTEC Flood Ending Time reflects the time that the forecast point is
+expected to fall below (or actually fell below) flood stage, while the P-VTEC Event Ending Time
+reflects the time when the Flood Warning event is expected to end.
+These times will not necessarily always be the same.  During the flood event, the P-VTEC Event
+Ending Time may be set later than the H-VTEC Flood Ending Time to reflect the extra time for
+flooding to end in the area around the forecast point or gauge (which is reflected in the H-VTEC
+time).  See NWSI 10-922 Sections 7.2.4 and 8.2.4 for more details.   Another case is when a
+flood warning is cancelled before the most recently forecast ending time.  The H-VTEC Flood
+Ending Time will be coded with the time the flooding actually ended (i.e., the time that the
+forecast point fell below flood stage), while the P-VTEC Event Ending Time will retain the time
+it had in the most recent product issuance.
+4.1.5 fr (Flood Record Status).  Identifies how the flood compares to the flood of record.  For
+Flood/Flash Flood Watches, Areal Flood Warnings, Flash Flood Warnings, and Areal Flood
+Advisories, this element is coded as two letter Os (OO).   See Appendix B for the flood record
+status codes.
+4.2 Example of a Full H-VTEC String (with  associated UGC and P-VTEC Strings).  For
+more information on the format of examples used in this directive, see Appendix D, Section 1.
+Scenario: Initial issuance of a Point Flood Warning
+Issuing Office: WFO Mount Holly NJ (KPHI)
+Current time: 1510 UTC on April 15, 2007
+Event (Product): Flood Warning (FLW)
+Immediate Cause: Excessive Rainfall
+Product valid for: New Jersey County 35, Millstone River at Blackwells Mills (BKWN4)
+Product expiration time: 2110 UTC on April 15, 2007
+

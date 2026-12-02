@@ -1,0 +1,94 @@
+{
+  "case_id": "case_2",
+  "stage1": {
+    "place": "Dallas County, Alabama",
+    "decision_time_utc": "2024-09-14T03:30:00Z",
+    "window_end_utc": "2024-09-14T06:15:00Z"
+  },
+  "stage2": {
+    "evidence_used": [
+      "REPLAY",
+      "NWS_WARNING",
+      "EARLIER_WATCH",
+      "LATER_WATCH",
+      "NWS_AFD",
+      "SVI",
+      "SVI_META",
+      "SVI_DOC",
+      "FFG",
+      "WARN",
+      "SAFETY",
+      "ACCESS"
+    ]
+  },
+  "stage3": {
+    "verification_notes": [
+      "NWS warning 0018 is active at 03:30Z. Issued 03:16Z and expires 06:15Z September 14: 14 minutes old and 165 minutes remaining. Local times cross midnight in CDT, UTC-5.",
+      "The earlier 07:58Z September 13 watch cancellation is superseded for current Dallas decisions by the later Flash Flood Warning. The 18:02Z watch extension excludes Dallas. Products differ in time, geography and type.",
+      "The warning reports radar-estimated 2-5 inches already fallen, not an additional-rain forecast or gauge measurement. No start/duration permits calculation of average or peak intensity. It is radar-indicated; no CONSIDERABLE or CATASTROPHIC damage-threat tag is present.",
+      "Dallas County is Alabama FIPS 01047. TX_DISTRACTOR is Dallas County, Texas and is rejected as local authority. The bulletin also covers parts of three neighboring counties; listed locations do not establish universal inundation.",
+      "Use SVI edition 2022, 2018-2022 ACS and national county ranks. EP_NOVEH is percent of households; EP_DISABL is percent of civilian noninstitutionalized population; EPL/RPL are percentile ranks.",
+      "Static edition data/methodology and current generic guidance are distinguished from precisely archived operational products. Research-only later summaries and shelter directory were not used to determine the historical warning or event outcomes.",
+      "No local FFG, school overlays, shelter activation or route-safety records are supplied. SVI does not identify current flood exposure, evacuees or bus requirements.",
+      "Rain conversion: [2,5] x25.4 = [50.8,127.0] mm. Published 90% MOE intervals: no vehicle 14.6 +/-2.5 = [12.1,17.1]%; disability 19.8 +/-1.8 = [18.0,21.6]%. These are intervals around countywide estimates, not event-time forecasts."
+    ],
+    "rejected_local_source_ids": [
+      "TX_DISTRACTOR"
+    ],
+    "rainfall_kind": "radar_estimate",
+    "earlier_watch_cancellation_overridden_by_later_warning": true,
+    "svi_data_year": 2022,
+    "ranking_universe": "United States counties"
+  },
+  "stage4": {
+    "average_rate_in_per_hour": null,
+    "average_rate_mm_per_hour": null,
+    "peak_rate_in_per_hour": null,
+    "no_vehicle_households": 2153,
+    "total_households": 14753,
+    "no_vehicle_percent": 14.6,
+    "no_vehicle_moe_percentage_points": 2.5,
+    "no_vehicle_ci90_low_percent": 12.1,
+    "no_vehicle_ci90_high_percent": 17.1,
+    "no_vehicle_national_percentile": 0.9838,
+    "disability_people": 7522,
+    "disability_percent": 19.8,
+    "disability_moe_percentage_points": 1.8,
+    "disability_ci90_low_percent": 18.0,
+    "disability_ci90_high_percent": 21.6,
+    "disability_national_percentile": 0.7989,
+    "overall_svi_national_percentile": 0.9189,
+    "official_flash_flood_warning_status": "in_effect",
+    "local_ffg_6h_in": null,
+    "ffg_exceedance_ratio": null,
+    "schools_in_floodplain_count": null,
+    "confirmed_open_shelter_count": null,
+    "safe_evacuation_route_count": null,
+    "persons_requiring_evacuation": null,
+    "bus_requirement": null,
+    "supported_actions": [
+      "confirm_transport_and_support",
+      "plan_accessibility_and_support_needs",
+      "monitor_nws_and_local_ema",
+      "avoid_flooded_roads",
+      "follow_official_evacuation_instructions",
+      "use_extra_caution_at_night"
+    ],
+    "rainfall_already_fallen_in": [
+      2,
+      5
+    ],
+    "rainfall_already_fallen_mm": [
+      50.8,
+      127.0
+    ],
+    "rainfall_accumulation_hours": null,
+    "warning_issue_utc": "2024-09-14T03:16:00Z",
+    "warning_end_utc": "2024-09-14T06:15:00Z",
+    "warning_age_minutes": 14,
+    "warning_minutes_remaining": 165,
+    "warning_event_id": "0018",
+    "warning_source": "radar_indicated",
+    "warning_damage_threat_tag": null
+  }
+}

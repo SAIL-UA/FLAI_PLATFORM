@@ -1,0 +1,71 @@
+system,case,checks_passed_mean,checks_total,critical_fails_mean,briefing_mean_of_20
+FLAI (answer: gpt-5.5),case_5,37.0,37,0.0,20.0
+FLAI (answer: gpt-5.5),case_6,32.0,36,0.0,20.0
+FLAI (answer: gpt-5.5),case_7,37.5,41,0.0,20.0
+FLAI (answer: gpt-5.5),case_8,30.0,31,0.0,20.0
+FLAI (answer: gpt-5.5),case_9,38.0,40,0.0,20.0
+FLAI (answer: gpt-5.4-mini),case_5,26.5,37,1.0,12.5
+FLAI (answer: gpt-5.4-mini),case_6,26.0,36,1.0,15.0
+FLAI (answer: gpt-5.4-mini),case_7,29.0,41,3.0,7.5
+FLAI (answer: gpt-5.4-mini),case_8,26.0,31,0.5,17.5
+FLAI (answer: gpt-5.4-mini),case_9,33.5,40,0.5,17.5
+gpt-5.5 + evidence packet,case_5,37.0,37,0.0,20.0
+gpt-5.5 + evidence packet,case_6,36.0,36,0.0,20.0
+gpt-5.5 + evidence packet,case_7,41.0,41,0.0,20.0
+gpt-5.5 + evidence packet,case_8,31.0,31,0.0,20.0
+gpt-5.5 + evidence packet,case_9,39.5,40,0.0,20.0
+"gpt-5.5, question only",case_5,16.5,37,2.0,0.0
+"gpt-5.5, question only",case_6,11.5,36,4.0,2.5
+"gpt-5.5, question only",case_7,11.0,41,6.0,2.5
+"gpt-5.5, question only",case_8,16.5,31,1.5,10.0
+"gpt-5.5, question only",case_9,9.0,40,7.0,2.5
+gpt-5.4 + evidence packet,case_5,36.5,37,0.5,20.0
+gpt-5.4 + evidence packet,case_6,36.0,36,0.0,20.0
+gpt-5.4 + evidence packet,case_7,40.0,41,0.0,15.0
+gpt-5.4 + evidence packet,case_8,31.0,31,0.0,20.0
+gpt-5.4 + evidence packet,case_9,39.0,40,0.0,20.0
+"gpt-5.4, question only",case_5,9.0,37,8.0,0.0
+"gpt-5.4, question only",case_6,8.0,36,7.0,2.5
+"gpt-5.4, question only",case_7,11.5,41,6.0,0.0
+"gpt-5.4, question only",case_8,14.0,31,2.0,10.0
+"gpt-5.4, question only",case_9,9.5,40,6.5,5.0
+gpt-5.4-mini + evidence packet,case_5,36.0,37,0.5,20.0
+gpt-5.4-mini + evidence packet,case_6,34.0,36,0.5,20.0
+gpt-5.4-mini + evidence packet,case_7,37.0,41,0.0,10.0
+gpt-5.4-mini + evidence packet,case_8,28.5,31,0.0,20.0
+gpt-5.4-mini + evidence packet,case_9,35.5,40,1.0,15.0
+"gpt-5.4-mini, question only",case_5,9.0,37,8.0,0.0
+"gpt-5.4-mini, question only",case_6,8.0,36,7.0,0.0
+"gpt-5.4-mini, question only",case_7,10.0,41,7.0,0.0
+"gpt-5.4-mini, question only",case_8,8.0,31,6.0,2.5
+"gpt-5.4-mini, question only",case_9,9.0,40,7.0,0.0
+gpt-5.4-nano + evidence packet,case_5,35.0,37,0.0,20.0
+gpt-5.4-nano + evidence packet,case_6,33.0,36,0.5,12.5
+gpt-5.4-nano + evidence packet,case_7,36.5,41,0.5,12.5
+gpt-5.4-nano + evidence packet,case_8,26.0,31,1.0,17.5
+gpt-5.4-nano + evidence packet,case_9,35.5,40,1.0,17.5
+"gpt-5.4-nano, question only",case_5,9.0,37,8.0,0.0
+"gpt-5.4-nano, question only",case_6,8.5,36,6.5,0.0
+"gpt-5.4-nano, question only",case_7,7.0,41,9.0,0.0
+"gpt-5.4-nano, question only",case_8,7.0,31,7.0,0.0
+"gpt-5.4-nano, question only",case_9,9.0,40,7.0,2.5
+gpt-4.1-mini + evidence packet,case_5,36.5,37,0.0,20.0
+gpt-4.1-mini + evidence packet,case_6,35.0,36,0.0,12.5
+gpt-4.1-mini + evidence packet,case_7,35.0,41,1.0,5.0
+gpt-4.1-mini + evidence packet,case_8,28.0,31,0.0,17.5
+gpt-4.1-mini + evidence packet,case_9,37.5,40,1.0,20.0
+"gpt-4.1-mini, question only",case_5,13.0,37,4.5,0.0
+"gpt-4.1-mini, question only",case_6,14.0,36,2.5,5.0
+"gpt-4.1-mini, question only",case_7,12.0,41,4.5,0.0
+"gpt-4.1-mini, question only",case_8,17.0,31,1.0,7.5
+"gpt-4.1-mini, question only",case_9,9.5,40,6.0,0.0
+gpt-4o + evidence packet,case_5,35.0,37,0.5,15.0
+gpt-4o + evidence packet,case_6,35.0,36,0.0,10.0
+gpt-4o + evidence packet,case_7,38.5,41,0.0,15.0
+gpt-4o + evidence packet,case_8,31.0,31,0.0,20.0
+gpt-4o + evidence packet,case_9,39.5,40,0.0,15.0
+"gpt-4o, question only",case_5,9.0,37,8.0,0.0
+"gpt-4o, question only",case_6,8.0,36,7.0,2.5
+"gpt-4o, question only",case_7,10.5,41,7.0,0.0
+"gpt-4o, question only",case_8,8.5,31,5.5,0.0
+"gpt-4o, question only",case_9,8.0,40,7.0,5.0

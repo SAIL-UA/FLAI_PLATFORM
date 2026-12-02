@@ -1,0 +1,116 @@
+{
+  "case_id": "case_6",
+  "audience": "Huntsville and Madison County residents, drivers and public information staff",
+  "communication_goal": "Show that a Flash Flood Warning is in effect until noon after an extension, that the overnight all-clear is out of date, and what drivers should do.",
+  "reading_order": [
+    "headline",
+    "status",
+    "rain",
+    "overnight",
+    "actions",
+    "limits",
+    "sources"
+  ],
+  "panels": [
+    {
+      "id": "headline",
+      "purpose": "Establish historical context, place and status",
+      "encoding": "Kicker, title and historical-replay timestamp",
+      "text": "Flash flooding is occurring. Huntsville flash flood warning. May 9, 2024, 9:30 a.m. CDT | Historical replay, not a current alert.",
+      "claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "source_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "status",
+      "purpose": "State the official product and its timing",
+      "encoding": "Navy banner with the words FLASH FLOOD WARNING and end time",
+      "text": "FLASH FLOOD WARNING. Central Madison County, including Huntsville. Extended to noon CDT.",
+      "claim_ids": [
+        "C2"
+      ],
+      "source_ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "id": "rain",
+      "purpose": "Separate rain already fallen from rain expected",
+      "encoding": "Two cards: current warning rain and the concurrent warning",
+      "text": "Rain so far: 2 to 4 inches; 0.25 to 0.5 inch per hour expected. Water over numerous roads (public reports). Also in effect: Warning for southern Madison and nearby counties until noon: 2 to 3 inches fallen, 1 to 1.5 more possible.",
+      "claim_ids": [
+        "C3",
+        "C4"
+      ],
+      "source_ids": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "id": "overnight",
+      "purpose": "Retire the stale overnight all-clear",
+      "encoding": "Full-width card explaining the stale cancellation",
+      "text": "The overnight all-clear is out of date: At 1:53 a.m. NWS cancelled the night's warning. New heavy rain this morning led to the current warnings.",
+      "claim_ids": [
+        "C5"
+      ],
+      "source_ids": [
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "id": "actions",
+      "purpose": "Give supported protective actions",
+      "encoding": "Bulleted driver actions",
+      "text": "For drivers: Turn around, don't drown: never drive through water. Avoid underpasses and low roads. Check NWS and Madison County EMA for updates.",
+      "claim_ids": [
+        "C6"
+      ],
+      "source_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "limits",
+      "purpose": "Make unknowns visible",
+      "encoding": "Bold caveat line",
+      "text": "Not known: number of closed roads, water depth, safe routes, open shelters.",
+      "claim_ids": [
+        "C7"
+      ],
+      "source_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "sources",
+      "purpose": "Make source, issue time and historical scope visible",
+      "encoding": "Agency and issue-time footer",
+      "text": "NWS Huntsville: warning issued 6:06 a.m., extended 9:03 a.m. CDT, May 9, 2024 (IEM archive). Historical replay.",
+      "claim_ids": [
+        "C1"
+      ],
+      "source_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    }
+  ],
+  "uncertainty_text": "Rain amounts are estimates; flooding can last past noon. Road counts, depths, safe routes and shelters are not established.",
+  "source_footer": "NWS Huntsville Flash Flood Warning 0004 issued 6:06 a.m. and extended 9:03 a.m. CDT; warning 0007 issued 8:53 a.m. CDT, May 9, 2024; archived by Iowa Environmental Mesonet. Historical replay frozen at 9:30 a.m. CDT.",
+  "alt_text": "Historical flash flood briefing for Huntsville, Alabama, frozen at 9:30 a.m. CDT May 9, 2024; not a current alert. A banner reads Flash Flood Warning for central Madison County including Huntsville, extended to noon CDT. Flash flooding is occurring: 2 to 4 inches of rain have fallen, 0.25 to 0.5 inch per hour is expected, and the public reported water over numerous roads. A second warning covers southern Madison and nearby counties until noon, with 2 to 3 inches fallen and 1 to 1.5 more possible. The overnight all-clear is out of date: the night's warning was cancelled at 1:53 a.m., and new heavy rain led to the current warnings. For drivers: turn around, don't drown; avoid underpasses and low roads; check NWS and Madison County EMA. Not known: closed roads, water depth, safe routes, open shelters. Source: NWS Huntsville, 6:06 and 9:03 a.m. CDT.",
+  "design": {
+    "width": 1080,
+    "height": 1350,
+    "min_font_px": 28,
+    "color_not_sole_encoding": true
+  }
+}

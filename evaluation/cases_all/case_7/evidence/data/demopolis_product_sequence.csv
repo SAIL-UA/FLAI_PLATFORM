@@ -1,0 +1,4 @@
+source_id,issued_utc,gauge_id,observation_utc,observed_stage_ft,flood_stage_ft,current_category_words,forecast_category_words,hvtec_crest_utc,hvtec_fall_below_utc,warning_end_utc,impact_levels_ft
+E3,2019-03-02T14:37:00Z,DLDA1,2019-03-02T14:15:00Z,82.8,68.0,moderate,moderate,2019-03-02T12:30:00Z,,until further notice,84
+E2,2019-03-06T01:45:00Z,DLDA1,2019-03-06T01:15:00Z,77.0,68.0,moderate,moderate,2019-03-02T12:30:00Z,2019-03-10T15:54:00Z,2019-03-11T03:54:00Z,77
+E1,2019-03-06T15:25:00Z,DLDA1,2019-03-06T14:15:00Z,75.8,68.0,minor,minor,2019-03-02T12:30:00Z,2019-03-10T14:00:00Z,2019-03-11T02:00:00Z,77

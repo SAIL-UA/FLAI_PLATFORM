@@ -1,0 +1,58 @@
+082 
+WGUS74 KMOB 191814
+FFSMOB
+
+Flash Flood Statement
+National Weather Service Mobile AL
+114 PM CDT Mon Jun 19 2023
+
+ALC003-097-192030-
+/O.CON.KMOB.FF.W.0025.000000T0000Z-230619T2030Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Baldwin AL-Mobile AL-
+114 PM CDT Mon Jun 19 2023
+
+...FLASH FLOOD WARNING REMAINS IN EFFECT UNTIL 330 PM CDT THIS 
+AFTERNOON FOR SOUTHWESTERN BALDWIN AND SOUTHWESTERN MOBILE 
+COUNTIES...
+
+At 114 PM CDT, Doppler radar indicated thunderstorms producing heavy 
+rain across the warned area. Between 3 and 6 inches of rain have 
+fallen. The expected rainfall rate is 2 to 3 inches in 1 hour. 
+Additional rainfall amounts of 2 to 4 inches are possible in the 
+warned area. Flash flooding is ongoing or expected to begin shortly.
+
+HAZARD...Life threatening flash flooding. Thunderstorms producing
+         flash flooding.
+
+SOURCE...Radar.
+
+IMPACT...Life threatening flash flooding of creeks and streams,
+         urban areas, highways, streets and underpasses.
+
+Some locations that will experience flash flooding include...
+  Tillmans Corner, Fairhope, Foley, Theodore, Grand Bay, 
+  Robertsdale, Bayou La Batre, Point Clear, Magnolia Springs, Bon 
+  Secour, Summerdale, Silverhill, Alabama Port, Coden, Battles 
+  Wharf, Barnwell, Sunny Cove, Mon Louis, Faustinas and Bayleys 
+  Corner.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3061 8841 3060 8806 3057 8760 3027 8762
+      3039 8840
+
+FLASH FLOOD...RADAR INDICATED
+FLASH FLOOD DAMAGE THREAT...CONSIDERABLE
+EXPECTED RAINFALL RATE...2-3 INCHES IN 1 HOUR
+
+$$
+
+MM

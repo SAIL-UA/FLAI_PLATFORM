@@ -1,0 +1,70 @@
+{
+  "case_id": "case_8",
+  "stage1": {
+    "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+    "decision_time_utc": "2025-04-06T13:45:00Z",
+    "window_end_utc": "2025-04-06T16:30:00Z"
+  },
+  "stage2": {
+    "evidence_used": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6"
+    ]
+  },
+  "stage3": {
+    "verification_notes": [
+      "E3 (warning 0009) was scheduled to run to 14:45Z, after the cutoff, but E1 cancelled it at 13:27Z and E2 replaced it with Flood Advisory 0029 for the same polygon.",
+      "No Flash Flood Warning covers Tuscaloosa County at 13:45Z. Warning 0010 (E6) is in effect but only for Jefferson, Shelby and St. Clair counties.",
+      "Two Flood Advisories cover Tuscaloosa: 0029 to 14:45Z and the earlier multi-county 0025 to 16:30Z.",
+      "The Flood Watch (FA.A.0003, E5) continues for all of central Alabama through Monday evening, 2025-04-08T00:00Z.",
+      "E3's rainfall (1.5-2 in fallen, 1-2 in more) is superseded by E2 (2.5-3 in fallen, 0.5-1 in more)."
+    ],
+    "most_recent_ffw_event_id": "KBMX.FF.W.0009",
+    "ffw_cancelled_utc": "2025-04-06T13:27:00Z",
+    "ffw_original_end_utc": "2025-04-06T14:45:00Z",
+    "minutes_since_cancellation": 18,
+    "ffw_replaced_by_advisory": true,
+    "other_ffw_in_effect_event_id": "KBMX.FF.W.0010",
+    "other_ffw_covers_tuscaloosa_county": false
+  },
+  "stage4": {
+    "official_flash_flood_warning_status": "cancelled",
+    "flash_flood_warning_in_effect_for_place": false,
+    "most_severe_active_short_fuse_product": "flood_advisory",
+    "flood_advisory_in_effect": true,
+    "advisory_event_ids_in_effect": [
+      "KBMX.FA.Y.0025",
+      "KBMX.FA.Y.0029"
+    ],
+    "replacing_advisory_expires_utc": "2025-04-06T14:45:00Z",
+    "replacing_advisory_minutes_remaining": 60,
+    "last_advisory_end_utc": "2025-04-06T16:30:00Z",
+    "advisory_rain_fallen_in": [
+      2.5,
+      3
+    ],
+    "advisory_additional_rain_in": [
+      0.5,
+      1
+    ],
+    "cancelled_warning_rain_fallen_in": [
+      1.5,
+      2
+    ],
+    "flood_watch_in_effect": true,
+    "flood_watch_event_id": "KBMX.FA.A.0003",
+    "flood_watch_expires_utc": "2025-04-08T00:00:00Z",
+    "flood_watch_hours_remaining": 34.25,
+    "damage_threat_tag": null,
+    "primary_protective_action": "avoid_flooded_roads",
+    "flooded_road_count": null,
+    "confirmed_open_shelters": null,
+    "verified_safe_routes": null,
+    "guaranteed_storm_total_in": null,
+    "interpretation": "No Flash Flood Warning is in effect for Tuscaloosa. Warning 0009 was cancelled at 8:27 a.m. CDT and replaced with a Flood Advisory (minor flooding of low-lying and poor-drainage areas) until 9:45 a.m.; another advisory runs to 11:30 a.m. and the Flood Watch continues through Monday evening."
+  }
+}

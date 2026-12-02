@@ -1,0 +1,12 @@
+{
+  "case_id": "case_9",
+  "version": "1.0",
+  "title": "Mobile County flash flood warning and transport-vulnerable households",
+  "place": "Mobile County, Alabama",
+  "decision_time_utc": "2023-06-19T18:45:00Z",
+  "window_end_utc": "2023-06-19T20:30:00Z",
+  "time_label": "1:45 p.m. CDT Jun 19, 2023; warning until 3:30 p.m. CDT",
+  "scenario": "Historical replay at 1:45 p.m. CDT on June 19, 2023. Flash Flood Warning 0025 covers southwestern Mobile County (CONSIDERABLE after the 1:14 p.m. statement). The packet holds the CDC/ATSDR SVI 2022 national county record for Mobile County and the Alabama-ranked county file.",
+  "task": "Use the latest product's rainfall and tag; report SVI counts, denominators, MOEs, 90% intervals and national percentile ranks (not Alabama ranks, not percents of people); keep warned-area counts, evacuation needs, shelters and buses null.",
+  "author": "FLAI team (cases_new/, built by build_case.py)"
+}

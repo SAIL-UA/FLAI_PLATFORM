@@ -1,0 +1,7 @@
+At noon CDT on Wednesday, September 16, 2020, Hurricane Sally had made landfall near Gulf Shores about two hours earlier. Gulf Shores and Foley were still covered by NWS Mobile’s Flash Flood Emergency, KMOB.FF.W.0032, issued at 11:00 a.m. CDT (1600Z). It was scheduled to expire at 1:00 p.m. CDT (1800Z), leaving about 60 minutes in this assessment window.
+
+The governing product described a **CATASTROPHIC** damage threat and flooding that was **RADAR INDICATED**. It reported that roughly 10 to 15 inches of rain had already fallen and expected another 1 to 2 inches during the next three hours—about 0.333 to 0.667 inches per hour if evenly distributed. These are warning-period amounts, not a guaranteed storm total, and the products did not establish water depths at homes, rescue totals, shelters, or safe routes.
+
+A newer overlapping warning, KMOB.FF.W.0033, was issued at 11:45 a.m. CDT (1645Z) and included both communities. Its lower **CONSIDERABLE** threat does not replace the still-active emergency-level warning 0032. An earlier emergency, KMOB.FF.W.0031, had ended at 10:00 a.m. CDT; that earlier expiration is not evidence that flooding has ended.
+
+People in flooded or threatened locations should move to higher ground now. Do not drive or walk through floodwater, and do not wait for the scheduled warning expiration. Conditions, road closures, and access may be unknown; continue monitoring official NWS and local emergency-management updates.

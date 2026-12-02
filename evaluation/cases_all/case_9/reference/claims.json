@@ -1,0 +1,69 @@
+[
+ {
+  "id": "C1",
+  "kind": "scenario",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Historical replay frozen at 1:45 p.m. CDT June 19, 2023; window to 3:30 p.m. CDT."
+ },
+ {
+  "id": "C2",
+  "kind": "observed",
+  "source_ids": [
+   "E1",
+   "E2"
+  ],
+  "text": "Flash Flood Warning 0025 for southwestern Mobile County is in effect until 3:30 p.m. CDT, damage threat CONSIDERABLE."
+ },
+ {
+  "id": "C3",
+  "kind": "observed",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Radar estimates 3 to 6 inches fallen; 2 to 3 inches per hour possible; 2 to 4 inches more."
+ },
+ {
+  "id": "C4",
+  "kind": "observed",
+  "source_ids": [
+   "E3"
+  ],
+  "text": "County-wide, 10,773 of 159,605 households have no vehicle: 6.7% (90% range 6.2-7.2%)."
+ },
+ {
+  "id": "C5",
+  "kind": "observed",
+  "source_ids": [
+   "E3"
+  ],
+  "text": "56,536 people, 13.8% (range 13.4-14.2%) of the civilian noninstitutionalized population, have a disability."
+ },
+ {
+  "id": "C6",
+  "kind": "derived",
+  "source_ids": [
+   "E3",
+   "E6"
+  ],
+  "text": "Among U.S. counties Mobile ranks at the 69th percentile for no vehicle, 32nd for disability and 83rd overall; ranks, not percents of people."
+ },
+ {
+  "id": "C7",
+  "kind": "limitation",
+  "source_ids": [
+   "E3",
+   "E4"
+  ],
+  "text": "SVI is county-wide (2022 edition, ACS 2018-2022): it does not give counts inside the warned area, evacuation needs, buses or shelters."
+ },
+ {
+  "id": "C8",
+  "kind": "guidance",
+  "source_ids": [
+   "E1"
+  ],
+  "text": "Avoid flooded roads; people without a car or with mobility needs should arrange help early."
+ }
+]

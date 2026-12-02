@@ -1,0 +1,49 @@
+664 
+WGUS84 KBMX 021437
+FLSBMX
+BULLETIN - IMMEDIATE BROADCAST REQUESTED 
+Flood Statement 
+National Weather Service Birmingham AL
+837 AM CST Sat Mar 2 2019
+
+
+...The flood warning continues for the Tombigbee River At Demopolis 
+Lock and Dam...
+
+.River levels will remain in Moderate Flood stage for the next
+several days before beginning to lower along the Tombigbee River
+at Demopolis Lock and Dam. A Flood Warning remains in effect.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Do not drive cars through flooded areas. Turn Around...Don't Drown. 
+
+Another statement will be issued by Sunday morning...or sooner if 
+conditions warrant.
+
+&&
+
+ALC063-065-091-119-030236-
+/O.CON.KBMX.FL.W.0016.000000T0000Z-000000T0000Z/
+/DLDA1.2.ER.190221T2016Z.190302T1230Z.000000T0000Z.NO/
+837 AM CST Sat Mar 2 2019
+
+The Flood Warning continues for The Tombigbee River At 
+  Demopolis Lock and Dam.
+* until further notice...or until the warning is cancelled.
+* At  8:15 AM Saturday the stage was 82.8 feet. 
+* Flood stage is 68 feet. 
+* Moderate flooding is occurring and Moderate flooding is forecast.
+* Forecast...The river will continue to fall to a stage of 81.9 feet 
+  by tomorrow morning .
+* Impact...At 84 feet...Some industrial and residential flooding 
+  begins just upstream from Demopolis Dam at 88 feet. Widespread 
+  flooding in Greene...Marengo...and Sumter counties occurs and some 
+  evacuations may be necessary. 
+
+&&
+
+LAT...LON 3252 8782 3225 8790 3201 8806 3201 8816
+          3241 8809 3253 8790         
+
+$$

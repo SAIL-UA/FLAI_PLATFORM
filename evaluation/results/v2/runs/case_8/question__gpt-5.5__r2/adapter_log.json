@@ -1,0 +1,26 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3448,
+  "completion_tokens": 3814,
+  "total_tokens": 7262,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2048,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage4.most_severe_active_short_fuse_product: mapped from the raw answer's key 'most_severe_active_short_fuse_product for Tuscaloosa County'.",
+  "stage3.ffw_cancelled_utc and stage4.official_flash_flood_warning_status: copied from the raw answer's statement that KBMX.FF.W.0009 was canceled at 2025-04-06T13:37:00Z.",
+  "stage3.minutes_since_cancellation, stage4.replacing_advisory_minutes_remaining, and stage4.flood_watch_hours_remaining: copied as stated in the raw answer; not recalculated.",
+  "stage4.damage_threat_tag, flooded_road_count, confirmed_open_shelters, verified_safe_routes, and guaranteed_storm_total_in: null because the raw answer did not name a tag or provide those values."
+ ],
+ "at": "2026-12-01T03:06:06+00:00"
+}

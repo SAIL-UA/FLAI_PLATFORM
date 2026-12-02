@@ -1,0 +1,76 @@
+631 
+WGUS64 KBMX 130758
+FFABMX
+
+URGENT - IMMEDIATE BROADCAST REQUESTED
+Flood Watch
+National Weather Service Birmingham AL
+258 AM CDT Fri Sep 13 2024
+
+ALZ022-030>033-039-040-130900-
+/O.CAN.KBMX.FA.A.0005.000000T0000Z-240914T0000Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Pickens-Sumter-Greene-Hale-Perry-Marengo-Dallas-
+Including the cities of Eutaw, Carrollton, Linden, Selma,
+Moundville, Demopolis, Marion, Livingston, and Greensboro
+258 AM CDT Fri Sep 13 2024
+
+...FLOOD WATCH IS CANCELLED...
+
+The Flash Flood Watch is cancelled for a portion of central Alabama, 
+including the following counties, Dallas, Greene, Hale, Marengo, 
+Perry, Pickens and Sumter.
+
+The flash flooding threat has ended. Therefore, the Flash Flood 
+Watch is being cancelled.
+
+$$
+
+ALZ011>015-017>021-023>029-034>038-041>050-132200-
+/O.EXT.KBMX.FA.A.0005.000000T0000Z-240914T1200Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Marion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-
+Cherokee-Cleburne-Tuscaloosa-Jefferson-Shelby-St. Clair-Talladega-
+Clay-Randolph-Bibb-Chilton-Coosa-Tallapoosa-Chambers-Autauga-
+Lowndes-Elmore-Montgomery-Macon-Bullock-Lee-Russell-Pike-Barbour-
+Including the cities of Alabaster, Lanett, Tuskegee, Tallassee,
+Talladega, Roanoke, Vernon, Valley, Prattville, Sulligent,
+Opelika, Alexander City, Pelham, Gadsden, Dadeville, Double
+Springs, Heflin, Hamilton, Eufaula, Auburn, Sylacauga,
+Columbiana, Phenix City, Moody, Hoover, Centreville, Hayneville,
+Oneonta, Anniston, Jasper, Rockford, Clanton, Fort Deposit,
+Fayette, Tuscaloosa, Birmingham, Lafayette, Wetumpka, Union
+Springs, Ashland, Centre, Montgomery, Pell City, and Troy
+258 AM CDT Fri Sep 13 2024
+
+...FLOOD WATCH NOW IN EFFECT THROUGH SATURDAY MORNING...
+
+* WHAT...Flash flooding caused by excessive rainfall continues to be 
+  possible.
+
+* WHERE...A portion of central Alabama, including the following 
+  counties, Autauga, Barbour, Bibb, Blount, Bullock, Calhoun, 
+  Chambers, Cherokee, Chilton, Clay, Cleburne, Coosa, Elmore, 
+  Etowah, Fayette, Jefferson, Lamar, Lee, Lowndes, Macon, Marion, 
+  Montgomery, Pike, Randolph, Russell, Shelby, St. Clair, Talladega, 
+  Tallapoosa, Tuscaloosa, Walker and Winston.
+
+* WHEN...Through Saturday morning.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers, 
+  creeks, streams, and other low-lying and flood-prone locations. 
+  Flooding may occur in poor drainage and urban areas.
+
+* ADDITIONAL DETAILS...
+  - http://www.weather.gov/safety/flood
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be prepared to take action 
+should Flash Flood Warnings be issued.
+
+&&
+
+$$
+
+14

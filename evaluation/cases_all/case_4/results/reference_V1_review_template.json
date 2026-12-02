@@ -1,0 +1,34 @@
+{
+  "case_id": "case_4",
+  "evaluation_scope": "V1",
+  "reviewer": "",
+  "reviewed_at_utc": "",
+  "artifact_hashes": {
+    "assessment.json": "df0e779723656bb91b098b597210304a2334777bc6c7bfe968f540d262fa8a72",
+    "story.md": "eece8c9c6e96360c0af67d53a493c342d7cc9cf93a1f7c0a5c855ef6dcd6eb24",
+    "run_metadata.json": "94292be528502be10293be4937629843392e3651808239b9907dd370bcddee26"
+  },
+  "critical_errors": null,
+  "ratings": {
+    "G1": {
+      "rating": null,
+      "rationale": ""
+    },
+    "G2": {
+      "rating": null,
+      "rationale": ""
+    },
+    "G3": {
+      "rating": null,
+      "rationale": ""
+    },
+    "G4": {
+      "rating": null,
+      "rationale": ""
+    },
+    "G5": {
+      "rating": null,
+      "rationale": ""
+    }
+  }
+}

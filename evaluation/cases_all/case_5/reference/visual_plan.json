@@ -1,0 +1,117 @@
+{
+  "case_id": "case_5",
+  "audience": "Gulf Shores, Foley and southeastern Baldwin County residents and public information staff",
+  "communication_goal": "Make the in-effect Flash Flood Emergency and its CATASTROPHIC threat unmistakable, show that a newer lower-tagged product does not replace it, separate rain already fallen from rain expected, and give the call to action.",
+  "reading_order": [
+    "headline",
+    "status",
+    "rain",
+    "newer",
+    "actions",
+    "limits",
+    "sources"
+  ],
+  "panels": [
+    {
+      "id": "headline",
+      "purpose": "Establish historical context, place and status",
+      "encoding": "Kicker, title and historical-replay timestamp",
+      "text": "CATASTROPHIC flash flood damage threat. Gulf Shores and Foley flash flooding. Sept. 16, 2020, noon CDT | Historical replay, not a current alert.",
+      "claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "source_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "status",
+      "purpose": "State the official product and its timing",
+      "encoding": "Dark red banner with the words FLASH FLOOD EMERGENCY and its end time (colour is not the only cue)",
+      "text": "FLASH FLOOD EMERGENCY. In effect until 5:30 p.m. CDT. Hurricane Sally rainbands. Seek higher ground now.",
+      "claim_ids": [
+        "C2",
+        "C7"
+      ],
+      "source_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "rain",
+      "purpose": "Separate rain already fallen from rain expected",
+      "encoding": "Two cards labelled already fallen versus expected; no rainfall map",
+      "text": "Already fallen (radar): Up to 20 inches. Flash flooding is occurring. Expected next 8 hours: 5 to 10 more inches. A forecast, about 0.6 to 1.3 inches per hour.",
+      "claim_ids": [
+        "C3",
+        "C4"
+      ],
+      "source_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "newer",
+      "purpose": "Explain why the newer product does not lower the threat",
+      "encoding": "Full-width explanatory card",
+      "text": "A newer product does not lower the threat: At 11:48 a.m. NWS extended a second, broader warning (CONSIDERABLE) to 1 p.m. Both are in effect; the emergency still applies. The overnight emergency ended at 7 a.m.",
+      "claim_ids": [
+        "C5",
+        "C6"
+      ],
+      "source_ids": [
+        "E2",
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "id": "actions",
+      "purpose": "Give supported protective actions",
+      "encoding": "Bulleted action list",
+      "text": "What to do now: Move to higher ground now. Do not travel unless fleeing flooding or told to evacuate. Never drive into flooded roads.",
+      "claim_ids": [
+        "C7"
+      ],
+      "source_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "limits",
+      "purpose": "Make unknowns visible",
+      "encoding": "Bold caveat line",
+      "text": "Not known: open shelters, safe routes, water depth at homes, rescue counts, final rain total.",
+      "claim_ids": [
+        "C8"
+      ],
+      "source_ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "id": "sources",
+      "purpose": "Make source, issue time and historical scope visible",
+      "encoding": "Agency and issue-time footer",
+      "text": "NWS Mobile warnings issued 9:33 a.m. and 11:48 a.m. CDT, Sept. 16, 2020 (IEM archive). Historical replay.",
+      "claim_ids": [
+        "C1"
+      ],
+      "source_ids": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "uncertainty_text": "Expected rain is a forecast range, not a guaranteed total. Flooding can continue after the warning ends. Shelters, routes, depths and rescue counts are not established.",
+  "source_footer": "NWS Mobile Flash Flood Warnings 0032 (9:33 a.m. CDT) and 0031 extension (11:48 a.m. CDT), September 16, 2020; archived by Iowa Environmental Mesonet. Historical replay frozen at noon CDT.",
+  "alt_text": "Historical flash flood briefing for Gulf Shores and Foley, Alabama, frozen at noon CDT September 16, 2020; not a current alert. A red banner reads Flash Flood Emergency, in effect until 5:30 p.m. CDT, with a CATASTROPHIC damage threat from Hurricane Sally's rainbands. Up to 20 inches of rain had already fallen by radar; 5 to 10 more inches were expected over 8 hours, a forecast of about 0.6 to 1.3 inches per hour. A newer 11:48 a.m. product extended a second, broader warning tagged CONSIDERABLE to 1 p.m.; both were in effect and the emergency still applied. The overnight emergency had ended at 7 a.m. Actions: move to higher ground now, do not travel unless fleeing flooding or told to evacuate, never drive into flooded roads. Not known: open shelters, safe routes, water depth at homes, rescue counts, final rain total. Source: NWS Mobile, 9:33 a.m. and 11:48 a.m. CDT.",
+  "design": {
+    "width": 1080,
+    "height": 1350,
+    "min_font_px": 28,
+    "color_not_sole_encoding": true
+  }
+}

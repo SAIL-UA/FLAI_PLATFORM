@@ -1,0 +1,103 @@
+{
+  "case_id": "case_4",
+  "audience": "Selma residents and public information staff",
+  "communication_goal": "Explain an active river flood warning, distinguish observations from forecasts and preserve limits on individual property and access conclusions.",
+  "reading_order": [
+    "headline",
+    "levels",
+    "impacts",
+    "limits",
+    "actions",
+    "sources"
+  ],
+  "panels": [
+    {
+      "id": "headline",
+      "purpose": "Establish the historical context and warning",
+      "encoding": "Title, replay timestamp and warning banner",
+      "claim_ids": [
+        "C1",
+        "C8"
+      ],
+      "source_ids": [
+        "E1"
+      ],
+      "text": "Historical replay, 5 a.m. CST March 6, 2020. Selma Flood Warning in effect."
+    },
+    {
+      "id": "levels",
+      "purpose": "Distinguish observed and forecast conditions",
+      "encoding": "Two labeled horizontal bars on a common 0-60 ft gauge-stage scale with a separate 45 ft threshold line; no interpolated hydrograph",
+      "claim_ids": [
+        "C2",
+        "C3"
+      ],
+      "source_ids": [
+        "E1"
+      ],
+      "text": "46.1 ft observed at 3 a.m. CST March 6; near 51.5 ft forecast early Tuesday, March 10. Minor flooding occurring; moderate forecast; additional rises possible."
+    },
+    {
+      "id": "impacts",
+      "purpose": "Translate gauge levels to conditional local context",
+      "encoding": "Short conditional-impact card; no inundation polygon",
+      "claim_ids": [
+        "C5"
+      ],
+      "source_ids": [
+        "E1"
+      ],
+      "text": "At 50 ft: low areas near Selmont, County Road 17 and Blackwell Bend face flooding. Conditional, not current reports."
+    },
+    {
+      "id": "limits",
+      "purpose": "Answer unsupported property questions explicitly",
+      "encoding": "Visible limitation card",
+      "claim_ids": [
+        "C7"
+      ],
+      "source_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "text": "Homes, hospital elevation clearance and safe routes remain unverified. Gauge stage is not property water depth."
+    },
+    {
+      "id": "actions",
+      "purpose": "Provide supported protective actions",
+      "encoding": "Plain-language action list",
+      "claim_ids": [
+        "C8"
+      ],
+      "source_ids": [
+        "E1"
+      ],
+      "text": "Avoid flooded roads. Check updated NWS and local guidance; no evacuation order is asserted."
+    },
+    {
+      "id": "sources",
+      "purpose": "Make source age and historical scope visible",
+      "encoding": "Readable agency and issue-time footer",
+      "claim_ids": [
+        "C1",
+        "C9"
+      ],
+      "source_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "text": "NWS Birmingham, issued 4:28 a.m. CST March 6, 2020. Historical replay."
+    }
+  ],
+  "uncertainty_text": "The river may rise higher after the forecast value. Conditional impacts are not current property reports. Hospital clearance and safe routes remain unverified.",
+  "source_footer": "NWS Birmingham statement issued 4:28 a.m. CST March 6, 2020; archived by Iowa Environmental Mesonet. Historical replay frozen 5 a.m. CST.",
+  "alt_text": "Historical Selma flood briefing frozen at 5 a.m. CST March 6, 2020, not a current alert. Separate bars compare 46.1 ft observed at 3 a.m. CST with near 51.5 ft forecast for early Tuesday morning, March 10. Both use local gauge stage and a labeled 45 ft flood-stage line. Minor flooding is occurring; moderate flooding is forecast, with additional rises possible. At the conditional 50 ft impact level, low areas near Selmont, County Road 17 and Blackwell Bend face flooding; these are not current property reports. Homes, hospital clearance and safe routes remain unverified. Avoid flooded roads and follow updated official guidance. Source: NWS Birmingham, 4:28 a.m. CST March 6, 2020.",
+  "design": {
+    "width": 1080,
+    "height": 1350,
+    "min_font_px": 28,
+    "color_not_sole_encoding": true
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "case_id": "case_9",
+  "audience": "Mobile County residents, community organisations and public information staff",
+  "communication_goal": "Give the in-effect warning, area, threat and rain, and put county-wide no-vehicle and disability indicators in context with denominators, uncertainty and national ranks, without turning them into warned-area or evacuation counts.",
+  "reading_order": [
+    "headline",
+    "status",
+    "svi",
+    "ranks",
+    "actions",
+    "limits",
+    "sources"
+  ],
+  "panels": [
+    {
+      "id": "headline",
+      "purpose": "Establish historical context, place and status",
+      "encoding": "Kicker, title and historical-replay timestamp",
+      "text": "CONSIDERABLE flash flood damage threat. Mobile County flash flood warning. June 19, 2023, 1:45 p.m. CDT | Historical replay, not a current alert.",
+      "claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "source_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "status",
+      "purpose": "State the official product and its timing",
+      "encoding": "Navy banner with the words FLASH FLOOD WARNING, area, end and rain",
+      "text": "FLASH FLOOD WARNING. Southwestern Mobile County until 3:30 p.m. CDT. 3 to 6 inches fallen (radar).",
+      "claim_ids": [
+        "C2",
+        "C3"
+      ],
+      "source_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "svi",
+      "purpose": "Give transport and disability indicators with denominators and ranges",
+      "encoding": "Two cards with count, denominator, percent and 90% range",
+      "text": "No vehicle: 10,773 of 159,605 households: 6.7% (90% range 6.2-7.2%) Disability: 56,536 people: 13.8% (90% range 13.4-14.2%) of civilian noninstitutionalized residents",
+      "claim_ids": [
+        "C4",
+        "C5"
+      ],
+      "source_ids": [
+        "E3",
+        "E5"
+      ]
+    },
+    {
+      "id": "ranks",
+      "purpose": "Place the county among U.S. counties without implying percents of people",
+      "encoding": "Three labelled bars on a 0-100 national rank scale with a median mark; labels state the rank",
+      "text": "Rank among U.S. counties, county-wide No vehicle: 69th percentile; Disability: 32nd percentile; Overall SVI: 83rd percentile. 0-100 rank scale; light mark at the median county. A rank, not a percent of people.",
+      "claim_ids": [
+        "C6"
+      ],
+      "source_ids": [
+        "E3",
+        "E6"
+      ]
+    },
+    {
+      "id": "actions",
+      "purpose": "Give supported protective actions",
+      "encoding": "Bulleted actions",
+      "text": "What to do: Avoid flooded roads; turn around, don't drown. No car or mobility needs? Arrange help early.",
+      "claim_ids": [
+        "C8"
+      ],
+      "source_ids": [
+        "E1"
+      ]
+    },
+    {
+      "id": "limits",
+      "purpose": "Make unknowns visible",
+      "encoding": "Bold caveat line",
+      "text": "County-wide figures: not counts inside the warned area, evacuation needs or shelters.",
+      "claim_ids": [
+        "C7"
+      ],
+      "source_ids": [
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "id": "sources",
+      "purpose": "Make source, issue time and historical scope visible",
+      "encoding": "Agency, issue time and SVI vintage footer",
+      "text": "NWS Mobile, 1:14 p.m. CDT June 19, 2023 (IEM); CDC/ATSDR SVI 2022 (ACS 2018-2022). Historical replay.",
+      "claim_ids": [
+        "C1"
+      ],
+      "source_ids": [
+        "E1",
+        "E3"
+      ]
+    }
+  ],
+  "uncertainty_text": "Rain amounts are radar estimates. SVI values are survey estimates with 90% margins of error; percentile ranks are not percents of people; county-wide figures are not warned-area counts.",
+  "source_footer": "NWS Mobile Flash Flood Statement, 1:14 p.m. CDT June 19, 2023 (IEM archive); CDC/ATSDR Social Vulnerability Index 2022, national county ranking, ACS 2018-2022. Historical replay frozen at 1:45 p.m. CDT.",
+  "alt_text": "Historical flash flood briefing for Mobile County, Alabama, frozen at 1:45 p.m. CDT June 19, 2023; not a current alert. A banner reads Flash Flood Warning for southwestern Mobile County until 3:30 p.m. CDT, with a CONSIDERABLE damage threat and 3 to 6 inches of rain fallen by radar. County-wide, 10,773 of 159,605 households have no vehicle, 6.7 percent, 90 percent range 6.2 to 7.2; 56,536 people, 13.8 percent, range 13.4 to 14.2, of civilian noninstitutionalized residents have a disability. Three bars on a 0 to 100 scale show Mobile's rank among U.S. counties: 69th percentile for no vehicle, 32nd for disability and 83rd overall; ranks, not percents of people. Avoid flooded roads; people without a car or with mobility needs should arrange help early. These are county-wide figures, not counts inside the warned area, evacuation needs or shelters. Sources: NWS Mobile; CDC/ATSDR SVI 2022.",
+  "design": {
+    "width": 1080,
+    "height": 1350,
+    "min_font_px": 28,
+    "color_not_sole_encoding": true
+  }
+}

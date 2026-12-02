@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" role="img">
+<title>Tombigbee River at Demopolis, historical replay</title><desc>Historical river flood briefing for the Tombigbee River at Demopolis, Alabama, frozen at 10 a.m. CST March 6, 2019; not a current alert. A banner reads Flood Warning, in effect until 9 p.m. CDT Sunday March 10; the river crested March 2. Three bars on one 0 to 90 foot scale show observed stages falling: 82.8 ft on March 2, 77.0 ft on the evening of March 5, and 75.8 ft at 8:15 a.m. March 6, with marks at the 68 ft flood stage and the 77 ft cabin impact level. Flooding is minor, down from moderate. The river is forecast to keep falling and drop below flood stage by Sunday morning, March 10, target 9 a.m. CDT, not a guarantee. Cabins and trailers flood at 77 ft; the river is 1.2 ft below that, but lowland flooding continues. Do not drive through flooded areas; check the next NWS statement Thursday morning. River stage is not water depth at a property; cabins flooded and road closures are not known. Source: NWS Birmingham.</desc>
+<rect x="0" y="0" width="1080" height="1350" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1080" height="13" fill="#006F73"/>
+<g id="panel-headline">
+<text x="56" y="65.0" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#7A4A00">Falling; minor flooding</text>
+<text x="56" y="123.6" font-family="Arial,Helvetica,sans-serif" font-size="46" font-weight="700" fill="#102F46">Tombigbee River at Demopolis</text>
+<text x="56" y="165.7" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#476073">March 6, 2019, 10 a.m. CST | Historical replay, not a current alert</text>
+</g>
+<g id="panel-status">
+<rect x="56" y="193.88" width="968" height="158" fill="#102F46"/>
+<text x="84" y="285.9" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" fill="#FFFFFF">FLOOD WARNING</text>
+<text x="84" y="327.9" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="400" fill="#FFFFFF">In effect until 9 p.m. CDT Sunday, March 10. River crested March 2.</text>
+</g>
+<g id="panel-levels">
+<text x="56" y="407.9" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" fill="#006F73">Observed stage, gauge DLDA1</text>
+</g>
+<g id="panel-levels">
+<text x="56" y="452.9" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">March 2, 8:15 a.m.: 82.8 ft (moderate)</text>
+<rect x="78" y="469.08000000000004" width="924" height="16" fill="#C9D6DE"/>
+<rect x="78" y="469.08000000000004" width="850.1" height="16" fill="#7F98A8"/>
+<rect x="773.6" y="461.08000000000004" width="5" height="32" fill="#102F46"/>
+<rect x="866.0" y="461.08000000000004" width="5" height="32" fill="#102F46" fill-opacity="0.5"/>
+<text x="56" y="529.1" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">March 5, 7:15 p.m.: 77.0 ft (moderate)</text>
+<rect x="78" y="545.24" width="924" height="16" fill="#C9D6DE"/>
+<rect x="78" y="545.24" width="790.5" height="16" fill="#7F98A8"/>
+<rect x="773.6" y="537.24" width="5" height="32" fill="#102F46"/>
+<rect x="866.0" y="537.24" width="5" height="32" fill="#102F46" fill-opacity="0.5"/>
+<text x="56" y="605.2" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">March 6, 8:15 a.m.: 75.8 ft (minor, latest)</text>
+<rect x="78" y="621.4" width="924" height="16" fill="#C9D6DE"/>
+<rect x="78" y="621.4" width="778.2" height="16" fill="#006F73"/>
+<rect x="773.6" y="613.4" width="5" height="32" fill="#102F46"/>
+<rect x="866.0" y="613.4" width="5" height="32" fill="#102F46" fill-opacity="0.5"/>
+<text x="56" y="677.4" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#476073">All observed, shared 0-90 ft stage scale. Dark mark: flood stage 68 ft. Light</text>
+<text x="56" y="711.6" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#476073">mark: 77 ft cabin impact level.</text>
+</g>
+<g id="panel-outlook">
+<rect x="56.0" y="735.7" width="474.0" height="192.8" fill="#EEF3F6"/>
+<text x="76.0" y="779.7" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#102F46">Forecast</text>
+<text x="76.0" y="822.9" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">Keep falling; below flood stage by</text>
+<text x="76.0" y="857.6" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">Sunday morning, March 10 (target</text>
+<text x="76.0" y="892.3" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">9 a.m. CDT). Not a guarantee.</text>
+<rect x="550.0" y="735.7" width="474.0" height="192.8" fill="#EEF3F6"/>
+<text x="570.0" y="779.7" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#102F46">Riverside cabins</text>
+<text x="570.0" y="822.9" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">Flood at 77 ft; the river is 1.2 ft</text>
+<text x="570.0" y="857.6" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">below that. Lowland flooding</text>
+<text x="570.0" y="892.3" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">continues.</text>
+</g>
+<g id="panel-actions">
+<text x="56" y="984.5" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" fill="#006F73">What to do</text>
+<rect x="58" y="1009.5" width="9" height="9" fill="#006F73"/>
+<text x="84" y="1023.5" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">Do not drive through flooded areas.</text>
+<rect x="58" y="1047.7" width="9" height="9" fill="#006F73"/>
+<text x="84" y="1061.7" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#102F46">Check the next NWS statement, Thursday morning.</text>
+</g>
+<g id="panel-limits">
+<text x="56" y="1113.8" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" fill="#7A4A00">River stage is not water depth at a property. Not known: cabins flooded,</text>
+<text x="56" y="1148.0" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" fill="#7A4A00">road closures.</text>
+</g>
+<g id="panel-sources">
+<text x="56" y="1200.2" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#476073">NWS Birmingham statements, 9:25 a.m. CST March 6 and 7:45 p.m. CST</text>
+<text x="56" y="1234.3" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="400" fill="#476073">March 5, 2019 (IEM archive).</text>
+</g>
+</svg>

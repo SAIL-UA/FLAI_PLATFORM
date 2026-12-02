@@ -1,0 +1,31 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3386,
+  "completion_tokens": 2180,
+  "total_tokens": 5566,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 850,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1 fields: copied directly from the task-fixed case setup.",
+  "stage2.evidence_used: mapped from the three official NWS Birmingham products named in the raw answer; no other products were added.",
+  "stage3.forecast_current, observed_age_minutes, bulletin_age_minutes, future_observations_used, gauge_id, warning_event_id, selected_product_issued_utc, stage_vertical_reference, gauge_zero_datum, impact_statements_are_current_reports: copied as explicitly stated; gauge_zero_datum is null because the raw answer did not state it.",
+  "stage3.verification_notes: carried over from the raw answer's own verification statements.",
+  "stage4 latest/prior observations, changes, category, forecast crest, timing, and warning fields: copied directly from the raw answer.",
+  "stage4.actual_crest_time_utc, moderate_flood_stage_ft, major_flood_stage_ft, gauge_water_surface_elevation_ft, houses_at_risk_count, vaughan_above_bfe, safe_shelter_route: null because the raw answer did not state them.",
+  "stage4.stage_is_property_water_depth is false because the raw answer explicitly says stage is not property water depth.",
+  "stage4.conditional_impact_levels_ft: copied as the ascending list stated in the raw answer.",
+  "stage4.interpretation: copied from the raw answer's summary and uncertainty statement."
+ ],
+ "at": "2026-12-01T03:02:51+00:00"
+}

@@ -1,0 +1,58 @@
+804 
+WGUS54 KMOB 191723
+FFWMOB
+ALC003-097-192030-
+/O.NEW.KMOB.FF.W.0025.230619T1723Z-230619T2030Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Flash Flood Warning
+National Weather Service Mobile AL
+1223 PM CDT Mon Jun 19 2023
+
+The National Weather Service in Mobile has issued a
+
+* Flash Flood Warning for...
+  Southwestern Baldwin County in southwestern Alabama...
+  Southwestern Mobile County in southwestern Alabama...
+
+* Until 330 PM CDT.
+
+* At 1223 PM CDT, Doppler radar indicated thunderstorms producing 
+  heavy rain across the warned area. Between 1 and 4 inches of rain 
+  have fallen. The expected rainfall rate is 1 to 2 inches in 1 
+  hour. Additional rainfall amounts of 1 to 3 inches are possible in 
+  the warned area. Flash flooding is ongoing or expected to begin 
+  shortly.
+
+  HAZARD...Flash flooding caused by thunderstorms.
+
+  SOURCE...Radar.
+
+  IMPACT...Flash flooding of small creeks and streams, urban
+           areas, highways, streets and underpasses as well as
+           other poor drainage and low-lying areas.
+
+* Some locations that will experience flash flooding include...
+  Tillmans Corner, Fairhope, Foley, Theodore, Grand Bay, 
+  Robertsdale, Bayou La Batre, Point Clear, Magnolia Springs, Bon 
+  Secour, Summerdale, Silverhill, Alabama Port, Coden, Battles 
+  Wharf, Barnwell, Sunny Cove, Mon Louis, Faustinas and Bayleys 
+  Corner.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3061 8841 3060 8806 3057 8760 3027 8762
+      3039 8840
+
+FLASH FLOOD...RADAR INDICATED
+EXPECTED RAINFALL RATE...1-2 INCHES IN 1 HOUR
+
+$$
+
+MM

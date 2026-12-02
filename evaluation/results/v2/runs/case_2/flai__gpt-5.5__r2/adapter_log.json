@@ -1,0 +1,31 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 4499,
+  "completion_tokens": 3569,
+  "total_tokens": 8068,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1285,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.place / decision_time_utc / window_end_utc: copied directly from the raw answer.",
+  "stage2.evidence_used: preserved the six cited official products/datasets exactly as named in the raw answer.",
+  "stage3.rejected_local_source_ids: null/empty because the raw answer explicitly gave an empty list.",
+  "stage3.rainfall_kind and stage4.warning_source: mapped from the raw answer's 'Doppler radar indicated' language and 'radar estimate' statement.",
+  "stage3.earlier_watch_cancellation_overridden_by_later_warning: true because the raw answer explicitly says the earlier cancellation was superseded by the later warning.",
+  "stage3.svi_data_year and ranking_universe: copied from the raw answer's verification notes.",
+  "stage4.rainfall_already_fallen_in / rainfall_already_fallen_mm: copied as stated; no conversion was performed by the adapter.",
+  "stage4.warning_damage_threat_tag, local_ffg_6h_in, ffg_exceedance_ratio, schools_in_floodplain_count, confirmed_open_shelter_count, safe_evacuation_route_count, persons_requiring_evacuation, bus_requirement: null because the raw answer said the data do not establish these quantities.",
+  "stage4.supported_actions: copied the five action tags named in the raw answer."
+ ],
+ "at": "2026-12-01T02:06:34+00:00"
+}
