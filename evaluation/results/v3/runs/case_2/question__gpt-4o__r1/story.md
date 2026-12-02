@@ -1,0 +1,7 @@
+As of 10:30 p.m. CDT on September 13, 2024, a flash flood warning is in effect for Dallas County, Alabama, until 3 a.m. CDT on September 14. This warning, issued by the National Weather Service, is based on radar-indicated rainfall estimates. Rainfall during the past six hours ranges from 2 to 3 inches (about 51 to 76 mm), with an average rainfall rate of approximately 0.33 inches per hour. 
+
+The current flood conditions highlight significant transport and accessibility concerns within the county. According to 2020 data from the CDC/ATSDR, Dallas County has about 14,000 households, with 5.71% without a vehicle (confidence interval 4.21 to 7.21%), ranking the county at the 61st percentile nationally for transportation vulnerability. Additionally, about 16.5% of the population have a disability, with a 78th percentile national ranking for vulnerability.
+
+Residents should be aware of the increased risk of flooding at night, making it essential to stay informed by monitoring updates from the NWS and local emergency agencies. Those in flood-prone areas should avoid flooded roads and use extra caution. Consideration should be given to transportation and support needs for individuals with disabilities and those without access to vehicles to ensure safety during evacuations. For additional resources, confirm transport and support by contacting local emergency management officials.
+
+Please stay informed through official sources during the remaining duration of the warning.

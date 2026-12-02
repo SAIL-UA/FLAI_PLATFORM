@@ -1,0 +1,32 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 2382,
+  "completion_tokens": 6290,
+  "total_tokens": 8672,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4849,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.place / decision_time_utc / window_end_utc: copied from task.",
+  "stage2.evidence_used: only the explicit official warning product cited in the answer was included.",
+  "stage3.forecast_current: true because the answer explicitly gives a forecast rise.",
+  "stage3.observed_age_minutes / bulletin_age_minutes / future_observations_used: null because the answer does not state an age or use future observations explicitly.",
+  "stage3.gauge_id / stage_vertical_reference / gauge_zero_datum: null because the answer does not name them.",
+  "stage3.impact_statements_are_current_reports: false because the answer presents impact statements as forecast impacts, not current reports.",
+  "stage4.latest_stage_ft / flood_stage_ft / forecast_crest_ft: copied directly from the answer.",
+  "stage4.current_category and forecast_category: mapped from the answer's explicit 'minor flooding' and 'moderate flooding expected' wording.",
+  "stage4.above_flood_stage_ft / forecast_* difference fields: null because the answer does not state those derived values.",
+  "stage4.vaughan_above_bfe: true because the answer says the hospital is 'well above the BFE.'"
+ ],
+ "at": "2026-12-02T05:03:50+00:00"
+}

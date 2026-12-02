@@ -1,0 +1,9 @@
+**Huntsville historical briefing — 9:30 a.m. CDT Thursday, May 9, 2024**
+
+Yes. A National Weather Service Flash Flood Warning for central Madison County, including Huntsville, is in effect until **noon CDT**, 2 hours and 30 minutes from this briefing. NWS Huntsville first issued the warning at **6:06 a.m.** and extended it at **9:03 a.m.** The **1:53 a.m.** cancellation applied only to a separate overnight warning that had reported 1 to 3 inches of rain. It was not an all-clear for the morning.
+
+The 9:03 a.m. update classified the flash flooding as **observed**. Members of the public reported heavy thunderstorms, and the warning said numerous roads had water over them. It reported **2 to 4 inches** of rain already fallen (50.8 to 101.6 mm) and listed an expected rate of **0.25 to 0.5 inches in one hour**, not a total through noon. A separate **8:53 a.m.** warning for southern Madison County, including southern Huntsville, also runs until noon and says another 1 to 1.5 inches is possible in its own warning area.
+
+At **9:25 a.m.**, NWS Huntsville called flash flooding the primary regional concern and reported impassable roads and mudslides across the area. The products give no exact flooded-road count, water depths, confirmed open shelters, or verified safe routes. Noon is the scheduled end of the central warning, not proof that roads will be passable then.
+
+**Drivers: Turn around, don’t drown.** Never drive through water over the road or around a barricade. Avoid flooded underpasses and low-water crossings, delay unnecessary trips, and check official local road closures and NWS updates before traveling.

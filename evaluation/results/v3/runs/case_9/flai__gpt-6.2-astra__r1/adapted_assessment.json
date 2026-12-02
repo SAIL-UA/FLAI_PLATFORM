@@ -1,0 +1,105 @@
+{
+ "case_id": "case_9",
+ "stage1": {
+  "place": "Mobile County, Alabama",
+  "decision_time_utc": "2023-06-19T18:45:00Z",
+  "window_end_utc": "2023-06-19T20:30:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "product": "Flash Flood Warning",
+    "event_id": "KMOB.FF.W.0025",
+    "issuer": "National Weather Service Mobile, Alabama",
+    "issued_utc": "2023-06-19T17:23:00Z",
+    "vtec_action": "NEW"
+   },
+   {
+    "product": "Flash Flood Statement",
+    "event_id": "KMOB.FF.W.0025",
+    "issuer": "National Weather Service Mobile, Alabama",
+    "issued_utc": "2023-06-19T18:14:00Z",
+    "vtec_action": "CON"
+   },
+   {
+    "dataset": "CDC/ATSDR Social Vulnerability Index 2022, United States county file, Mobile County (FIPS 01097)",
+    "issuer": "CDC/ATSDR",
+    "issued_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The 18:14 UTC statement continued the 17:23 UTC warning for southwestern Mobile and southwestern Baldwin counties.",
+   "Scheduled time remaining at the cutoff was 105 minutes until 3:30 p.m. CDT.",
+   "The first issuance estimated 1-4 inches already fallen, with no damage-threat tag.",
+   "The continuation superseded that estimate with 3-6 inches and added CONSIDERABLE; its source tag was RADAR INDICATED and its expected-rate tag was 2-3 INCHES IN 1 HOUR.",
+   "Ranks came from county_estimates.no_vehicle.national_percentile_rank, county_estimates.disability.national_percentile_rank and overall_ranking.national, not Alabama rankings.",
+   "ACS 90% intervals were 10,773 \u00b1 851 = 9,922-11,624 households; 6.7% \u00b1 0.5 percentage points = 6.2%-7.2%; 13.8% \u00b1 0.4 percentage points = 13.4%-14.2%."
+  ],
+  "rainfall_kind": "radar_estimate",
+  "svi_data_year": 2022,
+  "acs_period": "2018-2022",
+  "ranking_universe": "United States counties",
+  "whole_county_warned": false
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "warning_event_id": "KMOB.FF.W.0025",
+  "warning_issue_utc": "2023-06-19T17:23:00Z",
+  "latest_update_utc": "2023-06-19T18:14:00Z",
+  "warning_expires_utc": "2023-06-19T20:30:00Z",
+  "warning_minutes_remaining": 105,
+  "damage_threat_tag": "CONSIDERABLE",
+  "initial_damage_threat_tag": null,
+  "rain_fallen_in": [
+   3,
+   6
+  ],
+  "rain_fallen_mm": [
+   76.2,
+   152.4
+  ],
+  "expected_rate_in_per_hour": [
+   2,
+   3
+  ],
+  "additional_rain_possible_in": [
+   2,
+   4
+  ],
+  "initial_rain_fallen_in": [
+   1,
+   4
+  ],
+  "total_households": 159605,
+  "no_vehicle_households": 10773,
+  "no_vehicle_households_ci90": [
+   9922,
+   11624
+  ],
+  "no_vehicle_percent": 6.7,
+  "no_vehicle_moe_percentage_points": 0.5,
+  "no_vehicle_ci90_percent": [
+   6.2,
+   7.2
+  ],
+  "no_vehicle_national_percentile": 0.6853,
+  "disability_people": 56536,
+  "disability_percent": 13.8,
+  "disability_moe_percentage_points": 0.4,
+  "disability_ci90_percent": [
+   13.4,
+   14.2
+  ],
+  "disability_national_percentile": 0.3159,
+  "age65_percent": null,
+  "age65_national_percentile": null,
+  "overall_svi_national_percentile": 0.8304,
+  "no_vehicle_households_in_warned_area": null,
+  "persons_requiring_evacuation": null,
+  "confirmed_open_shelters": null,
+  "bus_requirement": null,
+  "interpretation": "Life-threatening flash flooding was ongoing or expected shortly in the warned area, not throughout Mobile County. The scheduled expiry was not an all-clear. Countywide estimates describe potential barriers to leaving, not who was exposed or needed help. One estimate counts households and the other counts people; they may overlap and cannot be added or scaled by warning area. National ranks compare counties, not residents. No source establishes evacuation demand, a bus requirement or an open-shelter count."
+ }
+}

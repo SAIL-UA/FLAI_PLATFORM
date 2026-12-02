@@ -1,0 +1,7 @@
+As of the historical decision time — **9:30 a.m. CDT Thursday, May 9, 2024** — Huntsville was **not** under an all-clear. The earlier overnight flash-flood warning for Madison County, **KHUN.FF.W.0003**, had been cancelled by the National Weather Service in Huntsville at about **5:11 a.m. CDT**; that cancellation applied only to that earlier warning.
+
+A newer warning was then issued for **central Madison County, including Huntsville**. The first issuance of **KHUN.FF.W.0004** was at about **8:43 a.m. CDT**, and the latest official update before 9:30 a.m. was issued at about **9:28 a.m. CDT**. That update kept the flash-flood warning in effect and extended/continued it **until 12:45 p.m. CDT**.
+
+The latest warning described **observed flash flooding** with a **CONSIDERABLE** damage-threat tag. It reported roughly **3 to 6 inches of rain** had fallen in the warned area, with rainfall rates around **1 to 2 inches per hour** and up to about **1 inch** of additional rain still possible. Another flash-flood warning, **KHUN.FF.W.0005**, was also in effect for part of Madison County at the time.
+
+For drivers, the key message is: **do not rely on the overnight cancellation as a current all-clear.** Conditions had changed, a later warning was in force, and flooded roads were a primary hazard. Do not drive through water-covered roadways; turn around and find another route. Official products available by 9:30 a.m. did not establish a verified number of flooded roads, specific flood depths, open shelters, or confirmed safe routes.

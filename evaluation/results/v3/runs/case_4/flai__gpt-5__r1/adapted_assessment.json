@@ -1,0 +1,77 @@
+{
+ "case_id": "case_4",
+ "stage1": {
+  "place": "Selma, Dallas County, Alabama",
+  "decision_time_utc": "2020-03-06T11:00:00Z",
+  "window_end_utc": "2020-03-10T11:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product": "Flood Statement for Alabama River at Selma (SELA1)",
+    "vtec_event_id": "KBMX.FL.W.0067",
+    "issued_utc": "2020-03-06T10:28:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product": "Flood Statement (previous update) for Alabama River at Selma (SELA1)",
+    "vtec_event_id": "KBMX.FL.W.0067",
+    "issued_utc": "2020-03-06T05:26:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used the latest KBMX Flood Statement issued 2020-03-06 10:28Z.",
+   "Latest observed stage 46.1 ft at 2020-03-06 09:00Z; prior stage 44.7 ft at 2020-03-06 04:00Z from the preceding 05:26Z product.",
+   "Crest timing decoded from H-VTEC: 200310T0500Z (early Tuesday morning).",
+   "Impact statements are thresholds, not confirmed current impacts."
+  ],
+  "forecast_current": true,
+  "observed_age_minutes": 120,
+  "bulletin_age_minutes": 32,
+  "future_observations_used": false,
+  "gauge_id": "SELA1",
+  "warning_event_id": "KBMX.FL.W.0067",
+  "selected_product_issued_utc": "2020-03-06T10:28:00Z",
+  "stage_vertical_reference": "local_gauge_datum",
+  "gauge_zero_datum": null,
+  "impact_statements_are_current_reports": false
+ },
+ "stage4": {
+  "latest_stage_ft": 46.1,
+  "latest_observation_utc": "2020-03-06T09:00:00Z",
+  "prior_stage_ft": 44.7,
+  "prior_observation_utc": "2020-03-06T04:00:00Z",
+  "observed_change_ft": 1.4,
+  "observation_interval_hours": 5,
+  "average_observed_change_ft_per_hour": 0.28,
+  "flood_stage_ft": 45.0,
+  "above_flood_stage_ft": 1.1,
+  "current_category": "minor",
+  "forecast_category": "moderate",
+  "forecast_crest_ft": 51.5,
+  "forecast_timing": "early Tuesday morning",
+  "forecast_crest_time_encoded_utc": "2020-03-10T05:00:00Z",
+  "actual_crest_time_utc": null,
+  "forecast_above_flood_stage_ft": 6.5,
+  "forecast_minus_observed_ft": 5.4,
+  "forecast_revision_ft": 0.1,
+  "additional_rises_possible": true,
+  "current_flood_warning": true,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [
+   50.0,
+   52.0
+  ],
+  "moderate_flood_stage_ft": null,
+  "major_flood_stage_ft": null,
+  "gauge_water_surface_elevation_ft": null,
+  "stage_is_property_water_depth": false,
+  "houses_at_risk_count": null,
+  "vaughan_above_bfe": null,
+  "safe_shelter_route": null,
+  "interpretation": "Minor flooding is ongoing at Selma with the river 1.1 ft above flood stage and rising. NWS forecasts a crest near 51.5 ft early Tue, implying moderate flooding with flooding of low-lying areas in Selmont and East Selma at ~50 ft and broader neighborhood flooding around 52 ft. Exact parcel impacts, hospital BFE clearance, and specific safe routes are not established by the available data."
+ }
+}

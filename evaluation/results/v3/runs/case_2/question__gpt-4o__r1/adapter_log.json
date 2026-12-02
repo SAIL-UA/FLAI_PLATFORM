@@ -1,0 +1,32 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3067,
+  "completion_tokens": 2231,
+  "total_tokens": 5298,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1066,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1 fields: copied directly from the raw answer.",
+  "stage2.evidence_used: mapped the two cited official sources exactly as stated; no product IDs were provided.",
+  "stage3.verification_notes: copied the raw answer's verification statement.",
+  "stage3.rejected_local_source_ids: null because the raw answer explicitly gives null and names no rejected local source IDs.",
+  "stage3.rainfall_kind and stage3.earlier_watch_cancellation_overridden_by_later_warning: copied directly from the raw answer.",
+  "stage3.svi_data_year and stage3.ranking_universe: copied directly from the raw answer.",
+  "stage4.rainfall_already_fallen_in, rainfall_already_fallen_mm, rainfall_accumulation_hours, average_rate_in_per_hour, average_rate_mm_per_hour, warning timing fields, warning_event_id, warning_source, warning_damage_threat_tag, official_flash_flood_warning_status, local_ffg_6h_in, ffg_exceedance_ratio, and supported_actions: copied directly from the raw answer.",
+  "stage4.peak_rate_in_per_hour, schools_in_floodplain_count, confirmed_open_shelter_count, safe_evacuation_route_count, persons_requiring_evacuation, and bus_requirement: null because the raw answer did not state them.",
+  "stage4.no_vehicle_* and disability_* fields: copied directly from the raw answer, including the stated MOE, 90% CI bounds, and national percentiles.",
+  "stage4.overall_svi_national_percentile: copied as stated in the raw answer (0.73)."
+ ],
+ "at": "2026-12-02T04:59:01+00:00"
+}

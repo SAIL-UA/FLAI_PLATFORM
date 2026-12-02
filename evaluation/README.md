@@ -4,7 +4,7 @@
 - steps 1-4 by `shared/evaluate.py` (code checks);
 - step 5, the public story, by `shared/story_checks.py` (deterministic checks).
 
-Results: `results/v2/results.md` and `results/v2/FLAI_vs_AI_results.xlsx`.
+Results: `results/v3/results.md` (5 models, 1 run each) and `results/v2/results.md` (GPT-5.5 and GPT-5.6 Luna, 2 runs each), each with its `FLAI_vs_AI_results.xlsx`.
 
 ```bash
 EVAL_V2=1 EVAL_MODELS=gpt-5.5,gpt-5.6-luna FLAI_DB=flai_map_eval_v3 python3 scripts/final_eval.py run   # then adapt, verify, judge, tables

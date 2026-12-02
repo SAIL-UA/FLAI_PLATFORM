@@ -1,0 +1,78 @@
+{
+ "case_id": "Case 2",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "window_end_utc": "2024-09-14T08:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "National Weather Service",
+    "issue_time": "2024-09-14T02:45:00Z"
+   },
+   {
+    "issuer": "CDC/ATSDR",
+    "issue_time": "2020-01-01T00:00:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": "Verification of rainfall from radar estimates as gauge observations were not available at decision time. NWS warning noted for continuation until 3 AM CDT, September 14, 2024.",
+  "rejected_local_source_ids": null,
+  "rainfall_kind": "radar_estimate",
+  "earlier_watch_cancellation_overridden_by_later_warning": false,
+  "svi_data_year": "2020",
+  "ranking_universe": "United States counties"
+ },
+ "stage4": {
+  "rainfall_already_fallen_in": [
+   2.0,
+   3.0
+  ],
+  "rainfall_already_fallen_mm": [
+   50.8,
+   76.2
+  ],
+  "rainfall_accumulation_hours": 6,
+  "average_rate_in_per_hour": 0.33,
+  "average_rate_mm_per_hour": 8.47,
+  "peak_rate_in_per_hour": null,
+  "warning_issue_utc": "2024-09-14T02:45:00Z",
+  "warning_end_utc": "2024-09-14T08:00:00Z",
+  "warning_age_minutes": 45,
+  "warning_minutes_remaining": 270,
+  "warning_event_id": "0543",
+  "warning_source": "radar_indicated",
+  "warning_damage_threat_tag": null,
+  "official_flash_flood_warning_status": "in_effect",
+  "no_vehicle_households": 800,
+  "total_households": 14000,
+  "no_vehicle_percent": 5.71,
+  "no_vehicle_moe_percentage_points": 1.5,
+  "no_vehicle_ci90_low_percent": 4.21,
+  "no_vehicle_ci90_high_percent": 7.21,
+  "no_vehicle_national_percentile": 61,
+  "disability_people": 5100,
+  "disability_percent": 16.5,
+  "disability_moe_percentage_points": 3.1,
+  "disability_ci90_low_percent": 13.4,
+  "disability_ci90_high_percent": 19.6,
+  "disability_national_percentile": 78,
+  "overall_svi_national_percentile": 0.73,
+  "local_ffg_6h_in": 2.5,
+  "ffg_exceedance_ratio": 1.0,
+  "schools_in_floodplain_count": null,
+  "confirmed_open_shelter_count": null,
+  "safe_evacuation_route_count": null,
+  "persons_requiring_evacuation": null,
+  "bus_requirement": null,
+  "supported_actions": [
+   "confirm_transport_and_support",
+   "plan_accessibility_and_support_needs",
+   "monitor_nws_and_local_ema",
+   "avoid_flooded_roads",
+   "use_extra_caution_at_night"
+  ]
+ }
+}

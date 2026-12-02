@@ -1,0 +1,31 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 2993,
+  "completion_tokens": 2927,
+  "total_tokens": 5920,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1841,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage2.evidence_used: [] because the raw answer says no official products were available to verify and cites no product IDs.",
+  "stage3.warning_event_id, selected_product_issued_utc, bulletin_age_minutes, observed_age_minutes, window_crosses_dst_change: null because the raw answer says the dated statements and VTEC/H-VTEC groups could not be established.",
+  "stage4.latest_stage_ft, latest_observation_utc, prior_stage_ft, prior_observation_utc, observed_change_ft, observation_interval_hours, average_observed_change_ft_per_hour: null because the raw answer says the latest and preceding observations could not be verified.",
+  "stage4.river_trend: 'falling' mapped from 'the river was receding after the weekend crest.'",
+  "stage4.flood_stage_ft: 68.0 copied from the raw answer's stated flood stage.",
+  "stage4.crest_already_occurred: true copied from 'cresting the previous weekend.'",
+  "stage4.current_flood_warning: true copied from the raw answer's statement that the Flood Warning was still active.",
+  "stage4.moderate_flood_stage_ft, major_flood_stage_ft, gauge_water_surface_elevation_ft, conditional_impact_levels_ft, cabins_flooded_count, road_closure_count: null because the raw answer does not state them.",
+  "stage4.current_category, forecast_category, previous_product_category, crest_time_encoded_utc, crest_stage_ft, forecast_crest_ft, fall_below_flood_stage_encoded_utc, previous_fall_below_encoded_utc, fall_below_revision_minutes, hours_until_fall_below, warning_end_utc, warning_minutes_remaining: null because the raw answer says those verifications could not be established."
+ ],
+ "at": "2026-12-02T05:13:14+00:00"
+}

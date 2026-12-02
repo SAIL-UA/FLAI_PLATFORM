@@ -1,0 +1,11 @@
+**Historical replay — Selma, Dallas County, Alabama, 5:00 a.m. CST Friday, March 6, 2020.** This briefing covers the 96 hours through 6:00 a.m. CDT Tuesday, March 10. Clocks advance Sunday, March 8.
+
+**Observed:** At 3:00 a.m. CST, the Alabama River at Selma gauge (SELA1) read **46.1 feet**, 1.1 feet above its 45.0-foot flood stage. NWS Birmingham reported minor flooding in its 4:28 a.m. CST Flood Statement. The preceding statement, issued at 11:26 p.m. CST Thursday, reported 44.7 feet at 10:00 p.m. The river rose 1.4 feet in five hours; that rate is not a forecast.
+
+**Forecast:** The 4:28 a.m. statement continues Flood Warning `KBMX.FL.W.0067` until further notice. It forecasts moderate flooding, with the river rising to near **51.5 feet by early Tuesday**, up from 51.4 feet. The encoded target is midnight CDT at the start of Tuesday, not a guaranteed crest. Further rises are possible.
+
+**Local implications:** If the gauge reaches 50.0 feet, low areas of Selmont, West Selmont and East Selmont can flood, along with parts of County Road 17 and some Blackwell Bend yards. At 52.0 feet, most of Cahaba and large portions of Selmont, West Selmont and East Selma can flood. These are conditional impacts, not current reports. Gauge stage is not water depth at a home. The statement cannot identify or count threatened homes near the Edmund Pettus Bridge or verify that its approaches are passable.
+
+**Hospital and access:** Undated terrain records list the address point at Vaughan Regional Medical Center – Parkway Campus, 1015 Medical Center Parkway, Selma, at 170.44 feet, below the Dallas County median of 183.73 feet. That comparison says nothing about flood clearance. The supplied FEMA elevations are for stream cross-sections, not the hospital site. No safe route, open shelter, or staging site is verified.
+
+**What to do:** Monitor NWS and Dallas County emergency management updates. Arrange transport early if needed, confirm routes and destinations with local officials, and follow evacuation instructions promptly. Never walk or drive through floodwater or around barricades.

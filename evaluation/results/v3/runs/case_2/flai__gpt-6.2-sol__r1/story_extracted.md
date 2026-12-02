@@ -1,0 +1,9 @@
+### Dallas County, Alabama — historical replay, not a live alert
+
+At **10:30 p.m. CDT Friday, September 13, 2024**, NWS Birmingham’s **Flash Flood Warning 0018** was in effect for an area that included Selma, Valley Grande and Orrville. Issued at **10:16 p.m.**, it was scheduled to end at **1:15 a.m. CDT Saturday**, 165 minutes after this briefing. The earlier Flood Watch cancellation was not an all-clear for the night. The warning’s scheduled end was not proof that roads would be safe.
+
+NWS reported that flash flooding was underway or expected shortly. Doppler radar indicated thunderstorms producing heavy rain and an estimated **2–5 inches (50.8–127.0 mm) already fallen** across the warned area. That was not a gauge measurement, a forecast of more rain, or a total for every address. The bulletin did not say how long the rain took to accumulate, so it does not establish a rainfall rate.
+
+**CDC/ATSDR’s 2022 Social Vulnerability Index**, based on the 2018–2022 American Community Survey, estimated that **2,153 of 14,753 households** had no vehicle (**14.6%, ±2.5 percentage points**) and **7,522 people** had a disability (**19.8% of the civilian noninstitutionalized population, ±1.8 percentage points**). These countywide figures help prioritize support; they do not show who was flooded or needed evacuation. The available records did not confirm an open shelter or a safe evacuation route.
+
+As a planning practice, send the same plain-language warning by text and voice, and confirm accessible rides and backup help before directing anyone to travel (*Planning Considerations: Evacuation and Shelter-in-Place*). If you need a ride, mobility assistance, or help with medical equipment, contact local emergency management to confirm what help is available. **Monitor NWS Birmingham and local emergency management, follow official evacuation instructions, and never drive or walk through floodwater. Be especially cautious after dark.**

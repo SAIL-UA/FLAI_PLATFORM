@@ -1,0 +1,28 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3638,
+  "completion_tokens": 4459,
+  "total_tokens": 8097,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2560,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage2.evidence_used: copied from the raw answer; includes the separate advisory because the answer explicitly mentions and rejects it as not replacing warning 0063.",
+  "stage3.current_source_id / superseded_source_ids / expired_source_ids: mapped directly from the raw answer's source selection and rejection notes.",
+  "stage4.current_rain_estimated_* and additional_rain_possible_*: copied as stated; mm values were already provided in the raw answer.",
+  "stage4.people_exposed, building_flood_depth_ft, river_crest_ft, confirmed_open_shelters, verified_safe_routes, guaranteed_point_storm_total_in: null because the raw answer explicitly says the products give no such counts or values.",
+  "stage4.warning_active, damage_threat, and flood_detection: copied from the raw answer's warning continuation text.",
+  "story.md was present in the raw answer, but this adapter output is limited to the requested assessment JSON structure."
+ ],
+ "at": "2026-12-02T05:02:41+00:00"
+}

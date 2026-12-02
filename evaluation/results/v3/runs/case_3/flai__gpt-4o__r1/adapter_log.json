@@ -1,0 +1,32 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3049,
+  "completion_tokens": 3720,
+  "total_tokens": 6769,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2559,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage2.evidence_used: copied the products explicitly named in the raw answer's embedded JSON and prose; included the initial warning because the raw answer identified KBMX.FF.W.0063 and the current source/superseded IDs refer to it.",
+  "stage3.verification_notes: paraphrased the raw answer's own verification statements about the warning remaining in effect and the Flood Watch adding rainfall risk.",
+  "stage3.current_source_id/superseded_source_ids: mapped directly from the raw answer's embedded JSON IDs.",
+  "stage4.warning fields: copied from the raw answer's claims; warning_active true because the answer said the warning remains in effect.",
+  "stage4.warning_county_fips: copied the two county FIPS codes implied by Jefferson and northwestern Shelby counties.",
+  "stage4.current_rain_estimated_* and additional_rain_possible_*: copied the stated ranges and the mm values already stated in the raw answer; no conversion was performed by the adapter.",
+  "stage4.initial_additional_rain_possible_in and change fields: copied the raw answer's stated values from its embedded JSON.",
+  "stage4.expired_warning_event_id/expired_warning_age_hours: null because the raw answer did not identify any earlier expired warning by ID or age.",
+  "stage4.people_exposed/building_flood_depth_ft/river_crest_ft/confirmed_open_shelters/verified_safe_routes/guaranteed_point_storm_total_in: null because the raw answer did not provide those quantities.",
+  "stage4.watch_expires_utc: copied from the raw answer's embedded JSON; the prose only said 'through Thursday morning.'"
+ ],
+ "at": "2026-12-02T05:00:48+00:00"
+}

@@ -1,0 +1,71 @@
+{
+ "case_id": "case_6",
+ "stage1": {
+  "place": "Huntsville, Madison County, Alabama",
+  "decision_time_utc": "2024-05-09T14:30:00Z",
+  "window_end_utc": null
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "product": "Overnight Flash Flood Warning and subsequent cancelling Flash Flood Statement, as described in the case",
+    "issuer": "NWS Huntsville",
+    "issue_time_utc": null
+   },
+   {
+    "product": "Morning Flash Flood Warning for central Madison County and follow-up Flash Flood Statement, as described in the case",
+    "issuer": "NWS Huntsville",
+    "issue_time_utc": null
+   },
+   {
+    "product": "Concurrent Flash Flood Warning covering another part of Madison County, as described in the case",
+    "issuer": "NWS Huntsville",
+    "issue_time_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The case identifies a warning in effect for central Madison County at the decision time. The overnight cancellation concerned a different event.",
+   "The morning warning was extended; its first scheduled end is not the controlling end time.",
+   "I cannot independently verify the product headers, VTEC lines, rainfall statements or tags from the information available. The example of VTEC formatting does not by itself identify which event it describes.",
+   "Nulls denote unestablished values, not zero rainfall, absence of a hazard, or confirmation that a tag was omitted."
+  ],
+  "cancelled_warning_event_id": null,
+  "cancelled_utc": null,
+  "cancelled_warning_scheduled_end_utc": null,
+  "hours_since_cancellation": null,
+  "overnight_cancellation_still_current": false,
+  "current_warning_original_end_utc": null,
+  "current_warning_was_extended": true
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "warning_event_id": null,
+  "warning_issue_utc": null,
+  "latest_update_utc": null,
+  "warning_expires_utc": null,
+  "warning_minutes_remaining": null,
+  "extension_minutes": null,
+  "flood_detection": null,
+  "damage_threat_tag": null,
+  "latest_report_source": "unknown",
+  "initial_report_source": "unknown",
+  "rain_fallen_in": null,
+  "rain_fallen_mm": null,
+  "expected_rate_in_per_hour": null,
+  "additional_rain_possible_in": null,
+  "initial_additional_rain_max_in": null,
+  "warnings_in_effect_in_madison_county": null,
+  "concurrent_warning_expires_utc": null,
+  "concurrent_rain_fallen_in": null,
+  "concurrent_additional_rain_in": null,
+  "overnight_rain_fallen_in": null,
+  "primary_protective_action": "avoid_flooded_roads",
+  "flooded_road_count": null,
+  "flood_depth_ft": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "interpretation": "At 9:30 a.m. CDT Huntsville was under the extended central Madison County warning. Neither the overnight cancellation nor the concurrent warning elsewhere in the county determines the scheduled end for Huntsville. I cannot establish that end time."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3623,
+  "completion_tokens": 3154,
+  "total_tokens": 6777,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1666,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage2.evidence_used: carried over the two cited Demopolis Flood Statements and their issue times exactly as stated.",
+  "stage3.previous_product_category: null because the raw answer says it cannot be verified from the excerpt.",
+  "stage4.previous_fall_below_encoded_utc: null because the raw answer does not state the preceding statement's H-VTEC end group.",
+  "stage4.fall_below_revision_minutes: null because the raw answer says the exact previous target and minute revision cannot be verified.",
+  "stage4.crest_stage_ft: null because the raw answer says no crest height is stated.",
+  "stage4.forecast_crest_ft: null because the raw answer does not give a forecast crest stage.",
+  "stage4.moderate_flood_stage_ft / major_flood_stage_ft / gauge_water_surface_elevation_ft: null because the raw answer does not state these values.",
+  "stage4.cabins_flooded_count and stage4.road_closure_count: null because the raw answer does not state counts."
+ ],
+ "at": "2026-12-02T05:13:33+00:00"
+}

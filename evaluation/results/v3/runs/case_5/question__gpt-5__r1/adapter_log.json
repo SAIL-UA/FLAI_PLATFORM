@@ -1,0 +1,30 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3398,
+  "completion_tokens": 2261,
+  "total_tokens": 5659,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 965,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.place/decision_time_utc/window_end_utc: copied from the raw answer.",
+  "stage2.evidence_used: copied exactly from the raw answer's cited NWS products.",
+  "stage3.newest_product_* and expired_emergency_*: copied from the raw answer; no derivation applied.",
+  "stage3.warning_0033_includes_gulf_shores_and_foley: copied as stated true in the raw answer.",
+  "stage4.warning/status/threat/detection/times: copied from the raw answer.",
+  "stage4.rain_already_fallen_* and newest_product_* rainfall ranges: copied as stated; no unit conversion or computation performed.",
+  "stage4.expected_rainfall_*: null because the raw answer did not state the governing warning's EXPECTED RAINFALL tag.",
+  "stage4.water_rescue_count/homes_flooded_count/flood_depth_at_homes_ft/confirmed_open_shelters/verified_safe_routes/guaranteed_storm_total_in: null because the raw answer did not state those official counts or guarantees."
+ ],
+ "at": "2026-12-02T05:07:55+00:00"
+}

@@ -1,0 +1,18 @@
+{
+ "producer": "FLAI",
+ "run_type": "FLAI_CLI_AS_OF",
+ "answer_model": "gpt-6.2-astra",
+ "helper_model": "gpt-4o",
+ "as_of_event": "birmingham_ffw_2021_10",
+ "database": "flai_map_eval_v3",
+ "code_revision": "FLAI_PLATFORM 2da219c",
+ "prompt": "task/question.md verbatim on stdin",
+ "seconds": 42.4,
+ "returncode": 0,
+ "answer_usage": {
+  "model": "gpt-6.2-astra",
+  "prompt_tokens": 31028,
+  "completion_tokens": 2068
+ },
+ "at": "2026-12-02T04:49:37+00:00"
+}

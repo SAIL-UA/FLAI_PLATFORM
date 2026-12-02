@@ -1,0 +1,12 @@
+**Historical frozen briefing — Selma, Dallas County, Alabama — 5:00 AM CST Friday, March 6, 2020.**  
+This replay covers the 96-hour window ending 6:00 AM CDT Tuesday, March 10, after the daylight saving time change.
+
+**Observed river conditions:** The latest NWS Birmingham Flood Statement for the Alabama River at Selma, event **KBMX.FL.W.0067**, was issued at **4:28 AM CST March 6**. At **3:00 AM CST**, the Selma gauge **SELA1** was **46.1 ft**, which is **1.1 ft above** the **45.0 ft flood stage**. NWS stated: “Minor flooding is occurring and Moderate flooding is forecast.” The prior Selma product showed **44.7 ft at 10:00 PM CST March 5**, so the river had risen **1.4 ft in 5 hours**, an observed average of **0.28 ft/hour**, not a projection.
+
+**Forecast:** NWS forecast the river to continue rising to **near 51.5 ft by early Tuesday morning**; the H-VTEC encoded forecast target is **2020-03-10T05:00:00Z**. NWS also said **additional rises may be possible thereafter**. This latest crest forecast was **0.1 ft higher** than the prior product’s **51.4 ft** forecast.
+
+**Conditional local impacts:** At **50.0 ft**, NWS said low-lying areas of **Selmont, West Selmont, and East Selma** flood; portions of **County Road 17** become inundated; and water enters yards of some residences in **Blackwell Bend**. At **52.0 ft**, most of **Cahaba** and large portions of **Selmont, West Selmont, and East Selma** flood. These are conditional stage impacts, not current house-by-house reports. For homes near the Edmund Pettus Bridge, the dataset gives the bridge query elevation as **78.99 ft**, but no inundation map or parcel flood-zone result is provided.
+
+**Vaughan Regional Medical Center and access:** Vaughan Regional Medical Center - Parkway Campus at **1015 Medical Center Parkway, Selma** has an address elevation near **170 ft**; the infrastructure record lists **169.57 ft**. Nearby FEMA BFE cross-sections include Jones Creek **128.6 ft NAVD88** at **0.66 mi** and Alabama River **119.7 ft NAVD88** at **3.1 mi**, but these are stream cross-sections, not a site survey. Therefore, BFE clearance and safe evacuation/staging routes are **not established** by the data.
+
+**Protective actions:** Treat the Flood Warning as active until cancelled. Avoid flooded roads, do not drive around barricades, and plan accessible transportation early if evacuation becomes necessary. Sources: NWS BMX Flood Statement issued **2020-03-06T10:28Z**; prior Selma statement issued **2020-03-06T05:26Z**; NWS BMX Area Forecast Discussion issued **2020-03-06T07:53Z**.

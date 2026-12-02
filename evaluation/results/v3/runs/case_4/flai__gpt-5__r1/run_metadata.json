@@ -1,0 +1,18 @@
+{
+ "producer": "FLAI",
+ "run_type": "FLAI_CLI_AS_OF",
+ "answer_model": "gpt-5",
+ "helper_model": "gpt-4o",
+ "as_of_event": "selma_river_2020_03",
+ "database": "flai_map_eval_v3",
+ "code_revision": "FLAI_PLATFORM 2da219c",
+ "prompt": "task/question.md verbatim on stdin",
+ "seconds": 65.3,
+ "returncode": 0,
+ "answer_usage": {
+  "model": "gpt-5",
+  "prompt_tokens": 67687,
+  "completion_tokens": 6573
+ },
+ "at": "2026-12-02T04:32:25+00:00"
+}

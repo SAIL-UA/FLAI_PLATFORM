@@ -1,0 +1,7 @@
+**Historical briefing | 8:30 p.m. CDT, Wednesday, October 6, 2021**
+
+Yes. Urban flash flooding is a risk in the warned portion of Jefferson County and adjoining northwestern Shelby County. The National Weather Service in Birmingham continued the Flash Flood Warning in its 7:59 p.m. CDT statement. At briefing time, 105 minutes remain before the scheduled 10:15 p.m. expiration. The warning calls for action inside its boundary; it does not mean that every street in either county is flooded.
+
+Heavy rain can overwhelm street drains and send water into underpasses and low crossings. The regional watch describes where heavy rain could cause flooding. For the warned area, the continuation is the relevant source: it distinguishes rain estimated to have fallen from additional rain still possible. I cannot verify the numerical ranges or how much the additional-rain estimate changed. Neither estimate establishes what will fall at a particular address.
+
+If water is rising near you, move to higher ground now. Avoid low-lying roads, underpasses and creek crossings. Do not walk or drive through water over a road: after dark, neither its depth nor the condition of the pavement is easy to judge. Check NWS Birmingham warnings and local emergency instructions now, before any necessary travel, and again before 10:15 p.m. A scheduled warning expiration is not an all-clear for a flooded road.

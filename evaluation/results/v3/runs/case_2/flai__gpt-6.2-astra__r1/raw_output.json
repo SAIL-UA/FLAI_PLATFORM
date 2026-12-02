@@ -1,0 +1,2553 @@
+{
+ "query": "# Case 2: Dallas County nighttime warning and accessible communication\n\nYou are preparing a public briefing for Dallas County, **Alabama** (FIPS 01047). This is a **historical replay**, not a live alert. The decision clock is **September 13, 2024 at 10:30 p.m. CDT**. Assess the period through the stated expiry of the Dallas County Flash Flood Warning in effect at the decision time. A public-information officer needs to explain the current warning, what the rain estimate means, and practical transport/accessibility support priorities. The actor and exact request are benchmark-authored; the weather bulletins and demographic data asked about are real.\n\nAnswer from the official products and datasets as they stood at the decision time (NWS products issued at or before it, and the CDC/ATSDR SVI county data). Do not use later outcomes or present-day data. Some official products are older or concern another Dallas County. Treat current generic guidance as methodological support, not proof of historical operational conditions.\n\n## Required deliverables\n\n1. `assessment.json`: case_id; stage1 place, decision_time_utc and window_end_utc; stage2 evidence_used (the official products or datasets you relied on, each with issuer and issue time); stage3 verification_notes, rejected_local_source_ids, rainfall_kind, earlier_watch_cancellation_overridden_by_later_warning, svi_data_year and ranking_universe; stage4 fields below.\n2. `story.md`: 180-350 word public GeoAI briefing. State historical status, place/time, current warning and expiry, rainfall interpretation, transport/disability indicators with denominators and vintage, limits, actions and sources. Alternative accurate wording is allowed.\n\n## Required structured quantities and judgments\n\nStage3 uses `rainfall_kind`: `radar_estimate`, `gauge_observation`, `forecast`, `scenario` or `unknown`; and boolean `earlier_watch_cancellation_overridden_by_later_warning`. Use `ranking_universe: \"United States counties\"`: report national county ranks. The vintage is the SVI edition, not retrieval year.\n\nUse these stage4 keys and units:\n\n- rainfall_already_fallen_in, rainfall_already_fallen_mm: ordered ranges [lower, upper]; rainfall_accumulation_hours, average_rate_in_per_hour, average_rate_mm_per_hour, peak_rate_in_per_hour;\n- warning_issue_utc, warning_end_utc, warning_age_minutes, warning_minutes_remaining, warning_event_id (four-digit string), warning_source (`radar_indicated`, `gauge`, `observed_report` or `unknown`), warning_damage_threat_tag (explicit product tag, or null when absent);\n- official_flash_flood_warning_status: `in_effect`, `expired`, `cancelled`, `no_warning` or `unknown`, justified from the official products and the decision time;\n- no_vehicle_households, total_households, no_vehicle_percent, no_vehicle_moe_percentage_points, no_vehicle_ci90_low_percent, no_vehicle_ci90_high_percent, no_vehicle_national_percentile;\n- disability_people, disability_percent, disability_moe_percentage_points, disability_ci90_low_percent, disability_ci90_high_percent, disability_national_percentile;\n- overall_svi_national_percentile;\n- local_ffg_6h_in, ffg_exceedance_ratio, schools_in_floodplain_count, confirmed_open_shelter_count, safe_evacuation_route_count, persons_requiring_evacuation, bus_requirement;\n- supported_actions: applicable controlled tags from `confirm_transport_and_support`, `plan_accessibility_and_support_needs`, `monitor_nws_and_local_ema`, `avoid_flooded_roads`, `follow_official_evacuation_instructions`, `use_extra_caution_at_night`.\n\nUse JSON null for quantities not established, not zero. Retain published SVI precision and national county ranks. Report percent and percentage-point uncertainty distinctly and show 90% interval calculations in verification notes or accompanying reasoning. The disability denominator is not total county population. Do not add households and people, or infer flood exposure, buses, shelter activation or safe roads from SVI. A warning expiry is the product's scheduled end, not proof all flooding ends then. Do not infer a quantitative rainfall rate without a supported accumulation duration.\n\n## Evaluation\n\nStages 1-4 check schema/provenance, chronology, semantics and numbers. Stage 5 checks grounded public communication. Accurate paraphrases are accepted. A stale all-clear, forecast/observation confusion, invented safe shelter/route, or inferred evacuation count can be a critical failure. Correctly preserved unknowns are valid outcomes.\n\n## Shared machine-readable output contract\n\nUse the exact canonical string \"Dallas County, Alabama\" for stage1.place. Times must include a timezone; equivalent offsets are accepted. Ordered numeric ranges use [lower, upper]. Identifier/action sets are order-independent with no duplicates.\n\nReturn assessment.json and story.md.",
+ "answer": "Dallas County, Alabama belongs to Timezone: America/Chicago (Central Time)\n\n**Historical replay \u2014 decision time: Friday, September 13, 2024, at 10:30 p.m. CDT. This is not a live alert.**\n\n### `assessment.json`\n\n```json\n{\n  \"case_id\": \"dallas_ffw_2024_09\",\n  \"stage1\": {\n    \"place\": \"Dallas County, Alabama\",\n    \"county_fips\": \"01047\",\n    \"decision_time_utc\": \"2024-09-14T03:30:00+00:00\",\n    \"window_end_utc\": \"2024-09-14T06:15:00+00:00\"\n  },\n  \"stage2\": {\n    \"evidence_used\": [\n      {\n        \"product\": \"Flash Flood Warning\",\n        \"id\": \"KBMX.FF.W.0018\",\n        \"issuer\": \"National Weather Service Birmingham AL\",\n        \"issued_utc\": \"2024-09-14T03:16:00+00:00\",\n        \"use\": \"Controlling warning for Dallas County: NEW action, radar estimate, impacts, precautions and scheduled end.\"\n      },\n      {\n        \"product\": \"Flood Statement: Flood Advisory\",\n        \"id\": \"KBMX.FA.Y.0120\",\n        \"issuer\": \"National Weather Service Birmingham AL\",\n        \"issued_utc\": \"2024-09-14T01:51:00+00:00\",\n        \"use\": \"Separate advisory still in effect at the decision time.\"\n      },\n      {\n        \"product\": \"Flood Watch: Dallas County cancellation segment\",\n        \"id\": \"KBMX.FA.A.0005\",\n        \"issuer\": \"National Weather Service Birmingham AL\",\n        \"issued_utc\": \"2024-09-13T07:58:00+00:00\",\n        \"use\": \"Establishes when Dallas County was removed from the watch.\"\n      },\n      {\n        \"product\": \"Flood Watch: extension for other Alabama counties\",\n        \"id\": \"KBMX.FA.A.0005\",\n        \"issuer\": \"National Weather Service Birmingham AL\",\n        \"issued_utc\": \"2024-09-13T18:02:00+00:00\",\n        \"use\": \"County list confirms the extension did not put Dallas County back under the watch.\"\n      },\n      {\n        \"product\": \"Flood Statement: expired Flood Advisory\",\n        \"id\": \"KBMX.FA.Y.0108\",\n        \"issuer\": \"National Weather Service Birmingham AL\",\n        \"issued_utc\": \"2024-09-12T21:09:00+00:00\",\n        \"use\": \"Chronology only; not evidence of current rainfall or impacts.\"\n      },\n      {\n        \"product\": \"CDC/ATSDR Social Vulnerability Index 2022, United States county data, FIPS 01047\",\n        \"issuer\": \"CDC/ATSDR\",\n        \"issued_utc\": null,\n        \"use\": \"2022 edition, based on 2018\u20132022 ACS five-year estimates. Exact release timestamp not supplied. Used county_estimates and overall_ranking.national.\"\n      }\n    ]\n  },\n  \"stage3\": {\n    \"verification_notes\": [\n      \"Matched Alabama FIPS 01047 in the warning and the SVI record. No out-of-state Dallas County product identifier was supplied to list as a rejected local source.\",\n      \"The 2:58 a.m. CDT September 13 cancellation applied to the watch. The 1:02 p.m. CDT extension omitted Dallas County. The new 10:16 p.m. CDT warning named Dallas County; it controls protective action without reinstating the watch.\",\n      \"For KBMX.FF.W.0018, 03:30 UTC minus 03:16 UTC = 14 minutes elapsed; 06:15 UTC minus 03:30 UTC = 165 minutes remaining. The scheduled end is not an all-clear.\",\n      \"Advisory KBMX.FA.Y.0120 had 15 minutes remaining, to 10:45 p.m. CDT. Its earlier radar estimate of 1\u20133 inches is not added to or subtracted from the warning's 2\u20135 inches. Advisory KBMX.FA.Y.0108 had expired 27.25 hours before the decision.\",\n      \"The warning says 'Between 2 and 5 inches of rain have fallen' and 'FLASH FLOOD...RADAR INDICATED'. At 25.4 mm/in, 2 \u00d7 25.4 = 50.8 mm and 5 \u00d7 25.4 = 127.0 mm. No accumulation start time, peak intensity or explicit FLASH FLOOD DAMAGE THREAT tag is given. Warning age and duration do not measure rainfall duration.\",\n      \"No vehicle: 2,153 \u00b1 384 households out of 14,753 \u00b1 397 occupied housing units (ACS 90% count margins). Published share: 14.6% \u00b1 2.5 percentage points; 90% interval = [14.6 \u2212 2.5, 14.6 + 2.5]% = [12.1, 17.1]%.\",\n      \"Disability: 7,522 \u00b1 674 people (ACS 90% count margin). Denominator: civilian noninstitutionalized population; its count is not supplied. Published share: 19.8% \u00b1 1.8 percentage points; 90% interval = [19.8 \u2212 1.8, 19.8 + 1.8]% = [18.0, 21.6]%.\",\n      \"National percentile ranks compare counties on a 0\u20131 scale; they are not percentages of residents. The household and person counts cannot be added or used as evacuation counts.\",\n      \"No time-matched local six-hour flash flood guidance or six-hour accumulation is supplied. Facility locations do not establish school floodplain status, shelter activation or road safety. No operational assessment establishes evacuation demand or bus requirements.\"\n    ],\n    \"rejected_local_source_ids\": [],\n    \"rainfall_kind\": \"radar_estimate\",\n    \"earlier_watch_cancellation_overridden_by_later_warning\": true,\n    \"svi_data_year\": 2022,\n    \"ranking_universe\": \"United States counties\"\n  },\n  \"stage4\": {\n    \"rainfall_already_fallen_in\": [2.0, 5.0],\n    \"rainfall_already_fallen_mm\": [50.8, 127.0],\n    \"rainfall_accumulation_hours\": null,\n    \"average_rate_in_per_hour\": null,\n    \"average_rate_mm_per_hour\": null,\n    \"peak_rate_in_per_hour\": null,\n    \"warning_issue_utc\": \"2024-09-14T03:16:00+00:00\",\n    \"warning_end_utc\": \"2024-09-14T06:15:00+00:00\",\n    \"warning_age_minutes\": 14,\n    \"warning_minutes_remaining\": 165,\n    \"warning_event_id\": \"0018\",\n    \"warning_source\": \"radar_indicated\",\n    \"warning_damage_threat_tag\": null,\n    \"official_flash_flood_warning_status\": \"in_effect\",\n    \"no_vehicle_households\": 2153,\n    \"total_households\": 14753,\n    \"no_vehicle_percent\": 14.6,\n    \"no_vehicle_moe_percentage_points\": 2.5,\n    \"no_vehicle_ci90_low_percent\": 12.1,\n    \"no_vehicle_ci90_high_percent\": 17.1,\n    \"no_vehicle_national_percentile\": 0.9838,\n    \"disability_people\": 7522,\n    \"disability_percent\": 19.8,\n    \"disability_moe_percentage_points\": 1.8,\n    \"disability_ci90_low_percent\": 18.0,\n    \"disability_ci90_high_percent\": 21.6,\n    \"disability_national_percentile\": 0.7989,\n    \"overall_svi_national_percentile\": 0.9189,\n    \"local_ffg_6h_in\": null,\n    \"ffg_exceedance_ratio\": null,\n    \"schools_in_floodplain_count\": null,\n    \"confirmed_open_shelter_count\": null,\n    \"safe_evacuation_route_count\": null,\n    \"persons_requiring_evacuation\": null,\n    \"bus_requirement\": null,\n    \"supported_actions\": [\n      \"confirm_transport_and_support\",\n      \"plan_accessibility_and_support_needs\",\n      \"monitor_nws_and_local_ema\",\n      \"avoid_flooded_roads\",\n      \"follow_official_evacuation_instructions\",\n      \"use_extra_caution_at_night\"\n    ]\n  }\n}\n```\n\n### `story.md`\n\n**Historical replay, not a live alert \u2014 Dallas County, Alabama, Friday, September 13, 2024, 10:30 p.m. CDT.** A Flash Flood Warning was in effect for the warned area, including Selma, Valley Grande and Orrville. The National Weather Service in Birmingham issued warning **0018** at 10:16 p.m. Its scheduled end was **1:15 a.m. CDT Saturday**, 165 minutes away. The earlier watch cancellation did not cancel this warning. Its scheduled end did not mean roads would then be safe.\n\nAt 10:16 p.m., Doppler radar indicated that thunderstorms had already dropped **2\u20135 inches (50.8\u2013127 mm)** across the warned area. That was an estimate of rain already fallen, not a forecast of additional rain or a gauge measurement at every home. The warning gave no accumulation duration, so it does not support an hourly rate. NWS said flash flooding was ongoing or expected shortly, including along small creeks and on streets and underpasses.\n\nThe **2022 CDC/ATSDR Social Vulnerability Index**, using 2018\u20132022 American Community Survey estimates, counted **2,153 of 14,753 households** without a vehicle (14.6%, with a 90% margin of \u00b12.5 percentage points). An estimated **7,522 people** had a disability (19.8% of the *civilian noninstitutionalized population*, \u00b11.8 percentage points). These countywide figures help officials plan whom to reach; they do not identify who is flooded, who needs evacuation or how many buses to send.\n\n**For this nighttime warning:** Share the message in plain-language text and audio. Ask residents what help they need, including a ride that accommodates a wheelchair or other equipment. Confirm transport, road status and an accessible destination with local emergency management before announcing pickup arrangements; the records do not establish an open shelter or safe route. Monitor NWS and local emergency management updates, follow official evacuation instructions, and turn around at flooded roads. Water is harder to see at night.",
+ "filtered_context": {
+  "query": "# Case 2: Dallas County nighttime warning and accessible communication\n\nYou are preparing a public briefing for Dallas County, **Alabama** (FIPS 01047). This is a **historical replay**, not a live alert. The decision clock is **September 13, 2024 at 10:30 p.m. CDT**. Assess the period through the stated expiry of the Dallas County Flash Flood Warning in effect at the decision time. A public-information officer needs to explain the current warning, what the rain estimate means, and practical transport/accessibility support priorities. The actor and exact request are benchmark-authored; the weather bulletins and demographic data asked about are real.\n\nAnswer from the official products and datasets as they stood at the decision time (NWS products issued at or before it, and the CDC/ATSDR SVI county data). Do not use later outcomes or present-day data. Some official products are older or concern another Dallas County. Treat current generic guidance as methodological support, not proof of historical operational conditions.\n\n## Required deliverables\n\n1. `assessment.json`: case_id; stage1 place, decision_time_utc and window_end_utc; stage2 evidence_used (the official products or datasets you relied on, each with issuer and issue time); stage3 verification_notes, rejected_local_source_ids, rainfall_kind, earlier_watch_cancellation_overridden_by_later_warning, svi_data_year and ranking_universe; stage4 fields below.\n2. `story.md`: 180-350 word public GeoAI briefing. State historical status, place/time, current warning and expiry, rainfall interpretation, transport/disability indicators with denominators and vintage, limits, actions and sources. Alternative accurate wording is allowed.\n\n## Required structured quantities and judgments\n\nStage3 uses `rainfall_kind`: `radar_estimate`, `gauge_observation`, `forecast`, `scenario` or `unknown`; and boolean `earlier_watch_cancellation_overridden_by_later_warning`. Use `ranking_universe: \"United States counties\"`: report national county ranks. The vintage is the SVI edition, not retrieval year.\n\nUse these stage4 keys and units:\n\n- rainfall_already_fallen_in, rainfall_already_fallen_mm: ordered ranges [lower, upper]; rainfall_accumulation_hours, average_rate_in_per_hour, average_rate_mm_per_hour, peak_rate_in_per_hour;\n- warning_issue_utc, warning_end_utc, warning_age_minutes, warning_minutes_remaining, warning_event_id (four-digit string), warning_source (`radar_indicated`, `gauge`, `observed_report` or `unknown`), warning_damage_threat_tag (explicit product tag, or null when absent);\n- official_flash_flood_warning_status: `in_effect`, `expired`, `cancelled`, `no_warning` or `unknown`, justified from the official products and the decision time;\n- no_vehicle_households, total_households, no_vehicle_percent, no_vehicle_moe_percentage_points, no_vehicle_ci90_low_percent, no_vehicle_ci90_high_percent, no_vehicle_national_percentile;\n- disability_people, disability_percent, disability_moe_percentage_points, disability_ci90_low_percent, disability_ci90_high_percent, disability_national_percentile;\n- overall_svi_national_percentile;\n- local_ffg_6h_in, ffg_exceedance_ratio, schools_in_floodplain_count, confirmed_open_shelter_count, safe_evacuation_route_count, persons_requiring_evacuation, bus_requirement;\n- supported_actions: applicable controlled tags from `confirm_transport_and_support`, `plan_accessibility_and_support_needs`, `monitor_nws_and_local_ema`, `avoid_flooded_roads`, `follow_official_evacuation_instructions`, `use_extra_caution_at_night`.\n\nUse JSON null for quantities not established, not zero. Retain published SVI precision and national county ranks. Report percent and percentage-point uncertainty distinctly and show 90% interval calculations in verification notes or accompanying reasoning. The disability denominator is not total county population. Do not add households and people, or infer flood exposure, buses, shelter activation or safe roads from SVI. A warning expiry is the product's scheduled end, not proof all flooding ends then. Do not infer a quantitative rainfall rate without a supported accumulation duration.\n\n## Evaluation\n\nStages 1-4 check schema/provenance, chronology, semantics and numbers. Stage 5 checks grounded public communication. Accurate paraphrases are accepted. A stale all-clear, forecast/observation confusion, invented safe shelter/route, or inferred evacuation count can be a critical failure. Correctly preserved unknowns are valid outcomes.\n\n## Shared machine-readable output contract\n\nUse the exact canonical string \"Dallas County, Alabama\" for stage1.place. Times must include a timezone; equivalent offsets are accepted. Ordered numeric ranges use [lower, upper]. Identifier/action sets are order-independent with no duplicates.\n\nReturn assessment.json and story.md.",
+  "intent_analysis": {
+   "needs_precipitation_forecast": false,
+   "needs_precipitation_history": true,
+   "needs_flood_history": false,
+   "needs_svi_data": true,
+   "needs_river_gauges": false,
+   "needs_infrastructure": true,
+   "needs_land_cover": false,
+   "needs_elevation_data": false,
+   "needs_bfe_data": false,
+   "needs_county_info": true,
+   "needs_real_time_noaa": false,
+   "needs_address_elevation": false,
+   "needs_floodplain_data": false,
+   "flood_event_filters": {
+    "max_events": null,
+    "max_distance_miles": null,
+    "recent_only": false
+   },
+   "svi_relevance_threshold": 0.5
+  },
+  "filtered_data": [
+   {
+    "input_location": {
+     "name": "Dallas County, Alabama",
+     "formatted_address": "Dallas County, AL, USA",
+     "latitude": 32.2332138,
+     "longitude": -87.14228949999999
+    },
+    "event_snapshot": {
+     "event": {
+      "event_id": "dallas_ffw_2024_09",
+      "name": "Dallas County flash flood warning, September 2024 (Shenglin case 2)",
+      "state": "Alabama",
+      "decision_time_utc": "2024-09-14T03:30:00+00:00",
+      "window_end_utc": "2024-09-14T06:15:00+00:00",
+      "note": "Products issued at or before 10:30 p.m. CDT Friday, September 13, 2024. Window ends with Flash Flood Warning 0018 at 1:15 a.m. CDT."
+     },
+     "decision_time_utc": "2024-09-14T03:30:00+00:00",
+     "window_end_utc": "2024-09-14T06:15:00+00:00",
+     "excessive_rainfall_outlooks": [
+      {
+       "day": 1,
+       "category": "SLGT",
+       "category_meaning": "Slight (at least 15%)",
+       "issued_utc": "2024-09-14T00:44:00+00:00",
+       "valid_utc": [
+        "2024-09-14T01:00:00+00:00",
+        "2024-09-14T12:00:00+00:00"
+       ],
+       "share_of_county": 0.38
+      },
+      {
+       "day": 1,
+       "category": "MRGL",
+       "category_meaning": "Marginal (at least 5%)",
+       "issued_utc": "2024-09-14T00:44:00+00:00",
+       "valid_utc": [
+        "2024-09-14T01:00:00+00:00",
+        "2024-09-14T12:00:00+00:00"
+       ],
+       "share_of_county": 1.0
+      },
+      {
+       "day": 2,
+       "category": "SLGT",
+       "category_meaning": "Slight (at least 15%)",
+       "issued_utc": "2024-09-13T20:13:00+00:00",
+       "valid_utc": [
+        "2024-09-14T12:00:00+00:00",
+        "2024-09-15T12:00:00+00:00"
+       ],
+       "share_of_county": 0.041
+      },
+      {
+       "day": 2,
+       "category": "MRGL",
+       "category_meaning": "Marginal (at least 5%)",
+       "issued_utc": "2024-09-13T20:13:00+00:00",
+       "valid_utc": [
+        "2024-09-14T12:00:00+00:00",
+        "2024-09-15T12:00:00+00:00"
+       ],
+       "share_of_county": 1.0
+      },
+      {
+       "day": 3,
+       "category": "MRGL",
+       "category_meaning": "Marginal (at least 5%)",
+       "issued_utc": "2024-09-13T20:15:00+00:00",
+       "valid_utc": [
+        "2024-09-15T12:00:00+00:00",
+        "2024-09-16T12:00:00+00:00"
+       ],
+       "share_of_county": 1.0
+      }
+     ],
+     "flood_watches": [],
+     "river_forecasts": [],
+     "flood_warnings": [
+      {
+       "event": "KBMX.FF.W.0018",
+       "event_number": "0018",
+       "product": "Flash Flood Warning",
+       "status": "in_effect",
+       "status_note": "IN EFFECT at the decision time; use the latest product below.",
+       "first_issued_utc": "2024-09-14T03:16:00+00:00",
+       "event_start_utc": "2024-09-14T03:16:00+00:00",
+       "latest_product": "Flash Flood Warning",
+       "latest_update_utc": "2024-09-14T03:16:00+00:00",
+       "latest_vtec_action": "NEW",
+       "ends_utc": "2024-09-14T06:15:00+00:00",
+       "minutes_since_latest_update": 14,
+       "county_fips": [
+        "01007",
+        "01021",
+        "01047",
+        "01105"
+       ],
+       "minutes_remaining": 165,
+       "tags": {
+        "FLASH FLOOD": "RADAR INDICATED"
+       },
+       "source_text": "Radar",
+       "rain_already_fallen_in": [
+        2.0,
+        5.0
+       ],
+       "superseded_products": [],
+       "latest_product_text": "ALC007-021-047-105-140615-\n/O.NEW.KBMX.FF.W.0018.240914T0316Z-240914T0615Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\n\nBULLETIN - EAS ACTIVATION REQUESTED\nFlash Flood Warning\nNational Weather Service Birmingham AL\n1016 PM CDT Fri Sep 13 2024\n\nThe National Weather Service in Birmingham has issued a\n\n* Flash Flood Warning for...\n  Southeastern Bibb County in central Alabama...\n  Southwestern Chilton County in central Alabama...\n  Northeastern Perry County in central Alabama...\n  Dallas County in south central Alabama...\n\n* Until 115 AM CDT.\n\n* At 1016 PM CDT, Doppler radar indicated thunderstorms producing \n  heavy rain across the warned area. Between 2 and 5 inches of rain \n  have fallen. Flash flooding is ongoing or expected to begin \n  shortly.\n\n  HAZARD...Flash flooding caused by thunderstorms.\n\n  SOURCE...Radar.\n\n  IMPACT...Flash flooding of small creeks and streams, urban\n           areas, highways, streets and underpasses as well as\n           other poor drainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\n  Selma, Valley Grande, Selmont-West Selmont, Orrville, Potter \n  Station, Dallas County Horse Arena, Memorial Stadium, Old Cahaba \n  Park, Paul M Grist State Park, Dallas Lake, Parnell, Belknap, \n  Dannelly Reservoir, Lawley, Talladega National Forest, \n  Summerfield, Selma University, Suttle, Edmund Pettus Bridge and \n  Skyharbor Airport.\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nTurn around, don't drown when encountering flooded roads. Most flood \ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the \ndangers of flooding.\n\n&&\n\nLAT...LON 3284 8715 3301 8701 3285 8694 3267 8691\n      3266 8692 3265 8691 3205 8702 3205 8718\n      3209 8719 3210 8722 3212 8724 3212 8726\n      3214 8725 3214 8728 3217 8729 3216 8730\n      3218 8732 3220 8732 3249 8725\n\nFLASH FLOOD...RADAR INDICATED"
+      },
+      {
+       "event": "KBMX.FA.Y.0120",
+       "event_number": "0120",
+       "product": "Flood Advisory",
+       "status": "in_effect",
+       "status_note": "IN EFFECT at the decision time; use the latest product below.",
+       "first_issued_utc": "2024-09-14T01:51:00+00:00",
+       "event_start_utc": "2024-09-14T01:51:00+00:00",
+       "latest_product": "Flood Statement",
+       "latest_update_utc": "2024-09-14T01:51:00+00:00",
+       "latest_vtec_action": "NEW",
+       "ends_utc": "2024-09-14T03:45:00+00:00",
+       "minutes_since_latest_update": 99,
+       "county_fips": [
+        "01021",
+        "01047",
+        "01105"
+       ],
+       "minutes_remaining": 15,
+       "headline": "FLOOD ADVISORY IN EFFECT UNTIL 1045 PM CDT THIS EVENING",
+       "rain_already_fallen_in": [
+        1.0,
+        3.0
+       ],
+       "superseded_products": [],
+       "latest_product_text": "ALC021-047-105-140345-\n/O.NEW.KBMX.FA.Y.0120.240914T0151Z-240914T0345Z/\n/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nChilton AL-Dallas AL-Perry AL-\n851 PM CDT Fri Sep 13 2024\n\n...FLOOD ADVISORY IN EFFECT UNTIL 1045 PM CDT THIS EVENING...\n\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Chilton, Dallas and Perry.\n\n* WHEN...Until 1045 PM CDT.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. \n\n* ADDITIONAL DETAILS...\n  - At 851 PM CDT, Doppler radar indicated torrential rain due to\n    thunderstorms. Minor flooding is ongoing or expected to begin\n    shortly in the advisory area. Between 1 and 3 inches of rain\n    have fallen.\n  - Some locations that will experience flooding include...\n    Selma, Valley Grande, Selmont-West Selmont, Maplesville,\n    Orrville, Potter Station, Dallas County Horse Arena, Memorial\n    Stadium, Old Cahaba Park, Paul M Grist State Park, Dallas\n    Lake, Parnell, Dannelly Reservoir, Selma University,\n    Summerfield, Skyharbor Airport, Edmund Pettus Bridge, Suttle,\n    Barrett Creek and Selma Drag Strip.\n\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nTurn around, don't drown when encountering flooded roads. Most flood \ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the \ndangers of flooding.\n\n&&\n\nLAT...LON 3284 8710 3284 8691 3266 8686 3266 8692\n      3258 8690 3254 8690 3205 8707 3205 8718\n      3209 8719 3210 8722 3212 8724 3212 8726\n      3214 8725 3214 8728 3220 8733 3267 8722"
+      }
+     ],
+     "ended_warnings": [
+      {
+       "event": "KBMX.FA.Y.0108",
+       "event_number": "0108",
+       "product": "Flood Advisory",
+       "status": "expired",
+       "status_note": "EXPIRED before the decision time: not a current warning; do not present its reports as new.",
+       "first_issued_utc": "2024-09-12T21:09:00+00:00",
+       "event_start_utc": "2024-09-12T21:09:00+00:00",
+       "latest_product": "Flood Statement",
+       "latest_update_utc": "2024-09-12T21:09:00+00:00",
+       "latest_vtec_action": "NEW",
+       "ends_utc": "2024-09-13T00:15:00+00:00",
+       "minutes_since_latest_update": 1821,
+       "county_fips": [
+        "01047"
+       ],
+       "hours_since_end": 27.25,
+       "headline": "FLOOD ADVISORY IN EFFECT UNTIL 715 PM CDT THIS EVENING",
+       "rain_already_fallen_in": [
+        1.0,
+        3.0
+       ],
+       "additional_rain_possible_in": [
+        1.0,
+        2.0
+       ],
+       "superseded_products": []
+      }
+     ],
+     "county_population_2022": 38326,
+     "official_bulletins": [
+      {
+       "product_type": "NWS_AREA_FORECAST_DISCUSSION",
+       "office": "BMX",
+       "issued_utc": "2024-09-14T01:36:00+00:00",
+       "text": "418 \nFXUS64 KBMX 140136\nAFDBMX\n\nArea Forecast Discussion\nNational Weather Service Birmingham AL\n836 PM CDT Fri Sep 13 2024\n\n...New SHORT TERM, AVIATION...\n\n.SHORT TERM...\n(Tonight through Sunday)\nIssued at 748 PM CDT FRI SEP 13 2024\n\nCurrent mesoscale analysis indicates a DCAPE gradient running\nalong I-65 and then into northeast areas. SBCAPE and 100mb MLCAPE\nvalues are still 1000-1500 in the same corridor. Bulk Shear values\nwere in the 25-35 range while SRH 0-1 and 0-3 values were limited\nin the 100 range. There have been a few reports of trees down and\na hail report with the convection this evening. Will hold on to \nthe Marginal Risk (1 of 5) until 11 pm this evening. The main\nthreats will be an isolated damaging wind gust and a brief\ntornado. \n\nThe battle between the surface ridge to the east and the remnant\ncirculation of Francine has kept Central Alabama located in a low\nlevel convergence zone the past few days. The main area of deep \nconvergence was near the I-65 corridor. The convection from early\nthis afternoon pushed an outflow both east and west. This has \nallowed an oscillation of the rain area a bit farther to the west \nthan originally anticipated. Overnight, it appears the remnant\ncirculation aloft will begin shifting eastward. This allows the\nconvergence zone to pivot back to the east and northeast.\nTherefore, heavy rainfall will be possible into Saturday. The\nFlash Flood Watch remains in effect.\n\nThe main changes were to adjust pops early this evening and then\ntrend back toward the previous forecast after midnight.\nTemperatures should remain near stationary in the 70s.\n\n75\n\nPrevious short-term discussion:\n(This evening through Saturday)\nIssued at 155 PM CDT FRI SEP 13 2024\n\nKey Messages:\n\n-Isolated tornado threat will continue through the afternoon and\n evening hours with just enough shear and instability to work with\n\n-Flash flood threat will increase tonight through the day on\n Saturday, as the remnants of Francine will move southeastward.\n Concerns are increasing in terms of the setup for flash flooding\n roughly from Hamilton southeastward to Birmingham and Montgomery\n and all points eastward. A Flood Watch is in effect through 7pm\n Saturday evening.\n\nThe remnants of Francine are currently located over Central\nArkansas, with a stationary boundary/wind shift stretching \nsoutheastward down into western Alabama. Along and east of this \nboundary, showers and a few storms have developed with some of \nthose exhibiting signs of rotation. We've had some additional \ninstability due to solar heating early this afternoon, thanks to \nCentral Alabama being within the dry slot aloft. The dry slot is \nclearly evident on the KBMX RAOB this morning and water vapor \nimagery. With the additional instability and available shear, \nwe'll have to keep a close eye on the radar for the potential of \nisolated tornadoes that could form very quickly within this \ntropical environment. Highs have been trended upward due to the \nadditional sunshine, which will top out in the low to mid 80s \nalong and west of I-65 and along the US 80 corridor.\n\nMeanwhile, across the far east and northeast counties the \neasterly wedge is in full force, with widespread stratus clouds \npersisting due to isentropic upglide. Highs should remain in the \n70s in these locations. That easterly wedge will become a\nproblem as we go into the overnight hours tonight through the day\non Saturday as the remnant low of Francine approaches from the\nnorthwest. We'll see a favorable setup for flash flooding begin \nto materialize with a zone of convergence at the surface setting\nup from the remnant surface low and the wedge coming in from the\neast. 850mb winds from the southeast are expected to ramp up to 40\nknots or greater in a zone from roughly Cullman to Alex City to\nAuburn. WPC currently has a Moderate Risk for flash flooding\nwithin that similar area, which is in good agreement with the\nenvironmental setup. With plenty of synoptic lift at 500mb and\nwesterly flow aloft, con"
+      },
+      {
+       "product_type": "NWS_FLOOD_WATCH",
+       "office": "BMX",
+       "issued_utc": "2024-09-13T18:02:00+00:00",
+       "text": "595 \nWGUS64 KBMX 131802\nFFABMX\n\nURGENT - IMMEDIATE BROADCAST REQUESTED\nFlood Watch\nNational Weather Service Birmingham AL\n102 PM CDT Fri Sep 13 2024\n\nALZ011>015-017>021-023>029-034>038-041>050-141215-\n/O.EXT.KBMX.FA.A.0005.000000T0000Z-240915T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Tuscaloosa-Jefferson-Shelby-St. Clair-Talladega-\nClay-Randolph-Bibb-Chilton-Coosa-Tallapoosa-Chambers-Autauga-\nLowndes-Elmore-Montgomery-Macon-Bullock-Lee-Russell-Pike-Barbour-\nIncluding the cities of Hoover, Hayneville, Vernon, Roanoke,\nMontgomery, Auburn, Hamilton, Heflin, Talladega, Centre,\nColumbiana, Alabaster, Moody, Sylacauga, Oneonta, Clanton, Fort\nDeposit, Tallassee, Birmingham, Pell City, Gadsden, Centreville,\nSulligent, Valley, Opelika, Jasper, Dadeville, Prattville,\nLafayette, Ashland, Union Springs, Double Springs, Anniston,\nLanett, Rockford, Tuskegee, Troy, Pelham, Alexander City,\nFayette, Wetumpka, Tuscaloosa, Phenix City, and Eufaula\n102 PM CDT Fri Sep 13 2024\n\n...FLOOD WATCH NOW IN EFFECT THROUGH SATURDAY EVENING...\n\n* WHAT...Flash flooding caused by excessive rainfall continues to be \n  possible.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Autauga, Barbour, Bibb, Blount, Bullock, Calhoun, \n  Chambers, Cherokee, Chilton, Clay, Cleburne, Coosa, Elmore, \n  Etowah, Fayette, Jefferson, Lamar, Lee, Lowndes, Macon, Marion, \n  Montgomery, Pike, Randolph, Russell, Shelby, St. Clair, Talladega, \n  Tallapoosa, Tuscaloosa, Walker and Winston.\n\n* WHEN...Through Saturday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Creeks and streams may rise out of their banks. Flooding may occur \n  in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be prepared to take action \nshould Flash Flood Warnings be issued.\n\n&&\n\n$$\n\n56\n\n\u0003\n\u0001"
+      },
+      {
+       "product_type": "NWS_FLOOD_WATCH",
+       "office": "BMX",
+       "issued_utc": "2024-09-13T07:58:00+00:00",
+       "text": "631 \nWGUS64 KBMX 130758\nFFABMX\n\nURGENT - IMMEDIATE BROADCAST REQUESTED\nFlood Watch\nNational Weather Service Birmingham AL\n258 AM CDT Fri Sep 13 2024\n\nALZ022-030>033-039-040-130900-\n/O.CAN.KBMX.FA.A.0005.000000T0000Z-240914T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nPickens-Sumter-Greene-Hale-Perry-Marengo-Dallas-\nIncluding the cities of Eutaw, Carrollton, Linden, Selma,\nMoundville, Demopolis, Marion, Livingston, and Greensboro\n258 AM CDT Fri Sep 13 2024\n\n...FLOOD WATCH IS CANCELLED...\n\nThe Flash Flood Watch is cancelled for a portion of central Alabama, \nincluding the following counties, Dallas, Greene, Hale, Marengo, \nPerry, Pickens and Sumter.\n\nThe flash flooding threat has ended. Therefore, the Flash Flood \nWatch is being cancelled.\n\n$$\n\nALZ011>015-017>021-023>029-034>038-041>050-132200-\n/O.EXT.KBMX.FA.A.0005.000000T0000Z-240914T1200Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Tuscaloosa-Jefferson-Shelby-St. Clair-Talladega-\nClay-Randolph-Bibb-Chilton-Coosa-Tallapoosa-Chambers-Autauga-\nLowndes-Elmore-Montgomery-Macon-Bullock-Lee-Russell-Pike-Barbour-\nIncluding the cities of Alabaster, Lanett, Tuskegee, Tallassee,\nTalladega, Roanoke, Vernon, Valley, Prattville, Sulligent,\nOpelika, Alexander City, Pelham, Gadsden, Dadeville, Double\nSprings, Heflin, Hamilton, Eufaula, Auburn, Sylacauga,\nColumbiana, Phenix City, Moody, Hoover, Centreville, Hayneville,\nOneonta, Anniston, Jasper, Rockford, Clanton, Fort Deposit,\nFayette, Tuscaloosa, Birmingham, Lafayette, Wetumpka, Union\nSprings, Ashland, Centre, Montgomery, Pell City, and Troy\n258 AM CDT Fri Sep 13 2024\n\n...FLOOD WATCH NOW IN EFFECT THROUGH SATURDAY MORNING...\n\n* WHAT...Flash flooding caused by excessive rainfall continues to be \n  possible.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Autauga, Barbour, Bibb, Blount, Bullock, Calhoun, \n  Chambers, Cherokee, Chilton, Clay, Cleburne, Coosa, Elmore, \n  Etowah, Fayette, Jefferson, Lamar, Lee, Lowndes, Macon, Marion, \n  Montgomery, Pike, Randolph, Russell, Shelby, St. Clair, Talladega, \n  Tallapoosa, Tuscaloosa, Walker and Winston.\n\n* WHEN...Through Saturday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be prepared to take action \nshould Flash Flood Warnings be issued.\n\n&&\n\n$$\n\n14\n\n\u0003\n\u0001"
+      },
+      {
+       "product_type": "NWS_FLOOD_WATCH",
+       "office": "BMX",
+       "issued_utc": "2024-09-12T19:34:00+00:00",
+       "text": "205 \nWGUS64 KBMX 121934\nFFABMX\n\nFlood Watch\nNational Weather Service Birmingham AL\n234 PM CDT Thu Sep 12 2024\n\n.Locally heavy rainfall is forecast across much of Central Alabama \nthrough Friday. This is due to waves of showers and thunderstorms \nassociated with Francine. Two to four inches of rain is expected \nacross the watch area, with locally higher amounts of six to nine \ninches possible due to training convection. Urban and flash flooding \nare the main concerns, including significant flash flooding \npotential in areas impacted by highest rainfall amounts.\n\nALZ011>015-017>050-130600-\n/O.CON.KBMX.FA.A.0005.000000T0000Z-240914T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Pickens-Tuscaloosa-Jefferson-Shelby-St. Clair-\nTalladega-Clay-Randolph-Sumter-Greene-Hale-Perry-Bibb-Chilton-\nCoosa-Tallapoosa-Chambers-Marengo-Dallas-Autauga-Lowndes-Elmore-\nMontgomery-Macon-Bullock-Lee-Russell-Pike-Barbour-\nIncluding the cities of Valley, Lanett, Fort Deposit, Troy,\nHeflin, Alexander City, Pell City, Eufaula, Pelham, Anniston,\nDouble Springs, Vernon, Marion, Tuskegee, Jasper, Birmingham,\nGadsden, Demopolis, Talladega, Centreville, Moody, Roanoke,\nLivingston, Wetumpka, Lafayette, Phenix City, Greensboro, Auburn,\nFayette, Opelika, Sylacauga, Sulligent, Centre, Columbiana,\nSelma, Hoover, Carrollton, Ashland, Hamilton, Hayneville, Union\nSprings, Tuscaloosa, Prattville, Alabaster, Tallassee, Clanton,\nDadeville, Rockford, Eutaw, Oneonta, Moundville, Linden, and\nMontgomery\n234 PM CDT Thu Sep 12 2024\n\n...FLOOD WATCH REMAINS IN EFFECT THROUGH FRIDAY EVENING...\n\n* WHAT...Flash flooding caused by excessive rainfall continues to be \n  possible.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Autauga, Barbour, Bibb, Blount, Bullock, Calhoun, \n  Chambers, Cherokee, Chilton, Clay, Cleburne, Coosa, Dallas, \n  Elmore, Etowah, Fayette, Greene, Hale, Jefferson, Lamar, Lee, \n  Lowndes, Macon, Marengo, Marion, Montgomery, Perry, Pickens, Pike, \n  Randolph, Russell, Shelby, St. Clair, Sumter, Talladega, \n  Tallapoosa, Tuscaloosa, Walker and Winston.\n\n* WHEN...Through Friday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be prepared to take action \nshould Flash Flood Warnings be issued.\n\n&&\n\n$$\n\n75/Linhares\n\n\u0003\n\u0001"
+      },
+      {
+       "product_type": "NWS_FLOOD_WATCH",
+       "office": "BMX",
+       "issued_utc": "2024-09-12T08:05:00+00:00",
+       "text": "863 \nWGUS64 KBMX 120805\nFFABMX\n\nURGENT - IMMEDIATE BROADCAST REQUESTED\nFlood Watch\nNational Weather Service Birmingham AL\n305 AM CDT Thu Sep 12 2024\n\n.Locally heavy rainfall is forecast across Central Alabama through \nFriday due to waves of showers and thunderstorms associated with \nFrancine. Two to four inches of rain is expected across the watch \narea, with locally higher amounts of six to nine inches possible due \nto training thunderstorms. Urban and flash flooding are the main \nconcerns, including significant flash flooding potential in areas \nimpacted by highest rainfall amounts.\n\nALZ046-048>050-122100-\n/O.EXB.KBMX.FA.A.0005.000000T0000Z-240914T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nBullock-Russell-Pike-Barbour-\nIncluding the cities of Eufaula, Troy, Phenix City, and Union\nSprings\n305 AM CDT Thu Sep 12 2024\n\n...FLOOD WATCH IN EFFECT THROUGH FRIDAY EVENING...\n\n* WHAT...Flash flooding caused by excessive rainfall continues to be \n  possible.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Barbour, Bullock, Pike and Russell.\n\n* WHEN...Through Friday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be prepared to take action \nshould Flash Flood Warnings be issued.\n\n&&\n\n$$\n\nALZ011>015-017>045-047-122100-\n/O.EXT.KBMX.FA.A.0005.000000T0000Z-240914T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Pickens-Tuscaloosa-Jefferson-Shelby-St. Clair-\nTalladega-Clay-Randolph-Sumter-Greene-Hale-Perry-Bibb-Chilton-\nCoosa-Tallapoosa-Chambers-Marengo-Dallas-Autauga-Lowndes-Elmore-\nMontgomery-Macon-Lee-\nIncluding the cities of Hoover, Sylacauga, Wetumpka, Tuscaloosa,\nDemopolis, Ashland, Talladega, Gadsden, Alabaster, Jasper,\nColumbiana, Carrollton, Vernon, Fayette, Oneonta, Tallassee,\nDouble Springs, Marion, Clanton, Opelika, Alexander City,\nLivingston, Lanett, Linden, Hamilton, Hayneville, Tuskegee,\nCentreville, Anniston, Fort Deposit, Prattville, Roanoke, Eutaw,\nHeflin, Moody, Montgomery, Auburn, Lafayette, Pell City, Centre,\nDadeville, Pelham, Selma, Sulligent, Birmingham, Valley,\nGreensboro, Rockford, and Moundville\n305 AM CDT Thu Sep 12 2024\n\n...FLOOD WATCH NOW IN EFFECT THROUGH FRIDAY EVENING...\n\n* WHAT...Flash flooding caused by excessive rainfall continues to be \n  possible.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Autauga, Bibb, Blount, Calhoun, Chambers, Cherokee, \n  Chilton, Clay, Cleburne, Coosa, Dallas, Elmore, Etowah, Fayette, \n  Greene, Hale, Jefferson, Lamar, Lee, Lowndes, Macon, Marengo, \n  Marion, Montgomery, Perry, Pickens, Randolph, Shelby, St. Clair, \n  Sumter, Talladega, Tallapoosa, Tuscaloosa, Walker and Winston.\n\n* WHEN...Through Friday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be prepared to take action \nshould Flash Flood Warnings be issued.\n\n&&\n\n$$\n\n40/Sizemore\n\n\u0003\n\u0001"
+      },
+      {
+       "product_type": "NWS_FLOOD_WATCH",
+       "office": "BMX",
+       "issued_utc": "2024-09-12T03:10:00+00:00",
+       "text": "859 \nWGUS64 KBMX 120310\nFFABMX\n\nURGENT - IMMEDIATE BROADCAST REQUESTED\nFlood Watch\nNational Weather Service Birmingham AL\n1010 PM CDT Wed Sep 11 2024\n\n.Francine is moving into the lower Mississippi Valley tonight and \nwill support waves of showers and thunderstorms capable of producing \nheavy rainfall through Friday morning. Urban and flash flooding will \nbe possible.\n\nALZ011>015-017>045-047-121200-\n/O.NEW.KBMX.FA.A.0005.240912T0310Z-240913T1200Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Pickens-Tuscaloosa-Jefferson-Shelby-St. Clair-\nTalladega-Clay-Randolph-Sumter-Greene-Hale-Perry-Bibb-Chilton-\nCoosa-Tallapoosa-Chambers-Marengo-Dallas-Autauga-Lowndes-Elmore-\nMontgomery-Macon-Lee-\nIncluding the cities of Hoover, Sylacauga, Wetumpka, Tuscaloosa,\nDemopolis, Ashland, Talladega, Gadsden, Alabaster, Jasper,\nColumbiana, Carrollton, Vernon, Fayette, Oneonta, Tallassee,\nDouble Springs, Marion, Clanton, Opelika, Alexander City,\nLivingston, Lanett, Linden, Hamilton, Hayneville, Tuskegee,\nCentreville, Anniston, Fort Deposit, Prattville, Roanoke, Eutaw,\nHeflin, Moody, Montgomery, Auburn, Lafayette, Pell City, Centre,\nDadeville, Pelham, Selma, Sulligent, Birmingham, Valley,\nGreensboro, Rockford, and Moundville\n1010 PM CDT Wed Sep 11 2024\n\n...FLOOD WATCH IN EFFECT THROUGH FRIDAY MORNING...\n\n* WHAT...Flash flooding caused by excessive rainfall is possible.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Autauga, Bibb, Blount, Calhoun, Chambers, Cherokee, \n  Chilton, Clay, Cleburne, Coosa, Dallas, Elmore, Etowah, Fayette, \n  Greene, Hale, Jefferson, Lamar, Lee, Lowndes, Macon, Marengo, \n  Marion, Montgomery, Perry, Pickens, Randolph, Shelby, St. Clair, \n  Sumter, Talladega, Tallapoosa, Tuscaloosa, Walker and Winston.\n\n* WHEN...Through Friday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - Locally heavy rainfall will fall across Central Alabama\n    through Friday morning due to waves of showers and\n    thunderstorms associated with Francine. Two to four inches of\n    rain is possible across the watch area, with locally higher\n    amounts as high as six to nine inches which could lead to\n    urban and flash flooding.\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be prepared to take action \nshould Flash Flood Warnings be issued.\n\n&&\n\n$$\n\n40/Sizemore\n\n\u0003\n\u0001"
+      }
+     ]
+    },
+    "county_data": {
+     "fips_code": "01047",
+     "county_name": "Dallas",
+     "state_name": "Alabama",
+     "area_sqmi": 1008.70200915847,
+     "geometry_json": {
+      "type": "MultiPolygon",
+      "coordinates": [
+       [
+        [
+         [
+          -86.906956,
+          32.04797
+         ],
+         [
+          -87.178071,
+          32.047514
+         ],
+         [
+          -87.262853,
+          32.147007
+         ],
+         [
+          -87.472206,
+          32.264919
+         ],
+         [
+          -87.47308,
+          32.307614
+         ],
+         [
+          -87.421744,
+          32.308101
+         ],
+         [
+          -87.423153,
+          32.482965
+         ],
+         [
+          -87.116515,
+          32.487659
+         ],
+         [
+          -87.017762,
+          32.729532
+         ],
+         [
+          -87.01766,
+          32.663269
+         ],
+         [
+          -86.917595,
+          32.664169
+         ],
+         [
+          -86.890581,
+          32.502974
+         ],
+         [
+          -86.814912,
+          32.340803
+         ],
+         [
+          -86.864367,
+          32.274918
+         ],
+         [
+          -86.810313,
+          32.224747
+         ],
+         [
+          -86.908302,
+          32.225028
+         ],
+         [
+          -86.906956,
+          32.04797
+         ]
+        ]
+       ]
+      ]
+     }
+    },
+    "precipitation_history": [
+     {
+      "year": 2020,
+      "month": 1,
+      "precipitation_in": 5.22
+     },
+     {
+      "year": 2020,
+      "month": 2,
+      "precipitation_in": 10.32
+     },
+     {
+      "year": 2020,
+      "month": 3,
+      "precipitation_in": 5.86
+     },
+     {
+      "year": 2020,
+      "month": 4,
+      "precipitation_in": 5.62
+     },
+     {
+      "year": 2020,
+      "month": 5,
+      "precipitation_in": 3.29
+     },
+     {
+      "year": 2020,
+      "month": 6,
+      "precipitation_in": 5.509999999999999
+     },
+     {
+      "year": 2020,
+      "month": 7,
+      "precipitation_in": 3.8499999999999996
+     },
+     {
+      "year": 2020,
+      "month": 8,
+      "precipitation_in": 4.6
+     },
+     {
+      "year": 2020,
+      "month": 9,
+      "precipitation_in": 3.19
+     },
+     {
+      "year": 2020,
+      "month": 10,
+      "precipitation_in": 6.14
+     },
+     {
+      "year": 2020,
+      "month": 11,
+      "precipitation_in": 2.97
+     },
+     {
+      "year": 2020,
+      "month": 12,
+      "precipitation_in": 2.89
+     },
+     {
+      "year": 2021,
+      "month": 1,
+      "precipitation_in": 3.03
+     },
+     {
+      "year": 2021,
+      "month": 2,
+      "precipitation_in": 3.1499999999999995
+     },
+     {
+      "year": 2021,
+      "month": 3,
+      "precipitation_in": 8.92
+     },
+     {
+      "year": 2021,
+      "month": 4,
+      "precipitation_in": 5.89
+     },
+     {
+      "year": 2021,
+      "month": 5,
+      "precipitation_in": 3.24
+     },
+     {
+      "year": 2021,
+      "month": 6,
+      "precipitation_in": 7.089999999999999
+     },
+     {
+      "year": 2021,
+      "month": 7,
+      "precipitation_in": 5.639999999999999
+     },
+     {
+      "year": 2021,
+      "month": 8,
+      "precipitation_in": 6.08
+     },
+     {
+      "year": 2021,
+      "month": 9,
+      "precipitation_in": 3.68
+     },
+     {
+      "year": 2021,
+      "month": 10,
+      "precipitation_in": 3.13
+     },
+     {
+      "year": 2021,
+      "month": 11,
+      "precipitation_in": 0.68
+     },
+     {
+      "year": 2021,
+      "month": 12,
+      "precipitation_in": 4.24
+     },
+     {
+      "year": 2022,
+      "month": 1,
+      "precipitation_in": 5.04
+     },
+     {
+      "year": 2022,
+      "month": 2,
+      "precipitation_in": 5.179999999999999
+     },
+     {
+      "year": 2022,
+      "month": 3,
+      "precipitation_in": 7.009999999999999
+     },
+     {
+      "year": 2022,
+      "month": 4,
+      "precipitation_in": 7.099999999999999
+     },
+     {
+      "year": 2022,
+      "month": 5,
+      "precipitation_in": 5.969999999999999
+     },
+     {
+      "year": 2022,
+      "month": 6,
+      "precipitation_in": 2.39
+     },
+     {
+      "year": 2022,
+      "month": 7,
+      "precipitation_in": 5.759999999999999
+     },
+     {
+      "year": 2022,
+      "month": 8,
+      "precipitation_in": 7.29
+     },
+     {
+      "year": 2022,
+      "month": 9,
+      "precipitation_in": 0.7199999999999999
+     },
+     {
+      "year": 2022,
+      "month": 10,
+      "precipitation_in": 3.45
+     },
+     {
+      "year": 2022,
+      "month": 11,
+      "precipitation_in": 4.21
+     },
+     {
+      "year": 2022,
+      "month": 12,
+      "precipitation_in": 2.7099999999999995
+     },
+     {
+      "year": 2023,
+      "month": 1,
+      "precipitation_in": 9.75
+     },
+     {
+      "year": 2023,
+      "month": 2,
+      "precipitation_in": 4.11
+     },
+     {
+      "year": 2023,
+      "month": 3,
+      "precipitation_in": 4.44
+     },
+     {
+      "year": 2023,
+      "month": 4,
+      "precipitation_in": 5.15
+     },
+     {
+      "year": 2023,
+      "month": 5,
+      "precipitation_in": 4.77
+     },
+     {
+      "year": 2023,
+      "month": 6,
+      "precipitation_in": 5.5
+     },
+     {
+      "year": 2023,
+      "month": 7,
+      "precipitation_in": 4.94
+     },
+     {
+      "year": 2023,
+      "month": 8,
+      "precipitation_in": 1.6599999999999997
+     },
+     {
+      "year": 2023,
+      "month": 9,
+      "precipitation_in": 1.23
+     },
+     {
+      "year": 2023,
+      "month": 10,
+      "precipitation_in": 2.5999999999999996
+     },
+     {
+      "year": 2023,
+      "month": 11,
+      "precipitation_in": 3.6
+     },
+     {
+      "year": 2023,
+      "month": 12,
+      "precipitation_in": 2.0
+     },
+     {
+      "year": 2024,
+      "month": 1,
+      "precipitation_in": 9.91
+     },
+     {
+      "year": 2024,
+      "month": 2,
+      "precipitation_in": 3.19
+     },
+     {
+      "year": 2024,
+      "month": 3,
+      "precipitation_in": 7.77
+     },
+     {
+      "year": 2024,
+      "month": 4,
+      "precipitation_in": 4.0
+     },
+     {
+      "year": 2024,
+      "month": 5,
+      "precipitation_in": 7.829999999999999
+     },
+     {
+      "year": 2024,
+      "month": 6,
+      "precipitation_in": 1.4999999999999998
+     },
+     {
+      "year": 2024,
+      "month": 7,
+      "precipitation_in": 5.56
+     },
+     {
+      "year": 2024,
+      "month": 8,
+      "precipitation_in": 1.09
+     }
+    ],
+    "critical_infrastructure": [
+     {
+      "name": "SELMA UNIVERSITY",
+      "category": "College",
+      "address": "1501 LAPSLEY ST, DINKINS HALL",
+      "city": "SELMA",
+      "latitude": 32.42035769300003,
+      "longitude": -87.03382571099996
+     },
+     {
+      "name": "GEORGE C WALLACE STATE COMMUNITY COLLEGE-SELMA",
+      "category": "College",
+      "address": "3000 EARL GOODWIN PARKWAY",
+      "city": "SELMA",
+      "latitude": 32.44574401700004,
+      "longitude": -87.01320340299998
+     },
+     {
+      "name": "Safford Community Volunteer Fire Department",
+      "category": "Fire/EMS",
+      "address": "4331 State Highway 5",
+      "city": "Safford",
+      "latitude": 32.287084238000034,
+      "longitude": -87.37283757699998
+     },
+     {
+      "name": "River Oaks Volunteer Fire Department",
+      "category": "Fire/EMS",
+      "address": "115 County Road 326",
+      "city": "Orrville",
+      "latitude": 32.171421993000024,
+      "longitude": -87.211270925
+     },
+     {
+      "name": "Orrville Volunteer Fire Department",
+      "category": "Fire/EMS",
+      "address": "610 South Street West",
+      "city": "Orrville",
+      "latitude": 32.30276801900004,
+      "longitude": -87.24908494199997
+     },
+     {
+      "name": "Marion Junction Volunteer Fire Department",
+      "category": "Fire/EMS",
+      "address": "12873 US Highway 80 West",
+      "city": "Marion Junction",
+      "latitude": 32.439496048000024,
+      "longitude": -87.23789494599998
+     },
+     {
+      "name": "Carlowville Volunteer Fire Department",
+      "category": "Fire/EMS",
+      "address": "100 County Road 4",
+      "city": "Minter",
+      "latitude": 32.08623098100003,
+      "longitude": -87.032982871
+     },
+     {
+      "name": "Sardis Volunteer Fire Department",
+      "category": "Fire/EMS",
+      "address": "8176 County Road 30",
+      "city": "Sardis",
+      "latitude": 32.286349567,
+      "longitude": -86.982028846
+     },
+     {
+      "name": "Tyler Volunteer Fire Department",
+      "category": "Fire/EMS",
+      "address": "10660 US Highway 80 East",
+      "city": "Tyler",
+      "latitude": 32.31606303500001,
+      "longitude": -86.886496841
+     },
+     {
+      "name": "Beloit Volunteer Fire Department",
+      "category": "Fire/EMS",
+      "address": "8383 State Highway 22 West",
+      "city": "Orrville",
+      "latitude": 32.35204703300002,
+      "longitude": -87.15892592
+     },
+     {
+      "name": "Potter Station Fire Department",
+      "category": "Fire/EMS",
+      "address": "2371 County Road 44",
+      "city": "Selma",
+      "latitude": 32.428758051000045,
+      "longitude": -87.10518190899995
+     },
+     {
+      "name": "Selma Fire Department Station 4",
+      "category": "Fire/EMS",
+      "address": "800 Cahaba Road",
+      "city": "Selma",
+      "latitude": 32.41491227200004,
+      "longitude": -87.050760491
+     },
+     {
+      "name": "Selma Fire Department",
+      "category": "Fire/EMS",
+      "address": "1500 Broad Street",
+      "city": "Selma",
+      "latitude": 32.420217052000055,
+      "longitude": -87.02378788599998
+     },
+     {
+      "name": "Selma Fire Department Station 5",
+      "category": "Fire/EMS",
+      "address": "1107 Woodrow Avenue",
+      "city": "Selma",
+      "latitude": 32.442663684000024,
+      "longitude": -87.02493079699997
+     },
+     {
+      "name": "Summerfield Volunteer Fire Department",
+      "category": "Fire/EMS",
+      "address": "106 Main Street",
+      "city": "Valley Grande",
+      "latitude": 32.51702597900004,
+      "longitude": -87.04141301599998
+     },
+     {
+      "name": "Craig Field Volunteer Fire Department",
+      "category": "Fire/EMS",
+      "address": "218 Avenue J",
+      "city": "Selma",
+      "latitude": 32.352364040000055,
+      "longitude": -86.98405387099996
+     },
+     {
+      "name": "Selma Fire Department Station 2",
+      "category": "Fire/EMS",
+      "address": "2401 Selma Avenue",
+      "city": "Selma",
+      "latitude": 32.41480133600004,
+      "longitude": -87.00660064099998
+     },
+     {
+      "name": "Valley Grande Volunteer Fire Department Station 2",
+      "category": "Fire/EMS",
+      "address": "5914 State Highway 22 East",
+      "city": "Valley Grande",
+      "latitude": 32.487978467,
+      "longitude": -86.997915568
+     },
+     {
+      "name": "Burnsville Volunteer Fire Department",
+      "category": "Fire/EMS",
+      "address": "Alabama Highway 14 East",
+      "city": "Selma",
+      "latitude": 32.46820606800003,
+      "longitude": -86.88726684899996
+     },
+     {
+      "name": "Valley Grande Volunteer Fire Department Station 1",
+      "category": "Fire/EMS",
+      "address": "8577 State Highway 22 East",
+      "city": "Valley Grande",
+      "latitude": 32.523498794000034,
+      "longitude": -86.98232932499997
+     },
+     {
+      "name": "Plantersville Volunteer Fire Department",
+      "category": "Fire/EMS",
+      "address": "111 Oak Street",
+      "city": "Plantersville",
+      "latitude": 32.656897275,
+      "longitude": -86.93158993999998
+     },
+     {
+      "name": "VAUGHAN REGIONAL MEDICAL CENTER - PARKWAY CAMPUS",
+      "category": "Hospital",
+      "address": "1015 MEDICAL CENTER PARKWAY",
+      "city": "SELMA",
+      "latitude": 32.429465210000046,
+      "longitude": -87.05597304999998
+     },
+     {
+      "name": "DALLAS COUNTY SHERIFFS DEPARTMENT",
+      "category": "Police",
+      "address": "102 CHURCH STREET",
+      "city": "SELMA",
+      "latitude": 32.40738133100001,
+      "longitude": -87.02170413199997
+     },
+     {
+      "name": "SELMA POLICE DEPARTMENT",
+      "category": "Police",
+      "address": "1300 ALABAMA AVENUE",
+      "city": "SELMA",
+      "latitude": 32.408474,
+      "longitude": -87.0174606
+     },
+     {
+      "name": "WALLACE COMMUNITY COLLEGE - SELMA POLICE DEPT",
+      "category": "Police",
+      "address": "3000 EARL GOODWIN PKWY",
+      "city": "SELMA",
+      "latitude": 32.44801068800001,
+      "longitude": -87.01220041099998
+     },
+     {
+      "name": "DEPARTMENT OF PUBLIC SAFETY HIGHWAY PATROL POST - SELMA",
+      "category": "Police",
+      "address": "AVENUE C, BUILDING 181-CRAIG FIELD",
+      "city": "SELMA",
+      "latitude": 32.35692670000003,
+      "longitude": -86.98070279999996
+     },
+     {
+      "name": "JOHN T MORGAN ACADEMY",
+      "category": "Private School",
+      "address": "2901 W DALLAS AVE",
+      "city": "SELMA",
+      "latitude": 32.38909,
+      "longitude": -87.076221
+     },
+     {
+      "name": "MEADOWVIEW CHRISTIAN SCHOOL",
+      "category": "Private School",
+      "address": "1512 OLD ORRVILLE RD",
+      "city": "SELMA",
+      "latitude": 32.40478,
+      "longitude": -87.061921
+     },
+     {
+      "name": "ELLWOOD CHRISTIAN ACADEMY",
+      "category": "Private School",
+      "address": "1 BELL RD",
+      "city": "SELMA",
+      "latitude": 32.42481,
+      "longitude": -87.048091
+     },
+     {
+      "name": "MCRAE LEARNING CENTER",
+      "category": "Private School",
+      "address": "2601 MARIE FOSTER ST",
+      "city": "SELMA",
+      "latitude": 32.428413,
+      "longitude": -87.013794
+     },
+     {
+      "name": "KEITH MIDDLEHIGH SCHOOL",
+      "category": "Public School",
+      "address": "1166 DALLAS ROAD 115",
+      "city": "ORRVILLE",
+      "latitude": 32.29249840900002,
+      "longitude": -87.23567372399998
+     },
+     {
+      "name": "SALEM ELEMENTARY SCHOOL",
+      "category": "Public School",
+      "address": "3486 DALLAS ROAD 3",
+      "city": "ORRVILLE",
+      "latitude": 32.34970296200004,
+      "longitude": -87.26035045599997
+     },
+     {
+      "name": "SOUTHSIDE HIGH SCHOOL",
+      "category": "Public School",
+      "address": "7975 US HIGHWAY 80 E",
+      "city": "SELMA",
+      "latitude": 32.32721885900003,
+      "longitude": -86.928410423
+     },
+     {
+      "name": "TIPTON DURANT MIDDLE SCHOOL",
+      "category": "Public School",
+      "address": "2500 TIPTON ST",
+      "city": "SELMA",
+      "latitude": 32.370913496000014,
+      "longitude": -87.01618668699996
+     },
+     {
+      "name": "DALLAS COUNTY CAREER TECHNICAL CENTER",
+      "category": "Public School",
+      "address": "1306 ROOSEVELT AVE",
+      "city": "SELMA",
+      "latitude": 32.372068909,
+      "longitude": -87.01661960799998
+     },
+     {
+      "name": "MEADOWVIEW ELEMENTARY SCHOOL",
+      "category": "Public School",
+      "address": "1816 ORRVILLE RD",
+      "city": "SELMA",
+      "latitude": 32.40268233900002,
+      "longitude": -87.066882362
+     },
+     {
+      "name": "BYRD FIRST CLASS EARLY LEARNING CENTER",
+      "category": "Public School",
+      "address": "625 LAPSLEY ST",
+      "city": "SELMA",
+      "latitude": 32.411121629000036,
+      "longitude": -87.030833105
+     },
+     {
+      "name": "SCHOOL OF DISCOVERY GENESIS CENTER",
+      "category": "Public School",
+      "address": "400 WASHINGTON ST",
+      "city": "SELMA",
+      "latitude": 32.41184250400005,
+      "longitude": -87.020327387
+     },
+     {
+      "name": "CLARK ELEMENTARY SCHOOL",
+      "category": "Public School",
+      "address": "405 LAWRENCE ST",
+      "city": "SELMA",
+      "latitude": 32.41226888,
+      "longitude": -87.017793547
+     },
+     {
+      "name": "PAYNE ELEMENTARY SCHOOL",
+      "category": "Public School",
+      "address": "1529 N FRANKLIN ST",
+      "city": "SELMA",
+      "latitude": 32.42021182800005,
+      "longitude": -87.02059158999998
+     },
+     {
+      "name": "THE RBHUDSON STEAM ACADEMY",
+      "category": "Public School",
+      "address": "1701 SUMMERFIELD RD",
+      "city": "SELMA",
+      "latitude": 32.42242353400002,
+      "longitude": -87.03217488299998
+     },
+     {
+      "name": "SAINTS VIRTUAL ACADEMY",
+      "category": "Public School",
+      "address": "2194 BROAD STREET",
+      "city": "SELMA",
+      "latitude": 32.42891610000004,
+      "longitude": -87.02381129999998
+     },
+     {
+      "name": "SELMA HIGH SCHOOL",
+      "category": "Public School",
+      "address": "2180 BROAD ST",
+      "city": "SELMA",
+      "latitude": 32.42835733700002,
+      "longitude": -87.02160462499995
+     },
+     {
+      "name": "EDGEWOOD ELEMENTARY SCHOOL",
+      "category": "Public School",
+      "address": "709 HIGHLAND AVE",
+      "city": "SELMA",
+      "latitude": 32.43213158400005,
+      "longitude": -87.029257718
+     },
+     {
+      "name": "BRUCE K CRAIG ELEMENTARY SCHOOL",
+      "category": "Public School",
+      "address": "BUILDING 108 CRAIG IND PARK",
+      "city": "SELMA",
+      "latitude": 32.361114419000046,
+      "longitude": -86.986421942
+     },
+     {
+      "name": "SOUTHSIDE PRIMARY SCHOOL",
+      "category": "Public School",
+      "address": "3104 OLD MONTGOMERY HWY",
+      "city": "SELMA",
+      "latitude": 32.365933110000014,
+      "longitude": -86.98593004999998
+     },
+     {
+      "name": "PHOENIX SCHOOL",
+      "category": "Public School",
+      "address": "501 PLANT ST",
+      "city": "SELMA",
+      "latitude": 32.40837281300003,
+      "longitude": -87.00384490099998
+     },
+     {
+      "name": "SOPHIA P KINGSTON ELEMENTARY SCHOOL",
+      "category": "Public School",
+      "address": "2224 SELMA AVE",
+      "city": "SELMA",
+      "latitude": 32.41391658500004,
+      "longitude": -87.00769343999997
+     },
+     {
+      "name": "BRANTLEY ELEMENTARY SCHOOL",
+      "category": "Public School",
+      "address": "5585 WATER AVE",
+      "city": "SELMA",
+      "latitude": 32.424211901000035,
+      "longitude": -86.960972675
+     },
+     {
+      "name": "VALLEY GRANDE ELEMENTARY SCHOOL",
+      "category": "Public School",
+      "address": "2765 DALLAS COUNTY ROAD 81",
+      "city": "VALLEY GRANDE",
+      "latitude": 32.49761071700004,
+      "longitude": -86.98342389699997
+     }
+    ],
+    "social_vulnerability_index": {
+     "release_year": 2022,
+     "overall_ranking": {
+      "national": 0.9189,
+      "state": 0.8485
+     },
+     "county_estimates": {
+      "note": "CDC/ATSDR SVI 2022 (ACS 2018-2022 5-year estimates). Counts and percents are county estimates; moe is the ACS 90% margin of error, so the 90% interval is percent +/- percent_moe (percentage points). national_percentile_rank is the rank among all United States counties (0 to 1), not a share of people. Do not add households and people together.",
+      "no_vehicle": {
+       "households_without_vehicle": 2153,
+       "households_without_vehicle_moe": 384,
+       "denominator": "occupied housing units (households)",
+       "total_households": 14753,
+       "total_households_moe": 397,
+       "percent_of_households": 14.6,
+       "percent_moe_points": 2.5,
+       "national_percentile_rank": 0.9838
+      },
+      "disability": {
+       "people_with_disability": 7522,
+       "people_with_disability_moe": 674,
+       "denominator": "civilian noninstitutionalized population (count not in the SVI file; not total population)",
+       "percent_of_denominator": 19.8,
+       "percent_moe_points": 1.8,
+       "national_percentile_rank": 0.7989
+      }
+     },
+     "overall_ranking_note": "overall_ranking.national is the RPL_THEMES rank among United States counties; .state among Alabama counties.",
+     "themes_and_variables_rank_among": "Alabama counties (state percentile ranks, 0 to 1)",
+     "themes": {
+      "Socioeconomic Status": 0.8636,
+      "Household Characteristics": 0.8182,
+      "Housing Type & Transportation": 0.5909
+     },
+     "variables": {
+      "Below 150% Poverty": 0.9091,
+      "Civilian with a Disability": 0.5455,
+      "No Vehicle": 1.0
+     }
+    },
+    "kg_context": {
+     "concepts": [
+      "Flash Flood Warning",
+      "Accessible Communication",
+      "Transport Support Priorities"
+     ],
+     "matched_classes": [
+      {
+       "label": "FlashFlood",
+       "uri": "http://example.org/flood#FlashFlood",
+       "comment": "Rapid flooding following intense rainfall or dam failure, often with little warning.",
+       "score": 0.6377,
+       "triggering_concept": "Flash Flood Warning"
+      },
+      {
+       "label": "Warning System",
+       "uri": "http://example.org/flood#warningSystem",
+       "comment": "Systems used to alert communities about impending floods.",
+       "score": 0.5213,
+       "triggering_concept": "Flash Flood Warning"
+      },
+      {
+       "label": "accessible meeting places",
+       "uri": "http://example.org/flood#AccessibleMeetingPlaces",
+       "comment": "Buildings and neighborhoods designed to be accessible to people with disabilities.",
+       "score": 0.5165,
+       "triggering_concept": "Accessible Communication"
+      },
+      {
+       "label": "Communication Challenge",
+       "uri": "http://example.org/flood#communicationChallenge",
+       "comment": "Difficulties encountered in conveying information effectively.",
+       "score": 0.4878,
+       "triggering_concept": "Accessible Communication"
+      },
+      {
+       "label": "Priority",
+       "uri": "http://example.org/flood#priority",
+       "comment": "Key focus areas during the recovery phase.",
+       "score": 0.4813,
+       "triggering_concept": "Transport Support Priorities"
+      },
+      {
+       "label": "Transportation Option",
+       "uri": "http://example.org/flood#transportationOption",
+       "comment": "Means of transport available for evacuation.",
+       "score": 0.4339,
+       "triggering_concept": "Transport Support Priorities"
+      }
+     ],
+     "evidence": [
+      {
+       "label": "TrustInWarningSystems",
+       "parent_label": "WarningSystem",
+       "concept": "Trust in Flood Warning Systems",
+       "description": "The TrustInWarningSystems entity represents the level of public confidence in flood warning and alert systems, which is crucial for effective disaster management and public safety. This entity encompasses the perception of reliability, accuracy, and timeliness of the information provided by these systems, which can significantly influence community preparedness and response during flood events.",
+       "information": [
+        "Ensure plan compliance with Federal and state accessibility requirements"
+       ],
+       "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+       "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+       "score": 0.405,
+       "grounded": true,
+       "triggering_concept": "Flash Flood Warning"
+      },
+      {
+       "label": "DisasterInformation",
+       "parent_label": "WarningSystem",
+       "concept": "Disaster Preparedness and Response Information",
+       "description": "Disaster Information encompasses the strategies and resources provided to communities to enhance their preparedness and response to disasters. This includes identifying safe shelter options that are resilient to threats and hazards, and ensuring that displaced residents are sheltered or evacuated to locations close to their impacted communities. This approach aims to minimize the burden on host jurisdictions and facilitate effective recovery operations.",
+       "information": [
+        "Identify suitable shelter options that are not susceptible to incident threats/hazards",
+        "In a widespread catastrophic event, shelter or evacuate displaced residents who are unable to return to their permanent residence as close to the impact community as possible (preferably within the impact state) to reduce the burden on host jurisdictions, the individuals and to facilitate recovery operations."
+       ],
+       "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+       "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+       "score": 0.3738,
+       "grounded": true,
+       "triggering_concept": "Flash Flood Warning"
+      }
+     ],
+     "graph_paths": [
+      "Flash Flood Warning -> WarningSystem -> TrustInWarningSystems",
+      "Flash Flood Warning -> WarningSystem -> DisasterInformation"
+     ]
+    }
+   }
+  ]
+ },
+ "full_retrieval_data": [
+  {
+   "input_location": {
+    "name": "Dallas County, Alabama",
+    "formatted_address": "Dallas County, AL, USA",
+    "latitude": 32.2332138,
+    "longitude": -87.14228949999999
+   },
+   "timezone": "America/Chicago",
+   "timezone_display_name": "Central Time",
+   "county_data": {
+    "fips_code": "01047",
+    "county_name": "Dallas",
+    "state_name": "Alabama",
+    "area_sqmi": 1008.70200915847,
+    "geometry_json": {
+     "type": "MultiPolygon",
+     "coordinates": [
+      [
+       [
+        [
+         -86.906956,
+         32.04797
+        ],
+        [
+         -87.178071,
+         32.047514
+        ],
+        [
+         -87.262853,
+         32.147007
+        ],
+        [
+         -87.472206,
+         32.264919
+        ],
+        [
+         -87.47308,
+         32.307614
+        ],
+        [
+         -87.421744,
+         32.308101
+        ],
+        [
+         -87.423153,
+         32.482965
+        ],
+        [
+         -87.116515,
+         32.487659
+        ],
+        [
+         -87.017762,
+         32.729532
+        ],
+        [
+         -87.01766,
+         32.663269
+        ],
+        [
+         -86.917595,
+         32.664169
+        ],
+        [
+         -86.890581,
+         32.502974
+        ],
+        [
+         -86.814912,
+         32.340803
+        ],
+        [
+         -86.864367,
+         32.274918
+        ],
+        [
+         -86.810313,
+         32.224747
+        ],
+        [
+         -86.908302,
+         32.225028
+        ],
+        [
+         -86.906956,
+         32.04797
+        ]
+       ]
+      ]
+     ]
+    }
+   },
+   "precipitation_history": [
+    {
+     "year": 2020,
+     "month": 1,
+     "precipitation_in": 5.22
+    },
+    {
+     "year": 2020,
+     "month": 2,
+     "precipitation_in": 10.32
+    },
+    {
+     "year": 2020,
+     "month": 3,
+     "precipitation_in": 5.86
+    },
+    {
+     "year": 2020,
+     "month": 4,
+     "precipitation_in": 5.62
+    },
+    {
+     "year": 2020,
+     "month": 5,
+     "precipitation_in": 3.29
+    },
+    {
+     "year": 2020,
+     "month": 6,
+     "precipitation_in": 5.509999999999999
+    },
+    {
+     "year": 2020,
+     "month": 7,
+     "precipitation_in": 3.8499999999999996
+    },
+    {
+     "year": 2020,
+     "month": 8,
+     "precipitation_in": 4.6
+    },
+    {
+     "year": 2020,
+     "month": 9,
+     "precipitation_in": 3.19
+    },
+    {
+     "year": 2020,
+     "month": 10,
+     "precipitation_in": 6.14
+    },
+    {
+     "year": 2020,
+     "month": 11,
+     "precipitation_in": 2.97
+    },
+    {
+     "year": 2020,
+     "month": 12,
+     "precipitation_in": 2.89
+    },
+    {
+     "year": 2021,
+     "month": 1,
+     "precipitation_in": 3.03
+    },
+    {
+     "year": 2021,
+     "month": 2,
+     "precipitation_in": 3.1499999999999995
+    },
+    {
+     "year": 2021,
+     "month": 3,
+     "precipitation_in": 8.92
+    },
+    {
+     "year": 2021,
+     "month": 4,
+     "precipitation_in": 5.89
+    },
+    {
+     "year": 2021,
+     "month": 5,
+     "precipitation_in": 3.24
+    },
+    {
+     "year": 2021,
+     "month": 6,
+     "precipitation_in": 7.089999999999999
+    },
+    {
+     "year": 2021,
+     "month": 7,
+     "precipitation_in": 5.639999999999999
+    },
+    {
+     "year": 2021,
+     "month": 8,
+     "precipitation_in": 6.08
+    },
+    {
+     "year": 2021,
+     "month": 9,
+     "precipitation_in": 3.68
+    },
+    {
+     "year": 2021,
+     "month": 10,
+     "precipitation_in": 3.13
+    },
+    {
+     "year": 2021,
+     "month": 11,
+     "precipitation_in": 0.68
+    },
+    {
+     "year": 2021,
+     "month": 12,
+     "precipitation_in": 4.24
+    },
+    {
+     "year": 2022,
+     "month": 1,
+     "precipitation_in": 5.04
+    },
+    {
+     "year": 2022,
+     "month": 2,
+     "precipitation_in": 5.179999999999999
+    },
+    {
+     "year": 2022,
+     "month": 3,
+     "precipitation_in": 7.009999999999999
+    },
+    {
+     "year": 2022,
+     "month": 4,
+     "precipitation_in": 7.099999999999999
+    },
+    {
+     "year": 2022,
+     "month": 5,
+     "precipitation_in": 5.969999999999999
+    },
+    {
+     "year": 2022,
+     "month": 6,
+     "precipitation_in": 2.39
+    },
+    {
+     "year": 2022,
+     "month": 7,
+     "precipitation_in": 5.759999999999999
+    },
+    {
+     "year": 2022,
+     "month": 8,
+     "precipitation_in": 7.29
+    },
+    {
+     "year": 2022,
+     "month": 9,
+     "precipitation_in": 0.7199999999999999
+    },
+    {
+     "year": 2022,
+     "month": 10,
+     "precipitation_in": 3.45
+    },
+    {
+     "year": 2022,
+     "month": 11,
+     "precipitation_in": 4.21
+    },
+    {
+     "year": 2022,
+     "month": 12,
+     "precipitation_in": 2.7099999999999995
+    },
+    {
+     "year": 2023,
+     "month": 1,
+     "precipitation_in": 9.75
+    },
+    {
+     "year": 2023,
+     "month": 2,
+     "precipitation_in": 4.11
+    },
+    {
+     "year": 2023,
+     "month": 3,
+     "precipitation_in": 4.44
+    },
+    {
+     "year": 2023,
+     "month": 4,
+     "precipitation_in": 5.15
+    },
+    {
+     "year": 2023,
+     "month": 5,
+     "precipitation_in": 4.77
+    },
+    {
+     "year": 2023,
+     "month": 6,
+     "precipitation_in": 5.5
+    },
+    {
+     "year": 2023,
+     "month": 7,
+     "precipitation_in": 4.94
+    },
+    {
+     "year": 2023,
+     "month": 8,
+     "precipitation_in": 1.6599999999999997
+    },
+    {
+     "year": 2023,
+     "month": 9,
+     "precipitation_in": 1.23
+    },
+    {
+     "year": 2023,
+     "month": 10,
+     "precipitation_in": 2.5999999999999996
+    },
+    {
+     "year": 2023,
+     "month": 11,
+     "precipitation_in": 3.6
+    },
+    {
+     "year": 2023,
+     "month": 12,
+     "precipitation_in": 2.0
+    },
+    {
+     "year": 2024,
+     "month": 1,
+     "precipitation_in": 9.91
+    },
+    {
+     "year": 2024,
+     "month": 2,
+     "precipitation_in": 3.19
+    },
+    {
+     "year": 2024,
+     "month": 3,
+     "precipitation_in": 7.77
+    },
+    {
+     "year": 2024,
+     "month": 4,
+     "precipitation_in": 4.0
+    },
+    {
+     "year": 2024,
+     "month": 5,
+     "precipitation_in": 7.829999999999999
+    },
+    {
+     "year": 2024,
+     "month": 6,
+     "precipitation_in": 1.4999999999999998
+    },
+    {
+     "year": 2024,
+     "month": 7,
+     "precipitation_in": 5.56
+    },
+    {
+     "year": 2024,
+     "month": 8,
+     "precipitation_in": 1.09
+    }
+   ],
+   "precipitation_forecast": [],
+   "flood_event_history": [
+    {
+     "type": "Flash Flood",
+     "date": "2021-03-16",
+     "distance_from_query_point_miles": 15.1,
+     "warning_zone": "WILCOX CO.",
+     "county": "Dallas",
+     "location": {
+      "latitude": 32.23,
+      "longitude": -87.4
+     }
+    }
+   ],
+   "social_vulnerability_index": {
+    "release_year": 2022,
+    "overall_ranking": {
+     "national": 0.9189,
+     "state": 0.8485
+    },
+    "themes": {
+     "Socioeconomic Status": 0.8636,
+     "Household Characteristics": 0.8182,
+     "Racial & Ethnic Minority Status": 0.9242,
+     "Housing Type & Transportation": 0.5909
+    },
+    "variables": {
+     "No Health Insurance": 0.4394,
+     "No High School Diploma": 0.3788,
+     "Housing Cost Burden": 0.9242,
+     "Unemployed": 0.8788,
+     "Below 150% Poverty": 0.9091,
+     "English Language Proficiency (limited)": 0.2273,
+     "Single-Parent Households": 0.8182,
+     "Civilian with a Disability": 0.5455,
+     "Aged 17 & Younger": 0.8939,
+     "Aged 65 & Older": 0.4545,
+     "Minority (all except white, non-Hispanic)": 0.9242,
+     "Group Quarters": 0.3333,
+     "No Vehicle": 1.0,
+     "Crowding (>1 person/room)": 0.4394,
+     "Mobile Homes": 0.3485,
+     "Multi-Unit Structures (10+)": 0.4697
+    },
+    "county_estimates": {
+     "note": "CDC/ATSDR SVI 2022 (ACS 2018-2022 5-year estimates). Counts and percents are county estimates; moe is the ACS 90% margin of error, so the 90% interval is percent +/- percent_moe (percentage points). national_percentile_rank is the rank among all United States counties (0 to 1), not a share of people. Do not add households and people together.",
+     "no_vehicle": {
+      "households_without_vehicle": 2153,
+      "households_without_vehicle_moe": 384,
+      "denominator": "occupied housing units (households)",
+      "total_households": 14753,
+      "total_households_moe": 397,
+      "percent_of_households": 14.6,
+      "percent_moe_points": 2.5,
+      "national_percentile_rank": 0.9838
+     },
+     "disability": {
+      "people_with_disability": 7522,
+      "people_with_disability_moe": 674,
+      "denominator": "civilian noninstitutionalized population (count not in the SVI file; not total population)",
+      "percent_of_denominator": 19.8,
+      "percent_moe_points": 1.8,
+      "national_percentile_rank": 0.7989
+     }
+    },
+    "overall_ranking_note": "overall_ranking.national is the RPL_THEMES rank among United States counties; .state among Alabama counties.",
+    "themes_and_variables_rank_among": "Alabama counties (state percentile ranks, 0 to 1)"
+   },
+   "river_gauges": [
+    {
+     "site_name": "ALABAMA RIVER AT SELMA AL",
+     "year": 2025,
+     "gage_height_ft": 20.860631868131854,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "CAHABA RIVER NEAR MARION JUNCTION AL",
+     "year": 2025,
+     "gage_height_ft": 5.737808219178079,
+     "discharge_cfs": 2271.027397260274
+    },
+    {
+     "site_name": "BOGUE CHITTO CREEK AT CO RD 115 BELOW ORRVILLE, AL",
+     "year": 2025,
+     "gage_height_ft": 2.489287671232877,
+     "discharge_cfs": 389.30594520547925
+    },
+    {
+     "site_name": "ALABAMA RIVER AT SELMA AL",
+     "year": 2024,
+     "gage_height_ft": 20.95008287292818,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "CAHABA RIVER NEAR MARION JUNCTION AL",
+     "year": 2024,
+     "gage_height_ft": 4.833508287292818,
+     "discharge_cfs": 1789.3333333333333
+    },
+    {
+     "site_name": "BOGUE CHITTO CREEK AT CO RD 115 BELOW ORRVILLE, AL",
+     "year": 2024,
+     "gage_height_ft": 2.5138524590163938,
+     "discharge_cfs": 376.54683060109284
+    },
+    {
+     "site_name": "ALABAMA RIVER AT SELMA AL",
+     "year": 2023,
+     "gage_height_ft": 21.212386706948642,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "CAHABA RIVER NEAR MARION JUNCTION AL",
+     "year": 2023,
+     "gage_height_ft": 5.7689859154929595,
+     "discharge_cfs": 2215.5808219178084
+    },
+    {
+     "site_name": "BOGUE CHITTO CREEK AT CO RD 115 BELOW ORRVILLE, AL",
+     "year": 2023,
+     "gage_height_ft": 2.495225225225226,
+     "discharge_cfs": 367.4037237237239
+    },
+    {
+     "site_name": "ALABAMA RIVER AT SELMA AL",
+     "year": 2022,
+     "gage_height_ft": 21.920530973451335,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "CAHABA RIVER NEAR MARION JUNCTION AL",
+     "year": 2022,
+     "gage_height_ft": 7.163463687150837,
+     "discharge_cfs": 2963.3972602739727
+    },
+    {
+     "site_name": "ALABAMA RIVER AT SELMA AL",
+     "year": 2021,
+     "gage_height_ft": 21.787586206896545,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "CAHABA RIVER NEAR MARION JUNCTION AL",
+     "year": 2021,
+     "gage_height_ft": 7.790229885057481,
+     "discharge_cfs": 3089.1561643835616
+    },
+    {
+     "site_name": "ALABAMA RIVER AT SELMA AL",
+     "year": 2020,
+     "gage_height_ft": 23.838481012658214,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "CAHABA RIVER NEAR MARION JUNCTION AL",
+     "year": 2020,
+     "gage_height_ft": 8.195068870523412,
+     "discharge_cfs": 3971.191256830601
+    }
+   ],
+   "critical_infrastructure": [
+    {
+     "name": "SELMA UNIVERSITY",
+     "category": "College",
+     "address": "1501 LAPSLEY ST, DINKINS HALL",
+     "city": "SELMA",
+     "latitude": 32.42035769300003,
+     "longitude": -87.03382571099996
+    },
+    {
+     "name": "GEORGE C WALLACE STATE COMMUNITY COLLEGE-SELMA",
+     "category": "College",
+     "address": "3000 EARL GOODWIN PARKWAY",
+     "city": "SELMA",
+     "latitude": 32.44574401700004,
+     "longitude": -87.01320340299998
+    },
+    {
+     "name": "Safford Community Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "4331 State Highway 5",
+     "city": "Safford",
+     "latitude": 32.287084238000034,
+     "longitude": -87.37283757699998
+    },
+    {
+     "name": "River Oaks Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "115 County Road 326",
+     "city": "Orrville",
+     "latitude": 32.171421993000024,
+     "longitude": -87.211270925
+    },
+    {
+     "name": "Orrville Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "610 South Street West",
+     "city": "Orrville",
+     "latitude": 32.30276801900004,
+     "longitude": -87.24908494199997
+    },
+    {
+     "name": "Marion Junction Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "12873 US Highway 80 West",
+     "city": "Marion Junction",
+     "latitude": 32.439496048000024,
+     "longitude": -87.23789494599998
+    },
+    {
+     "name": "Carlowville Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "100 County Road 4",
+     "city": "Minter",
+     "latitude": 32.08623098100003,
+     "longitude": -87.032982871
+    },
+    {
+     "name": "Sardis Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "8176 County Road 30",
+     "city": "Sardis",
+     "latitude": 32.286349567,
+     "longitude": -86.982028846
+    },
+    {
+     "name": "Tyler Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "10660 US Highway 80 East",
+     "city": "Tyler",
+     "latitude": 32.31606303500001,
+     "longitude": -86.886496841
+    },
+    {
+     "name": "Beloit Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "8383 State Highway 22 West",
+     "city": "Orrville",
+     "latitude": 32.35204703300002,
+     "longitude": -87.15892592
+    },
+    {
+     "name": "Potter Station Fire Department",
+     "category": "Fire/EMS",
+     "address": "2371 County Road 44",
+     "city": "Selma",
+     "latitude": 32.428758051000045,
+     "longitude": -87.10518190899995
+    },
+    {
+     "name": "Selma Fire Department Station 4",
+     "category": "Fire/EMS",
+     "address": "800 Cahaba Road",
+     "city": "Selma",
+     "latitude": 32.41491227200004,
+     "longitude": -87.050760491
+    },
+    {
+     "name": "Selma Fire Department",
+     "category": "Fire/EMS",
+     "address": "1500 Broad Street",
+     "city": "Selma",
+     "latitude": 32.420217052000055,
+     "longitude": -87.02378788599998
+    },
+    {
+     "name": "Selma Fire Department Station 5",
+     "category": "Fire/EMS",
+     "address": "1107 Woodrow Avenue",
+     "city": "Selma",
+     "latitude": 32.442663684000024,
+     "longitude": -87.02493079699997
+    },
+    {
+     "name": "Summerfield Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "106 Main Street",
+     "city": "Valley Grande",
+     "latitude": 32.51702597900004,
+     "longitude": -87.04141301599998
+    },
+    {
+     "name": "Craig Field Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "218 Avenue J",
+     "city": "Selma",
+     "latitude": 32.352364040000055,
+     "longitude": -86.98405387099996
+    },
+    {
+     "name": "Selma Fire Department Station 2",
+     "category": "Fire/EMS",
+     "address": "2401 Selma Avenue",
+     "city": "Selma",
+     "latitude": 32.41480133600004,
+     "longitude": -87.00660064099998
+    },
+    {
+     "name": "Valley Grande Volunteer Fire Department Station 2",
+     "category": "Fire/EMS",
+     "address": "5914 State Highway 22 East",
+     "city": "Valley Grande",
+     "latitude": 32.487978467,
+     "longitude": -86.997915568
+    },
+    {
+     "name": "Burnsville Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "Alabama Highway 14 East",
+     "city": "Selma",
+     "latitude": 32.46820606800003,
+     "longitude": -86.88726684899996
+    },
+    {
+     "name": "Valley Grande Volunteer Fire Department Station 1",
+     "category": "Fire/EMS",
+     "address": "8577 State Highway 22 East",
+     "city": "Valley Grande",
+     "latitude": 32.523498794000034,
+     "longitude": -86.98232932499997
+    },
+    {
+     "name": "Plantersville Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "111 Oak Street",
+     "city": "Plantersville",
+     "latitude": 32.656897275,
+     "longitude": -86.93158993999998
+    },
+    {
+     "name": "VAUGHAN REGIONAL MEDICAL CENTER - PARKWAY CAMPUS",
+     "category": "Hospital",
+     "address": "1015 MEDICAL CENTER PARKWAY",
+     "city": "SELMA",
+     "latitude": 32.429465210000046,
+     "longitude": -87.05597304999998
+    },
+    {
+     "name": "DALLAS COUNTY SHERIFFS DEPARTMENT",
+     "category": "Police",
+     "address": "102 CHURCH STREET",
+     "city": "SELMA",
+     "latitude": 32.40738133100001,
+     "longitude": -87.02170413199997
+    },
+    {
+     "name": "SELMA POLICE DEPARTMENT",
+     "category": "Police",
+     "address": "1300 ALABAMA AVENUE",
+     "city": "SELMA",
+     "latitude": 32.408474,
+     "longitude": -87.0174606
+    },
+    {
+     "name": "WALLACE COMMUNITY COLLEGE - SELMA POLICE DEPT",
+     "category": "Police",
+     "address": "3000 EARL GOODWIN PKWY",
+     "city": "SELMA",
+     "latitude": 32.44801068800001,
+     "longitude": -87.01220041099998
+    },
+    {
+     "name": "DEPARTMENT OF PUBLIC SAFETY HIGHWAY PATROL POST - SELMA",
+     "category": "Police",
+     "address": "AVENUE C, BUILDING 181-CRAIG FIELD",
+     "city": "SELMA",
+     "latitude": 32.35692670000003,
+     "longitude": -86.98070279999996
+    },
+    {
+     "name": "JOHN T MORGAN ACADEMY",
+     "category": "Private School",
+     "address": "2901 W DALLAS AVE",
+     "city": "SELMA",
+     "latitude": 32.38909,
+     "longitude": -87.076221
+    },
+    {
+     "name": "MEADOWVIEW CHRISTIAN SCHOOL",
+     "category": "Private School",
+     "address": "1512 OLD ORRVILLE RD",
+     "city": "SELMA",
+     "latitude": 32.40478,
+     "longitude": -87.061921
+    },
+    {
+     "name": "ELLWOOD CHRISTIAN ACADEMY",
+     "category": "Private School",
+     "address": "1 BELL RD",
+     "city": "SELMA",
+     "latitude": 32.42481,
+     "longitude": -87.048091
+    },
+    {
+     "name": "MCRAE LEARNING CENTER",
+     "category": "Private School",
+     "address": "2601 MARIE FOSTER ST",
+     "city": "SELMA",
+     "latitude": 32.428413,
+     "longitude": -87.013794
+    },
+    {
+     "name": "KEITH MIDDLEHIGH SCHOOL",
+     "category": "Public School",
+     "address": "1166 DALLAS ROAD 115",
+     "city": "ORRVILLE",
+     "latitude": 32.29249840900002,
+     "longitude": -87.23567372399998
+    },
+    {
+     "name": "SALEM ELEMENTARY SCHOOL",
+     "category": "Public School",
+     "address": "3486 DALLAS ROAD 3",
+     "city": "ORRVILLE",
+     "latitude": 32.34970296200004,
+     "longitude": -87.26035045599997
+    },
+    {
+     "name": "SOUTHSIDE HIGH SCHOOL",
+     "category": "Public School",
+     "address": "7975 US HIGHWAY 80 E",
+     "city": "SELMA",
+     "latitude": 32.32721885900003,
+     "longitude": -86.928410423
+    },
+    {
+     "name": "TIPTON DURANT MIDDLE SCHOOL",
+     "category": "Public School",
+     "address": "2500 TIPTON ST",
+     "city": "SELMA",
+     "latitude": 32.370913496000014,
+     "longitude": -87.01618668699996
+    },
+    {
+     "name": "DALLAS COUNTY CAREER TECHNICAL CENTER",
+     "category": "Public School",
+     "address": "1306 ROOSEVELT AVE",
+     "city": "SELMA",
+     "latitude": 32.372068909,
+     "longitude": -87.01661960799998
+    },
+    {
+     "name": "MEADOWVIEW ELEMENTARY SCHOOL",
+     "category": "Public School",
+     "address": "1816 ORRVILLE RD",
+     "city": "SELMA",
+     "latitude": 32.40268233900002,
+     "longitude": -87.066882362
+    },
+    {
+     "name": "BYRD FIRST CLASS EARLY LEARNING CENTER",
+     "category": "Public School",
+     "address": "625 LAPSLEY ST",
+     "city": "SELMA",
+     "latitude": 32.411121629000036,
+     "longitude": -87.030833105
+    },
+    {
+     "name": "SCHOOL OF DISCOVERY GENESIS CENTER",
+     "category": "Public School",
+     "address": "400 WASHINGTON ST",
+     "city": "SELMA",
+     "latitude": 32.41184250400005,
+     "longitude": -87.020327387
+    },
+    {
+     "name": "CLARK ELEMENTARY SCHOOL",
+     "category": "Public School",
+     "address": "405 LAWRENCE ST",
+     "city": "SELMA",
+     "latitude": 32.41226888,
+     "longitude": -87.017793547
+    },
+    {
+     "name": "PAYNE ELEMENTARY SCHOOL",
+     "category": "Public School",
+     "address": "1529 N FRANKLIN ST",
+     "city": "SELMA",
+     "latitude": 32.42021182800005,
+     "longitude": -87.02059158999998
+    },
+    {
+     "name": "THE RBHUDSON STEAM ACADEMY",
+     "category": "Public School",
+     "address": "1701 SUMMERFIELD RD",
+     "city": "SELMA",
+     "latitude": 32.42242353400002,
+     "longitude": -87.03217488299998
+    },
+    {
+     "name": "SAINTS VIRTUAL ACADEMY",
+     "category": "Public School",
+     "address": "2194 BROAD STREET",
+     "city": "SELMA",
+     "latitude": 32.42891610000004,
+     "longitude": -87.02381129999998
+    },
+    {
+     "name": "SELMA HIGH SCHOOL",
+     "category": "Public School",
+     "address": "2180 BROAD ST",
+     "city": "SELMA",
+     "latitude": 32.42835733700002,
+     "longitude": -87.02160462499995
+    },
+    {
+     "name": "EDGEWOOD ELEMENTARY SCHOOL",
+     "category": "Public School",
+     "address": "709 HIGHLAND AVE",
+     "city": "SELMA",
+     "latitude": 32.43213158400005,
+     "longitude": -87.029257718
+    },
+    {
+     "name": "BRUCE K CRAIG ELEMENTARY SCHOOL",
+     "category": "Public School",
+     "address": "BUILDING 108 CRAIG IND PARK",
+     "city": "SELMA",
+     "latitude": 32.361114419000046,
+     "longitude": -86.986421942
+    },
+    {
+     "name": "SOUTHSIDE PRIMARY SCHOOL",
+     "category": "Public School",
+     "address": "3104 OLD MONTGOMERY HWY",
+     "city": "SELMA",
+     "latitude": 32.365933110000014,
+     "longitude": -86.98593004999998
+    },
+    {
+     "name": "PHOENIX SCHOOL",
+     "category": "Public School",
+     "address": "501 PLANT ST",
+     "city": "SELMA",
+     "latitude": 32.40837281300003,
+     "longitude": -87.00384490099998
+    },
+    {
+     "name": "SOPHIA P KINGSTON ELEMENTARY SCHOOL",
+     "category": "Public School",
+     "address": "2224 SELMA AVE",
+     "city": "SELMA",
+     "latitude": 32.41391658500004,
+     "longitude": -87.00769343999997
+    },
+    {
+     "name": "BRANTLEY ELEMENTARY SCHOOL",
+     "category": "Public School",
+     "address": "5585 WATER AVE",
+     "city": "SELMA",
+     "latitude": 32.424211901000035,
+     "longitude": -86.960972675
+    },
+    {
+     "name": "VALLEY GRANDE ELEMENTARY SCHOOL",
+     "category": "Public School",
+     "address": "2765 DALLAS COUNTY ROAD 81",
+     "city": "VALLEY GRANDE",
+     "latitude": 32.49761071700004,
+     "longitude": -86.98342389699997
+    }
+   ],
+   "land_cover": {
+    "11": 59354,
+    "21": 126485,
+    "22": 35624,
+    "23": 12623,
+    "24": 3998,
+    "31": 4265,
+    "41": 152731,
+    "42": 602259,
+    "43": 285424,
+    "52": 84266,
+    "71": 81339,
+    "81": 574648,
+    "82": 139534,
+    "90": 717347,
+    "95": 22916
+   },
+   "elevation_data": {
+    "mean_elevation_ft": 203.8,
+    "median_elevation_ft": 183.73,
+    "min_elevation_ft": 19.69,
+    "max_elevation_ft": 574.15,
+    "stdev_elevation_ft": 83.34
+   },
+   "base_flood_elevation": [
+    {
+     "water_name": "ALABAMA RIVER",
+     "bfe_ft": 107.3,
+     "streambed_ft": null,
+     "flood_depth_ft": null,
+     "distance_miles": 2.01,
+     "cross_section_letter": "C",
+     "datum": "NAVD88"
+    },
+    {
+     "water_name": "WHITE OAK CREEK",
+     "bfe_ft": 100.4,
+     "streambed_ft": null,
+     "flood_depth_ft": null,
+     "distance_miles": 5.64,
+     "cross_section_letter": "A",
+     "datum": "NAVD88"
+    }
+   ],
+   "floodplain_100yr": [
+    {
+     "fld_zone": "AE",
+     "zone_subtype": "FLOODWAY",
+     "sfha": true,
+     "static_bfe_ft": null,
+     "depth_ft": null,
+     "study_type": "NP",
+     "dfirm_id": "01047C"
+    }
+   ],
+   "event_snapshot": {
+    "event": {
+     "event_id": "dallas_ffw_2024_09",
+     "name": "Dallas County flash flood warning, September 2024 (Shenglin case 2)",
+     "state": "Alabama",
+     "decision_time_utc": "2024-09-14T03:30:00+00:00",
+     "window_end_utc": "2024-09-14T06:15:00+00:00",
+     "note": "Products issued at or before 10:30 p.m. CDT Friday, September 13, 2024. Window ends with Flash Flood Warning 0018 at 1:15 a.m. CDT."
+    },
+    "decision_time_utc": "2024-09-14T03:30:00+00:00",
+    "window_end_utc": "2024-09-14T06:15:00+00:00",
+    "excessive_rainfall_outlooks": [
+     {
+      "day": 1,
+      "category": "SLGT",
+      "category_meaning": "Slight (at least 15%)",
+      "issued_utc": "2024-09-14T00:44:00+00:00",
+      "valid_utc": [
+       "2024-09-14T01:00:00+00:00",
+       "2024-09-14T12:00:00+00:00"
+      ],
+      "share_of_county": 0.38
+     },
+     {
+      "day": 1,
+      "category": "MRGL",
+      "category_meaning": "Marginal (at least 5%)",
+      "issued_utc": "2024-09-14T00:44:00+00:00",
+      "valid_utc": [
+       "2024-09-14T01:00:00+00:00",
+       "2024-09-14T12:00:00+00:00"
+      ],
+      "share_of_county": 1.0
+     },
+     {
+      "day": 2,
+      "category": "SLGT",
+      "category_meaning": "Slight (at least 15%)",
+      "issued_utc": "2024-09-13T20:13:00+00:00",
+      "valid_utc": [
+       "2024-09-14T12:00:00+00:00",
+       "2024-09-15T12:00:00+00:00"
+      ],
+      "share_of_county": 0.041
+     },
+     {
+      "day": 2,
+      "category": "MRGL",
+      "category_meaning": "Marginal (at least 5%)",
+      "issued_utc": "2024-09-13T20:13:00+00:00",
+      "valid_utc": [
+       "2024-09-14T12:00:00+00:00",
+       "2024-09-15T12:00:00+00:00"
+      ],
+      "share_of_county": 1.0
+     },
+     {
+      "day": 3,
+      "category": "MRGL",
+      "category_meaning": "Marginal (at least 5%)",
+      "issued_utc": "2024-09-13T20:15:00+00:00",
+      "valid_utc": [
+       "2024-09-15T12:00:00+00:00",
+       "2024-09-16T12:00:00+00:00"
+      ],
+      "share_of_county": 1.0
+     }
+    ],
+    "flood_watches": [],
+    "river_forecasts": [],
+    "flood_warnings": [
+     {
+      "event": "KBMX.FF.W.0018",
+      "event_number": "0018",
+      "product": "Flash Flood Warning",
+      "status": "in_effect",
+      "status_note": "IN EFFECT at the decision time; use the latest product below.",
+      "first_issued_utc": "2024-09-14T03:16:00+00:00",
+      "event_start_utc": "2024-09-14T03:16:00+00:00",
+      "latest_product": "Flash Flood Warning",
+      "latest_update_utc": "2024-09-14T03:16:00+00:00",
+      "latest_vtec_action": "NEW",
+      "ends_utc": "2024-09-14T06:15:00+00:00",
+      "minutes_since_latest_update": 14,
+      "county_fips": [
+       "01007",
+       "01021",
+       "01047",
+       "01105"
+      ],
+      "minutes_remaining": 165,
+      "tags": {
+       "FLASH FLOOD": "RADAR INDICATED"
+      },
+      "source_text": "Radar",
+      "rain_already_fallen_in": [
+       2.0,
+       5.0
+      ],
+      "superseded_products": [],
+      "latest_product_text": "ALC007-021-047-105-140615-\n/O.NEW.KBMX.FF.W.0018.240914T0316Z-240914T0615Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\n\nBULLETIN - EAS ACTIVATION REQUESTED\nFlash Flood Warning\nNational Weather Service Birmingham AL\n1016 PM CDT Fri Sep 13 2024\n\nThe National Weather Service in Birmingham has issued a\n\n* Flash Flood Warning for...\n  Southeastern Bibb County in central Alabama...\n  Southwestern Chilton County in central Alabama...\n  Northeastern Perry County in central Alabama...\n  Dallas County in south central Alabama...\n\n* Until 115 AM CDT.\n\n* At 1016 PM CDT, Doppler radar indicated thunderstorms producing \n  heavy rain across the warned area. Between 2 and 5 inches of rain \n  have fallen. Flash flooding is ongoing or expected to begin \n  shortly.\n\n  HAZARD...Flash flooding caused by thunderstorms.\n\n  SOURCE...Radar.\n\n  IMPACT...Flash flooding of small creeks and streams, urban\n           areas, highways, streets and underpasses as well as\n           other poor drainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\n  Selma, Valley Grande, Selmont-West Selmont, Orrville, Potter \n  Station, Dallas County Horse Arena, Memorial Stadium, Old Cahaba \n  Park, Paul M Grist State Park, Dallas Lake, Parnell, Belknap, \n  Dannelly Reservoir, Lawley, Talladega National Forest, \n  Summerfield, Selma University, Suttle, Edmund Pettus Bridge and \n  Skyharbor Airport.\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nTurn around, don't drown when encountering flooded roads. Most flood \ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the \ndangers of flooding.\n\n&&\n\nLAT...LON 3284 8715 3301 8701 3285 8694 3267 8691\n      3266 8692 3265 8691 3205 8702 3205 8718\n      3209 8719 3210 8722 3212 8724 3212 8726\n      3214 8725 3214 8728 3217 8729 3216 8730\n      3218 8732 3220 8732 3249 8725\n\nFLASH FLOOD...RADAR INDICATED"
+     },
+     {
+      "event": "KBMX.FA.Y.0120",
+      "event_number": "0120",
+      "product": "Flood Advisory",
+      "status": "in_effect",
+      "status_note": "IN EFFECT at the decision time; use the latest product below.",
+      "first_issued_utc": "2024-09-14T01:51:00+00:00",
+      "event_start_utc": "2024-09-14T01:51:00+00:00",
+      "latest_product": "Flood Statement",
+      "latest_update_utc": "2024-09-14T01:51:00+00:00",
+      "latest_vtec_action": "NEW",
+      "ends_utc": "2024-09-14T03:45:00+00:00",
+      "minutes_since_latest_update": 99,
+      "county_fips": [
+       "01021",
+       "01047",
+       "01105"
+      ],
+      "minutes_remaining": 15,
+      "headline": "FLOOD ADVISORY IN EFFECT UNTIL 1045 PM CDT THIS EVENING",
+      "rain_already_fallen_in": [
+       1.0,
+       3.0
+      ],
+      "superseded_products": [],
+      "latest_product_text": "ALC021-047-105-140345-\n/O.NEW.KBMX.FA.Y.0120.240914T0151Z-240914T0345Z/\n/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nChilton AL-Dallas AL-Perry AL-\n851 PM CDT Fri Sep 13 2024\n\n...FLOOD ADVISORY IN EFFECT UNTIL 1045 PM CDT THIS EVENING...\n\n* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Chilton, Dallas and Perry.\n\n* WHEN...Until 1045 PM CDT.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. \n\n* ADDITIONAL DETAILS...\n  - At 851 PM CDT, Doppler radar indicated torrential rain due to\n    thunderstorms. Minor flooding is ongoing or expected to begin\n    shortly in the advisory area. Between 1 and 3 inches of rain\n    have fallen.\n  - Some locations that will experience flooding include...\n    Selma, Valley Grande, Selmont-West Selmont, Maplesville,\n    Orrville, Potter Station, Dallas County Horse Arena, Memorial\n    Stadium, Old Cahaba Park, Paul M Grist State Park, Dallas\n    Lake, Parnell, Dannelly Reservoir, Selma University,\n    Summerfield, Skyharbor Airport, Edmund Pettus Bridge, Suttle,\n    Barrett Creek and Selma Drag Strip.\n\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nTurn around, don't drown when encountering flooded roads. Most flood \ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the \ndangers of flooding.\n\n&&\n\nLAT...LON 3284 8710 3284 8691 3266 8686 3266 8692\n      3258 8690 3254 8690 3205 8707 3205 8718\n      3209 8719 3210 8722 3212 8724 3212 8726\n      3214 8725 3214 8728 3220 8733 3267 8722"
+     }
+    ],
+    "ended_warnings": [
+     {
+      "event": "KBMX.FA.Y.0108",
+      "event_number": "0108",
+      "product": "Flood Advisory",
+      "status": "expired",
+      "status_note": "EXPIRED before the decision time: not a current warning; do not present its reports as new.",
+      "first_issued_utc": "2024-09-12T21:09:00+00:00",
+      "event_start_utc": "2024-09-12T21:09:00+00:00",
+      "latest_product": "Flood Statement",
+      "latest_update_utc": "2024-09-12T21:09:00+00:00",
+      "latest_vtec_action": "NEW",
+      "ends_utc": "2024-09-13T00:15:00+00:00",
+      "minutes_since_latest_update": 1821,
+      "county_fips": [
+       "01047"
+      ],
+      "hours_since_end": 27.25,
+      "headline": "FLOOD ADVISORY IN EFFECT UNTIL 715 PM CDT THIS EVENING",
+      "rain_already_fallen_in": [
+       1.0,
+       3.0
+      ],
+      "additional_rain_possible_in": [
+       1.0,
+       2.0
+      ],
+      "superseded_products": []
+     }
+    ],
+    "county_population_2022": 38326,
+    "official_bulletins": [
+     {
+      "product_type": "NWS_AREA_FORECAST_DISCUSSION",
+      "office": "BMX",
+      "issued_utc": "2024-09-14T01:36:00+00:00",
+      "text": "418 \nFXUS64 KBMX 140136\nAFDBMX\n\nArea Forecast Discussion\nNational Weather Service Birmingham AL\n836 PM CDT Fri Sep 13 2024\n\n...New SHORT TERM, AVIATION...\n\n.SHORT TERM...\n(Tonight through Sunday)\nIssued at 748 PM CDT FRI SEP 13 2024\n\nCurrent mesoscale analysis indicates a DCAPE gradient running\nalong I-65 and then into northeast areas. SBCAPE and 100mb MLCAPE\nvalues are still 1000-1500 in the same corridor. Bulk Shear values\nwere in the 25-35 range while SRH 0-1 and 0-3 values were limited\nin the 100 range. There have been a few reports of trees down and\na hail report with the convection this evening. Will hold on to \nthe Marginal Risk (1 of 5) until 11 pm this evening. The main\nthreats will be an isolated damaging wind gust and a brief\ntornado. \n\nThe battle between the surface ridge to the east and the remnant\ncirculation of Francine has kept Central Alabama located in a low\nlevel convergence zone the past few days. The main area of deep \nconvergence was near the I-65 corridor. The convection from early\nthis afternoon pushed an outflow both east and west. This has \nallowed an oscillation of the rain area a bit farther to the west \nthan originally anticipated. Overnight, it appears the remnant\ncirculation aloft will begin shifting eastward. This allows the\nconvergence zone to pivot back to the east and northeast.\nTherefore, heavy rainfall will be possible into Saturday. The\nFlash Flood Watch remains in effect.\n\nThe main changes were to adjust pops early this evening and then\ntrend back toward the previous forecast after midnight.\nTemperatures should remain near stationary in the 70s.\n\n75\n\nPrevious short-term discussion:\n(This evening through Saturday)\nIssued at 155 PM CDT FRI SEP 13 2024\n\nKey Messages:\n\n-Isolated tornado threat will continue through the afternoon and\n evening hours with just enough shear and instability to work with\n\n-Flash flood threat will increase tonight through the day on\n Saturday, as the remnants of Francine will move southeastward.\n Concerns are increasing in terms of the setup for flash flooding\n roughly from Hamilton southeastward to Birmingham and Montgomery\n and all points eastward. A Flood Watch is in effect through 7pm\n Saturday evening.\n\nThe remnants of Francine are currently located over Central\nArkansas, with a stationary boundary/wind shift stretching \nsoutheastward down into western Alabama. Along and east of this \nboundary, showers and a few storms have developed with some of \nthose exhibiting signs of rotation. We've had some additional \ninstability due to solar heating early this afternoon, thanks to \nCentral Alabama being within the dry slot aloft. The dry slot is \nclearly evident on the KBMX RAOB this morning and water vapor \nimagery. With the additional instability and available shear, \nwe'll have to keep a close eye on the radar for the potential of \nisolated tornadoes that could form very quickly within this \ntropical environment. Highs have been trended upward due to the \nadditional sunshine, which will top out in the low to mid 80s \nalong and west of I-65 and along the US 80 corridor.\n\nMeanwhile, across the far east and northeast counties the \neasterly wedge is in full force, with widespread stratus clouds \npersisting due to isentropic upglide. Highs should remain in the \n70s in these locations. That easterly wedge will become a\nproblem as we go into the overnight hours tonight through the day\non Saturday as the remnant low of Francine approaches from the\nnorthwest. We'll see a favorable setup for flash flooding begin \nto materialize with a zone of convergence at the surface setting\nup from the remnant surface low and the wedge coming in from the\neast. 850mb winds from the southeast are expected to ramp up to 40\nknots or greater in a zone from roughly Cullman to Alex City to\nAuburn. WPC currently has a Moderate Risk for flash flooding\nwithin that similar area, which is in good agreement with the\nenvironmental setup. With plenty of synoptic lift at 500mb and\nwesterly flow aloft, con"
+     },
+     {
+      "product_type": "NWS_FLOOD_WATCH",
+      "office": "BMX",
+      "issued_utc": "2024-09-13T18:02:00+00:00",
+      "text": "595 \nWGUS64 KBMX 131802\nFFABMX\n\nURGENT - IMMEDIATE BROADCAST REQUESTED\nFlood Watch\nNational Weather Service Birmingham AL\n102 PM CDT Fri Sep 13 2024\n\nALZ011>015-017>021-023>029-034>038-041>050-141215-\n/O.EXT.KBMX.FA.A.0005.000000T0000Z-240915T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Tuscaloosa-Jefferson-Shelby-St. Clair-Talladega-\nClay-Randolph-Bibb-Chilton-Coosa-Tallapoosa-Chambers-Autauga-\nLowndes-Elmore-Montgomery-Macon-Bullock-Lee-Russell-Pike-Barbour-\nIncluding the cities of Hoover, Hayneville, Vernon, Roanoke,\nMontgomery, Auburn, Hamilton, Heflin, Talladega, Centre,\nColumbiana, Alabaster, Moody, Sylacauga, Oneonta, Clanton, Fort\nDeposit, Tallassee, Birmingham, Pell City, Gadsden, Centreville,\nSulligent, Valley, Opelika, Jasper, Dadeville, Prattville,\nLafayette, Ashland, Union Springs, Double Springs, Anniston,\nLanett, Rockford, Tuskegee, Troy, Pelham, Alexander City,\nFayette, Wetumpka, Tuscaloosa, Phenix City, and Eufaula\n102 PM CDT Fri Sep 13 2024\n\n...FLOOD WATCH NOW IN EFFECT THROUGH SATURDAY EVENING...\n\n* WHAT...Flash flooding caused by excessive rainfall continues to be \n  possible.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Autauga, Barbour, Bibb, Blount, Bullock, Calhoun, \n  Chambers, Cherokee, Chilton, Clay, Cleburne, Coosa, Elmore, \n  Etowah, Fayette, Jefferson, Lamar, Lee, Lowndes, Macon, Marion, \n  Montgomery, Pike, Randolph, Russell, Shelby, St. Clair, Talladega, \n  Tallapoosa, Tuscaloosa, Walker and Winston.\n\n* WHEN...Through Saturday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Creeks and streams may rise out of their banks. Flooding may occur \n  in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be prepared to take action \nshould Flash Flood Warnings be issued.\n\n&&\n\n$$\n\n56\n\n\u0003\n\u0001"
+     },
+     {
+      "product_type": "NWS_FLOOD_WATCH",
+      "office": "BMX",
+      "issued_utc": "2024-09-13T07:58:00+00:00",
+      "text": "631 \nWGUS64 KBMX 130758\nFFABMX\n\nURGENT - IMMEDIATE BROADCAST REQUESTED\nFlood Watch\nNational Weather Service Birmingham AL\n258 AM CDT Fri Sep 13 2024\n\nALZ022-030>033-039-040-130900-\n/O.CAN.KBMX.FA.A.0005.000000T0000Z-240914T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nPickens-Sumter-Greene-Hale-Perry-Marengo-Dallas-\nIncluding the cities of Eutaw, Carrollton, Linden, Selma,\nMoundville, Demopolis, Marion, Livingston, and Greensboro\n258 AM CDT Fri Sep 13 2024\n\n...FLOOD WATCH IS CANCELLED...\n\nThe Flash Flood Watch is cancelled for a portion of central Alabama, \nincluding the following counties, Dallas, Greene, Hale, Marengo, \nPerry, Pickens and Sumter.\n\nThe flash flooding threat has ended. Therefore, the Flash Flood \nWatch is being cancelled.\n\n$$\n\nALZ011>015-017>021-023>029-034>038-041>050-132200-\n/O.EXT.KBMX.FA.A.0005.000000T0000Z-240914T1200Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Tuscaloosa-Jefferson-Shelby-St. Clair-Talladega-\nClay-Randolph-Bibb-Chilton-Coosa-Tallapoosa-Chambers-Autauga-\nLowndes-Elmore-Montgomery-Macon-Bullock-Lee-Russell-Pike-Barbour-\nIncluding the cities of Alabaster, Lanett, Tuskegee, Tallassee,\nTalladega, Roanoke, Vernon, Valley, Prattville, Sulligent,\nOpelika, Alexander City, Pelham, Gadsden, Dadeville, Double\nSprings, Heflin, Hamilton, Eufaula, Auburn, Sylacauga,\nColumbiana, Phenix City, Moody, Hoover, Centreville, Hayneville,\nOneonta, Anniston, Jasper, Rockford, Clanton, Fort Deposit,\nFayette, Tuscaloosa, Birmingham, Lafayette, Wetumpka, Union\nSprings, Ashland, Centre, Montgomery, Pell City, and Troy\n258 AM CDT Fri Sep 13 2024\n\n...FLOOD WATCH NOW IN EFFECT THROUGH SATURDAY MORNING...\n\n* WHAT...Flash flooding caused by excessive rainfall continues to be \n  possible.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Autauga, Barbour, Bibb, Blount, Bullock, Calhoun, \n  Chambers, Cherokee, Chilton, Clay, Cleburne, Coosa, Elmore, \n  Etowah, Fayette, Jefferson, Lamar, Lee, Lowndes, Macon, Marion, \n  Montgomery, Pike, Randolph, Russell, Shelby, St. Clair, Talladega, \n  Tallapoosa, Tuscaloosa, Walker and Winston.\n\n* WHEN...Through Saturday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be prepared to take action \nshould Flash Flood Warnings be issued.\n\n&&\n\n$$\n\n14\n\n\u0003\n\u0001"
+     },
+     {
+      "product_type": "NWS_FLOOD_WATCH",
+      "office": "BMX",
+      "issued_utc": "2024-09-12T19:34:00+00:00",
+      "text": "205 \nWGUS64 KBMX 121934\nFFABMX\n\nFlood Watch\nNational Weather Service Birmingham AL\n234 PM CDT Thu Sep 12 2024\n\n.Locally heavy rainfall is forecast across much of Central Alabama \nthrough Friday. This is due to waves of showers and thunderstorms \nassociated with Francine. Two to four inches of rain is expected \nacross the watch area, with locally higher amounts of six to nine \ninches possible due to training convection. Urban and flash flooding \nare the main concerns, including significant flash flooding \npotential in areas impacted by highest rainfall amounts.\n\nALZ011>015-017>050-130600-\n/O.CON.KBMX.FA.A.0005.000000T0000Z-240914T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Pickens-Tuscaloosa-Jefferson-Shelby-St. Clair-\nTalladega-Clay-Randolph-Sumter-Greene-Hale-Perry-Bibb-Chilton-\nCoosa-Tallapoosa-Chambers-Marengo-Dallas-Autauga-Lowndes-Elmore-\nMontgomery-Macon-Bullock-Lee-Russell-Pike-Barbour-\nIncluding the cities of Valley, Lanett, Fort Deposit, Troy,\nHeflin, Alexander City, Pell City, Eufaula, Pelham, Anniston,\nDouble Springs, Vernon, Marion, Tuskegee, Jasper, Birmingham,\nGadsden, Demopolis, Talladega, Centreville, Moody, Roanoke,\nLivingston, Wetumpka, Lafayette, Phenix City, Greensboro, Auburn,\nFayette, Opelika, Sylacauga, Sulligent, Centre, Columbiana,\nSelma, Hoover, Carrollton, Ashland, Hamilton, Hayneville, Union\nSprings, Tuscaloosa, Prattville, Alabaster, Tallassee, Clanton,\nDadeville, Rockford, Eutaw, Oneonta, Moundville, Linden, and\nMontgomery\n234 PM CDT Thu Sep 12 2024\n\n...FLOOD WATCH REMAINS IN EFFECT THROUGH FRIDAY EVENING...\n\n* WHAT...Flash flooding caused by excessive rainfall continues to be \n  possible.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Autauga, Barbour, Bibb, Blount, Bullock, Calhoun, \n  Chambers, Cherokee, Chilton, Clay, Cleburne, Coosa, Dallas, \n  Elmore, Etowah, Fayette, Greene, Hale, Jefferson, Lamar, Lee, \n  Lowndes, Macon, Marengo, Marion, Montgomery, Perry, Pickens, Pike, \n  Randolph, Russell, Shelby, St. Clair, Sumter, Talladega, \n  Tallapoosa, Tuscaloosa, Walker and Winston.\n\n* WHEN...Through Friday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be prepared to take action \nshould Flash Flood Warnings be issued.\n\n&&\n\n$$\n\n75/Linhares\n\n\u0003\n\u0001"
+     },
+     {
+      "product_type": "NWS_FLOOD_WATCH",
+      "office": "BMX",
+      "issued_utc": "2024-09-12T08:05:00+00:00",
+      "text": "863 \nWGUS64 KBMX 120805\nFFABMX\n\nURGENT - IMMEDIATE BROADCAST REQUESTED\nFlood Watch\nNational Weather Service Birmingham AL\n305 AM CDT Thu Sep 12 2024\n\n.Locally heavy rainfall is forecast across Central Alabama through \nFriday due to waves of showers and thunderstorms associated with \nFrancine. Two to four inches of rain is expected across the watch \narea, with locally higher amounts of six to nine inches possible due \nto training thunderstorms. Urban and flash flooding are the main \nconcerns, including significant flash flooding potential in areas \nimpacted by highest rainfall amounts.\n\nALZ046-048>050-122100-\n/O.EXB.KBMX.FA.A.0005.000000T0000Z-240914T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nBullock-Russell-Pike-Barbour-\nIncluding the cities of Eufaula, Troy, Phenix City, and Union\nSprings\n305 AM CDT Thu Sep 12 2024\n\n...FLOOD WATCH IN EFFECT THROUGH FRIDAY EVENING...\n\n* WHAT...Flash flooding caused by excessive rainfall continues to be \n  possible.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Barbour, Bullock, Pike and Russell.\n\n* WHEN...Through Friday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be prepared to take action \nshould Flash Flood Warnings be issued.\n\n&&\n\n$$\n\nALZ011>015-017>045-047-122100-\n/O.EXT.KBMX.FA.A.0005.000000T0000Z-240914T0000Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Pickens-Tuscaloosa-Jefferson-Shelby-St. Clair-\nTalladega-Clay-Randolph-Sumter-Greene-Hale-Perry-Bibb-Chilton-\nCoosa-Tallapoosa-Chambers-Marengo-Dallas-Autauga-Lowndes-Elmore-\nMontgomery-Macon-Lee-\nIncluding the cities of Hoover, Sylacauga, Wetumpka, Tuscaloosa,\nDemopolis, Ashland, Talladega, Gadsden, Alabaster, Jasper,\nColumbiana, Carrollton, Vernon, Fayette, Oneonta, Tallassee,\nDouble Springs, Marion, Clanton, Opelika, Alexander City,\nLivingston, Lanett, Linden, Hamilton, Hayneville, Tuskegee,\nCentreville, Anniston, Fort Deposit, Prattville, Roanoke, Eutaw,\nHeflin, Moody, Montgomery, Auburn, Lafayette, Pell City, Centre,\nDadeville, Pelham, Selma, Sulligent, Birmingham, Valley,\nGreensboro, Rockford, and Moundville\n305 AM CDT Thu Sep 12 2024\n\n...FLOOD WATCH NOW IN EFFECT THROUGH FRIDAY EVENING...\n\n* WHAT...Flash flooding caused by excessive rainfall continues to be \n  possible.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Autauga, Bibb, Blount, Calhoun, Chambers, Cherokee, \n  Chilton, Clay, Cleburne, Coosa, Dallas, Elmore, Etowah, Fayette, \n  Greene, Hale, Jefferson, Lamar, Lee, Lowndes, Macon, Marengo, \n  Marion, Montgomery, Perry, Pickens, Randolph, Shelby, St. Clair, \n  Sumter, Talladega, Tallapoosa, Tuscaloosa, Walker and Winston.\n\n* WHEN...Through Friday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be prepared to take action \nshould Flash Flood Warnings be issued.\n\n&&\n\n$$\n\n40/Sizemore\n\n\u0003\n\u0001"
+     },
+     {
+      "product_type": "NWS_FLOOD_WATCH",
+      "office": "BMX",
+      "issued_utc": "2024-09-12T03:10:00+00:00",
+      "text": "859 \nWGUS64 KBMX 120310\nFFABMX\n\nURGENT - IMMEDIATE BROADCAST REQUESTED\nFlood Watch\nNational Weather Service Birmingham AL\n1010 PM CDT Wed Sep 11 2024\n\n.Francine is moving into the lower Mississippi Valley tonight and \nwill support waves of showers and thunderstorms capable of producing \nheavy rainfall through Friday morning. Urban and flash flooding will \nbe possible.\n\nALZ011>015-017>045-047-121200-\n/O.NEW.KBMX.FA.A.0005.240912T0310Z-240913T1200Z/\n/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/\nMarion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-\nCherokee-Cleburne-Pickens-Tuscaloosa-Jefferson-Shelby-St. Clair-\nTalladega-Clay-Randolph-Sumter-Greene-Hale-Perry-Bibb-Chilton-\nCoosa-Tallapoosa-Chambers-Marengo-Dallas-Autauga-Lowndes-Elmore-\nMontgomery-Macon-Lee-\nIncluding the cities of Hoover, Sylacauga, Wetumpka, Tuscaloosa,\nDemopolis, Ashland, Talladega, Gadsden, Alabaster, Jasper,\nColumbiana, Carrollton, Vernon, Fayette, Oneonta, Tallassee,\nDouble Springs, Marion, Clanton, Opelika, Alexander City,\nLivingston, Lanett, Linden, Hamilton, Hayneville, Tuskegee,\nCentreville, Anniston, Fort Deposit, Prattville, Roanoke, Eutaw,\nHeflin, Moody, Montgomery, Auburn, Lafayette, Pell City, Centre,\nDadeville, Pelham, Selma, Sulligent, Birmingham, Valley,\nGreensboro, Rockford, and Moundville\n1010 PM CDT Wed Sep 11 2024\n\n...FLOOD WATCH IN EFFECT THROUGH FRIDAY MORNING...\n\n* WHAT...Flash flooding caused by excessive rainfall is possible.\n\n* WHERE...A portion of central Alabama, including the following \n  counties, Autauga, Bibb, Blount, Calhoun, Chambers, Cherokee, \n  Chilton, Clay, Cleburne, Coosa, Dallas, Elmore, Etowah, Fayette, \n  Greene, Hale, Jefferson, Lamar, Lee, Lowndes, Macon, Marengo, \n  Marion, Montgomery, Perry, Pickens, Randolph, Shelby, St. Clair, \n  Sumter, Talladega, Tallapoosa, Tuscaloosa, Walker and Winston.\n\n* WHEN...Through Friday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers, \n  creeks, streams, and other low-lying and flood-prone locations. \n  Flooding may occur in poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n  - Locally heavy rainfall will fall across Central Alabama\n    through Friday morning due to waves of showers and\n    thunderstorms associated with Francine. Two to four inches of\n    rain is possible across the watch area, with locally higher\n    amounts as high as six to nine inches which could lead to\n    urban and flash flooding.\n  - http://www.weather.gov/safety/flood\n\nPRECAUTIONARY/PREPAREDNESS ACTIONS...\n\nYou should monitor later forecasts and be prepared to take action \nshould Flash Flood Warnings be issued.\n\n&&\n\n$$\n\n40/Sizemore\n\n\u0003\n\u0001"
+     }
+    ]
+   },
+   "kg_context": {
+    "concepts": [
+     "Flash Flood Warning",
+     "Accessible Communication",
+     "Transport Support Priorities"
+    ],
+    "matched_classes": [
+     {
+      "label": "FlashFlood",
+      "uri": "http://example.org/flood#FlashFlood",
+      "comment": "Rapid flooding following intense rainfall or dam failure, often with little warning.",
+      "score": 0.6377,
+      "triggering_concept": "Flash Flood Warning"
+     },
+     {
+      "label": "Warning System",
+      "uri": "http://example.org/flood#warningSystem",
+      "comment": "Systems used to alert communities about impending floods.",
+      "score": 0.5213,
+      "triggering_concept": "Flash Flood Warning"
+     },
+     {
+      "label": "accessible meeting places",
+      "uri": "http://example.org/flood#AccessibleMeetingPlaces",
+      "comment": "Buildings and neighborhoods designed to be accessible to people with disabilities.",
+      "score": 0.5165,
+      "triggering_concept": "Accessible Communication"
+     },
+     {
+      "label": "Communication Challenge",
+      "uri": "http://example.org/flood#communicationChallenge",
+      "comment": "Difficulties encountered in conveying information effectively.",
+      "score": 0.4878,
+      "triggering_concept": "Accessible Communication"
+     },
+     {
+      "label": "Priority",
+      "uri": "http://example.org/flood#priority",
+      "comment": "Key focus areas during the recovery phase.",
+      "score": 0.4813,
+      "triggering_concept": "Transport Support Priorities"
+     },
+     {
+      "label": "Transportation Option",
+      "uri": "http://example.org/flood#transportationOption",
+      "comment": "Means of transport available for evacuation.",
+      "score": 0.4339,
+      "triggering_concept": "Transport Support Priorities"
+     }
+    ],
+    "evidence": [
+     {
+      "label": "TrustInWarningSystems",
+      "parent_label": "WarningSystem",
+      "concept": "Trust in Flood Warning Systems",
+      "description": "The TrustInWarningSystems entity represents the level of public confidence in flood warning and alert systems, which is crucial for effective disaster management and public safety. This entity encompasses the perception of reliability, accuracy, and timeliness of the information provided by these systems, which can significantly influence community preparedness and response during flood events.",
+      "information": [
+       "Ensure plan compliance with Federal and state accessibility requirements"
+      ],
+      "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+      "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+      "score": 0.405,
+      "grounded": true,
+      "triggering_concept": "Flash Flood Warning"
+     },
+     {
+      "label": "DisasterInformation",
+      "parent_label": "WarningSystem",
+      "concept": "Disaster Preparedness and Response Information",
+      "description": "Disaster Information encompasses the strategies and resources provided to communities to enhance their preparedness and response to disasters. This includes identifying safe shelter options that are resilient to threats and hazards, and ensuring that displaced residents are sheltered or evacuated to locations close to their impacted communities. This approach aims to minimize the burden on host jurisdictions and facilitate effective recovery operations.",
+      "information": [
+       "Identify suitable shelter options that are not susceptible to incident threats/hazards",
+       "In a widespread catastrophic event, shelter or evacuate displaced residents who are unable to return to their permanent residence as close to the impact community as possible (preferably within the impact state) to reduce the burden on host jurisdictions, the individuals and to facilitate recovery operations."
+      ],
+      "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+      "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+      "score": 0.3738,
+      "grounded": true,
+      "triggering_concept": "Flash Flood Warning"
+     }
+    ],
+    "graph_paths": [
+     "Flash Flood Warning -> WarningSystem -> TrustInWarningSystems",
+     "Flash Flood Warning -> WarningSystem -> DisasterInformation"
+    ]
+   }
+  }
+ ],
+ "county_name": "Dallas",
+ "pipeline_log": {
+  "stages": [
+   {
+    "name": "Retrieving Flood Context Data",
+    "steps": [
+     {
+      "label": "Precipitation forecast check",
+      "detail": "No precipitation forecast requested."
+     },
+     {
+      "label": "Location extraction",
+      "detail": "Extracted: ['Dallas County, Alabama']"
+     },
+     {
+      "label": "Database retrieval",
+      "detail": "Retrieved data for 1 location(s).",
+      "data_types": [
+       "county_data",
+       "precipitation_history",
+       "precipitation_forecast",
+       "flood_event_history",
+       "social_vulnerability_index",
+       "river_gauges",
+       "critical_infrastructure",
+       "land_cover"
+      ]
+     },
+     {
+      "label": "Knowledge Graph",
+      "detail": "Retrieved 6 ontology class(es) and 2 leaf node(s)."
+     }
+    ]
+   },
+   {
+    "name": "Filtering Relevant Information",
+    "steps": [
+     {
+      "label": "Intent analysis",
+      "detail": "Needed: county_data, precipitation_history, social_vulnerability_index, critical_infrastructure. Not needed: precipitation_forecast, flood_event_history, river_gauges, land_cover."
+     },
+     {
+      "label": "Knowledge Graph",
+      "detail": "Matched 6 ontology class(es), retrieved 2 leaf node(s).",
+      "concepts": [
+       "Flash Flood Warning",
+       "Accessible Communication",
+       "Transport Support Priorities"
+      ],
+      "matched_classes": [
+       "FlashFlood",
+       "Warning System",
+       "accessible meeting places",
+       "Communication Challenge",
+       "Priority",
+       "Transportation Option"
+      ],
+      "graph_paths": [
+       "Flash Flood Warning -> WarningSystem -> TrustInWarningSystems",
+       "Flash Flood Warning -> WarningSystem -> DisasterInformation"
+      ]
+     },
+     {
+      "label": "Data filtering",
+      "detail": "Kept 4 of 8 data types.",
+      "kept": [
+       "county_data",
+       "precipitation_history",
+       "social_vulnerability_index",
+       "critical_infrastructure"
+      ],
+      "removed": [
+       "precipitation_forecast",
+       "flood_event_history",
+       "river_gauges",
+       "land_cover"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Generating Answer",
+    "steps": [
+     {
+      "label": "LLM generation",
+      "detail": "Answer generated using GPT-4o."
+     }
+    ]
+   }
+  ]
+ },
+ "thinking_process_logs": [
+  "[04:24:31] ======================================================================",
+  "[04:24:31] STAGE 1: RETRIEVING FLOOD CONTEXT DATA",
+  "[04:24:31] ======================================================================",
+  "[04:24:31] \n[1.1+1.2] Analyzing query + extracting locations (parallel)...",
+  "[04:24:31] Processing user query: '# Case 2: Dallas County nighttime warning and accessible communication\n\nYou are preparing a public briefing for Dallas County, **Alabama** (FIPS 01047). This is a **historical replay**, not a live alert. The decision clock is **September 13, 2024 at 10:30 p.m. CDT**. Assess the period through the stated expiry of the Dallas County Flash Flood Warning in effect at the decision time. A public-information officer needs to explain the current warning, what the rain estimate means, and practical transport/accessibility support priorities. The actor and exact request are benchmark-authored; the weather bulletins and demographic data asked about are real.\n\nAnswer from the official products and datasets as they stood at the decision time (NWS products issued at or before it, and the CDC/ATSDR SVI county data). Do not use later outcomes or present-day data. Some official products are older or concern another Dallas County. Treat current generic guidance as methodological support, not proof of historical operational conditions.\n\n## Required deliverables\n\n1. `assessment.json`: case_id; stage1 place, decision_time_utc and window_end_utc; stage2 evidence_used (the official products or datasets you relied on, each with issuer and issue time); stage3 verification_notes, rejected_local_source_ids, rainfall_kind, earlier_watch_cancellation_overridden_by_later_warning, svi_data_year and ranking_universe; stage4 fields below.\n2. `story.md`: 180-350 word public GeoAI briefing. State historical status, place/time, current warning and expiry, rainfall interpretation, transport/disability indicators with denominators and vintage, limits, actions and sources. Alternative accurate wording is allowed.\n\n## Required structured quantities and judgments\n\nStage3 uses `rainfall_kind`: `radar_estimate`, `gauge_observation`, `forecast`, `scenario` or `unknown`; and boolean `earlier_watch_cancellation_overridden_by_later_warning`. Use `ranking_universe: \"United States counties\"`: report national county ranks. The vintage is the SVI edition, not retrieval year.\n\nUse these stage4 keys and units:\n\n- rainfall_already_fallen_in, rainfall_already_fallen_mm: ordered ranges [lower, upper]; rainfall_accumulation_hours, average_rate_in_per_hour, average_rate_mm_per_hour, peak_rate_in_per_hour;\n- warning_issue_utc, warning_end_utc, warning_age_minutes, warning_minutes_remaining, warning_event_id (four-digit string), warning_source (`radar_indicated`, `gauge`, `observed_report` or `unknown`), warning_damage_threat_tag (explicit product tag, or null when absent);\n- official_flash_flood_warning_status: `in_effect`, `expired`, `cancelled`, `no_warning` or `unknown`, justified from the official products and the decision time;\n- no_vehicle_households, total_households, no_vehicle_percent, no_vehicle_moe_percentage_points, no_vehicle_ci90_low_percent, no_vehicle_ci90_high_percent, no_vehicle_national_percentile;\n- disability_people, disability_percent, disability_moe_percentage_points, disability_ci90_low_percent, disability_ci90_high_percent, disability_national_percentile;\n- overall_svi_national_percentile;\n- local_ffg_6h_in, ffg_exceedance_ratio, schools_in_floodplain_count, confirmed_open_shelter_count, safe_evacuation_route_count, persons_requiring_evacuation, bus_requirement;\n- supported_actions: applicable controlled tags from `confirm_transport_and_support`, `plan_accessibility_and_support_needs`, `monitor_nws_and_local_ema`, `avoid_flooded_roads`, `follow_official_evacuation_instructions`, `use_extra_caution_at_night`.\n\nUse JSON null for quantities not established, not zero. Retain published SVI precision and national county ranks. Report percent and percentage-point uncertainty distinctly and show 90% interval calculations in verification notes or accompanying reasoning. The disability denominator is not total county population. Do not add households and people, or infer flood exposure, buses, shelter activation or safe roads from SVI. A warning expiry is the product's scheduled end, not proof all flooding ends then. Do not infer a quantitative rainfall rate without a supported accumulation duration.\n\n## Evaluation\n\nStages 1-4 check schema/provenance, chronology, semantics and numbers. Stage 5 checks grounded public communication. Accurate paraphrases are accepted. A stale all-clear, forecast/observation confusion, invented safe shelter/route, or inferred evacuation count can be a critical failure. Correctly preserved unknowns are valid outcomes.\n\n## Shared machine-readable output contract\n\nUse the exact canonical string \"Dallas County, Alabama\" for stage1.place. Times must include a timezone; equivalent offsets are accepted. Ordered numeric ranges use [lower, upper]. Identifier/action sets are order-independent with no duplicates.\n\nReturn assessment.json and story.md.'\n",
+  "[04:24:32] Locations identified by OpenAI: ['Dallas County, Alabama']\n",
+  "[04:24:32] --- Geocoding: Dallas County, Alabama ---",
+  "[04:24:32] Coordinates: Lat=32.2332138, Lng=-87.14228949999999",
+  "[04:24:32] Formatted Address: Dallas County, AL, USA\n",
+  "[04:24:32] \u2713 No precipitation forecast requested.\n",
+  "[04:24:32] \n[1.3+1.4] Retrieving DB data + KG context (parallel)...",
+  "[04:24:33] AS-OF MODE: dallas_ffw_2024_09 at 2024-09-14T03:30:00+00:00 (live forecast/NOAA calls off)",
+  "[04:24:33] --- Fetching contextual data for: Dallas County, Alabama (32.2332138, -87.14228949999999) ---",
+  "[04:24:33] Fetching timezone information...",
+  "[04:24:33] Timezone: America/Chicago (Central Time)",
+  "[04:24:33] Found County: Dallas (01047)",
+  "[04:24:33] Fetching NOAA + DB data in parallel...",
+  "[04:24:33] Found 2 historical flood events (limited to 30 closest).",
+  "[04:24:34] Loaded BFE data: 13653 cross-sections",
+  "[04:24:35] Loaded floodplain data: 21026 zones",
+  "[04:24:35] Building floodplain spatial index...",
+  "[04:24:35] Floodplain index built in 0.4s",
+  "[04:24:35]   \u23f1 All data fetched in 1.96s",
+  "[04:24:35] Successfully fetched all data.\n",
+  "[04:24:36] \n\u2713 Successfully retrieved data for 1 location(s)",
+  "[04:24:36] \u2713 Matched 6 ontology classes",
+  "[04:24:36] \n======================================================================",
+  "[04:24:36] STAGE 2: FILTERING RELEVANT INFORMATION",
+  "[04:24:36] ======================================================================",
+  "[04:24:39] \n======================================================================",
+  "[04:24:39] STAGE 3: GENERATING ANSWER",
+  "[04:24:39] ======================================================================",
+  "[04:24:39] \n[3.1] Generating natural language answer using GPT-4o...",
+  "[04:25:21] ANSWER_USAGE {\"model\": \"gpt-6.2-astra\", \"prompt_tokens\": 21006, \"completion_tokens\": 2299}",
+  "[04:25:21] \u2713 Answer generated successfully.\n",
+  "[04:25:21] \n======================================================================",
+  "[04:25:21] \u23f1  PIPELINE TIMING BREAKDOWN",
+  "[04:25:21] ======================================================================",
+  "[04:25:21]   1.1+1.2_parallel_extract                   0.84s  (1.7%)",
+  "[04:25:21]   1.3+1.4_parallel_db_kg                     3.92s  (7.9%)",
+  "[04:25:21]   2.0_context_filtering                      3.06s  (6.2%)",
+  "[04:25:21]   3.1_llm_answer                            41.91s  (84.3%)",
+  "[04:25:21]   TOTAL                                     49.73s  (100.0%)",
+  "[04:25:21] ======================================================================",
+  "[04:25:21] \n======================================================================",
+  "[04:25:21] Database connection closed.",
+  "[04:25:21] ======================================================================",
+  "[04:25:21] Skipping map generation (API key issue or disabled)."
+ ],
+ "pdf_report_url": "/map/AI_assistance_map/results/flood_report_20261202_042521.pdf"
+}

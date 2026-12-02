@@ -1,0 +1,27 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3991,
+  "completion_tokens": 3056,
+  "total_tokens": 7047,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 950,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1 fields were copied directly from the task-specified canonical place and decision/window times.",
+  "stage2 evidence_used entries were copied from the raw answer exactly, including issuer names, issue times, and roles.",
+  "stage3 verification_notes were copied as the raw answer's own verification statements and paraphrases.",
+  "stage4 warning IDs, timestamps, tags, rainfall ranges, county FIPS, watch expiration, and expired warning references were copied as stated in the raw answer; no values were inferred.",
+  "All null stage4 fields remain null because the raw answer explicitly marked them unavailable or did not support them."
+ ],
+ "at": "2026-12-02T05:01:59+00:00"
+}

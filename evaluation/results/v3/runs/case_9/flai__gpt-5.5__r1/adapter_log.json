@@ -1,0 +1,32 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3905,
+  "completion_tokens": 4348,
+  "total_tokens": 8253,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2560,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1 times: normalized from the raw answer's UTC offsets to ISO 8601 UTC Z format.",
+  "stage2 evidence_used: carried over the six products/dataset explicitly named in the raw answer; the CDC/ATSDR dataset had no explicit UTC issue time, so the edition/ACS vintage string was preserved as stated.",
+  "stage3 verification_notes: copied the raw answer's own verification statements.",
+  "stage3.rainfall_kind, svi_data_year, acs_period, ranking_universe, whole_county_warned: copied directly from the raw answer's claims.",
+  "stage4 warning fields: copied the raw answer's warning status, event ID, issue/update/expiry times, remaining minutes, and threat tag claims.",
+  "stage4.initial_damage_threat_tag: null because the raw answer said the earlier issuance did not include a damage-threat tag.",
+  "stage4 rainfall fields: copied the raw answer's stated rainfall amounts and ranges, including the mm conversion already present in the answer.",
+  "stage4 SVI fields: flattened from the raw answer's nested SVI object into the required stage4 paths.",
+  "stage4 age65 fields: null because the raw answer did not provide an age 65 estimate or percentile.",
+  "stage4 no_vehicle_households_in_warned_area, persons_requiring_evacuation, confirmed_open_shelters, bus_requirement: null because the raw answer explicitly said SVI cannot establish those values from the provided data."
+ ],
+ "at": "2026-12-01T03:06:57+00:00"
+}

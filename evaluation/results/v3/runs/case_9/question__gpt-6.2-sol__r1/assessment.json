@@ -1,0 +1,72 @@
+{
+ "case_id": "case_9",
+ "stage1": {
+  "place": "Mobile County, Alabama",
+  "decision_time_utc": "2023-06-19T18:45:00Z",
+  "window_end_utc": null
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "product": "NWS Flash Flood Warning event KMOB.FF.W.0025, initial issuance and follow-up referenced in the case",
+    "issuer": "National Weather Service Mobile/Pensacola",
+    "issue_time_utc": null,
+    "verification": "The case identifies the warning and its status at the cutoff; the archived product text and individual issuance times could not be verified."
+   },
+   {
+    "product": "CDC/ATSDR Social Vulnerability Index 2022, United States county data and documentation",
+    "issuer": "CDC/Agency for Toxic Substances and Disease Registry",
+    "issue_time_utc": null,
+    "verification": "Used for the edition, ACS period, indicator definitions, and ranking universe. Mobile County's national-file record was not verified."
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The case identifies KMOB.FF.W.0025 as the flash flood warning in effect for part of southern Mobile County at the decision time. It does not establish that the entire county was warned.",
+   "The original issuance is needed for the event start, initial rainfall and initial threat tag. The latest product issued at or before 2023-06-19T18:45:00Z is needed for the update time, scheduled expiry, rainfall and latest threat tag. Null tags here indicate unverified values, not verified absence of tags.",
+   "The requested SVI comparison is the United States county file, not the Alabama-ranked file. The 2022 edition uses 2018\u20132022 ACS estimates and is a retrospective source, not a real-time count from June 19.",
+   "No verified Mobile County national-file record was available to establish the estimates, margins of error or ranks. No countywide estimate was used as a count inside the warning area."
+  ],
+  "rainfall_kind": "unknown",
+  "svi_data_year": 2022,
+  "acs_period": "2018-2022",
+  "ranking_universe": "United States counties",
+  "whole_county_warned": false
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "warning_event_id": "KMOB.FF.W.0025",
+  "warning_issue_utc": null,
+  "latest_update_utc": null,
+  "warning_expires_utc": null,
+  "warning_minutes_remaining": null,
+  "damage_threat_tag": null,
+  "initial_damage_threat_tag": null,
+  "rain_fallen_in": null,
+  "rain_fallen_mm": null,
+  "expected_rate_in_per_hour": null,
+  "additional_rain_possible_in": null,
+  "initial_rain_fallen_in": null,
+  "total_households": null,
+  "no_vehicle_households": null,
+  "no_vehicle_households_ci90": null,
+  "no_vehicle_percent": null,
+  "no_vehicle_moe_percentage_points": null,
+  "no_vehicle_ci90_percent": null,
+  "no_vehicle_national_percentile": null,
+  "disability_people": null,
+  "disability_percent": null,
+  "disability_moe_percentage_points": null,
+  "disability_ci90_percent": null,
+  "disability_national_percentile": null,
+  "age65_percent": null,
+  "age65_national_percentile": null,
+  "overall_svi_national_percentile": null,
+  "no_vehicle_households_in_warned_area": null,
+  "persons_requiring_evacuation": null,
+  "confirmed_open_shelters": null,
+  "bus_requirement": null,
+  "interpretation": "The warning called for immediate protective action in the warned part of southern Mobile County. The SVI indicators describe countywide planning needs in different units: households without a vehicle and people with a disability. Neither identifies who was exposed, who needed help leaving, or what transportation or shelter resources were needed. The two counts cannot be added."
+ }
+}

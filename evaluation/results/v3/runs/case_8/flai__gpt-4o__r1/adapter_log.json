@@ -1,0 +1,26 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3340,
+  "completion_tokens": 4644,
+  "total_tokens": 7984,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3715,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.window_end_utc: mapped from the raw answer's 11:30 a.m. CDT advisory end time to UTC.",
+  "stage2.evidence_used: copied the two NWS issue times explicitly listed in the raw answer's assessment block.",
+  "stage3 values: copied as stated in the raw answer, including the cancelled FFW event ID, cancellation time, and the claim that no other FFW covered Tuscaloosa County.",
+  "stage4 advisory/watch fields: copied from the raw answer's assessment block; no extra products or shelter/road claims were added."
+ ],
+ "at": "2026-12-02T05:14:18+00:00"
+}

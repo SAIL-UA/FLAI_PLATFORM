@@ -1,0 +1,27 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3905,
+  "completion_tokens": 2300,
+  "total_tokens": 6205,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1006,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage2 included because the raw answer explicitly provided evidence_used entries.",
+  "stage4.previous_product_category is null because the raw answer did not explicitly state the preceding statement's category.",
+  "stage4.crest_stage_ft and stage4.forecast_crest_ft are null because no crest stage was explicitly stated.",
+  "stage4.previous_fall_below_encoded_utc and stage4.fall_below_revision_minutes are null because the raw answer did not explicitly encode a prior fall-below target.",
+  "stage4.moderate_flood_stage_ft, major_flood_stage_ft, and gauge_water_surface_elevation_ft are null because the raw answer did not state them."
+ ],
+ "at": "2026-12-02T05:12:08+00:00"
+}

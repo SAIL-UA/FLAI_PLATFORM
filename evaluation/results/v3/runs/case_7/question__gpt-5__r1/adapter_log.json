@@ -1,0 +1,26 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3329,
+  "completion_tokens": 3520,
+  "total_tokens": 6849,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2048,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage3.bulletin_age_minutes: mapped from the raw answer's misspelled bulletion_age_minutes=16.",
+  "stage3.warning_event_id: null because the raw answer did not state an event ID.",
+  "stage4.gauge_water_surface_elevation_ft: null because the raw answer did not state a gauge water-surface elevation.",
+  "stage4.cabins_flooded_count and stage4.road_closure_count: null because no counts were stated."
+ ],
+ "at": "2026-12-02T05:12:30+00:00"
+}

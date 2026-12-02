@@ -1,0 +1,33 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3251,
+  "completion_tokens": 3511,
+  "total_tokens": 6762,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1471,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.place, decision_time_utc, and window_end_utc were copied directly from the task-fixed setup.",
+  "stage2.evidence_used includes each official product explicitly mentioned in the raw answer, plus the rejected previous-night statement.",
+  "stage3.current_source_id maps to the raw answer's current warning statement source identifier.",
+  "stage3.superseded_source_ids contains the initial flash flood warning because the raw answer says the 00:59Z statement superseded its wording for current rainfall estimates.",
+  "stage3.expired_source_ids contains only the previous night's warning statement because the raw answer explicitly rejected it as expired evidence.",
+  "stage4.warning_event_id, warning_issue_utc, latest_update_utc, and warning_expires_utc were copied from the raw answer without derivation.",
+  "stage4.warning_active is true because the raw answer states the warning was still active at the decision time.",
+  "stage4.warning_county_fips contains the two county FIPS codes named by the raw answer.",
+  "stage4.current_rain_estimated_mm and stage4.additional_rain_possible_mm were copied as stated in the raw answer; no conversion was performed by the adapter.",
+  "stage4.additional_lower_change_in and stage4.additional_upper_change_in are 0 because the raw answer explicitly states no change.",
+  "stage4.expired_warning_event_id, expired_warning_age_hours, people_exposed, building_flood_depth_ft, river_crest_ft, confirmed_open_shelters, verified_safe_routes, and guaranteed_point_storm_total_in are null because the raw answer did not support them."
+ ],
+ "at": "2026-12-01T03:00:21+00:00"
+}

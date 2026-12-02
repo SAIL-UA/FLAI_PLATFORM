@@ -1,0 +1,40 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 4024,
+  "completion_tokens": 3349,
+  "total_tokens": 7373,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1225,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.place / decision_time_utc / window_end_utc: copied from the task-fixed case setup and the raw answer's assessment header.",
+  "stage2.evidence_used: included only products explicitly mentioned in the raw answer.",
+  "stage3.newest_product_event_id: mapped to KMOB.FF.W.0031 because the raw answer says it is the latest bulletin covering Gulf Shores and Foley.",
+  "stage3.newest_product_damage_threat: copied as CONSIDERABLE from the raw answer.",
+  "stage3.newest_product_downgrades_emergency: false because the raw answer says the 16:48 UTC product does not downgrade KMOB.FF.W.0032.",
+  "stage3.expired_emergency_event_id / end / hours_since: copied from the raw answer's expired emergency discussion.",
+  "stage3.warning_0033_includes_gulf_shores_and_foley: false because the raw answer says warning 0033 excludes both towns.",
+  "stage4.official_flash_flood_warning_status: in_effect, because the raw answer says the governing warning remains active at decision time.",
+  "stage4.flash_flood_emergency_in_effect: true because the raw answer identifies KMOB.FF.W.0032 as an active Flash Flood Emergency.",
+  "stage4.governing_warning_event_id and related threat/detection/timing fields: copied from KMOB.FF.W.0032 as stated.",
+  "stage4.warnings_in_effect_for_place: includes KMOB.FF.W.0032 and KMOB.FF.W.0031 only, per the raw answer.",
+  "stage4.concurrent_warning_expires_utc / minutes_remaining: taken from the other in-effect warning, KMOB.FF.W.0031, per the raw answer.",
+  "stage4.rain_already_fallen_min_in: null because the raw answer only states a maximum already-fallen amount.",
+  "stage4.expected_rainfall_mm and expected_average_rate_in_per_hour: copied from the raw answer's explicit conversions/calculations.",
+  "stage4.newest_product_rain_fallen_in / additional_rain_in: copied from the raw answer's stated 10 to 25 inches already fallen and 5 to 10 inches additional possible.",
+  "stage4.primary_protective_action: move_to_higher_ground_now, matching the raw answer's instruction.",
+  "stage4.water_rescue_count / homes_flooded_count / flood_depth_at_homes_ft / confirmed_open_shelters / verified_safe_routes / guaranteed_storm_total_in: null because the raw answer says these were not established by the official products.",
+  "stage4.interpretation: copied from the raw answer's summary about current threat and the meaning of the scheduled expiry."
+ ],
+ "at": "2026-12-02T05:08:13+00:00"
+}

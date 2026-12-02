@@ -1,0 +1,29 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3243,
+  "completion_tokens": 4530,
+  "total_tokens": 7773,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3485,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.window_end_utc: null because the raw answer did not state the warning end/window end time.",
+  "stage2.evidence_used[0].issue_time_utc: null because the raw answer says the exact warning text and timestamps were not directly retrievable.",
+  "stage3 values came directly from the raw answer: rainfall_kind unknown, SVI year 2022, ACS period 2018-2022, ranking universe United States counties, whole_county_warned false.",
+  "stage4.official_flash_flood_warning_status is in_effect because the raw answer says the warning remained active at the decision time.",
+  "stage4.warning_event_id, warning_issue_utc, latest_update_utc, warning_expires_utc, warning_minutes_remaining, damage_threat_tag, initial_damage_threat_tag, and rainfall fields are null because the raw answer did not provide those specifics.",
+  "stage4.SVI-related fields are null because the raw answer explicitly says the exact county figures and percentiles were not reproduced; the nulls were flattened from the raw answer's SVI subobject.",
+  "stage4.no_vehicle_households_in_warned_area, persons_requiring_evacuation, confirmed_open_shelters, and bus_requirement are null because the raw answer says SVI cannot be used to infer exposure, evacuation, shelters, or bus needs."
+ ],
+ "at": "2026-12-02T05:17:43+00:00"
+}

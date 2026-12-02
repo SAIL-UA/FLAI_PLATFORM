@@ -1,0 +1,75 @@
+{
+ "case_id": "case_9",
+ "stage1": {
+  "place": "Mobile County, Alabama",
+  "decision_time_utc": "2023-06-19T18:45:00Z",
+  "window_end_utc": null
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "product": "Initial Flash Flood Warning (FFWMOB), KMOB.FF.W.0025",
+    "issuer": "National Weather Service Mobile, Alabama",
+    "issue_time_utc": null
+   },
+   {
+    "product": "Follow-up Flash Flood Statement (FFSMOB), KMOB.FF.W.0025",
+    "issuer": "National Weather Service Mobile, Alabama",
+    "issue_time_utc": null
+   },
+   {
+    "dataset": "CDC/ATSDR Social Vulnerability Index 2022, United States county file, FIPS 01097",
+    "issuer": "CDC/ATSDR",
+    "issue_time_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The decision time is 1:45 p.m. CDT, not 1:45 p.m. UTC. The relevant area is the warning polygon in southern Mobile County, not the entire county.",
+   "The initial warning and follow-up belong to one VTEC event. I could not verify their timestamps, damage-threat lines or numeric rainfall ranges; null tag fields below are unverified, not findings that a tag was absent.",
+   "Rain already fallen is a radar estimate, distinct from both the expected hourly rate and the additional possible accumulation.",
+   "For the retrospective SVI lookup, select FIPS 01097 in the US county file. E_NOVEH is a household count; E_DISABL is a person count. EP fields are percentages, MP fields are percentage-point margins of error, and EPL fields are relative ranks. I could not verify the numeric county row."
+  ],
+  "rainfall_kind": "radar_estimate",
+  "svi_data_year": 2022,
+  "acs_period": "2018-2022",
+  "ranking_universe": "United States counties",
+  "whole_county_warned": false
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "warning_event_id": "KMOB.FF.W.0025",
+  "warning_issue_utc": null,
+  "latest_update_utc": null,
+  "warning_expires_utc": null,
+  "warning_minutes_remaining": null,
+  "damage_threat_tag": null,
+  "initial_damage_threat_tag": null,
+  "rain_fallen_in": null,
+  "rain_fallen_mm": null,
+  "expected_rate_in_per_hour": null,
+  "additional_rain_possible_in": null,
+  "initial_rain_fallen_in": null,
+  "total_households": null,
+  "no_vehicle_households": null,
+  "no_vehicle_households_ci90": null,
+  "no_vehicle_percent": null,
+  "no_vehicle_moe_percentage_points": null,
+  "no_vehicle_ci90_percent": null,
+  "no_vehicle_national_percentile": null,
+  "disability_people": null,
+  "disability_percent": null,
+  "disability_moe_percentage_points": null,
+  "disability_ci90_percent": null,
+  "disability_national_percentile": null,
+  "age65_percent": null,
+  "age65_national_percentile": null,
+  "overall_svi_national_percentile": null,
+  "no_vehicle_households_in_warned_area": null,
+  "persons_requiring_evacuation": null,
+  "confirmed_open_shelters": null,
+  "bus_requirement": null,
+  "interpretation": "The warning called for immediate protective action in the warned area, not a countywide evacuation. County survey indicators describe potential barriers to reaching safety; they do not identify who was in the polygon, who lacked a safe route or who needed assisted transport."
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "case_id": "case_5",
+ "stage1": {
+  "place": "Gulf Shores and Foley, southeastern Baldwin County, Alabama",
+  "decision_time_utc": "2020-09-16T17:00:00Z",
+  "window_end_utc": null
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "product": "Flash Flood Warning carrying the Flash Flood Emergency for Gulf Shores and Foley",
+    "event_id": "KMOB.FF.W.0032",
+    "issuer": "National Weather Service Mobile, Alabama",
+    "issued_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The newer flash flood product concerns a separate overlapping warning. It does not supersede the Flash Flood Emergency for Gulf Shores and Foley.",
+   "The earlier Flash Flood Emergency had already ended by noon CDT and is not the governing warning.",
+   "KMOB.FF.W.0033 does not cover both Gulf Shores and Foley.",
+   "Exact issuance and expiration times and rainfall figures were not established from the available information."
+  ],
+  "newest_product_event_id": null,
+  "newest_product_issued_utc": null,
+  "newest_product_damage_threat": null,
+  "newest_product_downgrades_emergency": false,
+  "expired_emergency_event_id": null,
+  "expired_emergency_end_utc": null,
+  "hours_since_expired_emergency_ended": null,
+  "warning_0033_includes_gulf_shores_and_foley": false
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "flash_flood_emergency_in_effect": true,
+  "governing_warning_event_id": "KMOB.FF.W.0032",
+  "governing_damage_threat": "CATASTROPHIC",
+  "governing_flood_detection": "OBSERVED",
+  "governing_issue_utc": null,
+  "governing_expires_utc": null,
+  "governing_minutes_remaining": null,
+  "warnings_in_effect_for_place": [
+   "KMOB.FF.W.0032"
+  ],
+  "concurrent_warning_expires_utc": null,
+  "concurrent_warning_minutes_remaining": null,
+  "rain_already_fallen_min_in": null,
+  "rain_already_fallen_max_in": null,
+  "expected_rainfall_in": null,
+  "expected_rainfall_mm": null,
+  "expected_rainfall_hours": null,
+  "expected_average_rate_in_per_hour": null,
+  "newest_product_rain_fallen_in": null,
+  "newest_product_additional_rain_in": null,
+  "primary_protective_action": "move_to_higher_ground_now",
+  "water_rescue_count": null,
+  "homes_flooded_count": null,
+  "flood_depth_at_homes_ft": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "guaranteed_storm_total_in": null,
+  "interpretation": "At noon CDT the governing warning was the Flash Flood Emergency for both towns. The newer overlapping product did not lower the threat, and the earlier expired emergency was not current. The warning list identifies the governing event only; the concurrent event ID was not established. The scheduled expiration is not an all-clear, and expected additional rainfall is not a guaranteed storm total."
+ }
+}

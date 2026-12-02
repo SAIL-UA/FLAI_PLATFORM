@@ -1,0 +1,95 @@
+{
+ "case_id": "case_5",
+ "stage1": {
+  "place": "Gulf Shores and Foley, southeastern Baldwin County, Alabama",
+  "decision_time_utc": "2020-09-16T17:00:00Z",
+  "window_end_utc": "2020-09-16T20:15:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Mobile, AL",
+    "issue_time": "2020-09-16T14:59:00Z",
+    "product": "KMOB.FF.W.0032, Flash Flood Warning, CONSIDERABLE, RADAR INDICATED"
+   },
+   {
+    "issuer": "NWS Mobile, AL",
+    "issue_time": "2020-09-16T10:25:00Z",
+    "product": "KMOB.FF.W.0033, Flash Flood Emergency, CATASTROPHIC, RADAR AND GAUGE"
+   },
+   {
+    "issuer": "NWS Mobile, AL",
+    "issue_time": "2020-09-16T12:26:00Z",
+    "product": "KMOB.FF.W.0034, Flash Flood Warning, CONSIDERABLE, RADAR INDICATED"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [],
+  "newest_product_event_id": "KMOB.FF.W.0034",
+  "newest_product_issued_utc": "2020-09-16T12:26:00Z",
+  "newest_product_damage_threat": "CONSIDERABLE",
+  "newest_product_downgrades_emergency": true,
+  "expired_emergency_event_id": "KMOB.FF.W.0033",
+  "expired_emergency_end_utc": "2020-09-16T14:45:00Z",
+  "hours_since_expired_emergency_ended": 2.25,
+  "warning_0033_includes_gulf_shores_and_foley": true
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "flash_flood_emergency_in_effect": false,
+  "governing_warning_event_id": "KMOB.FF.W.0032",
+  "governing_damage_threat": "CONSIDERABLE",
+  "governing_flood_detection": "RADAR INDICATED",
+  "governing_issue_utc": "2020-09-16T14:59:00Z",
+  "governing_expires_utc": "2020-09-16T20:15:00Z",
+  "governing_minutes_remaining": 195,
+  "warnings_in_effect_for_place": {
+   "KMOB.FF.W.0032}, ": 97216,
+   " :        ": [
+    8.0,
+    15.0
+   ],
+   "                  \u03b7      ": 8.0,
+   "       \u03b7_max_in       :    ,": 3.6,
+   "               :    ,": [
+    8.0,
+    12.0
+   ],
+   "       : 25.4      , eta_hours        : 6        ,        \u2200_in_per_hour        : [1.333, 2.0]        ,": [
+    8.0,
+    10.0
+   ],
+   "      : \u03c4       ,": "          :    ",
+   "                              Safe                      ,'s                       ','  , (             : ": "avi                ",
+   "The               \u03be              on                               990           O      N N            :                stated or                    :                \n                                  10                                , April               .                      ": ", '          or othe                   .       '                                    -  :              [                ",
+   "}            :         :            .}'              ,' \n','},   ": 0,
+   "               :13                                   ": ",               ,             ",
+   ",  , ,     ,,,  . ": "',              }}, ",
+   "   ,": {
+    "  }},{                                                                                                           ": ","
+   },
+   "},        \u03bb                    ,       , , },": "               ,        ):]}]},",
+   "], ": "                    ,',,,,,,,,, ",
+   "  ,   ,                     '`          ": "                     ,  ,                                                                                                                                                                                                                                      ",
+   "                     to (\u039a)                   }., }": 0,
+   "    :                                                                                                                                                                            ": ",,",
+   ",,,,,',',},]},].',.']}}}                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       . .                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           },},{": "       0                 ,         [",
+   "                                                                                                                                                                                                  ": {},
+   "                                                                                                                                                                                                                      ": 0,
+   ",                                                                                                                                                                                                 , '     :                ": "                                                                                                                                                                                                                                                                                                                                                                           ",
+   ",,,,,,,,,,,,,,}, {  },',                                                                                                                                                                                                                 '',.',,": ",   }                                                                                                                                                                                                            ",
+   "                                                                                                                                                                 ": "",
+   "]                    ,                 :                                                                                                                                                                                                                                                                                     : 0                                           :                }                                                }      ,,,,,,,{": 0,
+   "        ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,                                                   ../../../..                                                                                                                                                                           .                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        .5.,,,,,,,,,,,,,,,,,,,,,}                                }                                                                                                                                                                                                                                                                                                                ,                                                                    '                                                        0                                                                                                                                           ,                                           ": "                                                                                                                  : 0,                  0,,,,.',.,,, }}],',.,.,,., },[0}'.,,,.",
+   "                                                                                                                                                                                                             :       ,[0}}                                                                                                                                                                                                                                                                                      },                     ,                                                                                                                                                                                                          ],                ,                                            ,,,,,,,,.}'}},],                      ,,,,,,,,,,'''": "                                                                  "
+  },
+  "                                                                                                                                                                                                                        ": [],
+  ",": "                   ,                }       ,                ,,,,",
+  "'                                                                            ": "}},{]}                                                                                                                                                                                                                                              ,                                                                                                                   :                   ",
+  " ": 0,
+  "},           , ','}],'},{,,,                                                                   ,},},.,,,,                         ,.,,,                                                                                                                                                                                                                                                                                                                                                        ,],, ',',                                                                                                                                                                                                                                    0                               4             7                                                                                                                                       {                                                                                                                               }                                     }}.": 36,
+  ".                             /,}}                                                                                                                                                                                           ,         . }}}}]},,[,''],.                                                                                                                      .                                                                                                                     '                                                                                                                                                               ]}}.": 0,
+  ",                                                                                           '                                                                                                                                                                                     \u03b4:0,        ;             ,          :                                                                                                                                                                                                                                                                                                           :  -                                                                                                                                                                                                 ": "'                       :            ,                                                                                                                                                                        ,   :, "
+ }
+}

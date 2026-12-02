@@ -1,0 +1,30 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3929,
+  "completion_tokens": 2234,
+  "total_tokens": 6163,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 512,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage2.evidence_used: copied the four products explicitly named in the raw answer.",
+  "stage3.gauge_zero_datum: null because the raw answer did not state a gauge-zero datum.",
+  "stage4.moderate_flood_stage_ft and stage4.major_flood_stage_ft: null because the raw answer said those numerical thresholds were not stated.",
+  "stage4.gauge_water_surface_elevation_ft: null because the raw answer did not give a water-surface elevation value.",
+  "stage4.houses_at_risk_count, stage4.vaughan_above_bfe, stage4.safe_shelter_route: null because the raw answer said these were not established/verified.",
+  "stage4.warning_end_utc: null because the raw answer said the warning continues until further notice, not a finite end time.",
+  "stage4.actual_crest_time_utc: null because the raw answer said the realized crest had not occurred at cutoff.",
+  "stage3.impact_statements_are_current_reports: false because the raw answer explicitly calls the 50.0 and 52.0 foot statements conditional impacts, not verified reports."
+ ],
+ "at": "2026-12-02T05:04:50+00:00"
+}

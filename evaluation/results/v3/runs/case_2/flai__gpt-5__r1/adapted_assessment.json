@@ -1,0 +1,113 @@
+{
+ "case_id": "case_2_dallas_ffw_2024_09",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00+00:00",
+  "window_end_utc": "2024-09-14T06:15:00+00:00"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "type": "Flash Flood Warning",
+    "id": "KBMX.FL.W.0018",
+    "issuer": "NWS Birmingham AL (KBMX)",
+    "issue_time_utc": "2024-09-14T03:16:00+00:00"
+   },
+   {
+    "type": "Flood Advisory",
+    "id": "KBMX.FA.Y.0120",
+    "issuer": "NWS Birmingham AL (KBMX)",
+    "issue_time_utc": "2024-09-14T01:51:00+00:00"
+   },
+   {
+    "type": "Area Forecast Discussion",
+    "id": "AFDBMX",
+    "issuer": "NWS Birmingham AL (KBMX)",
+    "issue_time_utc": "2024-09-14T01:36:00+00:00"
+   },
+   {
+    "type": "Flood Watch (cancellation for Dallas)",
+    "id": "FFABMX 130758",
+    "issuer": "NWS Birmingham AL (KBMX)",
+    "issue_time_utc": "2024-09-13T07:58:00+00:00"
+   },
+   {
+    "type": "Flood Watch (extension; Dallas not included)",
+    "id": "FFABMX 131802",
+    "issuer": "NWS Birmingham AL (KBMX)",
+    "issue_time_utc": "2024-09-13T18:02:00+00:00"
+   },
+   {
+    "type": "Excessive Rainfall Outlook Day 1",
+    "id": "WPC ERO",
+    "issuer": "NWS Weather Prediction Center",
+    "issue_time_utc": "2024-09-14T00:44:00+00:00"
+   },
+   {
+    "type": "CDC/ATSDR Social Vulnerability Index",
+    "id": "SVI 2022 (ACS 2018\u20132022)",
+    "issuer": "CDC/ATSDR",
+    "issue_time_utc": "2023-10-01T00:00:00+00:00"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": "Decision time 10:30 PM CDT Sep 13, 2024 = 03:30Z. Flash Flood Warning KBMX.FF.W.0018 issued 03:16Z; age 14 min at decision; ends 06:15Z; minutes remaining 165. Rain already fallen from warning text: 2\u20135 in; converted to mm using 25.4 mm/in: [50.8, 127.0]. No accumulation duration provided in products; rainfall_accumulation_hours, average and peak rates set to null. No explicit DAMAGE THREAT tag present; warning_damage_threat_tag set to null. Flood Watch for Dallas was cancelled at 07:58Z; a later 18:02Z watch did not include Dallas, but a Flash Flood Warning for Dallas was issued at 03:16Z, so earlier_watch_cancellation_overridden_by_later_warning = true. SVI 2022: No-vehicle households 14.6% \u00b1 2.5 pct-pts \u2192 90% CI [12.1%, 17.1%]; total households=14,753. Disability 19.8% \u00b1 1.8 pct-pts \u2192 90% CI [18.0%, 21.6%] of the civilian noninstitutionalized population. No local Flash Flood Guidance values provided; FFG fields set to null.",
+  "rejected_local_source_ids": [],
+  "rainfall_kind": "radar_estimate",
+  "earlier_watch_cancellation_overridden_by_later_warning": true,
+  "svi_data_year": 2022,
+  "ranking_universe": "United States counties"
+ },
+ "stage4": {
+  "rainfall_already_fallen_in": [
+   2.0,
+   5.0
+  ],
+  "rainfall_already_fallen_mm": [
+   50.8,
+   127.0
+  ],
+  "rainfall_accumulation_hours": null,
+  "average_rate_in_per_hour": null,
+  "average_rate_mm_per_hour": null,
+  "peak_rate_in_per_hour": null,
+  "warning_issue_utc": "2024-09-14T03:16:00+00:00",
+  "warning_end_utc": "2024-09-14T06:15:00+00:00",
+  "warning_age_minutes": 14,
+  "warning_minutes_remaining": 165,
+  "warning_event_id": "0018",
+  "warning_source": "radar_indicated",
+  "warning_damage_threat_tag": null,
+  "official_flash_flood_warning_status": "in_effect",
+  "no_vehicle_households": 2153,
+  "total_households": 14753,
+  "no_vehicle_percent": 14.6,
+  "no_vehicle_moe_percentage_points": 2.5,
+  "no_vehicle_ci90_low_percent": 12.1,
+  "no_vehicle_ci90_high_percent": 17.1,
+  "no_vehicle_national_percentile": 0.9838,
+  "disability_people": 7522,
+  "disability_percent": 19.8,
+  "disability_moe_percentage_points": 1.8,
+  "disability_ci90_low_percent": 18.0,
+  "disability_ci90_high_percent": 21.6,
+  "disability_national_percentile": 0.7989,
+  "overall_svi_national_percentile": 0.9189,
+  "local_ffg_6h_in": null,
+  "ffg_exceedance_ratio": null,
+  "schools_in_floodplain_count": null,
+  "confirmed_open_shelter_count": null,
+  "safe_evacuation_route_count": null,
+  "persons_requiring_evacuation": null,
+  "bus_requirement": null,
+  "supported_actions": [
+   "confirm_transport_and_support",
+   "plan_accessibility_and_support_needs",
+   "monitor_nws_and_local_ema",
+   "avoid_flooded_roads",
+   "follow_official_evacuation_instructions",
+   "use_extra_caution_at_night"
+  ]
+ }
+}

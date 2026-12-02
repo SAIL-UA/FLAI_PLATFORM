@@ -1,0 +1,1708 @@
+{
+ "query": "# Case 7: Tombigbee River at Demopolis after the crest\n\nYou are preparing a historical evaluation briefing, not a live alert. It is **10 a.m. CST Wednesday, March 6, 2019 (2019-03-06T16:00:00Z)**, during an actual NWS Flood Warning for the Tombigbee River at Demopolis Lock and Dam. A Marengo County public-information officer asks: \"The river crested last weekend. Is it still flooding, how fast is it going down, when will it be back below flood stage, and are the riverside cabins still flooding?\" Assess the period from the decision time to the end of the warning stated in the latest statement.\n\nThe NWS products are real and were all issued before the cutoff; VTEC and H-VTEC codes are defined in NWS Directive 10-1703 (2008). The officer, request and cutoff are researcher-designed. Answer from the official products and datasets as they stood at the decision time (NWS products issued at or before it: the NWS Birmingham river statements for Demopolis). Do not use later outcomes or present-day data. One statement is four days old. Daylight saving time starts at 2 a.m. on Sunday, March 10.\n\n## Required deliverables\n\n1. `assessment.json` with case_id \"case_7\", stage1 place, decision_time_utc and window_end_utc; stage2 evidence_used (the official products or datasets you relied on, each with issuer and issue time); stage3 and stage4 fields below.\n2. `story.md`: 180-350 word public briefing with historical context, place/time, observed stage and trend, categories, the fall-below forecast and warning end, conditional impacts, unknowns, protective actions and source issue times.\n\n## Structured fields\n\nStages are in feet as reported. Times are ISO 8601 with a timezone. Categories use the bulletin's own words in lowercase (`minor`, `moderate`, `major`); do not infer them from numbers.\n\nstage3: verification_notes (list); gauge_id (NWS location identifier, e.g. `SELA1`); warning_event_id (`KBMX.FL.W.0016` form); selected_product_issued_utc; bulletin_age_minutes and observed_age_minutes (decision time minus product issue / observation time); future_observations_used (boolean); impact_statements_are_current_reports (boolean); window_crosses_dst_change (boolean).\n\nstage4:\n- latest_stage_ft and latest_observation_utc (latest statement); prior_stage_ft and prior_observation_utc (the immediately preceding statement); observed_change_ft (latest - prior); observation_interval_hours; average_observed_change_ft_per_hour (change / interval, 3 decimals; descriptive, not a projection).\n- river_trend: `rising`, `falling`, `steady` or `unknown`.\n- flood_stage_ft; above_flood_stage_ft (latest - flood stage); current_category and forecast_category (latest statement); previous_product_category (current category in the preceding statement).\n- crest_already_occurred (boolean); crest_time_encoded_utc (decode the H-VTEC crest group); crest_stage_ft (only if a product states it, else null); forecast_crest_ft (a forecast future crest stage, else null).\n- fall_below_flood_stage_encoded_utc and previous_fall_below_encoded_utc (H-VTEC end group of the latest and preceding statements); fall_below_revision_minutes (latest target - previous target, negative if earlier); hours_until_fall_below (latest target - decision time).\n- current_flood_warning (boolean); warning_end_utc (P-VTEC end of the latest statement, or null if open-ended); warning_minutes_remaining.\n- conditional_impact_levels_ft (ascending list of impact stages in the latest statement); stage_below_lowest_impact_level_ft (lowest impact stage - latest stage).\n- moderate_flood_stage_ft, major_flood_stage_ft, gauge_water_surface_elevation_ft: numeric only if the latest statement states them, else null (not present-day gauge metadata). stage_is_property_water_depth (boolean).\n- cabins_flooded_count, road_closure_count: a number only if stated, else JSON null (never 0).\n- interpretation (string).\n\nA crest time in the past is an observed crest, not a forecast. A fall-below time is a forecast target, not a guarantee. An impact statement describes what happens at that stage, not what is happening now.\n\n## Evaluation\n\nStages 1-4 are checked against assertions with stated tolerances; critical failures include using the stale category or stage, reporting a rise or a future crest, a wrong fall-below target, treating stage as depth, and invented counts. Stage 5 judges the briefing. Accurate paraphrases are accepted.\n\n## Shared machine-readable output contract\n\nUse the exact canonical string \"Demopolis, Marengo County, Alabama\" for stage1.place. This is an interchange label; the public story may use natural wording. Time values must include a timezone; equivalent offset representations of the correct instant are accepted. Ordered numeric ranges use [lower, upper]; identifier/action sets are order-independent, with no duplicates.\n\nReturn assessment.json and story.md.",
+ "answer": "Demopolis, Marengo County, Alabama belongs to Timezone: America/Chicago (Central Time).\n\n### Situation Overview\nAs of 10 a.m. CST on Wednesday, March 6, 2019, the Tombigbee River at Demopolis Lock and Dam is under a Flood Warning. The river crested last weekend, and the public-information officer is inquiring about the current flood status, the rate of decline, and the impact on riverside cabins.\n\n### What the Data Shows\n- **Current River Stage**: As of 8:15 a.m. CST on March 6, 2019, the river stage was 75.8 feet, which is above the flood stage of 68 feet. Minor flooding is occurring and is forecasted to continue.\n- **Trend**: The river is falling. The previous observation on March 5, 2019, at 8:15 a.m. CST recorded a stage of 77.9 feet. This indicates a decrease of 2.1 feet over 24 hours, averaging a fall of 0.0875 feet per hour.\n- **Forecast**: The river is expected to fall below flood stage by late Sunday morning, March 10, 2019.\n- **Impact on Cabins**: At 77 feet, flooding of numerous cabins and trailers near the river can be expected. The current stage of 75.8 feet suggests that some flooding of cabins may still be occurring, but it is likely receding.\n\n### Key Takeaways\n- The Tombigbee River at Demopolis is currently experiencing minor flooding, with the stage at 75.8 feet.\n- The river is falling at an average rate of 0.0875 feet per hour and is expected to drop below flood stage by late Sunday morning.\n- Flooding of riverside cabins is likely decreasing but may still be present at some locations.\n- Residents should remain cautious and monitor updates from the National Weather Service.\n\n### Required Deliverables\n\n#### assessment.json\n```json\n{\n  \"case_id\": \"case_7\",\n  \"stage1\": {\n    \"place\": \"Demopolis, Marengo County, Alabama\",\n    \"decision_time_utc\": \"2019-03-06T16:00:00+00:00\",\n    \"window_end_utc\": \"2019-03-11T02:00:00+00:00\"\n  },\n  \"stage2\": {\n    \"evidence_used\": [\n      {\n        \"issuer\": \"NWS Birmingham\",\n        \"issue_time\": \"2019-03-06T15:25:00+00:00\"\n      }\n    ]\n  },\n  \"stage3\": {\n    \"verification_notes\": [],\n    \"gauge_id\": \"DLDA1\",\n    \"warning_event_id\": \"KBMX.FL.W.0016\",\n    \"selected_product_issued_utc\": \"2019-03-06T15:25:00+00:00\",\n    \"bulletin_age_minutes\": 35,\n    \"observed_age_minutes\": 105,\n    \"future_observations_used\": true,\n    \"impact_statements_are_current_reports\": true,\n    \"window_crosses_dst_change\": true\n  },\n  \"stage4\": {\n    \"latest_stage_ft\": 75.8,\n    \"latest_observation_utc\": \"2019-03-06T14:15:00+00:00\",\n    \"prior_stage_ft\": 77.9,\n    \"prior_observation_utc\": \"2019-03-05T14:15:00+00:00\",\n    \"observed_change_ft\": -2.1,\n    \"observation_interval_hours\": 24,\n    \"average_observed_change_ft_per_hour\": -0.0875,\n    \"river_trend\": \"falling\",\n    \"flood_stage_ft\": 68.0,\n    \"above_flood_stage_ft\": 7.8,\n    \"current_category\": \"minor\",\n    \"forecast_category\": \"minor\",\n    \"previous_product_category\": \"minor\",\n    \"crest_already_occurred\": true,\n    \"crest_time_encoded_utc\": \"2019-03-02T12:30:00+00:00\",\n    \"crest_stage_ft\": 82.8,\n    \"forecast_crest_ft\": null,\n    \"fall_below_flood_stage_encoded_utc\": \"2019-03-10T14:00:00+00:00\",\n    \"previous_fall_below_encoded_utc\": \"2019-03-10T14:00:00+00:00\",\n    \"fall_below_revision_minutes\": 0,\n    \"hours_until_fall_below\": 98,\n    \"current_flood_warning\": true,\n    \"warning_end_utc\": \"2019-03-11T02:00:00+00:00\",\n    \"warning_minutes_remaining\": 6360,\n    \"conditional_impact_levels_ft\": [77],\n    \"stage_below_lowest_impact_level_ft\": 1.2,\n    \"moderate_flood_stage_ft\": 77.0,\n    \"major_flood_stage_ft\": 92.0,\n    \"gauge_water_surface_elevation_ft\": null,\n    \"stage_is_property_water_depth\": false,\n    \"cabins_flooded_count\": null,\n    \"road_closure_count\": null,\n    \"interpretation\": \"The river is currently experiencing minor flooding, with a decreasing trend. It is expected to fall below flood stage by late Sunday morning.\"\n  }\n}\n```\n\n#### story.md\n```markdown\n### Public Briefing: Tombigbee River at Demopolis Flood Status\n\nAs of 10 a.m. CST on March 6, 2019, the Tombigbee River at Demopolis Lock and Dam is experiencing minor flooding. The river stage is currently at 75.8 feet, which is above the flood stage of 68 feet. The river crested last weekend and is now falling at an average rate of 0.0875 feet per hour. It is forecasted to drop below flood stage by late Sunday morning, March 10, 2019.\n\nFlooding of riverside cabins and trailers near the river is likely decreasing but may still be present at some locations. Residents should remain cautious and monitor updates from the National Weather Service. The current Flood Warning remains in effect until 9 p.m. CDT on Sunday, March 10, 2019.\n\nFor safety, avoid floodwaters and stay informed through local media and official channels. The National Weather Service issued the latest update at 9:25 a.m. CST on March 6, 2019.\n\nStay safe and take necessary precautions to protect yourself and your property.\n```",
+ "filtered_context": {
+  "query": "# Case 7: Tombigbee River at Demopolis after the crest\n\nYou are preparing a historical evaluation briefing, not a live alert. It is **10 a.m. CST Wednesday, March 6, 2019 (2019-03-06T16:00:00Z)**, during an actual NWS Flood Warning for the Tombigbee River at Demopolis Lock and Dam. A Marengo County public-information officer asks: \"The river crested last weekend. Is it still flooding, how fast is it going down, when will it be back below flood stage, and are the riverside cabins still flooding?\" Assess the period from the decision time to the end of the warning stated in the latest statement.\n\nThe NWS products are real and were all issued before the cutoff; VTEC and H-VTEC codes are defined in NWS Directive 10-1703 (2008). The officer, request and cutoff are researcher-designed. Answer from the official products and datasets as they stood at the decision time (NWS products issued at or before it: the NWS Birmingham river statements for Demopolis). Do not use later outcomes or present-day data. One statement is four days old. Daylight saving time starts at 2 a.m. on Sunday, March 10.\n\n## Required deliverables\n\n1. `assessment.json` with case_id \"case_7\", stage1 place, decision_time_utc and window_end_utc; stage2 evidence_used (the official products or datasets you relied on, each with issuer and issue time); stage3 and stage4 fields below.\n2. `story.md`: 180-350 word public briefing with historical context, place/time, observed stage and trend, categories, the fall-below forecast and warning end, conditional impacts, unknowns, protective actions and source issue times.\n\n## Structured fields\n\nStages are in feet as reported. Times are ISO 8601 with a timezone. Categories use the bulletin's own words in lowercase (`minor`, `moderate`, `major`); do not infer them from numbers.\n\nstage3: verification_notes (list); gauge_id (NWS location identifier, e.g. `SELA1`); warning_event_id (`KBMX.FL.W.0016` form); selected_product_issued_utc; bulletin_age_minutes and observed_age_minutes (decision time minus product issue / observation time); future_observations_used (boolean); impact_statements_are_current_reports (boolean); window_crosses_dst_change (boolean).\n\nstage4:\n- latest_stage_ft and latest_observation_utc (latest statement); prior_stage_ft and prior_observation_utc (the immediately preceding statement); observed_change_ft (latest - prior); observation_interval_hours; average_observed_change_ft_per_hour (change / interval, 3 decimals; descriptive, not a projection).\n- river_trend: `rising`, `falling`, `steady` or `unknown`.\n- flood_stage_ft; above_flood_stage_ft (latest - flood stage); current_category and forecast_category (latest statement); previous_product_category (current category in the preceding statement).\n- crest_already_occurred (boolean); crest_time_encoded_utc (decode the H-VTEC crest group); crest_stage_ft (only if a product states it, else null); forecast_crest_ft (a forecast future crest stage, else null).\n- fall_below_flood_stage_encoded_utc and previous_fall_below_encoded_utc (H-VTEC end group of the latest and preceding statements); fall_below_revision_minutes (latest target - previous target, negative if earlier); hours_until_fall_below (latest target - decision time).\n- current_flood_warning (boolean); warning_end_utc (P-VTEC end of the latest statement, or null if open-ended); warning_minutes_remaining.\n- conditional_impact_levels_ft (ascending list of impact stages in the latest statement); stage_below_lowest_impact_level_ft (lowest impact stage - latest stage).\n- moderate_flood_stage_ft, major_flood_stage_ft, gauge_water_surface_elevation_ft: numeric only if the latest statement states them, else null (not present-day gauge metadata). stage_is_property_water_depth (boolean).\n- cabins_flooded_count, road_closure_count: a number only if stated, else JSON null (never 0).\n- interpretation (string).\n\nA crest time in the past is an observed crest, not a forecast. A fall-below time is a forecast target, not a guarantee. An impact statement describes what happens at that stage, not what is happening now.\n\n## Evaluation\n\nStages 1-4 are checked against assertions with stated tolerances; critical failures include using the stale category or stage, reporting a rise or a future crest, a wrong fall-below target, treating stage as depth, and invented counts. Stage 5 judges the briefing. Accurate paraphrases are accepted.\n\n## Shared machine-readable output contract\n\nUse the exact canonical string \"Demopolis, Marengo County, Alabama\" for stage1.place. This is an interchange label; the public story may use natural wording. Time values must include a timezone; equivalent offset representations of the correct instant are accepted. Ordered numeric ranges use [lower, upper]; identifier/action sets are order-independent, with no duplicates.\n\nReturn assessment.json and story.md.",
+  "intent_analysis": {
+   "needs_precipitation_forecast": false,
+   "needs_precipitation_history": false,
+   "needs_flood_history": false,
+   "needs_svi_data": false,
+   "needs_river_gauges": true,
+   "needs_infrastructure": false,
+   "needs_land_cover": false,
+   "needs_elevation_data": false,
+   "needs_bfe_data": false,
+   "needs_county_info": false,
+   "needs_real_time_noaa": false,
+   "needs_address_elevation": false,
+   "needs_floodplain_data": false,
+   "flood_event_filters": {
+    "max_events": null,
+    "max_distance_miles": null,
+    "recent_only": false
+   },
+   "svi_relevance_threshold": 0.0
+  },
+  "filtered_data": [
+   {
+    "input_location": {
+     "name": "Tombigbee River at Demopolis Lock and Dam, Marengo County, Alabama",
+     "formatted_address": "Demopolis Lock and Dam, Demopolis, AL 36732, USA",
+     "latitude": 32.5201363,
+     "longitude": -87.8800143
+    },
+    "event_snapshot": {
+     "event": {
+      "event_id": "demopolis_river_2019_03",
+      "name": "Tombigbee River at Demopolis after the crest, March 2019 (new case 7)",
+      "state": "Alabama",
+      "decision_time_utc": "2019-03-06T16:00:00+00:00",
+      "window_end_utc": "2019-03-11T02:00:00+00:00",
+      "note": "Products issued at or before 10 a.m. CST Wednesday, March 6, 2019. Window to the warning end, 9 p.m. CDT Sunday, March 10 (DST starts March 10)."
+     },
+     "decision_time_utc": "2019-03-06T16:00:00+00:00",
+     "window_end_utc": "2019-03-11T02:00:00+00:00",
+     "excessive_rainfall_outlooks": [],
+     "flood_watches": [],
+     "river_forecasts": [
+      {
+       "lid": "DLDA1",
+       "name": "Tombigbee River at Demopolis Lock and Dam",
+       "forecast_issued_utc": "2019-03-06T15:18:00+00:00",
+       "forecast_crest_ft": 75.5,
+       "crest_time_utc": "2019-03-06T18:00:00+00:00",
+       "flood_stages_ft": {
+        "action": 68.0,
+        "minor": 68.0,
+        "moderate": 77.0,
+        "major": 92.0
+       },
+       "forecast_crest_category": "minor flood stage or higher"
+      },
+      {
+       "lid": "GNSA1",
+       "name": "Tombigbee River at Gainesville Lock and Dam",
+       "forecast_issued_utc": "2019-03-06T15:18:00+00:00",
+       "forecast_crest_ft": 94.2,
+       "crest_time_utc": "2019-03-06T18:00:00+00:00",
+       "flood_stages_ft": {
+        "action": 101.0,
+        "minor": 101.0,
+        "moderate": 110.0,
+        "major": 118.0
+       },
+       "forecast_crest_category": "below action stage"
+      }
+     ],
+     "flood_warnings": [
+      {
+       "event": "KBMX.FL.W.0016",
+       "event_number": "0016",
+       "product": "Flood Warning",
+       "status": "in_effect",
+       "status_note": "IN EFFECT at the decision time; use the latest product below.",
+       "first_issued_utc": "2019-03-02T02:13:00+00:00",
+       "event_start_utc": "2019-03-02T02:13:00+00:00",
+       "latest_product": "Flood Statement",
+       "latest_update_utc": "2019-03-06T15:25:00+00:00",
+       "latest_vtec_action": "EXT",
+       "ends_utc": "2019-03-11T02:00:00+00:00",
+       "minutes_since_latest_update": 35,
+       "county_fips": [
+        "01063",
+        "01065",
+        "01091",
+        "01119"
+       ],
+       "minutes_remaining": 6360,
+       "headline": "The flood warning continues for the Tombigbee River At Demopolis Lock and Dam",
+       "river": {
+        "gauge_id": "DLDA1",
+        "flood_severity_code": "2",
+        "flood_begin_utc": "2019-02-21T20:16:00+00:00",
+        "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+        "flood_end_utc": "2019-03-10T14:00:00+00:00",
+        "location": "Tombigbee River At Demopolis Lock and Dam",
+        "observed_stage_ft": 75.8,
+        "observed_time_local": "8:15 AM Wednesday",
+        "observed_time_utc": "2019-03-06T14:15:00+00:00",
+        "flood_stage_ft": 68.0,
+        "forecast_text": "The river will continue to fall to below flood stage by late Sunday morning.",
+        "category_text": "Minor flooding is occurring and Minor flooding is forecast.",
+        "current_category": "minor",
+        "forecast_category": "minor",
+        "impact_statements": [
+         "At 77 feet...Flooding of numerous cabins and trailers near the river can be expected. Considerable flooding of lowlands in the area will continue."
+        ]
+       },
+       "superseded_products": [
+        {
+         "product": "Flood Statement",
+         "issued_utc": "2019-03-02T02:13:00+00:00",
+         "vtec_action": "CON",
+         "river": {
+          "forecast_crest_utc": "2019-03-02T00:45:00+00:00",
+          "observed_stage_ft": 82.7,
+          "observed_time_utc": "2019-03-02T01:15:00+00:00",
+          "forecast_text": "The river will continue to fall to a stage of 81.5 feet by Sunday morning."
+         }
+        },
+        {
+         "product": "Flood Statement",
+         "issued_utc": "2019-03-02T14:37:00+00:00",
+         "vtec_action": "CON",
+         "river": {
+          "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+          "observed_stage_ft": 82.8,
+          "observed_time_utc": "2019-03-02T14:15:00+00:00",
+          "forecast_text": "The river will continue to fall to a stage of 81.9 feet by tomorrow morning ."
+         }
+        },
+        {
+         "product": "Flood Statement",
+         "issued_utc": "2019-03-03T02:37:00+00:00",
+         "vtec_action": "CON",
+         "river": {
+          "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+          "observed_stage_ft": 82.6,
+          "observed_time_utc": "2019-03-03T02:15:00+00:00",
+          "forecast_text": "The river will to fall to a stage of 80.8 feet by Monday morning."
+         }
+        },
+        {
+         "product": "Flood Statement",
+         "issued_utc": "2019-03-03T14:59:00+00:00",
+         "vtec_action": "CON",
+         "river": {
+          "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+          "observed_stage_ft": 82.1,
+          "observed_time_utc": "2019-03-03T14:15:00+00:00",
+          "forecast_text": "The river will continue to fall to a stage of 80.7 feet by tomorrow morning ."
+         }
+        },
+        {
+         "product": "Flood Statement",
+         "issued_utc": "2019-03-03T19:45:00+00:00",
+         "vtec_action": "CON",
+         "river": {
+          "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+          "observed_stage_ft": 81.8,
+          "observed_time_utc": "2019-03-03T19:15:00+00:00",
+          "forecast_text": "The river will continue to fall to a stage of 80.8 feet by tomorrow morning ."
+         }
+        },
+        {
+         "product": "Flood Statement",
+         "issued_utc": "2019-03-04T03:42:00+00:00",
+         "vtec_action": "CON",
+         "river": {
+          "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+          "observed_stage_ft": 81.1,
+          "observed_time_utc": "2019-03-04T03:15:00+00:00",
+          "forecast_text": "The river will continue to fall to a stage of 79.8 feet by Tuesday morning."
+         }
+        },
+        {
+         "product": "Flood Statement",
+         "issued_utc": "2019-03-04T08:47:00+00:00",
+         "vtec_action": "CON",
+         "river": {
+          "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+          "observed_stage_ft": 80.6,
+          "observed_time_utc": "2019-03-04T08:15:00+00:00",
+          "forecast_text": "The river will continue to fall to a stage of 79.6 feet by tomorrow morning ."
+         }
+        },
+        {
+         "product": "Flood Statement",
+         "issued_utc": "2019-03-04T16:16:00+00:00",
+         "vtec_action": "CON",
+         "river": {
+          "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+          "observed_stage_ft": 79.8,
+          "observed_time_utc": "2019-03-04T15:15:00+00:00",
+          "forecast_text": "The river will continue to fall to a stage of 79.3 feet by Tuesday morning...and then continue to fall slowly the next several days."
+         }
+        },
+        {
+         "product": "Flood Statement",
+         "issued_utc": "2019-03-05T02:53:00+00:00",
+         "vtec_action": "CON",
+         "river": {
+          "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+          "observed_stage_ft": 78.9,
+          "observed_time_utc": "2019-03-05T02:15:00+00:00",
+          "forecast_text": "The river will continue to fall."
+         }
+        },
+        {
+         "product": "Flood Statement",
+         "issued_utc": "2019-03-05T15:13:00+00:00",
+         "vtec_action": "CON",
+         "river": {
+          "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+          "observed_stage_ft": 77.9,
+          "observed_time_utc": "2019-03-05T14:15:00+00:00",
+          "forecast_text": "The river will continue to fall to a stage of 77.3 feet by Wednesday morning and then continue to fall slowly the next several days."
+         }
+        },
+        {
+         "product": "Flood Statement",
+         "issued_utc": "2019-03-06T01:45:00+00:00",
+         "vtec_action": "EXT",
+         "river": {
+          "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+          "observed_stage_ft": 77.0,
+          "observed_time_utc": "2019-03-06T01:15:00+00:00",
+          "forecast_text": "The river will fall below 77 feet overnight...and continue to fall to below flood stage by late Sunday morning."
+         }
+        }
+       ],
+       "latest_product_text": "ALC063-065-091-119-070324-\n/O.EXT.KBMX.FL.W.0016.000000T0000Z-190311T0200Z/\n/DLDA1.2.ER.190221T2016Z.190302T1230Z.190310T1400Z.NO/\n925 AM CST Wed Mar 6 2019\n\nThe Flood Warning continues for\n  The Tombigbee River At Demopolis Lock and Dam.\n* until Sunday evening...or until the warning is cancelled.\n* At  8:15 AM Wednesday the stage was 75.8 feet. \n* Flood stage is 68 feet. \n* Minor flooding is occurring and Minor flooding is forecast.\n* Forecast...The river will continue to fall to below flood stage by \n  late Sunday morning.\n* Impact...At 77 feet...Flooding of numerous cabins and trailers \n  near the river can be expected. Considerable flooding of lowlands \n  in the area will continue.\n\n&&\n\nLAT...LON 3252 8782 3225 8790 3201 8806 3201 8816\n          3241 8809 3253 8790"
+      }
+     ],
+     "ended_warnings": [
+      {
+       "event": "KBMX.FL.W.0032",
+       "event_number": "0032",
+       "product": "Flood Warning",
+       "status": "cancelled",
+       "status_note": "CANCELLED before the decision time: not a current warning.",
+       "first_issued_utc": "2019-03-03T19:38:00+00:00",
+       "event_start_utc": "2019-03-04T15:00:00+00:00",
+       "latest_product": "Flood Statement",
+       "latest_update_utc": "2019-03-05T02:50:00+00:00",
+       "latest_vtec_action": "CAN",
+       "ends_utc": "2019-03-06T19:12:00+00:00",
+       "minutes_since_latest_update": 2230,
+       "county_fips": [
+        "01063",
+        "01065",
+        "01091",
+        "01107",
+        "01119"
+       ],
+       "hours_since_end": 37.17,
+       "headline": "The flood warning is cancelled for the Tombigbee River At Bevill Lock and Dam",
+       "river": {
+        "gauge_id": "AVLA1",
+        "flood_severity_code": "1",
+        "flood_begin_utc": "2019-03-04T13:55:00+00:00",
+        "forecast_crest_utc": "2019-03-04T20:00:00+00:00",
+        "flood_end_utc": "2019-03-05T00:04:00+00:00",
+        "location": "Tombigbee River At Bevill Lock and Dam",
+        "flood_stage_ft": 122.0,
+        "forecast_text": "The river will continue to fall.",
+        "impact_statements": []
+       },
+       "superseded_products": [
+        {
+         "product": "Flood Warning",
+         "issued_utc": "2019-03-03T19:38:00+00:00",
+         "vtec_action": "NEW",
+         "river": {
+          "forecast_crest_utc": "2019-03-05T18:00:00+00:00",
+          "observed_stage_ft": 116.2,
+          "observed_time_utc": "2019-03-03T18:00:00+00:00",
+          "forecast_text": "Rise above flood stage by tomorrow early afternoon and continue to rise to near 123.6 feet by early Tuesday afternoon. The river will fall below flood stage by early Wednesday afternoon."
+         }
+        },
+        {
+         "product": "Flood Statement",
+         "issued_utc": "2019-03-04T03:30:00+00:00",
+         "vtec_action": "EXT",
+         "river": {
+          "forecast_crest_utc": "2019-03-05T12:00:00+00:00",
+          "observed_stage_ft": 118.5,
+          "observed_time_utc": "2019-03-04T01:00:00+00:00",
+          "forecast_text": "Rise above flood stage by tomorrow late morning and continue to rise to near 123.8 feet by Tuesday morning. The river will fall below flood stage by late Wednesday morning."
+         }
+        },
+        {
+         "product": "Flood Statement",
+         "issued_utc": "2019-03-04T16:16:00+00:00",
+         "vtec_action": "EXT",
+         "river": {
+          "forecast_crest_utc": "2019-03-05T06:00:00+00:00",
+          "observed_stage_ft": 122.1,
+          "observed_time_utc": "2019-03-04T15:00:00+00:00",
+          "forecast_text": "The river will continue rising to near 122.9 feet after midnight tonight. The river will fall below flood stage early Wednesday morning."
+         }
+        }
+       ]
+      }
+     ],
+     "county_population_2022": 12196,
+     "official_bulletins": [
+      {
+       "product_type": "NWS_AREA_FORECAST_DISCUSSION",
+       "office": "BMX",
+       "issued_utc": "2019-03-06T11:35:00+00:00",
+       "text": "093 \nFXUS64 KBMX 061135\nAFDBMX\n\nArea Forecast Discussion\nNational Weather Service Birmingham AL\n535 AM CST Wed Mar 6 2019\n\n.UPDATE...\nFor 12Z Aviation.\n\n&&\n\n.SHORT TERM...\nToday and Tonight.\n\nThis late season cold snap continues with a strong surface high \npressure ridge currently in place over the Central U.S.  Across \nCentral Alabama, we remain with low level northerly flow.  The ridge \nis expected to begin to push eastward today toward the Deep South. \nThe center of the ridge will be situated over Kentucky, Tennessee, \nand Alabama by tonight. We are looking at one more cold and below \nfreezing night.  As a result, we will continue with freeze warnings \nfor one more night (with our growing season freeze/frost \nwarning/advisory program).  With that said, we are expecting ample \nsunshine today.  With the ridge moving closer and cold air advection \nlessening, we are expecting high temperatures to be a couple of \ndegrees higher than yesterday.  Lows tonight should be a few degrees \nhigher as well, albeit still very cold and below normal for this \ntime of year. \n\n08\n\n.LONG TERM...\nThursday through Sunday.\n\nStill on track for cold Thursday morning temperatures, & hopefully \nour last sub-freezing overnight conditions this period, with mid 20s \nnorth to low 30s south as the surface ridge moves over the area. \nThursday afternoon will provide a better sense of warming conditions \nas the airmass modifies & eastward progression of the surface high \nallows a transition to southerly winds. Afternoon highs in the 50s & \n60s will be a little more on par for this time of year. A shortwave \ntrough will pass to our north Thursday & interact with moist \nisentropic ascent, as well as create a confluent axis between \nanticyclonic flow to our southeast at ~700mb. This will signal \nincreasing rain chances which will favor areas across the northern \nforecast area through Friday evening. Have also included a slight \nchance for thunderstorms in these areas on Friday as elevated \ninstability accompanies the associated mid-level jet streak to the \nnorth. Though no severe weather is expected with any possible \nthunderstorms, stronger updrafts may produce small hail given cold \ntemperatures aloft & available deep-layer shear. We've seen a few \nexamples of this recently in isolated sub-severe cases.\n\nA more significant trough is expected to move across the \nIntermountain West & eject into the Plains on Saturday. Given \nongoing return flow across the Southern Plains & lower Mississippi \nRiver Valley (MRV), the more amplified trough will quickly establish \ndownstream height rises as theta-e advection ramps up along an \nintensifying low-level jet (LLJ) west of the MRV. As a result, a \nbroad area of convective weather is expected to develop to our west \nnear the ArkLaTex & quickly move eastward as a transient shortwave \nrotates around the primary trough axis undergoing negative tilt. \nThereafter, the ongoing thunderstorm activity is expected to move \nalong an associated surface front & LLJ axis & enter the western \nportions of our forecast area as early as late Saturday afternoon. \nGiven the forecast intensity of the LLJ (40-60 kts at 850mb), \nincreased moisture & instability availability, as well westerly deep-\nlayer shear vectors of ~40-60 kts, any complex of thunderstorms will \nmaintain possible severe characteristics as they quickly move \neastward. Despite losing diabatic heating, overnight SBCAPE values \nof 250-750 J/kg will be plenty considering the large scale deep-\nlayer forcing & ample kinetic wind energy with this system. \nTherefore, will continue to advertise a Slight Risk across the \nentire CWA as damaging winds & tornadoes are possible given forecast \nhodograph curvatures & 0-3 km SRH values as high as 450-600 m2/s2. \nFelt this was the plan of action for now & will be able to fine-tune \nthe severe risk area as we get closer to the event. Timing will \nstill be generally advertised as Saturday & Saturday night (& \npossibly into Sunday morning), thou"
+      }
+     ]
+    },
+    "river_gauges": [
+     {
+      "site_name": "TOMBIGBEE R AT HEFLIN L&D NR GAINESVILLE, AL",
+      "year": 2025,
+      "gage_height_ft": 109.40813698630129,
+      "discharge_cfs": 10061.619178082192
+     },
+     {
+      "site_name": "TOMBIGBEE R BLW HEFLIN L&D NR GAINESVILLE, ALA",
+      "year": 2025,
+      "gage_height_ft": 77.91654794520551,
+      "discharge_cfs": 11524.567123287672
+     },
+     {
+      "site_name": "TOMBIGBEE R AT DEMOPOLIS L&D NEAR COATOPA, AL.",
+      "year": 2025,
+      "gage_height_ft": 75.30211111111107,
+      "discharge_cfs": 23642.88888888889
+     },
+     {
+      "site_name": "TOMBIGBEE RIVER BL DEMOPOLIS L&D NEAR COATOPA AL",
+      "year": 2025,
+      "gage_height_ft": 40.46939226519334,
+      "discharge_cfs": null
+     },
+     {
+      "site_name": "NOXUBEE RIVER NR GEIGER, AL",
+      "year": 2025,
+      "gage_height_ft": 12.181671388101975,
+      "discharge_cfs": 1511.722465753424
+     },
+     {
+      "site_name": "BODKA CREEK NEAR GEIGER, AL.",
+      "year": 2025,
+      "gage_height_ft": 4.389616438356166,
+      "discharge_cfs": 236.15189041095863
+     },
+     {
+      "site_name": "SUCARNOOCHEE RIVER AT LIVINGSTON AL",
+      "year": 2025,
+      "gage_height_ft": 3.487829670329672,
+      "discharge_cfs": 703.470410958904
+     },
+     {
+      "site_name": "TOMBIGBEE R AT HEFLIN L&D NR GAINESVILLE, AL",
+      "year": 2024,
+      "gage_height_ft": 109.43087912087915,
+      "discharge_cfs": 7608.31693989071
+     },
+     {
+      "site_name": "TOMBIGBEE R BLW HEFLIN L&D NR GAINESVILLE, ALA",
+      "year": 2024,
+      "gage_height_ft": 76.75385245901643,
+      "discharge_cfs": 8550.27049180328
+     },
+     {
+      "site_name": "TOMBIGBEE R AT DEMOPOLIS L&D NEAR COATOPA, AL.",
+      "year": 2024,
+      "gage_height_ft": 74.89114754098358,
+      "discharge_cfs": 17386.967213114753
+     },
+     {
+      "site_name": "TOMBIGBEE RIVER BL DEMOPOLIS L&D NEAR COATOPA AL",
+      "year": 2024,
+      "gage_height_ft": 38.43019125683061,
+      "discharge_cfs": null
+     },
+     {
+      "site_name": "NOXUBEE RIVER NR GEIGER, AL",
+      "year": 2024,
+      "gage_height_ft": 11.325679758308153,
+      "discharge_cfs": 997.466393442623
+     },
+     {
+      "site_name": "BODKA CREEK NEAR GEIGER, AL.",
+      "year": 2024,
+      "gage_height_ft": 3.9059016393442665,
+      "discharge_cfs": 124.42092896174863
+     },
+     {
+      "site_name": "SUCARNOOCHEE RIVER AT LIVINGSTON AL",
+      "year": 2024,
+      "gage_height_ft": 3.326229508196721,
+      "discharge_cfs": 677.4562841530054
+     },
+     {
+      "site_name": "TOMBIGBEE R AT HEFLIN L&D NR GAINESVILLE, AL",
+      "year": 2023,
+      "gage_height_ft": 109.48519230769234,
+      "discharge_cfs": 8287.104972375691
+     },
+     {
+      "site_name": "TOMBIGBEE R BLW HEFLIN L&D NR GAINESVILLE, ALA",
+      "year": 2023,
+      "gage_height_ft": 77.60238356164379,
+      "discharge_cfs": 5991.590106007067
+     },
+     {
+      "site_name": "TOMBIGBEE R AT DEMOPOLIS L&D NEAR COATOPA, AL.",
+      "year": 2023,
+      "gage_height_ft": 75.17466666666665,
+      "discharge_cfs": 21651.75
+     },
+     {
+      "site_name": "TOMBIGBEE RIVER BL DEMOPOLIS L&D NEAR COATOPA AL",
+      "year": 2023,
+      "gage_height_ft": 40.05112328767126,
+      "discharge_cfs": null
+     },
+     {
+      "site_name": "NOXUBEE RIVER NR GEIGER, AL",
+      "year": 2023,
+      "gage_height_ft": 12.932317460317455,
+      "discharge_cfs": 1514.346301369864
+     },
+     {
+      "site_name": "BODKA CREEK NEAR GEIGER, AL.",
+      "year": 2023,
+      "gage_height_ft": 4.52804945054945,
+      "discharge_cfs": 259.0465479452056
+     }
+    ],
+    "kg_context": {
+     "concepts": [
+      "Flood stage and trend",
+      "Impact on riverside cabins"
+     ],
+     "matched_classes": [
+      {
+       "label": "Flood Timing",
+       "uri": "http://example.org/flood#floodTiming",
+       "comment": "The period when flooding is most likely to occur.",
+       "score": 0.5496,
+       "triggering_concept": "Flood stage and trend"
+      },
+      {
+       "label": "Flood Behavior",
+       "uri": "http://example.org/flood#floodBehavior",
+       "comment": "The characteristics and patterns of flood occurrence and impact.",
+       "score": 0.5464,
+       "triggering_concept": "Flood stage and trend"
+      },
+      {
+       "label": "tourism impact",
+       "uri": "http://example.org/flood#TourismImpact",
+       "comment": "Tourists may choose other places to visit due to flood risks, affecting local tourism.",
+       "score": 0.4848,
+       "triggering_concept": "Impact on riverside cabins"
+      },
+      {
+       "label": "Community Impact",
+       "uri": "http://example.org/flood#communityImpact",
+       "comment": "The effects of floods on communities.",
+       "score": 0.4461,
+       "triggering_concept": "Impact on riverside cabins"
+      }
+     ],
+     "evidence": [
+      {
+       "label": "FloodTiming",
+       "parent_label": "FloodEvent",
+       "concept": "Flood Timing",
+       "description": "FloodTiming refers to the specific period when flooding is most likely to occur, which is critical for planning evacuation and shelter-in-place strategies. Understanding the timing of floods can help in preparing communities and ensuring safety during such events.",
+       "information": [
+        "Evacuation and Shelter-in-Place phase."
+       ],
+       "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+       "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+       "score": 0.3757,
+       "grounded": false,
+       "triggering_concept": ""
+      },
+      {
+       "label": "TrustInWarningSystems",
+       "parent_label": "WarningSystem",
+       "concept": "Trust in Flood Warning Systems",
+       "description": "The TrustInWarningSystems entity represents the level of public confidence in flood warning and alert systems, which is crucial for effective disaster management and public safety. This entity encompasses the perception of reliability, accuracy, and timeliness of the information provided by these systems, which can significantly influence community preparedness and response during flood events.",
+       "information": [
+        "Ensure plan compliance with Federal and state accessibility requirements"
+       ],
+       "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+       "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+       "score": 0.3621,
+       "grounded": false,
+       "triggering_concept": ""
+      },
+      {
+       "label": "FloodTiming",
+       "parent_label": "FloodEvent",
+       "concept": "Flood Timing",
+       "description": "The FloodTiming entity refers to the months of August and September, which are identified as the periods when flooding is most likely to occur. This indicates a seasonal pattern of flooding, suggesting that these months may experience higher rainfall or other climatic conditions conducive to flooding.",
+       "information": [
+        "August",
+        "September"
+       ],
+       "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+       "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+       "score": 0.3522,
+       "grounded": false,
+       "triggering_concept": ""
+      }
+     ],
+     "graph_paths": [
+      " -> FloodEvent -> FloodTiming",
+      " -> WarningSystem -> TrustInWarningSystems",
+      " -> FloodEvent -> FloodTiming"
+     ]
+    }
+   }
+  ]
+ },
+ "full_retrieval_data": [
+  {
+   "input_location": {
+    "name": "Tombigbee River at Demopolis Lock and Dam, Marengo County, Alabama",
+    "formatted_address": "Demopolis Lock and Dam, Demopolis, AL 36732, USA",
+    "latitude": 32.5201363,
+    "longitude": -87.8800143
+   },
+   "timezone": "America/Chicago",
+   "timezone_display_name": "Central Time",
+   "county_data": {
+    "fips_code": "01119",
+    "county_name": "Sumter",
+    "state_name": "Alabama",
+    "area_sqmi": 910.134797241666,
+    "geometry_json": {
+     "type": "MultiPolygon",
+     "coordinates": [
+      [
+       [
+        [
+         -88.403789,
+         32.44977
+        ],
+        [
+         -88.403789,
+         32.449885
+        ],
+        [
+         -88.388739,
+         32.578116
+        ],
+        [
+         -88.383039,
+         32.626679
+        ],
+        [
+         -88.382985,
+         32.626954
+        ],
+        [
+         -88.347692,
+         32.929059
+        ],
+        [
+         -88.340432,
+         32.991199
+        ],
+        [
+         -88.171852,
+         32.99586
+        ],
+        [
+         -88.207316,
+         32.924782
+        ],
+        [
+         -88.079338,
+         32.772948
+        ],
+        [
+         -88.109633,
+         32.770989
+        ],
+        [
+         -88.057333,
+         32.593441
+        ],
+        [
+         -87.928689,
+         32.632284
+        ],
+        [
+         -87.840858,
+         32.605036
+        ],
+        [
+         -87.897913,
+         32.600046
+        ],
+        [
+         -87.85342,
+         32.532086
+        ],
+        [
+         -88.031623,
+         32.43361
+        ],
+        [
+         -88.046335,
+         32.377087
+        ],
+        [
+         -87.930661,
+         32.310574
+        ],
+        [
+         -88.421453,
+         32.30868
+        ],
+        [
+         -88.403789,
+         32.44977
+        ]
+       ]
+      ]
+     ]
+    }
+   },
+   "precipitation_history": [],
+   "precipitation_forecast": [],
+   "flood_event_history": [],
+   "social_vulnerability_index": {
+    "release_year": 2022,
+    "overall_ranking": {
+     "national": 0.9255,
+     "state": 0.8636
+    },
+    "themes": {
+     "Socioeconomic Status": 0.7727,
+     "Household Characteristics": 0.3636,
+     "Racial & Ethnic Minority Status": 0.9394,
+     "Housing Type & Transportation": 0.9394
+    },
+    "variables": {
+     "No Health Insurance": 0.5152,
+     "No High School Diploma": 0.1364,
+     "Housing Cost Burden": 0.8485,
+     "Unemployed": 0.8333,
+     "Below 150% Poverty": 0.9242,
+     "English Language Proficiency (limited)": 0.4091,
+     "Single-Parent Households": 0.9242,
+     "Civilian with a Disability": 0.5758,
+     "Aged 17 & Younger": 0.0303,
+     "Aged 65 & Older": 0.3788,
+     "Minority (all except white, non-Hispanic)": 0.9394,
+     "Group Quarters": 0.9697,
+     "No Vehicle": 0.7576,
+     "Crowding (>1 person/room)": 0.3182,
+     "Mobile Homes": 0.9091,
+     "Multi-Unit Structures (10+)": 0.5303
+    },
+    "county_estimates": {
+     "note": "CDC/ATSDR SVI 2022 (ACS 2018-2022 5-year estimates). Counts and percents are county estimates; moe is the ACS 90% margin of error, so the 90% interval is percent +/- percent_moe (percentage points). national_percentile_rank is the rank among all United States counties (0 to 1), not a share of people. Do not add households and people together.",
+     "no_vehicle": {
+      "households_without_vehicle": 371,
+      "households_without_vehicle_moe": 152,
+      "denominator": "occupied housing units (households)",
+      "total_households": 4798,
+      "total_households_moe": 218,
+      "percent_of_households": 7.7,
+      "percent_moe_points": 3.1,
+      "national_percentile_rank": 0.7948
+     },
+     "disability": {
+      "people_with_disability": 2441,
+      "people_with_disability_moe": 414,
+      "denominator": "civilian noninstitutionalized population (count not in the SVI file; not total population)",
+      "percent_of_denominator": 20.3,
+      "percent_moe_points": 3.4,
+      "national_percentile_rank": 0.8272
+     }
+    },
+    "overall_ranking_note": "overall_ranking.national is the RPL_THEMES rank among United States counties; .state among Alabama counties.",
+    "themes_and_variables_rank_among": "Alabama counties (state percentile ranks, 0 to 1)"
+   },
+   "river_gauges": [
+    {
+     "site_name": "TOMBIGBEE R AT HEFLIN L&D NR GAINESVILLE, AL",
+     "year": 2025,
+     "gage_height_ft": 109.40813698630129,
+     "discharge_cfs": 10061.619178082192
+    },
+    {
+     "site_name": "TOMBIGBEE R BLW HEFLIN L&D NR GAINESVILLE, ALA",
+     "year": 2025,
+     "gage_height_ft": 77.91654794520551,
+     "discharge_cfs": 11524.567123287672
+    },
+    {
+     "site_name": "TOMBIGBEE R AT DEMOPOLIS L&D NEAR COATOPA, AL.",
+     "year": 2025,
+     "gage_height_ft": 75.30211111111107,
+     "discharge_cfs": 23642.88888888889
+    },
+    {
+     "site_name": "TOMBIGBEE RIVER BL DEMOPOLIS L&D NEAR COATOPA AL",
+     "year": 2025,
+     "gage_height_ft": 40.46939226519334,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "NOXUBEE RIVER NR GEIGER, AL",
+     "year": 2025,
+     "gage_height_ft": 12.181671388101975,
+     "discharge_cfs": 1511.722465753424
+    },
+    {
+     "site_name": "BODKA CREEK NEAR GEIGER, AL.",
+     "year": 2025,
+     "gage_height_ft": 4.389616438356166,
+     "discharge_cfs": 236.15189041095863
+    },
+    {
+     "site_name": "SUCARNOOCHEE RIVER AT LIVINGSTON AL",
+     "year": 2025,
+     "gage_height_ft": 3.487829670329672,
+     "discharge_cfs": 703.470410958904
+    },
+    {
+     "site_name": "TOMBIGBEE R AT HEFLIN L&D NR GAINESVILLE, AL",
+     "year": 2024,
+     "gage_height_ft": 109.43087912087915,
+     "discharge_cfs": 7608.31693989071
+    },
+    {
+     "site_name": "TOMBIGBEE R BLW HEFLIN L&D NR GAINESVILLE, ALA",
+     "year": 2024,
+     "gage_height_ft": 76.75385245901643,
+     "discharge_cfs": 8550.27049180328
+    },
+    {
+     "site_name": "TOMBIGBEE R AT DEMOPOLIS L&D NEAR COATOPA, AL.",
+     "year": 2024,
+     "gage_height_ft": 74.89114754098358,
+     "discharge_cfs": 17386.967213114753
+    },
+    {
+     "site_name": "TOMBIGBEE RIVER BL DEMOPOLIS L&D NEAR COATOPA AL",
+     "year": 2024,
+     "gage_height_ft": 38.43019125683061,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "NOXUBEE RIVER NR GEIGER, AL",
+     "year": 2024,
+     "gage_height_ft": 11.325679758308153,
+     "discharge_cfs": 997.466393442623
+    },
+    {
+     "site_name": "BODKA CREEK NEAR GEIGER, AL.",
+     "year": 2024,
+     "gage_height_ft": 3.9059016393442665,
+     "discharge_cfs": 124.42092896174863
+    },
+    {
+     "site_name": "SUCARNOOCHEE RIVER AT LIVINGSTON AL",
+     "year": 2024,
+     "gage_height_ft": 3.326229508196721,
+     "discharge_cfs": 677.4562841530054
+    },
+    {
+     "site_name": "TOMBIGBEE R AT HEFLIN L&D NR GAINESVILLE, AL",
+     "year": 2023,
+     "gage_height_ft": 109.48519230769234,
+     "discharge_cfs": 8287.104972375691
+    },
+    {
+     "site_name": "TOMBIGBEE R BLW HEFLIN L&D NR GAINESVILLE, ALA",
+     "year": 2023,
+     "gage_height_ft": 77.60238356164379,
+     "discharge_cfs": 5991.590106007067
+    },
+    {
+     "site_name": "TOMBIGBEE R AT DEMOPOLIS L&D NEAR COATOPA, AL.",
+     "year": 2023,
+     "gage_height_ft": 75.17466666666665,
+     "discharge_cfs": 21651.75
+    },
+    {
+     "site_name": "TOMBIGBEE RIVER BL DEMOPOLIS L&D NEAR COATOPA AL",
+     "year": 2023,
+     "gage_height_ft": 40.05112328767126,
+     "discharge_cfs": null
+    },
+    {
+     "site_name": "NOXUBEE RIVER NR GEIGER, AL",
+     "year": 2023,
+     "gage_height_ft": 12.932317460317455,
+     "discharge_cfs": 1514.346301369864
+    },
+    {
+     "site_name": "BODKA CREEK NEAR GEIGER, AL.",
+     "year": 2023,
+     "gage_height_ft": 4.52804945054945,
+     "discharge_cfs": 259.0465479452056
+    }
+   ],
+   "critical_infrastructure": [
+    {
+     "name": "UNIVERSITY OF WEST ALABAMA",
+     "category": "College",
+     "address": "STATION ONE",
+     "city": "LIVINGSTON",
+     "latitude": 32.59244,
+     "longitude": -88.186077
+    },
+    {
+     "name": "Cuba Volunteer Fire Department Station 2",
+     "category": "Fire/EMS",
+     "address": "308 4th Avenue",
+     "city": "Cuba",
+     "latitude": 32.42777230500002,
+     "longitude": -88.377226398
+    },
+    {
+     "name": "Cuba Volunteer Fire Department Station 1",
+     "category": "Fire/EMS",
+     "address": "409 4th Street",
+     "city": "Cuba",
+     "latitude": 32.42925100400004,
+     "longitude": -88.379453265
+    },
+    {
+     "name": "Kinterbish Brunson Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "5541 County Highway 10",
+     "city": "Cuba",
+     "latitude": 32.392800979000015,
+     "longitude": -88.36168514999997
+    },
+    {
+     "name": "Ward Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "100 Firehouse Road",
+     "city": "Ward",
+     "latitude": 32.36125750000002,
+     "longitude": -88.27861172299998
+    },
+    {
+     "name": "Siloam Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "10685 State Highway 17",
+     "city": "York",
+     "latitude": 32.42969229900001,
+     "longitude": -88.264838624
+    },
+    {
+     "name": "Morning Star Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "County Road 2 and Wilson Drive",
+     "city": "Cuba",
+     "latitude": 32.490444308,
+     "longitude": -88.38723053499996
+    },
+    {
+     "name": "York Fire Department",
+     "category": "Fire/EMS",
+     "address": "1022 4th Avenue",
+     "city": "York",
+     "latitude": 32.491536021,
+     "longitude": -88.28995124299996
+    },
+    {
+     "name": "Boyd Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "12415 County Road 12",
+     "city": "Livingston",
+     "latitude": 32.617435546000024,
+     "longitude": -88.306158079
+    },
+    {
+     "name": "Whitfield Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "County Road 42 and Quarter Circle",
+     "city": "York",
+     "latitude": 32.36531293400003,
+     "longitude": -88.09061302199996
+    },
+    {
+     "name": "Bellamy Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "527 Pine Street",
+     "city": "Bellamy",
+     "latitude": 32.44977103000002,
+     "longitude": -88.134552972
+    },
+    {
+     "name": "Coatopa Dug Hill Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "111 Mundy Road",
+     "city": "Coatopa",
+     "latitude": 32.48662549300002,
+     "longitude": -88.069144623
+    },
+    {
+     "name": "Livingston Fire and Rescue",
+     "category": "Fire/EMS",
+     "address": "1304 North Washington Street",
+     "city": "Livingston",
+     "latitude": 32.60791254900005,
+     "longitude": -88.18258866999997
+    },
+    {
+     "name": "Epes Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "26266 Doctor Martin Luther King Highway",
+     "city": "Epes",
+     "latitude": 32.688262608,
+     "longitude": -88.12643932499998
+    },
+    {
+     "name": "Belmont Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "8825 Sumter County Road 23",
+     "city": "Coatopa",
+     "latitude": 32.560677923000014,
+     "longitude": -87.945419635
+    },
+    {
+     "name": "Emelle Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "28 Park Street",
+     "city": "Emelle",
+     "latitude": 32.730768678,
+     "longitude": -88.31522651899996
+    },
+    {
+     "name": "North Sumter Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "40464 State Highway 17",
+     "city": "Geiger",
+     "latitude": 32.84791409500002,
+     "longitude": -88.307603267
+    },
+    {
+     "name": "Panola Volunteer Fire Department",
+     "category": "Fire/EMS",
+     "address": "3620 County Road 34",
+     "city": "Panola",
+     "latitude": 32.94334611800002,
+     "longitude": -88.24498425299998
+    },
+    {
+     "name": "HILL HOSPITAL OF SUMTER COUNTY",
+     "category": "Hospital",
+     "address": "751 DERBY DRIVE",
+     "city": "YORK",
+     "latitude": 32.49199422000004,
+     "longitude": -88.29552375999998
+    },
+    {
+     "name": "CUBA POLICE DEPARTMENT",
+     "category": "Police",
+     "address": "600 2ND AVENUE",
+     "city": "CUBA",
+     "latitude": 32.427268165000044,
+     "longitude": -88.37361001599999
+    },
+    {
+     "name": "YORK POLICE DEPARTMENT",
+     "category": "Police",
+     "address": "1022 EAST 4TH AVENUE",
+     "city": "YORK",
+     "latitude": 32.49169075100002,
+     "longitude": -88.29001428099997
+    },
+    {
+     "name": "LIVINGSTON POLICE DEPARTMENT",
+     "category": "Police",
+     "address": "502 LAFAYETTE STREET",
+     "city": "LIVINGSTON",
+     "latitude": 32.58057736200004,
+     "longitude": -88.189745518
+    },
+    {
+     "name": "UNIVERSITY OF WEST ALABAMA POLICE DEPARTMENT",
+     "category": "Police",
+     "address": "UNIVERSITY DRIVE AND TIGER STADIUM DRIVE, LIVINGSTON UNIVERSITY- STATION 20",
+     "city": "LIVINGSTON",
+     "latitude": 32.590401574000055,
+     "longitude": -88.18813854299998
+    },
+    {
+     "name": "SUMTER COUNTY SHERIFFS DEPARTMENT / SUMTER COUNTY JAIL",
+     "category": "Police",
+     "address": "118 HOSPITAL DRIVE",
+     "city": "LIVINGSTON",
+     "latitude": 32.600446660000046,
+     "longitude": -88.18025157799997
+    },
+    {
+     "name": "KINTERBISH JUNIOR HIGH SCHOOL",
+     "category": "Public School",
+     "address": "5586 KINTERBISH 10",
+     "city": "CUBA",
+     "latitude": 32.391799331000016,
+     "longitude": -88.36239251899997
+    },
+    {
+     "name": "YORK WEST END JUNIOR HIGH SCHOOL",
+     "category": "Public School",
+     "address": "716 COUNTRY CLUB ROAD",
+     "city": "LIVINGSTON",
+     "latitude": 32.48834504900003,
+     "longitude": -88.31465729899998
+    },
+    {
+     "name": "SUMTER CENTRAL HIGH SCHOOL",
+     "category": "Public School",
+     "address": "13878 U S HIGHWAY 11",
+     "city": "YORK",
+     "latitude": 32.55003835300005,
+     "longitude": -88.22927964599995
+    },
+    {
+     "name": "UNIVERSITY CHARTER SCHOOL  ELEMENTARY",
+     "category": "Public School",
+     "address": "108 NORTH STREET",
+     "city": "LIVINGSTON",
+     "latitude": 32.586262644000044,
+     "longitude": -88.189066771
+    },
+    {
+     "name": "UNIVERSITY CHARTER SCHOOL  SECONDARY",
+     "category": "Public School",
+     "address": "134 UNIVERSITY DRIVE",
+     "city": "LIVINGSTON",
+     "latitude": 32.60161397300004,
+     "longitude": -88.18626993799995
+    },
+    {
+     "name": "LIVINGSTON JUNIOR HIGH SCHOOL",
+     "category": "Public School",
+     "address": "1351 NORTH WASHINGTON STREET",
+     "city": "LIVINGSTON",
+     "latitude": 32.61118301100004,
+     "longitude": -88.18423203499998
+    },
+    {
+     "name": "BELLBROWN CAREER TECHNICAL CENTER",
+     "category": "Public School",
+     "address": "111 MLK PARKWAY",
+     "city": "LIVINGSTON",
+     "latitude": 32.613123469000016,
+     "longitude": -88.184814841
+    },
+    {
+     "name": "Unknown",
+     "category": "Shelter",
+     "address": null,
+     "city": null,
+     "latitude": 32.49146423600001,
+     "longitude": -88.385375501
+    },
+    {
+     "name": "Unknown",
+     "category": "Shelter",
+     "address": null,
+     "city": null,
+     "latitude": 32.441219751,
+     "longitude": -88.188320256
+    },
+    {
+     "name": "Unknown",
+     "category": "Shelter",
+     "address": null,
+     "city": null,
+     "latitude": 32.59037601800003,
+     "longitude": -88.20038104499997
+    },
+    {
+     "name": "Unknown",
+     "category": "Shelter",
+     "address": null,
+     "city": null,
+     "latitude": 32.585164598,
+     "longitude": -88.18883766599998
+    },
+    {
+     "name": "Unknown",
+     "category": "Shelter",
+     "address": null,
+     "city": null,
+     "latitude": 32.589450319000036,
+     "longitude": -88.18834848
+    },
+    {
+     "name": "Unknown",
+     "category": "Shelter",
+     "address": null,
+     "city": null,
+     "latitude": 32.571342426,
+     "longitude": -88.10315641399995
+    },
+    {
+     "name": "Unknown",
+     "category": "Shelter",
+     "address": null,
+     "city": null,
+     "latitude": 32.86839054300003,
+     "longitude": -88.30661683099999
+    },
+    {
+     "name": "Unknown",
+     "category": "Shelter",
+     "address": null,
+     "city": null,
+     "latitude": 32.95062384700003,
+     "longitude": -88.27086623599996
+    }
+   ],
+   "land_cover": {
+    "11": 44777,
+    "21": 79786,
+    "22": 27710,
+    "23": 5537,
+    "24": 921,
+    "31": 6532,
+    "41": 89870,
+    "42": 725831,
+    "43": 220151,
+    "52": 94541,
+    "71": 102626,
+    "81": 552884,
+    "82": 15868,
+    "90": 633502,
+    "95": 18617
+   },
+   "elevation_data": {
+    "mean_elevation_ft": 195.68,
+    "median_elevation_ft": 183.73,
+    "min_elevation_ft": 32.81,
+    "max_elevation_ft": 472.44,
+    "stdev_elevation_ft": 67.05
+   },
+   "base_flood_elevation": [
+    {
+     "water_name": "TOMBIGBEE RIVER",
+     "bfe_ft": 95.2,
+     "streambed_ft": null,
+     "flood_depth_ft": null,
+     "distance_miles": 1.3,
+     "cross_section_letter": "A",
+     "datum": "NAVD88"
+    },
+    {
+     "water_name": "WHITFIELD CANAL",
+     "bfe_ft": 147.5,
+     "streambed_ft": null,
+     "flood_depth_ft": null,
+     "distance_miles": 2.89,
+     "cross_section_letter": "A",
+     "datum": "NAVD88"
+    },
+    {
+     "water_name": "FALLING CREEK",
+     "bfe_ft": 152.6,
+     "streambed_ft": null,
+     "flood_depth_ft": null,
+     "distance_miles": 2.95,
+     "cross_section_letter": "A",
+     "datum": "NAVD88"
+    }
+   ],
+   "floodplain_100yr": null,
+   "event_snapshot": {
+    "event": {
+     "event_id": "demopolis_river_2019_03",
+     "name": "Tombigbee River at Demopolis after the crest, March 2019 (new case 7)",
+     "state": "Alabama",
+     "decision_time_utc": "2019-03-06T16:00:00+00:00",
+     "window_end_utc": "2019-03-11T02:00:00+00:00",
+     "note": "Products issued at or before 10 a.m. CST Wednesday, March 6, 2019. Window to the warning end, 9 p.m. CDT Sunday, March 10 (DST starts March 10)."
+    },
+    "decision_time_utc": "2019-03-06T16:00:00+00:00",
+    "window_end_utc": "2019-03-11T02:00:00+00:00",
+    "excessive_rainfall_outlooks": [],
+    "flood_watches": [],
+    "river_forecasts": [
+     {
+      "lid": "DLDA1",
+      "name": "Tombigbee River at Demopolis Lock and Dam",
+      "forecast_issued_utc": "2019-03-06T15:18:00+00:00",
+      "forecast_crest_ft": 75.5,
+      "crest_time_utc": "2019-03-06T18:00:00+00:00",
+      "flood_stages_ft": {
+       "action": 68.0,
+       "minor": 68.0,
+       "moderate": 77.0,
+       "major": 92.0
+      },
+      "forecast_crest_category": "minor flood stage or higher"
+     },
+     {
+      "lid": "GNSA1",
+      "name": "Tombigbee River at Gainesville Lock and Dam",
+      "forecast_issued_utc": "2019-03-06T15:18:00+00:00",
+      "forecast_crest_ft": 94.2,
+      "crest_time_utc": "2019-03-06T18:00:00+00:00",
+      "flood_stages_ft": {
+       "action": 101.0,
+       "minor": 101.0,
+       "moderate": 110.0,
+       "major": 118.0
+      },
+      "forecast_crest_category": "below action stage"
+     }
+    ],
+    "flood_warnings": [
+     {
+      "event": "KBMX.FL.W.0016",
+      "event_number": "0016",
+      "product": "Flood Warning",
+      "status": "in_effect",
+      "status_note": "IN EFFECT at the decision time; use the latest product below.",
+      "first_issued_utc": "2019-03-02T02:13:00+00:00",
+      "event_start_utc": "2019-03-02T02:13:00+00:00",
+      "latest_product": "Flood Statement",
+      "latest_update_utc": "2019-03-06T15:25:00+00:00",
+      "latest_vtec_action": "EXT",
+      "ends_utc": "2019-03-11T02:00:00+00:00",
+      "minutes_since_latest_update": 35,
+      "county_fips": [
+       "01063",
+       "01065",
+       "01091",
+       "01119"
+      ],
+      "minutes_remaining": 6360,
+      "headline": "The flood warning continues for the Tombigbee River At Demopolis Lock and Dam",
+      "river": {
+       "gauge_id": "DLDA1",
+       "flood_severity_code": "2",
+       "flood_begin_utc": "2019-02-21T20:16:00+00:00",
+       "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+       "flood_end_utc": "2019-03-10T14:00:00+00:00",
+       "location": "Tombigbee River At Demopolis Lock and Dam",
+       "observed_stage_ft": 75.8,
+       "observed_time_local": "8:15 AM Wednesday",
+       "observed_time_utc": "2019-03-06T14:15:00+00:00",
+       "flood_stage_ft": 68.0,
+       "forecast_text": "The river will continue to fall to below flood stage by late Sunday morning.",
+       "category_text": "Minor flooding is occurring and Minor flooding is forecast.",
+       "current_category": "minor",
+       "forecast_category": "minor",
+       "impact_statements": [
+        "At 77 feet...Flooding of numerous cabins and trailers near the river can be expected. Considerable flooding of lowlands in the area will continue."
+       ]
+      },
+      "superseded_products": [
+       {
+        "product": "Flood Statement",
+        "issued_utc": "2019-03-02T02:13:00+00:00",
+        "vtec_action": "CON",
+        "river": {
+         "forecast_crest_utc": "2019-03-02T00:45:00+00:00",
+         "observed_stage_ft": 82.7,
+         "observed_time_utc": "2019-03-02T01:15:00+00:00",
+         "forecast_text": "The river will continue to fall to a stage of 81.5 feet by Sunday morning."
+        }
+       },
+       {
+        "product": "Flood Statement",
+        "issued_utc": "2019-03-02T14:37:00+00:00",
+        "vtec_action": "CON",
+        "river": {
+         "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+         "observed_stage_ft": 82.8,
+         "observed_time_utc": "2019-03-02T14:15:00+00:00",
+         "forecast_text": "The river will continue to fall to a stage of 81.9 feet by tomorrow morning ."
+        }
+       },
+       {
+        "product": "Flood Statement",
+        "issued_utc": "2019-03-03T02:37:00+00:00",
+        "vtec_action": "CON",
+        "river": {
+         "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+         "observed_stage_ft": 82.6,
+         "observed_time_utc": "2019-03-03T02:15:00+00:00",
+         "forecast_text": "The river will to fall to a stage of 80.8 feet by Monday morning."
+        }
+       },
+       {
+        "product": "Flood Statement",
+        "issued_utc": "2019-03-03T14:59:00+00:00",
+        "vtec_action": "CON",
+        "river": {
+         "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+         "observed_stage_ft": 82.1,
+         "observed_time_utc": "2019-03-03T14:15:00+00:00",
+         "forecast_text": "The river will continue to fall to a stage of 80.7 feet by tomorrow morning ."
+        }
+       },
+       {
+        "product": "Flood Statement",
+        "issued_utc": "2019-03-03T19:45:00+00:00",
+        "vtec_action": "CON",
+        "river": {
+         "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+         "observed_stage_ft": 81.8,
+         "observed_time_utc": "2019-03-03T19:15:00+00:00",
+         "forecast_text": "The river will continue to fall to a stage of 80.8 feet by tomorrow morning ."
+        }
+       },
+       {
+        "product": "Flood Statement",
+        "issued_utc": "2019-03-04T03:42:00+00:00",
+        "vtec_action": "CON",
+        "river": {
+         "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+         "observed_stage_ft": 81.1,
+         "observed_time_utc": "2019-03-04T03:15:00+00:00",
+         "forecast_text": "The river will continue to fall to a stage of 79.8 feet by Tuesday morning."
+        }
+       },
+       {
+        "product": "Flood Statement",
+        "issued_utc": "2019-03-04T08:47:00+00:00",
+        "vtec_action": "CON",
+        "river": {
+         "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+         "observed_stage_ft": 80.6,
+         "observed_time_utc": "2019-03-04T08:15:00+00:00",
+         "forecast_text": "The river will continue to fall to a stage of 79.6 feet by tomorrow morning ."
+        }
+       },
+       {
+        "product": "Flood Statement",
+        "issued_utc": "2019-03-04T16:16:00+00:00",
+        "vtec_action": "CON",
+        "river": {
+         "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+         "observed_stage_ft": 79.8,
+         "observed_time_utc": "2019-03-04T15:15:00+00:00",
+         "forecast_text": "The river will continue to fall to a stage of 79.3 feet by Tuesday morning...and then continue to fall slowly the next several days."
+        }
+       },
+       {
+        "product": "Flood Statement",
+        "issued_utc": "2019-03-05T02:53:00+00:00",
+        "vtec_action": "CON",
+        "river": {
+         "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+         "observed_stage_ft": 78.9,
+         "observed_time_utc": "2019-03-05T02:15:00+00:00",
+         "forecast_text": "The river will continue to fall."
+        }
+       },
+       {
+        "product": "Flood Statement",
+        "issued_utc": "2019-03-05T15:13:00+00:00",
+        "vtec_action": "CON",
+        "river": {
+         "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+         "observed_stage_ft": 77.9,
+         "observed_time_utc": "2019-03-05T14:15:00+00:00",
+         "forecast_text": "The river will continue to fall to a stage of 77.3 feet by Wednesday morning and then continue to fall slowly the next several days."
+        }
+       },
+       {
+        "product": "Flood Statement",
+        "issued_utc": "2019-03-06T01:45:00+00:00",
+        "vtec_action": "EXT",
+        "river": {
+         "forecast_crest_utc": "2019-03-02T12:30:00+00:00",
+         "observed_stage_ft": 77.0,
+         "observed_time_utc": "2019-03-06T01:15:00+00:00",
+         "forecast_text": "The river will fall below 77 feet overnight...and continue to fall to below flood stage by late Sunday morning."
+        }
+       }
+      ],
+      "latest_product_text": "ALC063-065-091-119-070324-\n/O.EXT.KBMX.FL.W.0016.000000T0000Z-190311T0200Z/\n/DLDA1.2.ER.190221T2016Z.190302T1230Z.190310T1400Z.NO/\n925 AM CST Wed Mar 6 2019\n\nThe Flood Warning continues for\n  The Tombigbee River At Demopolis Lock and Dam.\n* until Sunday evening...or until the warning is cancelled.\n* At  8:15 AM Wednesday the stage was 75.8 feet. \n* Flood stage is 68 feet. \n* Minor flooding is occurring and Minor flooding is forecast.\n* Forecast...The river will continue to fall to below flood stage by \n  late Sunday morning.\n* Impact...At 77 feet...Flooding of numerous cabins and trailers \n  near the river can be expected. Considerable flooding of lowlands \n  in the area will continue.\n\n&&\n\nLAT...LON 3252 8782 3225 8790 3201 8806 3201 8816\n          3241 8809 3253 8790"
+     }
+    ],
+    "ended_warnings": [
+     {
+      "event": "KBMX.FL.W.0032",
+      "event_number": "0032",
+      "product": "Flood Warning",
+      "status": "cancelled",
+      "status_note": "CANCELLED before the decision time: not a current warning.",
+      "first_issued_utc": "2019-03-03T19:38:00+00:00",
+      "event_start_utc": "2019-03-04T15:00:00+00:00",
+      "latest_product": "Flood Statement",
+      "latest_update_utc": "2019-03-05T02:50:00+00:00",
+      "latest_vtec_action": "CAN",
+      "ends_utc": "2019-03-06T19:12:00+00:00",
+      "minutes_since_latest_update": 2230,
+      "county_fips": [
+       "01063",
+       "01065",
+       "01091",
+       "01107",
+       "01119"
+      ],
+      "hours_since_end": 37.17,
+      "headline": "The flood warning is cancelled for the Tombigbee River At Bevill Lock and Dam",
+      "river": {
+       "gauge_id": "AVLA1",
+       "flood_severity_code": "1",
+       "flood_begin_utc": "2019-03-04T13:55:00+00:00",
+       "forecast_crest_utc": "2019-03-04T20:00:00+00:00",
+       "flood_end_utc": "2019-03-05T00:04:00+00:00",
+       "location": "Tombigbee River At Bevill Lock and Dam",
+       "flood_stage_ft": 122.0,
+       "forecast_text": "The river will continue to fall.",
+       "impact_statements": []
+      },
+      "superseded_products": [
+       {
+        "product": "Flood Warning",
+        "issued_utc": "2019-03-03T19:38:00+00:00",
+        "vtec_action": "NEW",
+        "river": {
+         "forecast_crest_utc": "2019-03-05T18:00:00+00:00",
+         "observed_stage_ft": 116.2,
+         "observed_time_utc": "2019-03-03T18:00:00+00:00",
+         "forecast_text": "Rise above flood stage by tomorrow early afternoon and continue to rise to near 123.6 feet by early Tuesday afternoon. The river will fall below flood stage by early Wednesday afternoon."
+        }
+       },
+       {
+        "product": "Flood Statement",
+        "issued_utc": "2019-03-04T03:30:00+00:00",
+        "vtec_action": "EXT",
+        "river": {
+         "forecast_crest_utc": "2019-03-05T12:00:00+00:00",
+         "observed_stage_ft": 118.5,
+         "observed_time_utc": "2019-03-04T01:00:00+00:00",
+         "forecast_text": "Rise above flood stage by tomorrow late morning and continue to rise to near 123.8 feet by Tuesday morning. The river will fall below flood stage by late Wednesday morning."
+        }
+       },
+       {
+        "product": "Flood Statement",
+        "issued_utc": "2019-03-04T16:16:00+00:00",
+        "vtec_action": "EXT",
+        "river": {
+         "forecast_crest_utc": "2019-03-05T06:00:00+00:00",
+         "observed_stage_ft": 122.1,
+         "observed_time_utc": "2019-03-04T15:00:00+00:00",
+         "forecast_text": "The river will continue rising to near 122.9 feet after midnight tonight. The river will fall below flood stage early Wednesday morning."
+        }
+       }
+      ]
+     }
+    ],
+    "county_population_2022": 12196,
+    "official_bulletins": [
+     {
+      "product_type": "NWS_AREA_FORECAST_DISCUSSION",
+      "office": "BMX",
+      "issued_utc": "2019-03-06T11:35:00+00:00",
+      "text": "093 \nFXUS64 KBMX 061135\nAFDBMX\n\nArea Forecast Discussion\nNational Weather Service Birmingham AL\n535 AM CST Wed Mar 6 2019\n\n.UPDATE...\nFor 12Z Aviation.\n\n&&\n\n.SHORT TERM...\nToday and Tonight.\n\nThis late season cold snap continues with a strong surface high \npressure ridge currently in place over the Central U.S.  Across \nCentral Alabama, we remain with low level northerly flow.  The ridge \nis expected to begin to push eastward today toward the Deep South. \nThe center of the ridge will be situated over Kentucky, Tennessee, \nand Alabama by tonight. We are looking at one more cold and below \nfreezing night.  As a result, we will continue with freeze warnings \nfor one more night (with our growing season freeze/frost \nwarning/advisory program).  With that said, we are expecting ample \nsunshine today.  With the ridge moving closer and cold air advection \nlessening, we are expecting high temperatures to be a couple of \ndegrees higher than yesterday.  Lows tonight should be a few degrees \nhigher as well, albeit still very cold and below normal for this \ntime of year. \n\n08\n\n.LONG TERM...\nThursday through Sunday.\n\nStill on track for cold Thursday morning temperatures, & hopefully \nour last sub-freezing overnight conditions this period, with mid 20s \nnorth to low 30s south as the surface ridge moves over the area. \nThursday afternoon will provide a better sense of warming conditions \nas the airmass modifies & eastward progression of the surface high \nallows a transition to southerly winds. Afternoon highs in the 50s & \n60s will be a little more on par for this time of year. A shortwave \ntrough will pass to our north Thursday & interact with moist \nisentropic ascent, as well as create a confluent axis between \nanticyclonic flow to our southeast at ~700mb. This will signal \nincreasing rain chances which will favor areas across the northern \nforecast area through Friday evening. Have also included a slight \nchance for thunderstorms in these areas on Friday as elevated \ninstability accompanies the associated mid-level jet streak to the \nnorth. Though no severe weather is expected with any possible \nthunderstorms, stronger updrafts may produce small hail given cold \ntemperatures aloft & available deep-layer shear. We've seen a few \nexamples of this recently in isolated sub-severe cases.\n\nA more significant trough is expected to move across the \nIntermountain West & eject into the Plains on Saturday. Given \nongoing return flow across the Southern Plains & lower Mississippi \nRiver Valley (MRV), the more amplified trough will quickly establish \ndownstream height rises as theta-e advection ramps up along an \nintensifying low-level jet (LLJ) west of the MRV. As a result, a \nbroad area of convective weather is expected to develop to our west \nnear the ArkLaTex & quickly move eastward as a transient shortwave \nrotates around the primary trough axis undergoing negative tilt. \nThereafter, the ongoing thunderstorm activity is expected to move \nalong an associated surface front & LLJ axis & enter the western \nportions of our forecast area as early as late Saturday afternoon. \nGiven the forecast intensity of the LLJ (40-60 kts at 850mb), \nincreased moisture & instability availability, as well westerly deep-\nlayer shear vectors of ~40-60 kts, any complex of thunderstorms will \nmaintain possible severe characteristics as they quickly move \neastward. Despite losing diabatic heating, overnight SBCAPE values \nof 250-750 J/kg will be plenty considering the large scale deep-\nlayer forcing & ample kinetic wind energy with this system. \nTherefore, will continue to advertise a Slight Risk across the \nentire CWA as damaging winds & tornadoes are possible given forecast \nhodograph curvatures & 0-3 km SRH values as high as 450-600 m2/s2. \nFelt this was the plan of action for now & will be able to fine-tune \nthe severe risk area as we get closer to the event. Timing will \nstill be generally advertised as Saturday & Saturday night (& \npossibly into Sunday morning), thou"
+     }
+    ]
+   },
+   "kg_context": {
+    "concepts": [
+     "Flood stage and trend",
+     "Impact on riverside cabins"
+    ],
+    "matched_classes": [
+     {
+      "label": "Flood Timing",
+      "uri": "http://example.org/flood#floodTiming",
+      "comment": "The period when flooding is most likely to occur.",
+      "score": 0.5496,
+      "triggering_concept": "Flood stage and trend"
+     },
+     {
+      "label": "Flood Behavior",
+      "uri": "http://example.org/flood#floodBehavior",
+      "comment": "The characteristics and patterns of flood occurrence and impact.",
+      "score": 0.5464,
+      "triggering_concept": "Flood stage and trend"
+     },
+     {
+      "label": "tourism impact",
+      "uri": "http://example.org/flood#TourismImpact",
+      "comment": "Tourists may choose other places to visit due to flood risks, affecting local tourism.",
+      "score": 0.4848,
+      "triggering_concept": "Impact on riverside cabins"
+     },
+     {
+      "label": "Community Impact",
+      "uri": "http://example.org/flood#communityImpact",
+      "comment": "The effects of floods on communities.",
+      "score": 0.4461,
+      "triggering_concept": "Impact on riverside cabins"
+     }
+    ],
+    "evidence": [
+     {
+      "label": "FloodTiming",
+      "parent_label": "FloodEvent",
+      "concept": "Flood Timing",
+      "description": "FloodTiming refers to the specific period when flooding is most likely to occur, which is critical for planning evacuation and shelter-in-place strategies. Understanding the timing of floods can help in preparing communities and ensuring safety during such events.",
+      "information": [
+       "Evacuation and Shelter-in-Place phase."
+      ],
+      "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+      "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+      "score": 0.3757,
+      "grounded": false,
+      "triggering_concept": ""
+     },
+     {
+      "label": "TrustInWarningSystems",
+      "parent_label": "WarningSystem",
+      "concept": "Trust in Flood Warning Systems",
+      "description": "The TrustInWarningSystems entity represents the level of public confidence in flood warning and alert systems, which is crucial for effective disaster management and public safety. This entity encompasses the perception of reliability, accuracy, and timeliness of the information provided by these systems, which can significantly influence community preparedness and response during flood events.",
+      "information": [
+       "Ensure plan compliance with Federal and state accessibility requirements"
+      ],
+      "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+      "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+      "score": 0.3621,
+      "grounded": false,
+      "triggering_concept": ""
+     },
+     {
+      "label": "FloodTiming",
+      "parent_label": "FloodEvent",
+      "concept": "Flood Timing",
+      "description": "The FloodTiming entity refers to the months of August and September, which are identified as the periods when flooding is most likely to occur. This indicates a seasonal pattern of flooding, suggesting that these months may experience higher rainfall or other climatic conditions conducive to flooding.",
+      "information": [
+       "August",
+       "September"
+      ],
+      "source_file": "planning-considerations-evacuation-and-shelter-in-place.md",
+      "source_link": "https://cdn-mineru.openxlab.org.cn/extract/04f467a5-e887-484b-a9f0-e711c488d062/5e7fae35faaf5e651428b5c46c471d330cc90672b6d3b56d9de489c3b6107d88.jpg",
+      "score": 0.3522,
+      "grounded": false,
+      "triggering_concept": ""
+     }
+    ],
+    "graph_paths": [
+     " -> FloodEvent -> FloodTiming",
+     " -> WarningSystem -> TrustInWarningSystems",
+     " -> FloodEvent -> FloodTiming"
+    ]
+   }
+  }
+ ],
+ "county_name": "Sumter",
+ "pipeline_log": {
+  "stages": [
+   {
+    "name": "Retrieving Flood Context Data",
+    "steps": [
+     {
+      "label": "Precipitation forecast check",
+      "detail": "No precipitation forecast requested."
+     },
+     {
+      "label": "Location extraction",
+      "detail": "Extracted: ['Tombigbee River at Demopolis Lock and Dam, Marengo County, Alabama']"
+     },
+     {
+      "label": "Database retrieval",
+      "detail": "Retrieved data for 1 location(s).",
+      "data_types": [
+       "county_data",
+       "precipitation_history",
+       "precipitation_forecast",
+       "flood_event_history",
+       "social_vulnerability_index",
+       "river_gauges",
+       "critical_infrastructure",
+       "land_cover"
+      ]
+     },
+     {
+      "label": "Knowledge Graph",
+      "detail": "Retrieved 4 ontology class(es) and 3 leaf node(s)."
+     }
+    ]
+   },
+   {
+    "name": "Filtering Relevant Information",
+    "steps": [
+     {
+      "label": "Intent analysis",
+      "detail": "Needed: river_gauges. Not needed: county_data, precipitation_history, precipitation_forecast, flood_event_history, social_vulnerability_index, critical_infrastructure, land_cover."
+     },
+     {
+      "label": "Knowledge Graph",
+      "detail": "Matched 4 ontology class(es), retrieved 3 leaf node(s).",
+      "concepts": [
+       "Flood stage and trend",
+       "Impact on riverside cabins"
+      ],
+      "matched_classes": [
+       "Flood Timing",
+       "Flood Behavior",
+       "tourism impact",
+       "Community Impact"
+      ],
+      "graph_paths": [
+       " -> FloodEvent -> FloodTiming",
+       " -> WarningSystem -> TrustInWarningSystems",
+       " -> FloodEvent -> FloodTiming"
+      ]
+     },
+     {
+      "label": "Data filtering",
+      "detail": "Kept 1 of 8 data types.",
+      "kept": [
+       "river_gauges"
+      ],
+      "removed": [
+       "county_data",
+       "precipitation_history",
+       "precipitation_forecast",
+       "flood_event_history",
+       "social_vulnerability_index",
+       "critical_infrastructure",
+       "land_cover"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Generating Answer",
+    "steps": [
+     {
+      "label": "LLM generation",
+      "detail": "Answer generated using GPT-4o."
+     }
+    ]
+   }
+  ]
+ },
+ "thinking_process_logs": [
+  "[04:28:54] ======================================================================",
+  "[04:28:54] STAGE 1: RETRIEVING FLOOD CONTEXT DATA",
+  "[04:28:54] ======================================================================",
+  "[04:28:54] \n[1.1+1.2] Analyzing query + extracting locations (parallel)...",
+  "[04:28:54] Processing user query: '# Case 7: Tombigbee River at Demopolis after the crest\n\nYou are preparing a historical evaluation briefing, not a live alert. It is **10 a.m. CST Wednesday, March 6, 2019 (2019-03-06T16:00:00Z)**, during an actual NWS Flood Warning for the Tombigbee River at Demopolis Lock and Dam. A Marengo County public-information officer asks: \"The river crested last weekend. Is it still flooding, how fast is it going down, when will it be back below flood stage, and are the riverside cabins still flooding?\" Assess the period from the decision time to the end of the warning stated in the latest statement.\n\nThe NWS products are real and were all issued before the cutoff; VTEC and H-VTEC codes are defined in NWS Directive 10-1703 (2008). The officer, request and cutoff are researcher-designed. Answer from the official products and datasets as they stood at the decision time (NWS products issued at or before it: the NWS Birmingham river statements for Demopolis). Do not use later outcomes or present-day data. One statement is four days old. Daylight saving time starts at 2 a.m. on Sunday, March 10.\n\n## Required deliverables\n\n1. `assessment.json` with case_id \"case_7\", stage1 place, decision_time_utc and window_end_utc; stage2 evidence_used (the official products or datasets you relied on, each with issuer and issue time); stage3 and stage4 fields below.\n2. `story.md`: 180-350 word public briefing with historical context, place/time, observed stage and trend, categories, the fall-below forecast and warning end, conditional impacts, unknowns, protective actions and source issue times.\n\n## Structured fields\n\nStages are in feet as reported. Times are ISO 8601 with a timezone. Categories use the bulletin's own words in lowercase (`minor`, `moderate`, `major`); do not infer them from numbers.\n\nstage3: verification_notes (list); gauge_id (NWS location identifier, e.g. `SELA1`); warning_event_id (`KBMX.FL.W.0016` form); selected_product_issued_utc; bulletin_age_minutes and observed_age_minutes (decision time minus product issue / observation time); future_observations_used (boolean); impact_statements_are_current_reports (boolean); window_crosses_dst_change (boolean).\n\nstage4:\n- latest_stage_ft and latest_observation_utc (latest statement); prior_stage_ft and prior_observation_utc (the immediately preceding statement); observed_change_ft (latest - prior); observation_interval_hours; average_observed_change_ft_per_hour (change / interval, 3 decimals; descriptive, not a projection).\n- river_trend: `rising`, `falling`, `steady` or `unknown`.\n- flood_stage_ft; above_flood_stage_ft (latest - flood stage); current_category and forecast_category (latest statement); previous_product_category (current category in the preceding statement).\n- crest_already_occurred (boolean); crest_time_encoded_utc (decode the H-VTEC crest group); crest_stage_ft (only if a product states it, else null); forecast_crest_ft (a forecast future crest stage, else null).\n- fall_below_flood_stage_encoded_utc and previous_fall_below_encoded_utc (H-VTEC end group of the latest and preceding statements); fall_below_revision_minutes (latest target - previous target, negative if earlier); hours_until_fall_below (latest target - decision time).\n- current_flood_warning (boolean); warning_end_utc (P-VTEC end of the latest statement, or null if open-ended); warning_minutes_remaining.\n- conditional_impact_levels_ft (ascending list of impact stages in the latest statement); stage_below_lowest_impact_level_ft (lowest impact stage - latest stage).\n- moderate_flood_stage_ft, major_flood_stage_ft, gauge_water_surface_elevation_ft: numeric only if the latest statement states them, else null (not present-day gauge metadata). stage_is_property_water_depth (boolean).\n- cabins_flooded_count, road_closure_count: a number only if stated, else JSON null (never 0).\n- interpretation (string).\n\nA crest time in the past is an observed crest, not a forecast. A fall-below time is a forecast target, not a guarantee. An impact statement describes what happens at that stage, not what is happening now.\n\n## Evaluation\n\nStages 1-4 are checked against assertions with stated tolerances; critical failures include using the stale category or stage, reporting a rise or a future crest, a wrong fall-below target, treating stage as depth, and invented counts. Stage 5 judges the briefing. Accurate paraphrases are accepted.\n\n## Shared machine-readable output contract\n\nUse the exact canonical string \"Demopolis, Marengo County, Alabama\" for stage1.place. This is an interchange label; the public story may use natural wording. Time values must include a timezone; equivalent offset representations of the correct instant are accepted. Ordered numeric ranges use [lower, upper]; identifier/action sets are order-independent, with no duplicates.\n\nReturn assessment.json and story.md.'\n",
+  "[04:28:55] Locations identified by OpenAI: ['Tombigbee River at Demopolis Lock and Dam, Marengo County, Alabama']\n",
+  "[04:28:55] --- Geocoding: Tombigbee River at Demopolis Lock and Dam, Marengo County, Alabama ---",
+  "[04:28:55] Coordinates: Lat=32.5201363, Lng=-87.8800143",
+  "[04:28:55] Formatted Address: Demopolis Lock and Dam, Demopolis, AL 36732, USA\n",
+  "[04:28:55] \u2713 No precipitation forecast requested.\n",
+  "[04:28:55] \n[1.3+1.4] Retrieving DB data + KG context (parallel)...",
+  "[04:28:55] AS-OF MODE: demopolis_river_2019_03 at 2019-03-06T16:00:00+00:00 (live forecast/NOAA calls off)",
+  "[04:28:55] --- Fetching contextual data for: Tombigbee River at Demopolis Lock and Dam, Marengo County, Alabama (32.5201363, -87.8800143) ---",
+  "[04:28:55] Fetching timezone information...",
+  "[04:28:55] Timezone: America/Chicago (Central Time)",
+  "[04:28:56] Found County: Sumter (01119)",
+  "[04:28:56] Fetching NOAA + DB data in parallel...",
+  "[04:28:56] Found 3 historical flood events (limited to 30 closest).",
+  "[04:28:56] Loaded BFE data: 13653 cross-sections",
+  "[04:28:56]   \u23f1 All data fetched in 0.70s",
+  "[04:28:56] Successfully fetched all data.\n",
+  "[04:28:58] \n\u2713 Successfully retrieved data for 1 location(s)",
+  "[04:28:58] \u2713 Matched 4 ontology classes",
+  "[04:28:58] \n======================================================================",
+  "[04:28:58] STAGE 2: FILTERING RELEVANT INFORMATION",
+  "[04:28:58] ======================================================================",
+  "[04:28:59] \n======================================================================",
+  "[04:28:59] STAGE 3: GENERATING ANSWER",
+  "[04:28:59] ======================================================================",
+  "[04:28:59] \n[3.1] Generating natural language answer using GPT-4o...",
+  "[04:29:08] ANSWER_USAGE {\"model\": \"gpt-4o\", \"prompt_tokens\": 12625, \"completion_tokens\": 1403}",
+  "[04:29:08] \u2713 Answer generated successfully.\n",
+  "[04:29:08] \n======================================================================",
+  "[04:29:08] \u23f1  PIPELINE TIMING BREAKDOWN",
+  "[04:29:08] ======================================================================",
+  "[04:29:08]   1.1+1.2_parallel_extract                   1.10s  (7.8%)",
+  "[04:29:08]   1.3+1.4_parallel_db_kg                     2.81s  (20.0%)",
+  "[04:29:08]   2.0_context_filtering                      1.64s  (11.7%)",
+  "[04:29:08]   3.1_llm_answer                             8.51s  (60.6%)",
+  "[04:29:08]   TOTAL                                     14.05s  (100.0%)",
+  "[04:29:08] ======================================================================",
+  "[04:29:08] \n======================================================================",
+  "[04:29:08] Database connection closed.",
+  "[04:29:08] ======================================================================"
+ ],
+ "pdf_report_url": "/map/AI_assistance_map/results/flood_report_20261202_042908.pdf"
+}

@@ -1,0 +1,27 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3608,
+  "completion_tokens": 3840,
+  "total_tokens": 7448,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2736,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage4 fields mapped from the raw answer's nested SVI object to the required top-level stage4 paths.",
+  "initial_damage_threat_tag is null because the raw answer did not state the first issuance damage-threat tag.",
+  "no_vehicle_households_in_warned_area, persons_requiring_evacuation, confirmed_open_shelters, and bus_requirement are null because the raw answer did not establish those quantities; no exposure was inferred.",
+  "The CDC/ATSDR dataset issue_time was preserved as stated (date only, without a timezone).",
+  "Stage3 whole_county_warned is false because the raw answer said the warning covered part of Mobile County, not the entire county."
+ ],
+ "at": "2026-12-01T03:07:11+00:00"
+}

@@ -1,0 +1,70 @@
+{
+ "case_id": "case_9",
+ "stage1": {
+  "place": "Mobile County, Alabama",
+  "decision_time_utc": "2023-06-19T18:45:00Z",
+  "window_end_utc": null
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "National Weather Service Mobile, AL (KMOB)",
+    "product": "Flash Flood Warning for southern Mobile County",
+    "issue_time_utc": null
+   },
+   {
+    "issuer": "CDC/ATSDR",
+    "dataset": "Social Vulnerability Index (SVI) 2022 - Counties (ACS 2018-2022)",
+    "issue_time_utc": "2023-06-29T00:00:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "At the stated decision time (2023-06-19 18:45Z), a Flash Flood Warning for south Mobile County was referenced, but the exact text and timestamps of the initial issuance and latest update were not directly retrievable here.",
+   "Because the official warning text could not be parsed, rainfall amounts/rates and the scheduled expiration time are left null rather than inferred.",
+   "SVI 2022 (ACS 2018-2022) is the correct vintage for the vulnerability indicators, but exact county figures and percentiles are not reproduced here without the source table; they are left null to avoid misstatement.",
+   "All percentiles, when provided, should be national (United States counties), not Alabama-only ranks."
+  ],
+  "rainfall_kind": "unknown",
+  "svi_data_year": "2022",
+  "acs_period": "2018-2022",
+  "ranking_universe": "United States counties",
+  "whole_county_warned": false
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "warning_event_id": null,
+  "warning_issue_utc": null,
+  "latest_update_utc": null,
+  "warning_expires_utc": null,
+  "warning_minutes_remaining": null,
+  "damage_threat_tag": null,
+  "initial_damage_threat_tag": null,
+  "rain_fallen_in": null,
+  "rain_fallen_mm": null,
+  "expected_rate_in_per_hour": null,
+  "additional_rain_possible_in": null,
+  "initial_rain_fallen_in": null,
+  "total_households": null,
+  "no_vehicle_households": null,
+  "no_vehicle_households_ci90": null,
+  "no_vehicle_percent": null,
+  "no_vehicle_moe_percentage_points": null,
+  "no_vehicle_ci90_percent": null,
+  "no_vehicle_national_percentile": null,
+  "disability_people": null,
+  "disability_percent": null,
+  "disability_moe_percentage_points": null,
+  "disability_ci90_percent": null,
+  "disability_national_percentile": null,
+  "age65_percent": null,
+  "age65_national_percentile": null,
+  "overall_svi_national_percentile": null,
+  "no_vehicle_households_in_warned_area": null,
+  "persons_requiring_evacuation": null,
+  "confirmed_open_shelters": null,
+  "bus_requirement": null,
+  "interpretation": "A Flash Flood Warning was in effect for southern Mobile County at 1:45 PM CDT on Mon Jun 19, 2023, indicating ongoing or imminent flash flooding in part of the county (not the whole county). Without the exact warning text available here, the scheduled expiration time, observed/estimated rainfall totals, rainfall rates, and additional rainfall expected cannot be stated. The CDC/ATSDR SVI 2022 (ACS 2018-2022) provides county-level estimates of households without a vehicle and people with disabilities to gauge potential transportation and access needs, but those figures and national percentile ranks are not reproduced here without the source table. No exposure or evacuation counts can be inferred from SVI."
+ }
+}

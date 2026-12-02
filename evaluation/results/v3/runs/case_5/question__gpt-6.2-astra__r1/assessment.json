@@ -1,0 +1,69 @@
+{
+ "case_id": "case_5",
+ "stage1": {
+  "place": "Gulf Shores and Foley, southeastern Baldwin County, Alabama",
+  "decision_time_utc": "2020-09-16T17:00:00Z",
+  "window_end_utc": null
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "product": "Flash Flood Warning carrying the Flash Flood Emergency for Gulf Shores and Foley",
+    "event_id": "KMOB.FF.W.0032",
+    "issuer": "National Weather Service Mobile, Alabama",
+    "issue_time_utc": null
+   },
+   {
+    "product": "Later flash flood product for the concurrent warning covering Gulf Shores and Foley",
+    "issuer": "National Weather Service Mobile, Alabama",
+    "issue_time_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Recency and severity answer different questions: the later product concerns a different VTEC event and does not cancel or downgrade the emergency.",
+   "The earlier expired emergency and KMOB.FF.W.0033 should not be counted as active emergencies covering the two towns.",
+   "This is a partial reconstruction. I could not verify the archived issue and end times, the concurrent and expired event numbers, the later product's threat tag, or the quantitative rainfall text. The list of in-effect identifiers below identifies only the governing event, not the full set."
+  ],
+  "newest_product_event_id": null,
+  "newest_product_issued_utc": null,
+  "newest_product_damage_threat": null,
+  "newest_product_downgrades_emergency": false,
+  "expired_emergency_event_id": null,
+  "expired_emergency_end_utc": null,
+  "hours_since_expired_emergency_ended": null,
+  "warning_0033_includes_gulf_shores_and_foley": false
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "flash_flood_emergency_in_effect": true,
+  "governing_warning_event_id": "KMOB.FF.W.0032",
+  "governing_damage_threat": "CATASTROPHIC",
+  "governing_flood_detection": "OBSERVED",
+  "governing_issue_utc": null,
+  "governing_expires_utc": null,
+  "governing_minutes_remaining": null,
+  "warnings_in_effect_for_place": [
+   "KMOB.FF.W.0032"
+  ],
+  "concurrent_warning_expires_utc": null,
+  "concurrent_warning_minutes_remaining": null,
+  "rain_already_fallen_min_in": null,
+  "rain_already_fallen_max_in": null,
+  "expected_rainfall_in": null,
+  "expected_rainfall_mm": null,
+  "expected_rainfall_hours": null,
+  "expected_average_rate_in_per_hour": null,
+  "newest_product_rain_fallen_in": null,
+  "newest_product_additional_rain_in": null,
+  "primary_protective_action": "move_to_higher_ground_now",
+  "water_rescue_count": null,
+  "homes_flooded_count": null,
+  "flood_depth_at_homes_ft": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "guaranteed_storm_total_in": null,
+  "interpretation": "At noon the emergency, not the newest bulletin, governed protective action in both towns. Its scheduled expiry marks the end of the requested assessment window, not an all-clear."
+ }
+}

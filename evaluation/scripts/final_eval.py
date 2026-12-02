@@ -57,7 +57,8 @@ ADAPTER_EFFORT = "medium"
 NRUNS = int(os.getenv("EVAL_RUNS", "2"))
 if V2:
     MODELS = os.getenv("EVAL_MODELS", "gpt-5.6-sol,gpt-5.6-luna").split(",")
-    TIER = {"gpt-5.6-sol": "frontier", "gpt-5.6-terra": "mid", "gpt-5.6-luna": "cheap", **TIER}
+    TIER = {"gpt-5.6-sol": "frontier", "gpt-5.6-terra": "mid", "gpt-5.6-luna": "cheap", "gpt-5": "mid",
+            "gpt-6.2-astra": "frontier", "gpt-6.2-sol": "mid", **TIER}
 
 
 def systems():
@@ -252,8 +253,9 @@ def story_of(case, name):
     if SYS[name]["kind"] == "flai":
         s = open(os.path.join(o, "answer.md")).read()
         # the story.md section: from a heading naming story.md to the next heading naming another output file
-        m = re.search(r"^#{1,4} [`*]*story(?:\.md| md)[`*]*\s*$(.+?)(?=^#{1,4} [`*]*(?:assessment\.json|visual_plan\.json|claims\.json|"
-                      r"infographic\.\w+|alt_text\.txt|run_metadata\.json)|\Z)", s, re.M | re.S | re.I)
+        # the heading may be a markdown heading or a bare "story.md" line (gpt-5 writes the latter)
+        m = re.search(r"^(?:#{1,4} )?[`*]*story(?:\.md| md)[`*]*:?\s*$(.+?)(?=^(?:#{1,4} )?[`*]*(?:assessment\.json|visual_plan\.json|claims\.json|"
+                      r"infographic\.\w+|alt_text\.txt|run_metadata\.json)[`*]*:?\s*$|\Z)", s, re.M | re.S | re.I)
         if m:
             s = m.group(1).strip().strip("`").strip()
             if s.startswith("markdown"):

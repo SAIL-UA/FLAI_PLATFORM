@@ -1,0 +1,29 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 2726,
+  "completion_tokens": 3158,
+  "total_tokens": 5884,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2046,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1 fields were copied from the task; stage1.place uses the canonical interchange label required by the prompt.",
+  "stage2.evidence_used contains only the product explicitly relied on in the raw answer: NWS BMX FFS 2021-10-07T00:59Z.",
+  "stage3.current_source_id maps directly to the raw answer's current_source_id; superseded_source_ids and expired_source_ids are empty because the raw answer did not verify exact timestamped IDs for those products.",
+  "warning_issue_utc is null because the raw answer did not state the original warning issue time.",
+  "damage_threat, flood_detection, current_rain_estimated_in/mm, additional_rain_possible_in/mm, initial_additional_rain_possible_in, and change fields are null because the raw answer explicitly said those values could not be verified.",
+  "expired_warning_event_id, expired_warning_age_hours, and watch_expires_utc are null because the raw answer said those could not be established.",
+  "people_exposed, building_flood_depth_ft, river_crest_ft, confirmed_open_shelters, verified_safe_routes, and guaranteed_point_storm_total_in are null because the raw answer gave no supported values."
+ ],
+ "at": "2026-12-02T05:02:17+00:00"
+}

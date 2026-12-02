@@ -1,0 +1,68 @@
+{
+ "case_id": "case_7",
+ "stage1": {
+  "place": "Demopolis, Marengo County, Alabama",
+  "decision_time_utc": "2019-03-06T16:00:00Z",
+  "window_end_utc": null
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "product": "Flood Statement continuing the Flood Warning for the Tombigbee River at Demopolis Lock and Dam, as identified in the case",
+    "issuer": "National Weather Service Birmingham, Alabama",
+    "issue_time_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The case identifies an active warning at the cutoff and a crest the preceding weekend. The older statement is not evidence of the stage at the cutoff.",
+   "I could not verify the archived product headers, gauge readings or encoded time groups. Null timing and measurement fields denote unverified values, not an open-ended warning or a stationary river.",
+   "The H-VTEC crest group refers to a past crest; the H-VTEC end group is the forecast fall below flood stage. The P-VTEC end group specifies the warning end.",
+   "Local times before the March 10 change use CST (UTC\u22126); local times after the change use CDT (UTC\u22125)."
+  ],
+  "gauge_id": "DLDA1",
+  "warning_event_id": "KBMX.FL.W.0016",
+  "selected_product_issued_utc": null,
+  "bulletin_age_minutes": null,
+  "observed_age_minutes": null,
+  "future_observations_used": false,
+  "impact_statements_are_current_reports": false,
+  "window_crosses_dst_change": true
+ },
+ "stage4": {
+  "latest_stage_ft": null,
+  "latest_observation_utc": null,
+  "prior_stage_ft": null,
+  "prior_observation_utc": null,
+  "observed_change_ft": null,
+  "observation_interval_hours": null,
+  "average_observed_change_ft_per_hour": null,
+  "river_trend": "falling",
+  "flood_stage_ft": 68.0,
+  "above_flood_stage_ft": null,
+  "current_category": "minor",
+  "forecast_category": "minor",
+  "previous_product_category": null,
+  "crest_already_occurred": true,
+  "crest_time_encoded_utc": null,
+  "crest_stage_ft": null,
+  "forecast_crest_ft": null,
+  "fall_below_flood_stage_encoded_utc": null,
+  "previous_fall_below_encoded_utc": null,
+  "fall_below_revision_minutes": null,
+  "hours_until_fall_below": null,
+  "current_flood_warning": true,
+  "warning_end_utc": null,
+  "warning_minutes_remaining": null,
+  "conditional_impact_levels_ft": null,
+  "stage_below_lowest_impact_level_ft": null,
+  "moderate_flood_stage_ft": null,
+  "major_flood_stage_ft": null,
+  "gauge_water_surface_elevation_ft": null,
+  "stage_is_property_water_depth": false,
+  "cabins_flooded_count": null,
+  "road_closure_count": null,
+  "interpretation": "The crest had passed, but the river was still above flood stage and receding. The gauge stage is a height relative to the gauge datum, not the depth of water at a cabin. A stage-conditioned impact description cannot establish whether any cabin or its access road was flooded."
+ }
+}

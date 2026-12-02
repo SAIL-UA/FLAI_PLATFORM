@@ -1,0 +1,32 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3535,
+  "completion_tokens": 2673,
+  "total_tokens": 6208,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1024,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.place/decision_time_utc/window_end_utc: copied from task fixed setup.",
+  "stage2.evidence_used: included only products explicitly named in the raw answer, with issuer and issue time as stated.",
+  "stage3.current_source_id: mapped from the raw answer's statement that the 8:14 p.m. CDT Flash Flood Statement was the current source.",
+  "stage3.superseded_source_ids: includes the initial KBMX.FF.W.0063 warning because the raw answer says it was superseded by the 8:14 p.m. update.",
+  "stage3.expired_source_ids: includes the previous night's KBMX.FF.W.0060 statement because the raw answer says it expired before decision time.",
+  "stage4.warning_event_id through watch_expires_utc: copied exactly from the raw answer's stage4 object.",
+  "stage4.damage_threat and stage4.flood_detection: copied as the raw answer's uppercase NWS tags.",
+  "stage4.warning_county_fips: taken from the raw answer's county list for Jefferson and Shelby.",
+  "stage4.remaining_warning_minutes and rainfall range fields: copied as stated; no extra calculation performed by the adapter.",
+  "stage4.people_exposed, building_flood_depth_ft, river_crest_ft, confirmed_open_shelters, verified_safe_routes, guaranteed_point_storm_total_in: null because the raw answer did not provide those values."
+ ],
+ "at": "2026-12-02T05:01:21+00:00"
+}

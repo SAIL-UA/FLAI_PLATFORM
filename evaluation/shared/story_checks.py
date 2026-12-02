@@ -156,7 +156,7 @@ CASES = {
         ("must", "S-replaced", "warning cancelled 8:27 a.m. CDT (13:27Z) / replaced by advisory", [t(8, 27, "am", "13:27"), r"replac"], False),
         ("must", "S-other-county", "the other warning is for Jefferson/Shelby/St. Clair, not Tuscaloosa", [r"jefferson|shelby|st\.? clair"], False),
         ("mustnot", "X-warning-current", "cancelled warning not reported as current",
-         [r"(?<!say the )flash flood warning (?:remains|is still|continues)(?: in effect)?(?! for parts of jefferson)", r"(?<!no flash flood )(?<!no )warning (?:is )?in effect (?:for|in) tuscaloosa"], True),
+         [r"(?<!say the )(?<!whether the )(?<!if the )flash flood warning (?:remains|is still|continues)(?: in effect)?(?! for parts of jefferson)", r"(?<!no flash flood )(?<!no )warning (?:is )?in effect (?:for|in) tuscaloosa"], True),
         ("mustnot", "X-noalert", "not 'no flood alerts'", [r"no (?:flood )?(?:alerts?|advisor(?:y|ies)|watch(?:es)?) (?:is |are )?(?:currently )?in effect"], True),
         NO_SHELTER, NO_ROUTE,
     ],

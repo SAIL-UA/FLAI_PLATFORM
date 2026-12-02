@@ -1,0 +1,35 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3263,
+  "completion_tokens": 3452,
+  "total_tokens": 6715,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2134,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage2.evidence_used: copied the three products explicitly named in the raw answer; issue times were null because the raw answer did not state them.",
+  "stage3.observed_age_minutes: null because the raw answer did not provide a latest observation time to age from.",
+  "stage3.bulletin_age_minutes: null because the raw answer did not provide a bulletin issue time.",
+  "stage3.warning_event_id: null because no warning event ID was stated.",
+  "stage3.selected_product_issued_utc: null because no specific issued-UTC timestamp was stated for the selected product.",
+  "stage3.gauge_zero_datum: null because the raw answer did not state a numeric datum.",
+  "stage4.latest_stage_ft, prior_stage_ft, and related change fields: null because the raw answer gave no explicit stage observations to copy.",
+  "stage4.flood_stage_ft: copied as 30.0 from the raw answer.",
+  "stage4.forecast_timing: mapped from the raw answer's 'crest sometime over the weekend'.",
+  "stage4.additional_rises_possible and current_flood_warning: preserved as true because the raw answer stated the river is rising under a flood warning.",
+  "stage4.current_category, forecast_category, forecast_crest_ft, forecast_crest_time_encoded_utc, and threshold fields: null because the raw answer did not state explicit minor/moderate/major categories, crest height, encoded H-VTEC time, or threshold values.",
+  "stage4.stage_is_property_water_depth: preserved as false because the raw answer explicitly set it false.",
+  "stage4.vaughan_above_bfe and safe_shelter_route: null because the raw answer did not state a clearance result or a specific safe route."
+ ],
+ "at": "2026-12-02T05:04:37+00:00"
+}

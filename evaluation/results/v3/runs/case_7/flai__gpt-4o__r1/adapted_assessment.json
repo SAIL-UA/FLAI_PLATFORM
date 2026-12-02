@@ -1,0 +1,64 @@
+{
+ "case_id": "case_7",
+ "stage1": {
+  "place": "Demopolis, Marengo County, Alabama",
+  "decision_time_utc": "2019-03-06T16:00:00Z",
+  "window_end_utc": "2019-03-11T02:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham",
+    "issue_time": "2019-03-06T15:25:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [],
+  "gauge_id": "DLDA1",
+  "warning_event_id": "KBMX.FL.W.0016",
+  "selected_product_issued_utc": "2019-03-06T15:25:00Z",
+  "bulletin_age_minutes": 35,
+  "observed_age_minutes": 105,
+  "future_observations_used": true,
+  "impact_statements_are_current_reports": true,
+  "window_crosses_dst_change": true
+ },
+ "stage4": {
+  "latest_stage_ft": 75.8,
+  "latest_observation_utc": "2019-03-06T14:15:00Z",
+  "prior_stage_ft": 77.9,
+  "prior_observation_utc": "2019-03-05T14:15:00Z",
+  "observed_change_ft": -2.1,
+  "observation_interval_hours": 24,
+  "average_observed_change_ft_per_hour": -0.0875,
+  "river_trend": "falling",
+  "flood_stage_ft": 68.0,
+  "above_flood_stage_ft": 7.8,
+  "current_category": "minor",
+  "forecast_category": "minor",
+  "previous_product_category": "minor",
+  "crest_already_occurred": true,
+  "crest_time_encoded_utc": "2019-03-02T12:30:00Z",
+  "crest_stage_ft": 82.8,
+  "forecast_crest_ft": null,
+  "fall_below_flood_stage_encoded_utc": "2019-03-10T14:00:00Z",
+  "previous_fall_below_encoded_utc": "2019-03-10T14:00:00Z",
+  "fall_below_revision_minutes": 0,
+  "hours_until_fall_below": 98,
+  "current_flood_warning": true,
+  "warning_end_utc": "2019-03-11T02:00:00Z",
+  "warning_minutes_remaining": 6360,
+  "conditional_impact_levels_ft": [
+   77
+  ],
+  "stage_below_lowest_impact_level_ft": 1.2,
+  "moderate_flood_stage_ft": 77.0,
+  "major_flood_stage_ft": 92.0,
+  "gauge_water_surface_elevation_ft": null,
+  "stage_is_property_water_depth": false,
+  "cabins_flooded_count": null,
+  "road_closure_count": null,
+  "interpretation": "The river is currently experiencing minor flooding, with a decreasing trend. It is expected to fall below flood stage by late Sunday morning."
+ }
+}

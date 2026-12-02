@@ -1,0 +1,30 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3903,
+  "completion_tokens": 2655,
+  "total_tokens": 6558,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1115,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage2.evidence_used: copied the four products/datasets explicitly named in the raw answer; omitted nothing mentioned there.",
+  "stage3.forecast_current: true because the raw answer says the latest pre-cutoff statement was selected.",
+  "stage3.observed_age_minutes: 120, stage3.bulletin_age_minutes: 32, stage3.future_observations_used: 0 were stated directly in the raw answer.",
+  "stage3.gauge_zero_datum: null because the raw answer says the historical gauge-zero elevation and datum tie are not supplied.",
+  "stage3.impact_statements_are_current_reports: false because the raw answer says the impact levels are conditional, not current inundation reports.",
+  "stage4.latest/prior stage fields and timing values were copied exactly from the raw answer.",
+  "stage4.current_category and stage4.forecast_category map to the explicit words 'minor' and 'moderate' in the raw answer.",
+  "stage4.actual_crest_time_utc, warning_end_utc, moderate_flood_stage_ft, major_flood_stage_ft, gauge_water_surface_elevation_ft, houses_at_risk_count, vaughan_above_bfe, and safe_shelter_route are null because the raw answer does not state those values."
+ ],
+ "at": "2026-12-02T05:05:27+00:00"
+}

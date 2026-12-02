@@ -1,0 +1,27 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3124,
+  "completion_tokens": 1448,
+  "total_tokens": 4572,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 512,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage2.evidence_used: copied the two NWS Birmingham product issue times explicitly cited in the raw answer.",
+  "stage3.verification_notes: copied as an empty list because the raw answer provided no verification notes.",
+  "stage4.forecast_crest_ft: null because the raw answer did not state a forecast future crest stage.",
+  "stage4.moderate_flood_stage_ft / major_flood_stage_ft / gauge_water_surface_elevation_ft: null because the raw answer did not state these values.",
+  "stage4.cabins_flooded_count / road_closure_count: null because the raw answer did not state any counts."
+ ],
+ "at": "2026-12-02T05:11:54+00:00"
+}

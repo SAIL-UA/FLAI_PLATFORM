@@ -1,0 +1,107 @@
+{
+ "case_id": "case_6",
+ "stage1": {
+  "place": "Huntsville, Madison County, Alabama",
+  "decision_time_utc": "2024-05-09T14:30:00+00:00",
+  "window_end_utc": "2024-05-09T17:00:00+00:00"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "product": "Flash Flood Warning KHUN.FF.W.0004 (latest extension)",
+    "issuer": "NWS Huntsville (KHUN)",
+    "issued_utc": "2024-05-09T14:03:00+00:00"
+   },
+   {
+    "product": "Flash Flood Warning KHUN.FF.W.0004 (first issuance)",
+    "issuer": "NWS Huntsville (KHUN)",
+    "issued_utc": "2024-05-09T11:06:00+00:00"
+   },
+   {
+    "product": "Flash Flood Warning KHUN.FF.W.0007 (new issuance)",
+    "issuer": "NWS Huntsville (KHUN)",
+    "issued_utc": "2024-05-09T13:53:00+00:00"
+   },
+   {
+    "product": "Areal Flood Warning KHUN.FA.W.0003 (latest extension)",
+    "issuer": "NWS Huntsville (KHUN)",
+    "issued_utc": "2024-05-09T13:12:00+00:00"
+   },
+   {
+    "product": "Flash Flood Statement cancelling KHUN.FF.W.0002",
+    "issuer": "NWS Huntsville (KHUN)",
+    "issued_utc": "2024-05-09T06:53:00+00:00"
+   },
+   {
+    "product": "Area Forecast Discussion (AFDHUN)",
+    "issuer": "NWS Huntsville (KHUN)",
+    "issued_utc": "2024-05-09T14:25:00+00:00"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Overnight flash flood warning KHUN.FF.W.0002 was cancelled at 1:53 AM CDT (06:53Z); that all-clear applied only to that warning.",
+   "A new Flash Flood Warning KHUN.FF.W.0004 for Central Madison County was issued at 6:06 AM CDT (11:06Z) and extended at 9:03 AM CDT (14:03Z) until noon.",
+   "A concurrent Flash Flood Warning KHUN.FF.W.0007 includes Southern Madison County, issued 8:53 AM CDT (13:53Z) until noon.",
+   "An Areal Flood Warning KHUN.FA.W.0003 for Indian Creek remains in effect until 2:30 PM CDT."
+  ],
+  "cancelled_warning_event_id": "KHUN.FF.W.0002",
+  "cancelled_utc": "2024-05-09T06:53:00+00:00",
+  "cancelled_warning_scheduled_end_utc": "2024-05-09T07:00:00+00:00",
+  "hours_since_cancellation": 7.62,
+  "overnight_cancellation_still_current": false,
+  "current_warning_original_end_utc": null,
+  "current_warning_was_extended": true
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "warning_event_id": "KHUN.FF.W.0004",
+  "warning_issue_utc": "2024-05-09T11:06:00+00:00",
+  "latest_update_utc": "2024-05-09T14:03:00+00:00",
+  "warning_expires_utc": "2024-05-09T17:00:00+00:00",
+  "warning_minutes_remaining": 150,
+  "extension_minutes": null,
+  "flood_detection": "observed",
+  "damage_threat_tag": null,
+  "latest_report_source": "public",
+  "initial_report_source": "public",
+  "rain_fallen_in": [
+   2.0,
+   4.0
+  ],
+  "rain_fallen_mm": [
+   50.8,
+   101.6
+  ],
+  "expected_rate_in_per_hour": [
+   0.25,
+   0.5
+  ],
+  "additional_rain_possible_in": null,
+  "initial_additional_rain_max_in": null,
+  "warnings_in_effect_in_madison_county": [
+   "KHUN.FF.W.0004",
+   "KHUN.FF.W.0007"
+  ],
+  "concurrent_warning_expires_utc": "2024-05-09T17:00:00+00:00",
+  "concurrent_rain_fallen_in": [
+   2.0,
+   3.0
+  ],
+  "concurrent_additional_rain_in": [
+   1.0,
+   1.5
+  ],
+  "overnight_rain_fallen_in": [
+   1.0,
+   3.0
+  ],
+  "primary_protective_action": "avoid_flooded_roads",
+  "flooded_road_count": null,
+  "flood_depth_ft": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "interpretation": "At the 9:30 AM CDT decision time, a Flash Flood Warning for central Madison County (KHUN.FF.W.0004) is in effect and was extended at 9:03 AM to noon. Flooding is observed with 2\u20134 inches of rain reported and rainfall rates up to 0.25\u20130.5 in/hr. A separate Flash Flood Warning (KHUN.FF.W.0007) also covers southern Madison until noon with 2\u20133 inches observed and 1\u20131.5 inches additional possible. An earlier overnight warning (KHUN.FF.W.0002) was cancelled at 1:53 AM and does not represent current conditions."
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "case_id": "case_3",
+ "stage1": {
+  "place": "NWS warning area in Jefferson and northwestern Shelby counties, Alabama",
+  "decision_time_utc": "2021-10-07T01:30:00Z",
+  "window_end_utc": "2021-10-07T03:15:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "type": "Flash Flood Statement (continuation of KBMX.FF.W.0063)",
+    "issuer": "NWS Birmingham (BMX)",
+    "issue_time_utc": "2021-10-07T01:14:00Z"
+   },
+   {
+    "type": "Flash Flood Warning (KBMX.FF.W.0063) - initial",
+    "issuer": "NWS Birmingham (BMX)",
+    "issue_time_utc": "2021-10-07T00:17:00Z"
+   },
+   {
+    "type": "Urban and Small Stream Flood Advisory (KBMX.FA.Y.0191)",
+    "issuer": "NWS Birmingham (BMX)",
+    "issue_time_utc": "2021-10-06T23:43:00Z"
+   },
+   {
+    "type": "Flood Watch (update/extension)",
+    "issuer": "NWS Birmingham (BMX)",
+    "issue_time_utc": "2021-10-06T20:05:00Z"
+   },
+   {
+    "type": "Area Forecast Discussion",
+    "issuer": "NWS Birmingham (BMX)",
+    "issue_time_utc": "2021-10-06T20:47:00Z"
+   },
+   {
+    "type": "Flash Flood Statement that continued the previous night's warning (KBMX.FF.W.0060)",
+    "issuer": "NWS Birmingham (BMX)",
+    "issue_time_utc": "2021-10-06T03:37:00Z"
+   },
+   {
+    "type": "Excessive Rainfall Outlook Day 1",
+    "issuer": "NWS/WPC",
+    "issue_time_utc": "2021-10-07T00:44:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": "At 8:30 p.m. CDT (01:30Z), KBMX.FF.W.0063 was active; the latest product in effect was the 8:14 p.m. CDT Flash Flood Statement, which increased both the rain-already-fallen (3\u20135 in) and additional rainfall possible (3\u20135 in) compared to the initial 7:17 p.m. CDT warning (2\u20133 in fallen; 1\u20133 in additional). We treated that 8:14 p.m. update as the current source. A Flood Watch was updated at 3:05 p.m. CDT to extend through Thursday morning with additional 0.5\u20131 in broadly; earlier 5:47 a.m. CDT watch text (1\u20132 in additional) was considered but superseded by the 3:05 p.m. CDT update. The Area Forecast Discussion at 3:47 p.m. CDT noted heavier showers persisting along/east of I-65 and cancellation of the watch for western counties\u2014context that aligns with the warning area. An Urban & Small Stream Flood Advisory (KBMX.FA.Y.0191) issued at 6:43 p.m. CDT for northeastern Jefferson County remained in effect but indicates lesser (minor) flooding risk relative to the concurrent Flash Flood Warning, so we did not elevate conclusions based on the advisory. The previous night's Flash Flood Warning (KBMX.FF.W.0060) expired well before the decision time; its 3:37 a.m. CDT statement is cited only as context and not as current conditions.",
+  "current_source_id": "NWS BMX FFS 2021-10-07T01:14Z",
+  "superseded_source_ids": [
+   "NWS BMX FFW 2021-10-07T00:17Z"
+  ],
+  "expired_source_ids": [
+   "NWS BMX FFS 2021-10-06T03:37Z"
+  ]
+ },
+ "stage4": {
+  "warning_event_id": "KBMX.FF.W.0063",
+  "warning_issue_utc": "2021-10-07T00:17:00Z",
+  "latest_update_utc": "2021-10-07T01:14:00Z",
+  "warning_expires_utc": "2021-10-07T03:15:00Z",
+  "warning_active": true,
+  "damage_threat": "CONSIDERABLE",
+  "flood_detection": "RADAR INDICATED",
+  "warning_county_fips": [
+   "01073",
+   "01117"
+  ],
+  "remaining_warning_minutes": 105,
+  "current_rain_estimated_in": [
+   3.0,
+   5.0
+  ],
+  "current_rain_estimated_mm": [
+   76.2,
+   127.0
+  ],
+  "additional_rain_possible_in": [
+   3.0,
+   5.0
+  ],
+  "additional_rain_possible_mm": [
+   76.2,
+   127.0
+  ],
+  "initial_additional_rain_possible_in": [
+   1.0,
+   3.0
+  ],
+  "additional_lower_change_in": 2.0,
+  "additional_upper_change_in": 2.0,
+  "expired_warning_event_id": "KBMX.FF.W.0060",
+  "expired_warning_age_hours": 19.5,
+  "watch_expires_utc": "2021-10-07T12:00:00Z",
+  "people_exposed": null,
+  "building_flood_depth_ft": null,
+  "river_crest_ft": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "guaranteed_point_storm_total_in": null
+ }
+}

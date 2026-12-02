@@ -1,0 +1,7 @@
+As of 8:30 p.m. CDT on October 6, 2021, Jefferson County, Alabama, is under a Flash Flood Warning due to significant rainfall. The warning, issued by the National Weather Service, remains in effect until 10:15 p.m. CDT. Radar indicates that between 3 and 5 inches of rain have already fallen, with an additional 3 to 5 inches possible. This poses a considerable threat of flash flooding, particularly in urban areas like Birmingham and Hoover, where drainage systems may be overwhelmed.
+
+The Flash Flood Watch, which covers much of Central Alabama, remains in effect through Thursday morning. This watch highlights the potential for additional rainfall of 0.5 to 1 inch, which could exacerbate existing flooding conditions. The Excessive Rainfall Outlook categorizes the risk as "Slight" for a significant portion of Jefferson County, indicating a 15% chance of excessive rainfall leading to flash flooding.
+
+Residents in the warned area should take immediate precautions. It is crucial to avoid driving through flooded roads, as most flood-related deaths occur in vehicles. Move to higher ground if necessary and be especially cautious at night when flood dangers are harder to recognize. Stay informed through local media and be prepared to take action to protect life and property.
+
+The latest update from the NWS was issued at 8:14 p.m. CDT, and residents should check for further updates as the situation develops.

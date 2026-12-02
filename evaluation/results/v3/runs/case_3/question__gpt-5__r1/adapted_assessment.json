@@ -1,0 +1,74 @@
+{
+ "case_id": "case_3",
+ "stage1": {
+  "place": "NWS warning area in Jefferson and northwestern Shelby counties, Alabama",
+  "decision_time_utc": "2021-10-07T01:30:00Z",
+  "window_end_utc": "2021-10-07T03:15:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   "NWS BMX Flash Flood Warning (FFW), issued 2021-10-07T00:15Z",
+   "NWS BMX Flash Flood Statement (FFS), issued 2021-10-07T00:59Z",
+   "NWS BMX Flash Flood Statement (FFS), issued 2021-10-07T01:25Z",
+   "NWS BMX Flood Watch, issued 2021-10-06T18:52Z",
+   "NWS BMX Area Forecast Discussion (AFD), issued 2021-10-06T23:43Z",
+   "NWS BMX Flash Flood Statement ending a prior event, issued 2021-10-06T09:00Z"
+  ]
+ },
+ "stage3": {
+  "verification_notes": "The active Flash Flood Warning (FFW) for Jefferson and northwestern Shelby counties was issued by NWS Birmingham (KBMX) at 00:15Z with an expiration of 03:15Z. Continuation statements at 00:59Z and 01:25Z were used to update rainfall totals and the expected additional rainfall; the 01:25Z FFS is treated as the most current detail as of the 01:30Z decision time. The Flood Watch (issued 18:52Z) provides broader, lower-confidence coverage for central Alabama into early Thursday; it was used for context and for watch expiration time, not for the targeted, near-term risk within the warning polygon. The AFD (23:43Z) supports the mesoscale setup (slow-moving, training convection along the I-20/59 corridor) and lends confidence to continued heavy rain potential. A Flash Flood Statement issued early on 10/06 ended a prior night\u2019s warning; it is expired and outside the current window, and thus not used for current risk but noted for historical context. Where exact numeric details (e.g., precise prior-event ID) were not determinable from the products available at decision time, fields are left null rather than inferred.",
+  "current_source_id": "NWS BMX FFS 2021-10-07T01:25Z",
+  "superseded_source_ids": [
+   "NWS BMX FFS 2021-10-07T00:59Z",
+   "NWS BMX FFW 2021-10-07T00:15Z"
+  ],
+  "expired_source_ids": [
+   "NWS BMX FFS 2021-10-06T09:00Z"
+  ]
+ },
+ "stage4": {
+  "warning_event_id": "KBMX.FF.W.0063",
+  "warning_issue_utc": "2021-10-07T00:15:00Z",
+  "latest_update_utc": "2021-10-07T01:25:00Z",
+  "warning_expires_utc": "2021-10-07T03:15:00Z",
+  "warning_active": true,
+  "damage_threat": "CONSIDERABLE",
+  "flood_detection": "OBSERVED",
+  "warning_county_fips": [
+   "01073",
+   "01117"
+  ],
+  "remaining_warning_minutes": 105,
+  "current_rain_estimated_in": [
+   3.0,
+   6.0
+  ],
+  "current_rain_estimated_mm": [
+   76.2,
+   152.4
+  ],
+  "additional_rain_possible_in": [
+   1.0,
+   2.0
+  ],
+  "additional_rain_possible_mm": [
+   25.4,
+   50.8
+  ],
+  "initial_additional_rain_possible_in": [
+   2.0,
+   3.0
+  ],
+  "additional_lower_change_in": -1.0,
+  "additional_upper_change_in": -1.0,
+  "expired_warning_event_id": null,
+  "expired_warning_age_hours": null,
+  "watch_expires_utc": "2021-10-07T12:00:00Z",
+  "people_exposed": null,
+  "building_flood_depth_ft": null,
+  "river_crest_ft": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "guaranteed_point_storm_total_in": null
+ }
+}

@@ -30,7 +30,9 @@ PRICE = {  # standard API list prices, from developers.openai.com/api/docs/prici
     "gpt-4.1": (2.0, 8.0), "gpt-4.1-mini": (0.4, 1.6), "gpt-4o": (2.5, 10.0), "gpt-4o-mini": (0.15, 0.6),
     "gpt-5-mini": (0.25, 2.0),
     # GPT-5.6 comes in three API sizes (standard prices after the 30 Jul 2026 cut; checked 1 Dec 2026)
-    "gpt-5.6-sol": (5.0, 30.0), "gpt-5.6-terra": (2.0, 12.0), "gpt-5.6-luna": (0.20, 1.20)}
+    "gpt-5.6-sol": (5.0, 30.0), "gpt-5.6-terra": (2.0, 12.0), "gpt-5.6-luna": (0.20, 1.20),
+    # 2 Dec 2026, from secondary sites citing OpenAI's pricing page (not checked on the page itself)
+    "gpt-5": (1.25, 10.0), "gpt-6.2-sol": (2.0, 10.0), "gpt-6.2-astra": (8.0, 40.0)}
 
 
 def key():

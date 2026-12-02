@@ -1,0 +1,22 @@
+{
+ "producer": "gpt-5 (question)",
+ "run_type": "BASELINE_QUESTION",
+ "model": "gpt-5-2025-08-07",
+ "seconds": 47.7,
+ "usage": {
+  "prompt_tokens": 1093,
+  "completion_tokens": 5409,
+  "total_tokens": 6502,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4032,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "at": "2026-12-02T04:40:35+00:00"
+}

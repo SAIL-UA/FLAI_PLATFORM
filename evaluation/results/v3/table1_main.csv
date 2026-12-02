@@ -1,0 +1,11 @@
+system,kind,model,tier,runs,checks_pct_mean,checks_pct_sd,ci95_low,ci95_high,checks_passed_per_run,checks_total,critical_fails_per_run,briefing_mean_of_20,cost_per_case_usd,seconds_per_case
+FLAI (answer: gpt-4o),flai,gpt-4o,cheap (FLAI's original answer model),1,82.3,0.0,71.0,91.7,242.0,294,9.0,11.9,0.1357,18.4
+FLAI (answer: gpt-5),flai,gpt-5,mid,1,95.9,0.0,92.5,99.0,282.0,294,0.0,18.1,0.143,58.7
+FLAI (answer: gpt-5.5),flai,gpt-5.5,frontier,1,96.9,0.0,94.2,99.3,285.0,294,0.0,18.1,0.0,58.3
+FLAI (answer: gpt-6.2-sol),flai,gpt-6.2-sol,mid,1,96.6,0.0,93.8,99.2,284.0,294,0.0,16.9,0.1236,37.0
+FLAI (answer: gpt-6.2-astra),flai,gpt-6.2-astra,frontier,1,96.6,0.0,93.8,99.2,284.0,294,0.0,20.0,0.399,41.0
+"gpt-4o, question only",question,gpt-4o,cheap (FLAI's original answer model),1,40.8,0.0,34.4,48.3,120.0,294,30.0,3.1,0.0139,7.4
+"gpt-5, question only",question,gpt-5,mid,1,40.8,0.0,34.9,47.6,120.0,294,28.0,6.9,0.0589,48.6
+"gpt-5.5, question only",question,gpt-5.5,frontier,1,48.6,0.0,42.3,54.7,143.0,294,19.0,3.8,0.0,97.3
+"gpt-6.2-sol, question only",question,gpt-6.2-sol,mid,1,41.2,0.0,36.3,45.8,121.0,294,27.0,10.0,0.0248,35.8
+"gpt-6.2-astra, question only",question,gpt-6.2-astra,frontier,1,44.2,0.0,39.5,48.7,130.0,294,25.0,9.4,0.0829,55.2

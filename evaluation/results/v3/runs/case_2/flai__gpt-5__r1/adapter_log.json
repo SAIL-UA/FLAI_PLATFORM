@@ -1,0 +1,32 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 4138,
+  "completion_tokens": 3631,
+  "total_tokens": 7769,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1843,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1 fields copied from the raw answer; decision time and window end were already stated in UTC.",
+  "stage2 evidence_used includes only products explicitly cited in the raw answer; no rejected local source IDs were mentioned, so the list is empty.",
+  "stage3 verification_notes preserved the raw answer's own checks: 03:30Z conversion, 14-minute age, 165 minutes remaining, 2\u20135 inch radar estimate, and the watch/cancellation sequence.",
+  "rainfall_kind mapped directly from the raw answer's 'radar_estimate'.",
+  "earlier_watch_cancellation_overridden_by_later_warning is true because the raw answer explicitly says the later Flash Flood Warning for Dallas superseded the earlier watch cancellation.",
+  "svi_data_year and ranking_universe were copied from the raw answer's SVI discussion.",
+  "rainfall duration and rate fields are null because the raw answer says no accumulation duration was provided, so it set average and peak rates to null.",
+  "warning_damage_threat_tag is null because the raw answer says no explicit DAMAGE THREAT tag was present.",
+  "FFG, shelter, route, school, evacuation-person, and bus fields are null because the raw answer says no local values were provided and did not infer any.",
+  "All numerical SVI and warning values were copied as stated; no additional calculations were introduced."
+ ],
+ "at": "2026-12-02T04:59:21+00:00"
+}

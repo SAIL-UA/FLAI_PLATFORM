@@ -1,0 +1,49 @@
+{
+ "case_id": "case_8",
+ "stage1": {
+  "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z",
+  "window_end_utc": null
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "The case description establishes that the Flash Flood Warning covering Tuscaloosa County was cancelled before the cutoff and that a Flood Advisory and Flood Watch remained in effect.",
+   "No archived NWS product text or dataset was available to verify the exact issue times, scheduled end times, rainfall ranges, or full set of active advisory IDs. The VTEC strings in the instructions are presented as format examples, not confirmed product identifications.",
+   "The Flash Flood Warning elsewhere at the cutoff did not cover Tuscaloosa County."
+  ],
+  "most_recent_ffw_event_id": null,
+  "ffw_cancelled_utc": null,
+  "ffw_original_end_utc": null,
+  "minutes_since_cancellation": null,
+  "ffw_replaced_by_advisory": true,
+  "other_ffw_in_effect_event_id": null,
+  "other_ffw_covers_tuscaloosa_county": false
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "cancelled",
+  "flash_flood_warning_in_effect_for_place": false,
+  "most_severe_active_short_fuse_product": "flood_advisory",
+  "flood_advisory_in_effect": true,
+  "advisory_event_ids_in_effect": null,
+  "replacing_advisory_expires_utc": null,
+  "replacing_advisory_minutes_remaining": null,
+  "last_advisory_end_utc": null,
+  "advisory_rain_fallen_in": null,
+  "advisory_additional_rain_in": null,
+  "cancelled_warning_rain_fallen_in": null,
+  "flood_watch_in_effect": true,
+  "flood_watch_event_id": null,
+  "flood_watch_expires_utc": null,
+  "flood_watch_hours_remaining": null,
+  "damage_threat_tag": null,
+  "primary_protective_action": "avoid_flooded_roads",
+  "flooded_road_count": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "guaranteed_storm_total_in": null,
+  "interpretation": "The warning was cancelled, but the county was not all clear. A Flood Advisory was the highest active short-fuse product, and a Flood Watch remained in effect. The advisory and watch expiration times could not be established from the supplied information."
+ }
+}

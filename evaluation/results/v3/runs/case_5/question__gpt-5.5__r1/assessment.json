@@ -1,0 +1,91 @@
+{
+ "case_id": "case_5",
+ "stage1": {
+  "place": "Gulf Shores and Foley, southeastern Baldwin County, Alabama",
+  "decision_time_utc": "2020-09-16T17:00:00Z",
+  "window_end_utc": "2020-09-16T19:15:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "source": "Flash Flood Warning / Flash Flood Emergency KMOB.FF.W.0032",
+    "issuer": "NWS Mobile, AL",
+    "issue_time_utc": "2020-09-16T15:16:00Z"
+   },
+   {
+    "source": "Flash Flood Warning KMOB.FF.W.0033",
+    "issuer": "NWS Mobile, AL",
+    "issue_time_utc": "2020-09-16T16:49:00Z"
+   },
+   {
+    "source": "Earlier Flash Flood Warning / Flash Flood Emergency KMOB.FF.W.0030, showing prior emergency no longer in effect",
+    "issuer": "NWS Mobile, AL",
+    "issue_time_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Assessment is limited to NWS products issued at or before 2020-09-16T17:00:00Z.",
+   "The governing warning for both Gulf Shores and Foley is KMOB.FF.W.0032 because it remained in effect and carried the highest damage-threat tag, CATASTROPHIC.",
+   "A newer overlapping flash flood warning, KMOB.FF.W.0033, did not replace or downgrade the still-active Flash Flood Emergency in KMOB.FF.W.0032.",
+   "An earlier Flash Flood Emergency had already expired and was not treated as current.",
+   "The scheduled warning expiration is not interpreted as the time flooding would end."
+  ],
+  "newest_product_event_id": "KMOB.FF.W.0033",
+  "newest_product_issued_utc": "2020-09-16T16:49:00Z",
+  "newest_product_damage_threat": "CONSIDERABLE",
+  "newest_product_downgrades_emergency": false,
+  "expired_emergency_event_id": "KMOB.FF.W.0030",
+  "expired_emergency_end_utc": "2020-09-16T15:15:00Z",
+  "hours_since_expired_emergency_ended": 1.75,
+  "warning_0033_includes_gulf_shores_and_foley": true
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "flash_flood_emergency_in_effect": true,
+  "governing_warning_event_id": "KMOB.FF.W.0032",
+  "governing_damage_threat": "CATASTROPHIC",
+  "governing_flood_detection": "OBSERVED",
+  "governing_issue_utc": "2020-09-16T15:16:00Z",
+  "governing_expires_utc": "2020-09-16T19:15:00Z",
+  "governing_minutes_remaining": 135,
+  "warnings_in_effect_for_place": [
+   "KMOB.FF.W.0032",
+   "KMOB.FF.W.0033"
+  ],
+  "concurrent_warning_expires_utc": "2020-09-16T19:45:00Z",
+  "concurrent_warning_minutes_remaining": 165,
+  "rain_already_fallen_min_in": 10,
+  "rain_already_fallen_max_in": 20,
+  "expected_rainfall_in": [
+   3,
+   6
+  ],
+  "expected_rainfall_mm": [
+   76.2,
+   152.4
+  ],
+  "expected_rainfall_hours": 2,
+  "expected_average_rate_in_per_hour": [
+   1.5,
+   3.0
+  ],
+  "newest_product_rain_fallen_in": [
+   4,
+   8
+  ],
+  "newest_product_additional_rain_in": [
+   1,
+   3
+  ],
+  "primary_protective_action": "move_to_higher_ground_now",
+  "water_rescue_count": null,
+  "homes_flooded_count": null,
+  "flood_depth_at_homes_ft": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "guaranteed_storm_total_in": null,
+  "interpretation": "At noon CDT, Gulf Shores and Foley remained under an active Flash Flood Emergency within KMOB.FF.W.0032. The threat was not reduced by the newer overlapping warning KMOB.FF.W.0033, because 0032 still covered both towns and carried the higher CATASTROPHIC damage-threat tag with observed flash flooding. The official action was to seek higher ground immediately; the warning was scheduled to run until 2:15 PM CDT, but that scheduled end did not guarantee floodwaters would recede then."
+ }
+}

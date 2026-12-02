@@ -1,0 +1,33 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "reasoning_effort": "medium",
+ "usage": {
+  "prompt_tokens": 3073,
+  "completion_tokens": 2844,
+  "total_tokens": 5917,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1359,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "notes": [
+  "stage1.window_end_utc: null because the raw answer did not state an end time.",
+  "stage2.evidence_used: carried over exactly as cited in the raw answer; issue times are null because the raw answer did not state them.",
+  "stage3.newest_product_event_id / newest_product_issued_utc / newest_product_damage_threat: null because the raw answer explicitly said it could not verify these details.",
+  "stage3.newest_product_downgrades_emergency: false because the raw answer says the later product does not cancel or downgrade the emergency.",
+  "stage3.expired_emergency_event_id / expired_emergency_end_utc / hours_since_expired_emergency_ended: null because the raw answer did not identify the expired event or its end time.",
+  "stage3.warning_0033_includes_gulf_shores_and_foley: false because the raw answer says KMOB.FF.W.0033 should not be counted as active for the two towns.",
+  "stage4.governing_damage_threat and governing_flood_detection: copied from the raw answer's 'catastrophic' and 'observed' claims.",
+  "stage4.governing_issue_utc / governing_expires_utc / governing_minutes_remaining: null because the raw answer says it could not verify those times.",
+  "stage4.rainfall and rain range fields: null because the raw answer says the quantitative rainfall text could not be verified.",
+  "stage4.primary_protective_action: mapped from the raw answer's instruction to move to higher ground immediately.",
+  "stage4.water_rescue_count / homes_flooded_count / flood_depth_at_homes_ft / confirmed_open_shelters / verified_safe_routes / guaranteed_storm_total_in: null because the raw answer did not state any such verified numbers."
+ ],
+ "at": "2026-12-02T05:09:05+00:00"
+}
