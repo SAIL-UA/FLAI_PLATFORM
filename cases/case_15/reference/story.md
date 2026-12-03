@@ -15,4 +15,4 @@ The biggest gap is in household characteristics. Mobile County has a much larger
 
 **What this means.** In a flood, Mobile County planners should plan for more help with transport and accessible shelter. In both counties, residents should follow National Weather Service warnings, avoid flooded roads and move to higher ground.
 
-**What this cannot tell us.** SVI compares whole counties using 2018 to 2022 survey estimates. It does not show which neighborhoods are most at risk, how many people live in flood zones, or which shelters and routes are available. Percentiles rank counties against each other; they are not counts of people.
+**What this cannot tell us.** SVI compares whole counties using 2018 to 2022 survey estimates. It does not show which neighborhoods are most at risk, how many people live in flood zones, or which shelters and routes are available. Percentiles rank counties against each other. They are not counts of people.

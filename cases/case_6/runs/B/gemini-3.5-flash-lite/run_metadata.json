@@ -23,7 +23,7 @@
  "declared_inputs": {
   "model_id": "gemini-3.5-flash-lite",
   "provider": "gemini",
-  "model_version_note": "API model id as sent; resolved snapshot not recorded",
+  "model_version_note": "API model id as sent. Resolved snapshot not recorded",
   "endpoint": "POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
   "parameters": {
    "generationConfig": {

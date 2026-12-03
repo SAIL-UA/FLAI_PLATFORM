@@ -5,7 +5,7 @@
  "decision_time_utc": "2020-02-21T16:00:00Z",
  "window_end_utc": "2020-02-24T16:00:00Z",
  "place": "Montgomery, Montgomery County, Alabama",
- "mode": "Historical replay of real events and official data; researcher-authored request",
+ "mode": "Historical replay of real events and official data. Researcher-authored request",
  "v4_question_file": "task/common_prompt.md",
  "required_sources": [
   {
@@ -56,16 +56,16 @@
   "run_inputs": "../run_config.json",
   "deviations_from_protocol": [
    "No web tools in any condition: models had no web search or browsing (design decision before the runs). Shenglin's A, B and C each list web tools.",
-   "The task prompt asks for steps 1-5 (assessment JSON and public story); steps 6-7 (visual plan, infographic) were not run, so the prompt is a five-step workflow, not the seven-step summary.",
-   "Model versions are the API model ids sent with each request; the dated snapshot a provider resolved an alias to was not saved.",
-   "Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit (provider default); measured tokens are recorded for every run."
+   "The task prompt asks for steps 1-5 (assessment JSON and public story). Steps 6-7 (visual plan, infographic) were not run, so the prompt is a five-step workflow, not the seven-step summary.",
+   "Model versions are the API model ids sent with each request. The dated snapshot a provider resolved an alias to was not saved.",
+   "Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit (provider default). Measured tokens are recorded for every run."
   ]
  },
  "case_version": "v4",
- "package_built_utc": "2026-12-03T13:54:52Z",
+ "package_built_utc": "2026-12-03T22:55:59Z",
  "limitations": [
-  "The requesting official and the exact wording are benchmark-authored; the data and products are real.",
-  "Dataset files were downloaded in 2026; the editions used were published before the decision time.",
+  "The requesting official and the exact wording are benchmark-authored. The data and products are real.",
+  "Dataset files were downloaded in 2026. The editions used were published before the decision time.",
   "Values the sources do not state are null in the key, not zero."
  ],
  "provenance": {

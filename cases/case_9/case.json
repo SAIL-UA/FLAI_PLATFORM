@@ -10,7 +10,7 @@
  "task": "Use the latest product's rainfall and tag; report SVI counts, denominators, MOEs, 90% intervals and national percentile ranks (not Alabama ranks, not percents of people); keep warned-area counts, evacuation needs, shelters and buses null.",
  "author": "FLAI team (cases_new/, built by build_case.py)",
  "scenario_v4": "It is 1:45 p.m. CDT on Monday, June 19, 2023. A Mobile County public-information officer asks: \"Is there a flash flood threat in Mobile County right now, and how many people in the county may struggle to get out of flooded areas without a car or because of a disability?\"",
- "mode": "Historical replay of real events and official data; researcher-authored request",
+ "mode": "Historical replay of real events and official data. Researcher-authored request",
  "v4_question_file": "task/common_prompt.md",
  "required_sources": [
   {
@@ -83,11 +83,11 @@
   "run_inputs": "../run_config.json",
   "deviations_from_protocol": [
    "No web tools in any condition: models had no web search or browsing (design decision before the runs). Shenglin's A, B and C each list web tools.",
-   "The task prompt asks for steps 1-5 (assessment JSON and public story); steps 6-7 (visual plan, infographic) were not run, so the prompt is a five-step workflow, not the seven-step summary.",
-   "Model versions are the API model ids sent with each request; the dated snapshot a provider resolved an alias to was not saved.",
-   "Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit (provider default); measured tokens are recorded for every run."
+   "The task prompt asks for steps 1-5 (assessment JSON and public story). Steps 6-7 (visual plan, infographic) were not run, so the prompt is a five-step workflow, not the seven-step summary.",
+   "Model versions are the API model ids sent with each request. The dated snapshot a provider resolved an alias to was not saved.",
+   "Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit (provider default). Measured tokens are recorded for every run."
   ]
  },
  "case_version": "v4",
- "package_built_utc": "2026-12-03T13:54:52Z"
+ "package_built_utc": "2026-12-03T22:55:59Z"
 }

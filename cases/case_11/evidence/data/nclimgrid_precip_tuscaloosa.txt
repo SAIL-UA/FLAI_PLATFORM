@@ -1,4 +1,4 @@
-# nClimGrid county monthly precipitation (inches), lines for Alabama county FIPS 01125, years 2019 onward; columns: code (state 01, county, element 01, year) then Jan..Dec; -9.99 = missing
+# nClimGrid county monthly precipitation (inches), lines for Alabama county FIPS 01125, years 2019 onward. Columns: code (state 01, county, element 01, year) then Jan..Dec. -9.99 = missing
 01125012019   6.69   7.38   2.93   6.44   3.73   4.62   3.31   6.81   0.23  10.37   3.02   6.37   
 01125012020   7.40  14.39   7.31  10.15   2.99   4.86   4.90   4.41   1.83   4.59   2.14   4.45   
 01125012021   4.19   4.86   7.84   4.36   4.91  13.17   7.86   6.65   3.54   3.01   1.46   4.14   

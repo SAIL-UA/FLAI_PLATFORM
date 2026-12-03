@@ -12,4 +12,4 @@ The national shelter list (HIFLD National Shelter System) includes 8 facilities 
 
 **What we do not know.** We cannot confirm which shelters are open, staffed or accessible today, and we do not know whether the roads to them are safe.
 
-**Sources.** NWS Birmingham Flood Advisories and Flood Watch, April 6, 2025; HIFLD National Shelter System facilities.
+**Sources.** NWS Birmingham Flood Advisories and Flood Watch, April 6, 2025. HIFLD National Shelter System facilities.

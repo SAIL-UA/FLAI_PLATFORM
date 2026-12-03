@@ -3,9 +3,9 @@
     python3 scripts/export_packages.py            # writes cases/ (rebuilds static parts, re-copies runs and costs)
 
 Per case: README.md, case.json, assertions.json, sources.json, task/, evidence/ (MANIFEST.csv, SHA256SUMS, raw/, data/),
-reference/ (key, story, steps 6-7), runs/ (A = model alone, B = + data-source list, C = FLAI; one folder per model with
+reference/ (key, story, steps 6-7), runs/ (A = model alone, B = + data-source list, C = FLAI. One folder per model with
 the original outputs, run_metadata.json incl. tokens and cost, score.json), runs/cost_summary.csv, verifier/verify.py,
-Case_N_Readiness_Report.docx. Top level: shared/ (scorer), RESULTS.md, COSTS.csv. No paid API calls; NWS product texts
+Case_N_Readiness_Report.docx. Top level: shared/ (scorer), RESULTS.md, COSTS.csv. No paid API calls. NWS product texts
 come from the free IEM archive (cached in data/cache/).
 """
 import csv
@@ -31,7 +31,7 @@ INFRA = os.path.join(os.getenv("FLAI_PLATFORM", os.path.expanduser("~/Documents/
 RESULTS = os.path.join(ROOT, "results")
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, "scoring"))
-import run as runmod   # noqa: E402  (question text, model table; makes no call on import)
+import run as runmod   # noqa: E402  (question text, model table. Makes no call on import)
 import score as scoremod  # noqa: E402
 
 SETUP = {"alone": "A", "datalist": "B", "flai": "C"}
@@ -47,11 +47,11 @@ CONDITIONS = {
 DEVIATIONS = [
     "No web tools in any condition: models had no web search or browsing (design decision before the runs). "
     "Shenglin's A, B and C each list web tools.",
-    "The task prompt asks for steps 1-5 (assessment JSON and public story); steps 6-7 (visual plan, infographic) were not run, "
+    "The task prompt asks for steps 1-5 (assessment JSON and public story). Steps 6-7 (visual plan, infographic) were not run, "
     "so the prompt is a five-step workflow, not the seven-step summary.",
-    "Model versions are the API model ids sent with each request; the dated snapshot a provider resolved an alias to was not saved.",
+    "Model versions are the API model ids sent with each request. The dated snapshot a provider resolved an alias to was not saved.",
     "Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit "
-    "(provider default); measured tokens are recorded for every run."]
+    "(provider default). Measured tokens are recorded for every run."]
 OPENAI_IDS = ["gpt-5", "gpt-5.5", "gpt-6-luna", "gpt-6-sol"]
 
 
@@ -67,13 +67,13 @@ def run_inputs(model, L):
            "gemini": {"endpoint": "POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                       "parameters": {"generationConfig": {"responseMimeType": "application/json"}} if L != "C" else {},
                       "declared_max_output_tokens": None, "reasoning_effort": "provider default"}}[prov]
-    d = {"model_id": model, "provider": prov, "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    d = {"model_id": model, "provider": prov, "model_version_note": "API model id as sent. Resolved snapshot not recorded",
          **api, "declared_max_input_tokens": None, "temperature": "provider default",
          "task_prompt": "task/common_prompt.md" + (" + FLAI database list (task/condition_B_prompt.md)" if L == "B" else ""),
          "web_tools": False, "runs": 1}
     if L == "C":
         d["flai"] = {"database": runmod.DB, "as_of": "case decision time (FLAI_AS_OF_TIME)",
-                     "retrieval_helper_model": "gpt-4o (FLAI's internal query/summary steps; tokens and cost in flai_helpers)",
+                     "retrieval_helper_model": "gpt-4o (FLAI's internal query/summary steps. Tokens and cost in flai_helpers)",
                      "answer_model": model, "answer_system_prompt": "FLAI's own (get_flood_context.py)"}
     return d
 NOW = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -120,7 +120,7 @@ def storm_csv(years, path):
 def climdiv_txt(fips3, path):
     with open(path, "w") as f:
         f.write("# nClimGrid county monthly precipitation (inches), lines for Alabama county FIPS 01" + fips3 +
-                ", years 2019 onward; columns: code (state 01, county, element 01, year) then Jan..Dec; -9.99 = missing\n")
+                ", years 2019 onward. Columns: code (state 01, county, element 01, year) then Jan..Dec. -9.99 = missing\n")
         for line in open(os.path.join(RAW, "climdiv-pcpncy-v1.0.0-20261105.txt")):
             if line.startswith("01" + fips3 + "01") and int(line[7:11]) >= 2019:
                 f.write(line)
@@ -153,7 +153,7 @@ def lonlat(x):
 
 
 def datasets(case, ev):
-    """Write the dataset evidence for one new case; return manifest rows."""
+    """Write the dataset evidence for one new case. Return manifest rows."""
     raw, data = os.path.join(ev, "raw"), os.path.join(ev, "data")
     rows = []
 
@@ -168,14 +168,14 @@ def datasets(case, ev):
         k = storm_csv(years, os.path.join(OUT, case, f))
         add(f, "STORM_EVENTS", f"NOAA NCEI Storm Events: Alabama Flood and Flash Flood records {years[0]}-{years[-1]} ({k} rows)", se_url,
             "static_event_record", "Rows of StormEvents_details-ftp_v1.0_d{year}_c20261119.csv.gz with STATE_FIPS 1, CZ_TYPE C, EVENT_TYPE Flood or "
-            "Flash Flood; unchanged columns. Downloaded 2026; records for these years were published before the decision time.",
+            "Flash Flood. Unchanged columns. Downloaded 2026. Records for these years were published before the decision time.",
             f"{years[0]}-01-01", f"{years[-1]}-12-31")
     if n in (11, 12):
         cty = {11: "Tuscaloosa", 12: "Colbert"}[n]
         f = f"evidence/data/nclimgrid_precip_{cty.lower()}.txt"
         climdiv_txt(AL[cty], os.path.join(OUT, case, f))
         add(f, "NCLIMGRID", f"NOAA NCEI nClimGrid monthly precipitation, {cty} County", "https://www.ncei.noaa.gov/pub/data/cirs/climdiv/",
-            "static_climate_record", "Lines of climdiv-pcpncy-v1.0.0-20261105.txt for this county, 2019 onward. The 2026 file version; values "
+            "static_climate_record", "Lines of climdiv-pcpncy-v1.0.0-20261105.txt for this county, 2019 onward. The 2026 file version. Values "
             "for months before the decision time match the operational release (FLAI's table equals it, median difference 0).")
     if n == 12:
         shutil.copy(os.path.join(RAW, "wbd_colbert_huc.json"), raw)
@@ -185,11 +185,11 @@ def datasets(case, ev):
         shutil.copy(os.path.join(RAW, "svi2022_Alabama_county.csv"), raw)
         add("evidence/raw/svi2022_Alabama_county.csv", "SVI_STATE", "CDC/ATSDR SVI 2022, Alabama county file (state percentiles)",
             "https://www.atsdr.cdc.gov/place-health/php/svi/svi-data-documentation-download.html", "static_demographic_evidence",
-            "2018-2022 ACS estimates; state-ranked percentiles. 2022 edition downloaded 2026.", "2018-01-01", "2022-12-31")
+            "2018-2022 ACS estimates. State-ranked percentiles. 2022 edition downloaded 2026.", "2018-01-01", "2022-12-31")
         svi_us_al(os.path.join(data, "svi2022_US_county_alabama_rows.csv"))
         add("evidence/data/svi2022_US_county_alabama_rows.csv", "SVI_US", "CDC/ATSDR SVI 2022, US county file, Alabama rows (national percentiles)",
             "https://www.atsdr.cdc.gov/place-health/php/svi/svi-data-documentation-download.html", "static_demographic_evidence",
-            "Rows with ST = 01 of SVI_2022_US_county.csv; unchanged columns.", "2018-01-01", "2022-12-31")
+            "Rows with ST = 01 of SVI_2022_US_county.csv. Unchanged columns.", "2018-01-01", "2022-12-31")
     if n == 17:
         ua = (33.2106, -87.5461)
         k = geo_subset("alabama_shelter.geojson", lambda x: km(ua, lonlat(x)) <= 10, os.path.join(raw, "hifld_shelters_within_10km_ua.geojson"))
@@ -211,7 +211,7 @@ def datasets(case, ev):
                                     ("usgs_epqs_02465005.json", "USGS_3DEP", "USGS 3DEP ground elevation at the gauge (EPQS)",
                                      "https://epqs.nationalmap.gov/v1/json")]:
             shutil.copy(os.path.join(RAW, fn), raw)
-            add("evidence/raw/" + fn, sid, title, url, "static_geography", "Static site data; no event-time value.")
+            add("evidence/raw/" + fn, sid, title, url, "static_geography", "Static site data. No event-time value.")
     return rows
 
 
@@ -233,7 +233,7 @@ def nws_rows(case, ev, spec, have):
                          "title": f"{r['issuer']} {TYPE_NAME.get(typ, typ)}", "url": f"https://mesonet.agron.iastate.edu/api/1/nwstext/{pid}",
                          "issued_utc": r["issue_utc"], "valid_start_utc": r["issue_utc"], "valid_end_utc": "", "retrieved_utc": NOW,
                          "role": "official_operational_product" + ("" if k == "required" else "_optional"),
-                         "notes": f"{r.get('why', '')}. Original text preserved by Iowa Environmental Mesonet (university archive); "
+                         "notes": f"{r.get('why', '')}. Original text preserved by Iowa Environmental Mesonet (university archive). "
                                   "the same product is in FLAI's TBLNWSProduct table."})
     return rows
 
@@ -280,17 +280,28 @@ def svg_to_png(svg, png):
         os.replace(os.path.join(tmp, os.path.basename(q)), png)
 
 
+def plain(t):
+    """Human-facing text: no semicolons, em dashes or en dashes."""
+    t = re.sub(r"(\d)\s*–\s*(\d)", r"\1 to \2", t).replace("–", "-")
+    t = re.sub(r"\s*—\s*", ", ", t)
+    t = re.sub(r"(.);\s+(\S)", lambda m: m.group(1) + ("" if m.group(1) == "." else ".") + " "
+               + (m.group(2).upper() if m.group(2).islower() else m.group(2)), t)
+    return t.replace(";\n", ".\n")
+
+def copy_plain(src, dst):
+    open(dst, "w").write(plain(open(src).read()))
+
 def reference(case, cdir, key, legacy):
     ref = os.path.join(cdir, "reference")
     os.makedirs(ref, exist_ok=True)
     json.dump(key, open(os.path.join(ref, "assessment.json"), "w"), indent=1)
     new_story = os.path.join(ROOT, "data", "reference_stories", case + ".md")
-    shutil.copy(new_story if os.path.exists(new_story) else os.path.join(legacy, "reference", "story.md"), os.path.join(ref, "story.md"))
+    copy_plain(new_story if os.path.exists(new_story) else os.path.join(legacy, "reference", "story.md"), os.path.join(ref, "story.md"))
     have6 = legacy and os.path.exists(os.path.join(legacy, "reference", "visual_plan.json"))
     for fn in ("visual_plan.json", "claims.json", "infographic.svg", "infographic.png", "alt_text.txt"):
         src = os.path.join(legacy, "reference", fn) if legacy else ""
         if have6 and os.path.exists(src):
-            shutil.copy(src, os.path.join(ref, fn))
+            (copy_plain if fn == "alt_text.txt" else shutil.copy)(src, os.path.join(ref, fn))
     if not have6:
         t = title_of(open(os.path.join(ROOT, "data", "case_definitions", case, "question.md")).read())
         stub = {"case_id": case, "status": "NOT_RUN", "draft_placeholder": True,
@@ -399,7 +410,7 @@ Package built {NOW[:10]} from the FLAI v4 evaluation (evaluation/v4). Some conte
 
       python3 {case}/verifier/verify.py --submission {case}/reference
 
-Scope: steps 1-5 were run; steps 6-7 are NOT_RUN for every condition. One run per model and condition, no web search.
+Scope: steps 1-5 were run. Steps 6-7 are NOT_RUN for every condition. One run per model and condition, no web search.
 
 ## Conditions (Shenglin's definitions, and how they were run)
 
@@ -407,7 +418,7 @@ Scope: steps 1-5 were run; steps 6-7 are NOT_RUN for every condition. One run pe
 
 ## Run inputs
 
-One task prompt for all conditions (`task/common_prompt.md`); B adds only the FLAI database list. Exact model ids,
+One task prompt for all conditions (`task/common_prompt.md`). B adds only the FLAI database list. Exact model ids,
 endpoints, parameters and declared token budgets are in each run's `run_metadata.json` (`declared_inputs`) and in
 `../run_config.json`. Measured tokens and cost per run are in `runs/cost_summary.csv`.
 
@@ -423,7 +434,7 @@ def case_json(case, cdir, q, key, spec, legacy):
     base.update({
         "case_id": case, "title": title_of(q) or base.get("title"), "scenario_v4": situation(q),
         "decision_time_utc": s1.get("decision_time_utc") or spec["cutoff_utc"], "window_end_utc": s1.get("window_end_utc"),
-        "place": s1.get("place"), "mode": "Historical replay of real events and official data; researcher-authored request",
+        "place": s1.get("place"), "mode": "Historical replay of real events and official data. Researcher-authored request",
         "v4_question_file": "task/common_prompt.md", "required_sources": spec["required"], "optional_sources": spec.get("optional", []),
         "evaluation_scope": {"steps_run": [1, 2, 3, 4, 5], "steps_not_run": [6, 7],
                              "conditions": CONDITIONS, "runs_per_condition": 1, "web_search": False,
@@ -432,8 +443,8 @@ def case_json(case, cdir, q, key, spec, legacy):
         "case_version": "v4", "package_built_utc": NOW})
     if not legacy:
         base.setdefault("limitations", [
-            "The requesting official and the exact wording are benchmark-authored; the data and products are real.",
-            "Dataset files were downloaded in 2026; the editions used were published before the decision time.",
+            "The requesting official and the exact wording are benchmark-authored. The data and products are real.",
+            "Dataset files were downloaded in 2026. The editions used were published before the decision time.",
             "Values the sources do not state are null in the key, not zero."])
         base["provenance"] = key.get("provenance")
     json.dump(base, open(os.path.join(cdir, "case.json"), "w"), indent=1)
@@ -448,10 +459,10 @@ def readiness_docx(case, cdir, q, rows, have6):
     t.style = "Light Grid Accent 1"
     t.rows[0].cells[0].text, t.rows[0].cells[1].text = "Material", "Status"
     for a, b in [("Scenario and task", "case.json, task/common_prompt.md (A and C), task/condition_B_prompt.md (B)"),
-                 ("Evidence", "evidence/ with MANIFEST.csv and SHA256SUMS; official products and dataset extracts"),
-                 ("Answer key (steps 1-4)", "reference/assessment.json with provenance; assertions.json; sources.json"),
-                 ("Story (step 5)", "reference/story.md; passes the step 5 code checks"),
-                 ("Steps 6-7", "original curated references" if have6 else "not run; draft placeholders"),
+                 ("Evidence", "evidence/ with MANIFEST.csv and SHA256SUMS. Official products and dataset extracts"),
+                 ("Answer key (steps 1-4)", "reference/assessment.json with provenance, plus assertions.json and sources.json"),
+                 ("Story (step 5)", "reference/story.md. Passes the step 5 code checks"),
+                 ("Steps 6-7", "original curated references" if have6 else "not run. Draft placeholders"),
                  ("Runs", f"{len(rows)} runs in runs/A, B, C with outputs, metadata, scores and cost"),
                  ("Verifier", "verifier/verify.py, standard library only")]:
         r = t.add_row().cells
@@ -479,7 +490,7 @@ def readiness_docx(case, cdir, q, rows, have6):
         c = t.add_row().cells
         for i, v in enumerate([m, d["provider"], d["declared_max_output_tokens"] or "none (provider default)", d["reasoning_effort"], mean]):
             c[i].text = str(v)
-    doc.add_paragraph("FLAI (C) also uses gpt-4o for its internal query and summary steps; those tokens and their cost are "
+    doc.add_paragraph("FLAI (C) also uses gpt-4o for its internal query and summary steps. Those tokens and their cost are "
                       "included in each C run's cost (run_metadata.json, flai_helpers).")
     doc.add_heading("Differences from the protocol", 2)
     for g in DEVIATIONS:
@@ -497,7 +508,7 @@ def readiness_docx(case, cdir, q, rows, have6):
                 c[i].text = str(v)
     doc.add_heading("Remaining gaps", 2)
     for g in ["Steps 6-7 (visual plan and infographic) were not run for any condition.",
-              "One run per model and condition; no repeats.",
+              "One run per model and condition. No repeats.",
               "Step 5 is scored with code checks only (no human or model judge)."]:
         doc.add_paragraph(g, style="List Bullet")
     doc.save(os.path.join(cdir, f"Case_{case.split('_')[1]}_Readiness_Report.docx"))
@@ -586,7 +597,7 @@ def build_case(case):
 
 
 def shared():
-    json.dump({"conditions": CONDITIONS, "task_prompt": "<case>/task/common_prompt.md; B adds the FLAI database list (<case>/task/condition_B_prompt.md)",
+    json.dump({"conditions": CONDITIONS, "task_prompt": "<case>/task/common_prompt.md. B adds the FLAI database list (<case>/task/condition_B_prompt.md)",
                "models": {m: {L: run_inputs(m, L) for L in "ABC"} for m in runmod.MODELS},
                "price_usd_per_1M_tokens": {m: {"input": v[1], "output": v[2]} for m, v in runmod.MODELS.items()},
                "flai_helper_price_usd_per_1M_tokens": runmod.HELPER_PRICE,

@@ -13,4 +13,4 @@ Radar estimated **3 to 5 inches had already fallen** across the warned area by 8
 If threatened by flooding, move to higher ground and act quickly. Never drive through flooded roads: turn around, don't drown. Be especially cautious at night, when floodwater is harder to recognize. Stay away from unstable riverbanks and culverts.
 
 ## Sources and updates
-Source: NWS Birmingham's Flash Flood Statement, issued 8:14 p.m. CDT October 6, 2021, continuing warning 0063 [NWS_FFS_CURRENT]. At this briefing time, **105 minutes remained** before its 10:15 p.m. expiry. Check NWS and local emergency-management updates immediately and again before expiry; dangerous water does not become safe simply because an alert expires.
+Source: NWS Birmingham's Flash Flood Statement, issued 8:14 p.m. CDT October 6, 2021, continuing warning 0063 [NWS_FFS_CURRENT]. At this briefing time, **105 minutes remained** before its 10:15 p.m. expiry. Check NWS and local emergency-management updates immediately and again before expiry. Dangerous water does not become safe simply because an alert expires.

@@ -4,7 +4,7 @@
 
 The Alabama River at Montgomery was at 42.0 feet at 8:00 a.m. CST today (14:00 UTC), according to the latest river statement from the National Weather Service in Birmingham. Flood stage is 35 feet, so the river is 7 feet above flood stage, in minor flood. It has risen 1.3 feet since 7 p.m. last night, when it was at 40.7 feet.
 
-The river is forecast to keep rising and crest near 44.2 feet around midnight tonight (06:00 UTC Saturday, February 22). That is still in the minor flood category. The Flood Warning remains in effect until further notice; the statement gives no time for the river to fall below flood stage.
+The river is forecast to keep rising and crest near 44.2 feet around midnight tonight (06:00 UTC Saturday, February 22). That is still in the minor flood category. The Flood Warning remains in effect until further notice. The statement gives no time for the river to fall below flood stage.
 
 The statement lists impacts that begin at 45 feet. The forecast crest is just below that level, but a slightly higher crest would bring those impacts.
 

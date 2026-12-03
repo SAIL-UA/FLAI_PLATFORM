@@ -28,7 +28,7 @@
  "declared_inputs": {
   "model_id": "gemini-3.5-flash-lite",
   "provider": "gemini",
-  "model_version_note": "API model id as sent; resolved snapshot not recorded",
+  "model_version_note": "API model id as sent. Resolved snapshot not recorded",
   "endpoint": "POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
   "parameters": {},
   "declared_max_output_tokens": null,
@@ -41,7 +41,7 @@
   "flai": {
    "database": "flai_map_clean",
    "as_of": "case decision time (FLAI_AS_OF_TIME)",
-   "retrieval_helper_model": "gpt-4o (FLAI's internal query/summary steps; tokens and cost in flai_helpers)",
+   "retrieval_helper_model": "gpt-4o (FLAI's internal query/summary steps. Tokens and cost in flai_helpers)",
    "answer_model": "gemini-3.5-flash-lite",
    "answer_system_prompt": "FLAI's own (get_flood_context.py)"
   }

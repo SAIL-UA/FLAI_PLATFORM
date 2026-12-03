@@ -15,14 +15,13 @@ This repository holds the cases, scoring code, model outputs and results of that
 - **9 models**: gpt-5, gpt-5.5, gpt-6-luna, gpt-6-sol, claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5,
   gemini-3.1-pro-preview, gemini-3.5-flash-lite. One run per model, condition and case: 540 runs.
 - **Scoring**, steps 1-5, by code checks against an answer key built from the official records:
-  1. scope (place, time window); 2. the required official sources were used; 3. warning and event status at the
-  decision time; 4. hazard and exposure values (rainfall, river stages, event counts, SVI, facilities); 5. the public
+  (1) scope (place, time window), (2) the required official sources were used, (3) warning and event status at the
+  decision time, (4) hazard and exposure values (rainfall, river stages, event counts, SVI, facilities) and (5) the public
   story (required facts, no stale or wrong alerts, length). Some checks are critical: a wrong warning status, for example.
 
 ## Results
 
-[`results/RESULTS.md`](results/RESULTS.md) has the share of checks passed by model, condition and step;
-[`results/COSTS.csv`](results/COSTS.csv) has tokens, cost and score for every run.
+[`results/RESULTS.md`](results/RESULTS.md) has the share of checks passed by model, condition and step. [`results/COSTS.csv`](results/COSTS.csv) has tokens, cost and score for every run.
 
 In short, for every model, FLAI (C) raised the hard steps far above A and B: required sources (step 2) from 2-30% to
 65-98%, warning status (step 3) from 3-28% to 72-97%, and values (step 4) from 25-41% to 84-90%. Critical failures
@@ -58,29 +57,28 @@ answer through FLAI and $0.18 alone. The fair comparison is cost per correct ans
 | case_20 | Tuscaloosa | 2020-02-11 16:00 | Lowest point and the Black Warrior crest |
 | case_21 | Clarke County | 2020-02-17 18:00 | Tombigbee River: shelters and hospitals |
 
-Cases 2-9 come from the first case set (cases 2-4 written by Shenglin); cases 10-21 were added for this round.
+Cases 2-9 come from the first case set (cases 2-4 written by Shenglin). Cases 10-21 were added for this round.
 
 ## Limitations
 
 - No web tools in any condition: models could not search or browse.
-- Steps 6-7 (visual plan, infographic) were not run; only steps 1-5 are scored.
+- Steps 6-7 (visual plan, infographic) were not run. Only steps 1-5 are scored.
 - One run per model, condition and case, so there are no run-to-run error bars.
-- Scoring is code checks only, with no LLM or human judge; the step 5 checks test facts and length, not writing quality.
+- Scoring is code checks only, with no LLM or human judge. The step 5 checks test facts and length, not writing quality.
 - 5 of 540 replies had no readable JSON (2 claude-haiku-5-5, 3 gemini-3.5-flash-lite) and count as failing every
-  check. Small JSON slips (a stray newline, a trailing comma, a missing final brace) are repaired before scoring;
-  the content is never changed.
-- For the first FLAI runs on cases 2-6, 8 and 9 the retrieval trace was not saved; `results/<case>/flai_retrieval_backfill/`
+  check. Small JSON slips (a stray newline, a trailing comma, a missing final brace) are repaired before scoring. The content is never changed.
+- For the first FLAI runs on cases 2-6, 8 and 9 the retrieval trace was not saved. `results/<case>/flai_retrieval_backfill/`
   holds a re-run with the same prompt, database and time, which is not scored.
-- Model versions are the API model ids sent (for example `gpt-5`); the dated snapshot each provider resolved them to
+- Model versions are the API model ids sent (for example `gpt-5`). The dated snapshot each provider resolved them to
   was not recorded.
-- Token budgets: Claude calls set `max_tokens` 32000 and effort high; OpenAI and Gemini calls set no output limit
+- Token budgets: Claude calls set `max_tokens` 32000 and effort high. OpenAI and Gemini calls set no output limit
   (provider defaults). Measured tokens and cost are recorded for every run (`cases/run_config.json`, `run_metadata.json`).
-- The collaborator protocol defines A, B and C with web tools and a seven-step workflow; these runs used no web tools
+- The collaborator protocol defines A, B and C with web tools and a seven-step workflow. These runs used no web tools
   and steps 1-5 only. Each case's `README.md` and readiness report states both definitions.
 - FLAI version: the FLAI runs used the platform at commit `9c32712` (branch `clean-db-no-cases`) plus
   `scripts/platform/get_flood_context_claude_gemini.patch`, which lets FLAI's answer step call Claude and Gemini models.
   Database `flai_map_clean` (2019-2025 NWS archive, no case data), read as of each case's decision time.
-- The cases are all in Alabama, and the officials and their exact requests are written for the evaluation; the
+- The cases are all in Alabama, and the officials and their exact requests are written for the evaluation. The
   events, warnings and data are real.
 
 ## Layout

@@ -20,7 +20,7 @@ Package built 2026-12-03 from the FLAI v4 evaluation (evaluation/v4). Some conte
 
       python3 case_20/verifier/verify.py --submission case_20/reference
 
-Scope: steps 1-5 were run; steps 6-7 are NOT_RUN for every condition. One run per model and condition, no web search.
+Scope: steps 1-5 were run. Steps 6-7 are NOT_RUN for every condition. One run per model and condition, no web search.
 
 ## Conditions (Shenglin's definitions, and how they were run)
 
@@ -30,13 +30,13 @@ Scope: steps 1-5 were run; steps 6-7 are NOT_RUN for every condition. One run pe
 
 ## Run inputs
 
-One task prompt for all conditions (`task/common_prompt.md`); B adds only the FLAI database list. Exact model ids,
+One task prompt for all conditions (`task/common_prompt.md`). B adds only the FLAI database list. Exact model ids,
 endpoints, parameters and declared token budgets are in each run's `run_metadata.json` (`declared_inputs`) and in
 `../run_config.json`. Measured tokens and cost per run are in `runs/cost_summary.csv`.
 
 ## Differences from the protocol
 
 - No web tools in any condition: models had no web search or browsing (design decision before the runs). Shenglin's A, B and C each list web tools.
-- The task prompt asks for steps 1-5 (assessment JSON and public story); steps 6-7 (visual plan, infographic) were not run, so the prompt is a five-step workflow, not the seven-step summary.
-- Model versions are the API model ids sent with each request; the dated snapshot a provider resolved an alias to was not saved.
-- Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit (provider default); measured tokens are recorded for every run.
+- The task prompt asks for steps 1-5 (assessment JSON and public story). Steps 6-7 (visual plan, infographic) were not run, so the prompt is a five-step workflow, not the seven-step summary.
+- Model versions are the API model ids sent with each request. The dated snapshot a provider resolved an alias to was not saved.
+- Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit (provider default). Measured tokens are recorded for every run.

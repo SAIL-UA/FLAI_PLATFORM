@@ -10,4 +10,4 @@ About 3.4 percent of Marshall County residents aged 5 and over speak English "le
 
 **What we do not know.** The SVI figure is a county-wide survey estimate, not a count of people in flooded areas right now. It does not say which languages are spoken or where these residents live. We cannot say how many people are in the path of the floodwater, which roads are closed, or which shelters are open.
 
-**Sources.** NWS Huntsville Flash Flood Warning and Flood Watch, April 6, 2025; CDC/ATSDR SVI 2022.
+**Sources.** NWS Huntsville Flash Flood Warning and Flood Watch, April 6, 2025. CDC/ATSDR SVI 2022.

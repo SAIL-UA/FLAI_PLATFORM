@@ -10,4 +10,4 @@ March is the wettest month of the year in Colbert County, Alabama. From 2020 to 
 
 **What this cannot tell us.** These are five-year county averages. They do not forecast how much rain will fall this March, and a single storm can bring more or less than the average. The averages do not show which roads or homes flood, and they do not list shelters or safe routes.
 
-**Sources.** NOAA NCEI nClimGrid monthly county precipitation, Colbert County, 2020 to 2024; USGS Watershed Boundary Dataset.
+**Sources.** NOAA NCEI nClimGrid monthly county precipitation, Colbert County, 2020 to 2024. USGS Watershed Boundary Dataset.

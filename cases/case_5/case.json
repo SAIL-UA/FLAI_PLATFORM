@@ -10,7 +10,7 @@
  "task": "Identify the governing warning and keep its CATASTROPHIC threat despite the newer lower-tagged product; separate expired and other-area warnings; report rain fallen versus expected with the average rate; keep unstated counts, bounds, shelters and routes null; give the emergency call to action.",
  "author": "FLAI team (cases_new/, built by build_case.py)",
  "scenario_v4": "It is noon CDT on Wednesday, September 16, 2020, during Hurricane Sally. A Baldwin County public-information officer asks: \"What is the flash flood threat for Gulf Shores and Foley right now, and what should people do?\" The place is the two towns (an alert counts if its area includes either town).",
- "mode": "Historical replay of real events and official data; researcher-authored request",
+ "mode": "Historical replay of real events and official data. Researcher-authored request",
  "v4_question_file": "task/common_prompt.md",
  "required_sources": [
   {
@@ -90,11 +90,11 @@
   "run_inputs": "../run_config.json",
   "deviations_from_protocol": [
    "No web tools in any condition: models had no web search or browsing (design decision before the runs). Shenglin's A, B and C each list web tools.",
-   "The task prompt asks for steps 1-5 (assessment JSON and public story); steps 6-7 (visual plan, infographic) were not run, so the prompt is a five-step workflow, not the seven-step summary.",
-   "Model versions are the API model ids sent with each request; the dated snapshot a provider resolved an alias to was not saved.",
-   "Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit (provider default); measured tokens are recorded for every run."
+   "The task prompt asks for steps 1-5 (assessment JSON and public story). Steps 6-7 (visual plan, infographic) were not run, so the prompt is a five-step workflow, not the seven-step summary.",
+   "Model versions are the API model ids sent with each request. The dated snapshot a provider resolved an alias to was not saved.",
+   "Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit (provider default). Measured tokens are recorded for every run."
   ]
  },
  "case_version": "v4",
- "package_built_utc": "2026-12-03T13:54:52Z"
+ "package_built_utc": "2026-12-03T22:55:59Z"
 }
