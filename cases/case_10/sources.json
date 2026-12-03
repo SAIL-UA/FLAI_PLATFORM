@@ -1,0 +1,12 @@
+{
+ "cutoff_utc": "2025-06-02T15:00:00Z",
+ "required": [
+  {
+   "issuer": "NOAA NCEI",
+   "product_type": "Storm Events",
+   "issue_utc": null,
+   "why": "Flood and Flash Flood records"
+  }
+ ],
+ "optional": []
+}

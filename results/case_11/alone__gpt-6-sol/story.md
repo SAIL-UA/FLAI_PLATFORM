@@ -1,0 +1,7 @@
+This is a historical replay of a question asked at 10 a.m. CST on November 12, 2024. The requested measure is NOAA NCEI’s nClimGrid monthly precipitation total for Tuscaloosa County, Alabama, in October 2024. The published county records needed to verify that total were not available in the information provided for this replay. **The October total is therefore unknown here:** it cannot responsibly be stated in inches or converted to millimetres.
+
+For the same reason, I cannot say whether October 2024 was wetter or drier than recent Octobers. That comparison requires the published county totals for October 2020, 2021, 2022, and 2023, their four-year mean, and the October 2024 total. Reporting zero, or substituting a nearby weather station’s reading, would give a misleading answer.
+
+Even once verified, a county monthly average would not describe conditions at every farm or neighbourhood. Rain can vary across the county, and a monthly total does not show whether it fell gradually or in a few heavy storms. People making planting, irrigation, or drainage decisions should check local rain-gauge observations and current field conditions alongside the county figure.
+
+**Source needed:** NOAA NCEI, nClimGrid county monthly precipitation totals. This is a dataset, not an issued bulletin; its issue time is null. No dated extract of the relevant county records was available to verify values as published by the decision time.

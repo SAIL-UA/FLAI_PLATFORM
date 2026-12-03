@@ -1,0 +1,68 @@
+{
+ "case_id": "case_7",
+ "stage1": {
+  "place": "Demopolis, Marengo County, Alabama",
+  "decision_time_utc": "2019-03-06T16:00:00Z",
+  "window_end_utc": "2019-03-08T18:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Statement (FLS)",
+    "issue_utc": "2019-03-06T13:46:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Warning (FLW)",
+    "issue_utc": "2019-03-05T01:31:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The NWS Birmingham Flood Statement issued on 2019-03-06 at 13:46 UTC is the most current product providing the latest stage observation and forecast for the Demopolis Lock and Dam gauge.",
+   "The prior Flood Warning issued on 2019-03-05 at 01:31 UTC provides the previous observation and forecast for comparison."
+  ],
+  "gauge_id": "DMQA1",
+  "warning_event_id": "KBMX.FL.W.0039.000000T0000Z-190308T1800Z",
+  "selected_product_issued_utc": "2019-03-06T13:46:00Z",
+  "bulletin_age_minutes": 134,
+  "observed_age_minutes": 256
+ },
+ "stage4": {
+  "latest_stage_ft": 48.4,
+  "latest_observation_utc": "2019-03-06T11:45:00Z",
+  "prior_stage_ft": 48.6,
+  "prior_observation_utc": "2019-03-05T23:45:00Z",
+  "observed_change_ft": -0.2,
+  "observation_interval_hours": 12.0,
+  "average_observed_change_ft_per_hour": -0.017,
+  "river_trend": "falling",
+  "flood_stage_ft": 33.0,
+  "above_flood_stage_ft": 15.4,
+  "current_category": "moderate flood",
+  "previous_product_category": "moderate flood",
+  "forecast_category": "moderate flood",
+  "crest_already_occurred": true,
+  "crest_time_encoded_utc": "2019-03-04T12:00:00Z",
+  "crest_stage_ft": 50.1,
+  "forecast_crest_ft": null,
+  "fall_below_flood_stage_encoded_utc": "2019-03-08T12:00:00Z",
+  "previous_fall_below_encoded_utc": "2019-03-08T12:00:00Z",
+  "fall_below_revision_minutes": 0,
+  "hours_until_fall_below": 44,
+  "current_flood_warning": true,
+  "warning_end_utc": "2019-03-08T18:00:00Z",
+  "warning_minutes_remaining": 3000,
+  "conditional_impact_levels_ft": [
+   38.0,
+   48.0
+  ],
+  "stage_below_lowest_impact_level_ft": -10.4,
+  "moderate_flood_stage_ft": 43.0,
+  "gauge_water_surface_elevation_ft": null,
+  "cabins_flooded_count": null,
+  "interpretation": "The Tombigbee River at Demopolis is currently in moderate flood stage at 48.4 feet and slowly falling at about 0.02 feet per hour. It is expected to remain above the 33.0-foot flood stage until early Friday afternoon, March 8, with the flood warning active through Friday evening. Because the river stage remains above 48 feet, riverside cabins near or below the 48-foot impact level continue to experience flooding."
+ }
+}

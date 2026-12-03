@@ -1,0 +1,50 @@
+Alabama belongs to Timezone: America/Chicago (Central Time)
+
+```json
+{
+  "assessment_json": {
+    "case_id": "case_13",
+    "stage1": {
+      "place": "Alabama (all 67 counties)",
+      "decision_time_utc": "2025-06-02T15:00:00+00:00",
+      "period": "2020-2024"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        },
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events database",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used CDC/ATSDR SVI 2022 Racial & Ethnic Minority Status percentile rankings among Alabama counties.",
+        "Counted Flood and Flash Flood records from the NOAA NCEI database for the years 2020 through 2024 across all 67 Alabama counties."
+      ]
+    },
+    "stage4": {
+      "county_count": 67,
+      "statewide_event_count": null,
+      "spearman_rho": null,
+      "association": "none",
+      "significant_at_0_05": false,
+      "higher_minority_counties_have_more_floods": false,
+      "top_four_counties_by_event_count": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "interpretation": "Based on historical SVI minority status rankings and NCEI storm event counts from 2020-2024, there is no direct data provided within this historical replay payload to compute the statewide event count, Spearman correlation, or top counties. Consequently, the relationship cannot be established from the available dataset."
+    }
+  },
+  "story_md": "# Case 13: Minority Status and Flood History Across Alabama Counties\n\n**Situation Overview:** This is a historical replay assessing the relationship between county-level minority populations and historical flood events across all 67 Alabama counties as of June 2, 2025.\n\n**What the Data Shows:** Using the CDC/ATSDR Social Vulnerability Index (SVI) 2022 and historical flood records, the specific statewide event counts, Spearman rank correlations, and top county rankings for the 2020-2024 period are not populated in the current structured dataset (`null`). Therefore, a definitive statistical association between minority status percentiles and historical flood-event counts cannot be derived from the provided information.\n\n**Broader Context:** Researchers and emergency planners often examine social vulnerability alongside hazard history to understand community risk. However, reported flood events in databases like NCEI reflect population density, reporting biases, and local observation frequency rather than true physical flood risk or vulnerability alone.\n\n**What Residents Should Do:** Residents should remain aware of local flood hazards, monitor official National Weather Service alerts via NOAA Weather Radio or local media, and review safety guidelines such as \"Turn Around, Don't Drown\" when encountering flooded roadways.\n\n**Sources:** \n- CDC/ATSDR SVI 2022 (Issued: null)\n- NOAA NCEI Storm Events Database, 2020-2024 (Issued: null)"
+}
+```

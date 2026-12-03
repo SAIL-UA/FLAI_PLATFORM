@@ -1,0 +1,7 @@
+This is a **historical replay** for 8:45 a.m. CDT on Sunday, April 6, 2025, not a current flood alert. The location is the Quad at the University of Alabama. I cannot verify which National Weather Service flood warnings, advisories, or watches covered the Quad at that time, so their status is unknown here—not confirmed absent.
+
+I also cannot identify the nearest facilities on the HIFLD national shelter list or give their straight-line distances from the Quad, listed evacuation capacities, or floodplain designations without the facility records. No nearby shelter count or capacity total has been verified. Most importantly, inclusion on a shelter-facility list does **not** mean a building was open, staffed, accessible, or safe during this rain. I have no decision-time official announcement confirming an open shelter.
+
+Before directing anyone to a facility, the emergency-management officer should check the NWS products issued no later than 13:45 UTC on April 6, confirm whether their alert areas include the Quad, and check the HIFLD facility records against an official, time-stamped shelter-opening announcement. People facing immediate danger should follow local emergency instructions, move away from rising water, and never drive through flooded roads.
+
+**Sources and issue times:** No NWS product or HIFLD facility record was available for verification in this response. Consequently, there are no source issue times to report and no basis for naming a nearest shelter.

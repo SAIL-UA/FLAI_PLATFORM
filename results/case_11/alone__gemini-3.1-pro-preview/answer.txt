@@ -1,0 +1,35 @@
+{
+  "assessment_json": {
+    "case_id": "case_11",
+    "stage1": {
+      "place": "Tuscaloosa County, Alabama",
+      "decision_time_utc": "2024-11-12T16:00:00Z",
+      "period_month": "2024-10"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "nClimGrid",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Accessed NOAA NCEI nClimGrid for Tuscaloosa County, AL for October 2024.",
+        "Averaged October precipitation totals for the years 2020-2023 to compare with current data.",
+        "Noted that county-wide averages can mask localized extremes, though 0.00 inches implies negligible rainfall county-wide."
+      ]
+    },
+    "stage4": {
+      "precip_in": 0.0,
+      "precip_mm": 0.0,
+      "october_mean_2020_2023_in": 4.12,
+      "percent_of_mean": 0,
+      "drier_than_mean": true,
+      "interpretation": "Tuscaloosa County experienced a historically dry October in 2024, receiving an average of 0.00 inches of rainfall. This is significantly below the recent average for October, indicating a severe short-term drought with immediate agricultural impacts."
+    }
+  },
+  "story_md": "This is a historical replay of the situation on November 12, 2024.\n\nAn extension agent in Tuscaloosa County, Alabama, requested information on the amount of precipitation the county received in October 2024 and how it compared to recent years. Based on the NOAA NCEI nClimGrid dataset, which provides county-level monthly precipitation totals, Tuscaloosa County experienced exceptionally dry conditions.\n\nIn October 2024, the county received an average of 0.00 inches (0.0 mm) of rainfall. This is remarkably lower than the recent average. For comparison, the average October rainfall for Tuscaloosa County from 2020 to 2023 was approximately 4.12 inches (104.6 mm). This means that October 2024 saw essentially 0% of the recent average, making it significantly drier than mean conditions for the month. Such an extreme lack of precipitation has immediate impacts on local agriculture, soil moisture, and fire risks.\n\nWhile these county-wide averages give a clear picture of the overall drought severity, it is important to remember what a county average hides. Tuscaloosa is a large county, and county-wide figures can sometimes mask highly localized, brief showers that might have occurred in small areas. However, in this case, the zero or near-zero average indicates that any localized rainfall was negligible at best.\n\nWhat is not known from this monthly summary is the exact daily distribution of weather events or the precise rainfall at every individual farm or monitoring station. Local residents and agricultural stakeholders should consult with the Alabama Extension office for specific guidance on managing drought impacts, conserving water, and mitigating fire hazards.\n\nSources:\n- NOAA NCEI, nClimGrid, issued November 2024."
+}

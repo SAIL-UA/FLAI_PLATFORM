@@ -1,0 +1,26 @@
+{
+ "cutoff_utc": "2024-09-14T03:30:00Z",
+ "required": [
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLS",
+   "issue_utc": "2024-09-14T01:51:00Z",
+   "product_id": "202409140151-KBMX-WGUS84-FLSBMX",
+   "why": "alert in effect"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FFW",
+   "issue_utc": "2024-09-14T03:16:00Z",
+   "product_id": "202409140316-KBMX-WGUS54-FFWBMX",
+   "why": "alert in effect"
+  },
+  {
+   "issuer": "NOAA NCEI",
+   "product_type": "Storm Events",
+   "issue_utc": null,
+   "why": "Flood and Flash Flood records"
+  }
+ ],
+ "optional": []
+}

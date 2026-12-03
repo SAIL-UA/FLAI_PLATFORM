@@ -1,0 +1,48 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_19",
+    "stage1": {
+      "place": "Montgomery, Montgomery County, Alabama",
+      "decision_time_utc": "2020-02-21T16:00:00Z",
+      "window_end_utc": "2020-02-24T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No product text was supplied with this case. The FLAI datasets are listed by name only, and their contents are not given. So no NWS Flood Warning, Flood Statement or HML issuance could be read, dated, or checked as current, replaced, or about another gauge.",
+        "Montgomery County is served by the NWS Birmingham office (BMX). Any river flood warning for this point would be expected to carry a KBMX.FL.W.#### event ID. The event number cannot be confirmed without the product, so warning_event_id is null.",
+        "The Alabama River at Montgomery forecast point is commonly identified as MGMA1. This identifier was not confirmed from a product in hand, so gauge_id is left null rather than asserted.",
+        "Because no product was selected, bulletin age and observation age cannot be computed and are null.",
+        "No values were drawn from later events or present-day data, as the replay rules require."
+      ],
+      "gauge_id": null,
+      "warning_event_id": null,
+      "selected_product_issued_utc": null,
+      "bulletin_age_minutes": null,
+      "observed_age_minutes": null
+    },
+    "stage4": {
+      "latest_stage_ft": null,
+      "latest_observation_utc": null,
+      "prior_stage_ft": null,
+      "prior_observation_utc": null,
+      "observed_change_ft": null,
+      "flood_stage_ft": null,
+      "above_flood_stage_ft": null,
+      "current_category": null,
+      "forecast_category": null,
+      "forecast_crest_ft": null,
+      "forecast_crest_time_encoded_utc": null,
+      "fall_below_flood_stage_encoded_utc": null,
+      "current_flood_warning": null,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": null,
+      "interpretation": "The current level of the Alabama River at Montgomery cannot be stated from the material provided, because no NWS product text for this gauge was available to read. Any number given here would be an estimate, and the rules forbid that. The answer must come from the latest NWS Birmingham Flood Warning or Flood Statement and the river forecast (HML) for this point, issued at or before 16:00Z on 21 February 2020."
+    }
+  },
+  "story_md": "# Alabama River at Montgomery: what we can and cannot say\n\n*This is a historical replay of Friday, February 21, 2020, at 10 a.m. CST (16:00 UTC). It is not a live alert.*\n\nAfter several days of heavy rain, people want to know how high the Alabama River is at Montgomery. Right now we cannot give a reliable number.\n\n## What is known\n\nThe official source for this river is the National Weather Service office in Birmingham. It issues flood warnings, flood statements and river forecasts for Montgomery County. Those products give:\n\n- the latest measured river level and the time it was taken\n- the flood stage\n- the flood category (minor, moderate or major)\n- any forecast crest\n\n## What is not known\n\nThe text of those products was not available for this report. We do not know:\n\n- the latest observed level or when it was measured\n- whether the river is above flood stage, or its category\n- whether a crest is forecast, how high it would be, or when\n- whether a flood warning is in effect, or when it would end\n\nWe will not guess any of these numbers. A forecast crest is a prediction, not a measurement, and the two should always be reported separately.\n\n## What people near the river should do\n\n- Check the latest National Weather Service Birmingham flood warning or statement for the Alabama River at Montgomery. Also check the river forecast page for this gauge.\n- Follow instructions from the Montgomery County Emergency Management Agency.\n- If you live, work or park in low areas near the river, be ready to move people, pets, vehicles and valuables to higher ground.\n- Never drive or walk into flooded roads or parking areas. Turn around, don't drown.\n- Keep children away from fast-moving water and riverbanks.\n\n## Sources\n\n- No National Weather Service product text was available for this replay, so no issue times can be listed.\n- The expected source is the National Weather Service Birmingham Flood Warning or Flood Statement, plus the river forecast for the Alabama River at Montgomery, issued at or before 16:00 UTC on February 21, 2020.\n"
+}
+```

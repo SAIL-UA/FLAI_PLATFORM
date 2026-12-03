@@ -1,7 +1,0 @@
-{
- "name": "Huntsville flash flood warning, May 2024 (new case 6)",
- "decision_time_utc": "2024-05-09T14:30Z",
- "window_hours": 2.5,
- "note": "Products issued at or before 9:30 a.m. CDT Thursday, May 9, 2024. Window ends with Flash Flood Warning 0004 at noon CDT.",
- "tailwater_as_stage": true
-}

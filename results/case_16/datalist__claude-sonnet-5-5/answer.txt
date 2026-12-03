@@ -1,0 +1,45 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_16",
+    "stage1": {
+      "place": "Marshall County, Alabama",
+      "decision_time_utc": "2025-04-06T11:15:00Z",
+      "window_end_utc": null
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "I could not open the NWS products (Flash Flood Warnings, Flood Watches, Flood Advisories) or the CDC/ATSDR SVI 2022 county table. The task lists these datasets but does not give their contents, so I did not use any of them.",
+        "Decision time: 6:15 a.m. CDT is UTC-5, which gives 2025-04-06T11:15:00Z. This comes from the question and is not from a data source.",
+        "I do not know whether any Flash Flood Warning, Flood Advisory or Flood Watch covered Marshall County at the decision time. window_end_utc, the warning fields and the watch fields are null instead of guessed. If a check shows no warning was in effect, window_end_utc becomes 2025-04-06T17:15:00Z (decision time plus 6 hours).",
+        "SVI 2022 is built on ACS 5-year estimates for 2016-2020. This is stated from the SVI documentation and is not read from the county record.",
+        "I did not remember the Marshall County limited-English count, percent, margins of error or percentiles reliably, so they are null. An estimate would break the rule against inventing values.",
+        "The SVI measure is persons aged 5 and over who speak English less than well. It is a survey estimate with a margin of error, and it is not a count of people who need translated alerts."
+      ]
+    },
+    "stage4": {
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "warning_expires_utc": null,
+      "county_fully_in_warning": null,
+      "svi": {
+        "svi_data_year": 2022,
+        "acs_period": "2016-2020",
+        "limited_english_people": null,
+        "limited_english_people_moe": null,
+        "limited_english_percent": null,
+        "limited_english_moe_percentage_points": null,
+        "limited_english_state_percentile": null,
+        "limited_english_national_percentile": null
+      },
+      "interpretation": "I could not verify the warning status or the SVI limited-English figures for Marshall County, so I give no percentage and no warning end time. Once the SVI 2022 county record and the NWS Huntsville products issued by 11:15Z on April 6, 2025 are checked, the fields can be filled in. Until then, the emergency manager should not treat any number from this assessment as the share of people needing translated alerts."
+    }
+  },
+  "story_md": "# Limited English and flood alerts in Marshall County, Alabama\n\n**This is a historical replay for the morning of Sunday, April 6, 2025 (6:15 a.m. CDT). It is not a live alert.**\n\n## What we can and cannot say\n\nThe emergency manager asked what share of people in the Marshall County flash flood warning area have limited English proficiency. I could not open the National Weather Service (NWS) warning products or the CDC/ATSDR Social Vulnerability Index (SVI) 2022 county data. I will not make up numbers, so the answer is incomplete.\n\n- **Warning and end time:** not confirmed. I do not know whether a Flash Flood Warning covered Marshall County at that time, how long it ran, or whether it covered the whole county.\n- **Limited-English share and count:** not known. SVI 2022 measures people aged 5 and over who speak English less than well. It uses 2016-2020 survey estimates, which carry a margin of error. I have no value for Marshall County, so I give no percentage, count or margin of error.\n\n## What this means for translated alerts\n\nThe SVI number is a survey estimate for the whole county. It is not a count of who is inside a warning polygon, and it does not say which languages people speak. Until the figure is checked, local officials should plan for translated alerts using local knowledge of the community, such as schools, churches and community groups.\n\n## What people should do\n\nIf flash flooding is possible, move to higher ground. Never drive through flooded roads. Check on neighbors who may not have received an alert in a language they understand.\n\n## Sources\n\nNo source was used for a value.\n\n- NWS Huntsville Flash Flood Warnings and Flood Watches: issue times not confirmed.\n- CDC/ATSDR SVI 2022 (county data): no issue time; not read."
+}
+```

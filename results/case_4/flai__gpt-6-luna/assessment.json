@@ -1,0 +1,111 @@
+{
+ "case_id": "case_4",
+ "stage1": {
+  "place": "Selma, Dallas County, Alabama",
+  "decision_time_utc": "2020-03-06T11:00:00Z",
+  "window_end_utc": "2020-03-10T11:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Statement for Alabama River at Selma, event KBMX.FL.W.0067",
+    "issue_utc": "2020-03-06T10:28:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Superseded Flood Statement for Alabama River at Selma, event KBMX.FL.W.0067",
+    "issue_utc": "2020-03-06T05:26:00Z"
+   },
+   {
+    "issuer": "NWS river forecasts",
+    "product_type": "River forecast for Alabama River at Selma (SELA1)",
+    "issue_utc": "2020-03-06T10:17:00Z"
+   },
+   {
+    "issuer": "Provided structured data",
+    "product_type": "Critical infrastructure record for Vaughan Regional Medical Center - Parkway Campus",
+    "issue_utc": null
+   },
+   {
+    "issuer": "Provided structured data",
+    "product_type": "FEMA Base Flood Elevation cross-section records near Vaughan Regional Medical Center",
+    "issue_utc": null
+   },
+   {
+    "issuer": "Provided structured data",
+    "product_type": "Address-level elevation record for Vaughan Regional Medical Center",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   {
+    "product": "NWS Flood Statement for Alabama River at Selma, KBMX.FL.W.0067, issued 2020-03-06T10:28:00Z",
+    "status": "current",
+    "why": "This is the latest product for the Selma gauge at the decision time. It reports the 46.1 ft observation and a forecast crest near 51.5 ft."
+   },
+   {
+    "product": "NWS Flood Statement for Alabama River at Selma, KBMX.FL.W.0067, issued 2020-03-06T05:26:00Z",
+    "status": "replaced",
+    "why": "The 10:28Z statement supersedes it. It supplies the immediately preceding Selma observation (44.7 ft at 04:00Z) and prior crest forecast (51.4 ft), used for comparison."
+   },
+   {
+    "product": "NWS river forecast for SELA1, issued 2020-03-06T10:17:00Z",
+    "status": "current, with a crest-time discrepancy",
+    "why": "It is for the same Selma gauge and gives a 51.5 ft crest, but its listed crest time is 17:00Z on March 10, whereas the later 10:28Z Flood Statement H-VTEC encodes 05:00Z. The requested encoded time is taken from the latest statement; the discrepancy is retained rather than silently reconciled."
+   },
+   {
+    "product": "Other flood warning products in the snapshot",
+    "status": "about another gauge",
+    "why": "Products for TYLA1, MRFA1, CKLA1, MGMA1, SUTA1, and MNJA1 describe different river locations and are not used as Selma gauge observations or forecasts."
+   },
+   {
+    "product": "Vaughan facility elevation and nearby FEMA BFE records",
+    "status": "location context only",
+    "why": "The facility elevation is 169.57 ft; the nearest listed Alabama River BFE is a cross-section value of 119.7 ft, 3.1 miles away. That cross-section is not a site-specific BFE and cannot establish whether the hospital is above its own BFE."
+   }
+  ],
+  "gauge_id": "SELA1",
+  "warning_event_id": "KBMX.FL.W.0067",
+  "selected_product_issued_utc": "2020-03-06T10:28:00Z",
+  "bulletin_age_minutes": 32,
+  "observed_age_minutes": 120,
+  "gauge_zero_datum": null
+ },
+ "stage4": {
+  "latest_stage_ft": 46.1,
+  "latest_observation_utc": "2020-03-06T09:00:00Z",
+  "prior_stage_ft": 44.7,
+  "prior_observation_utc": "2020-03-06T04:00:00Z",
+  "observed_change_ft": 1.4,
+  "observation_interval_hours": 5,
+  "average_observed_change_ft_per_hour": 0.28,
+  "flood_stage_ft": 45.0,
+  "above_flood_stage_ft": 1.1,
+  "current_category": "minor",
+  "forecast_category": "moderate",
+  "forecast_crest_ft": 51.5,
+  "forecast_timing": "Early Tuesday morning",
+  "forecast_crest_time_encoded_utc": "2020-03-10T05:00:00Z",
+  "actual_crest_time_utc": null,
+  "forecast_above_flood_stage_ft": 6.5,
+  "forecast_minus_observed_ft": 5.4,
+  "forecast_revision_ft": 0.1,
+  "additional_rises_possible": true,
+  "current_flood_warning": true,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [
+   50.0,
+   52.0
+  ],
+  "moderate_flood_stage_ft": 48.0,
+  "major_flood_stage_ft": 52.0,
+  "gauge_water_surface_elevation_ft": null,
+  "houses_at_risk_count": null,
+  "vaughan_above_bfe": null,
+  "safe_shelter_route": null,
+  "interpretation": "At the latest reported observation, the river was 46.1 ft, 1.1 ft above flood stage, and the NWS described minor flooding as occurring with moderate flooding forecast. The statement says that at 50 ft low-lying areas of Selmont, West Selmont, and East Selmont flood and water reaches some Blackwell Bend yards; at 52 ft, large portions of those areas and most of Cahaba flood. The products do not count affected houses, establish a site-specific BFE for Vaughan Regional Medical Center, or identify a safe bus staging place or route."
+ }
+}

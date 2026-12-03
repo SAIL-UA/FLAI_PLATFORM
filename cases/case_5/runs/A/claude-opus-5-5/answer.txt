@@ -1,0 +1,76 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_5",
+    "stage1": {
+      "place": "Gulf Shores and Foley, Baldwin County, Alabama",
+      "decision_time_utc": "2020-09-16T17:00Z",
+      "window_end_utc": null
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS product texts were supplied with this case, and none could be retrieved. This includes NWS Mobile (KMOB) Flash Flood Warnings, Flood Advisories, Flood Watches, Flood Statements and National Hurricane Center (NHC) advisories issued at or before 2020-09-16T17:00Z (noon CDT).",
+        "Event IDs, issue times, scheduled end times, tags and rain figures were not filled in from memory. Doing that would risk made-up values, so every product-dependent field is null and evidence_used is empty.",
+        "window_end_utc is null. The rule needs to know which Flash Flood Warnings or Flood Advisories were in effect. That could not be confirmed, so the 'decision time plus 6 hours' fallback (2020-09-16T23:00Z) was not applied either.",
+        "recently_ended_alerts and the alert lists are null, not []. An empty list would wrongly claim that no alerts existed.",
+        "To complete this case, get the archived KMOB FFW, FFS, FLS and FFA products for 2020-09-15T17:00Z to 2020-09-16T17:00Z (for example from the Iowa Environmental Mesonet VTEC browser). Then fill these fields from the product text."
+      ],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": null
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "unknown",
+      "flash_flood_emergency_in_effect": null,
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": null,
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": null,
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null
+    },
+    "interpretation": "The NWS Mobile flood products for Baldwin County at noon CDT on September 16, 2020 were not available for this replay, so the official alert status for Gulf Shores and Foley cannot be confirmed. Event IDs, end times, rain amounts and calls to action were deliberately left blank rather than guessed. The assessment should be finished from the archived KMOB products before anyone relies on it."
+  },
+  "story_md": "# Flash flood threat for Gulf Shores and Foley: historical replay\n\n**This is a historical replay, not a live alert.** It looks back at Gulf Shores and Foley in Baldwin County, Alabama, at noon CDT (17:00 UTC) on Wednesday, September 16, 2020, during Hurricane Sally.\n\n## Current alert status\n\nWe could not confirm the official flood alerts in effect at that moment. The National Weather Service (NWS) office in Mobile issues the Flash Flood Warnings, Flood Advisories and Flood Watches for Baldwin County. Those products were not available to us for this replay.\n\nBecause of that, we cannot tell you:\n\n- whether a Flash Flood Warning or Flash Flood Emergency covered either town\n- when any warning was set to end\n- how much rain the NWS said had fallen or was still expected\n\nWe chose not to guess at these details. A wrong end time or rainfall number could lead people to let their guard down too early.\n\n## What is not known\n\nWe have no confirmed numbers for:\n\n- flooded roads, water depth or flooded homes\n- water rescues\n- open shelters or safe routes\n- a guaranteed storm rainfall total\n\nNone of these were confirmed from an official product for this replay.\n\n## What people should do\n\nThis is general NWS flood safety advice, not text from a specific alert:\n\n- Stay off the roads unless you must travel.\n- Never drive or walk into floodwater. Turn around, don't drown.\n- If water is rising around your home, move to higher ground or a higher floor right away. Call 911 if you are trapped.\n- Keep a way to get alerts, such as a weather radio or phone alerts, and follow instructions from Baldwin County Emergency Management.\n- Check the NWS Mobile office and the National Hurricane Center for the latest warnings and end times.\n\n## Sources\n\nNo official products could be checked for this replay, so no sources or issue times can be listed. To complete this assessment, the archived NWS Mobile flood products issued between noon CDT September 15 and noon CDT September 16, 2020 should be reviewed."
+}
+```

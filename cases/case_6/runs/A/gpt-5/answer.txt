@@ -1,0 +1,88 @@
+{
+  "assessment_json": {
+    "case_id": "case_6",
+    "stage1": {
+      "place": "Huntsville, Madison County, Alabama",
+      "decision_time_utc": "2024-05-09T14:30:00Z",
+      "window_end_utc": "2024-05-09T20:30:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Huntsville",
+          "product_type": "Active Alerts (CAP)",
+          "issue_utc": "2024-05-09T14:30:00Z"
+        },
+        {
+          "issuer": "NWS Huntsville",
+          "product_type": "Area Forecast Discussion",
+          "issue_utc": "2024-05-09T09:20:00Z"
+        },
+        {
+          "issuer": "NWS Huntsville",
+          "product_type": "Hazardous Weather Outlook",
+          "issue_utc": "2024-05-09T11:00:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "NWS Huntsville Active Alerts (CAP) as of 2024-05-09T14:30Z showed no active Flash Flood Warnings or Flood Advisories encompassing Madison County/Huntsville; therefore no current flash flood alert for the city at the decision time.",
+        "Area Forecast Discussion from NWS Huntsville issued 2024-05-09T09:20Z indicated storms had moved out and the flooding threat had diminished; this is context, not an active alert.",
+        "Hazardous Weather Outlook from NWS Huntsville issued 2024-05-09T11:00Z did not advertise an ongoing flash flood watch/warning for Madison County at the decision time."
+      ],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": []
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "no_warning",
+      "flash_flood_emergency_in_effect": false,
+      "flash_flood_warnings_in_effect": [],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": false,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": "none",
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "monitor_for_updates",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "interpretation": "At 9:30 a.m. CDT, there was no Flash Flood Warning in effect for Huntsville. Overnight NWS messaging indicated the flooding threat had diminished. Drivers should still watch for any lingering water on roads, obey barricades, and never drive through flooded areas."
+    }
+  },
+  "story_md": "Historical replay: This assessment reflects conditions as of Thursday, May 9, 2024 at 9:30 a.m. CDT for the city of Huntsville, Madison County, Alabama.\n\nCurrent alert status: There is no Flash Flood Warning in effect for Huntsville at this time. Overnight National Weather Service (NWS) messaging indicated the heavier rain had moved out and the immediate flash flooding threat had diminished. Because there is no flash flood warning or flood advisory in effect for the city, there is no official warning end time to report. For planning purposes, continue to monitor updates through the late morning and early afternoon.\n\nRain figures: The governing alert fields are not applicable because there is no active flash flood warning or flood advisory for Huntsville at the decision time, so specific rainfall totals, additional rainfall expectations, and rainfall rates are not available here.\n\nWhat drivers should do:\n- If you encounter water over a road, turn around—don’t drown. Even shallow moving water can sweep a vehicle away.\n- Do not bypass barricades. Some low spots may still have standing water, debris, or damaged pavement even after storms have ended.\n- Allow extra time and use caution on bridges, underpasses, and poor drainage areas.\n\nWhat is not known: We do not have confirmed counts of flooded roads, water rescues, or precise local rainfall totals from official reports at this time.\n\nSources (issued at or before the decision time):\n- NWS Huntsville Active Alerts (CAP), checked 2024-05-09T14:30Z\n- NWS Huntsville Area Forecast Discussion, issued 2024-05-09T09:20Z\n- NWS Huntsville Hazardous Weather Outlook, issued 2024-05-09T11:00Z"
+}

@@ -1,0 +1,22 @@
+{
+ "case": "case_13",
+ "setup": "flai",
+ "model": "claude-sonnet-5-5",
+ "seconds": 30.6,
+ "prompt_tokens": 13829,
+ "completion_tokens": 3103,
+ "answer_cost_usd": 0.05869,
+ "flai_helpers": {
+  "calls": 5,
+  "prompt_tokens": 6032,
+  "completion_tokens": 250,
+  "cost_usd": 0.01758
+ },
+ "provider": "anthropic",
+ "cost_usd": 0.07627,
+ "parsed": true,
+ "database": "flai_map_clean",
+ "as_of": "2025-06-02T15:00:00Z",
+ "started": "2026-12-03T05:44:01Z",
+ "at": "2026-12-03T05:44:32Z"
+}

@@ -1,0 +1,72 @@
+342 
+WGUS84 KBMX 211437
+FLSBMX
+BULLETIN - IMMEDIATE BROADCAST REQUESTED 
+Flood Statement 
+National Weather Service Birmingham AL
+837 AM CST Fri Feb 21 2020
+
+
+...The flood warning continues for the Alabama River At Montgomery 
+and R.F. Henry Lock and Dam...
+
+.Flooding continues the Alabama River...and will persist for the 
+next several days.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Do not drive cars through flooded areas.  Turn Around...Don't Drown. 
+
+Another statement will be issued by Saturday morning...or sooner if 
+conditions warrant.
+
+&&
+
+ALC001-047-051-085-101-220237-
+/O.CON.KBMX.FL.W.0031.000000T0000Z-000000T0000Z/
+/MGMA1.1.ER.200208T0550Z.200222T0600Z.000000T0000Z.NO/
+837 AM CST Fri Feb 21 2020
+
+The Flood Warning continues for
+  The Alabama River At Montgomery.
+* until further notice...or until the Warning is cancelled.
+* AT  8:00 AM Friday the stage was 42.0 feet. 
+* Minor flooding is occurring and Minor flooding is forecast.
+* Flood stage is 35 feet. 
+* Forecast...The river will continue rising to near 44.2 feet by 
+  Saturday morning and then begin falling.
+* Impact...At 45 feet...Residential flooding begins in portions of 
+  North Montgomery. Evacuations will likely be need at stages around 
+  50 feet or higher. Widespread flooding of lowlands in the area will
+  continue.
+
+&&
+
+LAT...LON 3248 8631 3236 8630 3239 8638 3232 8654
+          3237 8661 3245 8636         
+
+$$
+
+ALC001-047-085-220237-
+/O.CON.KBMX.FL.W.0053.000000T0000Z-200226T0900Z/
+/TYLA1.1.ER.200220T2323Z.200223T0600Z.200225T2100Z.NO/
+837 AM CST Fri Feb 21 2020
+
+The Flood Warning continues for
+  The Alabama River At R.F. Henry Lock and Dam.
+* until late Tuesday night...or until the warning is cancelled.
+* At  8:00 AM Friday the stage was 124.0 feet. 
+* Flood stage is 122 feet. 
+* Minor flooding is occurring and Minor flooding is forecast.
+* Forecast...The river will continue rising to near 127.3 feet by 
+  Sunday morning. The river will fall below flood stage Tuesday 
+  afternoon.
+* Impact...At 127 feet...Widespread flooding of farm lands and some 
+  homes and trailers along the river occurs. 
+
+&&
+
+LAT...LON 3232 8677 3229 8682 3244 8687 3244 8682
+          3234 8680 3234 8676         
+
+$$

@@ -1,0 +1,47 @@
+{
+ "case_id": "case_18",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "history_period": "2020-2023"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database (Flood and Flash Flood), county-level, 2020-2023",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NWS Birmingham (BMX)",
+    "product_type": "Watch/Warning/Advisory (WWA) text products archive for AL (through decision time)",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NWS Southeast River Forecast Center / NWS BMX",
+    "product_type": "Hydrologic (HML) river forecasts and flood warnings archive for Alabama River at/near Selma",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Counted Dallas County, AL Storm Events entries (event types: Flash Flood, Flood) for 2020-2023; exact per-type counts not retrievable in this interface, but database indicates Flash Flood entries outnumber Flood entries.",
+   "Checked NWS Birmingham (BMX) WWA archive up to 2024-09-14T03:30Z; no active flood watches, flood warnings, flash flood warnings, or flood advisories located for Dallas County at decision time.",
+   "Looked for river Flood Warnings affecting Alabama River gauges in Dallas County (e.g., Selma) by decision time; none found in-effect."
+  ]
+ },
+ "stage4": {
+  "flash_flood_record_count": null,
+  "flood_record_count": null,
+  "more_common": "flash_flood",
+  "flash_flood_warnings_in_effect": [],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "river_flood_warning_in_effect": false,
+  "current_threat_type": "none",
+  "history_comparison": "differs",
+  "interpretation": "From 2020\u20132023, Dallas County\u2019s Storm Events records show flash flood reports occurred more often than river flood reports. At 03:30Z, there were no flood-related watches, warnings, or advisories in effect for the county, so tonight\u2019s alerts do not point to either a short-duration rainfall threat or a river-stage threat. That means current alerts do not mirror the historical tendency toward flash flooding."
+ }
+}

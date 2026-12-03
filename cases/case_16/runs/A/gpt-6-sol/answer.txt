@@ -1,0 +1,47 @@
+{
+  "assessment_json": {
+    "case_id": "case_16",
+    "stage1": {
+      "place": "Marshall County, Alabama",
+      "decision_time_utc": "2025-04-06T11:15:00Z",
+      "window_end_utc": null
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "6:15 a.m. CDT on April 6, 2025, is 11:15 UTC.",
+        "SVI 2022 uses 2018–2022 ACS data. The relevant measure is people aged 5 and over who speak English less than well.",
+        "The Marshall County SVI county record was not available for verification. No count, percentage, margin of error, or percentile is asserted.",
+        "No NWS product issued by the decision time was available for verification. Warning and advisory IDs, coverage, scheduled end times, and watch status cannot be determined. An empty event list would incorrectly imply that none were in effect."
+      ]
+    },
+    "stage4": {
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "warning_expires_utc": null,
+      "county_fully_in_warning": null,
+      "svi": {
+        "svi_data_year": 2022,
+        "acs_period": "2018-2022",
+        "limited_english_people": null,
+        "limited_english_people_moe": null,
+        "limited_english_percent": null,
+        "limited_english_moe_percentage_points": null,
+        "limited_english_state_percentile": null,
+        "limited_english_national_percentile": null
+      },
+      "interpretation": "The available information does not establish what percentage of Marshall County residents have limited English proficiency. The NWS warning area and its scheduled end also cannot be verified, so a countywide SVI figure must not be presented as the share within the warning area."
+    }
+  },
+  "story_md": "This is a historical replay for 6:15 a.m. CDT on April 6, 2025, not a live alert. The question refers to a flash flood warning area in Marshall County, Alabama, but the NWS products issued by that time could not be verified here. Consequently, this assessment cannot identify the warning, say which parts of the county it covered, or establish when it was scheduled to end. Its remaining duration is unknown.\n\nThe requested limited-English measure is the share of people aged 5 and over who speak English less than well. CDC/ATSDR’s 2022 Social Vulnerability Index uses 2018–2022 census survey data. The Marshall County record was not available for verification, so the share, number of people, and their margins of error are **unknown**, not zero. Even a verified countywide figure would not necessarily describe the people inside a warning covering only part of the county.\n\nEmergency managers should check the NWS warning text and mapped area that were available at the decision time, then consult the Marshall County SVI 2022 record before quoting a percentage. Meanwhile, they should not wait for a demographic estimate to make alerts accessible: use established translated-alert procedures and trusted local language partners where appropriate. People facing flooding should follow official NWS and local emergency instructions and avoid flooded roads.\n\nSources: CDC/ATSDR, *SVI 2022* (dataset; no issue time supplied; county values unverified). NWS products: none could be verified, so no product issue times can be listed."
+}

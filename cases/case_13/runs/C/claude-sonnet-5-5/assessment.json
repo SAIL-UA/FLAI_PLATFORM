@@ -1,0 +1,49 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database (flood_event_history excerpt for the Alabama query point)",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NWS Birmingham (BMX)",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2025-06-02T11:44:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time: 10:00 a.m. CDT on 2025-06-02 = 2025-06-02T15:00:00Z. Alabama is in America/Chicago (Central Time).",
+   "The SVI data supplied covers only one county, Dallas County. Its Racial & Ethnic Minority Status percentile among Alabama counties is 0.9242. Minority SVI values for the other 66 counties were not supplied.",
+   "The flood event history supplied is a short list near the query point, not a statewide county-by-county list of Flood and Flash Flood records. It has two records. The 2025-05-10 Flash Flood (Dallas) is outside 2020-2024 and was excluded. The 2021-03-16 Flash Flood is inside the period.",
+   "The 2021-03-16 record is labelled county 'Dallas' but warning_zone 'WILCOX CO.' (location 32.23, -87.4). The county attribution is uncertain and the record was not used for any count.",
+   "The statewide event count, per-county counts, ranking of counties and Spearman correlation cannot be computed from the supplied data. They are reported as null, not estimated.",
+   "The 67 counties come from the question wording, not from the supplied data rows.",
+   "The BMX snapshot shows no flood watches or warnings in effect at decision time. The forecast discussion says it stays dry through Tuesday, with showers and storms from Wednesday and a stronger chance over the weekend. This is context only and plays no part in the correlation.",
+   "A percentile rank is a ranking among Alabama counties, not a share of residents."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": null,
+  "significant_at_0_05": null,
+  "higher_minority_counties_have_more_floods": null,
+  "top_four_counties_by_event_count": null,
+  "interpretation": "The supplied data cannot answer whether Alabama counties with higher minority populations have more flood events, because it has minority percentiles and event counts for only one county. Dallas County ranks high on minority status (0.9242 among Alabama counties) and has at least one 2020-2024 Flash Flood record, but one county cannot show a pattern. A Spearman correlation needs counts and percentiles for all 67 counties."
+ }
+}

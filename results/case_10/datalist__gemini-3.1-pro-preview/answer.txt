@@ -1,0 +1,36 @@
+{
+  "assessment_json": {
+    "case_id": "case_10",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period_year": 2024
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events database",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The NOAA NCEI Storm Events database is identified as the official source for this query.",
+        "The contents of the required dataset are explicitly withheld in the prompt ('their contents are not given here').",
+        "Because the source data is unavailable and estimates are prohibited by the rules, all counts and dates are recorded as null."
+      ]
+    },
+    "stage4": {
+      "flood_event_count": null,
+      "flash_flood_event_count": null,
+      "flood_type_event_count": null,
+      "episode_count": null,
+      "event_dates": null,
+      "most_recent_event_date": null,
+      "interpretation": "Because the contents of the NOAA NCEI Storm Events database were not provided, the exact number of flood events in Jefferson County for 2024 cannot be determined. In accordance with strict reporting rules, no estimates have been made."
+    }
+  },
+  "story_md": "This report is a historical replay of the information available to emergency managers as of 10 a.m. CDT on Monday, June 2, 2025.\n\nWe were asked by a Jefferson County emergency-management planner to determine how many flood events were recorded in the county during the 2024 calendar year. To answer this, we rely on the NOAA National Centers for Environmental Information (NCEI) Storm Events database. A Storm Events record officially counts documented occurrences of significant weather phenomena, such as a localized flash flood or a broader areal flood. These individual records are grouped by the broader weather episode that caused them. However, a record does not capture every minor instance of standing water or poor drainage; it focuses strictly on events that pose a documented threat to life, property, or commerce.\n\nAt this time, the exact contents of the 2024 NCEI Storm Events database were not made available to us. Because of this missing data, the total count of flood events is entirely unknown. Consequently, we also do not know how this count splits by type—between flash floods and standard floods—nor do we know the dates of these events or the number of distinct storm episodes they belong to. We strictly avoid making estimates when the historical records are not present.\n\nEven though the exact statistics for 2024 are not known today, residents and emergency planners must remain prepared. Flash floods can happen rapidly and with little warning. People should always have a reliable way to receive National Weather Service alerts, establish an evacuation plan for moving to higher ground during heavy rainfall, and remember to never drive through flooded roadways.\n\nSources consulted:\n- NOAA NCEI, Storm Events database (Dataset, issue time: null)"
+}

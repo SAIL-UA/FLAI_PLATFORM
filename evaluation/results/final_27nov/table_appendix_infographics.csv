@@ -1,9 +1,0 @@
-system,stage6_of_15_mean_over_cases,stage6_produced,stage7_of_15_mean_over_cases,stage7_produced
-Reference (Shenglin),15.0,3/3,15.0,3/3
-gpt-5.5 + evidence packet,14.6,3/3,15.0,3/3
-gpt-5.4 + evidence packet,15.0,3/3,14.2,3/3
-gpt-5.4-mini + evidence packet,14.6,3/3,13.8,3/3
-gpt-5.4-nano + evidence packet,9.2,2/3,0.0,0/3
-gpt-4.1-mini + evidence packet,14.2,3/3,0.0,0/3
-gpt-4o + evidence packet,14.2,3/3,7.9,3/3
-FLAI (gpt-5.5) answer -> RiskScribe,9.6,3/3,10.4,3/3

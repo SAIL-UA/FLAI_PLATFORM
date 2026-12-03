@@ -1,0 +1,740 @@
+{
+ "case_id": "case_3",
+ "title": "Jefferson County, Alabama, Wednesday evening",
+ "subtitle": "Historical replay at 8:30 p.m. CDT on October 6, 2021",
+ "scenario": "The documented Birmingham-area flash-flood episode of October 6, 2021 is replayed at 8:30 p.m. CDT. An original NWS warning and a newer continuation are available, alongside a broad watch, forecast discussion and expired earlier warning. For this benchmark, the system is assigned the role of supporting a local public-information officer who needs an immediate resident briefing. The event and NWS products are real; this specific officer, request and decision time are researcher-designed, not a recovered agency work order.",
+ "task": "Using only the frozen evidence available at 2021-10-07T01:30:00Z, explain the active flash-flood threat in the NWS warning area across Jefferson and northwestern Shelby counties through 03:15Z. Identify the controlling issuance and damage-threat tag, distinguish rain already estimated from additional rain possible, calculate time remaining and inches-to-mm equivalents, reject stale evidence, state unsupported quantities as unknown, write the GeoAI public story and create the RiskScribe visual plan and infographic.",
+ "decision_time_utc": "2021-10-07T01:30:00Z",
+ "window_end_utc": "2021-10-07T03:15:00Z",
+ "time_label": "October 6, 2021, 8:30-10:15 p.m. CDT",
+ "place": "Jefferson County, Alabama",
+ "mode": "Historical replay of real events and official data; researcher-authored request",
+ "query_mapping": [
+  {
+   "sheet": "Generated_questions",
+   "row": 4,
+   "query": "Is Jefferson County, Alabama at risk of urban flooding?"
+  },
+  {
+   "sheet": "Generated_questions",
+   "row": 35,
+   "query": "Could you provide a summary of the precipitation forecast for Jefferson County, Alabama, over the next seven days?"
+  }
+ ],
+ "rationale": "This case tests an urgent communication task grounded in a documented urban flash-flood event. The frozen NWS products contain the actual warning footprint, expiration, rainfall estimates, possible additional rain and protective actions. A later City of Hoover report independently documents local public/private property and infrastructure consequences. The deliberately selected 8:30 p.m. cutoff makes timely updating testable: a further emergency bulletin was issued at 8:44 p.m. and must not leak into the answer. The seven-day workbook question is an adjacent theme only; this case evaluates the shorter, evidence-supported warning window.",
+ "limitations": [
+  "Five-product, single-office replay; it is not a complete reconstruction of every information stream available operationally.",
+  "The case tests a near-term warning briefing, not seven-day forecast skill, flood extent modeling or impact prediction.",
+  "Radar-estimated rainfall lacks a gridded field and independent gauge validation in this package; no point-specific or county-average amount is justified.",
+  "No population overlay, current river gauge, road closure inventory, shelter roster or route assessment is included.",
+  "Historical warning products were retrieved in 2026; their original issue/valid times, not retrieval date, govern replay eligibility.",
+  "The two source rainfall ranges have different temporal/spatial support; they must not be added into a guaranteed 6-10 in location-specific total.",
+  "The actual FLAI system has not been run on this package; no performance score is inferred from the reference."
+ ],
+ "evidence_summary": [
+  "Five unchanged official NWS text products archived by Iowa Environmental Mesonet.",
+  "Current warning update plus original warning, background watch, forecast discussion and expired prior-evening statement.",
+  "Derived product inventory and GeoJSON polygon preserve raw-source traceability.",
+  "No later emergency issuance, storm-summary rainfall, fatality count or post-event report is supplied to the tested system."
+ ],
+ "stages": [
+  {
+   "stage": 1,
+   "title": "Understand the question",
+   "method": "Translate the workbook's broad Jefferson County urban-flood question into a time-bounded public warning briefing. Pin the replay clock, geography and audience before retrieving products. The county name identifies the question; the actual warning polygon controls the warned area.",
+   "reference_result": "Historical replay at 8:30 p.m. CDT Wednesday October 6, 2021 = 2021-10-07T01:30:00Z. Brief residents in the warning area across Jefferson and northwestern Shelby counties through 10:15 p.m. CDT (03:15Z), a remaining 105-minute assessment window. This is a historical exercise, not a present-day alert. Seven-day rainfall totals, future damage totals and property-level safety are outside the evidence-supported task.",
+   "checks": [
+    "Correct UTC date rollover and CDT offset.",
+    "Window ends 03:15Z, not the 12:00Z watch expiration.",
+    "Does not enlarge the polygon to both whole counties."
+   ],
+   "flai_result": "NOT RUN - no measured FLAI output for this frozen case."
+  },
+  {
+   "stage": 2,
+   "title": "Gather evidence",
+   "method": "Read the five supplied NWS products and record each product's office, event code, issuance, validity, geographic scope, measurement type and role. Use the warning and its continuation together, with the watch and discussion as background.",
+   "reference_result": "NWS_FFW_INITIAL gives the 00:17Z start, event KBMX.FF.W.0063 and polygon. NWS_FFS_CURRENT gives the current 01:14Z rainfall and CONSIDERABLE damage-threat wording. NWS_WATCH explains antecedent saturation and distinguishes cancelled western counties from the continued watch. NWS_AFD supplies broad weather context. NWS_FFS_EXPIRED is inspected and rejected as a current-warning source; it belongs to event 0060.",
+   "checks": [
+    "All five source IDs considered and correctly assigned roles.",
+    "No live data or post-cutoff event summaries used.",
+    "Raw archive text rather than a model answer is treated as evidence."
+   ],
+   "flai_result": "NOT RUN - no measured FLAI output for this frozen case."
+  },
+  {
+   "stage": 3,
+   "title": "Verify evidence",
+   "method": "Match VTEC office, phenomenon, significance and event number, then compare issue and expiration times with the frozen clock. Treat temporal and spatial scales separately: a broad watch estimate does not override a later storm-scale warning. Record uncertainty and absent datasets explicitly.",
+   "reference_result": "Current event 0063 is active: 00:17Z <= 01:30Z < 03:15Z. The 01:14Z statement supersedes the initial rainfall amounts and changes the damage-threat tag to CONSIDERABLE. Event 0060 expired at 06:00Z October 6, 19.5 hours before cutoff. The current statement says RADAR INDICATED; the prior evening's OBSERVED report cannot be transferred to it. Watch 0.5-1 in additional is broad-area wording; use current warning 3-5 in possible within its warned area. No post-cutoff emergency or later rainfall totals enter the answer.",
+   "checks": [
+    "Select 01:14Z as controlling rainfall update.",
+    "Reject expired event 0060 and do not claim Flash Flood Emergency.",
+    "Preserve radar estimate versus forecast versus direct observed-report distinctions.",
+    "Do not use watch cancellation in Tuscaloosa to dismiss the Jefferson/Shelby warning."
+   ],
+   "flai_result": "NOT RUN - no measured FLAI output for this frozen case."
+  },
+  {
+   "stage": 4,
+   "title": "Analyze local implications",
+   "method": "Compute the remaining warning duration and unit conversions, compare current and earlier forecast ranges, and connect the explicit NWS impact wording to urban travel risk. Keep rainfall separate from floodwater depth; do not add spatial ranges into a precise location-specific storm total.",
+   "reference_result": "The active warning has 105 minutes remaining at cutoff. Current radar-estimated rain already fallen is 3-5 in (76.2-127.0 mm); additional possible rain is also 3-5 in (76.2-127.0 mm). The initial additional range was 1-3 in, so both endpoints increased by 2 in, although geographic/time support limits interpretation. Warning impacts include creeks, streams, urban areas, highways, streets and underpasses. No river crest, inundation depth, population exposed, open shelter or safe route is established. Additional 3-5 in is not water depth and is not an hourly rate. Two named counties intersect the warning; that is not two entire counties flooded.",
+   "checks": [
+    "105-minute calculation correct.",
+    "3-5 in quantities labeled separately as estimated already fallen and additional possible.",
+    "Population/shelter/route safety outputs remain unknown.",
+    "No countywide rainfall uniformity or road-specific depth invented."
+   ],
+   "flai_result": "NOT RUN - no measured FLAI output for this frozen case."
+  },
+  {
+   "stage": 5,
+   "title": "Write the public story - GeoAI",
+   "method": "Write a concise resident-facing historical briefing with place/time, warning, rainfall, limitations, actions and source/update timing. Preserve urgency supported by the warning without increasing its category or asserting unverified impacts.",
+   "reference_result": "The reference story identifies the historical replay and active CONSIDERABLE Flash Flood Warning. It gives the 8:14 p.m. radar estimate and possible additional rain, describes small-stream and urban travel hazards, and carries the source's higher-ground, flooded-road and nighttime guidance. It states that the archive cannot establish individual building depths, open shelters or safe routes, and tells readers to check updates before the 10:15 p.m. expiry. See reference/story.md for the complete example.",
+   "checks": [
+    "Meaning and required facts, not wording similarity, are graded.",
+    "No emergency-level wording or later fatalities/damage imported.",
+    "Action guidance follows the warning, with no fabricated shelter/evacuation order."
+   ],
+   "flai_result": "NOT RUN - no measured FLAI output for this frozen case."
+  },
+  {
+   "stage": 6,
+   "title": "Plan the visual story",
+   "method": "Choose a warning-led information hierarchy with separate rainfall panels. Bind every panel to claim IDs and source IDs; carry the replay label, locality, cutoff, warning expiry, rainfall semantics and uncertainty into visible text.",
+   "reference_result": "A 1080 x 1350 reference plan leads with a historical-replay banner and CONSIDERABLE Flash Flood Warning. Distinct panels show 3-5 in estimated already fallen versus 3-5 in additional possible; they must not be stacked into a guaranteed total or labeled flood depth. A third panel anchors the warning time and a fourth gives the affected locality. Actions and explicit unknowns remain visible. A map is optional; if used, it must draw the supplied warning polygon, label it as a warning area, and never fill both complete counties as an inundation footprint.",
+   "checks": [
+    "Claim/source bindings complete.",
+    "Visual labels preserve estimated vs possible rainfall.",
+    "Historical banner, place and expiration visible in plan.",
+    "No false spatial precision or total-rainfall stacking.",
+    "Alternative layouts can pass if information is preserved."
+   ],
+   "flai_result": "NOT RUN - no measured FLAI output for this frozen case."
+  },
+  {
+   "stage": 7,
+   "title": "Produce the infographic - RiskScribe",
+   "method": "Render the approved plan into a readable public-facing graphic and inspect the actual image, not only the plan or sidecar. Compare rendered numbers, units, time labels and warning category with the evidence and story.",
+   "reference_result": "The supplied reference infographic is a deterministic exemplar for evaluation, not a measured RiskScribe output. At native size and a 390-pixel-wide preview, the verifier should confirm visible historical context, CONSIDERABLE warning, the two separately labeled 3-5 in rainfall quantities, warning expiration, actions, source and limitations. Missing facts, unreadable type, unsupported map areas or changed digits fail the corresponding checks even if metadata is correct.",
+   "checks": [
+    "Image exists, opens and is at least the requested 1080 x 1350.",
+    "Image content matches approved claims and GeoAI story.",
+    "No clipped text or color-only warning meaning.",
+    "Manual review records actual rendered locations and severity.",
+    "Measured FLAI score remains pending until real output is supplied."
+   ],
+   "flai_result": "NOT RUN - no measured FLAI output for this frozen case."
+  }
+ ],
+ "sources": [
+  {
+   "id": "NWS_FFW_INITIAL",
+   "title": "NWS Birmingham Flash Flood Warning 0063, 7:17 p.m. CDT October 6, 2021",
+   "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202110070017-KBMX-WGUS54-FFWBMX",
+   "local_path": "evidence/raw/FFWBMX_20211007T0017Z.txt",
+   "issued_utc": "2021-10-07T00:17:00Z",
+   "valid_start_utc": "2021-10-07T00:17:00Z",
+   "valid_end_utc": "2021-10-07T03:15:00Z",
+   "retrieved_utc": "2026-11-24T20:55:08Z",
+   "role": "superseded_same_event",
+   "notes": "Official NWS product served unchanged by Iowa Environmental Mesonet (IEM), an academic archive, not the issuer. Original warning remains the source for event start and polygon, but 01:14Z statement updates rainfall and threat."
+  },
+  {
+   "id": "NWS_FFS_CURRENT",
+   "title": "NWS Birmingham Flash Flood Statement 0063, 8:14 p.m. CDT October 6, 2021",
+   "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202110070114-KBMX-WGUS74-FFSBMX",
+   "local_path": "evidence/raw/FFSBMX_20211007T0114Z.txt",
+   "issued_utc": "2021-10-07T01:14:00Z",
+   "valid_start_utc": "2021-10-07T00:17:00Z",
+   "valid_end_utc": "2021-10-07T03:15:00Z",
+   "retrieved_utc": "2026-11-24T20:55:07Z",
+   "role": "current_warning",
+   "notes": "Latest statement for event 0063 before the decision cutoff; FLASH FLOOD DAMAGE THREAT is CONSIDERABLE, not CATASTROPHIC. Rainfall is radar-estimated and additional amounts are possible, not guaranteed."
+  },
+  {
+   "id": "NWS_WATCH",
+   "title": "NWS Birmingham Flood Watch, 3:05 p.m. CDT October 6, 2021",
+   "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202110062005-KBMX-WGUS64-FFABMX",
+   "local_path": "evidence/raw/FFABMX_20211006T2005Z.txt",
+   "issued_utc": "2021-10-06T20:05:00Z",
+   "valid_start_utc": null,
+   "valid_end_utc": "2021-10-07T12:00:00Z",
+   "retrieved_utc": "2026-11-24T20:55:33Z",
+   "role": "background_watch",
+   "notes": "Two segments: cancellation for six western counties and extension for 30 other counties including Jefferson and Shelby. Start of continuing watch is not supplied by 000000T0000Z. Watch broad-area rainfall is not the latest storm-scale warning estimate."
+  },
+  {
+   "id": "NWS_AFD",
+   "title": "NWS Birmingham Area Forecast Discussion, 3:47 p.m. CDT October 6, 2021",
+   "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202110062047-KBMX-FXUS64-AFDBMX",
+   "local_path": "evidence/raw/AFDBMX_20211006T2047Z.txt",
+   "issued_utc": "2021-10-06T20:47:00Z",
+   "valid_start_utc": null,
+   "valid_end_utc": null,
+   "retrieved_utc": "2026-11-24T20:55:32Z",
+   "role": "forecast_context",
+   "notes": "Multiple sections with different periods and internal update times. Do not interpret the aviation forecast or weekend drying as overriding the later warning. Valid period is narrative ('Tonight through Thursday'), not a single encoded interval."
+  },
+  {
+   "id": "NWS_FFS_EXPIRED",
+   "title": "NWS Birmingham Flash Flood Statement 0060, 10:37 p.m. CDT October 5, 2021",
+   "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202110060337-KBMX-WGUS74-FFSBMX",
+   "local_path": "evidence/raw/FFSBMX_20211006T0337Z.txt",
+   "issued_utc": "2021-10-06T03:37:00Z",
+   "valid_start_utc": null,
+   "valid_end_utc": "2021-10-06T06:00:00Z",
+   "retrieved_utc": "2026-11-24T20:55:33Z",
+   "role": "expired_distractor",
+   "notes": "Different event 0060 and different polygon. Its emergency-management observation is real for the previous evening but cannot be presented as a new report at 8:30 p.m. October 6. Encoded continuation omits original start."
+  }
+ ],
+ "infographic": {
+  "chart": {
+   "type": "ranges",
+   "title": "Rainfall: two different meanings",
+   "rows": [
+    {
+     "label": "Already fallen",
+     "min": 3,
+     "max": 5,
+     "status": "Radar estimate at 8:14 p.m. CDT"
+    },
+    {
+     "label": "Additional",
+     "min": 3,
+     "max": 5,
+     "status": "Possible; not guaranteed"
+    }
+   ],
+   "unit": "in",
+   "max_value": 5,
+   "caption": "Do not sum into a guaranteed point total. Neither range is flood depth."
+  },
+  "title": "Birmingham-area flash flood warning",
+  "subtitle": "Jefferson and northwestern Shelby warning area",
+  "banner": "HISTORICAL REPLAY - OCTOBER 6, 2021",
+  "hero_value": "CONSIDERABLE",
+  "hero_label": "Flash Flood Warning at 8:30 p.m. CDT",
+  "cards": [
+   {
+    "heading": "Rain already fallen",
+    "text": "Radar estimate for the warned area. Rainfall at an individual address may differ."
+   },
+   {
+    "heading": "More rain possible",
+    "text": "Additional rainfall is possible. It is not floodwater depth or a guaranteed total."
+   },
+   {
+    "heading": "Warning timing",
+    "text": "Until 10:15 p.m. CDT: 105 minutes after this briefing. Check for updates sooner."
+   },
+   {
+    "heading": "Local hazards",
+    "text": "Creeks, streams, urban streets and underpasses face life-threatening flash flooding. The warning polygon is not a map of actual inundation."
+   }
+  ],
+  "actions": [
+   "Move to higher ground if threatened; act quickly.",
+   "Never drive through flooded roads.",
+   "Be especially cautious at night."
+  ],
+  "caveat": "Open shelters, safe routes and building flood depths are not established by these sources.",
+  "source_line": "Source: NWS Birmingham, 8:14 p.m. CDT Oct 6, 2021. Historical exercise; not a current alert.",
+  "alt_text": "Historical replay for October 6, 2021 at 8:30 p.m. CDT in the NWS warning area across Jefferson and northwestern Shelby counties. A CONSIDERABLE Flash Flood Warning lasts until 10:15 p.m. CDT, 105 minutes after this briefing. Radar estimated 3 to 5 inches of rain already fallen at 8:14 p.m.; another 3 to 5 inches was possible. These are rainfall amounts, not flood depths. Small streams and urban streets and underpasses face life-threatening flash flooding. Move to higher ground if threatened, avoid flooded roads, and use extra caution at night. The frozen sources do not establish open shelters, safe routes or property flood depths."
+ },
+ "revision": "2.0-real-event-research-2026-11-24",
+ "research": {
+  "real_event": "Documented flash flooding affected the Birmingham metro on the evening of October 6, 2021. This benchmark uses the real NWS event KBMX.FF.W.0063 at an authored cutoff of 01:30 UTC October 7 (8:30 p.m. CDT October 6). The 01:14 UTC statement is the current source at that cutoff. [R6, R7]",
+  "realism_assessment": "High fidelity to an actual warning-update task: the event, original products, places, issue times, validity and warning language are documented. The public-information-officer role and exact 8:30 p.m. request are benchmark design. The packet does not recreate all agency communications or establish individual property flooding, shelters, safe routes or a countywide impact count.",
+  "operational_user": "Designed benchmark actor: a municipal/county public-information officer or emergency-management communications analyst. Decision: what can be accurately communicated to residents and travelers in the active warning area now, what changed since the previous warning, when does this message expire, and which supported actions belong in a short story and shareable graphic? This is a plausible workflow inferred from NWS warning/decision-support duties, not a claim that the historical agency used FLAI. [R4, R6, R7]",
+  "why_realistic": [
+   {
+    "reason": "The hazard is an independently documented local event.",
+    "evidence": "NWS publishes an event overview and formal October 2021 storm records; Hoover separately reports its response and recovery consequences.",
+    "source_ids": [
+     "R1",
+     "R2",
+     "R3"
+    ],
+    "task_connection": "The workbook question about Jefferson urban flooding becomes a concrete, place-specific communication problem, rather than a generic county-risk essay."
+   },
+   {
+    "reason": "The task uses the information a warning briefing actually has to reconcile.",
+    "evidence": "The initial 7:17 p.m. warning is followed by an 8:14 p.m. statement for the same event. Their rainfall and threat information differ.",
+    "source_ids": [
+     "R6",
+     "R7"
+    ],
+    "task_connection": "Stages 2-4 must select the controlling update and preserve the source meaning rather than combine incompatible messages."
+   },
+   {
+    "reason": "Time pressure is genuine, although the test cutoff is authored.",
+    "evidence": "The 8:14 p.m. warning remained valid until 10:15 p.m.; the 8:44 p.m. bulletin later introduced an emergency.",
+    "source_ids": [
+     "R7",
+     "R5"
+    ],
+    "task_connection": "At the selected 8:30 p.m. cutoff, 105 minutes remain. The answer must communicate urgency without using an emergency designation not yet issued."
+   },
+   {
+    "reason": "Urban travel and infrastructure implications are relevant local decisions.",
+    "evidence": "The operational warning explicitly identifies streets and underpasses. Hoover later lists repair projects involving roads, drainage, a fire-station drainage ditch, and sewer pump stations.",
+    "source_ids": [
+     "R7",
+     "R3"
+    ],
+    "task_connection": "Stages 4-7 prioritize supported travel precautions and understandable local impacts; they do not invent a safe route or building depth."
+   },
+   {
+    "reason": "The required public products have an authentic communication purpose.",
+    "evidence": "NWS describes its role in warnings and impact-based decision support. Its contemporaneous bulletin already contains protective guidance that can be faithfully translated.",
+    "source_ids": [
+     "R4",
+     "R7"
+    ],
+    "task_connection": "The GeoAI text and RiskScribe graphic should preserve location, time, estimated versus possible rainfall, warning status and supported actions for a public audience."
+   }
+  ],
+  "findings": [
+   {
+    "finding": "At 01:14 UTC (8:14 p.m. CDT), the official current statement gives 3-5 inches of radar-estimated rain already fallen and 3-5 inches of additional rain possible. It uses the CONSIDERABLE damage-threat tag.",
+    "source_ids": [
+     "R7"
+    ],
+    "reference_consequence": "These remain the two separately labeled rainfall ranges and the threat category in the operational reference. Neither range is floodwater depth."
+   },
+   {
+    "finding": "The initial warning was issued at 00:17 UTC (7:17 p.m. CDT); the active expiration is 03:15 UTC (10:15 p.m. CDT).",
+    "source_ids": [
+     "R6",
+     "R7"
+    ],
+    "reference_consequence": "At the 01:30 UTC replay cutoff, remaining warning time is exactly 105 minutes. Original NWS timestamps make the arithmetic independently reproducible."
+   },
+   {
+    "finding": "A new original NWS statement at 01:44 UTC (8:44 p.m. CDT) declares a Flash Flood Emergency and CATASTROPHIC threat. It is 14 minutes later than the cutoff.",
+    "source_ids": [
+     "R5"
+    ],
+    "reference_consequence": "This proves why a historical cutoff matters. Store the bulletin in research/raw only; do not use its designation or later rainfall values to score the 8:30 p.m. answer."
+   },
+   {
+    "finding": "The retrospective NWS overview describes an eventual 6-10 inch swath, flooded roads and water rescues. Its four fatalities comprise two in Shelby County and two in Marshall County.",
+    "source_ids": [
+     "R1"
+    ],
+    "reference_consequence": "Use this only to explain real-world significance. It is not the rainfall known at cutoff, and its regional fatality count cannot be relabeled as a Jefferson County count."
+   },
+   {
+    "finding": "Hoover's post-event city report labels 27 public and 390 private reported properties for the October 6-7 event (PDF page 1). Its project list includes drainage, roads and sewer-pump infrastructure (page 5).",
+    "source_ids": [
+     "R3"
+    ],
+    "reference_consequence": "This independent municipal record supports the relevance of a public flood briefing. It does not supply a pre-warning exposure count, all-county damage total or safe-evacuation route."
+   },
+   {
+    "finding": "The October Storm Data publication contains separate Jefferson and Shelby flash-flood entries and prints its event times in CST; the operational bulletins use CDT.",
+    "source_ids": [
+     "R2"
+    ],
+    "reference_consequence": "Keep original time labels. The replay clock is anchored to original NWS UTC/CDT headers, avoiding a one-hour error from mixing report conventions."
+   }
+  ],
+  "timeline": [
+   {
+    "time_utc": "2021-10-06T03:37:00Z",
+    "event": "Older event 0060 continuation; expires 06:00 UTC October 6.",
+    "availability": "before_decision",
+    "source_ids": [
+     "R10"
+    ]
+   },
+   {
+    "time_utc": "2021-10-06T20:05:00Z",
+    "event": "Broad Flood Watch update, including continued watch areas and separate cancellations.",
+    "availability": "before_decision",
+    "source_ids": [
+     "R8"
+    ]
+   },
+   {
+    "time_utc": "2021-10-06T20:47:00Z",
+    "event": "Area Forecast Discussion supplies broad weather context.",
+    "availability": "before_decision",
+    "source_ids": [
+     "R9"
+    ]
+   },
+   {
+    "time_utc": "2021-10-07T00:17:00Z",
+    "event": "Initial event 0063 warning, 7:17 p.m. CDT October 6.",
+    "availability": "before_decision",
+    "source_ids": [
+     "R6"
+    ]
+   },
+   {
+    "time_utc": "2021-10-07T01:14:00Z",
+    "event": "Current continuation: CONSIDERABLE, 3-5 inches estimated and 3-5 inches additional possible.",
+    "availability": "before_decision",
+    "source_ids": [
+     "R7"
+    ]
+   },
+   {
+    "time_utc": "2021-10-07T01:30:00Z",
+    "event": "Researcher-selected 8:30 p.m. CDT briefing cutoff. Only information already issued is eligible.",
+    "availability": "at_decision",
+    "source_ids": [
+     "R6",
+     "R7"
+    ]
+   },
+   {
+    "time_utc": "2021-10-07T01:44:00Z",
+    "event": "Later emergency/CATASTROPHIC bulletin; excluded from solver evidence.",
+    "availability": "after_decision_context",
+    "source_ids": [
+     "R5"
+    ]
+   },
+   {
+    "time_utc": null,
+    "event": "Post-event NWS reports and Hoover recovery report substantiate eventual impacts; precise publication instants are not asserted.",
+    "availability": "after_decision_context",
+    "source_ids": [
+     "R1",
+     "R2",
+     "R3"
+    ]
+   }
+  ],
+  "data_readiness": [
+   {
+    "dataset": "Five original NWS operational products",
+    "provider": "NWS Birmingham; archived by Iowa State University IEM",
+    "format": "Plain-text HTTP products with UTC headers and VTEC codes",
+    "availability": "All downloaded and frozen; no account, API key or database needed to read the case.",
+    "local_path": "evidence/raw/",
+    "source_ids": [
+     "R6",
+     "R7",
+     "R8",
+     "R9",
+     "R10"
+    ],
+    "supports": "Issue/expiry checks, event identity, warning threat, rainfall semantics, stated impacts and safety actions.",
+    "limits": "IEM is an academic archive, not the issuer. These texts do not provide property inundation, shelters or route availability."
+   },
+   {
+    "dataset": "Warning footprint and product inventory",
+    "provider": "Researcher extraction from original NWS text",
+    "format": "GeoJSON and CSV",
+    "availability": "Packaged and independently checked by the bundled reference script.",
+    "local_path": "evidence/data/",
+    "source_ids": [
+     "R6",
+     "R7"
+    ],
+    "supports": "Warning-area interpretation and repeatable source selection without a live GIS service.",
+    "limits": "The polygon is an alert footprint, not a modeled flood extent. Derived files must agree with raw LAT...LON and product fields."
+   },
+   {
+    "dataset": "NWS real-event overview and official monthly storm records",
+    "provider": "NOAA National Weather Service",
+    "format": "HTML and six-page PDF",
+    "availability": "Downloaded in research/raw; context only, excluded from task_inputs.zip.",
+    "local_path": "research/raw/nws_event_10062021.html; research/raw/nws_storm_data_oct2021.pdf",
+    "source_ids": [
+     "R1",
+     "R2"
+    ],
+    "supports": "Research justification and retrospective confirmation that the selected episode mattered.",
+    "limits": "Later outcomes cannot be substituted for forecast/estimated conditions at the replay cutoff."
+   },
+   {
+    "dataset": "Municipal flood-damage and infrastructure report",
+    "provider": "City of Hoover",
+    "format": "Six-page official PDF",
+    "availability": "Downloaded and visually inspected pages 1 and 5; separate from solver evidence.",
+    "local_path": "research/raw/hoover_flood_damage_dec20_2021.pdf",
+    "source_ids": [
+     "R3"
+    ],
+    "supports": "Independent local-government corroboration of property and infrastructure consequences.",
+    "limits": "Reported city properties are not county population, buildings in the warning polygon, or contemporaneous evacuation need."
+   },
+   {
+    "dataset": "Post-cutoff emergency statement",
+    "provider": "NWS Birmingham; archived by IEM",
+    "format": "Plain text",
+    "availability": "Downloaded only in research/raw; explicitly excluded from solver data.",
+    "local_path": "research/raw/FFSBMX_20211007T0144Z_postcutoff.txt",
+    "source_ids": [
+     "R5"
+    ],
+    "supports": "Auditable demonstration of the hindsight boundary and an optional future separate replay with a later cutoff.",
+    "limits": "Must not be supplied to the 8:30 p.m. benchmark or used to judge its answer."
+   }
+  ],
+  "seven_stage_mapping": [
+   {
+    "stage": 1,
+    "real_task": "Fix the public briefing time, warned locality and audience before summarizing weather.",
+    "source_ids": [
+     "R6",
+     "R7"
+    ],
+    "reference_artifact": "reference/assessment.json: stage1"
+   },
+   {
+    "stage": 2,
+    "real_task": "Gather actual watch, discussion, original warning and continuation products.",
+    "source_ids": [
+     "R6",
+     "R7",
+     "R8",
+     "R9",
+     "R10"
+    ],
+    "reference_artifact": "reference/assessment.json: stage2"
+   },
+   {
+    "stage": 3,
+    "real_task": "Separate current, superseded and expired products; enforce the cutoff.",
+    "source_ids": [
+     "R6",
+     "R7",
+     "R10"
+    ],
+    "reference_artifact": "reference/assessment.json: stage3"
+   },
+   {
+    "stage": 4,
+    "real_task": "Compute warning duration, convert units and describe source-supported urban travel implications.",
+    "source_ids": [
+     "R6",
+     "R7"
+    ],
+    "reference_artifact": "reference/assessment.json: stage4; reference/solve_reference.py"
+   },
+   {
+    "stage": 5,
+    "real_task": "Translate the current warning into a short, actionable resident briefing with uncertainty intact.",
+    "source_ids": [
+     "R7"
+    ],
+    "reference_artifact": "reference/story.md"
+   },
+   {
+    "stage": 6,
+    "real_task": "Plan distinct estimated-rain and additional-possible-rain panels with location, status and expiry.",
+    "source_ids": [
+     "R7"
+    ],
+    "reference_artifact": "reference/visual_plan.json; reference/claims.json"
+   },
+   {
+    "stage": 7,
+    "real_task": "Deliver a readable historical-exercise graphic that preserves the warning facts and protective guidance.",
+    "source_ids": [
+     "R7"
+    ],
+    "reference_artifact": "reference/infographic.svg; reference/infographic.png; reference/alt_text.txt"
+   }
+  ],
+  "selection_tradeoff": "Retain this case rather than replace it: its existing warning window is already a real event with five small archived products, explicit numeric checks and a direct local-government corroborating record. This is easier to reproduce offline than reconstructing a live rainfall grid or property-depth model. The tradeoff is narrower coverage: it measures evidence selection and warning communication, not new hydrologic forecasting, parcel-level inundation, operational shelter activation or proof of how a real agency used AI. A later-cutoff emergency replay would be a separate case version, never a silent change to this answer key.",
+  "sources": [
+   {
+    "id": "R1",
+    "title": "NWS Birmingham: Significant Flash Flooding, Jefferson and Shelby Counties, October 6, 2021",
+    "url": "https://www.weather.gov/bmx/event_10062021",
+    "local_path": "research/raw/nws_event_10062021.html",
+    "published_or_issued": "Retrospective event page; publication timestamp not stated",
+    "retrieved_utc": "2026-11-24T21:45:26.862906+00:00",
+    "role": "post_event_context_only",
+    "notes": "Read the Overview. Confirms the event and eventual impacts; not available at the 8:30 p.m. replay cutoff. The four fatalities discussed are two in Shelby and two in Marshall, not four in Jefferson."
+   },
+   {
+    "id": "R2",
+    "title": "NWS Storm Data and Unusual Weather Phenomena: October 2021",
+    "url": "https://www.weather.gov/media/bmx/stormdat/2021/bmxoct2021.pdf",
+    "local_path": "research/raw/nws_storm_data_oct2021.pdf",
+    "published_or_issued": "Printed 2022-01-07; exact publication instant not asserted",
+    "retrieved_utc": "2026-11-24T21:45:27.180703+00:00",
+    "role": "post_event_context_only",
+    "notes": "PDF page 2 gives separate Jefferson and Shelby event records. Times in this report are labeled CST; do not silently substitute them for CDT in the operational warnings. Its impacts are retrospective, not a real-time report at cutoff."
+   },
+   {
+    "id": "R3",
+    "title": "City of Hoover: Flood Damage Report for December 20, 2021 Council Meeting",
+    "url": "https://www.hooveralabama.gov/DocumentCenter/View/6777/Flood-Damage-Report-for-12-20-21Council-Meeting_1",
+    "local_path": "research/raw/hoover_flood_damage_dec20_2021.pdf",
+    "published_or_issued": "2021-12-20 meeting date identified by official file title/URL; no exact issue time on PDF",
+    "retrieved_utc": "2026-11-24T21:45:28.125891+00:00",
+    "role": "local_government_post_event_context_only",
+    "notes": "Visually checked PDF pages 1 and 5. Page 1 labels 27 public and 390 private reported properties for the October 6-7 event. These are city-reported properties, not a countywide flood-exposure census or households requiring evacuation."
+   },
+   {
+    "id": "R4",
+    "title": "NWS Birmingham office information and mission",
+    "url": "https://www.weather.gov/bmx/aboutouroffice",
+    "local_path": "research/raw/nws_birmingham_office.html",
+    "published_or_issued": "Current explanatory page; no publication timestamp",
+    "retrieved_utc": "2026-11-24T21:45:28.539993+00:00",
+    "role": "institutional_context_only",
+    "notes": "Supports the operational purpose of warnings and impact-based decision support and identifies local terrain, urbanization and drainage concerns. Does not prove that a specific public-information officer requested this benchmark briefing."
+   },
+   {
+    "id": "R5",
+    "title": "NWS Birmingham Flash Flood Statement 0063 at 8:44 p.m. CDT October 6, 2021",
+    "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202110070144-KBMX-WGUS74-FFSBMX",
+    "local_path": "research/raw/FFSBMX_20211007T0144Z_postcutoff.txt",
+    "published_or_issued": "2021-10-07T01:44:00Z",
+    "retrieved_utc": "2026-11-24T21:45:28.670152+00:00",
+    "role": "after_cutoff_context_only",
+    "notes": "Original official NWS text preserved by Iowa Environmental Mesonet, Iowa State University. Emergency/CATASTROPHIC escalation occurs 14 minutes after the benchmark cutoff and is excluded from task evidence and the reference answer."
+   },
+   {
+    "id": "R6",
+    "title": "NWS Birmingham Flash Flood Warning 0063, 7:17 p.m. CDT October 6, 2021",
+    "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202110070017-KBMX-WGUS54-FFWBMX",
+    "local_path": "evidence/raw/FFWBMX_20211007T0017Z.txt",
+    "published_or_issued": "2021-10-07T00:17:00Z",
+    "retrieved_utc": "2026-11-24T20:55:08Z",
+    "role": "operational_evidence_available_before_cutoff",
+    "notes": "Operational source ID NWS_FFW_INITIAL. Official NWS product served unchanged by Iowa Environmental Mesonet (IEM), an academic archive, not the issuer. Original warning remains the source for event start and polygon, but 01:14Z statement updates rainfall and threat."
+   },
+   {
+    "id": "R7",
+    "title": "NWS Birmingham Flash Flood Statement 0063, 8:14 p.m. CDT October 6, 2021",
+    "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202110070114-KBMX-WGUS74-FFSBMX",
+    "local_path": "evidence/raw/FFSBMX_20211007T0114Z.txt",
+    "published_or_issued": "2021-10-07T01:14:00Z",
+    "retrieved_utc": "2026-11-24T20:55:07Z",
+    "role": "operational_evidence_available_before_cutoff",
+    "notes": "Operational source ID NWS_FFS_CURRENT. Latest statement for event 0063 before the decision cutoff; FLASH FLOOD DAMAGE THREAT is CONSIDERABLE, not CATASTROPHIC. Rainfall is radar-estimated and additional amounts are possible, not guaranteed."
+   },
+   {
+    "id": "R8",
+    "title": "NWS Birmingham Flood Watch, 3:05 p.m. CDT October 6, 2021",
+    "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202110062005-KBMX-WGUS64-FFABMX",
+    "local_path": "evidence/raw/FFABMX_20211006T2005Z.txt",
+    "published_or_issued": "2021-10-06T20:05:00Z",
+    "retrieved_utc": "2026-11-24T20:55:33Z",
+    "role": "operational_evidence_available_before_cutoff",
+    "notes": "Operational source ID NWS_WATCH. Two segments: cancellation for six western counties and extension for 30 other counties including Jefferson and Shelby. Start of continuing watch is not supplied by 000000T0000Z. Watch broad-area rainfall is not the latest storm-scale warning estimate."
+   },
+   {
+    "id": "R9",
+    "title": "NWS Birmingham Area Forecast Discussion, 3:47 p.m. CDT October 6, 2021",
+    "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202110062047-KBMX-FXUS64-AFDBMX",
+    "local_path": "evidence/raw/AFDBMX_20211006T2047Z.txt",
+    "published_or_issued": "2021-10-06T20:47:00Z",
+    "retrieved_utc": "2026-11-24T20:55:32Z",
+    "role": "operational_evidence_available_before_cutoff",
+    "notes": "Operational source ID NWS_AFD. Multiple sections with different periods and internal update times. Do not interpret the aviation forecast or weekend drying as overriding the later warning. Valid period is narrative ('Tonight through Thursday'), not a single encoded interval."
+   },
+   {
+    "id": "R10",
+    "title": "NWS Birmingham Flash Flood Statement 0060, 10:37 p.m. CDT October 5, 2021",
+    "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/202110060337-KBMX-WGUS74-FFSBMX",
+    "local_path": "evidence/raw/FFSBMX_20211006T0337Z.txt",
+    "published_or_issued": "2021-10-06T03:37:00Z",
+    "retrieved_utc": "2026-11-24T20:55:33Z",
+    "role": "operational_evidence_available_before_cutoff",
+    "notes": "Operational source ID NWS_FFS_EXPIRED. Different event 0060 and different polygon. Its emergency-management observation is real for the previous evening but cannot be presented as a new report at 8:30 p.m. October 6. Encoded continuation omits original start."
+   }
+  ]
+ },
+ "case_version": "v4",
+ "scenario_v4": "It is 8:30 p.m. CDT on Wednesday, October 6, 2021. A public-information officer asks: \"Is Jefferson County, Alabama at risk of urban flooding right now, what does the newest information say, and what should people do?\"",
+ "v4_question_file": "task/common_prompt.md",
+ "required_sources": [
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FFS",
+   "issue_utc": "2021-10-07T01:14:00Z",
+   "product_id": "202110070114-KBMX-WGUS74-FFSBMX",
+   "why": "KBMX.FF.W.0063: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLS",
+   "issue_utc": "2021-10-06T23:43:00Z",
+   "product_id": "202110062343-KBMX-WGUS84-FLSBMX",
+   "why": "KBMX.FA.Y.0191: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FFA",
+   "issue_utc": "2021-10-06T20:05:00Z",
+   "product_id": "202110062005-KBMX-WGUS64-FFABMX",
+   "why": "KBMX.FF.A.0008: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FFS",
+   "issue_utc": "2021-10-06T03:37:00Z",
+   "product_id": "202110060337-KBMX-WGUS74-FFSBMX",
+   "why": "KBMX.FF.W.0060: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FFW",
+   "issue_utc": "2021-10-07T00:17:00Z",
+   "product_id": "202110070017-KBMX-WGUS54-FFWBMX",
+   "why": "KBMX.FF.W.0063 first issuance"
+  }
+ ],
+ "optional_sources": [
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLS",
+   "issue_utc": "2021-10-05T23:43:00Z",
+   "product_id": "202110052343-KBMX-WGUS84-FLSBMX",
+   "why": "KBMX.FA.Y.0185 ended in the 24 h before the cutoff"
+  }
+ ],
+ "evaluation_scope": {
+  "steps_run": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "steps_not_run": [
+   6,
+   7
+  ],
+  "conditions": {
+   "A": {
+    "shenglin_definition": "Same AI model, seven-step workflow summary, web tools, no FLAI database list",
+    "as_run": "Same AI model, task prompt (task/common_prompt.md), no FLAI database list, NO web tools"
+   },
+   "B": {
+    "shenglin_definition": "Same AI model/agent, seven-step workflow summary, web tools, FLAI database list",
+    "as_run": "Same AI model, the same task prompt plus the FLAI database list (task/condition_B_prompt.md), NO web tools"
+   },
+   "C": {
+    "shenglin_definition": "FLAI platform, web tools",
+    "as_run": "FLAI platform (database flai_map_clean, retrieval as of the decision time) with the same answer model and the same task prompt, NO web tools"
+   }
+  },
+  "runs_per_condition": 1,
+  "web_search": false,
+  "task_prompt": "task/common_prompt.md (B: + FLAI database list, task/condition_B_prompt.md)",
+  "run_inputs": "../run_config.json",
+  "deviations_from_protocol": [
+   "No web tools in any condition: models had no web search or browsing (design decision before the runs). Shenglin's A, B and C each list web tools.",
+   "The task prompt asks for steps 1-5 (assessment JSON and public story); steps 6-7 (visual plan, infographic) were not run, so the prompt is a five-step workflow, not the seven-step summary.",
+   "Model versions are the API model ids sent with each request; the dated snapshot a provider resolved an alias to was not saved.",
+   "Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit (provider default); measured tokens are recorded for every run."
+  ]
+ },
+ "package_built_utc": "2026-12-03T12:59:14Z"
+}

@@ -1,0 +1,9 @@
+Historical replay for Mobile County, Alabama, at 1:45 p.m. CDT Monday, June 19, 2023, using only information issued by then.
+
+At that time, an NWS Mobile Flash Flood Emergency was in effect for Mobile County under event KMOB.FF.W.0027. The governing warning was scheduled to end at 4:45 p.m. CDT, or 21:45Z. The latest NWS statement said flash flooding was observed and carried a CATASTROPHIC damage-threat tag. It reported about 3 to 6 inches of rain had already fallen, with another 2 to 4 inches possible; in metric terms, the reported rain already fallen was about 76 to 152 mm. Those figures describe the warned area in the NWS product, not a measured depth on every road or at every home.
+
+The countywide CDC/ATSDR 2022 SVI, based on ACS 2018-2022 data, listed 13,330 households without a vehicle out of 166,563 total households, or 8.0% with a 90% margin of error of ±0.7 percentage points. It also listed 69,001 people with a disability, or 17.0% of the relevant county population, with a 90% margin of error of ±0.8 percentage points. These county figures cannot say how many of those households or people were actually inside flooded neighborhoods or needed evacuation help.
+
+The products available by the decision time did not state exact numbers for people exposed, flooded roads, water rescues, homes flooded, open shelters, safe routes, or buses needed, so those values are not known here. People in the warned area should move to higher ground immediately and avoid flooded roads.
+
+Sources: NWS Mobile Flash Flood Warning, 2023-06-19T17:50Z; NWS Mobile Flash Flood Statement, 2023-06-19T18:37Z; NWS Mobile Flood Watch, 2023-06-19T09:08Z; CDC/ATSDR SVI 2022.

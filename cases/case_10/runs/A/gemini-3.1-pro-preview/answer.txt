@@ -1,0 +1,36 @@
+{
+  "assessment_json": {
+    "case_id": "case_10",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period_year": 2024
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events Database",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The NOAA NCEI Storm Events database is the official source for historical flood events.",
+        "As the exact entries for Jefferson County in 2024 are not available in the current dataset, the counts and dates cannot be verified.",
+        "Following instructions to write null when the exact verified value from the specified source is not available, rather than providing estimates."
+      ]
+    },
+    "stage4": {
+      "flood_event_count": null,
+      "flash_flood_event_count": null,
+      "flood_type_event_count": null,
+      "episode_count": null,
+      "event_dates": null,
+      "most_recent_event_date": null,
+      "interpretation": "Due to a lack of access to the finalized 2024 NOAA NCEI Storm Events database in the current offline environment, the specific counts and dates of flood events in Jefferson County cannot be definitively determined. They are recorded as null to prevent inaccurate estimates. Planners should directly query the NCEI portal for the official records."
+    }
+  },
+  "story_md": "This is a historical replay based on information available as of June 2, 2025.\n\nWhen preparing annual hazard reports, emergency managers often turn to the NOAA National Centers for Environmental Information (NCEI) Storm Events database. This database provides a verified historical record of significant weather events across the country, including both floods and flash floods.\n\nAt this time, the exact number of flood and flash flood events recorded for Jefferson County, Alabama, during the 2024 calendar year is not available in our current system. Consequently, the total flood event count, the split between flash floods and regular floods, the number of distinct storm episodes, and the specific event dates are currently unknown and recorded as null.\n\nIt is important to understand what a Storm Events record actually represents. The NOAA database counts specific occurrences of flooding that meet criteria defined by the National Weather Service, such as water inundating normally dry areas or rapid rises in water levels that pose a threat to life and property. However, it does not count every minor or nuisance puddle, and it heavily relies on reports from emergency managers, trained spotters, and the public. As a result, the database might underrepresent highly localized or unreported flood events.\n\nBecause the exact 2024 data is not known here, residents and planners should consult the official NCEI portal or the Jefferson County Emergency Management Agency for the finalized historical figures. Regardless of the statistics, flooding remains a persistent hazard in Jefferson County. People should always stay prepared. Ensure you have multiple ways to receive National Weather Service warnings, such as a NOAA Weather Radio or mobile phone alerts. Never attempt to walk, swim, or drive through flooded roadways, as it only takes a small amount of moving water to sweep a vehicle away. Turn around, don't drown.\n\nSources:\n- NOAA NCEI, Storm Events Database (Issue time: null)"
+}

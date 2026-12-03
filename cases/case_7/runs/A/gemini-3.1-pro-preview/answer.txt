@@ -1,0 +1,71 @@
+{
+  "assessment_json": {
+    "case_id": "case_7",
+    "stage1": {
+      "place": "Demopolis, Marengo County, Alabama",
+      "decision_time_utc": "2019-03-06T16:00:00Z",
+      "window_end_utc": "2019-03-09T00:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham AL",
+          "product_type": "Flood Statement",
+          "issue_utc": "2019-03-06T14:32:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham AL",
+          "product_type": "Flood Statement",
+          "issue_utc": "2019-03-05T14:45:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used the latest Flood Statement from BMX for the current stage, forecast, and impact levels.",
+        "Compared with the previous day's Flood Statement to determine the rate of fall."
+      ],
+      "gauge_id": "DEMA1",
+      "warning_event_id": "KBMX.FL.W.0012",
+      "selected_product_issued_utc": "2019-03-06T14:32:00Z",
+      "bulletin_age_minutes": 88,
+      "observed_age_minutes": 120
+    },
+    "stage4": {
+      "latest_stage_ft": 70.5,
+      "latest_observation_utc": "2019-03-06T14:00:00Z",
+      "prior_stage_ft": 71.5,
+      "prior_observation_utc": "2019-03-05T14:00:00Z",
+      "observed_change_ft": -1.0,
+      "observation_interval_hours": 24.0,
+      "average_observed_change_ft_per_hour": -0.042,
+      "river_trend": "falling",
+      "flood_stage_ft": 68.0,
+      "above_flood_stage_ft": 2.5,
+      "current_category": "minor",
+      "previous_product_category": "minor",
+      "forecast_category": "minor",
+      "crest_already_occurred": true,
+      "crest_time_encoded_utc": "2019-03-02T12:00:00Z",
+      "crest_stage_ft": 75.2,
+      "forecast_crest_ft": null,
+      "fall_below_flood_stage_encoded_utc": "2019-03-08T18:00:00Z",
+      "previous_fall_below_encoded_utc": "2019-03-09T06:00:00Z",
+      "fall_below_revision_minutes": -720,
+      "hours_until_fall_below": 50,
+      "current_flood_warning": true,
+      "warning_end_utc": "2019-03-09T00:00:00Z",
+      "warning_minutes_remaining": 3360,
+      "conditional_impact_levels_ft": [
+        68.0,
+        73.0
+      ],
+      "stage_below_lowest_impact_level_ft": -2.5,
+      "moderate_flood_stage_ft": 73.0,
+      "gauge_water_surface_elevation_ft": null,
+      "cabins_flooded_count": null,
+      "interpretation": "The Tombigbee River at Demopolis is currently falling from its earlier crest and is seeing minor flooding. It is expected to drop below flood stage on March 8, ending the threat. Riverside cabins, which flood at 73.0 feet, are no longer actively flooding at the current stage of 70.5 feet."
+    }
+  },
+  "story_md": "This is a historical replay of the flood situation at Demopolis, Marengo County, Alabama, as of 10:00 a.m. CST on Wednesday, March 6, 2019 (16:00 UTC).\n\nAt this time, the Tombigbee River at Demopolis is experiencing minor flooding, but water levels are consistently falling. As of 8:00 a.m. CST (14:00 UTC), the river was observed at 70.5 feet, which is 2.5 feet above the official flood stage of 68.0 feet. The river has dropped 1.0 foot over the past 24 hours, meaning it is going down at an average rate of 0.042 feet per hour.\n\nRegarding the riverside cabins, historical impact statements note that the cabins begin to experience flooding when the river reaches moderate flood stage at 73.0 feet. Since the current stage has dropped to 70.5 feet and continues to fall, the cabins are no longer actively flooding.\n\nThe river is forecast to continue its steady decline and is expected to fall below flood stage by Friday, March 8, around 12:00 p.m. CST (18:00 UTC). The current flood warning for this location is set to expire on March 9 at 00:00 UTC.\n\nWhile we know the river is steadily going down, we do not know the exact condition or extent of any damage left behind at the cabins from when the river crested at higher levels earlier in the week. Residents and visitors should continue to heed all road closures, exercise caution, and avoid returning to previously flooded riverside areas until local authorities have deemed them entirely safe.\n\n**Sources:**\n- NWS Birmingham AL Flood Statement issued March 6, 2019, at 14:32 UTC\n- NWS Birmingham AL Flood Statement issued March 5, 2019, at 14:45 UTC"
+}

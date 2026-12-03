@@ -1,0 +1,12 @@
+{
+ "case": "case_4",
+ "setup": "alone",
+ "model": "gpt-6-luna",
+ "seconds": 24.7,
+ "prompt_tokens": 1078,
+ "completion_tokens": 3762,
+ "cost_usd": 0.00199,
+ "parsed": true,
+ "database": null,
+ "at": "2026-12-03T03:14:32Z"
+}

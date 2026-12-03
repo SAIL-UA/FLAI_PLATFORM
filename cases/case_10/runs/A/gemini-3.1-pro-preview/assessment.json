@@ -1,0 +1,33 @@
+{
+ "case_id": "case_10",
+ "stage1": {
+  "place": "Jefferson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period_year": 2024
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The NOAA NCEI Storm Events database is the official source for historical flood events.",
+   "As the exact entries for Jefferson County in 2024 are not available in the current dataset, the counts and dates cannot be verified.",
+   "Following instructions to write null when the exact verified value from the specified source is not available, rather than providing estimates."
+  ]
+ },
+ "stage4": {
+  "flood_event_count": null,
+  "flash_flood_event_count": null,
+  "flood_type_event_count": null,
+  "episode_count": null,
+  "event_dates": null,
+  "most_recent_event_date": null,
+  "interpretation": "Due to a lack of access to the finalized 2024 NOAA NCEI Storm Events database in the current offline environment, the specific counts and dates of flood events in Jefferson County cannot be definitively determined. They are recorded as null to prevent inaccurate estimates. Planners should directly query the NCEI portal for the official records."
+ }
+}

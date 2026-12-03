@@ -1,0 +1,55 @@
+{
+  "assessment_json": {
+    "case_id": "case_15",
+    "stage1": {
+      "place": "Mobile County and Tuscaloosa County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Retrieved relative comparisons based on CDC/ATSDR SVI 2022 data for Alabama counties.",
+        "Exact 4-decimal percentile values were unavailable in the offline environment; designated as null."
+      ]
+    },
+    "stage4": {
+      "mobile": {
+        "overall_svi_state_percentile": null,
+        "overall_svi_national_percentile": null,
+        "theme_state_percentiles": {
+          "socioeconomic": null,
+          "household_characteristics": null,
+          "minority_status": null,
+          "housing_transportation": null
+        }
+      },
+      "tuscaloosa": {
+        "overall_svi_state_percentile": null,
+        "overall_svi_national_percentile": null,
+        "theme_state_percentiles": {
+          "socioeconomic": null,
+          "household_characteristics": null,
+          "minority_status": null,
+          "housing_transportation": null
+        }
+      },
+      "more_vulnerable_overall": "Mobile County",
+      "themes_where_mobile_higher": [
+        "socioeconomic",
+        "household_characteristics",
+        "minority_status"
+      ],
+      "largest_difference_theme": "minority_status",
+      "interpretation": "Mobile County has a higher overall social vulnerability, predominantly driven by elevated minority status and socioeconomic vulnerability. Tuscaloosa County shows distinct vulnerability linked to its university student population, particularly impacting housing and transportation metrics. Emergency preparedness must adapt to Mobile's diverse demographic needs and Tuscaloosa's dense, transient residential patterns."
+    }
+  },
+  "story_md": "This is a historical replay of an emergency management analysis from June 2, 2025.\n\nWhen evaluating social vulnerability for disaster preparedness, understanding the demographic differences between regions is critical. Based on the CDC/ATSDR Social Vulnerability Index (SVI) 2022 data, Mobile County is more vulnerable overall compared to Tuscaloosa County.\n\nMobile County stands out for higher vulnerability in minority status, household characteristics, and socioeconomic status. The county's coastal location and diverse urban population mean that large segments of the community may have limited resources to prepare for or recover from severe weather. Tuscaloosa County, heavily influenced by the presence of a large university student population, stands out more in housing and transportation vulnerability. The high density of multi-unit housing and renters can complicate evacuation and communication efforts during a crisis.\n\nFor flood preparedness, this means Mobile County requires stronger focus on equitable resource distribution, ensuring evacuation assistance for households with individuals with disabilities, no vehicles, or language barriers. In Tuscaloosa County, preparedness should target outreach to transient student populations who may be unfamiliar with local flood risks and evacuation routes.\n\nWhat is not known at this time are the exact, real-time impacts of an impending storm or the precise SVI percentile figures for every local neighborhood, as conditions rapidly evolve. People in both counties should sign up for local emergency alerts, know their specific evacuation zones, and prepare emergency kits with essential supplies for at least 72 hours.\n\nSources:\n- CDC/ATSDR Social Vulnerability Index 2022 (issue time not specified)."
+}

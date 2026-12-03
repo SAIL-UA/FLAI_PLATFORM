@@ -1,0 +1,57 @@
+090 
+WGUS84 KMOB 181836
+FLSMOB
+
+Flood Advisory
+National Weather Service Mobile AL
+136 PM CDT Sun Jun 18 2023
+
+ALC097-182145-
+/O.NEW.KMOB.FA.Y.0077.230618T1836Z-230618T2145Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Mobile AL-
+136 PM CDT Sun Jun 18 2023
+
+...FLOOD ADVISORY IN EFFECT UNTIL 445 PM CDT THIS AFTERNOON...
+
+* WHAT...Urban and small stream flooding caused by excessive 
+  rainfall is expected.
+
+* WHERE...A portion of southwest Alabama, including the following 
+  county, Mobile.
+
+* WHEN...Until 445 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 136 PM CDT, Doppler radar indicated heavy rain due to
+    thunderstorms. This will cause urban and small stream
+    flooding. Between 1 and 2 inches of rain have fallen.
+  - Additional rainfall amounts of 1 to 2 inches are expected
+    over the area. This additional rain will result in minor
+    flooding.
+  - Some locations that will experience flooding include...
+    Midtown Mobile, Downtown Mobile, Prichard, Tillmans Corner,
+    Theodore, Chickasaw, Grand Bay, Bayou La Batre, Dauphin
+    Island, Tanner Williams, Coden, Alabama Port, I10 And I65,
+    Mobile Regional Airport, I65 And I165, Laurendine, Irvington,
+    Fowl River, South Orchard and Dixon Corner.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+&&
+
+LAT...LON 3076 8841 3077 8802 3076 8802 3075 8799
+      3073 8801 3072 8801 3071 8799 3015 8805
+      3014 8810 3027 8839 3037 8840 3038 8841
+      3039 8839
+
+
+$$
+
+MM

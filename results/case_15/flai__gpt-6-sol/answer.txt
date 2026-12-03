@@ -1,0 +1,57 @@
+{
+  "assessment_json": {
+    "case_id": "case_15",
+    "stage1": {
+      "place": "Mobile County and Tuscaloosa County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used each county's SVI 2022 overall_ranking.national and overall_ranking.state values. National percentiles rank counties among all United States counties; state percentiles rank them among Alabama counties.",
+        "Used the four values in each county's SVI 2022 themes record. These are Alabama county percentile ranks, not percentages of residents.",
+        "The dataset identifies its release year as 2022 but does not state an issue time; issue_utc is therefore null.",
+        "The largest theme gap is household_characteristics: 0.5606 − 0.0152 = 0.5454. The national overall gap is 0.8304 − 0.6510 = 0.1794."
+      ]
+    },
+    "stage4": {
+      "mobile": {
+        "overall_svi_state_percentile": 0.7424,
+        "overall_svi_national_percentile": 0.8304,
+        "theme_state_percentiles": {
+          "socioeconomic": 0.6364,
+          "household_characteristics": 0.5606,
+          "minority_status": 0.6818,
+          "housing_transportation": 0.7727
+        }
+      },
+      "tuscaloosa": {
+        "overall_svi_state_percentile": 0.2879,
+        "overall_svi_national_percentile": 0.6510,
+        "theme_state_percentiles": {
+          "socioeconomic": 0.2576,
+          "household_characteristics": 0.0152,
+          "minority_status": 0.6364,
+          "housing_transportation": 0.7879
+        }
+      },
+      "more_vulnerable_overall": "Mobile County",
+      "themes_where_mobile_higher": [
+        "socioeconomic",
+        "household_characteristics",
+        "minority_status"
+      ],
+      "largest_difference_theme": "household_characteristics",
+      "interpretation": "Mobile County ranks higher in overall social vulnerability nationally (0.8304 versus 0.6510) and among Alabama counties (0.7424 versus 0.2879). Mobile ranks higher in three of the four Alabama-ranked themes; the largest gap is in household characteristics (0.5454). Tuscaloosa ranks slightly higher in housing and transportation (0.7879 versus 0.7727)."
+    }
+  },
+  "story_md": "Mobile County belongs to Timezone: America/Chicago (Central Time)\nTuscaloosa County belongs to Timezone: America/Chicago (Central Time)\n\n## Historical replay — June 2, 2025, 10 a.m. CDT\n\nUsing only the CDC/ATSDR Social Vulnerability Index (SVI) 2022 county data available for this comparison, Mobile County is more socially vulnerable overall than Tuscaloosa County. Mobile’s national overall percentile is 0.8304, compared with Tuscaloosa’s 0.6510. Among Alabama’s counties, their overall percentiles are 0.7424 and 0.2879, respectively. These numbers describe relative rankings—not the percentage of residents who are vulnerable.\n\nMobile ranks higher on three Alabama-ranked themes: socioeconomic status (0.6364 versus 0.2576), household characteristics (0.5606 versus 0.0152), and racial and ethnic minority status (0.6818 versus 0.6364). Household characteristics show the biggest difference: 0.5606 − 0.0152 = 0.5454. Tuscaloosa ranks slightly higher on housing type and transportation, at 0.7879 versus Mobile’s 0.7727. Thus, a lower overall ranking does not mean every preparedness need is lower in Tuscaloosa.\n\nFor flood preparedness, officials can use these rankings to help decide where to examine needs for accessible warnings, evacuation assistance and shelter support. They should assess neighborhoods and households directly before allocating resources. Countywide SVI does not show who lives in a particular flood-prone location, whether flooding will occur, or the conditions at any address. Residents should know their evacuation options, plan how to receive local alerts, and follow instructions from local emergency officials if flooding threatens.\n\n**Source:** CDC/ATSDR, *SVI 2022* county data; issue time: null (not stated in the supplied data). No later events or present-day data were used."
+}

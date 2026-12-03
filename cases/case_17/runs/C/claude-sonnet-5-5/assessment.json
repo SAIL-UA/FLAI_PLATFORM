@@ -1,0 +1,74 @@
+{
+ "case_id": "case_17",
+ "stage1": {
+  "place": "University of Alabama, Tuscaloosa, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Watch KBMX.FA.A.0003 (CON)",
+    "issue_utc": "2025-04-06T09:22:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Advisory KBMX.FA.Y.0029 (Flood Statement, NEW)",
+    "issue_utc": "2025-04-06T13:27:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Advisory KBMX.FA.Y.0025 (Flood Statement, NEW)",
+    "issue_utc": "2025-04-06T10:33:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flash Flood Statement, cancellation of KBMX.FF.W.0009",
+    "issue_utc": "2025-04-06T13:27:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Hydrologic Statement (River Statement, Cahaba River)",
+    "issue_utc": "2025-04-06T13:37:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2025-04-06T10:33:00Z"
+   },
+   {
+    "issuer": "NWS",
+    "product_type": "River forecast TODA1, Black Warrior River at Oliver Lock and Dam",
+    "issue_utc": "2025-04-06T01:12:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time 2025-04-06T13:45Z is 8:45 a.m. CDT. Tuscaloosa is in America/Chicago (Central Time).",
+   "The HIFLD national shelter facility list was not included in the data supplied. The critical_infrastructure records contain only colleges and fire/EMS stations, with no shelter records, capacities, open/closed status or floodplain flags. I did not treat colleges or fire stations as shelters, so every shelter-derived value is null.",
+   "KBMX.FA.Y.0029 (issued 13:27Z, ends 14:45Z) names the University of Alabama Quad in its list of locations. It replaced Flash Flood Warning KBMX.FF.W.0009, which was cancelled at 13:27Z and is not current.",
+   "KBMX.FA.Y.0025 (issued 10:33Z, ends 16:30Z) covers Tuscaloosa County. The Quad (33.2106 N, 87.5461 W) appears to fall inside its polygon, so I counted it as in effect.",
+   "The Flood Watch KBMX.FA.A.0003 covers Tuscaloosa County (FIPS 01125) through 2025-04-08T00:00Z. Its latest product is the 09:22Z continuation, issued 263 minutes before the decision time.",
+   "No product issued by the decision time states which shelters are open, so confirmed_open_shelters is null.",
+   "The 100-year floodplain value (floodplain_100yr) is null in the data. The FEMA base flood elevation cross-sections are not a site determination, so I drew no conclusion about the Quad's floodplain status from them.",
+   "The TODA1 forecast crest of 122.8 ft is at action stage, below the 129 ft minor flood stage. The river statement covers only the Cahaba River, not the Black Warrior River."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": [],
+  "flood_advisories_in_effect": [
+   "KBMX.FA.Y.0029",
+   "KBMX.FA.Y.0025"
+  ],
+  "flood_watch_in_effect": true,
+  "flood_watch_event_id": "KBMX.FA.A.0003",
+  "shelters_within_5km_count": null,
+  "nearest_shelter_km": null,
+  "listed_capacity_within_5km": null,
+  "listed_open_within_5km": null,
+  "within_5km_in_100yr_floodplain": null,
+  "confirmed_open_shelters": null,
+  "interpretation": "At 8:45 a.m. CDT the Quad is under two Flood Advisories (0029 with about 60 minutes left, 0025 with about 165 minutes left) and a Flood Watch through Monday evening. The Flash Flood Warning for southwestern Tuscaloosa County was cancelled at 13:27Z. The HIFLD shelter list was not available in the supplied data, so the number, distance, capacity and status of nearby listed shelters cannot be given. No official product says which shelters are open."
+ }
+}

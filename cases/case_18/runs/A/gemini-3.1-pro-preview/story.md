@@ -1,0 +1,9 @@
+This is a historical replay of the weather situation for Dallas County, Alabama, as of 10:30 p.m. CDT on Friday, September 13, 2024.
+
+Based on the NOAA NCEI Storm Events Database for the years 2020 through 2023, Dallas County has historically experienced flash floods more frequently than river or areal floods. Flash floods are typically triggered by short-duration, high-intensity rainfall that can quickly overwhelm local drainage systems. While river flooding—such as along the Alabama River at Selma—does occur, the records from this recent historical period highlight flash flooding as the more common hazard.
+
+At this decision time, however, a review of National Weather Service alerts shows that there are no Flash Flood Warnings, Flood Advisories, Flood Watches, or River Flood Warnings in effect for Dallas County. This indicates that the current threat type is none, which differs from the historical tendency for flash flood events in the area. The remnants of recent weather systems have moved out or weakened enough that they do not pose an imminent flooding threat tonight.
+
+Because there are no active flood alerts, residents do not need to take immediate emergency action for flooding tonight. However, it is always a good idea to remain weather-aware, as conditions can change. Keep your weather radios on and ensure your mobile devices are set to receive emergency alerts should any rapid, heavy rainfall develop unexpectedly.
+
+Sources used for this assessment include the NOAA NCEI Storm Events Database for 2020-2023 (issue time not applicable) and National Weather Service warning products valid at or before 10:30 p.m. CDT on September 13, 2024 (03:30 UTC on September 14, 2024).

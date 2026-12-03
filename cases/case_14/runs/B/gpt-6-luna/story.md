@@ -1,0 +1,7 @@
+This is a historical replay of the information available at 10 a.m. CDT on June 2, 2025. The source named for this assessment is CDC/ATSDR's 2022 Social Vulnerability Index (SVI), but the materials available here do not include Jackson County's county-level values. That means I cannot responsibly name the county's most pronounced SVI vulnerabilities or say which theme or variables ranked highest.
+
+SVI percentiles describe how a county ranks against other counties; they are not measurements of risk for a particular person, home, or flooded street. Even if county rankings were available, they would not tell responders exactly who is in harm's way at a specific location. The information here also does not establish where flooding would occur, how deep or fast water might be, which roads would be cut off, or which facilities would be affected.
+
+For decisions during an actual flood, use current local emergency information rather than this historical replay. Follow evacuation instructions and alerts from local authorities, and do not walk or drive into floodwater. To identify Jackson County's most pronounced county-wide vulnerabilities, responders would need to consult and verify the county row in the SVI 2022 dataset; no values have been filled in by estimation here.
+
+**Source:** CDC/ATSDR, *Social Vulnerability Index 2022* (dataset; issue time not specified, `issue_utc: null`).

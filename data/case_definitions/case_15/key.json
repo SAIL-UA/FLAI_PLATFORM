@@ -1,0 +1,46 @@
+{
+ "case_id": "case_15",
+ "stage1": {
+  "place": "Mobile County and Tuscaloosa County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage4": {
+  "mobile": {
+   "overall_svi_state_percentile": 0.7424,
+   "overall_svi_national_percentile": 0.8304,
+   "theme_state_percentiles": {
+    "socioeconomic": 0.6364,
+    "household_characteristics": 0.5606,
+    "minority_status": 0.6818,
+    "housing_transportation": 0.7727
+   }
+  },
+  "tuscaloosa": {
+   "overall_svi_state_percentile": 0.2879,
+   "overall_svi_national_percentile": 0.651,
+   "theme_state_percentiles": {
+    "socioeconomic": 0.2576,
+    "household_characteristics": 0.0152,
+    "minority_status": 0.6364,
+    "housing_transportation": 0.7879
+   }
+  },
+  "more_vulnerable_overall": "Mobile County",
+  "themes_where_mobile_higher": [
+   "household_characteristics",
+   "minority_status",
+   "socioeconomic"
+  ],
+  "largest_difference_theme": "household_characteristics"
+ },
+ "provenance": {
+  "state": "raw/svi2022_Alabama_county.csv",
+  "national": "raw/svi2022_SVI_2022_US_county.csv",
+  "theme_differences": {
+   "socioeconomic": 0.3788,
+   "household_characteristics": 0.5454,
+   "minority_status": 0.0454,
+   "housing_transportation": -0.0152
+  }
+ }
+}

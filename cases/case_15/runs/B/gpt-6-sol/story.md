@@ -1,0 +1,9 @@
+## Mobile and Tuscaloosa County vulnerability
+
+This is a historical replay as of June 2, 2025, at 15:00 UTC. The appropriate measure for this question is the CDC/ATSDR 2022 Social Vulnerability Index (SVI) county data. Its county values were not included in the information provided. As a result, **it is not possible to say which county is more vulnerable overall**, where Mobile County stands out, or where Tuscaloosa County stands out without guessing. The overall comparison would use the published national percentiles; comparisons of the four themes would use the published Alabama state percentiles.
+
+For flood preparedness, SVI can help planners consider where residents may need additional support receiving warnings, finding transportation, or accessing assistance. It does not show where flooding will occur or how deep water might be. Neither county should be assigned a lower level of preparedness on the basis of this incomplete comparison. Planners should obtain both 2022 county records, check the rankings and theme values, and combine them with flood forecasts and local knowledge before targeting support.
+
+Residents should follow local emergency-management and National Weather Service alerts, know a safe route that avoids flooded roads, and make a plan for medications, mobility needs, pets, and contacting family. Never drive through floodwater.
+
+**Source:** CDC/ATSDR, *Social Vulnerability Index 2022* county dataset; issue time: not supplied (`null`). The dataset is identified in the case materials, but its county records were not provided. No weather product or later event was used.

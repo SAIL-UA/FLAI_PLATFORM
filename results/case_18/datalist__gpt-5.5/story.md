@@ -1,0 +1,9 @@
+This is a historical replay for Dallas County, Alabama, at 10:30 p.m. CDT Friday, September 13, 2024.
+
+The recent local record points more toward flash flooding than river flooding. In the NOAA/NCEI Storm Events records for 2020-2023, Dallas County had 8 Flash Flood records and 3 Flood records. Under the rules for this review, Flash Flood means short-duration flooding from heavy rain, while Flood is counted as the river-flood category.
+
+Tonight's alerts point the same way. NWS Birmingham had a Flood Watch in effect for Dallas County, event KBMX.FA.A.0008, issued at 2024-09-13T19:48:00Z. A Flood Advisory, KBMX.FA.Y.0110, issued at 2024-09-14T02:28:00Z, and a Flash Flood Warning, KBMX.FF.W.0031, issued at 2024-09-14T02:32:00Z, also included the county. I did not find an active river Flood Warning for a Dallas County gauge at the decision time.
+
+So the practical message is: treat this as a short-duration heavy-rain flooding threat tonight, not mainly a river-stage problem. People should not drive through water-covered roads, should be ready to move to higher ground if water rises, and should keep phones or weather radios on for warning updates. What is not known from these products alone is exactly which roads will flood next or how quickly water may rise at every low spot.
+
+Sources used: NOAA/NCEI Storm Events Database for 2020-2023 Dallas County records; NWS Birmingham Flood Watch issued 2024-09-13T19:48:00Z; NWS Birmingham Flood Advisory issued 2024-09-14T02:28:00Z; NWS Birmingham Flash Flood Warning issued 2024-09-14T02:32:00Z; NWS Birmingham flood and river product archives available by 2024-09-14T03:30:00Z.

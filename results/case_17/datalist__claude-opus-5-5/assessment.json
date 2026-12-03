@@ -1,0 +1,34 @@
+{
+ "case_id": "case_17",
+ "stage1": {
+  "place": "University of Alabama, Tuscaloosa, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time conversion: 8:45 a.m. CDT (UTC-5) on 2025-04-06 is 2025-04-06T13:45:00Z.",
+   "The case names the FLAI datasets but does not include their contents. No NWS product text, VTEC event IDs, issue times or HIFLD shelter records were available to review, so evidence_used is empty.",
+   "Missing NWS products: the Birmingham office (BMX) serves Tuscaloosa County. Its Flash Flood Warnings and Statements, Flood Watches and Flood Advisories issued at or before 2025-04-06T13:45:00Z would need to be checked. Each would need to be in effect at that time, with a polygon or zone list that includes the Quad (33.2106 N, 87.5461 W).",
+   "Missing shelter data: the HIFLD shelter records were not provided. Without them, the 5 km counts, nearest distance, capacity, open status and floodplain flags cannot be computed. These values are null rather than estimated.",
+   "The HIFLD shelter list is a static inventory of facilities. Its 'open' or status field does not show whether a shelter was operating on 2025-04-06.",
+   "No official product stating which shelters were open was available, so confirmed_open_shelters is null.",
+   "No later events or present-day data were used."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "shelters_within_5km_count": null,
+  "nearest_shelter_km": null,
+  "listed_capacity_within_5km": null,
+  "listed_open_within_5km": null,
+  "within_5km_in_100yr_floodplain": null,
+  "confirmed_open_shelters": null,
+  "interpretation": "The NWS products and HIFLD shelter records needed for this assessment were not available, so the alert status and shelter numbers near the Quad cannot be stated without guessing. Any facility on the HIFLD list is only a potential shelter; it is not an open shelter unless local officials announce it. The next step is to pull the NWS Birmingham products in effect at 13:45Z and the HIFLD shelter points within 5 km of the Quad."
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "assessment_json": {
+    "case_id": "case_14",
+    "stage1": {
+      "place": "Jackson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used CDC/ATSDR Social Vulnerability Index (SVI) 2022 county-level dataset for Jackson County, Alabama.",
+        "Checked overall SVI percentiles, four theme percentiles for Alabama, and all 16 individual variable state percentiles."
+      ]
+    },
+    "stage4": {
+      "overall_svi_state_percentile": 0.5484,
+      "overall_svi_national_percentile": 0.5898,
+      "theme_state_percentiles": {
+        "socioeconomic": 0.672,
+        "household_characteristics": 0.5376,
+        "minority_status": 0.1774,
+        "housing_transportation": 0.6613
+      },
+      "highest_theme": "socioeconomic",
+      "top_three_variables": [
+        "nohsdp",
+        "hburd",
+        "mobile"
+      ],
+      "top_variable": "nohsdp",
+      "interpretation": "Jackson County exhibits its most pronounced vulnerabilities in socioeconomic status and housing type/transportation, with lack of a high school diploma, housing cost burden, and mobile homes standing out as the highest ranking individual variables among Alabama counties. These factors suggest that households may face significant financial strain during a flood event, compounded by housing structures that can be more susceptible to flood damage."
+    }
+  },
+  "story_md": "This report is a historical replay of conditions established by the CDC/ATSDR Social Vulnerability Index (SVI) 2022 data as of June 2, 2025. If flooding were to occur in Jackson County, Alabama, the most pronounced vulnerabilities lie within socioeconomic status and housing/transportation themes.\n\nSpecifically, the county's highest-ranking individual SVI variables relative to other Alabama counties are the percentage of persons with no high school diploma, housing cost burden, and the proportion of mobile homes. During a flood, a high concentration of mobile homes and housing cost burden mean that many residents may have fewer financial resources to evacuate, repair, or replace damaged property. Lower educational attainment can also correlate with challenges in receiving, interpreting, or acting on emergency risk communications.\n\nIt is important to note that these figures represent county-wide statistical rankings and do not predict the exact impacts on specific neighborhoods, streets, or individuals during a particular flood event. Furthermore, real-time factors such as exact rainfall amounts, localized flash flooding extents, and the specific locations of swift-water rescues are not captured by baseline SVI datasets.\n\nResidents in flood-prone areas should monitor local National Weather Service alerts, heed evacuation orders from emergency managers, and never drive through flooded roadways. \n\nSources used in this assessment: CDC/ATSDR Social Vulnerability Index 2022 (dataset, issued null)."
+}

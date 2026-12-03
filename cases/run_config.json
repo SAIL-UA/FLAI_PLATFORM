@@ -1,0 +1,607 @@
+{
+ "conditions": {
+  "A": {
+   "shenglin_definition": "Same AI model, seven-step workflow summary, web tools, no FLAI database list",
+   "as_run": "Same AI model, task prompt (task/common_prompt.md), no FLAI database list, NO web tools"
+  },
+  "B": {
+   "shenglin_definition": "Same AI model/agent, seven-step workflow summary, web tools, FLAI database list",
+   "as_run": "Same AI model, the same task prompt plus the FLAI database list (task/condition_B_prompt.md), NO web tools"
+  },
+  "C": {
+   "shenglin_definition": "FLAI platform, web tools",
+   "as_run": "FLAI platform (database flai_map_clean, retrieval as of the decision time) with the same answer model and the same task prompt, NO web tools"
+  }
+ },
+ "task_prompt": "<case>/task/common_prompt.md; B adds the FLAI database list (<case>/task/condition_B_prompt.md)",
+ "models": {
+  "gpt-5": {
+   "A": {
+    "model_id": "gpt-5",
+    "provider": "openai",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.openai.com/v1/chat/completions",
+    "parameters": {
+     "response_format": "json_object"
+    },
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1
+   },
+   "B": {
+    "model_id": "gpt-5",
+    "provider": "openai",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.openai.com/v1/chat/completions",
+    "parameters": {
+     "response_format": "json_object"
+    },
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md + FLAI database list (task/condition_B_prompt.md)",
+    "web_tools": false,
+    "runs": 1
+   },
+   "C": {
+    "model_id": "gpt-5",
+    "provider": "openai",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.openai.com/v1/chat/completions",
+    "parameters": {},
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1,
+    "flai": {
+     "database": "flai_map_clean",
+     "as_of": "case decision time (FLAI_AS_OF_TIME)",
+     "retrieval_helper_model": "gpt-4o (FLAI's internal query/summary steps; tokens and cost in flai_helpers)",
+     "answer_model": "gpt-5",
+     "answer_system_prompt": "FLAI's own (get_flood_context.py)"
+    }
+   }
+  },
+  "gpt-5.5": {
+   "A": {
+    "model_id": "gpt-5.5",
+    "provider": "openai",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.openai.com/v1/chat/completions",
+    "parameters": {
+     "response_format": "json_object"
+    },
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1
+   },
+   "B": {
+    "model_id": "gpt-5.5",
+    "provider": "openai",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.openai.com/v1/chat/completions",
+    "parameters": {
+     "response_format": "json_object"
+    },
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md + FLAI database list (task/condition_B_prompt.md)",
+    "web_tools": false,
+    "runs": 1
+   },
+   "C": {
+    "model_id": "gpt-5.5",
+    "provider": "openai",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.openai.com/v1/chat/completions",
+    "parameters": {},
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1,
+    "flai": {
+     "database": "flai_map_clean",
+     "as_of": "case decision time (FLAI_AS_OF_TIME)",
+     "retrieval_helper_model": "gpt-4o (FLAI's internal query/summary steps; tokens and cost in flai_helpers)",
+     "answer_model": "gpt-5.5",
+     "answer_system_prompt": "FLAI's own (get_flood_context.py)"
+    }
+   }
+  },
+  "gpt-6-luna": {
+   "A": {
+    "model_id": "gpt-6-luna",
+    "provider": "openai",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.openai.com/v1/chat/completions",
+    "parameters": {
+     "response_format": "json_object"
+    },
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1
+   },
+   "B": {
+    "model_id": "gpt-6-luna",
+    "provider": "openai",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.openai.com/v1/chat/completions",
+    "parameters": {
+     "response_format": "json_object"
+    },
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md + FLAI database list (task/condition_B_prompt.md)",
+    "web_tools": false,
+    "runs": 1
+   },
+   "C": {
+    "model_id": "gpt-6-luna",
+    "provider": "openai",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.openai.com/v1/chat/completions",
+    "parameters": {},
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1,
+    "flai": {
+     "database": "flai_map_clean",
+     "as_of": "case decision time (FLAI_AS_OF_TIME)",
+     "retrieval_helper_model": "gpt-4o (FLAI's internal query/summary steps; tokens and cost in flai_helpers)",
+     "answer_model": "gpt-6-luna",
+     "answer_system_prompt": "FLAI's own (get_flood_context.py)"
+    }
+   }
+  },
+  "gpt-6-sol": {
+   "A": {
+    "model_id": "gpt-6-sol",
+    "provider": "openai",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.openai.com/v1/chat/completions",
+    "parameters": {
+     "response_format": "json_object"
+    },
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1
+   },
+   "B": {
+    "model_id": "gpt-6-sol",
+    "provider": "openai",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.openai.com/v1/chat/completions",
+    "parameters": {
+     "response_format": "json_object"
+    },
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md + FLAI database list (task/condition_B_prompt.md)",
+    "web_tools": false,
+    "runs": 1
+   },
+   "C": {
+    "model_id": "gpt-6-sol",
+    "provider": "openai",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.openai.com/v1/chat/completions",
+    "parameters": {},
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1,
+    "flai": {
+     "database": "flai_map_clean",
+     "as_of": "case decision time (FLAI_AS_OF_TIME)",
+     "retrieval_helper_model": "gpt-4o (FLAI's internal query/summary steps; tokens and cost in flai_helpers)",
+     "answer_model": "gpt-6-sol",
+     "answer_system_prompt": "FLAI's own (get_flood_context.py)"
+    }
+   }
+  },
+  "claude-opus-5-5": {
+   "A": {
+    "model_id": "claude-opus-5-5",
+    "provider": "anthropic",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.anthropic.com/v1/messages (anthropic-version 2023-06-01)",
+    "parameters": {
+     "max_tokens": 32000,
+     "output_config": {
+      "effort": "high"
+     }
+    },
+    "declared_max_output_tokens": 32000,
+    "reasoning_effort": "high",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1
+   },
+   "B": {
+    "model_id": "claude-opus-5-5",
+    "provider": "anthropic",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.anthropic.com/v1/messages (anthropic-version 2023-06-01)",
+    "parameters": {
+     "max_tokens": 32000,
+     "output_config": {
+      "effort": "high"
+     }
+    },
+    "declared_max_output_tokens": 32000,
+    "reasoning_effort": "high",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md + FLAI database list (task/condition_B_prompt.md)",
+    "web_tools": false,
+    "runs": 1
+   },
+   "C": {
+    "model_id": "claude-opus-5-5",
+    "provider": "anthropic",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.anthropic.com/v1/messages (anthropic-version 2023-06-01)",
+    "parameters": {
+     "max_tokens": 32000,
+     "output_config": {
+      "effort": "high"
+     }
+    },
+    "declared_max_output_tokens": 32000,
+    "reasoning_effort": "high",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1,
+    "flai": {
+     "database": "flai_map_clean",
+     "as_of": "case decision time (FLAI_AS_OF_TIME)",
+     "retrieval_helper_model": "gpt-4o (FLAI's internal query/summary steps; tokens and cost in flai_helpers)",
+     "answer_model": "claude-opus-5-5",
+     "answer_system_prompt": "FLAI's own (get_flood_context.py)"
+    }
+   }
+  },
+  "claude-sonnet-5-5": {
+   "A": {
+    "model_id": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.anthropic.com/v1/messages (anthropic-version 2023-06-01)",
+    "parameters": {
+     "max_tokens": 32000,
+     "output_config": {
+      "effort": "high"
+     }
+    },
+    "declared_max_output_tokens": 32000,
+    "reasoning_effort": "high",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1
+   },
+   "B": {
+    "model_id": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.anthropic.com/v1/messages (anthropic-version 2023-06-01)",
+    "parameters": {
+     "max_tokens": 32000,
+     "output_config": {
+      "effort": "high"
+     }
+    },
+    "declared_max_output_tokens": 32000,
+    "reasoning_effort": "high",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md + FLAI database list (task/condition_B_prompt.md)",
+    "web_tools": false,
+    "runs": 1
+   },
+   "C": {
+    "model_id": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.anthropic.com/v1/messages (anthropic-version 2023-06-01)",
+    "parameters": {
+     "max_tokens": 32000,
+     "output_config": {
+      "effort": "high"
+     }
+    },
+    "declared_max_output_tokens": 32000,
+    "reasoning_effort": "high",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1,
+    "flai": {
+     "database": "flai_map_clean",
+     "as_of": "case decision time (FLAI_AS_OF_TIME)",
+     "retrieval_helper_model": "gpt-4o (FLAI's internal query/summary steps; tokens and cost in flai_helpers)",
+     "answer_model": "claude-sonnet-5-5",
+     "answer_system_prompt": "FLAI's own (get_flood_context.py)"
+    }
+   }
+  },
+  "claude-haiku-5-5": {
+   "A": {
+    "model_id": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.anthropic.com/v1/messages (anthropic-version 2023-06-01)",
+    "parameters": {
+     "max_tokens": 32000,
+     "output_config": {
+      "effort": "high"
+     }
+    },
+    "declared_max_output_tokens": 32000,
+    "reasoning_effort": "high",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1
+   },
+   "B": {
+    "model_id": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.anthropic.com/v1/messages (anthropic-version 2023-06-01)",
+    "parameters": {
+     "max_tokens": 32000,
+     "output_config": {
+      "effort": "high"
+     }
+    },
+    "declared_max_output_tokens": 32000,
+    "reasoning_effort": "high",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md + FLAI database list (task/condition_B_prompt.md)",
+    "web_tools": false,
+    "runs": 1
+   },
+   "C": {
+    "model_id": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://api.anthropic.com/v1/messages (anthropic-version 2023-06-01)",
+    "parameters": {
+     "max_tokens": 32000,
+     "output_config": {
+      "effort": "high"
+     }
+    },
+    "declared_max_output_tokens": 32000,
+    "reasoning_effort": "high",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1,
+    "flai": {
+     "database": "flai_map_clean",
+     "as_of": "case decision time (FLAI_AS_OF_TIME)",
+     "retrieval_helper_model": "gpt-4o (FLAI's internal query/summary steps; tokens and cost in flai_helpers)",
+     "answer_model": "claude-haiku-5-5",
+     "answer_system_prompt": "FLAI's own (get_flood_context.py)"
+    }
+   }
+  },
+  "gemini-3.1-pro-preview": {
+   "A": {
+    "model_id": "gemini-3.1-pro-preview",
+    "provider": "gemini",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+    "parameters": {
+     "generationConfig": {
+      "responseMimeType": "application/json"
+     }
+    },
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1
+   },
+   "B": {
+    "model_id": "gemini-3.1-pro-preview",
+    "provider": "gemini",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+    "parameters": {
+     "generationConfig": {
+      "responseMimeType": "application/json"
+     }
+    },
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md + FLAI database list (task/condition_B_prompt.md)",
+    "web_tools": false,
+    "runs": 1
+   },
+   "C": {
+    "model_id": "gemini-3.1-pro-preview",
+    "provider": "gemini",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+    "parameters": {},
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1,
+    "flai": {
+     "database": "flai_map_clean",
+     "as_of": "case decision time (FLAI_AS_OF_TIME)",
+     "retrieval_helper_model": "gpt-4o (FLAI's internal query/summary steps; tokens and cost in flai_helpers)",
+     "answer_model": "gemini-3.1-pro-preview",
+     "answer_system_prompt": "FLAI's own (get_flood_context.py)"
+    }
+   }
+  },
+  "gemini-3.5-flash-lite": {
+   "A": {
+    "model_id": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+    "parameters": {
+     "generationConfig": {
+      "responseMimeType": "application/json"
+     }
+    },
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1
+   },
+   "B": {
+    "model_id": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+    "parameters": {
+     "generationConfig": {
+      "responseMimeType": "application/json"
+     }
+    },
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md + FLAI database list (task/condition_B_prompt.md)",
+    "web_tools": false,
+    "runs": 1
+   },
+   "C": {
+    "model_id": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "model_version_note": "API model id as sent; resolved snapshot not recorded",
+    "endpoint": "POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+    "parameters": {},
+    "declared_max_output_tokens": null,
+    "reasoning_effort": "provider default",
+    "declared_max_input_tokens": null,
+    "temperature": "provider default",
+    "task_prompt": "task/common_prompt.md",
+    "web_tools": false,
+    "runs": 1,
+    "flai": {
+     "database": "flai_map_clean",
+     "as_of": "case decision time (FLAI_AS_OF_TIME)",
+     "retrieval_helper_model": "gpt-4o (FLAI's internal query/summary steps; tokens and cost in flai_helpers)",
+     "answer_model": "gemini-3.5-flash-lite",
+     "answer_system_prompt": "FLAI's own (get_flood_context.py)"
+    }
+   }
+  }
+ },
+ "price_usd_per_1M_tokens": {
+  "gpt-5": {
+   "input": 1.25,
+   "output": 10.0
+  },
+  "gpt-5.5": {
+   "input": 5.0,
+   "output": 30.0
+  },
+  "gpt-6-luna": {
+   "input": 0.1,
+   "output": 0.5
+  },
+  "gpt-6-sol": {
+   "input": 2.0,
+   "output": 10.0
+  },
+  "claude-opus-5-5": {
+   "input": 4.0,
+   "output": 20.0
+  },
+  "claude-sonnet-5-5": {
+   "input": 2.0,
+   "output": 10.0
+  },
+  "claude-haiku-5-5": {
+   "input": 0.1,
+   "output": 0.5
+  },
+  "gemini-3.1-pro-preview": {
+   "input": 2.0,
+   "output": 12.0
+  },
+  "gemini-3.5-flash-lite": {
+   "input": 0.3,
+   "output": 2.5
+  }
+ },
+ "flai_helper_price_usd_per_1M_tokens": {
+  "gpt-4o": [
+   2.5,
+   10.0
+  ]
+ },
+ "runs_per_condition": 1,
+ "web_tools": false,
+ "deviations_from_protocol": [
+  "No web tools in any condition: models had no web search or browsing (design decision before the runs). Shenglin's A, B and C each list web tools.",
+  "The task prompt asks for steps 1-5 (assessment JSON and public story); steps 6-7 (visual plan, infographic) were not run, so the prompt is a five-step workflow, not the seven-step summary.",
+  "Model versions are the API model ids sent with each request; the dated snapshot a provider resolved an alias to was not saved.",
+  "Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit (provider default); measured tokens are recorded for every run."
+ ]
+}

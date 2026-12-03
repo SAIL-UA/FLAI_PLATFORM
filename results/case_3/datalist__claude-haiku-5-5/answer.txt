@@ -1,0 +1,75 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_3",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2021-10-07T01:30Z",
+      "window_end_utc": null
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS text products or FLAI datasets were retrieved for this replay. No product was checked for currency, replacement, expiry or area, so no alert status is verified.",
+        "Decision time converted: 8:30 p.m. CDT on Wednesday, October 6, 2021 is 01:30Z on October 7, 2021 (CDT is UTC-5).",
+        "window_end_utc is left null because it depends on the scheduled end of any Flash Flood Warning or Flood Advisory in effect, which could not be checked. The decision time plus 6 hours applies only if neither exists.",
+        "Null values in this file mean unverified, not zero or none. Nothing was estimated."
+      ],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": null
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "unknown",
+      "flash_flood_emergency_in_effect": null,
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": null,
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": null,
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "interpretation": "The alert status for Jefferson County at 01:30Z on October 7, 2021 could not be verified, because no National Weather Service products or FLAI datasets were available to check. No governing alert, end time, rainfall figure or local impact can be stated without a source, so every such field is left null. The safe public message is to treat any warning as urgent and to confirm the current status with the NWS Birmingham office and local emergency management."
+    }
+  },
+  "story_md": "This is a historical replay, not a live alert.\n\nPlace: Jefferson County, Alabama. Decision time: 8:30 p.m. CDT on Wednesday, October 6, 2021 (01:30 UTC on October 7, 2021).\n\nCurrent alert status: I could not confirm it. I did not have access to the National Weather Service products from the Birmingham office that were in effect at that time. So I cannot say whether a Flash Flood Warning, Flood Advisory or Flood Watch covered the county, when any alert was scheduled to end, or whether it had been extended. I have not filled these in from memory, because a wrong alert time could mislead people.\n\nWhat the rain figures mean: no rainfall amount has been verified. Radar estimates, gauge readings, spotter reports and forecasts measure different things, and each should be read with its source. Until the source is checked, no rain total should be taken as the county's rainfall.\n\nNot known: whether roads were flooded, whether anyone needed water rescue, whether shelters were open or evacuations were ordered, and whether any alert had recently expired or been cancelled.\n\nWhat people should do: treat any flash flood warning as urgent. If water is rising where you are, move to higher ground now. Do not walk or drive through floodwater. About six inches of moving water can knock a person down, and about a foot can float a car. Keep wireless emergency alerts turned on, and check the NWS Birmingham office and your local emergency management agency for the current status.\n\nSources: none. No NWS product was retrieved for this replay, so no issue times can be listed."
+}
+```

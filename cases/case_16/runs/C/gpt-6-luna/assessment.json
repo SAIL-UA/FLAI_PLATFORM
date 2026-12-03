@@ -1,0 +1,56 @@
+{
+ "case_id": "case_16",
+ "stage1": {
+  "place": "Marshall County, Alabama",
+  "decision_time_utc": "2025-04-06T11:15:00Z",
+  "window_end_utc": "2025-04-06T13:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "National Weather Service Huntsville",
+    "product_type": "Flash Flood Warning",
+    "issue_utc": "2025-04-06T10:50:00Z"
+   },
+   {
+    "issuer": "National Weather Service Huntsville",
+    "product_type": "Flood Watch",
+    "issue_utc": "2025-04-05T15:26:00Z"
+   },
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used the latest product for Flash Flood Warning KHUN.FF.W.0014, issued at 2025-04-06T10:50:00Z. Its county list includes Marshall County (FIPS 01095); it is scheduled to end at 2025-04-06T13:00:00Z.",
+   "The latest warning reports 2\u20134 inches of rain already fallen and 1\u20132 additional inches possible. Its earlier product is superseded and was not used for current warning details.",
+   "Flood Watch KHUN.FA.A.0003 was in effect at the decision time and includes Marshall County; its scheduled end is later than the Flash Flood Warning's end.",
+   "SVI 2022 provides the limited-English state percentile rank (0.9697) but does not provide the limited-English county count, percent, margin of error, or national percentile in the supplied data. The percentile is a rank among Alabama counties, not a percentage of Marshall County residents."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": [
+   "KHUN.FF.W.0014"
+  ],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": true,
+  "flood_watch_event_id": "KHUN.FA.A.0003",
+  "warning_expires_utc": "2025-04-06T13:00:00Z",
+  "county_fully_in_warning": true,
+  "svi": {
+   "svi_data_year": 2022,
+   "acs_period": "2018-2022",
+   "limited_english_people": null,
+   "limited_english_people_moe": null,
+   "limited_english_percent": null,
+   "limited_english_moe_percentage_points": null,
+   "limited_english_state_percentile": 0.9697,
+   "limited_english_national_percentile": null
+  },
+  "interpretation": "The warning lists Marshall County as a warned jurisdiction, and its scheduled end is 2025-04-06T13:00:00Z, 1 hour 45 minutes after the decision time. The supplied SVI data ranks Marshall County at the 0.9697 state percentile for limited English proficiency, but does not state the county's actual share or count, so those values cannot be reported or estimated from this evidence."
+ }
+}

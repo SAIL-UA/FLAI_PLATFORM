@@ -1,0 +1,40 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The supplied SVI record gives Dallas County's Racial & Ethnic Minority Status percentile rank as 0.9242 among Alabama counties. This is a county ranking, not the share of residents who are minorities.",
+   "The supplied flood-event history lists a Flash Flood dated 2021-03-16 for Dallas County, within the requested period. Its warning_zone is WILCOX CO., so the county attribution warrants verification.",
+   "The supplied history also lists a Dallas County Flash Flood dated 2025-05-10. It is outside the 2020-2024 counting period and is excluded.",
+   "The available material does not provide paired minority percentile and 2020-2024 Flood/Flash Flood counts for all 67 counties. A statewide event total, correlation, significance test, and top-four ranking therefore cannot be verified."
+  ]
+ },
+ "stage4": {
+  "county_count": null,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": null,
+  "significant_at_0_05": null,
+  "higher_minority_counties_have_more_floods": null,
+  "top_four_counties_by_event_count": null,
+  "interpretation": "The supplied evidence is insufficient to determine whether Alabama counties with higher minority-status rankings had more reported flood events in 2020-2024. Only Dallas County's minority-status percentile and one in-period event record are available here, not the statewide county-by-county data needed to test the association. The strength and statistical significance of any relationship are therefore unknown."
+ }
+}

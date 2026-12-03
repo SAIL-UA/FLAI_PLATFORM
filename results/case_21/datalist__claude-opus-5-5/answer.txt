@@ -1,0 +1,69 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_21",
+    "stage1": {
+      "place": "Clarke County, Alabama",
+      "decision_time_utc": "2020-02-17T18:00:00Z",
+      "window_end_utc": "2020-02-20T18:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {"issuer": "NWS Mobile (KMOB)", "product_type": "Flood Warning / Flood Statement, Tombigbee River near Coffeeville Dam", "issue_utc": null},
+        {"issuer": "NWS Mobile (KMOB)", "product_type": "Flood Warning / Flood Statement, Tombigbee River near Leroy", "issue_utc": null},
+        {"issuer": "NWS Mobile (KMOB)", "product_type": "HML river forecast, Tombigbee River forecast points", "issue_utc": null},
+        {"issuer": "HIFLD", "product_type": "Hospitals", "issue_utc": null},
+        {"issuer": "HIFLD", "product_type": "Shelters", "issue_utc": null}
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The text of the NWS Mobile Flood Warnings, Flood Statements and HML forecasts for the Tombigbee River was not available in this exchange. Because of that, I could not confirm issue times, VTEC event numbers, or whether each product was current or replaced at 2020-02-17T18:00:00Z. All issue_utc values are null for this reason.",
+        "Selection rule to apply once the products are retrieved: for each gauge, use the latest product issued at or before 2020-02-17T18:00:00Z. Treat earlier issuances in the same VTEC event as replaced. Treat products for other gauges, such as Demopolis or Bladon Springs, as about another gauge.",
+        "The HIFLD hospital and shelter lists are static datasets with no issue time. Their contents were not provided, so facility counts and locations could not be checked against the warning polygons.",
+        "NWS river flood products contain a warning polygon and stage-based impact statements. They do not contain an inundation map. A warning polygon is not a flooded-extent map."
+      ]
+    },
+    "stage4": {
+      "coffeeville": {
+        "gauge_id": "CFVA1",
+        "warning_event_id": null,
+        "selected_product_issued_utc": null,
+        "latest_stage_ft": null,
+        "latest_observation_utc": null,
+        "flood_stage_ft": null,
+        "above_flood_stage_ft": null,
+        "current_category": null,
+        "forecast_category": null,
+        "forecast_crest_ft": null,
+        "forecast_crest_time_encoded_utc": null,
+        "current_flood_warning": null,
+        "warning_end_utc": null
+      },
+      "leroy": {
+        "gauge_id": "LRYA1",
+        "warning_event_id": null,
+        "selected_product_issued_utc": null,
+        "latest_stage_ft": null,
+        "latest_observation_utc": null,
+        "flood_stage_ft": null,
+        "above_flood_stage_ft": null,
+        "current_category": null,
+        "forecast_category": null,
+        "forecast_crest_ft": null,
+        "forecast_crest_time_encoded_utc": null,
+        "current_flood_warning": null,
+        "warning_end_utc": null
+      },
+      "inundation_extent_in_products": false,
+      "hospitals_in_county_count": null,
+      "hospitals_inside_warning_areas": null,
+      "shelters_in_county_count": null,
+      "shelters_inside_warning_areas": null,
+      "hospitals_at_risk_stated": null,
+      "interpretation": "No official product issued by the decision time contains an inundation map, so the question cannot be answered from a map of flooded extent. The gauge readings, forecasts, warning polygons and HIFLD facility records were not available here, so stages, categories, and whether any hospital or shelter lies inside a warning area remain unknown rather than zero. The two NWS Mobile Tombigbee products (Coffeeville Dam and Leroy) and the HIFLD lists must be retrieved and overlaid before any facility can be called safe or at risk."
+    }
+  },
+  "story_md": "# Tombigbee River flooding in Clarke County: what we can and cannot say\n\n*This is a historical replay of noon CST on Monday, February 17, 2020. It is not a live alert.*\n\nThe Tombigbee River forms part of Clarke County's border and is measured at two forecast points: near Coffeeville Dam and near Leroy. The National Weather Service office in Mobile issues the river warnings and forecasts for both points.\n\n**River levels.** For this review we could not get the text of the Weather Service products in effect at noon. That means we cannot report the latest stage, flood category, forecast crest or warning end time for either gauge. These values are unknown. They are not zero, and they do not mean the river is safe.\n\n**No inundation map.** None of the official products from this time maps which ground is underwater. Weather Service river warnings outline a broad warning area and describe what tends to flood at certain river levels. A warning area is not a flood map.\n\n**Hospitals and shelters.** The federal HIFLD lists of hospitals and shelters were not available for this review. We therefore cannot say how many are in Clarke County or whether any lie inside the warning areas. No official product we know of states that a hospital is at risk. Hospitals near the river or on low roads should still check their access routes.\n\n**What people near the river should do:**\n- Follow the latest Flood Warnings from NWS Mobile and Clarke County Emergency Management.\n- Never drive through flooded roads.\n- Move vehicles, livestock and valuables away from low ground near the river.\n- If officials tell you to leave, go. Ask the county which shelters are open.\n\n**Not known:** current and forecast stages, flood categories, crest times, which facilities sit inside warning areas, and the actual flooded extent.\n\n**Sources:**\n- NWS Mobile Flood Warnings and Statements for the Tombigbee River near Coffeeville Dam and near Leroy (issue times not available).\n- NWS Mobile river forecasts (issue times not available).\n- HIFLD Hospitals and Shelters datasets (no issue date)."
+}
+```

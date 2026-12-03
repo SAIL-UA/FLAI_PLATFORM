@@ -1,0 +1,76 @@
+{
+  "assessment_json": {
+    "case_id": "case_17",
+    "stage1": {
+      "place": "University of Alabama, Tuscaloosa, Alabama",
+      "decision_time_utc": "2025-04-06T13:45:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "Flood Watch (KBMX.FA.A.0003)",
+          "issue_utc": "2025-04-06T09:22:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "Flood Advisory (KBMX.FA.Y.0029)",
+          "issue_utc": "2025-04-06T13:27:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "Flood Advisory (KBMX.FA.Y.0025)",
+          "issue_utc": "2025-04-06T10:33:00Z"
+        },
+        {
+          "issuer": "NWS (River Forecast)",
+          "product_type": "Black Warrior River at Oliver Lock and Dam (TODA1) forecast",
+          "issue_utc": "2025-04-06T01:12:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "River Statement (Cahaba River)",
+          "issue_utc": "2025-04-06T13:37:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "Area Forecast Discussion",
+          "issue_utc": "2025-04-06T10:33:00Z"
+        },
+        {
+          "issuer": "FEMA/HIFLD",
+          "product_type": "National Shelter Facility List",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Flood Watch KBMX.FA.A.0003 covers Tuscaloosa County per latest product at 2025-04-06T09:22:00Z.",
+        "Flood Advisory KBMX.FA.Y.0029 explicitly lists the University of Alabama Quad; in effect at 2025-04-06T13:27:00Z.",
+        "Flood Advisory KBMX.FA.Y.0025 includes Tuscaloosa County; in effect at 2025-04-06T10:33:00Z.",
+        "Ended Flash Flood Warning KBMX.FF.W.0009 was cancelled at 2025-04-06T13:27:00Z; not in effect.",
+        "River forecast for TODA1 (Black Warrior River at Oliver Lock and Dam) issued 2025-04-06T01:12:00Z shows crest at action stage.",
+        "HIFLD National Shelter Facility List was referenced but specific shelter records were not present in the provided data; therefore locations, capacities, and open/closed status could not be verified.",
+        "Distance reference point for measurements would be the UA Quad at 33.2106, -87.5461; no shelter distances could be computed due to missing shelter list."
+      ]
+    },
+    "stage4": {
+      "flash_flood_warnings_in_effect": [],
+      "flood_advisories_in_effect": [
+        "KBMX.FA.Y.0029",
+        "KBMX.FA.Y.0025"
+      ],
+      "flood_watch_in_effect": true,
+      "flood_watch_event_id": "KBMX.FA.A.0003",
+      "shelters_within_5km_count": null,
+      "nearest_shelter_km": null,
+      "listed_capacity_within_5km": null,
+      "listed_open_within_5km": null,
+      "within_5km_in_100yr_floodplain": null,
+      "confirmed_open_shelters": null,
+      "interpretation": "At the decision time, a Flood Watch covered Tuscaloosa County, and two Flood Advisories were in effect that included the University of Alabama Quad. The HIFLD shelter list was not available in the provided sources, so nearby shelter locations, distances from the Quad, capacities, and open status cannot be determined from this dataset."
+    }
+  },
+  "story_md": "University of Alabama, Tuscaloosa, Alabama belongs to Timezone: America/Chicago (Central Time)\n\nHistorical replay context: Decision time is 2025-04-06T13:45:00Z (8:45 a.m. CDT) during several days of heavy rain.\n\nStatus at that time: A Flood Watch (KBMX.FA.A.0003) was in effect for Tuscaloosa County, and two Flood Advisories (KBMX.FA.Y.0025 and KBMX.FA.Y.0029) were active. Advisory 0029 specifically listed the “University Of Alabama Quad,” noting 2.5–3.0 inches of rain had already fallen with an additional 0.5–1.0 inch expected. A prior Flash Flood Warning had been cancelled and replaced by the advisory. The Black Warrior River at Oliver Lock and Dam (TODA1) was forecast to crest at 122.8 ft (action stage) on 2025-04-08T12:00:00Z, below minor flood stage.\n\nShelters near the UA Quad: The required source for facilities is the FEMA/HIFLD National Shelter Facility List. In the materials available for this historical replay, individual HIFLD shelter records for Tuscaloosa County are not present, so we cannot list specific shelters, straight‑line distances from the Quad, capacities, whether any were open, or whether any fall in the mapped 100‑year floodplain. Do not assume any site is an open shelter unless local officials announce it.\n\nWhat to do: Follow Tuscaloosa County EMA, the City of Tuscaloosa/Northport, UA Alerts, and the American Red Cross for official shelter announcements and opening times. If a shelter is announced, use the UA Quad (33.2106, -87.5461) as the reference point for straight‑line routing and confirm accessibility before departing. Never drive through flooded roads; turn around, don’t drown.\n\nSources (issued at or before decision time):\n- Flood Watch KBMX.FA.A.0003 — 2025-04-06T09:22:00Z\n- Flood Advisory KBMX.FA.Y.0029 — 2025-04-06T13:27:00Z\n- Flood Advisory KBMX.FA.Y.0025 — 2025-04-06T10:33:00Z\n- River Forecast (TODA1, Black Warrior River) — 2025-04-06T01:12:00Z\n- River Statement (Cahaba River) — 2025-04-06T13:37:00Z\n- Area Forecast Discussion (KBMX) — 2025-04-06T10:33:00Z\n- FEMA/HIFLD National Shelter Facility List (dataset; shelter records not present in provided materials)"
+}

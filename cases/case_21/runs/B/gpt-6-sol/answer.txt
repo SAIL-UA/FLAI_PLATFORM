@@ -1,0 +1,59 @@
+{
+  "assessment_json": {
+    "case_id": "case_21",
+    "stage1": {
+      "place": "Clarke County, Alabama",
+      "decision_time_utc": "2020-02-17T18:00:00Z",
+      "window_end_utc": "2020-02-20T18:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS product text or river forecast was supplied. Its issue time, gauge, and whether it was current or replaced cannot be checked.",
+        "The HIFLD hospital and shelter lists were named, but their facility records were not supplied. County counts and locations cannot be checked."
+      ]
+    },
+    "stage4": {
+      "coffeeville": {
+        "gauge_id": null,
+        "warning_event_id": null,
+        "selected_product_issued_utc": null,
+        "latest_stage_ft": null,
+        "latest_observation_utc": null,
+        "flood_stage_ft": null,
+        "above_flood_stage_ft": null,
+        "current_category": null,
+        "forecast_category": null,
+        "forecast_crest_ft": null,
+        "forecast_crest_time_encoded_utc": null,
+        "current_flood_warning": null,
+        "warning_end_utc": null
+      },
+      "leroy": {
+        "gauge_id": null,
+        "warning_event_id": null,
+        "selected_product_issued_utc": null,
+        "latest_stage_ft": null,
+        "latest_observation_utc": null,
+        "flood_stage_ft": null,
+        "above_flood_stage_ft": null,
+        "current_category": null,
+        "forecast_category": null,
+        "forecast_crest_ft": null,
+        "forecast_crest_time_encoded_utc": null,
+        "current_flood_warning": null,
+        "warning_end_utc": null
+      },
+      "inundation_extent_in_products": null,
+      "hospitals_in_county_count": null,
+      "hospitals_inside_warning_areas": null,
+      "shelters_in_county_count": null,
+      "shelters_inside_warning_areas": null,
+      "hospitals_at_risk_stated": null,
+      "interpretation": "The supplied information does not include an inundation map, NWS product contents, or HIFLD facility records. It cannot establish whether a listed shelter is available or whether a hospital lies in a warning area or faces flood-related access problems."
+    }
+  },
+  "story_md": "## Tombigbee River, Clarke County — historical replay\n\nThis is a historical replay for noon CST on February 17, 2020, not a live flood alert. The source contents needed to assess conditions at that time were not supplied. No inundation map is available in the material provided, so this account cannot show which roads or facilities were flooded.\n\nFor the Tombigbee River near Coffeeville Dam, the gauge level, flood category, and forecast crest are **unknown** here. The same is true for the gauge near Leroy: its level, category, and forecast are **unknown** here. Reporting either gauge as above or below flood stage without its time-stamped NWS product would be a guess.\n\nThe HIFLD hospital and shelter lists are identified as possible sources, but their facility records are not included. Consequently, this assessment cannot count Clarke County hospitals or listed shelters, place them within warning areas, confirm that any shelter is open, or determine whether a hospital is at risk. A listed shelter is not necessarily an available shelter, and a hospital outside a river warning polygon could still have access difficulties.\n\nPeople near the river should follow local emergency-management instructions, avoid flooded roads, and confirm a shelter's opening and accessible route with local officials before traveling. For a decision at the stated time, officials would need the NWS warnings and river forecasts issued by then, together with the HIFLD facility records and local shelter-status reports.\n\n**Sources available for verification in this request:** none. NWS product issue times: `null`; HIFLD hospital and shelter list issue times: `null`."
+}

@@ -1,0 +1,31 @@
+{
+ "case_id": "case_11",
+ "stage1": {
+  "place": "Tuscaloosa County, Alabama",
+  "decision_time_utc": "2024-11-12T16:00:00Z",
+  "period_month": "2024-10"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "County monthly precipitation totals (nClimGrid)",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The prompt identifies NOAA NCEI county monthly precipitation totals (nClimGrid) as the required source, but does not provide the October 2024 Tuscaloosa County record.",
+   "The October totals for 2020-2023 are also not provided. No precipitation amount or comparison has been estimated."
+  ]
+ },
+ "stage4": {
+  "precip_in": null,
+  "precip_mm": null,
+  "october_mean_2020_2023_in": null,
+  "percent_of_mean": null,
+  "drier_than_mean": null,
+  "interpretation": "The required dataset is identified, but the evidence supplied here does not state Tuscaloosa County\u2019s October 2024 total or the October 2020-2023 totals. Therefore, the recent-October mean, percentage of that mean, and whether October 2024 was drier cannot be determined."
+ }
+}

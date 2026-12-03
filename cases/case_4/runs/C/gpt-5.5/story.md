@@ -1,0 +1,11 @@
+Selma, Dallas County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+This is a historical replay for Selma at 5:00 a.m. CST Friday, March 6, 2020, using only information available by then. The current NWS product was the NWS Birmingham Flood Statement for KBMX.FL.W.0067, issued 2020-03-06T10:28Z.
+
+At 3:00 a.m. CST, the Alabama River at Selma gauge SELA1 was 46.1 feet, already 1.1 feet above the 45.0-foot flood stage. That is observed water level, not a prediction. The prior product had 44.7 feet at 10:00 p.m. CST Thursday, so the river rose 1.4 feet in 5 hours, about 0.28 feet per hour.
+
+The forecast was separate: NWS said the river would continue rising to near 51.5 feet by early Tuesday morning, with additional rises possible thereafter. The product said minor flooding was occurring and moderate flooding was forecast. Impact statements said that at 50.0 feet, low-lying parts of Selmont, West Selmont, and East Selma flood, County Road 17 becomes inundated, and water enters yards of some Blackwell Bend residences. At 52.0 feet, most of Cahaba and large portions of Selmont, West Selmont, and East Selma flood. The product did not give a count of houses or specifically name homes near the Edmund Pettus Bridge.
+
+For Vaughan Regional Medical Center - Parkway Campus at 1015 MEDICAL CENTER PARKWAY, SELMA, the available point elevation is about 170 feet, but the FEMA BFE records are nearby stream cross-sections, not a site survey; whether the hospital is above its applicable BFE is not established. The data also do not provide road closures or a verified safe bus-staging route. Do not use County Road 17 if water reaches it; coordinate staging and evacuation routes with Dallas County EMA, law enforcement, and NWS updates.
+
+Sources: NWS Birmingham Flood Statement KBMX.FL.W.0067 issued 2020-03-06T10:28Z; prior Flood Statement issued 2020-03-06T05:26Z; SELA1 River Forecast issued 2020-03-06T10:17Z; FEMA BFE and infrastructure/elevation datasets with no issue time provided.

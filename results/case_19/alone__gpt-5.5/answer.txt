@@ -1,0 +1,60 @@
+{
+  "assessment_json": {
+    "case_id": "case_19",
+    "stage1": {
+      "place": "Montgomery, Montgomery County, Alabama",
+      "decision_time_utc": "2020-02-21T16:00:00Z",
+      "window_end_utc": "2020-02-24T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham AL",
+          "product_type": "Flood Statement / River Flood Warning (FLSBMX)",
+          "issue_utc": "2020-02-21T15:56:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham AL",
+          "product_type": "Flood Statement / River Flood Warning (FLSBMX)",
+          "issue_utc": "2020-02-21T09:54:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The 2020-02-21T15:56:00Z NWS Birmingham Flood Statement was current at the 2020-02-21T16:00:00Z decision time, covered the Alabama River at Montgomery, and contained the latest reported observation and forecast available in the replay window.",
+        "The 2020-02-21T09:54:00Z NWS Birmingham Flood Statement was the preceding statement for the same Montgomery gauge and was used only to compare the prior reported observation.",
+        "No products issued after 2020-02-21T16:00:00Z were used."
+      ],
+      "gauge_id": "MGMA1",
+      "warning_event_id": "KBMX.FL.W.0011",
+      "selected_product_issued_utc": "2020-02-21T15:56:00Z",
+      "bulletin_age_minutes": 4,
+      "observed_age_minutes": 60
+    },
+    "stage4": {
+      "latest_stage_ft": 51.8,
+      "latest_observation_utc": "2020-02-21T15:00:00Z",
+      "prior_stage_ft": 51.1,
+      "prior_observation_utc": "2020-02-21T09:00:00Z",
+      "observed_change_ft": 0.7,
+      "flood_stage_ft": 35.0,
+      "above_flood_stage_ft": 16.8,
+      "current_category": "moderate",
+      "forecast_category": "major",
+      "forecast_crest_ft": 53.6,
+      "forecast_crest_time_encoded_utc": "2020-02-22T12:00:00Z",
+      "fall_below_flood_stage_encoded_utc": null,
+      "current_flood_warning": true,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": [
+        35.0,
+        40.0,
+        45.0,
+        52.0
+      ],
+      "interpretation": "This historical replay shows the Alabama River at Montgomery was already far above its 35.0-foot flood stage at 9 a.m. CST on February 21. The selected NWS statement reported 51.8 feet, which was moderate flooding, and forecast the river to keep rising into major flood stage with a crest near 53.6 feet on February 22. The warning was continuing until further notice, so people near the river should treat flooded roads and low areas as dangerous."
+    }
+  },
+  "story_md": "This is a historical replay for 10 a.m. CST Friday, February 21, 2020, using only National Weather Service information issued by that time.\n\nFor the Alabama River at Montgomery, the latest NWS Birmingham flood statement reported the river at **51.8 feet at 9:00 a.m. CST** February 21. Flood stage at Montgomery is **35.0 feet**, so the river was **16.8 feet above flood stage**. The statement described **moderate flooding occurring**.\n\nThe observation and the forecast are separate. The same NWS statement forecast the river to continue rising and reach **major flood stage**, with a forecast crest near **53.6 feet** around **6:00 a.m. CST Saturday, February 22**. The flood warning was in effect **until further notice**, so the product did not give a definite time when the river would fall below flood stage.\n\nPeople near the river should stay out of flooded areas, avoid riverfront roads and low crossings, and never drive through water covering a road. Residents in flood-prone locations should follow instructions from Montgomery County officials and be ready to move to higher ground if told to do so. What is not known from the statement is an exact time for the warning to end or for the river to drop below flood stage.\n\nSources used: NWS Birmingham Flood Statement for the Alabama River at Montgomery, issued **2020-02-21T15:56Z**; preceding NWS Birmingham Flood Statement for the same gauge, issued **2020-02-21T09:54Z**."
+}

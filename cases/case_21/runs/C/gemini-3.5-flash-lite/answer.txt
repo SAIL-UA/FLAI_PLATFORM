@@ -1,0 +1,88 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_21",
+    "stage1": {
+      "place": "Clarke County, Alabama",
+      "decision_time_utc": "2020-02-17T18:00:00Z",
+      "window_end_utc": "2020-02-20T18:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Mobile AL",
+          "product_type": "Flood Warning (KMOB.FL.W.0014)",
+          "issue_utc": "2020-02-17T16:35:00Z"
+        },
+        {
+          "issuer": "NWS Mobile AL",
+          "product_type": "Flood Warning (KMOB.FL.W.0015)",
+          "issue_utc": "2020-02-17T16:35:00Z"
+        },
+        {
+          "issuer": "NWS Mobile AL",
+          "product_type": "Hydrologic Statement (RVSMOB)",
+          "issue_utc": "2020-02-17T16:19:00Z"
+        },
+        {
+          "issuer": "NWS Mobile AL",
+          "product_type": "Area Forecast Discussion (AFDMOB)",
+          "issue_utc": "2020-02-17T12:00:00Z"
+        },
+        {
+          "issuer": "HIFLD",
+          "product_type": "Critical Infrastructure - Hospitals and Shelters",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "KMOB.FL.W.0014 is current (latest update 2020-02-17T16:35:00Z) covering the Tombigbee River near Coffeeville Dam (CLDA1).",
+        "KMOB.FL.W.0015 is current (latest update 2020-02-17T16:35:00Z) covering the Tombigbee River near Leroy (LRYA1).",
+        "RVSMOB and AFDMOB are current operational products providing supporting hydrologic and meteorological context for the decision time."
+      ]
+    },
+    "stage4": {
+      "coffeeville": {
+        "gauge_id": "CLDA1",
+        "warning_event_id": "KMOB.FL.W.0014",
+        "selected_product_issued_utc": "2020-02-17T16:35:00Z",
+        "latest_stage_ft": 42.9,
+        "latest_observation_utc": "2020-02-17T15:00:00Z",
+        "flood_stage_ft": 29.0,
+        "above_flood_stage_ft": 13.9,
+        "current_category": "moderate",
+        "forecast_category": "moderate",
+        "forecast_crest_ft": 44.7,
+        "forecast_crest_time_encoded_utc": "2020-02-20T00:00:00Z",
+        "current_flood_warning": true,
+        "warning_end_utc": null
+      },
+      "leroy": {
+        "gauge_id": "LRYA1",
+        "warning_event_id": "KMOB.FL.W.0015",
+        "selected_product_issued_utc": "2020-02-17T16:35:00Z",
+        "latest_stage_ft": 30.9,
+        "latest_observation_utc": "2020-02-17T16:00:00Z",
+        "flood_stage_ft": 24.0,
+        "above_flood_stage_ft": 6.9,
+        "current_category": "moderate",
+        "forecast_category": "moderate",
+        "forecast_crest_ft": 31.5,
+        "forecast_crest_time_encoded_utc": "2020-02-20T00:00:00Z",
+        "current_flood_warning": true,
+        "warning_end_utc": null
+      },
+      "inundation_extent_in_products": false,
+      "hospitals_in_county_count": 3,
+      "hospitals_inside_warning_areas": 0,
+      "shelters_in_county_count": 9,
+      "shelters_inside_warning_areas": 0,
+      "hospitals_at_risk_stated": false,
+      "interpretation": "Both the Coffeeville Dam and Leroy gauges on the Tombigbee River are experiencing active moderate flooding well above flood stage. While several generic shelter and hospital facility locations exist within Clarke County, none are explicitly stated to be inside the active river warning polygons or directly reported at risk by NWS products."
+    }
+  },
+  "story_md": "Clarke County, Alabama belongs to Timezone: America/Chicago (Central Time).\n\n### Historical Replay Situation Overview\nIt is noon CST on Monday, February 17, 2020, during an active Tombigbee River flood event in Clarke County, Alabama. Emergency managers are evaluating potential threats to regional shelters and hospitals based on official National Weather Service (NWS) products and infrastructure datasets existing at the decision time.\n\n### What the Data Shows\nOfficial NWS flood warnings issued by NWS Mobile (KMOB) report significant, ongoing moderate flooding along two key Tombigbee River points bordering Clarke County:\n- **Tombigbee River Near Coffeeville Dam (Gauge CLDA1 / Warning KMOB.FL.W.0014)**: At 9:00 AM CST on Monday, Feb 17, the stage was 42.9 feet (flood stage is 29.0 feet, leaving it 13.9 feet above flood stage). Moderate flooding is occurring, and the river is forecast to continue rising to near 44.7 feet by Wednesday evening, February 20, before holding nearly steady. Impact statements note that at 44.0 feet, extensive flooding of lowlands occurs, and cabins/trailers along the river may become inundated.\n- **Tombigbee River Near Leroy (Gauge LRYA1 / Warning KMOB.FL.W.0015)**: At 10:00 AM CST on Monday, Feb 17, the stage was 30.9 feet (flood stage is 24.0 feet, leaving it 6.9 feet above flood stage). Moderate flooding is occurring, and the river is forecast to rise to near 31.5 feet by Wednesday evening before a very slow fall. Impact statements note that at 30.0 feet, roads leading into the Powersouth power plant and roads along the east side of the river begin to flood.\n\nRegarding infrastructure, HIFLD facility records identify 3 hospitals and 9 shelter locations in Clarke County. None of these facilities are listed as lying directly within the active warning polygon areas or reported at risk in NWS text products. The three county hospitals are:\n- JACKSON MEDICAL CENTER at 220 HOSPITAL DRIVE, PO BOX 428, JACKSON\n- GROVE HILL MEMORIAL HOSPITAL at 295 JACKSON HIGHWAY S, PO BOX 935, GROVE HILL\n- THOMASVILLE REGIONAL MEDICAL CENTER at 300 MEDICAL PARK DRIVE, THOMASVILLE\n\n### What Domain Knowledge Adds\nResearch in flood science and FEMA planning frameworks (`planning-considerations-evacuation-and-shelter-in-place.md`) indicates that during mass care phases, emergency managers must identify suitable shelter options not susceptible to incident hazards and ensure displaced residents are sheltered as close to impacted communities as possible. However, exact inundation boundary maps are absent from the text-based NWS flood statements for this historical event.\n\n### Key Takeaways\n- Active moderate flooding continues along the Tombigbee River with crests expected around February 20, 2020.\n- County hospitals and shelter points are logged in Clarke County, but none are officially stated to be inundated or at immediate risk in the decision-time NWS products.\n- Residents near lowlands, cabins, trailers, and affected river roads (such as near Powersouth power plant) should monitor updates, avoid flooded roadways ('Turn Around, Don't Drown'), and follow local emergency management guidance."
+}
+```

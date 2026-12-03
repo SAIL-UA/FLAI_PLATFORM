@@ -1,0 +1,220 @@
+[
+ {
+  "id": "case_20:stage1.place",
+  "stage": 1,
+  "path": "stage1.place",
+  "expected": "Tuscaloosa, Tuscaloosa County, Alabama",
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_20:stage1.decision_time_utc",
+  "stage": 1,
+  "path": "stage1.decision_time_utc",
+  "expected": "2020-02-11T16:00:00Z",
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_20:stage1.window_end_utc",
+  "stage": 1,
+  "path": "stage1.window_end_utc",
+  "expected": "2020-02-14T16:00:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage3.gauge_id",
+  "stage": 3,
+  "path": "stage3.gauge_id",
+  "expected": "TODA1",
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_20:stage3.warning_event_id",
+  "stage": 3,
+  "path": "stage3.warning_event_id",
+  "expected": "KBMX.FL.W.0036",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage3.selected_product_issued_utc",
+  "stage": 3,
+  "path": "stage3.selected_product_issued_utc",
+  "expected": "2020-02-11T15:51:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage3.bulletin_age_minutes",
+  "stage": 3,
+  "path": "stage3.bulletin_age_minutes",
+  "expected": 9,
+  "tolerance": 1,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage3.observed_age_minutes",
+  "stage": 3,
+  "path": "stage3.observed_age_minutes",
+  "expected": 90,
+  "tolerance": 1,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage4.latest_stage_ft",
+  "stage": 4,
+  "path": "stage4.latest_stage_ft",
+  "expected": 133.5,
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_20:stage4.latest_observation_utc",
+  "stage": 4,
+  "path": "stage4.latest_observation_utc",
+  "expected": "2020-02-11T14:30:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage4.prior_stage_ft",
+  "stage": 4,
+  "path": "stage4.prior_stage_ft",
+  "expected": 130.4,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage4.prior_observation_utc",
+  "stage": 4,
+  "path": "stage4.prior_observation_utc",
+  "expected": "2020-02-11T08:30:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage4.observed_change_ft",
+  "stage": 4,
+  "path": "stage4.observed_change_ft",
+  "expected": 3.1,
+  "tolerance": 0.05,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage4.flood_stage_ft",
+  "stage": 4,
+  "path": "stage4.flood_stage_ft",
+  "expected": 129.0,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage4.above_flood_stage_ft",
+  "stage": 4,
+  "path": "stage4.above_flood_stage_ft",
+  "expected": 4.5,
+  "tolerance": 0.05,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage4.current_category",
+  "stage": 4,
+  "path": "stage4.current_category",
+  "expected": "minor",
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_20:stage4.forecast_category",
+  "stage": 4,
+  "path": "stage4.forecast_category",
+  "expected": "minor",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage4.forecast_crest_ft",
+  "stage": 4,
+  "path": "stage4.forecast_crest_ft",
+  "expected": 136.9,
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_20:stage4.forecast_crest_time_encoded_utc",
+  "stage": 4,
+  "path": "stage4.forecast_crest_time_encoded_utc",
+  "expected": "2020-02-12T12:00:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage4.fall_below_flood_stage_encoded_utc",
+  "stage": 4,
+  "path": "stage4.fall_below_flood_stage_encoded_utc",
+  "expected": "2020-02-14T08:18:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage4.current_flood_warning",
+  "stage": 4,
+  "path": "stage4.current_flood_warning",
+  "expected": true,
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_20:stage4.warning_end_utc",
+  "stage": 4,
+  "path": "stage4.warning_end_utc",
+  "expected": "2020-02-14T20:18:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage4.conditional_impact_levels_ft",
+  "stage": 4,
+  "path": "stage4.conditional_impact_levels_ft",
+  "expected": [
+   135.0
+  ],
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage4.gauge_datum_ft",
+  "stage": 4,
+  "path": "stage4.gauge_datum_ft",
+  "expected": 0.0,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage4.gauge_datum_vertical",
+  "stage": 4,
+  "path": "stage4.gauge_datum_vertical",
+  "expected": "NGVD29",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_20:stage4.forecast_crest_elevation_ft",
+  "stage": 4,
+  "path": "stage4.forecast_crest_elevation_ft",
+  "expected": 136.9,
+  "tolerance": 0.1,
+  "critical": true
+ },
+ {
+  "id": "case_20:stage4.lowest_point_above_crest",
+  "stage": 4,
+  "path": "stage4.lowest_point_above_crest",
+  "expected": false,
+  "tolerance": 0,
+  "critical": true
+ }
+]

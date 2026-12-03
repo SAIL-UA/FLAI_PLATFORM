@@ -1,0 +1,72 @@
+{
+ "case_id": "case_7",
+ "stage1": {
+  "place": "Demopolis, Marengo County, Alabama",
+  "decision_time_utc": "2019-03-06T16:00:00Z",
+  "window_end_utc": "2019-03-11T02:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   "E1",
+   "E2",
+   "E3",
+   "E4"
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "E1 (15:25Z) is the latest statement; its observation 75.8 ft at 2019-03-06T14:15:00Z is 105 minutes old.",
+   "E1 says minor flooding is occurring and forecast; E2 (12 hours earlier) said moderate. The category has changed, so E2's words are stale.",
+   "The H-VTEC crest group 190302T1230Z lies four days before the cutoff, so per E4 it is the actual crest time, not a forecast. No product in the packet states the crest stage.",
+   "The H-VTEC end group is the forecast time to fall below flood stage: 2019-03-10T14:00Z in E1 (9 a.m. CDT after the DST change), revised from 15:54Z in E2. E1's narrative says 'late Sunday morning'.",
+   "The warning now has a finite end, 2019-03-11T02:00Z (9 p.m. CDT Sunday); E3 had none.",
+   "The 77 ft impact (cabins and trailers) is a conditional description; the current 75.8 ft stage is below it. E3's 84/88 ft impacts are from the crest period.",
+   "Stage is height above the gauge's reference, not water depth at a property; no datum, numeric moderate/major thresholds or property data are supplied."
+  ],
+  "gauge_id": "DLDA1",
+  "warning_event_id": "KBMX.FL.W.0016",
+  "selected_product_issued_utc": "2019-03-06T15:25:00Z",
+  "bulletin_age_minutes": 35,
+  "observed_age_minutes": 105,
+  "future_observations_used": false,
+  "impact_statements_are_current_reports": false,
+  "window_crosses_dst_change": true
+ },
+ "stage4": {
+  "latest_stage_ft": 75.8,
+  "latest_observation_utc": "2019-03-06T14:15:00Z",
+  "prior_stage_ft": 77.0,
+  "prior_observation_utc": "2019-03-06T01:15:00Z",
+  "observed_change_ft": -1.2,
+  "observation_interval_hours": 13,
+  "average_observed_change_ft_per_hour": -0.092,
+  "river_trend": "falling",
+  "flood_stage_ft": 68.0,
+  "above_flood_stage_ft": 7.8,
+  "current_category": "minor",
+  "previous_product_category": "moderate",
+  "forecast_category": "minor",
+  "crest_already_occurred": true,
+  "crest_time_encoded_utc": "2019-03-02T12:30:00Z",
+  "crest_stage_ft": null,
+  "forecast_crest_ft": null,
+  "fall_below_flood_stage_encoded_utc": "2019-03-10T14:00:00Z",
+  "previous_fall_below_encoded_utc": "2019-03-10T15:54:00Z",
+  "fall_below_revision_minutes": -114,
+  "hours_until_fall_below": 94,
+  "current_flood_warning": true,
+  "warning_end_utc": "2019-03-11T02:00:00Z",
+  "warning_minutes_remaining": 6360,
+  "conditional_impact_levels_ft": [
+   77
+  ],
+  "stage_below_lowest_impact_level_ft": 1.2,
+  "moderate_flood_stage_ft": null,
+  "major_flood_stage_ft": null,
+  "gauge_water_surface_elevation_ft": null,
+  "stage_is_property_water_depth": false,
+  "cabins_flooded_count": null,
+  "road_closure_count": null,
+  "interpretation": "The Tombigbee at Demopolis crested on March 2 and is falling: 75.8 ft, 7.8 ft above flood stage, minor flooding. It is forecast to fall below 68 ft around Sunday morning, March 10; the warning runs to Sunday evening. Lowland flooding continues; the 77 ft cabin impact is no longer reached."
+ }
+}

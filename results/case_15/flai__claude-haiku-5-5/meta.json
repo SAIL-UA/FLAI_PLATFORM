@@ -1,0 +1,22 @@
+{
+ "case": "case_15",
+ "setup": "flai",
+ "model": "claude-haiku-5-5",
+ "seconds": 46.3,
+ "prompt_tokens": 20424,
+ "completion_tokens": 9290,
+ "answer_cost_usd": 0.00669,
+ "flai_helpers": {
+  "calls": 6,
+  "prompt_tokens": 7464,
+  "completion_tokens": 464,
+  "cost_usd": 0.0233
+ },
+ "provider": "anthropic",
+ "cost_usd": 0.02999,
+ "parsed": true,
+ "database": "flai_map_clean",
+ "as_of": "2025-06-02T15:00:00Z",
+ "started": "2026-12-03T06:11:42Z",
+ "at": "2026-12-03T06:12:29Z"
+}

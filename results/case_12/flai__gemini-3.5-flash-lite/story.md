@@ -1,0 +1,5 @@
+Colbert County belongs to Timezone: America/Chicago (Central Time). This assessment is a historical replay evaluating Colbert County's monthly precipitation patterns as of March 10, 2025. Based on NOAA NCEI monthly precipitation data from 2020 through 2024, March has an average precipitation of 8.52 inches, ranking it as the wettest month of the year (surpassing the overall monthly mean of 4.89 inches). This indicates that early spring is indeed one of the wettest periods and typically primes local hydrology for high water levels. 
+
+However, regarding regional drainage, Colbert County drains into the Tennessee River basin, not the Alabama River basin. Therefore, while high March rainfall primes the local Tennessee Valley waterways, it does not directly prime the Alabama River basin further south.
+
+Residents and planners should note that specific localized long-range runoff impacts depend on incoming storm systems, and official NWS river forecasts should be monitored. Sources used include NOAA NCEI monthly precipitation totals (issued without timestamp) and the USGS Watershed Boundary Dataset (issued without timestamp).

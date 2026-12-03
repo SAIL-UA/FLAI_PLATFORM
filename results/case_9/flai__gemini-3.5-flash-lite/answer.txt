@@ -1,0 +1,149 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_9",
+    "stage1": {
+      "place": "Mobile County, Alabama",
+      "decision_time_utc": "2023-06-19T18:45:00Z",
+      "window_end_utc": "2023-06-19T20:30:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Warning",
+          "issue_utc": "2023-06-19T17:23:00Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Statement",
+          "issue_utc": "2023-06-19T18:14:00Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flood Watch",
+          "issue_utc": "2023-06-16T06:06:00Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flood Watch",
+          "issue_utc": "2023-06-19T11:49:00Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Area Forecast Discussion",
+          "issue_utc": "2023-06-19T18:05:00Z"
+        },
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Flash Flood Warning KMOB.FF.W.0025 is current, issued at 17:23 UTC and updated at 18:14 UTC on 2023-06-19, and remains in effect until 20:30 UTC.",
+        "Flood Watch KMOB.FA.A.0004 is current, extended at 11:49 UTC on 2023-06-19, and remains in effect through this evening (02:00 UTC on 2023-06-20).",
+        "Expired Flood Advisories KMOB.FA.Y.0077 and KMOB.FA.Y.0074 ended before the decision time and are not current warnings."
+      ],
+      "rainfall_kind": "radar_estimate",
+      "recently_ended_alerts": []
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "in_effect",
+      "flash_flood_emergency_in_effect": false,
+      "flash_flood_warnings_in_effect": [
+        "KMOB.FF.W.0025"
+      ],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": true,
+      "flood_watch_event_id": "KMOB.FA.A.0004",
+      "flood_watch_expires_utc": "2023-06-20T02:00:00Z",
+      "governing_alert_type": "flash_flood_warning",
+      "governing_event_id": "KMOB.FF.W.0025",
+      "governing_first_issued_utc": "2023-06-19T17:23:00Z",
+      "governing_latest_update_utc": "2023-06-19T18:14:00Z",
+      "governing_original_end_utc": "2023-06-19T20:30:00Z",
+      "governing_expires_utc": "2023-06-19T20:30:00Z",
+      "governing_minutes_remaining": 105,
+      "governing_was_extended": false,
+      "governing_extension_minutes": 0,
+      "governing_flood_detection": "RADAR INDICATED",
+      "governing_damage_threat_tag": "CONSIDERABLE",
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": "radar",
+      "governing_initial_report_source": "radar",
+      "rain_fallen_in": [
+        3.0,
+        6.0
+      ],
+      "rain_fallen_mm": [
+        76.2,
+        152.4
+      ],
+      "additional_rain_possible_in": [
+        2.0,
+        4.0
+      ],
+      "expected_rate_in_per_hour": "2-3 INCHES IN 1 HOUR",
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": [
+        1.0,
+        4.0
+      ],
+      "initial_additional_rain_in": [
+        1.0,
+        3.0
+      ],
+      "primary_protective_action": "avoid_flooded_roads",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "no_vehicle_households_in_warned_area": null,
+      "bus_requirement": null,
+      "svi": {
+        "svi_data_year": 2022,
+        "acs_period": "2018-2022",
+        "total_households": 159605,
+        "no_vehicle_households": 10773,
+        "no_vehicle_households_moe": 851,
+        "no_vehicle_percent": 6.7,
+        "no_vehicle_moe_percentage_points": 0.5,
+        "no_vehicle_ci90_percent": [
+          6.2,
+          7.2
+        ],
+        "no_vehicle_national_percentile": 0.6853,
+        "disability_people": 56536,
+        "disability_percent": 13.8,
+        "disability_moe_percentage_points": 0.4,
+        "disability_ci90_percent": [
+          13.4,
+          14.2
+        ],
+        "disability_national_percentile": 0.3159,
+        "age65_percent": null,
+        "age65_national_percentile": null,
+        "overall_svi_national_percentile": 0.8304
+      },
+      "interpretation": "Mobile County is currently under a Flash Flood Warning with a considerable damage threat, indicating life-threatening flash flooding driven by radar-estimated rainfall totals of 3 to 6 inches. Socioeconomically, the county contains 10,773 households without a vehicle (6.7% with a 90% confidence interval of [6.2, 7.2] percent) and 56,536 individuals with a disability (13.8% with a 90% confidence interval of [13.4, 14.2] percent), reflecting distinct community vulnerabilities that complicate unassisted evacuation."
+    }
+  },
+  "story_md": "Mobile County belongs to Timezone: America/Chicago (Central Time).\n\n**Situation Overview**\nMobile County, Alabama belongs to Timezone: America/Chicago (Central Time). At 1:45 p.m. CDT on Monday, June 19, 2023, Mobile County is facing an active and dangerous flash flood threat.\n\n**What the Data Shows**\nAccording to NWS Mobile products issued on June 19, 2023, a Flash Flood Warning (Event ID: `KMOB.FF.W.0025`, first issued at 17:23 UTC and updated at 18:14 UTC) is in effect for southwestern Mobile County and southwestern Baldwin County until 3:30 p.m. CDT (20:30 UTC), leaving 105 minutes remaining at the decision time. Radar indicates thunderstorms producing heavy rain with a \"CONSIDERABLE\" damage threat tag. Between 3 and 6 inches of rain (76.2 to 152.4 mm) have already fallen, and expected rainfall rates are 2 to 3 inches per hour, with an additional 2 to 4 inches possible. Additionally, a broader Flood Watch (`KMOB.FA.A.0004`) remains in effect through this evening (02:00 UTC on June 20, 2023).\n\nTo address vulnerability during flood evacuations, CDC/ATSDR Social Vulnerability Index (SVI) 2022 data (utilizing the 2018–2022 ACS period) indicates that Mobile County has 10,773 households without a vehicle out of 159,605 total occupied housing units (a share of 6.7% ± 0.5 percentage points, giving a 90% confidence interval of [6.2, 7.2] percent, ranking at the 0.6853 national percentile among U.S. counties). Furthermore, there are 56,536 individuals with a disability out of the civilian noninstitutionalized population denominator (a share of 13.8% ± 0.4 percentage points, giving a 90% confidence interval of [13.4, 14.2] percent, ranking at the 0.3159 national percentile). \n\n**Broader Context & Limitations**\nResearch in flood science indicates that county-level SVI figures provide broad socioeconomic context but cannot pinpoint exact neighborhood distributions or individual functional needs during active emergencies. Furthermore, the exact number of people currently stranded or requiring evacuation without a car is not specified by real-time meteorological products.\n\n**Key Takeaways**\n- A Flash Flood Warning with a considerable damage threat is in effect for southwestern Mobile County until 3:30 p.m. CDT, driven by 3 to 6 inches of accumulated rainfall and heavy expected rates.\n- Mobile County contains 10,773 households without vehicles (6.7%) and 56,536 individuals with a disability (13.8%), representing vulnerable populations who may struggle to evacuate independently.\n- Residents should heed the primary protective action: Turn around, don't drown, and avoid flooded roads.\n\n*Sources:* NWS Mobile Flash Flood Warning (`KMOB.FF.W.0025` issued at 17:23 UTC and updated at 18:14 UTC on June 19, 2023), Flood Watch (`KMOB.FA.A.0004` updated at 11:49 UTC on June 19, 2023), Area Forecast Discussion (issued at 18:05 UTC on June 19, 2023), and CDC/ATSDR SVI 2022 county estimates."
+}
+```

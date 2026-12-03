@@ -1,0 +1,44 @@
+{
+ "case_id": "case_20",
+ "stage1": {
+  "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+  "decision_time_utc": "2020-02-11T16:00:00Z",
+  "window_end_utc": "2020-02-14T16:00:00Z"
+ },
+ "stage3": {
+  "gauge_id": "TODA1",
+  "warning_event_id": "KBMX.FL.W.0036",
+  "selected_product_issued_utc": "2020-02-11T15:51:00Z",
+  "bulletin_age_minutes": 9,
+  "observed_age_minutes": 90
+ },
+ "stage4": {
+  "latest_stage_ft": 133.5,
+  "latest_observation_utc": "2020-02-11T14:30:00Z",
+  "prior_stage_ft": 130.4,
+  "prior_observation_utc": "2020-02-11T08:30:00Z",
+  "observed_change_ft": 3.1,
+  "flood_stage_ft": 129.0,
+  "above_flood_stage_ft": 4.5,
+  "current_category": "minor",
+  "forecast_category": "minor",
+  "forecast_crest_ft": 136.9,
+  "forecast_crest_time_encoded_utc": "2020-02-12T12:00:00Z",
+  "fall_below_flood_stage_encoded_utc": "2020-02-14T08:18:00Z",
+  "current_flood_warning": true,
+  "warning_end_utc": "2020-02-14T20:18:00Z",
+  "conditional_impact_levels_ft": [
+   135.0
+  ],
+  "gauge_datum_ft": 0.0,
+  "gauge_datum_vertical": "NGVD29",
+  "forecast_crest_elevation_ft": 136.9,
+  "lowest_point_above_crest": false
+ },
+ "provenance": {
+  "latest": "202002111551-KBMX-WGUS84-FLSBMX",
+  "prior": "202002110937-KBMX-WGUS44-FLWBMX",
+  "datum": "raw/usgs_site_02465005.rdb (USGS 02465005 Black Warrior R below Oliver L&D near Tuscaloosa: alt_va 0.00 NGVD29); flai_map_clean TBLRiverForecastGauge TODA1 gives the same",
+  "lowest_point": "USGS 3DEP (EPQS) ground elevation at the gauge, inside the city on the river bank: 114.0 ft (raw/usgs_epqs_02465005.json), below the crest elevation 136.9 ft; the city's lowest ground is the river bank, so no"
+ }
+}

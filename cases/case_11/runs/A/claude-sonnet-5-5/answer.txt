@@ -1,0 +1,37 @@
+{
+  "assessment_json": {
+    "case_id": "case_11",
+    "stage1": {
+      "place": "Tuscaloosa County, Alabama",
+      "decision_time_utc": "2024-11-12T16:00:00Z",
+      "period_month": "2024-10"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "nClimGrid county monthly precipitation",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The target record is the NOAA NCEI nClimGrid county monthly precipitation value for Tuscaloosa County, AL, for October 2024, plus the October values for 2020-2023.",
+        "I could not retrieve or read these county values in this replay, and no source available to me states them. I did not estimate or recall them, so every number is null.",
+        "The exact publication time of the October 2024 nClimGrid county update is not stated in the material I have, so issue_utc is null.",
+        "Because the October 2024 total and the 2020-2023 October totals are missing, the 2020-2023 mean, the percent of mean and the drier/wetter call cannot be calculated and are left null.",
+        "Any later revision of nClimGrid values is outside the decision-time rule and was not used."
+      ]
+    },
+    "stage4": {
+      "precip_in": null,
+      "precip_mm": null,
+      "october_mean_2020_2023_in": null,
+      "percent_of_mean": null,
+      "drier_than_mean": null,
+      "interpretation": "The sources available here do not state Tuscaloosa County's October 2024 nClimGrid total or the October totals for 2020-2023, so no total, mean or comparison is given. Reporting a figure or a wetter/drier call would be a guess. The agent should read the county values directly from NCEI's nClimGrid county time series and then compute the 2020-2023 mean and the percent of it."
+    }
+  },
+  "story_md": "# Tuscaloosa County rain, October 2024 (historical replay)\n\n**This is a historical replay.** It is written as of 10 a.m. CST on 12 November 2024, using only information available then.\n\n## What we can say\n\nThe question was how much rain fell in Tuscaloosa County in October 2024 and how that compares with recent Octobers. The right source is NOAA NCEI's nClimGrid county monthly precipitation series. I could not read the county values in this replay, so I am **not giving a total in inches or millimetres**. I am also not giving a comparison with the 2020-2023 Octobers. Any number I offered would be an estimate, and I won't present an estimate as data.\n\n## What a county average hides\n\nA county figure is a single average built from gridded estimates. Rain is patchy, so one farm or neighbourhood can get much more or much less than the average. Timing also matters. A month's total says nothing about whether the rain came in one storm or in many light events. Gridded values can also differ from a local rain gauge.\n\n## What is not known\n\n- The October 2024 county total.\n- The October totals for 2020-2023 and their mean.\n- Whether October 2024 was drier or wetter than that mean.\n- The exact time NCEI published the October county values.\n\n## What people should do\n\nLook up Tuscaloosa County in NCEI's Climate at a Glance county time series, or the nClimGrid county data, and note the October values for 2020-2024. For decisions about fields, pastures or water, use local gauge readings, such as your own gauge or CoCoRaHS observers, and the current U.S. Drought Monitor.\n\n## Sources\n\n- NOAA NCEI, nClimGrid county monthly precipitation. Issue time was not stated in the material available, so it is listed as unknown. Values were not retrieved."
+}

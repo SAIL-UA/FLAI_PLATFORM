@@ -1,0 +1,63 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_14",
+    "stage1": {
+      "place": "Jackson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        },
+        {
+          "issuer": "NWS",
+          "product_type": "Area Forecast Discussion",
+          "issue_utc": "2025-06-02T11:25:00Z"
+        },
+        {
+          "issuer": "NWS",
+          "product_type": "River Forecast",
+          "issue_utc": "2025-06-02T04:08:00Z"
+        },
+        {
+          "issuer": "NWS",
+          "product_type": "River Forecast",
+          "issue_utc": "2025-06-02T13:17:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Extracted state and national SVI percentile rankings from the provided SVI 2022 data object.",
+        "Mapped the theme names provided in the dataset to the exact JSON keys required (socioeconomic, household_characteristics, minority_status, housing_transportation).",
+        "Minority Status data was not provided in the themes list, so its state percentile was recorded as null.",
+        "Converted the provided text variable names to standard CDC lower-case codes to identify the highest variables by state percentile rank.",
+        "The state percentile for Disability was missing from the variables dictionary, so it was excluded from the ranking."
+      ]
+    },
+    "stage4": {
+      "overall_svi_state_percentile": 0.5909,
+      "overall_svi_national_percentile": 0.7194,
+      "theme_state_percentiles": {
+        "socioeconomic": 0.7879,
+        "household_characteristics": 0.7273,
+        "minority_status": null,
+        "housing_transportation": 0.2879
+      },
+      "highest_theme": "socioeconomic",
+      "top_three_variables": [
+        "crowd",
+        "nohsdp",
+        "age65"
+      ],
+      "top_variable": "crowd",
+      "interpretation": "Jackson County displays moderate-to-high overall social vulnerability compared to the rest of Alabama (state percentile 0.5909). The county's vulnerability is most heavily concentrated in Socioeconomic Status, driven chiefly by high rates of household crowding, a lack of high school diplomas, and a significant population of older adults."
+    }
+  },
+  "story_md": "Jackson County belongs to Timezone: America/Chicago (Central Time)\n\nThis is a historical replay for Jackson County, Alabama, as of 10:00 a.m. CDT on June 2, 2025.\n\nIf flooding were to occur in Jackson County, the most pronounced social vulnerabilities center around socioeconomic factors and household characteristics. Based on the CDC's 2022 Social Vulnerability Index (SVI), the county ranks higher than approximately 59% of Alabama counties in overall vulnerability.\n\nThe county's most significant vulnerability theme is Socioeconomic Status, where it ranks higher than nearly 79% of the state. Looking at specific factors, household crowding (>1 person/room) is the most pronounced vulnerability, ranking higher than 80% of Alabama counties. The county also has high vulnerability regarding residents without a high school diploma (ranking above 74% of the state) and populations aged 65 and older (ranking above 72% of the state).\n\nDuring a flood, these county-wide rankings mean emergency managers should anticipate specific logistical challenges. According to flood domain research (planning-considerations-evacuation-and-shelter-in-place.md), older adults face distinct vulnerabilities and may require targeted assistance with evacuation and sheltering. Additionally, research highlights that educational gaps—like lacking a high school diploma—can influence a population's vulnerability to flood impacts (community_Resilience_Indicator_Analysis.md), potentially complicating the communication of complex emergency instructions. Crowded households can also make sheltering in place or rapid evacuation more challenging. It is important to note that these are county-wide rankings indicating general community risk factors, not exact demographics of the people living at a specifically flooded street.\n\nWhat is not known from this data is exactly which neighborhoods might flood or the real-time conditions of specific households when waters rise. Currently, there are no active flood warnings for Jackson County, and river levels at Scottsboro and Woodville are forecast to remain below action stage.\n\nResidents should remain aware of their flood risk. Know your evacuation routes, have multiple ways to receive weather alerts, and plan ahead to check on older neighbors who might need assistance.\n\nSources:\n- CDC/ATSDR Social Vulnerability Index 2022 (Issued: 2022)\n- NWS Area Forecast Discussion (Issued: 2025-06-02 11:25 UTC)\n- NWS River Forecasts (Issued: 2025-06-02 04:08 UTC and 13:17 UTC)"
+}
+```

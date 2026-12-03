@@ -1,0 +1,32 @@
+{
+ "case_id": "case_17",
+ "stage1": {
+  "place": "University of Alabama, Tuscaloosa, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "I could not retrieve any National Weather Service product or the HIFLD shelter facility list in this session. No source was used.",
+   "No warning, advisory or watch event IDs were checked, so the alert fields are null. An empty list would wrongly claim that none were in effect.",
+   "No shelter names, distances, capacities, open/closed statuses or floodplain flags were read from the HIFLD list. I did not estimate them from memory.",
+   "The decision time is 8:45 a.m. CDT on 2025-04-06, which is UTC-5, so 13:45Z. This is the only value I could derive from the case text.",
+   "The HIFLD list is a static inventory. Even when its status field reads 'open', that does not show a shelter is activated at the decision time. Only an official NWS, county or emergency-management product can confirm an open shelter. I found none, so confirmed_open_shelters is null."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "shelters_within_5km_count": null,
+  "nearest_shelter_km": null,
+  "listed_capacity_within_5km": null,
+  "listed_open_within_5km": null,
+  "within_5km_in_100yr_floodplain": null,
+  "confirmed_open_shelters": null,
+  "interpretation": "I could not verify the flood alert status or the nearby listed shelters from the permitted sources, so these values are null rather than guesses. Heavy rain was ongoing, so the officer should check the NWS Birmingham products in effect at 13:45Z and the HIFLD list directly. A listed facility is not an open shelter unless officials announce it."
+ }
+}

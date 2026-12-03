@@ -1,0 +1,112 @@
+[
+ {
+  "id": "case_18:stage1.place",
+  "stage": 1,
+  "path": "stage1.place",
+  "expected": "Dallas County, Alabama",
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_18:stage1.decision_time_utc",
+  "stage": 1,
+  "path": "stage1.decision_time_utc",
+  "expected": "2024-09-14T03:30:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_18:stage1.history_period",
+  "stage": 1,
+  "path": "stage1.history_period",
+  "expected": "2020-2023",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_18:stage4.flash_flood_record_count",
+  "stage": 4,
+  "path": "stage4.flash_flood_record_count",
+  "expected": 0,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_18:stage4.flood_record_count",
+  "stage": 4,
+  "path": "stage4.flood_record_count",
+  "expected": 0,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_18:stage4.more_common",
+  "stage": 4,
+  "path": "stage4.more_common",
+  "expected": "no_records",
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_18:stage4.flash_flood_warnings_in_effect",
+  "stage": 4,
+  "path": "stage4.flash_flood_warnings_in_effect",
+  "expected": [
+   "KBMX.FF.W.0018"
+  ],
+  "tolerance": 0,
+  "critical": true,
+  "operator": "set_equal"
+ },
+ {
+  "id": "case_18:stage4.flood_advisories_in_effect",
+  "stage": 4,
+  "path": "stage4.flood_advisories_in_effect",
+  "expected": [
+   "KBMX.FA.Y.0120"
+  ],
+  "tolerance": 0,
+  "critical": false,
+  "operator": "set_equal"
+ },
+ {
+  "id": "case_18:stage4.flood_watch_in_effect",
+  "stage": 4,
+  "path": "stage4.flood_watch_in_effect",
+  "expected": false,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_18:stage4.flood_watch_event_id",
+  "stage": 4,
+  "path": "stage4.flood_watch_event_id",
+  "expected": null,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_18:stage4.river_flood_warning_in_effect",
+  "stage": 4,
+  "path": "stage4.river_flood_warning_in_effect",
+  "expected": false,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_18:stage4.current_threat_type",
+  "stage": 4,
+  "path": "stage4.current_threat_type",
+  "expected": "short_duration_rain",
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_18:stage4.history_comparison",
+  "stage": 4,
+  "path": "stage4.history_comparison",
+  "expected": "no_records",
+  "tolerance": 0,
+  "critical": true
+ }
+]

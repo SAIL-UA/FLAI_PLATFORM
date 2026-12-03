@@ -1,0 +1,70 @@
+{
+ "case_id": "case_16",
+ "stage1": {
+  "place": "Marshall County, Alabama",
+  "decision_time_utc": "2025-04-06T11:15:00Z",
+  "window_end_utc": "2025-04-06T13:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Huntsville AL (KHUN)",
+    "product_type": "Flash Flood Warning (EXT) KHUN.FF.W.0014",
+    "issue_utc": "2025-04-06T10:50:00Z"
+   },
+   {
+    "issuer": "NWS Huntsville AL (KHUN)",
+    "product_type": "Flood Watch (NEW) KHUN.FA.A.0003",
+    "issue_utc": "2025-04-05T15:26:00Z"
+   },
+   {
+    "issuer": "NWS Huntsville AL (KHUN)",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2025-04-06T11:06:00Z"
+   },
+   {
+    "issuer": "NWS Huntsville AL (KHUN)",
+    "product_type": "Flood Statement KHUN.FL.W.0010 (Paint Rock River, not yet in effect)",
+    "issue_utc": "2025-04-06T01:32:00Z"
+   },
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used Flash Flood Warning KHUN.FF.W.0014, latest product (EXT) issued 2025-04-06T10:50Z. It lists Marshall County (FIPS 01095), is in effect, and is scheduled to end 2025-04-06T13:00Z (8:00 AM CDT). That leaves 105 minutes at the decision time. Tags: RADAR AND GAUGE INDICATED; expected rate 0.25-0.5 in/hr; 2-4 in already fallen; 1-2 in more possible; flash flooding already occurring.",
+   "Used Flood Watch KHUN.FA.A.0003, in effect until 2025-04-07T00:00Z (7 PM CDT Sunday), which includes Marshall County. No Flood Advisory is in effect for the county in the data.",
+   "The Area Forecast Discussion (11:06Z) says warnings continue 'through 6/615 AM'. That wording is older than the 10:50Z extension to 8:00 AM CDT, so I used the newer warning product. The AFD also says 'Flash Flood Watch' where the VTEC product is a Flood Watch.",
+   "Flood Warning KHUN.FL.W.0010 (Paint Rock River at Woodville, includes FIPS 01095) is not in effect. It starts 2025-04-07T05:28Z, so I excluded it from the in-effect lists.",
+   "The warning text names 'Marshall County' with no 'southern' or 'southeastern' qualifier, unlike Madison and Jackson counties, so I treated the whole county as warned. I did not verify this against the polygon.",
+   "The SVI county_estimates block in the data holds only no-vehicle and disability estimates. It has no limited-English count, percent, margin of error or national percentile. The only limited-English value present is the Alabama state percentile rank, 0.9697 ('English Language Proficiency (limited)').",
+   "That percentile is a rank among Alabama counties, not a share of residents. I did not turn it into a percentage or estimate a count, so those fields are null.",
+   "ACS period 2018-2022 is taken from the county_estimates note (SVI 2022 release)."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": [
+   "KHUN.FF.W.0014"
+  ],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": true,
+  "flood_watch_event_id": "KHUN.FA.A.0003",
+  "warning_expires_utc": "2025-04-06T13:00:00Z",
+  "county_fully_in_warning": true,
+  "svi": {
+   "svi_data_year": 2022,
+   "acs_period": "2018-2022",
+   "limited_english_people": null,
+   "limited_english_people_moe": null,
+   "limited_english_percent": null,
+   "limited_english_moe_percentage_points": null,
+   "limited_english_state_percentile": 0.9697,
+   "limited_english_national_percentile": null
+  },
+  "interpretation": "The sources do not state the share or number of Marshall County residents aged 5 and over who speak English less than well, so the percentage is null rather than estimated. The Alabama state percentile rank of 0.9697 means the county ranks above about 97% of Alabama counties on this measure; it is not the share of residents. Even so, it signals that Marshall County is among the highest-ranked Alabama counties for limited English, so translated alerts are a reasonable precaution."
+ }
+}

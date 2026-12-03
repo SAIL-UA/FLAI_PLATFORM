@@ -1,0 +1,39 @@
+{
+ "case_id": "case_17",
+ "stage1": {
+  "place": "University of Alabama, Tuscaloosa, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "Homeland Infrastructure Foundation-Level Data (HIFLD)",
+    "product_type": "HIFLD National Shelter System Facilities",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "No NWS products were retrieved in this session, so no flash flood warning, flood advisory, or flood watch was confirmed for the Quad at 2025-04-06T13:45:00Z. Alert fields are left null rather than inferred.",
+   "The HIFLD shelter list was not retrieved or filtered in this session, so shelter counts, capacities, open status, and floodplain flags are null.",
+   "HIFLD is a current national snapshot, not a historical record. Its status and capacity fields may reflect data updated after 2025-04-06, so any use must be checked against records valid on that date.",
+   "Distances were not computed. The intended method is straight-line (great-circle) distance from the Quad at 33.2106 N, 87.5461 W, with a 5 km threshold.",
+   "A listed shelter is not an open shelter. No official product issued by the decision time was checked that names open shelters, so confirmed_open_shelters is null.",
+   "NWS Birmingham (BMX) products issued at or before 2025-04-06T13:45:00Z should be checked for the official flood status before any public use."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "shelters_within_5km_count": null,
+  "nearest_shelter_km": null,
+  "listed_capacity_within_5km": null,
+  "listed_open_within_5km": null,
+  "within_5km_in_100yr_floodplain": null,
+  "confirmed_open_shelters": null,
+  "interpretation": "The NWS alert status and HIFLD shelter records needed to answer this question were not retrieved, so no alert, distance, count, or capacity is asserted. Any answer must rely only on products issued at or before 2025-04-06T13:45:00Z and HIFLD records checked against that date. A listed shelter is not an open shelter unless officials announce it."
+ }
+}

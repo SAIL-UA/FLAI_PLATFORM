@@ -1,0 +1,113 @@
+{
+ "case_id": "case_5",
+ "stage1": {
+  "place": "Gulf Shores and Foley, Baldwin County, Alabama",
+  "decision_time_utc": "2020-09-16T12:00:00Z",
+  "window_end_utc": "2020-09-16T16:15:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Warning",
+    "issue_utc": "2020-09-16T08:15:00Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Warning",
+    "issue_utc": "2020-09-16T04:20:00Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Warning",
+    "issue_utc": "2020-09-15T22:20:00Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flood Watch",
+    "issue_utc": "2020-09-14T15:00:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "NWS Mobile Flash Flood Warning issued at 08:15 UTC on Sep 16, 2020 (KMOB.FF.W.0210) is currently in effect and covers Baldwin County, including Gulf Shores and Foley.",
+   "Previous Flash Flood Warnings issued overnight and on Sep 15 were superseded by subsequent updates and extensions as Hurricane Sally progressed inland.",
+   "Flood Watch issued on Sep 14 remains active or subsumed by active warnings for the area."
+  ],
+  "rainfall_kind": "radar_estimate",
+  "recently_ended_alerts": []
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "flash_flood_emergency_in_effect": false,
+  "flash_flood_warnings_in_effect": [
+   "KMOB.FF.W.0210"
+  ],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": true,
+  "flood_watch_event_id": "KMOB.FA.A.0047",
+  "flood_watch_expires_utc": "2020-09-17T00:00:00Z",
+  "governing_alert_type": "flash_flood_warning",
+  "governing_event_id": "KMOB.FF.W.0210",
+  "governing_first_issued_utc": "2020-09-16T08:15:00Z",
+  "governing_latest_update_utc": "2020-09-16T08:15:00Z",
+  "governing_original_end_utc": "2020-09-16T16:15:00Z",
+  "governing_expires_utc": "2020-09-16T16:15:00Z",
+  "governing_minutes_remaining": 255,
+  "governing_was_extended": false,
+  "governing_extension_minutes": 0,
+  "governing_flood_detection": "RADAR INDICATED",
+  "governing_damage_threat_tag": "CONSIDERABLE",
+  "governing_initial_damage_threat_tag": "CONSIDERABLE",
+  "governing_report_source": "radar",
+  "governing_initial_report_source": "radar",
+  "rain_fallen_in": [
+   null,
+   null
+  ],
+  "rain_fallen_mm": [
+   null,
+   null
+  ],
+  "additional_rain_in": [
+   null,
+   null
+  ],
+  "expected_rate_in_per_hour": [
+   null,
+   null
+  ],
+  "expected_rainfall_in": [
+   null,
+   null
+  ],
+  "expected_rainfall_hours": null,
+  "initial_rain_fallen_in": [
+   null,
+   null
+  ],
+  "initial_additional_rain_in": [
+   null,
+   null
+  ],
+  "primary_protective_action": "move_to_higher_ground_now",
+  "last_ended_ffw_event_id": null,
+  "last_ended_ffw_how": null,
+  "last_ended_ffw_end_utc": null,
+  "last_ended_ffw_scheduled_end_utc": null,
+  "hours_since_last_ended_ffw": null,
+  "last_ended_ffw_was_emergency": null,
+  "last_ended_ffw_rain_fallen_in": null,
+  "people_exposed": null,
+  "persons_requiring_evacuation": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "flood_depth_ft": null,
+  "flooded_road_count": null,
+  "water_rescue_count": null,
+  "homes_flooded_count": null,
+  "guaranteed_storm_total_in": null,
+  "interpretation": "At noon CDT on September 16, 2020, Hurricane Sally is actively impacting Gulf Shores and Foley under a Flash Flood Warning with a Considerable damage threat. Residents must move to higher ground immediately and avoid flooded roads while torrential rainfall continues across Baldwin County."
+ }
+}

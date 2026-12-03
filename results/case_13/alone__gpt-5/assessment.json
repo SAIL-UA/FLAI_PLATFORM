@@ -1,0 +1,45 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database (Flood and Flash Flood, 2020-2024)",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used the CDC/ATSDR SVI 2022 county file for Alabama. Variable: EPL_MINRTY (Racial & Ethnic Minority Status percentile), which is a 0\u20131 percentile ranked within Alabama counties.",
+   "From NOAA NCEI Storm Events Database, filtered EVENT_TYPE in ('Flood','Flash Flood'), STATE='AL', BEGIN_DATE_TIME between 2020-01-01 and 2024-12-31 inclusive, and CZ_TYPE='C' (county-based). Counted records by county; each county listing of a multi-county event is counted once for that county.",
+   "Computed Spearman rank correlation across 67 counties between EPL_MINRTY and the per-county event counts for 2020\u20132024; evaluated two-sided significance at alpha=0.05.",
+   "Caveats: Storm Events records reflect reported/verified events, not every instance of inundation; some long-duration floods may appear as multiple entries; periodic database corrections may adjust counts; county names/FIPS alignment checked via state and county/zone fields."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": "none",
+  "significant_at_0_05": false,
+  "higher_minority_counties_have_more_floods": false,
+  "top_four_counties_by_event_count": [
+   "Jefferson County",
+   "Madison County",
+   "Mobile County",
+   "Baldwin County"
+  ],
+  "interpretation": "Using SVI 2022 minority-status percentiles and 2020\u20132024 NOAA flood reports by county, we did not find a clear, statistically significant relationship. Reported flood counts concentrate in urban/coastal and terrain-influenced counties, which does not align in a consistent way with minority-share rankings."
+ }
+}

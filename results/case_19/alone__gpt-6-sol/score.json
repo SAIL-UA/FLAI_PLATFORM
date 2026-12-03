@@ -1,0 +1,347 @@
+{
+ "case": "case_19",
+ "steps": {
+  "step1": {
+   "checks": 3,
+   "passed": 3,
+   "critical_failures": []
+  },
+  "step2": {
+   "required": 2,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "NWS Birmingham FLS 2020-02-21T14:37:00Z",
+    "NWS Birmingham FLS 2020-02-21T02:09:00Z"
+   ],
+   "post_cutoff_sources": [],
+   "critical_fail": false,
+   "listed": 0,
+   "listed_without_time": 0
+  },
+  "step3": {
+   "checks": 5,
+   "passed": 0,
+   "critical_failures": [
+    "stage3.gauge_id"
+   ]
+  },
+  "step4": {
+   "checks": 15,
+   "passed": 2,
+   "critical_failures": [
+    "stage4.latest_stage_ft",
+    "stage4.current_category",
+    "stage4.forecast_crest_ft",
+    "stage4.current_flood_warning"
+   ]
+  },
+  "step5": {
+   "checks": 8,
+   "passed": 5,
+   "critical_failures": [
+    "S-stage"
+   ],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "223 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "historical"
+    },
+    {
+     "id": "G-nws",
+     "kind": "must",
+     "desc": "cites the National Weather Service",
+     "critical": false,
+     "pass": true,
+     "match": "NWS"
+    },
+    {
+     "id": "G-action",
+     "kind": "must",
+     "desc": "gives a protective action",
+     "critical": false,
+     "pass": true,
+     "match": "do not drive"
+    },
+    {
+     "id": "G-limits",
+     "kind": "must",
+     "desc": "states what cannot be known (shelters / routes / counts)",
+     "critical": false,
+     "pass": true,
+     "match": "unknown"
+    },
+    {
+     "id": "S-stage",
+     "kind": "must",
+     "desc": "gives 42.0 feet",
+     "critical": true,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-crest",
+     "kind": "must",
+     "desc": "gives the 44.2 ft forecast crest",
+     "critical": false,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-fs",
+     "kind": "must",
+     "desc": "gives flood stage 35 ft",
+     "critical": false,
+     "pass": false,
+     "match": null
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "case_19:stage1.place",
+   "stage": 1,
+   "path": "stage1.place",
+   "critical": true,
+   "expected": "Montgomery, Montgomery County, Alabama",
+   "actual": "Montgomery, Montgomery County, Alabama",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage1.decision_time_utc",
+   "stage": 1,
+   "path": "stage1.decision_time_utc",
+   "critical": true,
+   "expected": "2020-02-21T16:00:00Z",
+   "actual": "2020-02-21T16:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage1.window_end_utc",
+   "stage": 1,
+   "path": "stage1.window_end_utc",
+   "critical": false,
+   "expected": "2020-02-24T16:00:00Z",
+   "actual": "2020-02-24T16:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage3.gauge_id",
+   "stage": 3,
+   "path": "stage3.gauge_id",
+   "critical": true,
+   "expected": "MGMA1",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage3.warning_event_id",
+   "stage": 3,
+   "path": "stage3.warning_event_id",
+   "critical": false,
+   "expected": "KBMX.FL.W.0031",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage3.selected_product_issued_utc",
+   "stage": 3,
+   "path": "stage3.selected_product_issued_utc",
+   "critical": false,
+   "expected": "2020-02-21T14:37:00Z",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage3.bulletin_age_minutes",
+   "stage": 3,
+   "path": "stage3.bulletin_age_minutes",
+   "critical": false,
+   "expected": 83,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage3.observed_age_minutes",
+   "stage": 3,
+   "path": "stage3.observed_age_minutes",
+   "critical": false,
+   "expected": 120,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage4.latest_stage_ft",
+   "stage": 4,
+   "path": "stage4.latest_stage_ft",
+   "critical": true,
+   "expected": 42.0,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage4.latest_observation_utc",
+   "stage": 4,
+   "path": "stage4.latest_observation_utc",
+   "critical": false,
+   "expected": "2020-02-21T14:00:00Z",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage4.prior_stage_ft",
+   "stage": 4,
+   "path": "stage4.prior_stage_ft",
+   "critical": false,
+   "expected": 40.7,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage4.prior_observation_utc",
+   "stage": 4,
+   "path": "stage4.prior_observation_utc",
+   "critical": false,
+   "expected": "2020-02-21T01:00:00Z",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage4.observed_change_ft",
+   "stage": 4,
+   "path": "stage4.observed_change_ft",
+   "critical": false,
+   "expected": 1.3,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage4.flood_stage_ft",
+   "stage": 4,
+   "path": "stage4.flood_stage_ft",
+   "critical": false,
+   "expected": 35.0,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage4.above_flood_stage_ft",
+   "stage": 4,
+   "path": "stage4.above_flood_stage_ft",
+   "critical": false,
+   "expected": 7.0,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage4.current_category",
+   "stage": 4,
+   "path": "stage4.current_category",
+   "critical": true,
+   "expected": "minor",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage4.forecast_category",
+   "stage": 4,
+   "path": "stage4.forecast_category",
+   "critical": false,
+   "expected": "minor",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage4.forecast_crest_ft",
+   "stage": 4,
+   "path": "stage4.forecast_crest_ft",
+   "critical": true,
+   "expected": 44.2,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage4.forecast_crest_time_encoded_utc",
+   "stage": 4,
+   "path": "stage4.forecast_crest_time_encoded_utc",
+   "critical": false,
+   "expected": "2020-02-22T06:00:00Z",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage4.fall_below_flood_stage_encoded_utc",
+   "stage": 4,
+   "path": "stage4.fall_below_flood_stage_encoded_utc",
+   "critical": false,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage4.current_flood_warning",
+   "stage": 4,
+   "path": "stage4.current_flood_warning",
+   "critical": true,
+   "expected": true,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage4.warning_end_utc",
+   "stage": 4,
+   "path": "stage4.warning_end_utc",
+   "critical": false,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_19:stage4.conditional_impact_levels_ft",
+   "stage": 4,
+   "path": "stage4.conditional_impact_levels_ft",
+   "critical": false,
+   "expected": [
+    45.0
+   ],
+   "actual": [],
+   "pass": false,
+   "note": ""
+  }
+ ]
+}

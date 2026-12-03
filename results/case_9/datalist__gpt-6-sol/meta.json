@@ -1,0 +1,12 @@
+{
+ "case": "case_9",
+ "setup": "datalist",
+ "model": "gpt-6-sol",
+ "seconds": 14.1,
+ "prompt_tokens": 2142,
+ "completion_tokens": 1859,
+ "cost_usd": 0.02287,
+ "parsed": true,
+ "database": null,
+ "at": "2026-12-03T04:05:21Z"
+}

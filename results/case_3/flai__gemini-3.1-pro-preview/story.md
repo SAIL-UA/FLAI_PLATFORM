@@ -1,0 +1,9 @@
+This is a historical replay for Jefferson County, Alabama. The decision time is 8:30 p.m. CDT on Wednesday, October 6, 2021 (October 7, 01:30 UTC).
+
+Jefferson County is currently facing a serious risk of urban flooding. A Flash Flood Warning (KBMX.FF.W.0063) is in effect until 10:15 p.m. CDT. This warning indicates a "CONSIDERABLE" damage threat, meaning life-threatening flash flooding of creeks, streams, urban areas, and highways is ongoing or expected to begin shortly. 
+
+According to the latest Flash Flood Statement issued at 8:14 p.m. CDT, radar estimates that 3 to 5 inches of heavy rain have already fallen across the warned area, and an additional 3 to 5 inches are possible. Earlier in the evening, a Flood Advisory (KBMX.FA.Y.0191) was also issued for northeastern Jefferson County, noting that 1 to 3 inches of rain had caused urban and small stream flooding. Furthermore, a broader Flood Watch (KBMX.FF.A.0008) remains in place for the county until Thursday morning, as saturated grounds from previous rainfall make the area particularly vulnerable to new flooding.
+
+While exact figures on the number of people exposed, open shelters, or flooded homes are not available, the most urgent instruction for those in flood-prone locations is to move to higher ground now. Do not drive on flooded roads—remember to "Turn around, don't drown." The darkness of night makes it much harder to recognize flood dangers.
+
+Sources used for this update include the Flash Flood Warning updated by NWS Birmingham at 8:14 p.m. CDT, the Flood Advisory issued at 6:43 p.m. CDT, and the extended Flood Watch updated at 3:05 p.m. CDT.

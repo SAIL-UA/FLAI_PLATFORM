@@ -1,0 +1,53 @@
+{
+ "case_id": "case_18",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "history_period": "2020-2023"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NWS",
+    "product_type": "Flash Flood Warning",
+    "issue_utc": "2024-09-14T03:16:00Z"
+   },
+   {
+    "issuer": "NWS",
+    "product_type": "Flood Advisory",
+    "issue_utc": "2024-09-14T01:51:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Verified 1 Flash Flood record and 0 Flood records in Dallas County during the period 2020-2023.",
+   "Checked currently active alerts at the decision time (10:30 PM CDT).",
+   "Found Flash Flood Warning KBMX.FF.W.0018 active until 06:15 UTC.",
+   "Found Flood Advisory KBMX.FA.Y.0120 active until 03:45 UTC.",
+   "Confirmed no river flood warnings are active for the county."
+  ]
+ },
+ "stage4": {
+  "flash_flood_record_count": 1,
+  "flood_record_count": 0,
+  "more_common": "flash_flood",
+  "flash_flood_warnings_in_effect": [
+   "KBMX.FF.W.0018"
+  ],
+  "flood_advisories_in_effect": [
+   "KBMX.FA.Y.0120"
+  ],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "river_flood_warning_in_effect": false,
+  "current_threat_type": "short_duration_rain",
+  "history_comparison": "matches",
+  "interpretation": "Between 2020 and 2023, Dallas County experienced flash flooding but no recorded river floods. This historical tendency aligns with tonight's alerts, which feature a Flash Flood Warning and a Flood Advisory for short-duration heavy rainfall rather than slow-rising river flooding."
+ }
+}

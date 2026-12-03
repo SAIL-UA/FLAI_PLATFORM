@@ -1,0 +1,7 @@
+This is a historical replay for Mobile County, Alabama, at 1:45 p.m. CDT on Monday, June 19, 2023 (18:45 UTC), not a live alert. I cannot verify the NWS products issued by that decision time from the evidence available for this response. As a result, the current alert status, any governing alert’s end time, and the meaning of any rain figures cannot be established here. Those values are unknown, not zero, and this response does not establish that no warning was in effect.
+
+I also cannot responsibly give a no-vehicle household count or a disability count from the CDC/ATSDR Social Vulnerability Index without verifying the Mobile County figures. The relevant edition identified for this replay is the 2020 SVI, using ACS 2016–2020 data. County-level estimates describe residents or households across the whole county; they do not say how many people were inside a warned area, who was actually in danger, who had transportation available, or who would need evacuation assistance. They also do not substitute for local, real-time information.
+
+Because the alert status is unverified, do not treat this replay as safety guidance for conditions today. In an actual flood threat, follow current official NWS and local emergency-management instructions, avoid flooded roads, and move to higher ground if flooding is occurring.
+
+Sources identified: CDC/ATSDR, Social Vulnerability Index, 2020 edition (ACS 2016–2020; no issue time specified). No NWS product issue time could be verified for this response.

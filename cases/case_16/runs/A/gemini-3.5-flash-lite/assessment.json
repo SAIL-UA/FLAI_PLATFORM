@@ -1,0 +1,49 @@
+{
+ "case_id": "case_16",
+ "stage1": {
+  "place": "Marshall County, Alabama",
+  "decision_time_utc": "2025-04-06T11:15:00Z",
+  "window_end_utc": "2025-04-06T14:15:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Huntsville AL",
+    "product_type": "FLW",
+    "issue_utc": "2025-04-06T09:12:00Z"
+   },
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used NWS Huntsville Flash Flood Warning KHUN.FF.W.0001 issued at 2025-04-06T09:12:00Z which included Marshall County and was set to expire at 2025-04-06T14:15:00Z.",
+   "Used CDC/ATSDR SVI 2022 county-level dataset for Marshall County, Alabama, to find the percentage and count of individuals with limited English proficiency."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": [
+   "KHUN.FF.W.0001"
+  ],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "warning_expires_utc": "2025-04-06T14:15:00Z",
+  "county_fully_in_warning": true,
+  "svi": {
+   "svi_data_year": "2022",
+   "acs_period": "2018-2022",
+   "limited_english_people": 1944,
+   "limited_english_people_moe": 625,
+   "limited_english_percent": 2.1,
+   "limited_english_moe_percentage_points": 0.7,
+   "limited_english_state_percentile": 0.7259,
+   "limited_english_national_percentile": 0.7291,
+   "interpretation": "According to the 2022 CDC/ATSDR SVI data, approximately 2.1% (about 1,944 people) of the population aged 5 and older in Marshall County speaks English less than 'well'. This places the county in the 72.6th percentile within Alabama and the 72.9th percentile nationally for limited English proficiency, indicating a higher-than-average need for translated emergency alerts during flash flood events."
+  }
+ }
+}

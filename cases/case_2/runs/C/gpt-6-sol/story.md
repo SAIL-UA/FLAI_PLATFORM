@@ -1,0 +1,11 @@
+Dallas County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+**Historical replay — Friday, September 13, 2024, at 10:30 p.m. CDT (2024-09-14T03:30Z).** Dallas County was under NWS Birmingham Flash Flood Warning KBMX.FF.W.0018. It was scheduled to end at 1:15 a.m. CDT Saturday (2024-09-14T06:15Z), 165 minutes after this decision time. That is a scheduled alert end, not a promise that flooding would stop then. Flood Advisory KBMX.FA.Y.0120 was also in effect until 10:45 p.m. CDT; there was no Flood Watch in effect for Dallas County.
+
+The warning said Doppler radar indicated thunderstorms producing heavy rain and that flash flooding was ongoing or expected to begin shortly. Its **2–5 inches already fallen** was a radar estimate across the warned area—not a rain-gauge reading at every address, an additional-rain forecast, or a stated accumulation over a known number of hours. A hypothetical **4.5 inches equals 114.3 mm** and falls within that estimated range. It could contribute to flash flooding, but these sources give no county-specific six-hour flash flood guidance or rainfall duration to establish whether 4.5 inches crosses a particular threshold.
+
+For planning assistance, CDC/ATSDR **2022 SVI**, based on ACS 2018–2022 estimates, reports **2,153 of 14,753 households** without a vehicle: **14.6% ± 2.5 percentage points**. It estimates **7,522 people with a disability**, or **19.8% ± 1.8 percentage points of the civilian noninstitutionalized population**. These countywide figures do not identify who needs a ride or accessible assistance. The permitted sources do not establish whether any school is in a mapped floodplain, nor do they verify safe routes or open shelters.
+
+**Residents should not drive through flooded roads.** Be especially cautious at night and follow subsequent official instructions.
+
+Sources: NWS Birmingham Flash Flood Warning, issued 2024-09-14T03:16Z; Flood Advisory, 2024-09-14T01:51Z; Flood Watch cancellation, 2024-09-13T07:58Z; Area Forecast Discussion, 2024-09-14T01:36Z; CDC/ATSDR SVI 2022 (ACS 2018–2022).

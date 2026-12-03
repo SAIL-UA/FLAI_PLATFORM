@@ -1,0 +1,11 @@
+Dallas County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+This is a historical replay for 10:30 p.m. CDT Friday, September 13, 2024, which is 2024-09-14T03:30:00Z. Using only information available by then, the recent Dallas County flood history supplied for 2020-2023 shows one NOAA/NCEI Storm Events record: a Flash Flood on 2021-03-16 in Dallas County. The supplied records list no Dallas County Storm Events record of type Flood for that period. On that evidence, recent listed floods here were more commonly flash floods than river floods.
+
+Tonight’s active alerts point the same way. The NWS Birmingham Flash Flood Warning KBMX.FF.W.0018, issued 2024-09-14T03:16:00Z, included Dallas County and said radar indicated thunderstorms producing heavy rain, with 2 to 5 inches already fallen. It warned that flash flooding was ongoing or expected to begin shortly in small creeks and streams, urban areas, highways, streets, underpasses, and low-lying or poor-drainage areas. The Flood Advisory KBMX.FA.Y.0120, issued 2024-09-14T01:51:00Z, also included Dallas County and cited torrential rain from thunderstorms with 1 to 3 inches already fallen.
+
+What is not known from the supplied data: no river forecasts were listed for Dallas County, and the river statement was null, so there is no supplied river-stage basis for a county river Flood Warning. The county flood watch list was empty; the earlier Flood Watch KBMX.FA.A.0005 had been cancelled before the decision time.
+
+People tonight should treat this as a short-duration heavy-rain and flash-flood threat. Do not drive into flooded roads, especially at night; turn around, don’t drown. Monitor official updates because a warning’s scheduled end time does not prove flooding has ended.
+
+Sources: NOAA/NCEI Storm Events Database; NWS KBMX Flash Flood Warning KBMX.FF.W.0018 issued 2024-09-14T03:16:00Z; NWS KBMX Flood Advisory KBMX.FA.Y.0120 issued 2024-09-14T01:51:00Z; NWS KBMX cancelled Flood Watch KBMX.FA.A.0005 issued 2024-09-13T07:58:00Z; NWS KBMX Area Forecast Discussion issued 2024-09-14T01:36:00Z.

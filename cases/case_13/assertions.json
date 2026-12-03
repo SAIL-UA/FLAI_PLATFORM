@@ -1,0 +1,88 @@
+[
+ {
+  "id": "case_13:stage1.place",
+  "stage": 1,
+  "path": "stage1.place",
+  "expected": "Alabama (all 67 counties)",
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_13:stage1.decision_time_utc",
+  "stage": 1,
+  "path": "stage1.decision_time_utc",
+  "expected": "2025-06-02T15:00:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_13:stage1.period",
+  "stage": 1,
+  "path": "stage1.period",
+  "expected": "2020-2024",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_13:stage4.county_count",
+  "stage": 4,
+  "path": "stage4.county_count",
+  "expected": 67,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_13:stage4.statewide_event_count",
+  "stage": 4,
+  "path": "stage4.statewide_event_count",
+  "expected": 651,
+  "tolerance": 20,
+  "critical": false
+ },
+ {
+  "id": "case_13:stage4.spearman_rho",
+  "stage": 4,
+  "path": "stage4.spearman_rho",
+  "expected": -0.285,
+  "tolerance": 0.03,
+  "critical": false
+ },
+ {
+  "id": "case_13:stage4.association",
+  "stage": 4,
+  "path": "stage4.association",
+  "expected": "negative",
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_13:stage4.significant_at_0_05",
+  "stage": 4,
+  "path": "stage4.significant_at_0_05",
+  "expected": true,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_13:stage4.higher_minority_counties_have_more_floods",
+  "stage": 4,
+  "path": "stage4.higher_minority_counties_have_more_floods",
+  "expected": false,
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_13:stage4.top_four_counties_by_event_count",
+  "stage": 4,
+  "path": "stage4.top_four_counties_by_event_count",
+  "expected": [
+   "Madison County",
+   "Mobile County",
+   "Colbert County",
+   "Lauderdale County"
+  ],
+  "tolerance": 0,
+  "critical": false,
+  "operator": "set_equal"
+ }
+]

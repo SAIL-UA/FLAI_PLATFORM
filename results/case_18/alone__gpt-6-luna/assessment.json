@@ -1,0 +1,36 @@
+{
+ "case_id": "case_18",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "history_period": "2020-2023"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The decision time converts from 10:30 p.m. CDT on September 13, 2024, to 2024-09-14T03:30:00Z.",
+   "I cannot verify the Dallas County Storm Events record counts or the NWS products and VTEC event IDs in effect at the cutoff from the information available here. I have not treated that lack of verification as evidence that counts or alerts were zero."
+  ]
+ },
+ "stage4": {
+  "flash_flood_record_count": null,
+  "flood_record_count": null,
+  "more_common": null,
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "river_flood_warning_in_effect": null,
+  "current_threat_type": null,
+  "history_comparison": null,
+  "interpretation": "The historical record counts and the alerts active at the specified cutoff have not been verified. Therefore, I cannot responsibly say whether flash floods or floods were more common, identify active alerts, or compare the historical pattern with the alerts."
+ }
+}

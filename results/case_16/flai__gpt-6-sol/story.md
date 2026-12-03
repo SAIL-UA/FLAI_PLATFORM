@@ -1,0 +1,9 @@
+Marshall County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+**Historical replay — 6:15 a.m. CDT, Sunday, April 6, 2025.** The National Weather Service Huntsville Flash Flood Warning KHUN.FF.W.0014 included all of Marshall County. Its latest product scheduled the warning through 8:00 a.m. CDT—another 1 hour 45 minutes at the decision time. That scheduled end is not a promise that flooding will stop then. A Flood Watch, KHUN.FA.A.0003, was also in effect.
+
+**What percentage of people in the warning area may need translated alerts? The available sources do not say.** The CDC/ATSDR Social Vulnerability Index (SVI) 2022, based on 2018–2022 survey estimates, does not provide a limited-English population share, count, or margin of error in the supplied Marshall County data. Each is `null`, not zero. It also provides no separate estimate for the warning area. Its limited-English *percentile rank* is **0.9697 among Alabama counties**. That is a county ranking, **not** a statement that 96.97% of residents speak English less than well. The SVI measure concerns people aged 5 and over who speak English “less than well.”
+
+For alert planning, the high state ranking supports making clear, translated warnings available, but it cannot tell managers how many translations or recipients are needed. The warning said flash flooding was already occurring, with 2–4 inches of rain fallen and another 1–2 inches possible in the warned area. Residents should move to higher ground now, avoid flooded roads and barricades, and follow subsequent official updates.
+
+**Sources available at the decision time:** NWS Huntsville Flash Flood Warning, issued 2025-04-06T10:50:00Z; NWS Huntsville Flood Watch, issued 2025-04-05T15:26:00Z; CDC/ATSDR SVI 2022 (dataset; issue time not supplied).

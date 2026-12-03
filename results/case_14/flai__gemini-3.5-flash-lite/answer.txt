@@ -1,0 +1,50 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_14",
+    "stage1": {
+      "place": "Jackson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00+00:00"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        },
+        {
+          "issuer": "NWS Huntsville AL",
+          "product_type": "Area Forecast Discussion",
+          "issue_utc": "2025-06-02T11:25:00+00:00"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used CDC/ATSDR SVI 2022 county estimates and state/national percentile rankings for Jackson County, Alabama.",
+        "Used NWS Huntsville Area Forecast Discussion issued at 2025-06-02T11:25:00Z for decision time context."
+      ]
+    },
+    "stage4": {
+      "overall_svi_state_percentile": 0.5909,
+      "overall_svi_national_percentile": 0.7194,
+      "theme_state_percentiles": {
+        "socioeconomic": 0.7879,
+        "household_characteristics": 0.7273,
+        "minority_status": null,
+        "housing_transportation": 0.2879
+      },
+      "highest_theme": "socioeconomic",
+      "top_three_variables": [
+        "crowd",
+        "disabl",
+        "pov150"
+      ],
+      "top_variable": "crowd",
+      "interpretation": "Jackson County exhibits above-average overall social vulnerability within Alabama, ranking higher than 59.09% of state counties. Its most pronounced challenges stem from socioeconomic and household characteristics, particularly high rates of crowding and civilian disability. These factors increase community susceptibility during flood events by straining household resources and mobility."
+    }
+  },
+  "story_md": "Jackson County, Alabama belongs to Timezone: America/Chicago (Central Time). This is a historical replay as of 10 a.m. CDT on Monday, June 2, 2025.\n\nIf flooding were to occur in Jackson County, the most pronounced vulnerabilities are reflected in the CDC/ATSDR Social Vulnerability Index (SVI) 2022. Jackson County's overall SVI state percentile rank is 0.5909 among Alabama counties, and its national percentile rank is 0.7194 among all U.S. counties. \n\nLooking at the specific thematic breakdown (ranked among Alabama counties), Socioeconomic Status is the highest theme at 0.7879, followed by Household Characteristics at 0.7273, and Housing Type & Transportation at 0.2879. Among the 16 individual SVI variables, the highest state percentiles are crowding (>1 person/room) at 0.803, civilian with a disability at 0.7879, and population below 150% poverty at 0.6515 (tied with aged 65 & older at 0.7273 for broader household factors, with crowding, disability, and poverty forming the leading edge of vulnerability indicators).\n\nDuring a flood, these county-wide rankings mean that households experiencing severe housing crowding, higher rates of residents with disabilities, and economic strain may face compounded difficulties in receiving warnings, evacuating, or recovering. These are county-level statistical rankings and do not represent specific individuals at any particular flooded street. What is not known from these aggregate SVI numbers is the exact micro-location vulnerability of individual homes or localized flash flood depths.\n\nResidents should monitor official updates, avoid walking or driving through floodwaters (\"Turn Around, Don't Drown\"), and prepare to move to higher ground immediately if rising water threatens their safety.\n\nSources used: CDC/ATSDR SVI 2022 county dataset (issued null) and NWS Huntsville Area Forecast Discussion issued at 2025-06-02T11:25:00Z."
+}
+```

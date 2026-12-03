@@ -1,0 +1,53 @@
+{
+ "case_id": "case_15",
+ "stage1": {
+  "place": "Mobile County and Tuscaloosa County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time 10:00 CDT on 2025-06-02 converts to 2025-06-02T15:00:00Z (CDT is UTC-5).",
+   "The only allowed source is the CDC/ATSDR SVI 2022 county data. FLAI lists this dataset, but its contents (county records, percentiles) were not provided in this case.",
+   "Records needed: Mobile County (FIPS 01097) and Tuscaloosa County (FIPS 01125). The needed fields are the overall percentile (RPL_THEMES) and the four theme percentiles (RPL_THEME1 to RPL_THEME4), from both the Alabama state file and the US national file. None of these values were available to verify.",
+   "Under the case rules, every percentile is recorded as null rather than estimated. The overall comparison, the theme-by-theme comparison and the largest-difference theme cannot be determined. They are also left null.",
+   "In SVI 2022, theme 3 is officially named 'Racial and Ethnic Minority Status'. Here it maps to the 'minority_status' field.",
+   "State and national percentiles are computed in separate rankings, so they must not be mixed when comparing the counties.",
+   "No later SVI releases or post-decision-time events were used."
+  ]
+ },
+ "stage4": {
+  "mobile": {
+   "overall_svi_state_percentile": null,
+   "overall_svi_national_percentile": null,
+   "theme_state_percentiles": {
+    "socioeconomic": null,
+    "household_characteristics": null,
+    "minority_status": null,
+    "housing_transportation": null
+   }
+  },
+  "tuscaloosa": {
+   "overall_svi_state_percentile": null,
+   "overall_svi_national_percentile": null,
+   "theme_state_percentiles": {
+    "socioeconomic": null,
+    "household_characteristics": null,
+    "minority_status": null,
+    "housing_transportation": null
+   }
+  },
+  "more_vulnerable_overall": null,
+  "themes_where_mobile_higher": null,
+  "largest_difference_theme": null,
+  "interpretation": "The SVI 2022 values for Mobile and Tuscaloosa counties were not available in the provided material, so the two counties cannot be ranked overall or by theme without guessing. The comparison should be finished by pulling the overall and four theme percentiles (state and national) for FIPS 01097 and 01125 from the CDC/ATSDR SVI 2022 county files. Until then, flood preparedness should treat both counties as having vulnerable populations that need outreach."
+ }
+}

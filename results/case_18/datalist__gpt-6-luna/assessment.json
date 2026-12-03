@@ -1,0 +1,30 @@
+{
+ "case_id": "case_18",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "history_period": "2020-2023"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "The available prompt lists NOAA NCEI Storm Events and NWS product archives, but does not provide the underlying county records or the NWS products issued by the decision time.",
+   "Without those records, the 2020-2023 event counts and the alerts active at the specified time cannot be verified. No counts, VTEC IDs, or alert status have been inferred."
+  ]
+ },
+ "stage4": {
+  "flash_flood_record_count": null,
+  "flood_record_count": null,
+  "more_common": null,
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "river_flood_warning_in_effect": null,
+  "current_threat_type": null,
+  "history_comparison": null,
+  "interpretation": "The supplied material identifies the sources needed to answer this question but does not include their records or products. The recent flood-event balance and the alerts active in Dallas County at the decision time therefore cannot be determined from the available evidence."
+ }
+}

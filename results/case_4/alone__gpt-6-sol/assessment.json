@@ -1,0 +1,53 @@
+{
+ "case_id": "case_4",
+ "stage1": {
+  "place": "Selma, Dallas County, Alabama",
+  "decision_time_utc": "2020-03-06T11:00Z",
+  "window_end_utc": "2020-03-10T11:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No NWS product issued at or before the decision time was available to this assessment. Product currency, replacement status, gauge location, observations, and forecasts therefore cannot be verified."
+  ],
+  "gauge_id": null,
+  "warning_event_id": null,
+  "selected_product_issued_utc": null,
+  "bulletin_age_minutes": null,
+  "observed_age_minutes": null,
+  "gauge_zero_datum": null
+ },
+ "stage4": {
+  "latest_stage_ft": null,
+  "latest_observation_utc": null,
+  "prior_stage_ft": null,
+  "prior_observation_utc": null,
+  "observed_change_ft": null,
+  "observation_interval_hours": null,
+  "average_observed_change_ft_per_hour": null,
+  "flood_stage_ft": null,
+  "above_flood_stage_ft": null,
+  "current_category": null,
+  "forecast_category": null,
+  "forecast_crest_ft": null,
+  "forecast_timing": null,
+  "forecast_crest_time_encoded_utc": null,
+  "actual_crest_time_utc": null,
+  "forecast_above_flood_stage_ft": null,
+  "forecast_minus_observed_ft": null,
+  "forecast_revision_ft": null,
+  "additional_rises_possible": null,
+  "current_flood_warning": null,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": null,
+  "moderate_flood_stage_ft": null,
+  "major_flood_stage_ft": null,
+  "gauge_water_surface_elevation_ft": null,
+  "houses_at_risk_count": null,
+  "vaughan_above_bfe": null,
+  "safe_shelter_route": null,
+  "interpretation": "The river's appearance alone cannot establish whether houses near the Edmund Pettus Bridge will flood. Without a contemporaneous NWS observation, forecast, and impact statements, the stage and expected impacts cannot be verified; the hospital's elevation and a safe bus route also remain unverified."
+ }
+}

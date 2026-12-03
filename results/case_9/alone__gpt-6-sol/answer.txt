@@ -1,0 +1,91 @@
+{
+  "assessment_json": {
+    "case_id": "case_9",
+    "stage1": {
+      "place": "Mobile County, Alabama",
+      "decision_time_utc": "2023-06-19T18:45Z",
+      "window_end_utc": null
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "The historical NWS products and CDC/ATSDR SVI county data needed for this assessment were not available to verify. No product's area, issuance, updates, cancellation, or scheduled end can be established."
+      ],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": null
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "unknown",
+      "flash_flood_emergency_in_effect": null,
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": null,
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": null,
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "no_vehicle_households_in_warned_area": null,
+      "bus_requirement": null,
+      "svi": {
+        "svi_data_year": null,
+        "acs_period": null,
+        "total_households": null,
+        "no_vehicle_households": null,
+        "no_vehicle_households_moe": null,
+        "no_vehicle_percent": null,
+        "no_vehicle_moe_percentage_points": null,
+        "no_vehicle_ci90_percent": null,
+        "no_vehicle_national_percentile": null,
+        "disability_people": null,
+        "disability_percent": null,
+        "disability_moe_percentage_points": null,
+        "disability_ci90_percent": null,
+        "disability_national_percentile": null,
+        "age65_percent": null,
+        "age65_national_percentile": null,
+        "overall_svi_national_percentile": null
+      },
+      "interpretation": "The alert status at the decision time cannot be established without the historical NWS products. Countywide SVI figures also cannot be reported without the applicable published county data, and would not by themselves identify people in a flooded or warned area."
+    }
+  },
+  "story_md": "This is a historical replay for Mobile County, Alabama, at 1:45 p.m. CDT on Monday, June 19, 2023 (18:45 UTC). I cannot establish from verified historical products whether a flash flood warning, flood advisory, or flood watch was in effect at that moment. I therefore cannot give a governing alert’s scheduled end or say that the county was clear of a flash flood threat.\n\nNo verified alert text is available here to identify a rain figure. An amount already measured or estimated would describe rain that had fallen; forecast additional rain or an expected rate would describe what might follow. They should not be treated as interchangeable or added into a guaranteed storm total. None of those amounts can be reported for this replay.\n\nThe requested no-vehicle figure would count **households** without a vehicle and express them as a share of county households. The disability figure would count **people** with a disability and express them as a share of the applicable county population. I cannot verify either Mobile County figure, its uncertainty, or the SVI data year from the county dataset, so I will not supply numbers. Even verified countywide figures could not show how many people were inside a warned or flooded area, needed evacuation, or needed a bus.\n\nFor an actual flooding situation, follow current official warnings, move to higher ground if flooding threatens, and never drive through floodwater. This replay establishes no safe routes or open shelters. **Sources and issue times:** No historical NWS product or CDC/ATSDR SVI county record could be verified for this assessment; consequently, no source issue times can be listed."
+}

@@ -1,0 +1,32 @@
+{
+ "cutoff_utc": "2020-02-17T18:00:00Z",
+ "required": [
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FLS",
+   "issue_utc": "2020-02-17T16:35:00Z",
+   "product_id": "202002171635-KMOB-WGUS84-FLSMOB",
+   "why": "latest CLDA1 statement"
+  },
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FLS",
+   "issue_utc": "2020-02-17T16:35:00Z",
+   "product_id": "202002171635-KMOB-WGUS84-FLSMOB",
+   "why": "latest LRYA1 statement"
+  },
+  {
+   "issuer": "HIFLD",
+   "product_type": "Hospitals",
+   "issue_utc": null,
+   "why": "hospital list"
+  },
+  {
+   "issuer": "HIFLD",
+   "product_type": "Shelters",
+   "issue_utc": null,
+   "why": "shelter list"
+  }
+ ],
+ "optional": []
+}

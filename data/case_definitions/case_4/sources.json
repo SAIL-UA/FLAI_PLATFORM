@@ -1,0 +1,34 @@
+{
+ "cutoff_utc": "2020-03-06T11:00:00Z",
+ "required": [
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLS",
+   "issue_utc": "2020-03-06T10:28:00Z",
+   "product_id": "202003061028-KBMX-WGUS84-FLSBMX",
+   "why": "latest Selma (SELA1) statement by the cutoff"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLS",
+   "issue_utc": "2020-03-06T05:26:00Z",
+   "product_id": "202003060526-KBMX-WGUS84-FLSBMX",
+   "why": "preceding Selma statement (prior stage, forecast revision)"
+  }
+ ],
+ "optional": [
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLS",
+   "issue_utc": "2020-03-06T01:24:00Z",
+   "product_id": "202003060124-KBMX-WGUS84-FLSBMX",
+   "why": "earlier multi-gauge statement"
+  },
+  {
+   "issuer": "NWS",
+   "product_type": "NWSI 10-1703",
+   "issue_utc": null,
+   "why": "VTEC/H-VTEC definitions"
+  }
+ ]
+}

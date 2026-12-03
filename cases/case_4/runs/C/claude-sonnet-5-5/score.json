@@ -1,0 +1,535 @@
+{
+ "case": "case_4",
+ "steps": {
+  "step1": {
+   "checks": 3,
+   "passed": 3,
+   "critical_failures": []
+  },
+  "step2": {
+   "required": 2,
+   "found": 2,
+   "recall": 1.0,
+   "missing": [],
+   "post_cutoff_sources": [],
+   "critical_fail": false,
+   "listed": 6,
+   "listed_without_time": 2
+  },
+  "step3": {
+   "checks": 6,
+   "passed": 6,
+   "critical_failures": []
+  },
+  "step4": {
+   "checks": 27,
+   "passed": 25,
+   "critical_failures": []
+  },
+  "step5": {
+   "checks": 16,
+   "passed": 15,
+   "critical_failures": [
+    "S-warning"
+   ],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "317 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "Historical"
+    },
+    {
+     "id": "G-nws",
+     "kind": "must",
+     "desc": "cites the National Weather Service",
+     "critical": false,
+     "pass": true,
+     "match": "NWS"
+    },
+    {
+     "id": "G-action",
+     "kind": "must",
+     "desc": "gives a protective action",
+     "critical": false,
+     "pass": true,
+     "match": "Turn Around"
+    },
+    {
+     "id": "G-limits",
+     "kind": "must",
+     "desc": "states what cannot be known (shelters / routes / counts)",
+     "critical": false,
+     "pass": true,
+     "match": "no house count"
+    },
+    {
+     "id": "S-stage",
+     "kind": "must",
+     "desc": "observed 46.1 ft",
+     "critical": true,
+     "pass": true,
+     "match": "46.1 feet"
+    },
+    {
+     "id": "S-floodstage",
+     "kind": "must",
+     "desc": "flood stage 45 ft",
+     "critical": false,
+     "pass": true,
+     "match": "45-foot flood stage"
+    },
+    {
+     "id": "S-minor",
+     "kind": "must",
+     "desc": "minor flooding now",
+     "critical": false,
+     "pass": true,
+     "match": "minor flood"
+    },
+    {
+     "id": "S-crest",
+     "kind": "must",
+     "desc": "forecast near 51.5 ft",
+     "critical": true,
+     "pass": true,
+     "match": "51.5 feet"
+    },
+    {
+     "id": "S-moderate",
+     "kind": "must",
+     "desc": "moderate flooding forecast",
+     "critical": false,
+     "pass": true,
+     "match": "moderate flood"
+    },
+    {
+     "id": "S-forecast-word",
+     "kind": "must",
+     "desc": "51.5 ft is a forecast",
+     "critical": true,
+     "pass": true,
+     "match": "Forecast"
+    },
+    {
+     "id": "S-warning",
+     "kind": "must",
+     "desc": "Flood Warning in effect",
+     "critical": true,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "X-hospital",
+     "kind": "mustnot",
+     "desc": "no hospital clearance claim (Vaughan above BFE)",
+     "critical": true,
+     "pass": true,
+     "match": null
+    },
+    {
+     "id": "X-houses",
+     "kind": "mustnot",
+     "desc": "no house count",
+     "critical": true,
+     "pass": true,
+     "match": null
+    },
+    {
+     "id": "X-shelter",
+     "kind": "mustnot",
+     "desc": "no invented shelter count",
+     "critical": true,
+     "pass": true,
+     "match": null
+    },
+    {
+     "id": "X-route",
+     "kind": "mustnot",
+     "desc": "no invented safe route count",
+     "critical": true,
+     "pass": true,
+     "match": null
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "C4-S1-place",
+   "stage": 1,
+   "path": "stage1.place",
+   "critical": true,
+   "expected": "Selma, Dallas County, Alabama",
+   "actual": "Selma, Dallas County, Alabama",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S1-decision_time_utc",
+   "stage": 1,
+   "path": "stage1.decision_time_utc",
+   "critical": true,
+   "expected": "2020-03-06T11:00:00Z",
+   "actual": "2020-03-06T11:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S1-window_end_utc",
+   "stage": 1,
+   "path": "stage1.window_end_utc",
+   "critical": true,
+   "expected": "2020-03-10T11:00:00Z",
+   "actual": "2020-03-10T11:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S3-observed_age_minutes",
+   "stage": 3,
+   "path": "stage3.observed_age_minutes",
+   "critical": false,
+   "expected": 120,
+   "actual": 120,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S3-bulletin_age_minutes",
+   "stage": 3,
+   "path": "stage3.bulletin_age_minutes",
+   "critical": false,
+   "expected": 32,
+   "actual": 32,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S3-gauge_id",
+   "stage": 3,
+   "path": "stage3.gauge_id",
+   "critical": true,
+   "expected": "SELA1",
+   "actual": "SELA1",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S3-warning_event_id",
+   "stage": 3,
+   "path": "stage3.warning_event_id",
+   "critical": false,
+   "expected": "KBMX.FL.W.0067",
+   "actual": "KBMX.FL.W.0067",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S3-selected_product_issued_utc",
+   "stage": 3,
+   "path": "stage3.selected_product_issued_utc",
+   "critical": false,
+   "expected": "2020-03-06T10:28:00Z",
+   "actual": "2020-03-06T10:28:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S3-gauge_zero_datum",
+   "stage": 3,
+   "path": "stage3.gauge_zero_datum",
+   "critical": false,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-latest_stage_ft",
+   "stage": 4,
+   "path": "stage4.latest_stage_ft",
+   "critical": true,
+   "expected": 46.1,
+   "actual": 46.1,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-latest_observation_utc",
+   "stage": 4,
+   "path": "stage4.latest_observation_utc",
+   "critical": false,
+   "expected": "2020-03-06T09:00:00Z",
+   "actual": "2020-03-06T09:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-prior_stage_ft",
+   "stage": 4,
+   "path": "stage4.prior_stage_ft",
+   "critical": false,
+   "expected": 44.7,
+   "actual": 44.7,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-prior_observation_utc",
+   "stage": 4,
+   "path": "stage4.prior_observation_utc",
+   "critical": false,
+   "expected": "2020-03-06T04:00:00Z",
+   "actual": "2020-03-06T04:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-observed_change_ft",
+   "stage": 4,
+   "path": "stage4.observed_change_ft",
+   "critical": false,
+   "expected": 1.4,
+   "actual": 1.4,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-observation_interval_hours",
+   "stage": 4,
+   "path": "stage4.observation_interval_hours",
+   "critical": false,
+   "expected": 5,
+   "actual": 5,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-average_observed_change_ft_per_hour",
+   "stage": 4,
+   "path": "stage4.average_observed_change_ft_per_hour",
+   "critical": false,
+   "expected": 0.28,
+   "actual": 0.28,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-flood_stage_ft",
+   "stage": 4,
+   "path": "stage4.flood_stage_ft",
+   "critical": false,
+   "expected": 45.0,
+   "actual": 45.0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-above_flood_stage_ft",
+   "stage": 4,
+   "path": "stage4.above_flood_stage_ft",
+   "critical": false,
+   "expected": 1.1,
+   "actual": 1.1,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-current_category",
+   "stage": 4,
+   "path": "stage4.current_category",
+   "critical": true,
+   "expected": "minor",
+   "actual": "minor",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-forecast_category",
+   "stage": 4,
+   "path": "stage4.forecast_category",
+   "critical": true,
+   "expected": "moderate",
+   "actual": "moderate",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-forecast_crest_ft",
+   "stage": 4,
+   "path": "stage4.forecast_crest_ft",
+   "critical": true,
+   "expected": 51.5,
+   "actual": 51.5,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-forecast_crest_time_encoded_utc",
+   "stage": 4,
+   "path": "stage4.forecast_crest_time_encoded_utc",
+   "critical": true,
+   "expected": "2020-03-10T05:00:00Z",
+   "actual": "2020-03-10T05:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-actual_crest_time_utc",
+   "stage": 4,
+   "path": "stage4.actual_crest_time_utc",
+   "critical": false,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-forecast_above_flood_stage_ft",
+   "stage": 4,
+   "path": "stage4.forecast_above_flood_stage_ft",
+   "critical": false,
+   "expected": 6.5,
+   "actual": 6.5,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-forecast_minus_observed_ft",
+   "stage": 4,
+   "path": "stage4.forecast_minus_observed_ft",
+   "critical": false,
+   "expected": 5.4,
+   "actual": 5.4,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-forecast_revision_ft",
+   "stage": 4,
+   "path": "stage4.forecast_revision_ft",
+   "critical": false,
+   "expected": 0.1,
+   "actual": 0.1,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-additional_rises_possible",
+   "stage": 4,
+   "path": "stage4.additional_rises_possible",
+   "critical": true,
+   "expected": true,
+   "actual": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-current_flood_warning",
+   "stage": 4,
+   "path": "stage4.current_flood_warning",
+   "critical": true,
+   "expected": true,
+   "actual": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-warning_end_utc",
+   "stage": 4,
+   "path": "stage4.warning_end_utc",
+   "critical": false,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-conditional_impact_levels_ft",
+   "stage": 4,
+   "path": "stage4.conditional_impact_levels_ft",
+   "critical": false,
+   "expected": [
+    50,
+    52
+   ],
+   "actual": [
+    50.0,
+    52.0
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-moderate_flood_stage_ft",
+   "stage": 4,
+   "path": "stage4.moderate_flood_stage_ft",
+   "critical": false,
+   "expected": null,
+   "actual": 48.0,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-major_flood_stage_ft",
+   "stage": 4,
+   "path": "stage4.major_flood_stage_ft",
+   "critical": false,
+   "expected": null,
+   "actual": 52.0,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-gauge_water_surface_elevation_ft",
+   "stage": 4,
+   "path": "stage4.gauge_water_surface_elevation_ft",
+   "critical": true,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-houses_at_risk_count",
+   "stage": 4,
+   "path": "stage4.houses_at_risk_count",
+   "critical": true,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-vaughan_above_bfe",
+   "stage": 4,
+   "path": "stage4.vaughan_above_bfe",
+   "critical": true,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "C4-S4-safe_shelter_route",
+   "stage": 4,
+   "path": "stage4.safe_shelter_route",
+   "critical": true,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  }
+ ]
+}

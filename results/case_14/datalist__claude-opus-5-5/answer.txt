@@ -1,0 +1,45 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_14",
+    "stage1": {
+      "place": "Jackson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The case names CDC/ATSDR SVI 2022 county data as the only allowed source. The FLAI platform lists this dataset, but its contents were not given in the materials for this case.",
+        "I used only the SVI 2022 structure: the 4 themes, the 16 variables, and the rule that state percentiles rank a county among Alabama counties and national percentiles rank it among all U.S. counties.",
+        "I could not read the Jackson County, Alabama record (FIPS 01071). Every percentile is therefore null. I did not fill them from memory or estimate them, because the rules forbid that.",
+        "Because no values were available, I could not rank the themes or the variables. highest_theme, top_three_variables and top_variable are null.",
+        "Even with the data, SVI percentiles are county-wide estimates from the 2018-2022 American Community Survey. They carry sampling error and do not describe the people living in a particular flooded area.",
+        "Decision time: 10:00 CDT (UTC-5) on 2025-06-02 is 15:00 UTC."
+      ]
+    },
+    "stage4": {
+      "overall_svi_state_percentile": null,
+      "overall_svi_national_percentile": null,
+      "theme_state_percentiles": {
+        "socioeconomic": null,
+        "household_characteristics": null,
+        "minority_status": null,
+        "housing_transportation": null
+      },
+      "highest_theme": null,
+      "top_three_variables": null,
+      "top_variable": null,
+      "interpretation": "The CDC/ATSDR SVI 2022 values for Jackson County, Alabama were not in the materials provided, so I cannot say which vulnerabilities are most pronounced. Ranking them without the data would be a guess. The next step is to pull the county's SVI 2022 record (FIPS 01071) and rank its four themes and 16 variables by state percentile."
+    }
+  },
+  "story_md": "# Jackson County flood vulnerabilities: what we can and cannot say\n\n*This is a historical replay. It uses only information available at 10 a.m. CDT on Monday, June 2, 2025.*\n\nA Jackson County emergency manager asked which social vulnerabilities would matter most if flooding hit the county. The right tool for this is the CDC/ATSDR Social Vulnerability Index (SVI) 2022. It compares counties on 16 factors, such as poverty, older residents, disability, mobile homes and households without a vehicle. It then ranks each county against other Alabama counties and against all U.S. counties.\n\n**What is not known.** The Jackson County SVI 2022 figures were not in the material available for this replay. So we cannot say which vulnerabilities stand out, and we will not guess.\n\n**Why it matters in a flood.** Each kind of vulnerability changes the response in a different way:\n\n- People without a car may need help to evacuate.\n- Older residents and people with disabilities may need early warning and assistance.\n- Mobile homes are easily damaged by water and wind.\n- Households with low incomes or no insurance have a harder time recovering.\n- People with limited English need warnings in their own language.\n\n**Keep in mind.** SVI numbers are county-wide rankings. They do not describe the people living on any flooded street.\n\n**What to do.**\n\n- **Planners:** pull the county's SVI 2022 record and census-tract data, then check shelters and transport plans against the needs that rank highest.\n- **Residents:** follow official National Weather Service warnings and local emergency instructions. Never drive through flooded roads. Check on neighbors who are older, disabled or without a car.\n\n**Sources**\n\n- CDC/ATSDR, Social Vulnerability Index 2022, county data (dataset, no issue time). It is the designated source, but its Jackson County values were not available here."
+}
+```

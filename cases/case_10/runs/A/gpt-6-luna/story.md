@@ -1,0 +1,7 @@
+This is a historical replay set at 10 a.m. CDT on June 2, 2025. The question is how many NCEI Storm Events Database records classified as Flood or Flash Flood began in Jefferson County during 2024. I cannot verify the county’s row-level records from the material available for this replay, so the total and its split by type are **not established**. The dates, most recent date, and number of distinct storm episodes are also not established. These unknowns should not be read as zero.
+
+A Storm Events record is a database entry for a reported event, classified by event type and associated with a location and time. Counting records is not the same as counting every flooded road, property, or call for help. Nor does a record count, by itself, measure the full severity or extent of flooding. To give a defensible number, the 2024 database records must be filtered to Jefferson County and the Flood and Flash Flood event types, then checked for their beginning dates and episode identifiers.
+
+For this report, the requested count and dates remain unknown rather than estimated. Before publishing a number, the planner should retrieve and retain the relevant NCEI records, verify the county and event types, and document any record-level decisions. Residents should follow local emergency-management alerts and avoid driving through floodwater; this advice does not depend on the unresolved historical count.
+
+**Source:** NOAA National Centers for Environmental Information, *Storm Events Database* (dataset; no single issue time supplied).

@@ -1,0 +1,152 @@
+======================================================================
+STAGE 1: RETRIEVING FLOOD CONTEXT DATA
+======================================================================
+
+[1.1+1.2] Analyzing query + extracting locations (parallel)...
+Processing user query: '# Case 18: Dallas County flood history and the alerts in effect
+
+**Situation.** It is 10:30 p.m. CDT on Friday, September 13, 2024. A Dallas County, Alabama planner asks: "Based on historical flood event records in Dallas County, have recent floods here been more commonly river floods or flash floods, and does that match what today's alerts suggest (river stage vs short-duration rain)?"
+
+**Rules.** This is a historical replay, not a live alert. Use only information that existed at the decision time: National Weather Service (NWS) products issued at or before it, and the NOAA NCEI Storm Events database as published by then. Recent means the years 2020-2023; a river flood is a Storm Events record of type Flood, a flash flood one of type Flash Flood, in the county. Do not use later events or present-day data. If the sources do not state a value, write `null` (not 0 and not an estimate).
+
+**Formats.** Times are ISO 8601 in UTC with "Z". Event IDs use the full VTEC form, for example `KXXX.FF.W.0001` (office, phenomenon, significance, number). Percentiles are the published 0-1 values with 4 decimals. Lists are in any order.
+
+Work in five steps. Fill the matching part of `assessment.json` (`case_id`: "case_18") at each step.
+
+## Step 1: Understand the question (`stage1`)
+- `place`: write exactly "Dallas County, Alabama"
+- `decision_time_utc`
+- `history_period`: the years counted, as `YYYY-YYYY`.
+
+## Step 2: Gather evidence (`stage2`)
+- `evidence_used`: every product or dataset you used, each as `{"issuer": ..., "product_type": ..., "issue_utc": ...}`; for a dataset give its name as `product_type` and `null` as `issue_utc` (for example `{"issuer": "CDC/ATSDR", "product_type": "SVI 2022", "issue_utc": null}`).
+
+## Step 3: Check the evidence (`stage3`)
+- `verification_notes`: list of notes: which records and products you used and any doubts about them.
+
+## Step 4: Analysis (`stage4`)
+- `flash_flood_record_count`, `flood_record_count`: Storm Events records in the county over the period.
+- `more_common`: `flash_flood`, `flood`, `equal` or `no_records`.
+- `flash_flood_warnings_in_effect`, `flood_advisories_in_effect`: event IDs in effect whose area includes the place (`[]` if none).
+- `flood_watch_in_effect` (true or false) and `flood_watch_event_id`.
+- `river_flood_warning_in_effect`: true or false (a river Flood Warning for a gauge in the county).
+- `current_threat_type`: what the alerts in effect point to: `short_duration_rain`, `river`, `both` or `none`.
+- `history_comparison`: `matches`, `differs` or `no_records`.
+- `interpretation`: two or three plain sentences.
+
+## Step 5: Public story (`story.md`, 180-350 words, plain language)
+Say that this is a historical replay. Give what the records show, what the alerts in effect show, and what people should do tonight. Say what is not known, what people should do, and list your sources with their issue times.
+
+Return `assessment.json` and `story.md`.
+
+
+Return ONE JSON object and nothing else, with two keys: "assessment_json" (the assessment.json object) and
+"story_md" (the story.md text as a string).'
+
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1106, "completion_tokens": 10}
+Locations identified by OpenAI: ['Dallas County, Alabama']
+
+--- Geocoding: Dallas County, Alabama ---
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1357, "completion_tokens": 22}
+Coordinates: Lat=32.2332138, Lng=-87.14228949999999
+Formatted Address: Dallas County, AL, USA
+
+✓ No precipitation forecast requested.
+
+
+[1.3+1.4] Retrieving DB data + KG context (parallel)...
+AS-OF MODE: cutoff 2024-09-14T03:30:00+00:00 (live forecast/NOAA calls off, no event data)
+--- Fetching contextual data for: Dallas County, Alabama (32.2332138, -87.14228949999999) ---
+Fetching timezone information...
+
+[1.4] Retrieving relevant Knowledge Graph context...
+Timezone: America/Chicago (Central Time)
+Found County: Dallas (01047)
+Fetching NOAA + DB data in parallel...
+Found 2 historical flood events (limited to 30 closest).
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 871, "completion_tokens": 17}
+  Extracted concepts: ['Flood history in Dallas County', 'Current flood alerts']
+Loaded BFE data: 13653 cross-sections
+  ⏱ All data fetched in 0.65s
+Successfully fetched all data.
+
+  Matched 4 ontology class(es): ['Warning System', 'FlashFlood', 'Flood Timing', 'Flood Event']
+  Retrieved 5 leaf node(s) (5 grounded, 0 ungrounded).
+
+✓ Successfully retrieved data for 1 location(s)
+✓ Matched 4 ontology classes
+
+======================================================================
+STAGE 2: FILTERING RELEVANT INFORMATION
+======================================================================
+
+==================================================
+INTELLIGENT CONTEXT SELECTION
+==================================================
+
+[Step 1] Analyzing query intent...
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1692, "completion_tokens": 170}
+Intent Analysis:
+  - Needs Forecast: False
+  - Needs Precip History: False
+  - Needs Flood History: True
+  - Needs SVI: False
+  - Needs River Gauges: False
+  - Needs Infrastructure: False
+  - Needs Land Cover: False
+  - Needs Elevation: False
+  - Needs BFE: False
+  - Needs Address-Level Elevation: False
+  - Needs Floodplain: False
+  - Needs Real-Time NOAA: False
+  - Needs County Info: False
+
+[Step 2] Knowledge Graph Path...
+  Concepts: ['Flood history in Dallas County', 'Current flood alerts']
+  Matched classes: ['Warning System', 'FlashFlood', 'Flood Timing', 'Flood Event']
+  Evidence leaf nodes: 5
+    - FloodTiming (parent: FloodEvent, grounded: True)
+    - FloodTiming (parent: FloodEvent, grounded: True)
+    - TrustInWarningSystems (parent: WarningSystem, grounded: True)
+    - FloodTiming (parent: FloodEvent, grounded: True)
+    - FloodTiming (parent: FloodEvent, grounded: True)
+  Graph paths:
+    - Flood history in Dallas County -> FloodEvent -> FloodTiming
+    - Flood history in Dallas County -> FloodEvent -> FloodTiming
+    - Current flood alerts -> WarningSystem -> TrustInWarningSystems
+    - Flood history in Dallas County -> FloodEvent -> FloodTiming
+    - Flood history in Dallas County -> FloodEvent -> FloodTiming
+
+--- Filtering data for: Dallas County, Alabama ---
+
+[Step 3] Filtering flood events for Dallas County, Alabama...
+  - Included 1 filtered flood events.
+  - Included knowledge graph context.
+
+==================================================
+CONTEXT SELECTION COMPLETE
+==================================================
+
+======================================================================
+STAGE 3: GENERATING ANSWER
+======================================================================
+
+[3.1] Generating natural language answer using GPT-4o...
+CALL_USAGE {"model": "gpt-5", "prompt_tokens": 11470, "completion_tokens": 4554}
+ANSWER_USAGE {"model": "gpt-5", "prompt_tokens": 11470, "completion_tokens": 4554}
+✓ Answer generated successfully.
+
+
+======================================================================
+⏱  PIPELINE TIMING BREAKDOWN
+======================================================================
+  1.1+1.2_parallel_extract                   1.09s  (3.1%)
+  1.3+1.4_parallel_db_kg                     3.10s  (8.7%)
+  2.0_context_filtering                      1.28s  (3.6%)
+  3.1_llm_answer                            30.10s  (84.6%)
+  TOTAL                                     35.58s  (100.0%)
+======================================================================
+
+======================================================================
+Database connection closed.
+======================================================================

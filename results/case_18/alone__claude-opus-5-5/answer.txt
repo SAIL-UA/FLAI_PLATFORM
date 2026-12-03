@@ -1,0 +1,38 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_18",
+    "stage1": {
+      "place": "Dallas County, Alabama",
+      "decision_time_utc": "2024-09-14T03:30:00Z",
+      "history_period": "2020-2023"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "Decision time: 10:30 p.m. CDT (UTC-5) on 2024-09-13 is 2024-09-14T03:30:00Z.",
+        "No sources were retrieved. I could not access the archived NWS products or the NOAA NCEI Storm Events database from this setting, so evidence_used is empty.",
+        "Two sources would answer the question. The first is NOAA NCEI Storm Events for Dallas County, AL (Flood and Flash Flood event types, 2020-2023), using the version published on or before 2024-09-14T03:30:00Z. The second is the NWS Birmingham, AL (KBMX) products in effect at that time: Flash Flood Warnings, Flood Advisories, Flood Watches, and river Flood Warnings for county gauges such as the Alabama River at Selma.",
+        "Mid-September 2024 overlaps the inland remnants of Hurricane Francine, so flood-related products may have been in effect. This is unverified context only. I did not use it to fill any field.",
+        "Following the case rules, every value I could not confirm is null. None is reported as 0 or false, and none is estimated. No event IDs were invented."
+      ]
+    },
+    "stage4": {
+      "flash_flood_record_count": null,
+      "flood_record_count": null,
+      "more_common": null,
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "river_flood_warning_in_effect": null,
+      "current_threat_type": null,
+      "history_comparison": null,
+      "interpretation": "I could not retrieve the 2020-2023 Storm Events records for Dallas County or the NWS Birmingham products in effect at 2024-09-14T03:30:00Z. Because of that, I cannot say whether recent floods were mostly river floods or flash floods, or whether tonight's alerts match that pattern. Every count, alert flag and event ID is left null rather than guessed."
+    }
+  },
+  "story_md": "# Dallas County flood history and tonight's alerts (historical replay)\n\n**This is a historical replay, not a live alert.** It looks back at the evening of Friday, September 13, 2024, at 10:30 p.m. CDT (03:30 UTC on September 14). It uses only what was available at that time.\n\n## What the records show\n\nThe question was whether recent floods in Dallas County, Alabama (2020 through 2023) were mostly river floods or flash floods. That answer comes from NOAA's Storm Events database. For this replay I could not get those records. I do not have a count of either type, and I will not guess one.\n\n## What the alerts show\n\nI also could not confirm which National Weather Service alerts were in effect for Dallas County at that hour. That includes flash flood warnings, flood advisories, a flood watch, and a river flood warning for a gauge such as the Alabama River at Selma. The remains of Hurricane Francine were moving through the region around then, but I could not check that against the actual alerts. So I cannot say whether the threat was short bursts of heavy rain, a rising river, both, or neither.\n\n## What is not known\n\n- How many flood and flash flood events the county recorded in 2020-2023.\n- Which alerts, if any, covered the county that night.\n- Whether tonight's threat matched the county's recent history.\n\n## What people should do tonight\n\n- Check the National Weather Service in Birmingham (weather.gov/bmx) or a weather radio for current alerts.\n- Never drive or walk through water on a road. Turn around.\n- If you live near the Alabama River or low creeks, know your way to higher ground.\n- Follow instructions from Dallas County emergency management.\n\n## Sources and issue times\n\nI retrieved no sources for this replay. Before the answer is used, these should be checked:\n\n- **NOAA NCEI Storm Events database:** Dallas County, AL, 2020-2023. Issue time: not applicable (dataset).\n- **NWS Birmingham (KBMX) alerts in effect at 2024-09-14T03:30Z:** issue times not confirmed."
+}
+```

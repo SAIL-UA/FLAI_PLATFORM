@@ -1,0 +1,28 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "The CDC/ATSDR SVI 2022 Alabama county percentile values were not available to verify in this response.",
+   "The NOAA NCEI Storm Events records for Flood and Flash Flood events beginning in 2020-2024 were not available to verify in this response. No county event counts or statewide total were calculated.",
+   "The requested association and significance cannot be determined without both county-level datasets."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": null,
+  "significant_at_0_05": null,
+  "higher_minority_counties_have_more_floods": null,
+  "top_four_counties_by_event_count": null,
+  "interpretation": "Whether Alabama counties with higher minority-status percentiles had more reported flood events cannot be determined from the evidence verified here. The county counts, correlation and significance test must be calculated from the specified historical datasets before drawing a conclusion."
+ }
+}

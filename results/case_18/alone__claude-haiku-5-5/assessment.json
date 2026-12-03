@@ -1,0 +1,33 @@
+{
+ "case_id": "case_18",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "history_period": "2020-2023"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No Storm Events query or NWS product archive was accessed in this session, so no counts, event IDs, or alert statuses are asserted. Unverified values are set to null, not 0 or [].",
+   "Decision time: 10:30 p.m. CDT on 2024-09-13 converts to 03:30 UTC on 2024-09-14 (CDT is UTC-5).",
+   "The history period is 2020-2023 as specified. Storm Events records should be counted by county FIPS 01047 (Dallas County, AL), using only event types Flood and Flash Flood, and only details published by the decision time.",
+   "A complete answer would need the NCEI Storm Events database for 2020-2023 and the NWS products in effect for Dallas County at the decision time (flash flood warnings, flood advisories, flood watches, and river flood warnings), with their VTEC event IDs and issue times. None of these were verified here.",
+   "Counts of a record type can be affected by reporting differences between river and flash flood classifications, so a count comparison alone should be read with care."
+  ]
+ },
+ "stage4": {
+  "flash_flood_record_count": null,
+  "flood_record_count": null,
+  "more_common": null,
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "river_flood_warning_in_effect": null,
+  "current_threat_type": null,
+  "history_comparison": null,
+  "interpretation": "The question cannot be answered from the materials available in this session, because no Storm Events counts or NWS alerts for Dallas County were retrieved. The comparison between historical flood types and current alerts is therefore left null rather than estimated. Checking the Storm Events database for FIPS 01047 over 2020-2023 and the NWS products in effect at 2024-09-14T03:30:00Z would fill these fields."
+ }
+}

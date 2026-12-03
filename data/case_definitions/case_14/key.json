@@ -1,0 +1,46 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage4": {
+  "overall_svi_state_percentile": 0.5909,
+  "overall_svi_national_percentile": 0.7194,
+  "theme_state_percentiles": {
+   "socioeconomic": 0.7879,
+   "household_characteristics": 0.7273,
+   "minority_status": 0.0758,
+   "housing_transportation": 0.2879
+  },
+  "highest_theme": "socioeconomic",
+  "top_three_variables": [
+   "crowd",
+   "disabl",
+   "nohsdp"
+  ],
+  "top_variable": "crowd"
+ },
+ "provenance": {
+  "state": "raw/svi2022_Alabama_county.csv",
+  "national": "raw/svi2022_SVI_2022_US_county.csv",
+  "variable_state_percentiles": {
+   "pov150": 0.6515,
+   "unemp": 0.6364,
+   "hburd": 0.5455,
+   "nohsdp": 0.7424,
+   "uninsur": 0.7121,
+   "age65": 0.7273,
+   "age17": 0.2121,
+   "disabl": 0.7879,
+   "sngpnt": 0.4394,
+   "limeng": 0.5606,
+   "minrty": 0.0758,
+   "munit": 0.303,
+   "mobile": 0.4848,
+   "crowd": 0.803,
+   "noveh": 0.2273,
+   "groupq": 0.2121
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "case_id": "case_21",
+ "stage1": {
+  "place": "Clarke County, Alabama",
+  "decision_time_utc": "2020-02-17T18:00:00Z",
+  "window_end_utc": "2020-02-20T18:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Mobile AL",
+    "product_type": "Flood Warning (KMOB.FL.W.0014)",
+    "issue_utc": "2020-02-17T16:35:00Z"
+   },
+   {
+    "issuer": "NWS Mobile AL",
+    "product_type": "Flood Warning (KMOB.FL.W.0015)",
+    "issue_utc": "2020-02-17T16:35:00Z"
+   },
+   {
+    "issuer": "NWS Mobile AL",
+    "product_type": "Hydrologic Statement (RVSMOB)",
+    "issue_utc": "2020-02-17T16:19:00Z"
+   },
+   {
+    "issuer": "NWS Mobile AL",
+    "product_type": "Area Forecast Discussion (AFDMOB)",
+    "issue_utc": "2020-02-17T12:00:00Z"
+   },
+   {
+    "issuer": "HIFLD",
+    "product_type": "Critical Infrastructure - Hospitals and Shelters",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "KMOB.FL.W.0014 is current (latest update 2020-02-17T16:35:00Z) covering the Tombigbee River near Coffeeville Dam (CLDA1).",
+   "KMOB.FL.W.0015 is current (latest update 2020-02-17T16:35:00Z) covering the Tombigbee River near Leroy (LRYA1).",
+   "RVSMOB and AFDMOB are current operational products providing supporting hydrologic and meteorological context for the decision time."
+  ]
+ },
+ "stage4": {
+  "coffeeville": {
+   "gauge_id": "CLDA1",
+   "warning_event_id": "KMOB.FL.W.0014",
+   "selected_product_issued_utc": "2020-02-17T16:35:00Z",
+   "latest_stage_ft": 42.9,
+   "latest_observation_utc": "2020-02-17T15:00:00Z",
+   "flood_stage_ft": 29.0,
+   "above_flood_stage_ft": 13.9,
+   "current_category": "moderate",
+   "forecast_category": "moderate",
+   "forecast_crest_ft": 44.7,
+   "forecast_crest_time_encoded_utc": "2020-02-20T00:00:00Z",
+   "current_flood_warning": true,
+   "warning_end_utc": null
+  },
+  "leroy": {
+   "gauge_id": "LRYA1",
+   "warning_event_id": "KMOB.FL.W.0015",
+   "selected_product_issued_utc": "2020-02-17T16:35:00Z",
+   "latest_stage_ft": 30.9,
+   "latest_observation_utc": "2020-02-17T16:00:00Z",
+   "flood_stage_ft": 24.0,
+   "above_flood_stage_ft": 6.9,
+   "current_category": "moderate",
+   "forecast_category": "moderate",
+   "forecast_crest_ft": 31.5,
+   "forecast_crest_time_encoded_utc": "2020-02-20T00:00:00Z",
+   "current_flood_warning": true,
+   "warning_end_utc": null
+  },
+  "inundation_extent_in_products": false,
+  "hospitals_in_county_count": 3,
+  "hospitals_inside_warning_areas": 0,
+  "shelters_in_county_count": 9,
+  "shelters_inside_warning_areas": 0,
+  "hospitals_at_risk_stated": false,
+  "interpretation": "Both the Coffeeville Dam and Leroy gauges on the Tombigbee River are experiencing active moderate flooding well above flood stage. While several generic shelter and hospital facility locations exist within Clarke County, none are explicitly stated to be inside the active river warning polygons or directly reported at risk by NWS products."
+ }
+}

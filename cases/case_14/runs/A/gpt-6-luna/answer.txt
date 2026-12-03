@@ -1,0 +1,40 @@
+{
+  "assessment_json": {
+    "case_id": "case_14",
+    "stage1": {
+      "place": "Jackson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The CDC/ATSDR SVI 2022 county dataset is the specified evidence source. Its release date or issue time is not stated here.",
+        "I could not verify the Jackson County record or its published percentile values from the evidence available for this replay. The requested values are therefore null rather than estimates.",
+        "No conclusion about which theme or variables rank highest is supportable without the county record."
+      ]
+    },
+    "stage4": {
+      "overall_svi_state_percentile": null,
+      "overall_svi_national_percentile": null,
+      "theme_state_percentiles": {
+        "socioeconomic": null,
+        "household_characteristics": null,
+        "minority_status": null,
+        "housing_transportation": null
+      },
+      "highest_theme": null,
+      "top_three_variables": null,
+      "top_variable": null,
+      "interpretation": "The verified evidence available here does not establish Jackson County’s overall or theme percentiles. It also does not support identifying the county’s highest-ranked SVI variables, so no specific vulnerability can be ranked as most pronounced."
+    }
+  },
+  "story_md": "This is a historical replay of the question asked at 10 a.m. CDT on June 2, 2025. It uses only the CDC/ATSDR Social Vulnerability Index (SVI) 2022 county dataset as the specified evidence source; no later events or present-day data are used.\n\nI could not verify Jackson County’s county-level record or the published percentile values from the evidence available for this replay. For that reason, I cannot responsibly name a most pronounced vulnerability or claim that any SVI theme or variable ranks highest. The values are left unknown rather than estimated. The SVI measures social conditions that can affect how people prepare for, respond to, and recover from hazards. For example, transportation barriers can make evacuation harder, while disability or limited household resources can make it harder to get assistance. Those are general examples, not verified findings about Jackson County.\n\nEven with verified county results, these would be county-wide rankings—not a description of every resident, nor a measure of conditions at a particular flooded street. The dataset alone also cannot show which roads, homes, facilities, or people would be affected by a specific flood. Residents should follow official local emergency alerts, avoid flooded roads, and use local evacuation and assistance guidance. Emergency planners should pair verified SVI results with current flood maps, local infrastructure information, and neighborhood-level knowledge.\n\n**Source:** CDC/ATSDR, *Social Vulnerability Index 2022 county dataset*; issue time not stated (null)."
+}

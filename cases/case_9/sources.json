@@ -1,0 +1,42 @@
+{
+ "cutoff_utc": "2023-06-19T18:45:00Z",
+ "required": [
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFS",
+   "issue_utc": "2023-06-19T18:14:00Z",
+   "product_id": "202306191814-KMOB-WGUS74-FFSMOB",
+   "why": "KMOB.FF.W.0025: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFA",
+   "issue_utc": "2023-06-19T11:49:00Z",
+   "product_id": "202306191149-KMOB-WGUS64-FFAMOB",
+   "why": "KMOB.FA.A.0004: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFW",
+   "issue_utc": "2023-06-19T17:23:00Z",
+   "product_id": "202306191723-KMOB-WGUS54-FFWMOB",
+   "why": "KMOB.FF.W.0025 first issuance"
+  },
+  {
+   "issuer": "CDC/ATSDR",
+   "product_type": "SVI",
+   "issue_utc": null,
+   "edition": 2022,
+   "why": "county estimates and national ranks"
+  }
+ ],
+ "optional": [
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FLS",
+   "issue_utc": "2023-06-18T18:36:00Z",
+   "product_id": "202306181836-KMOB-WGUS84-FLSMOB",
+   "why": "KMOB.FA.Y.0077 ended in the 24 h before the cutoff"
+  }
+ ]
+}

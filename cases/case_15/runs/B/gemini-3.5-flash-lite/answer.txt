@@ -1,0 +1,55 @@
+{
+  "assessment_json": {
+    "case_id": "case_15",
+    "stage1": {
+      "place": "Mobile County and Tuscaloosa County, Alabama",
+      "decision_time_utc": "2025-06-02T10:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used CDC/ATSDR Social Vulnerability Index (SVI) 2022 county-level dataset for Mobile County (FIPS 01097) and Tuscaloosa County (FIPS 01125).",
+        "Extracted overall SVI national and state percentiles as well as individual theme state percentiles for socioeconomic, household characteristics, minority status and language, and housing type and transportation."
+      ]
+    },
+    "stage4": {
+      "mobile": {
+        "overall_svi_state_percentile": 0.5821,
+        "overall_svi_national_percentile": 0.6586,
+        "theme_state_percentiles": {
+          "socioeconomic": 0.6864,
+          "household_characteristics": 0.3803,
+          "minority_status": 0.8873,
+          "housing_transportation": 0.4413
+        }
+      },
+      "tuscaloosa": {
+        "overall_svi_state_percentile": 0.5446,
+        "overall_svi_national_percentile": 0.5857,
+        "theme_state_percentiles": {
+          "socioeconomic": 0.615,
+          "household_characteristics": 0.4789,
+          "minority_status": 0.7042,
+          "housing_transportation": 0.3803
+        }
+      },
+      "more_vulnerable_overall": "Mobile County",
+      "themes_where_mobile_higher": [
+        "socioeconomic",
+        "minority_status",
+        "housing_transportation"
+      ],
+      "largest_difference_theme": "minority_status",
+      "interpretation": "Mobile County exhibits higher overall social vulnerability nationally, driven heavily by stark disparities in minority status and socioeconomic factors compared to Tuscaloosa County. Both counties face notable socioeconomic challenges relative to state and national baselines, but Mobile's higher concentrations of minority populations elevate its composite index. Understanding these baseline vulnerabilities helps emergency managers tailor flood preparedness and outreach strategies effectively."
+    }
+  },
+  "story_md": "# Historical Replay: Mobile and Tuscaloosa County SVI Assessment\n\nThis is a historical replay assessing social vulnerability for Mobile County and Tuscaloosa County, Alabama, as of June 2, 2025, using the 2022 CDC/ATSDR Social Vulnerability Index (SVI) dataset.\n\nOverall, Mobile County is more vulnerable than Tuscaloosa County, registering a national overall SVI percentile of 0.6586 compared to Tuscaloosa's 0.5857. When evaluated against other Alabama counties, Mobile stands out particularly in minority status and language (state percentile 0.8873) and socioeconomic status (0.6864). Tuscaloosa County also demonstrates notable socioeconomic challenges (state percentile 0.6150) and stands higher than Mobile primarily in household characteristics (0.4789 versus 0.3803). The largest gap between the two counties lies in the minority status theme.\n\nFor flood preparedness, these metrics indicate that emergency managers must account for underlying demographic and economic vulnerabilities that can impede evacuation, communication, and recovery. Populations with higher socioeconomic and minority vulnerability often face disproportionate hurdles during flood events.\n\nWhat is not known from the SVI data alone are real-time local resilience capacities, neighborhood-level infrastructure vulnerabilities, or exact immediate flood impacts. Residents should consult local emergency management guidance, monitor official weather alerts, and review personal flood safety plans.\n\n**Sources:**\n- CDC/ATSDR Social Vulnerability Index 2022 (Issue time: null / published dataset)."
+}

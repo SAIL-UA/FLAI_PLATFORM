@@ -1,0 +1,41 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time: 10:00 CDT (UTC-5) on 2025-06-02 is 2025-06-02T15:00:00Z.",
+   "The only allowed source is the CDC/ATSDR SVI 2022 county data. The Jackson County record (FIPS 01071) was not supplied with this case, so no published percentile could be read or checked.",
+   "The case rules say to write null when the sources do not state a value. All percentiles, the highest theme and the variable rankings are therefore null. I did not estimate them or fill them from memory.",
+   "To complete the record, the needed values are in the SVI 2022 Alabama county file: overall state percentile RPL_THEMES; theme state percentiles RPL_THEME1 (socioeconomic), RPL_THEME2 (household characteristics), RPL_THEME3 (minority status) and RPL_THEME4 (housing type/transportation); variable state percentiles EPL_POV150, EPL_UNEMP, EPL_HBURD, EPL_NOHSDP, EPL_UNINSUR, EPL_AGE65, EPL_AGE17, EPL_DISABL, EPL_SNGPNT, EPL_LIMENG, EPL_MINRTY, EPL_MUNIT, EPL_MOBILE, EPL_CROWD, EPL_NOVEH and EPL_GROUPQ.",
+   "The national percentile is RPL_THEMES in the SVI 2022 US county file. It must not be mixed with the state-file value.",
+   "The state file ranks Jackson County among Alabama's 67 counties. The rankings are county-wide, based on ACS 2018-2022 5-year estimates, and do not describe conditions in any particular flooded area.",
+   "SVI 2022 is a static dataset, so it has no issue time (null). No later events or present-day data were used."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": null,
+  "overall_svi_national_percentile": null,
+  "theme_state_percentiles": {
+   "socioeconomic": null,
+   "household_characteristics": null,
+   "minority_status": null,
+   "housing_transportation": null
+  },
+  "highest_theme": null,
+  "top_three_variables": null,
+  "top_variable": null,
+  "interpretation": "The SVI 2022 values for Jackson County, Alabama were not available in the provided sources, so I cannot say which vulnerabilities are most pronounced without guessing. Once the Alabama county file is checked, the theme and variable with the highest state percentiles should guide flood preparation. For example, a high mobile-home, no-vehicle, age-65+ or disability percentile would point to residents who need earlier warnings, help with transport or accessible shelters."
+ }
+}

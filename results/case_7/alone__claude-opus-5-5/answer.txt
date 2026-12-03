@@ -1,0 +1,63 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_7",
+    "stage1": {
+      "place": "Demopolis, Marengo County, Alabama",
+      "decision_time_utc": "2019-03-06T16:00:00Z",
+      "window_end_utc": null
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS product text was provided with this case. I could not retrieve archived products issued at or before 2019-03-06T16:00:00Z, such as the Flood Warning or Flood Statement for the Tombigbee River at Demopolis. No product could be checked as current, replaced, or about another gauge.",
+        "Decision time: 10:00 a.m. CST is UTC-6, so the decision time is 2019-03-06T16:00:00Z.",
+        "Office: Marengo County is in the NWS Birmingham (KBMX) forecast area, so river flood products for Demopolis would come from KBMX. The event tracking number (ETN) cannot be confirmed without the product, so warning_event_id is null.",
+        "Gauge ID: the NWS location identifier for the Tombigbee River at Demopolis Lock and Dam is believed to be DEMA1. It is not confirmed from a product in this case, so it is not used to derive any value.",
+        "All stage, timing, category, crest, impact and warning-end fields are null. The rules say not to estimate unstated values, and no product text was available to state them.",
+        "The question says the river is 'going down', but that wording is not NWS evidence, so river_trend and crest_already_occurred are left null."
+      ],
+      "gauge_id": null,
+      "warning_event_id": null,
+      "selected_product_issued_utc": null,
+      "bulletin_age_minutes": null,
+      "observed_age_minutes": null
+    },
+    "stage4": {
+      "latest_stage_ft": null,
+      "latest_observation_utc": null,
+      "prior_stage_ft": null,
+      "prior_observation_utc": null,
+      "observed_change_ft": null,
+      "observation_interval_hours": null,
+      "average_observed_change_ft_per_hour": null,
+      "river_trend": null,
+      "flood_stage_ft": null,
+      "above_flood_stage_ft": null,
+      "current_category": null,
+      "previous_product_category": null,
+      "forecast_category": null,
+      "crest_already_occurred": null,
+      "crest_time_encoded_utc": null,
+      "crest_stage_ft": null,
+      "forecast_crest_ft": null,
+      "fall_below_flood_stage_encoded_utc": null,
+      "previous_fall_below_encoded_utc": null,
+      "fall_below_revision_minutes": null,
+      "hours_until_fall_below": null,
+      "current_flood_warning": null,
+      "warning_end_utc": null,
+      "warning_minutes_remaining": null,
+      "conditional_impact_levels_ft": [],
+      "stage_below_lowest_impact_level_ft": null,
+      "moderate_flood_stage_ft": null,
+      "gauge_water_surface_elevation_ft": null,
+      "cabins_flooded_count": null,
+      "interpretation": "No NWS product text issued at or before 10 a.m. CST on March 6, 2019 was available for this replay. The current stage, trend, flood category, fall-below-flood-stage time and warning end time cannot be stated. These values must come from the latest NWS Birmingham Flood Warning or Flood Statement for the Tombigbee River at Demopolis before any answer is given to the public."
+    }
+  },
+  "story_md": "# Tombigbee River at Demopolis: Historical Replay (March 6, 2019, 10 a.m. CST)\n\n**This is a historical replay, not a live alert.** It looks back at what could be said at 10 a.m. CST on Wednesday, March 6, 2019, using only National Weather Service (NWS) information issued by that time.\n\n## What we can say\n\nThe NWS office in Birmingham issues river flood products for the Tombigbee River at Demopolis. For this replay, we did not have the text of those products. We do not invent numbers, so we cannot report any of the following:\n\n- the river's current height (stage), or whether it is rising or falling;\n- how far it is above flood stage, or its flood category (minor, moderate or major);\n- whether the crest has already passed;\n- when the river is expected to drop below flood stage;\n- when the flood warning is scheduled to end.\n\n## What is not known about the riverside cabins\n\nNWS impact statements usually list the river heights at which specific places, such as riverside cabins, begin to flood. Without the product text, we cannot say which heights matter for the cabins or whether they are still under water. We also cannot say how many cabins are affected.\n\n## What people should do\n\n- Check the latest NWS Birmingham Flood Warning or Flood Statement for the Tombigbee River at Demopolis, and the river gauge page on the NWS website.\n- Do not drive or walk through flooded roads. Turn around, don't drown.\n- Cabin owners should not return to low-lying riverside property until local officials say it is safe.\n- Follow Marengo County Emergency Management for local updates.\n\n## Sources\n\nNo NWS products could be retrieved for this replay. The products to consult are the NWS Birmingham (KBMX) Flood Warning and Flood Statements for the Tombigbee River at Demopolis issued at or before 2019-03-06T16:00Z (10 a.m. CST)."
+}
+```

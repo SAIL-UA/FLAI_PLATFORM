@@ -1,0 +1,49 @@
+{
+ "case_id": "case_15",
+ "stage1": {
+  "place": "Mobile County and Tuscaloosa County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The relevant county records are Mobile County (FIPS 01097) and Tuscaloosa County (FIPS 01125) in the CDC/ATSDR SVI 2022 county dataset.",
+   "I could not verify the published percentile values for either county from the evidence available for this response. I therefore leave those values null rather than estimate or present unverified values.",
+   "Because the county percentiles could not be verified, the overall comparison and theme comparisons cannot be stated reliably."
+  ]
+ },
+ "stage4": {
+  "mobile": {
+   "overall_svi_state_percentile": null,
+   "overall_svi_national_percentile": null,
+   "theme_state_percentiles": {
+    "socioeconomic": null,
+    "household_characteristics": null,
+    "minority_status": null,
+    "housing_transportation": null
+   }
+  },
+  "tuscaloosa": {
+   "overall_svi_state_percentile": null,
+   "overall_svi_national_percentile": null,
+   "theme_state_percentiles": {
+    "socioeconomic": null,
+    "household_characteristics": null,
+    "minority_status": null,
+    "housing_transportation": null
+   }
+  },
+  "more_vulnerable_overall": null,
+  "themes_where_mobile_higher": null,
+  "largest_difference_theme": null,
+  "interpretation": "The verified county percentile values are unavailable here, so I cannot determine which county is more vulnerable overall or compare their themes. Any ranking or theme difference without those published values would be an estimate."
+ }
+}

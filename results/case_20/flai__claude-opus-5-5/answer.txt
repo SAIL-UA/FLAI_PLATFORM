@@ -1,0 +1,65 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_20",
+    "stage1": {
+      "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+      "decision_time_utc": "2020-02-11T16:00:00Z",
+      "window_end_utc": "2020-02-14T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {"issuer": "NWS Birmingham (KBMX)", "product_type": "Flood Statement (KBMX.FL.W.0036, Black Warrior River at Oliver Lock and Dam, TODA1)", "issue_utc": "2020-02-11T15:51:00Z"},
+        {"issuer": "NWS Birmingham (KBMX)", "product_type": "Flood Warning (KBMX.FL.W.0036, EXT, prior product for TODA1)", "issue_utc": "2020-02-11T09:37:00Z"},
+        {"issuer": "NWS Birmingham (KBMX)", "product_type": "Flood Statement (KBMX.FL.W.0035, Black Warrior River at Holt Lock and Dam, TCLA1)", "issue_utc": "2020-02-11T15:51:00Z"},
+        {"issuer": "NWS", "product_type": "River forecast (TODA1 crest 136.9 ft; flood categories)", "issue_utc": "2020-02-11T15:30:00Z"},
+        {"issuer": "NWS Birmingham (KBMX)", "product_type": "Hydrologic Statement (RVSBMX daily river forecast)", "issue_utc": "2020-02-11T15:33:00Z"},
+        {"issuer": "NWS Birmingham (KBMX)", "product_type": "Area Forecast Discussion", "issue_utc": "2020-02-11T11:51:00Z"},
+        {"issuer": "NWS Birmingham (KBMX)", "product_type": "Flood Watch cancellation (KBMX.FF.A.0003)", "issue_utc": "2020-02-11T15:36:00Z"},
+        {"issuer": "USGS", "product_type": "Elevation data (address-level and Tuscaloosa County terrain statistics)", "issue_utc": null}
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "KBMX.FL.W.0036 Flood Statement issued 2020-02-11T15:51Z (EXT) for TODA1, Black Warrior River at Oliver Lock and Dam: CURRENT. It is the newest product for the requested forecast point and was issued 9 minutes before the decision time. The warning is in effect until 2020-02-14T20:18Z.",
+        "KBMX.FL.W.0036 Flood Warning issued 2020-02-11T09:37Z: REPLACED by the 15:51Z statement. It is used only for the prior observation (130.4 ft at 08:30Z). Its crest of 138.0 ft at 2020-02-12T18:00Z was lowered to 136.9 ft at 2020-02-12T12:00Z.",
+        "Earlier TODA1 products issued 2020-02-09T16:59Z, 2020-02-10T03:30Z, 2020-02-10T14:24Z and 2020-02-11T02:36Z: REPLACED. Their crests ranged from 137.7 to 137.9 ft.",
+        "KBMX.FL.W.0035 Flood Statement issued 2020-02-11T15:51Z: CURRENT, but it covers ANOTHER GAUGE. TCLA1 is Holt Lock and Dam, upstream (142.1 ft observed, crest near 144 ft, flood stage 140 ft). It was not used for the Oliver answer.",
+        "HY.S statements for BLDA1 (Bankhead Lock and Dam) and CRDA1 (Mulberry Fork at Cordova), issued 2020-02-10T14:24Z: ANOTHER GAUGE, and 1536 minutes old. Not used.",
+        "KBMX.FL.W.0034 for SAYA1 (Locust Fork at Sayre): ANOTHER GAUGE, and not yet in effect at the decision time (starts 2020-02-11T17:07Z). Not used.",
+        "River forecast issued 15:30Z and Hydrologic Statement issued 15:33Z: CONSISTENT with the 15:51Z statement. Both give a TODA1 crest of 136.9 ft. The RVS shows 132.1 ft observed at 7 AM, then 136.9 ft (02/12), 134.1 ft (02/13) and 128.2 ft (02/14), so the river is below the 129 ft flood stage by 02/14 7 AM.",
+        "Ended products are NOT current: KBMX.FF.W.0008 expired 2020-02-11T15:15Z; KBMX.FA.W.0015 expired 12:15Z; KBMX.FA.W.0012 expired 06:15Z; KBMX.FF.W.0004 expired 2020-02-11T00:15Z; KBMX.FA.Y.0031 expired 2020-02-10T22:00Z. Flash Flood Watch KBMX.FF.A.0003 was cancelled at 15:36Z, and Flood Watch KBMX.FA.A.0002 was cancelled 2020-02-10T09:40Z.",
+        "The gauge datum for TODA1 is not stated in any provided NWS product or USGS record (river_gauges is empty). The stage therefore cannot be converted to an elevation above sea level from these sources."
+      ],
+      "gauge_id": "TODA1",
+      "warning_event_id": "KBMX.FL.W.0036",
+      "selected_product_issued_utc": "2020-02-11T15:51:00Z",
+      "bulletin_age_minutes": 9,
+      "observed_age_minutes": 90
+    },
+    "stage4": {
+      "latest_stage_ft": 133.5,
+      "latest_observation_utc": "2020-02-11T14:30:00Z",
+      "prior_stage_ft": 130.4,
+      "prior_observation_utc": "2020-02-11T08:30:00Z",
+      "observed_change_ft": 3.1,
+      "flood_stage_ft": 129.0,
+      "above_flood_stage_ft": 4.5,
+      "current_category": "minor",
+      "forecast_category": "minor",
+      "forecast_crest_ft": 136.9,
+      "forecast_crest_time_encoded_utc": "2020-02-12T12:00:00Z",
+      "fall_below_flood_stage_encoded_utc": "2020-02-14T08:18:00Z",
+      "current_flood_warning": true,
+      "warning_end_utc": "2020-02-14T20:18:00Z",
+      "conditional_impact_levels_ft": [135.0],
+      "gauge_datum_ft": null,
+      "gauge_datum_vertical": null,
+      "forecast_crest_elevation_ft": null,
+      "lowest_point_above_crest": false,
+      "interpretation": "At 8:30 AM CST the Black Warrior River at Oliver Lock and Dam (TODA1) was at 133.5 ft. That is 4.5 ft above the 129 ft flood stage and up 3.1 ft in six hours (133.5 - 130.4). NWS forecast a minor-flood crest near 136.9 ft around 6 AM CST Wednesday (2020-02-12T12:00Z), above the 135 ft level at which camphouses and some residences southwest of Tuscaloosa become cut off. The gauge datum is not given in the sources, so the crest cannot be stated as an elevation. Even so, Tuscaloosa's lowest ground is the Black Warrior riverbank, which is already flooded at the current stage, so the lowest point is not above the projected crest."
+    }
+  },
+  "story_md": "Tuscaloosa belongs to Timezone: America/Chicago (Central Time)\n\n**Historical replay, not a live alert.** This looks back at 10:00 a.m. CST on Tuesday, February 11, 2020.\n\nThe Black Warrior River at Oliver Lock and Dam (gauge TODA1) was in flood:\n- At 8:30 a.m. the stage was 133.5 feet. That is 4.5 feet above the 129-foot flood stage and 3.1 feet higher than at 2:30 a.m.\n- The National Weather Service forecast a crest near 136.9 feet around 6 a.m. Wednesday. This is minor flooding.\n- The river was expected to fall below flood stage early Friday.\n- The Flood Warning ran until Friday afternoon, or until cancelled.\n\n**What a stage means.** A stage is the water height on the gauge, measured from the gauge's own zero point. To turn it into an elevation above sea level, you add that zero point (the gauge datum). Our sources did not state the datum, so we cannot give the crest as an exact elevation.\n\n**Is Tuscaloosa's lowest point above the crest? No.** The lowest ground in the city is the river's edge. The river was already above flood stage, so that low land was underwater and will remain below the crest. The Weather Service says that at 135 feet, numerous camphouses and some permanent residences southwest of Tuscaloosa become cut off. The forecast crest is higher than that.\n\n**What is not known:**\n- The gauge datum.\n- The exact lowest elevation within city limits.\n- Which streets flood at the crest.\n\nA stage is a reading at the dam, not the water depth at your home.\n\n**What to do.** If you live or camp in low areas along the river, especially southwest of Tuscaloosa:\n- Move vehicles and belongings to higher ground now.\n- Be ready to leave before roads are cut off.\n- Never drive through flooded roads: Turn Around, Don't Drown.\n- Follow local officials and Weather Service updates.\n\n**Sources:**\n- NWS Birmingham Flood Statement, 2020-02-11T15:51Z\n- NWS Flood Warning, 2020-02-11T09:37Z\n- NWS river forecast, 2020-02-11T15:30Z\n- NWS Hydrologic Statement, 2020-02-11T15:33Z\n- NWS Area Forecast Discussion, 2020-02-11T11:51Z\n- USGS elevation data (no issue time)"
+}
+```

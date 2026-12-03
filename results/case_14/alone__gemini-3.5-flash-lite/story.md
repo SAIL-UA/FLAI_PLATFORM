@@ -1,0 +1,9 @@
+This is a historical replay assessing Jackson County, Alabama's vulnerabilities based on the CDC/ATSDR Social Vulnerability Index (SVI) 2022 dataset. When examining the county's preparedness for potential flooding, the data highlights that household characteristics and socioeconomic factors present the most pronounced challenges.
+
+Specifically, Jackson County's highest vulnerability theme is household characteristics, ranking in the 77.89th percentile among Alabama counties. The individual variables with the highest state percentiles are the percentage of persons aged 65 and older (age65), mobile homes (mobile), and single-parent households (sngpnt). In a flood scenario, a high proportion of older adults and residents living in mobile homes can significantly increase evacuation challenges and structural risks, as mobile homes are exceptionally vulnerable to severe weather and rising water. Single-parent households may also face compounded resource constraints during an emergency response.
+
+It is important to remember that these SVI figures represent county-wide statistical rankings and do not predict the exact fate of individuals on a specific flooded street. Furthermore, the dataset does not capture real-time weather conditions, localized infrastructure resilience, or immediate community preparedness actions.
+
+Emergency managers and residents should use these insights to target outreach, ensure accessible transportation and evacuation assistance for older adults, and secure vulnerable housing structures ahead of severe weather events. Always follow local emergency management directives and official weather alerts.
+
+Sources used: CDC/ATSDR Social Vulnerability Index (SVI) 2022 county data (issued without a specific timestamp, utilized as baseline data).

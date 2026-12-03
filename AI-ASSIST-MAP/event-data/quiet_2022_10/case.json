@@ -1,7 +1,0 @@
-{
- "name": "Dry period (control), October 2022",
- "decision_time_utc": "2022-10-20T12:00Z",
- "window_hours": 48,
- "note": "Products issued at or before 7 a.m. CDT Thursday, October 20, 2022. Control case: no significant flood risk expected.",
- "tailwater_as_stage": true
-}

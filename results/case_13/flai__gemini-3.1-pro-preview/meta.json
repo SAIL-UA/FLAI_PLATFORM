@@ -1,0 +1,22 @@
+{
+ "case": "case_13",
+ "setup": "flai",
+ "model": "gemini-3.1-pro-preview",
+ "seconds": 55.1,
+ "prompt_tokens": 9948,
+ "completion_tokens": 7869,
+ "answer_cost_usd": 0.11432,
+ "flai_helpers": {
+  "calls": 5,
+  "prompt_tokens": 6032,
+  "completion_tokens": 248,
+  "cost_usd": 0.01756
+ },
+ "provider": "gemini",
+ "cost_usd": 0.13188,
+ "parsed": true,
+ "database": "flai_map_clean",
+ "as_of": "2025-06-02T15:00:00Z",
+ "started": "2026-12-03T05:45:16Z",
+ "at": "2026-12-03T05:46:11Z"
+}

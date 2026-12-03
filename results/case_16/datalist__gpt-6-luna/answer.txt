@@ -1,0 +1,46 @@
+{
+  "assessment_json": {
+    "case_id": "case_16",
+    "stage1": {
+      "place": "Marshall County, Alabama",
+      "decision_time_utc": "2025-04-06T11:15:00Z",
+      "window_end_utc": null
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The supplied material identifies the NWS and SVI datasets available in FLAI, but does not include the text of any NWS product issued by the decision time or the SVI county data values.",
+        "Without the NWS products, I cannot verify warning or watch event IDs, affected coverage, or scheduled expiration. These are left unknown rather than treated as no warning.",
+        "SVI 2022 uses ACS 2018-2022 estimates. The supplied material does not state Marshall County's limited-English count, margin of error, percentage, or percentiles; these are left null rather than estimated."
+      ]
+    },
+    "stage4": {
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "warning_expires_utc": null,
+      "county_fully_in_warning": null,
+      "svi": {
+        "svi_data_year": 2022,
+        "acs_period": "2018-2022",
+        "limited_english_people": null,
+        "limited_english_people_moe": null,
+        "limited_english_percent": null,
+        "limited_english_moe_percentage_points": null,
+        "limited_english_state_percentile": null,
+        "limited_english_national_percentile": null
+      },
+      "interpretation": "The available information is not enough to determine whether Marshall County was under a flash flood warning at 6:15 a.m. CDT or how long one ran. It also does not provide the county's SVI limited-English figures. The warning status and the requested share and count therefore remain unknown; they should not be inferred as zero."
+    }
+  },
+  "story_md": "This is a historical replay for 6:15 a.m. CDT on April 6, 2025 (11:15 UTC), not a live alert. The information supplied for this replay lists the NWS and CDC/ATSDR datasets held by FLAI, but does not include the actual NWS warning products or the county-level SVI data.\n\nBecause the warning text is unavailable here, I cannot verify whether a Flash Flood Warning covered Marshall County at that time, its event ID, or its scheduled end. I also cannot give a reliable warning duration. The county's limited-English share and count, including their uncertainty, are not stated in the supplied material. SVI 2022 is based on ACS 2018-2022 data, but that period alone does not establish Marshall County's value. No percentage or count should be guessed, and missing information should not be read as zero.\n\nThis leaves an important practical question unanswered: how many people in the warned area might need translated alerts. Emergency managers should check the archived NWS products for the decision time and the CDC/ATSDR SVI 2022 county file before using a number for outreach planning. In an actual flood threat, follow official NWS and local emergency-management instructions promptly; use accessible, translated communication where available, and do not wait for a translated message before taking protective action.\n\nSources: CDC/ATSDR, SVI 2022 (dataset; no issue time). NWS warning products: the available source inventory names the product collection but provides no individual product or issue time to cite."
+}

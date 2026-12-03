@@ -1,0 +1,68 @@
+{
+  "assessment_json": {
+    "case_id": "case_8",
+    "stage1": {
+      "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+      "decision_time_utc": "2025-04-06T13:45:00Z",
+      "window_end_utc": "2025-04-06T19:45:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": []
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "unknown",
+      "flash_flood_emergency_in_effect": false,
+      "flash_flood_warnings_in_effect": [],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": false,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": "none",
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": "unknown",
+      "governing_initial_report_source": "unknown",
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "monitor_for_updates",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "interpretation": "This is a historical replay. At 13:45Z, we could not confirm whether a Flash Flood Warning covered Tuscaloosa. Treat conditions cautiously given several days of heavy rain and monitor official updates."
+    }
+  },
+  "story_md": "Historical replay: As of Sunday, April 6, 2025 at 8:45 a.m. CDT (13:45Z), for Tuscaloosa, Tuscaloosa County, Alabama.\n\nStatus now: We could not confirm from available records in this replay whether a National Weather Service Flash Flood Warning was in effect for the City of Tuscaloosa at this exact time. With several days of heavy rain ongoing, conditions can change quickly, and localized flooding can occur even without a formal warning.\n\nPlanning window: Because no governing alert could be confirmed, we are using a planning window through 1:45 p.m. CDT (18:45Z–19:45Z). Continue to check for updates from NWS Birmingham during the morning.\n\nRain figures: No official rainfall totals, radar estimates, or additional rainfall projections were available within this replay’s dataset at decision time. That means we cannot state how much has already fallen or how much additional rain is expected over the next few hours.\n\nWhat to tell people this morning:\n- Be ready for rapid rises of creeks, ditches, and poor-drainage areas after several days of rain.\n- Never drive through flooded roads: Turn Around, Don’t Drown. Just a few inches of moving water can sweep a vehicle away.\n- Do not bypass barricades. Avoid low-water crossings and underpasses prone to ponding.\n- If you live in a low-lying or flood-prone spot, move vehicles to higher ground and keep a go-bag, phone, and medications accessible.\n- Keep children away from drainage areas, culverts, and swollen streams.\n- Monitor NOAA Weather Radio, NWS Birmingham (weather.gov/bmx), and local media for any Flash Flood Warnings or Flood Advisories that may be issued. If a Flash Flood Warning or Emergency is issued for your location, move to higher ground immediately.\n- Report significant flooding to local authorities and NWS when it is safe to do so.\n\nSources used in this replay: No specific NWS products could be retrieved within the replay dataset at or before 13:45Z; therefore, alert status is not confirmed here. For operational use, consult NWS Birmingham’s latest warnings and statements."
+}

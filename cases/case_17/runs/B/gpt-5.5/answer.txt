@@ -1,0 +1,33 @@
+{
+  "assessment_json": {
+    "case_id": "case_17",
+    "stage1": {
+      "place": "University of Alabama, Tuscaloosa, Alabama",
+      "decision_time_utc": "2025-04-06T13:45:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "I do not have access in this chat to the FLAI archive contents, NWS text-product records, VTEC polygons, or the HIFLD shelter-facility table needed to verify this historical replay.",
+        "The prompt lists the datasets that exist, but it does not provide the actual NWS products issued at or before 2025-04-06T13:45:00Z or the HIFLD shelter rows, coordinates, capacities, open-status fields, or 100-year-floodplain flags.",
+        "Because the required source values are not present in the prompt and I cannot retrieve live or archived data from here, alert event IDs, shelter counts, distances, capacities, and open-shelter confirmations cannot be determined without risking fabrication."
+      ]
+    },
+    "stage4": {
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "shelters_within_5km_count": null,
+      "nearest_shelter_km": null,
+      "listed_capacity_within_5km": null,
+      "listed_open_within_5km": null,
+      "within_5km_in_100yr_floodplain": null,
+      "confirmed_open_shelters": null,
+      "interpretation": "This historical replay cannot be completed from the information supplied in the prompt alone. The required NWS products and HIFLD shelter records must be checked as they existed by 2025-04-06T13:45:00Z before giving alert IDs or shelter locations."
+    }
+  },
+  "story_md": "This is a historical replay for 8:45 a.m. CDT on Sunday, April 6, 2025, at the University of Alabama Quad in Tuscaloosa. I cannot verify the flood-alert status or the nearby listed shelters from the materials provided here, because the actual NWS products and HIFLD shelter records are not included in the prompt and I do not have access to retrieve the FLAI archive from this chat.\n\nThe values that would need to be checked are the Birmingham NWS flood products issued at or before 2025-04-06T13:45:00Z, including any Flash Flood Warning, Flood Advisory, and Flood Watch VTEC records whose polygons included 33.2106 N, 87.5461 W. The shelter answer would need the HIFLD national shelter facility list rows near that point, including facility names, coordinates, evacuation capacities, open-status fields, and 100-year-floodplain flags.\n\nBecause those records are not available here, I cannot truthfully name the nearest listed shelters, total their listed capacity, or say whether any were officially open. A listed facility is not an open public shelter unless emergency officials announce it. For a real event, people should follow University of Alabama alerts, Tuscaloosa County EMA, local officials, and current NWS warnings, and avoid flooded roads.\n\nSources actually available in this response: none with verifiable issue times. Required sources: NWS Birmingham products issued at or before 2025-04-06T13:45:00Z and the HIFLD national shelter facility list."
+}

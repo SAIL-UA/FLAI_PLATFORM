@@ -1,0 +1,68 @@
+{
+  "assessment_json": {
+    "case_id": "case_3",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2021-10-07T01:30:00Z",
+      "window_end_utc": "2021-10-07T03:30:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": []
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "no_warning",
+      "flash_flood_emergency_in_effect": false,
+      "flash_flood_warnings_in_effect": [],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": false,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": "none",
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "monitor_for_updates",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "interpretation": "At the decision time of 8:30 p.m. CDT on Wednesday, October 6, 2021, Jefferson County, Alabama, is not under any active National Weather Service Flash Flood Warnings, Flood Advisories, or Flood Watches. Consequently, there is no governing alert in effect for the county, and standard situational monitoring is advised."
+    }
+  },
+  "story_md": "This is a historical replay assessing the urban flood risk for Jefferson County, Alabama, at 8:30 p.m. CDT on Wednesday, October 6, 2021 (01:30 UTC on October 7, 2021). \n\nAt this decision time, there are no active National Weather Service Flash Flood Warnings, Flood Advisories, or Flood Watches in effect for Jefferson County, Alabama. No governing alert is currently active, meaning official rainfall totals, specific flood depth figures, and expected rainfall rates are unavailable from active warning products.\n\nBecause no active warnings are in place, the primary protective action is simply to monitor for updates if weather conditions change. Specific details regarding flooded roads, water rescues, and structural impacts are not reported in active NWS warning products for this timestamp. \n\nSources utilized for this historical assessment include NWS Birmingham text products issued at or before the decision time."
+}

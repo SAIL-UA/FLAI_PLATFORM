@@ -1,0 +1,86 @@
+{
+ "case_id": "case_4",
+ "stage1": {
+  "place": "Selma, Dallas County, Alabama",
+  "decision_time_utc": "2020-03-06T11:00:00Z",
+  "window_end_utc": "2020-03-10T11:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Statement for Alabama River at Selma (KBMX.FL.W.0067)",
+    "issue_utc": "2020-03-06T10:28:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Statement for Alabama River at Selma (KBMX.FL.W.0067) \u2014 prior version",
+    "issue_utc": "2020-03-06T05:26:00Z"
+   },
+   {
+    "issuer": "NWS AHPS",
+    "product_type": "River Forecast (SELA1) Alabama River at Selma",
+    "issue_utc": "2020-03-06T10:17:00Z"
+   },
+   {
+    "issuer": "FEMA DFIRM",
+    "product_type": "Base Flood Elevation cross-sections near Selma (NAVD88)",
+    "issue_utc": null
+   },
+   {
+    "issuer": "Alabama Critical Infrastructure dataset",
+    "product_type": "Facility locations with elevations (Dallas County)",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "KBMX Flood Statement for KBMX.FL.W.0067 issued 2020-03-06T10:28Z is current and in effect at the decision time; it provides the latest observation (46.1 ft at 09:00Z) and forecast (crest near 51.5 ft).",
+   "KBMX Flood Statement for KBMX.FL.W.0067 issued 2020-03-06T05:26Z is superseded by the 10:28Z product; used only to obtain the immediately prior observation (44.7 ft at 04:00Z) and to compute the forecast revision.",
+   "NWS AHPS River Forecast (SELA1) issued 2020-03-06T10:17Z is slightly older than the 10:28Z Flood Statement; used for stage thresholds (action/minor/moderate/major). Its crest time (17:00Z on Mar 10) conflicts with the 10:28Z product (05:00Z on Mar 10); we rely on the newer 10:28Z Flood Statement for timing.",
+   "FEMA DFIRM BFE cross-sections are for nearby stream cross-sections and are not a site-specific BFE determination; they cannot establish whether Vaughan Regional Medical Center is above its FEMA BFE.",
+   "Critical infrastructure elevations are point estimates used to identify high ground for staging; they do not guarantee road accessibility and should be validated by local authorities."
+  ],
+  "gauge_id": "SELA1",
+  "warning_event_id": "KBMX.FL.W.0067",
+  "selected_product_issued_utc": "2020-03-06T10:28:00Z",
+  "bulletin_age_minutes": 32,
+  "observed_age_minutes": 120,
+  "gauge_zero_datum": null
+ },
+ "stage4": {
+  "latest_stage_ft": 46.1,
+  "latest_observation_utc": "2020-03-06T09:00:00Z",
+  "prior_stage_ft": 44.7,
+  "prior_observation_utc": "2020-03-06T04:00:00Z",
+  "observed_change_ft": 1.4,
+  "observation_interval_hours": 5,
+  "average_observed_change_ft_per_hour": 0.28,
+  "flood_stage_ft": 45.0,
+  "above_flood_stage_ft": 1.1,
+  "current_category": "minor",
+  "forecast_category": "moderate",
+  "forecast_crest_ft": 51.5,
+  "forecast_timing": "early Tuesday morning",
+  "forecast_crest_time_encoded_utc": "2020-03-10T05:00:00Z",
+  "actual_crest_time_utc": null,
+  "forecast_above_flood_stage_ft": 6.5,
+  "forecast_minus_observed_ft": 5.4,
+  "forecast_revision_ft": 0.1,
+  "additional_rises_possible": true,
+  "current_flood_warning": true,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [
+   50.0,
+   52.0
+  ],
+  "moderate_flood_stage_ft": 48.0,
+  "major_flood_stage_ft": 52.0,
+  "gauge_water_surface_elevation_ft": null,
+  "houses_at_risk_count": null,
+  "vaughan_above_bfe": null,
+  "safe_shelter_route": "Stage buses on high ground at Valley Grande Elementary School, 2765 Dallas County Road 81, Valley Grande (elev 342.9 ft). Suggested approach from downtown Selma: proceed north toward Valley Grande via AL-22 and Dallas County Rd 81. Avoid Water Avenue and low-lying roadways in East Selma/Selmont. Confirm any closures with local law enforcement before moving vehicles.",
+  "interpretation": "At 5:00 a.m. CST Fri Mar 6, the Alabama River at Selma is at 46.1 ft (minor flood) and rising about 0.28 ft/hr. NWS forecasts a crest near 51.5 ft early Tuesday, which is in moderate flood. Impacts begin to reach low-lying areas of East Selma/Selmont near 50 ft and become widespread near 52 ft, so some homes near the Edmund Pettus Bridge area on the east side are likely to be affected as the river approaches the forecast crest. We cannot determine if Vaughan Regional Medical Center is above FEMA BFE from the provided data."
+ }
+}

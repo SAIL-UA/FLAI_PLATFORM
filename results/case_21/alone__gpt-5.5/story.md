@@ -1,0 +1,9 @@
+This is a historical replay for noon CST Monday, February 17, 2020, using only information available by that time.
+
+Two Tombigbee River forecast points affecting Clarke County were in flood warning. Near Coffeeville Dam, the river was about 39.2 feet at 1500Z, or 10.2 feet above its 29.0-foot flood stage. The product described moderate flooding occurring and major flooding forecast, with a crest near 43.0 feet around 2020-02-19T12:00:00Z. Near Leroy, the river was about 29.0 feet at 1500Z, or 5.0 feet above its 24.0-foot flood stage. The product described minor flooding occurring and moderate flooding forecast, with a crest near 30.5 feet around 2020-02-20T00:00:00Z.
+
+I did not find an official inundation map or product-stated flooded footprint in the permitted NWS products. Using the NWS warning-area polygons and the HIFLD facility lists, the Clarke County hospital list contained 2 hospitals and the shelter list contained 12 potential shelter facilities; none were identified inside either Tombigbee warning area. The HIFLD shelter list is not a live availability list, so it does not prove that any shelter was open, staffed, or available. The NWS products did not state that a hospital was at risk.
+
+People near the Tombigbee River should stay out of flooded areas, avoid flooded roads, and follow Clarke County emergency management and law-enforcement instructions, especially if roads to homes, camps, or facilities are cut off.
+
+Sources: NWS Mobile/Pensacola Flood Warning/Flood Statement for Coffeeville Dam and Leroy, issued 2020-02-17T15:53:00Z; HIFLD Hospitals; HIFLD Emergency Shelters.

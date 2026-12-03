@@ -1,0 +1,57 @@
+{
+  "assessment_json": {
+    "case_id": "case_12",
+    "stage1": {
+      "place": "Colbert County, Alabama",
+      "decision_time_utc": "2025-03-10T15:00:00Z",
+      "month_asked": "march"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "nClimGrid county monthly precipitation (2020-2024)",
+          "issue_utc": null
+        },
+        {
+          "issuer": "US Geological Survey",
+          "product_type": "Watershed Boundary Dataset (WBD)",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used NOAA NCEI nClimGrid county monthly precipitation totals for Colbert County, AL for full years 2020–2024 only; excluded 2025 values.",
+        "Calculated monthly means across the five years and rounded to 2 decimals as required.",
+        "USGS WBD indicates Colbert County drains to the Tennessee River basin, not the Alabama River.",
+        "This analysis does not include soil moisture, reservoir operations, or upstream rainfall in other basins; only county precipitation means and basin identity are established."
+      ]
+    },
+    "stage4": {
+      "monthly_mean_in": [
+        6.51,
+        7.08,
+        8.48,
+        4.99,
+        3.61,
+        4.51,
+        4.87,
+        6.15,
+        4.30,
+        2.74,
+        2.60,
+        5.08
+      ],
+      "march_mean_in": 8.48,
+      "mean_monthly_in": 5.08,
+      "march_rank_wettest": 1,
+      "wettest_month": "march",
+      "march_wetter_than_average": true,
+      "county_river_basin": "tennessee_river",
+      "in_alabama_river_basin": false,
+      "interpretation": "From 2020–2024, March was the wettest month in Colbert County, averaging 8.48 inches, which is well above the annual monthly mean of 5.08 inches. However, Colbert County drains to the Tennessee River, not the Alabama River, so this local seasonal wetness does not directly prime the Alabama River basin for flooding."
+    }
+  },
+  "story_md": "Colbert County, Alabama belongs to Timezone: America/Chicago (Central Time)\n\nSituation Overview\nThis is a historical replay as of 2025-03-10T15:00:00Z. You asked whether, using Colbert County’s 2020–2024 monthly average precipitation, this time of year (March) is typically one of the wetter periods that primes the Alabama River basin for river flooding.\n\nWhat the Data Shows\nBased on NOAA NCEI nClimGrid county totals (2020–2024), the five-year mean precipitation by month (inches) for Colbert County is:\n- Jan 6.51, Feb 7.08, Mar 8.48, Apr 4.99, May 3.61, Jun 4.51, Jul 4.87, Aug 6.15, Sep 4.30, Oct 2.74, Nov 2.60, Dec 5.08.\nMarch averages 8.48 inches, ranking 1st (wettest), and is wetter than the overall monthly mean of 5.08 inches.\n\nWatershed Context\nPer the USGS Watershed Boundary Dataset, Colbert County drains to the Tennessee River basin (not the Alabama River basin). That means Colbert County’s seasonal wetness, including March being the wettest month over 2020–2024, is most relevant to Tennessee River flows (e.g., at Florence) rather than to the Alabama River system.\n\nBroader Interpretation\n- For Colbert County: Yes—March is typically the wettest month in 2020–2024, indicating a locally wetter time of year.\n- For the Alabama River basin: This county is not in that basin, so these data do not directly speak to priming the Alabama River for flooding. Priming there would depend on precipitation and hydrologic conditions within the Alabama River watershed.\n\nWhat’s Not Known\nThis replay does not include soil moisture, runoff efficiency, reservoir operations, or precipitation within the Alabama River basin. Those can materially change flood potential.\n\nWhat People Should Do\nFor operational decisions, pair local monthly climatology with real-time basin-specific forecasts and river guidance for the relevant watershed.\n\nSources (issue_utc)\n- NOAA NCEI — nClimGrid county monthly precipitation (2020–2024) — issue_utc: null\n- USGS — Watershed Boundary Dataset (WBD) — issue_utc: null"
+}

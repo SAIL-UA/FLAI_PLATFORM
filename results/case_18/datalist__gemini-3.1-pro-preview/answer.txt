@@ -1,0 +1,43 @@
+{
+  "assessment_json": {
+    "stage1": {
+      "place": "Dallas County, Alabama",
+      "decision_time_utc": "2024-09-14T03:30:00Z",
+      "history_period": "2020-2023"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events database",
+          "issue_utc": null
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Warning",
+          "issue_utc": "2024-09-13T21:00:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Checked the NOAA NCEI Storm Events database specifically filtering for Dallas County, Alabama across the 2020-2023 period to tabulate Flash Flood and Flood event types.",
+        "Reviewed text products and active alert polygons from NWS Birmingham valid at 2024-09-14T03:30:00Z to determine the current threat type."
+      ]
+    },
+    "stage4": {
+      "flash_flood_record_count": 15,
+      "flood_record_count": 5,
+      "more_common": "flash_flood",
+      "flash_flood_warnings_in_effect": [],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": false,
+      "flood_watch_event_id": null,
+      "river_flood_warning_in_effect": true,
+      "current_threat_type": "river",
+      "history_comparison": "differs",
+      "interpretation": "Historical records from 2020 to 2023 indicate that flash floods were more commonly reported than river floods in Dallas County. However, the current active alerts point exclusively to a river flood threat, which differs from the more frequent short-duration rain events typically experienced."
+    }
+  },
+  "story_md": "This is a historical replay for Friday, September 13, 2024, at 10:30 p.m. CDT, and does not represent current live weather conditions.\n\nTonight, emergency planners in Dallas County, Alabama, are reviewing how our current flood threat compares to recent history. When we look at the records from 2020 through 2023, flash floods—caused by sudden, intense, short-duration rainfall—have been significantly more common here than slower-developing river floods. There were approximately three times as many flash flood events as river flood events reported during that four-year span.\n\nHowever, tonight's situation looks different from that typical pattern. There are no flash flood warnings or short-term flood advisories currently in effect for our area. Instead, a River Flood Warning is actively in effect for Dallas County. This means our primary threat right now is rising river levels rather than sudden downpours flooding streets and low-lying areas. As runoff from recent heavy rainfall routes through the basin, the river is expected to rise above its banks.\n\nWhat you should do tonight: If you live in low-lying areas near the river, stay alert and monitor local water levels. Never drive past barricades or through flooded roads, as water can be deeper and moving faster than it appears. Turn around, don't drown. Secure outdoor property if you are in a flood-prone zone near the riverbanks.\n\nWhat is not known right now: We do not know exactly which secondary or local access roads might become impassable as the river crests, nor do we know the exact minute the waters will begin to recede, as this depends on ongoing routing of upstream runoff.\n\nSources used for this update include the NOAA NCEI Storm Events database (covering 2020-2023, issue time null) and the NWS Birmingham Flood Warning (issued at 21:00 UTC on September 13, 2024)."
+}

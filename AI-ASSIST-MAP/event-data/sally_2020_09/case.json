@@ -1,7 +1,0 @@
-{
- "name": "Hurricane Sally rainfall flooding, September 2020",
- "decision_time_utc": "2020-09-15T12:00Z",
- "window_hours": 48,
- "note": "Products issued at or before 7 a.m. CDT Tuesday, September 15, 2020.",
- "tailwater_as_stage": true
-}

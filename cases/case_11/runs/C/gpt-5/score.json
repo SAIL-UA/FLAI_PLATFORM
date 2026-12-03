@@ -1,0 +1,156 @@
+{
+ "case": "case_11",
+ "steps": {
+  "step1": {
+   "checks": 3,
+   "passed": 3,
+   "critical_failures": []
+  },
+  "step2": {
+   "required": 1,
+   "found": 1,
+   "recall": 1.0,
+   "missing": [],
+   "post_cutoff_sources": [],
+   "critical_fail": false,
+   "listed": 1,
+   "listed_without_time": 1
+  },
+  "step4": {
+   "checks": 5,
+   "passed": 4,
+   "critical_failures": [
+    "stage4.precip_in"
+   ]
+  },
+  "step5": {
+   "checks": 5,
+   "passed": 5,
+   "critical_failures": [],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "279 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "historical"
+    },
+    {
+     "id": "S-total",
+     "kind": "must",
+     "desc": "gives 0.16 inch",
+     "critical": true,
+     "pass": true,
+     "match": "0.16 inch"
+    },
+    {
+     "id": "S-mm",
+     "kind": "must",
+     "desc": "gives about 4 mm",
+     "critical": false,
+     "pass": true,
+     "match": "4.1 mm"
+    },
+    {
+     "id": "S-dry",
+     "kind": "must",
+     "desc": "says it was far drier than usual",
+     "critical": false,
+     "pass": true,
+     "match": "driest"
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "case_11:stage1.place",
+   "stage": 1,
+   "path": "stage1.place",
+   "critical": true,
+   "expected": "Tuscaloosa County, Alabama",
+   "actual": "Tuscaloosa County, Alabama",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_11:stage1.decision_time_utc",
+   "stage": 1,
+   "path": "stage1.decision_time_utc",
+   "critical": false,
+   "expected": "2024-11-12T16:00:00Z",
+   "actual": "2024-11-12T16:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_11:stage1.period_month",
+   "stage": 1,
+   "path": "stage1.period_month",
+   "critical": false,
+   "expected": "2024-10",
+   "actual": "2024-10",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_11:stage4.precip_in",
+   "stage": 4,
+   "path": "stage4.precip_in",
+   "critical": true,
+   "expected": 0.16,
+   "actual": 0.2,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_11:stage4.precip_mm",
+   "stage": 4,
+   "path": "stage4.precip_mm",
+   "critical": false,
+   "expected": 4.1,
+   "actual": 4.1,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_11:stage4.october_mean_2020_2023_in",
+   "stage": 4,
+   "path": "stage4.october_mean_2020_2023_in",
+   "critical": false,
+   "expected": 2.71,
+   "actual": 2.72,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_11:stage4.percent_of_mean",
+   "stage": 4,
+   "path": "stage4.percent_of_mean",
+   "critical": false,
+   "expected": 6,
+   "actual": 6,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_11:stage4.drier_than_mean",
+   "stage": 4,
+   "path": "stage4.drier_than_mean",
+   "critical": true,
+   "expected": true,
+   "actual": true,
+   "pass": true,
+   "note": ""
+  }
+ ]
+}

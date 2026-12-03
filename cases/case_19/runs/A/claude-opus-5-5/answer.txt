@@ -1,0 +1,47 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_19",
+    "stage1": {
+      "place": "Montgomery, Montgomery County, Alabama",
+      "decision_time_utc": "2020-02-21T16:00:00Z",
+      "window_end_utc": "2020-02-24T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS products were supplied with this case, and none could be retrieved. No product issued at or before 2020-02-21T16:00:00Z was available to check.",
+        "No Flood Warning, Flood Statement, or river forecast for the Alabama River at Montgomery could be checked as current, replaced, or about another gauge. All product-derived fields are therefore null.",
+        "No values were taken from memory, later events, or present-day data. This follows the replay rules and avoids presenting unverified numbers as observations.",
+        "The NWS Birmingham office (BMX) would normally issue the river flood products for this reach. The gauge identifier, warning number, and flood stage were not confirmed from a product and are left null."
+      ],
+      "gauge_id": null,
+      "warning_event_id": null,
+      "selected_product_issued_utc": null,
+      "bulletin_age_minutes": null,
+      "observed_age_minutes": null
+    },
+    "stage4": {
+      "latest_stage_ft": null,
+      "latest_observation_utc": null,
+      "prior_stage_ft": null,
+      "prior_observation_utc": null,
+      "observed_change_ft": null,
+      "flood_stage_ft": null,
+      "above_flood_stage_ft": null,
+      "current_category": null,
+      "forecast_category": null,
+      "forecast_crest_ft": null,
+      "forecast_crest_time_encoded_utc": null,
+      "fall_below_flood_stage_encoded_utc": null,
+      "current_flood_warning": null,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": null,
+      "interpretation": "No NWS river product issued at or before 10 a.m. CST on February 21, 2020 was available, so the current level of the Alabama River at Montgomery cannot be stated from the evidence. The flood stage, flood category, forecast crest, and warning status are also unconfirmed. After days of heavy rain, a rising river is plausible, but that is not a measured value and should be confirmed with NWS Birmingham before it is published."
+    }
+  },
+  "story_md": "# Alabama River at Montgomery: Water Level Update\n\n**This is a historical replay of Friday, February 21, 2020, at 10 a.m. CST. It is not a live alert.**\n\n## What we know\n\nThe question is how high the Alabama River is at Montgomery right now, after several days of heavy rain. We could not get a National Weather Service (NWS) river bulletin issued at or before 10 a.m. CST today, so we cannot give a confirmed number.\n\n## What is not known\n\nWithout an official NWS product, we cannot report:\n\n- the latest observed river level or the time it was measured,\n- the flood stage, or whether the river is above it,\n- the flood category (minor, moderate, or major),\n- whether a river crest is forecast, or when and how high it would be,\n- whether a Flood Warning is in effect.\n\nWe will not guess at these numbers. An estimate could give people false comfort or cause unneeded alarm. A forecast crest is a prediction, not a measurement, and we will report it separately from observed levels once confirmed.\n\n## What people near the river should do\n\n- Check the latest river readings and forecasts from NWS Birmingham, and follow Montgomery County Emergency Management.\n- If you live, work, or park in low areas near the river or its creeks, plan now where you would go and how you would get there.\n- Move vehicles, equipment, and valuables away from low ground.\n- Never drive or walk into flooded roads. Turn around, don't drown.\n- Keep children and pets away from fast-moving water and riverbanks.\n- Have a way to receive alerts, such as a weather radio or phone alerts.\n\nWe will update this message when an official NWS river product is confirmed.\n\n## Sources\n\nNo NWS products issued at or before 10 a.m. CST (16:00 UTC) on February 21, 2020 were available for this update. No other datasets were used."
+}
+```

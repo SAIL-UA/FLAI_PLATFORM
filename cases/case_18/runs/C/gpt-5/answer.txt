@@ -1,0 +1,61 @@
+{
+  "assessment_json": {
+    "case_id": "case_18",
+    "stage1": {
+      "place": "Dallas County, Alabama",
+      "decision_time_utc": "2024-09-14T03:30:00Z",
+      "history_period": "2020-2023"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events Database (through 2023)",
+          "issue_utc": null
+        },
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "Flash Flood Warning (VTEC) KBMX.FF.W.0018",
+          "issue_utc": "2024-09-14T03:16:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "Flood Advisory (VTEC) KBMX.FA.Y.0120",
+          "issue_utc": "2024-09-14T01:51:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "Area Forecast Discussion",
+          "issue_utc": "2024-09-14T01:36:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Storm Events history provided shows one Dallas County record within 2020-2023: Flash Flood on 2021-03-16; no 'Flood' (river) records were provided. Counts may be incomplete if other events existed but were not supplied.",
+        "Flash Flood Warning KBMX.FF.W.0018 lists county_fips including 01047 (Dallas) and was NEW at 2024-09-14T03:16Z, in effect past the decision time.",
+        "Flood Advisory KBMX.FA.Y.0120 lists county_fips including 01047 (Dallas), NEW at 2024-09-14T01:51Z, and remained in effect at the decision time (scheduled to end 2024-09-14T03:45Z).",
+        "No river forecasts or river flood warnings were present for Dallas County at the decision time.",
+        "AFD text at 2024-09-14T01:36Z referenced a Flash Flood Watch remaining in effect, but the watch product KBMX.FA.A.0005 was cancelled at 2024-09-13T07:58Z. Using the official watch product status (cancelled) for analysis."
+      ]
+    },
+    "stage4": {
+      "flash_flood_record_count": 1,
+      "flood_record_count": 0,
+      "more_common": "flash_flood",
+      "flash_flood_warnings_in_effect": [
+        "KBMX.FF.W.0018"
+      ],
+      "flood_advisories_in_effect": [
+        "KBMX.FA.Y.0120"
+      ],
+      "flood_watch_in_effect": false,
+      "flood_watch_event_id": null,
+      "river_flood_warning_in_effect": false,
+      "current_threat_type": "short_duration_rain",
+      "history_comparison": "matches",
+      "interpretation": "From 2020–2023, the only Dallas County record supplied is a Flash Flood (no river Flood entries), indicating recent issues have been short-duration rain-driven. Tonight’s alerts also point to flash flooding from heavy thunderstorms rather than river flooding, so the current threat matches the recent pattern."
+    }
+  },
+  "story_md": "Dallas County, Alabama belongs to Timezone: America/Chicago (Central Time)\n\nHistorical replay context: It’s 10:30 p.m. CDT on Friday, September 13, 2024 (2024-09-14T03:30:00Z).\n\nWhat the records show (2020–2023): In the NOAA NCEI Storm Events data provided, Dallas County has one recent flood-related entry: a Flash Flood on 2021-03-16 in Dallas County. No “Flood” (river) entries were supplied for this period. Based on the available records, recent flood impacts here have been more commonly flash floods than river floods.\n\nWhat tonight’s alerts show (as of the decision time):\n- Flash Flood Warning KBMX.FF.W.0018 (issued 2024-09-14T03:16:00Z) is in effect for Dallas County until 2024-09-14T06:15:00Z. NWS reports 2–5 inches of rain have already fallen, with flash flooding ongoing or beginning shortly. Locations listed include Selma, Valley Grande, Selmont-West Selmont, Orrville, Old Cahaba Park, and Paul M Grist State Park.\n- Flood Advisory KBMX.FA.Y.0120 (issued 2024-09-14T01:51:00Z) remains in effect until 2024-09-14T03:45:00Z, citing 1–3 inches already fallen and minor flooding in low-lying/poor drainage areas.\n- No river flood warnings or river forecasts were posted for Dallas County at this time. A prior Flood Watch (KBMX.FA.A.0005) was cancelled at 2024-09-13T07:58:00Z.\n\nDoes this match the history? Yes. Both the recent history (flash flood) and tonight’s alerts indicate short-duration, heavy-rain flash flooding rather than river-stage flooding.\n\nWhat’s not known: Only one Storm Events record was provided; there could be additional events not included here.\n\nWhat to do tonight: Turn Around, Don’t Drown. Avoid flooded roads, especially after dark. If water is rising, move to higher ground and monitor local NWS updates.\n\nSources (issue times UTC): NWS KBMX Flash Flood Warning KBMX.FF.W.0018 (2024-09-14T03:16Z); NWS KBMX Flood Advisory KBMX.FA.Y.0120 (2024-09-14T01:51Z); NWS KBMX Area Forecast Discussion (2024-09-14T01:36Z); NOAA NCEI Storm Events Database (through 2023)."
+}

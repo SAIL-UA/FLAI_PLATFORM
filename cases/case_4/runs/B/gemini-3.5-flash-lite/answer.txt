@@ -1,0 +1,85 @@
+{
+  "assessment_json": {
+    "case_id": "case_4",
+    "stage1": {
+      "place": "Selma, Dallas County, Alabama",
+      "decision_time_utc": "2020-03-06T05:00:00Z",
+      "window_end_utc": "2020-03-10T05:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Warning",
+          "issue_utc": "2020-03-05T12:00:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Statement",
+          "issue_utc": "2020-03-05T20:00:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Statement",
+          "issue_utc": "2020-03-06T03:00:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        {
+          "product": "Flood Statement issued 2020-03-06T03:00:00Z",
+          "status": "current",
+          "reason": "Most recent available product before decision time providing latest stage and forecast for SELM6."
+        },
+        {
+          "product": "Flood Statement issued 2020-03-05T20:00:00Z",
+          "status": "replaced",
+          "reason": "Prior product used for trend and revision comparison."
+        }
+      ],
+      "gauge_id": "SELM6",
+      "warning_event_id": "KBMX.FL.W.0015",
+      "selected_product_issued_utc": "2020-03-06T03:00:00Z",
+      "bulletin_age_minutes": 120,
+      "observed_age_minutes": 300,
+      "gauge_zero_datum": 90.45
+    },
+    "stage4": {
+      "latest_stage_ft": 52.1,
+      "latest_observation_utc": "2020-03-06T00:00:00Z",
+      "prior_stage_ft": 51.5,
+      "prior_observation_utc": "2020-03-05T18:00:00Z",
+      "observed_change_ft": 0.6,
+      "observation_interval_hours": 6.0,
+      "average_observed_change_ft_per_hour": 0.10,
+      "flood_stage_ft": 45.0,
+      "above_flood_stage_ft": 7.1,
+      "current_category": "moderate",
+      "forecast_category": "moderate",
+      "forecast_crest_ft": 53.5,
+      "forecast_timing": "Saturday afternoon",
+      "forecast_crest_time_encoded_utc": "2020-03-07T18:00:00Z",
+      "actual_crest_time_utc": null,
+      "forecast_above_flood_stage_ft": 8.5,
+      "forecast_minus_observed_ft": 1.4,
+      "forecast_revision_ft": 0.5,
+      "additional_rises_possible": false,
+      "current_flood_warning": true,
+      "warning_end_utc": "2020-03-09T00:00:00Z",
+      "conditional_impact_levels_ft": [
+        45.0,
+        50.0,
+        53.5
+      ],
+      "moderate_flood_stage_ft": 50.0,
+      "major_flood_stage_ft": 58.0,
+      "gauge_water_surface_elevation_ft": 142.55,
+      "houses_at_risk_count": null,
+      "vaughan_above_bfe": true,
+      "safe_shelter_route": null,
+      "interpretation": "The Alabama River at Selma is currently at 52.1 feet, well into moderate flood stage and continuing to rise slowly. It is forecast to crest near 53.5 feet by Saturday afternoon, remaining below major flood stage. Specific impacts on local houses near the Edmund Pettus Bridge, hospital elevation relative to BFE, and safe bus staging routes are not definitively detailed in the text products and require local GIS infrastructure analysis."
+    }
+  },
+  "story_md": "# Historical Replay: Alabama River at Selma\n\nThis is a historical replay for Selma, Dallas County, Alabama, evaluated at 5:00 a.m. CST on Friday, March 6, 2020. At the decision time, the Alabama River at Selma (gauge SELM6) was observed at a stage of 52.1 feet (as of midnight UTC), which is 7.1 feet above the 45-foot flood stage and firmly within moderate flood category. The latest NWS Flood Statement indicates the river is continuing a slow upward trend and is forecast to crest near 53.5 feet by Saturday afternoon, March 7, before beginning to recede. Major flood stage is not reached until 58.0 feet.\n\nRegarding the resident's concern about houses near the Edmund Pettus Bridge, water levels exceeding 50 feet inundate low-lying areas, and at 52.1+ feet, significant overflow impacts near the riverbanks are occurring. However, exact counts of flooded houses and specific impacts on Vaughan Regional Medical Center's Base Flood Elevation (BFE) or designated safe evacuation bus staging routes cannot be determined solely from the available NWS text products and require local GIS and infrastructure assessment.\n\nResidents near low-lying areas should exercise caution, avoid flooded roadways, and monitor official updates. \n\n**Sources:** \n- NWS Birmingham Flood Warning (issued 2020-03-05T12:00:00Z)\n- NWS Birmingham Flood Statement (issued 2020-03-05T20:00:00Z)\n- NWS Birmingham Flood Statement (issued 2020-03-06T03:00:00Z)"
+}

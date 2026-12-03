@@ -1,0 +1,58 @@
+{
+  "assessment_json": {
+    "case_id": "case_19",
+    "stage1": {
+      "place": "Montgomery, Montgomery County, Alabama",
+      "decision_time_utc": "2020-02-21T16:00:00Z",
+      "window_end_utc": "2020-02-24T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "Flood Statement (KBMX.FL.W.0031) — Alabama River at Montgomery",
+          "issue_utc": "2020-02-21T14:37:00Z"
+        },
+        {
+          "issuer": "NWS SERFC/AHPS",
+          "product_type": "River Forecast — Alabama River at Montgomery (MGMA1)",
+          "issue_utc": "2020-02-21T14:17:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "KBMX.FL.W.0031 Flood Statement (issued 2020-02-21T14:37Z) is the latest in-effect product for the Alabama River at Montgomery (gauge MGMA1); it contains the most recent observed stage and forecast. Current.",
+        "SERFC/AHPS River Forecast (issued 2020-02-21T14:17Z) confirms the forecast crest near 44.2 ft at 2020-02-22T06:00Z. Used for cross-check of crest timing; observations still taken from the KBMX bulletin.",
+        "Other in-county warnings (KBMX.FL.W.0045 for MGYA1 Tallapoosa River; KBMX.FL.W.0057 for CATA1 Catoma Creek) are about different gauges and not used for the Alabama River at Montgomery."
+      ],
+      "gauge_id": "MGMA1",
+      "warning_event_id": "KBMX.FL.W.0031",
+      "selected_product_issued_utc": "2020-02-21T14:37:00Z",
+      "bulletin_age_minutes": 83,
+      "observed_age_minutes": 120
+    },
+    "stage4": {
+      "latest_stage_ft": 42.0,
+      "latest_observation_utc": "2020-02-21T14:00:00Z",
+      "prior_stage_ft": 39.8,
+      "prior_observation_utc": "2020-02-20T14:00:00Z",
+      "observed_change_ft": 2.2,
+      "flood_stage_ft": 35.0,
+      "above_flood_stage_ft": 7.0,
+      "current_category": "minor",
+      "forecast_category": "minor",
+      "forecast_crest_ft": 44.2,
+      "forecast_crest_time_encoded_utc": "200222T0600Z",
+      "fall_below_flood_stage_encoded_utc": "000000T0000Z",
+      "current_flood_warning": true,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": [
+        45.0,
+        50.0
+      ],
+      "interpretation": "As of 8:00 AM CST, the Alabama River at Montgomery was at 42.0 ft, which is 7.0 ft above the 35 ft flood stage and in minor flood. It is forecast to crest near 44.2 ft Saturday morning before beginning to fall. No end time for the warning was provided in the bulletin."
+    }
+  },
+  "story_md": "Montgomery, Montgomery County, Alabama belongs to Timezone: America/Chicago (Central Time)\n\nSituation Overview\nThis is a historical replay. Decision time is 10:00 AM CST Friday, February 21, 2020. You asked for the current water level of the Alabama River at Montgomery.\n\nWhat the Data Shows\n• Latest official observation: 42.0 feet at 8:00 AM CST (2020-02-21T14:00Z) at the Alabama River at Montgomery gauge (MGMA1). Source: NWS Birmingham Flood Statement KBMX.FL.W.0031 issued 8:37 AM CST (2020-02-21T14:37Z).\n• Flood stage is 35 feet, so the river was 7.0 feet above flood stage, in the minor flooding category. The product states: “Minor flooding is occurring and Minor flooding is forecast.”\n• Forecast: Rise to a crest near 44.2 feet by Saturday morning, then begin falling. The H-VTEC line encodes the crest time as 200222T0600Z (12:00 AM CST Sat). No fall-below-flood-stage time is given (000000T0000Z). SERFC/AHPS river forecast issued 8:17 AM CST (2020-02-21T14:17Z) matches this crest.\n• Impact thresholds noted: At 45 feet, residential flooding begins in portions of North Montgomery. Evacuations may be needed around 50 feet or higher.\n\nBroader Context and Safety\nBased on the bulletins available by 10:00 AM CST, the exact 10:00 AM gauge reading is not stated; the most recent official value is 42.0 feet at 8:00 AM CST. Generally speaking, avoid floodwaters and heed local closures; “Turn Around, Don’t Drown.”\n\nKey Takeaways\n• Most recent official level: 42.0 ft at 8:00 AM CST (minor flood).\n• Forecast crest: near 44.2 ft early Saturday morning; warning remains in effect until further notice.\n• Not known: the precise 10:00 AM CST gauge reading (not provided in the products).\n\nSources (issue times in UTC)\n• NWS Birmingham Flood Statement for Alabama River at Montgomery (KBMX.FL.W.0031), issued 2020-02-21T14:37Z.\n• NWS SERFC/AHPS River Forecast for MGMA1, issued 2020-02-21T14:17Z."
+}

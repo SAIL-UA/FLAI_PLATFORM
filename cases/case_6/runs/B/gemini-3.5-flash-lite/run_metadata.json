@@ -1,0 +1,55 @@
+{
+ "case": "case_6",
+ "setup": "datalist",
+ "model": "gemini-3.5-flash-lite",
+ "seconds": 3.8,
+ "prompt_tokens": 2001,
+ "completion_tokens": 1478,
+ "answer_cost_usd": 0.0043,
+ "flai_helpers": null,
+ "provider": "gemini",
+ "cost_usd": 0.0043,
+ "parsed": true,
+ "database": null,
+ "as_of": null,
+ "started": "2026-12-03T07:58:00Z",
+ "at": "2026-12-03T07:58:04Z",
+ "condition": "B",
+ "condition_description": "model + list of the data sources FLAI holds",
+ "condition_definition": {
+  "shenglin_definition": "Same AI model/agent, seven-step workflow summary, web tools, FLAI database list",
+  "as_run": "Same AI model, the same task prompt plus the FLAI database list (task/condition_B_prompt.md), NO web tools"
+ },
+ "declared_inputs": {
+  "model_id": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "model_version_note": "API model id as sent; resolved snapshot not recorded",
+  "endpoint": "POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+  "parameters": {
+   "generationConfig": {
+    "responseMimeType": "application/json"
+   }
+  },
+  "declared_max_output_tokens": null,
+  "reasoning_effort": "provider default",
+  "declared_max_input_tokens": null,
+  "temperature": "provider default",
+  "task_prompt": "task/common_prompt.md + FLAI database list (task/condition_B_prompt.md)",
+  "web_tools": false,
+  "runs": 1
+ },
+ "scope": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "stages_not_run": {
+  "6": "NOT_RUN",
+  "7": "NOT_RUN"
+ },
+ "runs_per_condition": 1,
+ "web_search": false,
+ "prompt_file": "prompt.md (exact text sent)"
+}

@@ -1,0 +1,12 @@
+{
+ "case": "case_4",
+ "setup": "alone",
+ "model": "claude-haiku-5-5",
+ "seconds": 17.4,
+ "prompt_tokens": 1624,
+ "completion_tokens": 4192,
+ "cost_usd": 0.00226,
+ "parsed": true,
+ "database": null,
+ "at": "2026-12-03T03:15:46Z"
+}

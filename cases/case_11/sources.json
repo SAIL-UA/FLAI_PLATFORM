@@ -1,0 +1,12 @@
+{
+ "cutoff_utc": "2024-11-12T16:00:00Z",
+ "required": [
+  {
+   "issuer": "NOAA NCEI",
+   "product_type": "nClimGrid",
+   "issue_utc": null,
+   "why": "county monthly precipitation"
+  }
+ ],
+ "optional": []
+}

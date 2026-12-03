@@ -1,0 +1,155 @@
+{
+  "assessment_json": {
+    "case_id": "case_5",
+    "stage1": {
+      "place": "Gulf Shores and Foley, Baldwin County, Alabama",
+      "decision_time_utc": "2020-09-16T17:00:00Z",
+      "window_end_utc": "2020-09-16T22:30:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Warning KMOB.FF.W.0031",
+          "issue_utc": "2020-09-16T16:48:00Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Warning KMOB.FF.W.0032",
+          "issue_utc": "2020-09-16T14:33:00Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Warning KMOB.FF.W.0033",
+          "issue_utc": "2020-09-16T14:49:00Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Watch KMOB.FF.A.0007",
+          "issue_utc": "2020-09-16T14:50:00Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Warning KMOB.FF.W.0030",
+          "issue_utc": "2020-09-16T08:58:00Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Warning KMOB.FF.W.0028",
+          "issue_utc": "2020-09-16T06:03:00Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Warning KMOB.FF.W.0027",
+          "issue_utc": "2020-09-16T04:00:00Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flood Advisory KMOB.FA.Y.0098",
+          "issue_utc": "2020-09-16T02:54:00Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Warning KMOB.FF.W.0026 (latest statement)",
+          "issue_utc": "2020-09-16T01:48:00Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Warning KMOB.FF.W.0023 (latest statement)",
+          "issue_utc": "2020-09-16T00:47:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "KMOB.FF.W.0031 is current at the decision time; its latest product was issued at 2020-09-16T16:48:00Z, names Gulf Shores and Foley, and is scheduled to end at 2020-09-16T18:00:00Z.",
+        "KMOB.FF.W.0032 is current at the decision time; its 2020-09-16T14:33:00Z issuance names Gulf Shores and Foley and southeastern Baldwin County, and is scheduled to end at 2020-09-16T22:30:00Z.",
+        "KMOB.FF.W.0033 is current as a warning, but its stated area is North Central Baldwin County and its listed locations do not include Gulf Shores or Foley; it is not counted as covering this place.",
+        "KMOB.FF.A.0007 is a current Flash Flood Watch that includes both towns; the latest continuation was issued at 2020-09-16T14:50:00Z and is scheduled to end at 2020-09-17T12:00:00Z.",
+        "KMOB.FF.W.0030 ended by expiration at 2020-09-16T15:00:00Z; it is not current.",
+        "KMOB.FF.W.0028 ended by expiration at 2020-09-16T12:00:00Z; it is not current.",
+        "KMOB.FF.W.0027 ended by expiration at 2020-09-16T11:45:00Z; it is not current.",
+        "KMOB.FA.Y.0098 ended by expiration at 2020-09-16T08:45:00Z; it is not current.",
+        "KMOB.FF.W.0026's latest product was a continuation/statement issued at 2020-09-16T01:48:00Z; the warning ended by expiration at 2020-09-16T04:15:00Z.",
+        "KMOB.FF.W.0023's latest product was a continuation/statement issued at 2020-09-16T00:47:00Z; the warning ended by expiration at 2020-09-16T04:15:00Z."
+      ],
+      "rainfall_kind": "radar_estimate",
+      "recently_ended_alerts": [
+        "KMOB.FF.W.0030",
+        "KMOB.FF.W.0028",
+        "KMOB.FF.W.0027",
+        "KMOB.FA.Y.0098",
+        "KMOB.FF.W.0026",
+        "KMOB.FF.W.0023"
+      ]
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "in_effect",
+      "flash_flood_emergency_in_effect": true,
+      "flash_flood_warnings_in_effect": [
+        "KMOB.FF.W.0031",
+        "KMOB.FF.W.0032"
+      ],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": true,
+      "flood_watch_event_id": "KMOB.FF.A.0007",
+      "flood_watch_expires_utc": "2020-09-17T12:00:00Z",
+      "governing_alert_type": "flash_flood_emergency",
+      "governing_event_id": "KMOB.FF.W.0032",
+      "governing_first_issued_utc": "2020-09-16T14:33:00Z",
+      "governing_latest_update_utc": "2020-09-16T14:33:00Z",
+      "governing_original_end_utc": "2020-09-16T22:30:00Z",
+      "governing_expires_utc": "2020-09-16T22:30:00Z",
+      "governing_minutes_remaining": 330,
+      "governing_was_extended": false,
+      "governing_extension_minutes": 0,
+      "governing_flood_detection": "RADAR INDICATED",
+      "governing_damage_threat_tag": "CATASTROPHIC",
+      "governing_initial_damage_threat_tag": "CATASTROPHIC",
+      "governing_report_source": "radar",
+      "governing_initial_report_source": "radar",
+      "rain_fallen_in": [
+        null,
+        20
+      ],
+      "rain_fallen_mm": [
+        null,
+        508
+      ],
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": [
+        5,
+        10
+      ],
+      "expected_rainfall_hours": 8,
+      "initial_rain_fallen_in": [
+        null,
+        20
+      ],
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "move_to_higher_ground_now",
+      "last_ended_ffw_event_id": "KMOB.FF.W.0030",
+      "last_ended_ffw_how": "expired",
+      "last_ended_ffw_end_utc": "2020-09-16T15:00:00Z",
+      "last_ended_ffw_scheduled_end_utc": "2020-09-16T15:00:00Z",
+      "hours_since_last_ended_ffw": 2.00,
+      "last_ended_ffw_was_emergency": false,
+      "last_ended_ffw_rain_fallen_in": [
+        3,
+        6
+      ],
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "interpretation": "At noon CDT, both towns were covered by active Flash Flood Warnings, including a CATASTROPHIC-damage-threat Flash Flood Emergency that explicitly names Gulf Shores and Foley. The governing warning says radar indicated up to 20 inches had already fallen across its warned area and 5–10 inches were expected over 8 hours; those figures are not a town-specific measurement or a guaranteed storm total. The NWS directed people to move to higher ground now, avoid flooded roads, and not travel unless fleeing flooding or under an evacuation order."
+    }
+  },
+  "story_md": "Gulf Shores and Foley belong to Timezone: America/Chicago (Central Time)\n\nThis is a historical replay using only NWS products issued by noon CDT on Wednesday, September 16, 2020 (2020-09-16T17:00:00Z). Both towns were under active Flash Flood Warnings. The most urgent alert was a Flash Flood Emergency, KMOB.FF.W.0032, for portions of southeastern Baldwin County; it explicitly listed Gulf Shores and Foley. Its CATASTROPHIC damage-threat tag and “RADAR INDICATED” flood tag signaled an exceptionally dangerous situation. This warning was scheduled to end at 5:30 PM CDT (2020-09-16T22:30:00Z), but that scheduled end is not a promise that flooding would stop then.\n\nThe warning reported up to 20 inches of rain already fallen across the warned area, based on Doppler radar—not a measurement at every address. That upper-bound figure converts to 508 mm (20 × 25.4). It also said 5–10 inches were expected over 8 hours. Those are expected rainfall amounts for the warning area, not a guaranteed storm-total forecast. The separate KMOB.FF.W.0031 warning also covered Baldwin County, named both towns, and was scheduled to end at 1:00 PM CDT. A Flash Flood Watch remained in effect through Thursday morning.\n\nPeople in the emergency area should move to higher ground now. Do not attempt to travel unless fleeing a flood-prone area or following an evacuation order; turn around rather than enter flooded roads. The warning described life-threatening flooding and reported multiple water rescues and water entering homes and businesses, but the available products do not give counts of rescues, affected people, flooded homes, safe routes, or open shelters. Treat all roads and low crossings as potentially dangerous and follow official updates.\n\nSources: NWS Mobile Flash Flood Warning KMOB.FF.W.0032, issued 2020-09-16T14:33:00Z; KMOB.FF.W.0031, latest update 2020-09-16T16:48:00Z; KMOB.FF.W.0033, issued 2020-09-16T14:49:00Z (North Central Baldwin, not these towns); and Flash Flood Watch KMOB.FF.A.0007, latest update 2020-09-16T14:50:00Z. The expired alerts listed in the assessment are not current."
+}

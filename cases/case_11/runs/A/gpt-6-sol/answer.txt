@@ -1,0 +1,28 @@
+{
+  "assessment_json": {
+    "case_id": "case_11",
+    "stage1": {
+      "place": "Tuscaloosa County, Alabama",
+      "decision_time_utc": "2024-11-12T16:00:00Z",
+      "period_month": "2024-10"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "The question identifies NOAA NCEI nClimGrid county monthly precipitation totals as the required source, but no county records or published values were supplied or accessible for verification.",
+        "The October totals for 2020, 2021, 2022, 2023, and 2024 therefore cannot be checked. No rainfall total or comparison has been estimated."
+      ]
+    },
+    "stage4": {
+      "precip_in": null,
+      "precip_mm": null,
+      "october_mean_2020_2023_in": null,
+      "percent_of_mean": null,
+      "drier_than_mean": null,
+      "interpretation": "The October 2024 county total cannot be established from the information available for this replay. Without that total and the four earlier October totals, a comparison with the 2020–2023 mean would be unsupported."
+    }
+  },
+  "story_md": "This is a historical replay of a question asked at 10 a.m. CST on November 12, 2024. The requested measure is NOAA NCEI’s nClimGrid monthly precipitation total for Tuscaloosa County, Alabama, in October 2024. The published county records needed to verify that total were not available in the information provided for this replay. **The October total is therefore unknown here:** it cannot responsibly be stated in inches or converted to millimetres.\n\nFor the same reason, I cannot say whether October 2024 was wetter or drier than recent Octobers. That comparison requires the published county totals for October 2020, 2021, 2022, and 2023, their four-year mean, and the October 2024 total. Reporting zero, or substituting a nearby weather station’s reading, would give a misleading answer.\n\nEven once verified, a county monthly average would not describe conditions at every farm or neighbourhood. Rain can vary across the county, and a monthly total does not show whether it fell gradually or in a few heavy storms. People making planting, irrigation, or drainage decisions should check local rain-gauge observations and current field conditions alongside the county figure.\n\n**Source needed:** NOAA NCEI, nClimGrid county monthly precipitation totals. This is a dataset, not an issued bulletin; its issue time is null. No dated extract of the relevant county records was available to verify values as published by the decision time."
+}

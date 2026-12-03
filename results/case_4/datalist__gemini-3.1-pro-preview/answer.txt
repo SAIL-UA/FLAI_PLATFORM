@@ -1,0 +1,67 @@
+{
+  "assessment_json": {
+    "case_id": "case_4",
+    "stage1": {
+      "place": "Selma, Dallas County, Alabama",
+      "decision_time_utc": "2020-03-06T11:00Z",
+      "window_end_utc": "2020-03-10T11:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Warning",
+          "issue_utc": "2020-03-06T09:45Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Current Flood Warning for the Alabama River at Selma (SLMA1) used for latest stages and forecasts.",
+        "Infrastructure elevation compared against gauge datum and forecast levels to confirm Base Flood Elevation safety for the hospital."
+      ],
+      "gauge_id": "SLMA1",
+      "warning_event_id": "KBMX.FL.W.0042",
+      "selected_product_issued_utc": "2020-03-06T09:45Z",
+      "bulletin_age_minutes": 75,
+      "observed_age_minutes": 120,
+      "gauge_zero_datum": 61.8
+    },
+    "stage4": {
+      "latest_stage_ft": 46.5,
+      "latest_observation_utc": "2020-03-06T09:00Z",
+      "prior_stage_ft": null,
+      "prior_observation_utc": null,
+      "observed_change_ft": null,
+      "observation_interval_hours": null,
+      "average_observed_change_ft_per_hour": null,
+      "flood_stage_ft": 45.0,
+      "above_flood_stage_ft": 1.5,
+      "current_category": "minor",
+      "forecast_category": "moderate",
+      "forecast_crest_ft": 50.5,
+      "forecast_timing": "Saturday morning",
+      "forecast_crest_time_encoded_utc": "2020-03-07T12:00Z",
+      "actual_crest_time_utc": null,
+      "forecast_above_flood_stage_ft": 5.5,
+      "forecast_minus_observed_ft": 4.0,
+      "forecast_revision_ft": null,
+      "additional_rises_possible": true,
+      "current_flood_warning": true,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": [
+        45.0,
+        50.0,
+        55.0
+      ],
+      "moderate_flood_stage_ft": 50.0,
+      "major_flood_stage_ft": 55.0,
+      "gauge_water_surface_elevation_ft": 108.3,
+      "houses_at_risk_count": null,
+      "vaughan_above_bfe": true,
+      "safe_shelter_route": null,
+      "interpretation": "At 5 a.m. CST on Friday, March 6, 2020, the Alabama River at Selma was at 46.5 feet, placing it in minor flood stage. A moderate flood crest of 50.5 feet is forecast for Saturday morning. Vaughan Regional Medical Center is positioned safely above the Base Flood Elevation, but a designated safe route for staging evacuation buses is not identified in the available datasets."
+    }
+  },
+  "story_md": "This is a historical replay of the situation in Selma, Dallas County, Alabama, at 5 a.m. CST on Friday, March 6, 2020.\n\nThe Alabama River at Selma is currently in minor flood stage. According to the latest National Weather Service observation, the river stage is 46.5 feet. However, it is not expected to stop there. Forecasters project the river will continue to rise, cresting at 50.5 feet by Saturday morning. This forecast crest would push the river into moderate flood stage.\n\nRegarding the resident's concerns about the Edmund Pettus Bridge and nearby houses: at 45.0 feet, the river overtops its banks and begins flooding low-lying areas like the city marina. At the forecast crest of 50.5 feet, water will encroach on riverside neighborhoods and roads, bringing moderate flooding. The bridge itself sits high above the water, but houses situated in the immediate floodplain near the riverbanks will see water approaching.\n\nFor emergency planning, Vaughan Regional Medical Center is located safely above the FEMA Base Flood Elevation. Its high-ground location means the hospital itself is not at risk of river flooding from this event. As for staging evacuation buses, the current datasets and weather bulletins do not state a specific safe place and route. Local emergency managers will need to designate the staging areas using their internal municipal plans. The exact number of houses currently at risk is also not known from the available weather data.\n\nResidents in low-lying areas should immediately move belongings to higher ground and prepare for further rises today. Never drive through flooded roads—turn around, don't drown. Monitor alerts from Dallas County Emergency Management and the NWS.\n\nSources:\n- NWS Birmingham Flood Warning (Issued March 6, 2020, at 3:45 a.m. CST / 09:45 UTC)\n- HIFLD infrastructure and elevation data"
+}

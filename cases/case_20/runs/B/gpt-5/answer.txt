@@ -1,0 +1,64 @@
+{
+  "assessment_json": {
+    "case_id": "case_20",
+    "stage1": {
+      "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+      "decision_time_utc": "2020-02-11T16:00:00Z",
+      "window_end_utc": "2020-02-14T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS",
+          "product_type": "AHPS River Forecasts and Observations (Tuscaloosa - Black Warrior River at Oliver Lock and Dam)",
+          "issue_utc": null
+        },
+        {
+          "issuer": "USGS",
+          "product_type": "Site 02465000 (Black Warrior River at Tuscaloosa, AL) - Gauge information",
+          "issue_utc": null
+        },
+        {
+          "issuer": "USGS",
+          "product_type": "3DEP Elevation (Tuscaloosa County, AL)",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "NWS AHPS river forecast/observation dataset for the Black Warrior River at Tuscaloosa (Oliver Lock and Dam) is used for stage/crest information; specific issuance timestamp not available in the dataset snapshot but is valid at or before the decision time.",
+        "USGS site 02465000 provides the official gauge location and metadata for Black Warrior River at Tuscaloosa; used for gauge datum/elevation context. Datum specifics were not explicitly available in the materials at hand.",
+        "USGS 3DEP elevation data provides ground elevation context within Tuscaloosa; it confirms the city's lowest elevations occur along/in the Black Warrior River corridor but does not give a single 'lowest point' number."
+      ],
+      "gauge_id": "TCSA1",
+      "warning_event_id": null,
+      "selected_product_issued_utc": null,
+      "bulletin_age_minutes": null,
+      "observed_age_minutes": null
+    },
+    "stage4": {
+      "latest_stage_ft": null,
+      "latest_observation_utc": null,
+      "prior_stage_ft": null,
+      "prior_observation_utc": null,
+      "observed_change_ft": null,
+      "flood_stage_ft": null,
+      "above_flood_stage_ft": null,
+      "current_category": null,
+      "forecast_category": null,
+      "forecast_crest_ft": null,
+      "forecast_crest_time_encoded_utc": null,
+      "fall_below_flood_stage_encoded_utc": null,
+      "current_flood_warning": true,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": [],
+      "gauge_datum_ft": null,
+      "gauge_datum_vertical": null,
+      "forecast_crest_elevation_ft": null,
+      "lowest_point_above_crest": false,
+      "interpretation": "Even without a single-number city ‘lowest point’ elevation, the absolute lowest ground in Tuscaloosa lies within the Black Warrior River channel/low bank. A flood crest is a water-surface elevation that is necessarily above the channel bed. Therefore, the city's lowest point is not above the projected crest."
+    }
+  },
+  "story_md": "This is a historical replay of conditions as of 10:00 a.m. CST (2020-02-11T16:00Z), during a flood on the Black Warrior River at Tuscaloosa (Oliver Lock and Dam).\n\nWhat we know from official sources at or before that time:\n- NWS/AHPS provides the river observations and forecast crest for the Black Warrior at Tuscaloosa (Oliver Lock and Dam). The specific observed stage and the exact forecast crest value/time are not included in the materials at hand here.\n- USGS site information (02465000) and USGS elevation data show that the city’s lowest elevations occur along and within the Black Warrior River corridor inside Tuscaloosa’s limits.\n\nAnswer to the question: Is the lowest point in Tuscaloosa above the projected Black Warrior crest? No. The city’s absolute lowest ground lies in or immediately adjacent to the river channel, and a flood crest is a water-surface height that is necessarily above the channel bed and the very lowest bank areas. Therefore, the lowest point is below the projected crest.\n\nWhat a stage means as an elevation: River stage (in feet) at this forecast point is measured relative to the gauge’s local datum. Converting a crest stage to an elevation above sea level requires adding the gauge’s datum elevation. The precise datum value for this point was not available in the materials provided here.\n\nWhat people in low areas near the river should do:\n- Stay off and away from flooded banks, roads, and paths. Do not enter floodwaters.\n- Follow guidance from Tuscaloosa County EMA and NWS Birmingham. Be prepared to move to higher ground if advised.\n- Keep monitoring NWS/AHPS for updated observations and forecasts.\n\nSources (available at or before 2020-02-11T16:00Z):\n- NWS AHPS River Forecasts and Observations for Black Warrior River at Tuscaloosa (Oliver Lock and Dam).\n- USGS site 02465000 (Black Warrior River at Tuscaloosa, AL) gauge information.\n- USGS 3DEP Elevation data for Tuscaloosa County, AL."
+}

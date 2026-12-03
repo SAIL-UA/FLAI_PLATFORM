@@ -1,0 +1,40 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_13",
+    "stage1": {
+      "place": "Alabama (all 67 counties)",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period": "2020-2024"
+    },
+    "stage2": {
+      "evidence_used": [
+        {"issuer": "CDC/ATSDR", "product_type": "SVI 2022", "issue_utc": null},
+        {"issuer": "NOAA NCEI", "product_type": "Storm Events Database", "issue_utc": null}
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The contents of the FLAI datasets were not provided in this session. Every county value, event count and statistic below is therefore null. Nothing has been estimated or recalled from memory.",
+        "Minority measure: the SVI 2022 county file ranked within Alabama, field RPL_THEME3 (Racial & Ethnic Minority Status, 0-1 percentile). The state-ranked file must be used, not the US-ranked file. Any value of -999 should be treated as missing.",
+        "Event measure: NCEI Storm Events records with EVENT_TYPE 'Flood' or 'Flash Flood', STATE 'ALABAMA' and BEGIN_DATE from 2020-01-01 to 2024-12-31. Only records already published by 2025-06-02 should be used. Events beginning in 2025 are excluded.",
+        "Records filed by NWS forecast zone (CZ_TYPE Z) must be mapped to their county. Records that span several counties are counted once per county listed.",
+        "Counties with no matching records count as a true 0 in the correlation. This is different from missing data.",
+        "Planned test: Spearman's rho on average ranks with ties, n = 67, two-sided. With n = 67, |rho| must be about 0.24 or more to be significant at 0.05.",
+        "Caveat: Storm Events counts reflect reporting density (population, spotter networks, NWS office practice across the Birmingham, Huntsville, Mobile and Tallahassee areas) as much as flood occurrence."
+      ]
+    },
+    "stage4": {
+      "county_count": 67,
+      "statewide_event_count": null,
+      "spearman_rho": null,
+      "association": null,
+      "significant_at_0_05": null,
+      "higher_minority_counties_have_more_floods": null,
+      "top_four_counties_by_event_count": null,
+      "interpretation": "The SVI 2022 and NCEI Storm Events values could not be read in this session, so the correlation was not computed and no direction or strength is claimed. The method is fixed: Spearman correlation across all 67 counties between the state-ranked minority percentile and the 2020-2024 Flood plus Flash Flood count. Any result should be read as a link with reported events, not with true flood risk."
+    }
+  },
+  "story_md": "# Do Alabama counties with more minority residents report more floods?\n\n*This is a historical replay. It is written as of 10 a.m. CDT on Monday, June 2, 2025. It uses only information that existed at that time.*\n\n**The short answer: we cannot say yet.** The question needs two datasets. The first is the CDC/ATSDR Social Vulnerability Index (SVI) 2022, which gives each county a minority status percentile ranked within Alabama. The second is the NOAA NCEI Storm Events database, which lists Flood and Flash Flood reports from 2020 through 2024. The numbers from these datasets were not available to us for this analysis. We will not guess.\n\nSo we cannot yet report three things:\n\n- the strength of the relation;\n- whether it is positive or negative;\n- which counties have the most events.\n\nWhen the data are in hand, we will compare all 67 counties using a rank correlation (Spearman). With 67 counties, a correlation of about 0.24 or more, in either direction, would be unlikely to happen by chance.\n\n**Why reported floods are not the same as flood risk.** Storm Events lists floods that someone reported to the National Weather Service. Some counties have more people, roads and storm spotters, so they report more. Rural flooding can go unrecorded. A county with few reports can still face serious danger, and a few years of records can miss rare large floods.\n\n**What is not known:** the county event counts, the correlation, and its direction. Even once computed, the result would show a pattern in reports. It would not show that minority status causes flooding.\n\n**What people should do:** Check FEMA flood maps for your address. Sign up for local emergency alerts. Never drive through flooded roads. Planners should pair any result with river gauge, rainfall and land data before deciding where to put resources.\n\n**Sources:**\n\n- CDC/ATSDR Social Vulnerability Index 2022, county data (dataset; no single issue time).\n- NOAA NCEI Storm Events Database, Flood and Flash Flood records for 2020-2024, as published by June 2, 2025 (dataset; no single issue time).\n"
+}
+```

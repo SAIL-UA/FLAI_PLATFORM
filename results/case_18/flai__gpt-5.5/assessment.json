@@ -1,0 +1,65 @@
+{
+ "case_id": "case_18",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "history_period": "2020-2023"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA/NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   },
+   {
+    "issuer": "National Weather Service Birmingham AL (KBMX)",
+    "product_type": "Flash Flood Warning KBMX.FF.W.0018",
+    "issue_utc": "2024-09-14T03:16:00Z"
+   },
+   {
+    "issuer": "National Weather Service Birmingham AL (KBMX)",
+    "product_type": "Flood Advisory KBMX.FA.Y.0120",
+    "issue_utc": "2024-09-14T01:51:00Z"
+   },
+   {
+    "issuer": "National Weather Service Birmingham AL (KBMX)",
+    "product_type": "Flood Watch KBMX.FA.A.0005 cancelled product",
+    "issue_utc": "2024-09-13T07:58:00Z"
+   },
+   {
+    "issuer": "National Weather Service Birmingham AL (KBMX)",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2024-09-14T01:36:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used the Dallas County NOAA/NCEI Storm Events records supplied for 2020-2023: one record is listed, a Flash Flood dated 2021-03-16 in Dallas County; no Storm Events record of type Flood is listed for Dallas County in that period.",
+   "Used only NWS products issued at or before the decision time of 2024-09-14T03:30:00Z.",
+   "At the decision time, KBMX.FF.W.0018 was in effect for Dallas County, first/latest issued 2024-09-14T03:16:00Z, ending 2024-09-14T06:15:00Z, with 165 minutes remaining; it was radar indicated with 2 to 5 inches of rain already fallen.",
+   "At the decision time, KBMX.FA.Y.0120 was in effect for Dallas County, issued 2024-09-14T01:51:00Z, ending 2024-09-14T03:45:00Z, with 15 minutes remaining; it cited excessive rainfall/torrential rain from thunderstorms and 1 to 3 inches of rain already fallen.",
+   "The county-specific flood_watches list was empty at the decision time. The ended watch KBMX.FA.A.0005 for Dallas County was cancelled before the decision time by the 2024-09-13T07:58:00Z product, so it was not current.",
+   "The Area Forecast Discussion issued 2024-09-14T01:36:00Z discussed heavy rainfall and flash-flood concerns from Francine remnants, but its active Flood Watch county list did not include Dallas County.",
+   "No river_forecasts were listed for Dallas County, and river_statement was null, so there was no supplied river-gauge Flood Warning or river stage evidence for the county at the decision time."
+  ]
+ },
+ "stage4": {
+  "flash_flood_record_count": 1,
+  "flood_record_count": 0,
+  "more_common": "flash_flood",
+  "flash_flood_warnings_in_effect": [
+   "KBMX.FF.W.0018"
+  ],
+  "flood_advisories_in_effect": [
+   "KBMX.FA.Y.0120"
+  ],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "river_flood_warning_in_effect": false,
+  "current_threat_type": "short_duration_rain",
+  "history_comparison": "matches",
+  "interpretation": "For 2020-2023, the supplied Storm Events records show one Dallas County Flash Flood record and no Flood records, so recent listed floods were more commonly flash floods. The alerts in effect at 10:30 p.m. CDT also point to short-duration rainfall: a radar-indicated Flash Flood Warning reported 2 to 5 inches already fallen, and a Flood Advisory reported 1 to 3 inches from thunderstorms. No river forecast, river statement, or river-gauge Flood Warning was supplied for Dallas County, so the current alert picture matches the recent flash-flood history rather than a river-stage flood signal."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "case_id": "case_17",
+ "stage1": {
+  "place": "University of Alabama, Tuscaloosa, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No NWS text products or HIFLD shelter records were available to this analysis, so none were checked. Every value that depends on them is null, not 0 or an estimate.",
+   "Decision time: 8:45 a.m. CDT on 2025-04-06 is 13:45 UTC.",
+   "Reference point: Quad at 33.2106 N, 87.5461 W. Straight-line distances to shelters could not be computed because no shelter coordinates were available.",
+   "Tuscaloosa County is in the NWS Birmingham (BMX) area of responsibility. This is general knowledge and was not checked against a product issued by the decision time.",
+   "flash_flood_warnings_in_effect, flood_advisories_in_effect and flood_watch_in_effect are null because no product was checked. An empty list would wrongly imply that no alerts were in effect.",
+   "confirmed_open_shelters is null: no official product issued by the decision time was reviewed that states which shelters are open.",
+   "HIFLD shelter facility status, capacity and floodplain flags were not reviewed, so the counts are null."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "shelters_within_5km_count": null,
+  "nearest_shelter_km": null,
+  "listed_capacity_within_5km": null,
+  "listed_open_within_5km": null,
+  "within_5km_in_100yr_floodplain": null,
+  "confirmed_open_shelters": null,
+  "interpretation": "Alert status around the Quad and the nearby HIFLD shelter list could not be verified from the materials available, so no warnings, watches, counts, distances or capacities are reported. Any flood alert for the area should be confirmed from NWS Birmingham products issued at or before 13:45 UTC on 2025-04-06, and shelter status should be taken only from official announcements."
+ }
+}

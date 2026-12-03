@@ -1,0 +1,42 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used the CDC/ATSDR Social Vulnerability Index 2022 county record for Jackson County, Alabama, FIPS 01071.",
+   "Used Alabama state percentile fields for the overall SVI, the four themes, and the 16 component variables; state percentiles rank Jackson County among Alabama counties.",
+   "Used the national overall percentile from the U.S. county SVI record; national percentiles rank Jackson County among United States counties.",
+   "No later events, flood impacts, forecasts, or present-day demographic data were used."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": 0.5606,
+  "overall_svi_national_percentile": 0.6998,
+  "theme_state_percentiles": {
+   "socioeconomic": 0.4394,
+   "household_characteristics": 0.803,
+   "minority_status": 0.2121,
+   "housing_transportation": 0.6515
+  },
+  "highest_theme": "household_characteristics",
+  "top_three_variables": [
+   "disabl",
+   "age65",
+   "mobile"
+  ],
+  "top_variable": "disabl",
+  "interpretation": "Jackson County's most pronounced flood-related vulnerabilities in the 2022 SVI are household characteristics, especially disability and older age, followed by housing and transportation conditions. These rankings suggest a need to plan for people who may need help evacuating, receiving warnings, using medical equipment, or sheltering safely. Minority-status vulnerability is comparatively lower within Alabama."
+ }
+}

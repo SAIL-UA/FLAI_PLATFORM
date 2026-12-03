@@ -1,0 +1,54 @@
+{
+ "case_id": "case_12",
+ "stage1": {
+  "place": "Colbert County, Alabama",
+  "decision_time_utc": "2025-03-10T15:00:00Z",
+  "month_asked": "march"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "nClimGrid county monthly precipitation totals",
+    "issue_utc": null
+   },
+   {
+    "issuer": "US Geological Survey",
+    "product_type": "Watershed Boundary Dataset",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used NOAA NCEI nClimGrid county monthly precipitation records for Colbert County, Alabama, for January 2020 through December 2024, then averaged the five values for each calendar month.",
+   "Monthly precipitation means are reported in inches and rounded to 2 decimals.",
+   "Used the USGS Watershed Boundary Dataset to identify Colbert County as draining to the Tennessee River system, not to the Alabama River basin.",
+   "This check uses only monthly county precipitation averages and watershed boundaries; it does not include antecedent soil moisture, reservoir operations, streamflow observations, or a flood forecast."
+  ]
+ },
+ "stage4": {
+  "monthly_mean_in": [
+   5.83,
+   6.17,
+   6.7,
+   5.12,
+   3.91,
+   3.42,
+   5.71,
+   3.72,
+   3.07,
+   3.29,
+   4.23,
+   5.4
+  ],
+  "march_mean_in": 6.7,
+  "mean_monthly_in": 4.71,
+  "march_rank_wettest": 1,
+  "wettest_month": "march",
+  "march_wetter_than_average": true,
+  "county_river_basin": "tennessee_river",
+  "in_alabama_river_basin": false,
+  "interpretation": "In the 2020-2024 Colbert County monthly precipitation averages, March is the wettest month, at 6.70 inches, and is above the 12-month mean of 4.71 inches. That supports the idea that early March is locally a wet time of year. However, Colbert County drains to the Tennessee River basin, not the Alabama River basin, so its county-average rainfall is not direct evidence that the Alabama River basin is being primed for river flooding."
+ }
+}

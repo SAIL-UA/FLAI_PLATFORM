@@ -1,0 +1,39 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_18",
+    "stage1": {
+      "place": "Dallas County, Alabama",
+      "decision_time_utc": "2024-09-14T03:30:00Z",
+      "history_period": "2020-2023"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS products or NCEI Storm Events records were available to me in this task. The prompt lists the datasets but gives none of their contents, so I did not read any record.",
+        "Because of that, I did not count Flood or Flash Flood records for Dallas County for 2020-2023. Both counts are null, not 0 and not an estimate.",
+        "I did not check Flash Flood Warnings, Flood Advisories, Flood Watches or river Flood Warnings in effect at 03:30Z on 2024-09-14 (10:30 p.m. CDT on 2024-09-13). I did not invent VTEC event IDs. The alert fields are null because 'none in effect' would be a claim I cannot support.",
+        "General background, not used as evidence: the remnants of Hurricane Francine were moving through the Southeast around 12-14 September 2024. This makes a watch or warning plausible, but it is not confirmation.",
+        "The decision time converts as 10:30 p.m. CDT (UTC-5) = 03:30Z on 14 September 2024. The history period is the stated 2020-2023.",
+        "To finish the case, someone needs to query Storm Events for Dallas County (types Flood and Flash Flood, 2020-2023). They also need to check NWS Birmingham (BMX) products issued at or before 2024-09-14T03:30Z, plus HML/river forecasts for Selma and other gauges in the county."
+      ]
+    },
+    "stage4": {
+      "flash_flood_record_count": null,
+      "flood_record_count": null,
+      "more_common": null,
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "river_flood_warning_in_effect": null,
+      "current_threat_type": null,
+      "history_comparison": null,
+      "interpretation": "I could not read the Storm Events records or the NWS alerts for this case, so I cannot say whether past floods in Dallas County were mostly river floods or flash floods. I also cannot say whether the alerts in effect on the night of 13 September 2024 point to river flooding, short-duration heavy rain, or both. These fields are left null instead of guessed, and the comparison needs the actual records."
+    }
+  },
+  "story_md": "# Dallas County, Alabama: flood history and alerts (historical replay)\n\n**This is a historical replay for 10:30 p.m. CDT on Friday, September 13, 2024 (03:30Z on September 14). It is not a live alert.** For current warnings, check weather.gov or your local NWS office.\n\n## What the records show\nThe question was whether floods in Dallas County from 2020 to 2023 were more often river floods or flash floods. I could not read the NOAA Storm Events records, so I have no counts and will not guess. I cannot say which type is more common.\n\n## What the alerts in effect show\nI also could not read the National Weather Service products for that night. I do not know whether a Flood Watch, Flash Flood Warning, Flood Advisory or river Flood Warning covered Dallas County. So I cannot say whether the threat was river flooding, short-duration heavy rain, or both, or whether it matches the history. Remnant moisture from Hurricane Francine was in the region at the time, but that is background only, not a finding.\n\n## What people should do tonight\n- Check the NWS Birmingham forecast and alerts, and the river forecast for the Alabama River at Selma.\n- Keep a way to receive warnings overnight, such as a weather radio or phone alerts.\n- Never drive through flooded roads. Move to higher ground if water rises quickly.\n- Follow county emergency management instructions.\n\n## What is not known\nThe flood record counts, which alerts were active, and how the two compare are all unknown here.\n\n## Sources\nNo sources were consulted, so none have issue times. To complete this, use the NOAA NCEI Storm Events database (Dallas County, 2020-2023) and NWS Birmingham products issued at or before 03:30Z on September 14, 2024."
+}
+```

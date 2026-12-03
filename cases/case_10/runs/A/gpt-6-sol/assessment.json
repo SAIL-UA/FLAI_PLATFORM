@@ -1,0 +1,26 @@
+{
+ "case_id": "case_10",
+ "stage1": {
+  "place": "Jefferson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period_year": 2024
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No NOAA NCEI Storm Events records or publication snapshots were available to check for this response.",
+   "Without the records as published by the decision time, the event types, begin dates, and episode identifiers cannot be verified. Unknown values are null, not zero."
+  ]
+ },
+ "stage4": {
+  "flood_event_count": null,
+  "flash_flood_event_count": null,
+  "flood_type_event_count": null,
+  "episode_count": null,
+  "event_dates": null,
+  "most_recent_event_date": null,
+  "interpretation": "The number of qualifying 2024 records cannot be established from the evidence available here. This does not mean that Jefferson County had no floods; it means the historical Storm Events records have not been verified."
+ }
+}

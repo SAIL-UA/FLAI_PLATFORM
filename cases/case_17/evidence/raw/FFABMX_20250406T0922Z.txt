@@ -1,0 +1,55 @@
+800 
+WGUS64 KBMX 060922
+FFABMX
+
+Flood Watch
+National Weather Service Birmingham AL
+422 AM CDT Sun Apr 6 2025
+
+ALZ011>015-017>050-062100-
+/O.CON.KBMX.FA.A.0003.000000T0000Z-250408T0000Z/
+/00000.0.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Marion-Lamar-Fayette-Winston-Walker-Blount-Etowah-Calhoun-
+Cherokee-Cleburne-Pickens-Tuscaloosa-Jefferson-Shelby-St. Clair-
+Talladega-Clay-Randolph-Sumter-Greene-Hale-Perry-Bibb-Chilton-
+Coosa-Tallapoosa-Chambers-Marengo-Dallas-Autauga-Lowndes-Elmore-
+Montgomery-Macon-Bullock-Lee-Russell-Pike-Barbour-
+Including the cities of Hamilton, Lanett, Montgomery, Union
+Springs, Dadeville, Sulligent, Lafayette, Carrollton, Fort
+Deposit, Eufaula, Eutaw, Moundville, Wetumpka, Marion,
+Tuscaloosa, Troy, Greensboro, Hayneville, Jasper, Moody,
+Birmingham, Phenix City, Centreville, Gadsden, Auburn, Selma,
+Roanoke, Double Springs, Talladega, Sylacauga, Rockford,
+Demopolis, Linden, Oneonta, Tuskegee, Pelham, Heflin, Anniston,
+Ashland, Centre, Prattville, Valley, Livingston, Vernon, Pell
+City, Hoover, Fayette, Tallassee, Alabaster, Clanton, Alexander
+City, Columbiana, and Opelika
+422 AM CDT Sun Apr 6 2025
+
+...FLOOD WATCH REMAINS IN EFFECT THROUGH MONDAY EVENING...
+
+* WHAT...Flooding caused by excessive rainfall remains likely.
+
+* WHERE...All of Central Alabama.
+
+* WHEN...Through Monday evening.
+
+* IMPACTS...Excessive runoff will likely result in flooding of 
+  rivers, creeks, streams, and other low-lying and flood-prone 
+  locations. Flooding may occur in poor drainage and urban areas.
+
+* ADDITIONAL DETAILS...
+  - Currently locations in northwest Alabama have already
+    received 2 to 4 inches. These amounts will slowly move east
+    through the day.
+  - http://www.weather.gov/safety/flood
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+You should monitor later forecasts and be alert for possible Flood 
+Warnings. Those living in areas prone to flooding should be prepared 
+to take action should flooding develop.
+
+&&
+
+$$

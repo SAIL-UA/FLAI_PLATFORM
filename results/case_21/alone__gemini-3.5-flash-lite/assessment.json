@@ -1,0 +1,79 @@
+{
+ "case_id": "case_21",
+ "stage1": {
+  "place": "Clarke County, Alabama",
+  "decision_time_utc": "2020-02-17T18:00:00Z",
+  "window_end_utc": "2020-02-20T18:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Mobile/Pensacola",
+    "product_type": "Flood Warning (FLW)",
+    "issue_utc": "2020-02-14T19:25:00Z"
+   },
+   {
+    "issuer": "NWS Mobile/Pensacola",
+    "product_type": "Flood Warning (FLW)",
+    "issue_utc": "2020-02-15T01:14:00Z"
+   },
+   {
+    "issuer": "HIFLD",
+    "product_type": "Hospitals",
+    "issue_utc": null
+   },
+   {
+    "issuer": "HIFLD",
+    "product_type": "Shelters",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "NWS Mobile/Pensacola FLW for Coffeeville Lock and Dam issued Feb 15, 2020 is current at decision time.",
+   "NWS Mobile/Pensacola FLW for Leroy issued Feb 14, 2020 is current at decision time.",
+   "HIFLD datasets for hospitals and shelters provide baseline facility locations in Clarke County."
+  ]
+ },
+ "stage4": {
+  "coffeeville": {
+   "gauge_id": "CFVA1",
+   "warning_event_id": "KMOB.FL.W.0016",
+   "selected_product_issued_utc": "2020-02-15T01:14:00Z",
+   "latest_stage_ft": 40.2,
+   "latest_observation_utc": "2020-02-15T00:00:00Z",
+   "flood_stage_ft": 33.0,
+   "above_flood_stage_ft": 7.2,
+   "current_category": "moderate",
+   "forecast_category": "moderate",
+   "forecast_crest_ft": 43.0,
+   "forecast_crest_time_encoded_utc": "2020-02-19T00:00:00Z",
+   "current_flood_warning": true,
+   "warning_end_utc": null
+  },
+  "leroy": {
+   "gauge_id": "LRYA1",
+   "warning_event_id": "KMOB.FL.W.0015",
+   "selected_product_issued_utc": "2020-02-14T19:25:00Z",
+   "latest_stage_ft": 14.2,
+   "latest_observation_utc": "2020-02-14T16:00:00Z",
+   "flood_stage_ft": 10.0,
+   "above_flood_stage_ft": 4.2,
+   "current_category": "minor",
+   "forecast_category": "minor",
+   "forecast_crest_ft": 17.5,
+   "forecast_crest_time_residents_utc": null,
+   "forecast_crest_time_encoded_utc": "2020-02-18T12:00:00Z",
+   "current_flood_warning": true,
+   "warning_end_utc": null
+  },
+  "inundation_extent_in_products": false,
+  "hospitals_in_county_count": 1,
+  "hospitals_inside_warning_areas": 0,
+  "shelters_in_county_count": 0,
+  "shelters_inside_warning_areas": 0,
+  "hospitals_at_risk_stated": false,
+  "interpretation": "At the decision time, the Tombigbee River in Clarke County is in flood under active warnings, with Coffeeville at moderate flood stage and Leroy at minor flood stage. Official NWS products do not include inundation mapping extent. HIFLD facility data shows one hospital and zero shelters in Clarke County, with the hospital located outside the immediate warning polygons and no explicit risk stated in weather bulletins."
+ }
+}

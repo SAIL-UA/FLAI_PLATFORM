@@ -1,0 +1,56 @@
+{
+ "case_id": "case_17",
+ "stage1": {
+  "place": "University of Alabama, Tuscaloosa, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Watch",
+    "issue_utc": "2025-04-06T09:22:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Statement (Flood Advisory KBMX.FA.Y.0029)",
+    "issue_utc": "2025-04-06T13:27:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Statement (Flood Advisory KBMX.FA.Y.0025)",
+    "issue_utc": "2025-04-06T10:33:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flash Flood Statement (cancellation of KBMX.FF.W.0009)",
+    "issue_utc": "2025-04-06T13:27:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The latest Flood Watch, KBMX.FA.A.0003, includes Tuscaloosa County and was in effect at the decision time.",
+   "Flood Advisory KBMX.FA.Y.0029 explicitly names the University of Alabama Quad. The area polygon for Flood Advisory KBMX.FA.Y.0025 also includes the Quad.",
+   "Flash Flood Warning KBMX.FF.W.0009 was cancelled at 2025-04-06T13:27:00Z and replaced by an advisory; it was not in effect at the decision time.",
+   "The HIFLD national shelter facility list was not supplied. No shelter facilities could be verified or measured from the Quad; the supplied college and fire-station records are not shelter-list records. Shelter counts, distances, capacities, listed status and floodplain flags therefore cannot be determined.",
+   "None of the supplied official products identifies an open shelter."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": [],
+  "flood_advisories_in_effect": [
+   "KBMX.FA.Y.0029",
+   "KBMX.FA.Y.0025"
+  ],
+  "flood_watch_in_effect": true,
+  "flood_watch_event_id": "KBMX.FA.A.0003",
+  "shelters_within_5km_count": null,
+  "nearest_shelter_km": null,
+  "listed_capacity_within_5km": null,
+  "listed_open_within_5km": null,
+  "within_5km_in_100yr_floodplain": null,
+  "confirmed_open_shelters": null,
+  "interpretation": "At 2025-04-06T13:45:00Z, the Quad was under a Flood Watch and two Flood Advisories, but no flash flood warning was in effect. The HIFLD shelter list is missing, so neither nearby listed facilities nor their capacity or status can be established. No supplied official product confirms that a shelter is open."
+ }
+}

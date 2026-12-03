@@ -1,0 +1,17 @@
+{
+ "case": "case_11",
+ "setup": "alone",
+ "model": "gpt-5.5",
+ "seconds": 60.4,
+ "prompt_tokens": 647,
+ "completion_tokens": 4427,
+ "answer_cost_usd": 0.13604,
+ "flai_helpers": null,
+ "provider": "openai",
+ "cost_usd": 0.13604,
+ "parsed": true,
+ "database": null,
+ "as_of": null,
+ "started": "2026-12-03T05:14:18Z",
+ "at": "2026-12-03T05:15:19Z"
+}

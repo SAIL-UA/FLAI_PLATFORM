@@ -1,0 +1,33 @@
+{
+ "cutoff_utc": "2020-02-11T16:00:00Z",
+ "required": [
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLS",
+   "issue_utc": "2020-02-11T15:51:00Z",
+   "product_id": "202002111551-KBMX-WGUS84-FLSBMX",
+   "why": "latest Oliver Lock and Dam statement"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLW",
+   "issue_utc": "2020-02-11T09:37:00Z",
+   "product_id": "202002110937-KBMX-WGUS44-FLWBMX",
+   "why": "preceding statement"
+  },
+  {
+   "issuer": "USGS",
+   "product_type": "Gauge site data",
+   "issue_utc": null,
+   "why": "gauge datum"
+  }
+ ],
+ "optional": [
+  {
+   "issuer": "USGS",
+   "product_type": "3DEP elevation",
+   "issue_utc": null,
+   "why": "ground elevation"
+  }
+ ]
+}

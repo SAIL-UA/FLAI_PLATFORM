@@ -1,0 +1,65 @@
+{
+  "assessment_json": {
+    "case_id": "case_20",
+    "stage1": {
+      "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+      "decision_time_utc": "2020-02-11T16:00:00Z",
+      "window_end_utc": "2020-02-14T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS",
+          "product_type": "River forecast at Tuscaloosa (Oliver Lock and Dam)",
+          "issue_utc": null
+        },
+        {
+          "issuer": "USGS",
+          "product_type": "Gauge site data for Black Warrior River at Tuscaloosa",
+          "issue_utc": null
+        },
+        {
+          "issuer": "USGS",
+          "product_type": "Elevation data",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "NWS river forecast: the dated product text and its issue time were not supplied, so whether it was current or replaced at the decision time cannot be verified.",
+        "USGS gauge site data: the dated observations were not supplied, so the latest reading and whether it was current cannot be verified.",
+        "USGS elevation data: the relevant elevation value and dataset/version were not supplied, so the lowest point cannot be verified.",
+        "No supplied product permits checking whether it refers to another gauge."
+      ],
+      "gauge_id": null,
+      "warning_event_id": null,
+      "selected_product_issued_utc": null,
+      "bulletin_age_minutes": null,
+      "observed_age_minutes": null
+    },
+    "stage4": {
+      "latest_stage_ft": null,
+      "latest_observation_utc": null,
+      "prior_stage_ft": null,
+      "prior_observation_utc": null,
+      "observed_change_ft": null,
+      "flood_stage_ft": null,
+      "above_flood_stage_ft": null,
+      "current_category": null,
+      "forecast_category": null,
+      "forecast_crest_ft": null,
+      "forecast_crest_time_encoded_utc": null,
+      "fall_below_flood_stage_encoded_utc": null,
+      "current_flood_warning": null,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": [],
+      "gauge_datum_ft": null,
+      "gauge_datum_vertical": null,
+      "forecast_crest_elevation_ft": null,
+      "lowest_point_above_crest": null,
+      "interpretation": "The supplied material identifies the relevant source types but does not include the dated forecast, gauge readings, or elevation value needed to answer the comparison. Therefore it is not possible to determine from this material whether Tuscaloosa’s lowest point is above the projected crest."
+    }
+  },
+  "story_md": "This is a historical replay for 10 a.m. CST on February 11, 2020—not a live flood alert. The information supplied for this replay identifies the NWS river forecast point as Tuscaloosa (Oliver Lock and Dam), but it does not include the NWS forecast issued by the decision time or the associated gauge readings. It also does not provide the relevant USGS elevation value for Tuscaloosa’s lowest point.\n\nBecause those values are missing, I cannot responsibly state the observed river stage, the forecast crest, or whether the lowest point is above that crest. A river stage is the height of the water above the gauge’s reference zero; to express the crest as an elevation above sea level, the gauge’s datum and vertical datum are needed as well. Those datum details are not supplied here. The comparison must not be guessed from a general description of flooding.\n\nPeople in low-lying areas near the Black Warrior River should follow current official NWS warnings and instructions from local emergency officials, avoid flooded roads, and move to higher ground if told to evacuate. This replay does not establish which locations flooded or what the water level was at any particular property. For an actual historical determination, the dated NWS forecast and warning products, the corresponding USGS gauge observations and datum, and the applicable USGS elevation data must be checked together.\n\nSources identified for this replay: NWS river forecast at Tuscaloosa (issue time not supplied); USGS gauge site data (observation times and values not supplied); USGS elevation data (dataset/version and value not supplied)."
+}

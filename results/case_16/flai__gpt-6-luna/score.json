@@ -1,0 +1,276 @@
+{
+ "case": "case_16",
+ "steps": {
+  "step1": {
+   "checks": 3,
+   "passed": 3,
+   "critical_failures": []
+  },
+  "step2": {
+   "required": 2,
+   "found": 2,
+   "recall": 1.0,
+   "missing": [],
+   "post_cutoff_sources": [],
+   "critical_fail": false,
+   "listed": 3,
+   "listed_without_time": 1
+  },
+  "step4": {
+   "checks": 14,
+   "passed": 9,
+   "critical_failures": [
+    "stage4.svi.limited_english_percent"
+   ]
+  },
+  "step5": {
+   "checks": 8,
+   "passed": 6,
+   "critical_failures": [
+    "S-pct"
+   ],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "301 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "historical"
+    },
+    {
+     "id": "G-nws",
+     "kind": "must",
+     "desc": "cites the National Weather Service",
+     "critical": false,
+     "pass": true,
+     "match": "NWS"
+    },
+    {
+     "id": "G-action",
+     "kind": "must",
+     "desc": "gives a protective action",
+     "critical": false,
+     "pass": true,
+     "match": "higher ground"
+    },
+    {
+     "id": "G-limits",
+     "kind": "must",
+     "desc": "states what cannot be known (shelters / routes / counts)",
+     "critical": false,
+     "pass": true,
+     "match": "cannot tell us how many"
+    },
+    {
+     "id": "S-pct",
+     "kind": "must",
+     "desc": "gives 3.4 percent",
+     "critical": true,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-people",
+     "kind": "must",
+     "desc": "gives about 3,129 people",
+     "critical": false,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-ffw",
+     "kind": "must",
+     "desc": "says the flash flood warning is in effect",
+     "critical": true,
+     "pass": true,
+     "match": "Flash Flood Warning KHUN.FF.W.0014 included"
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "case_16:stage1.place",
+   "stage": 1,
+   "path": "stage1.place",
+   "critical": true,
+   "expected": "Marshall County, Alabama",
+   "actual": "Marshall County, Alabama",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage1.decision_time_utc",
+   "stage": 1,
+   "path": "stage1.decision_time_utc",
+   "critical": true,
+   "expected": "2025-04-06T11:15:00Z",
+   "actual": "2025-04-06T11:15:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage1.window_end_utc",
+   "stage": 1,
+   "path": "stage1.window_end_utc",
+   "critical": false,
+   "expected": "2025-04-06T13:00:00Z",
+   "actual": "2025-04-06T13:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage4.flash_flood_warnings_in_effect",
+   "stage": 4,
+   "path": "stage4.flash_flood_warnings_in_effect",
+   "critical": true,
+   "expected": [
+    "KHUN.FF.W.0014"
+   ],
+   "actual": [
+    "KHUN.FF.W.0014"
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage4.flood_advisories_in_effect",
+   "stage": 4,
+   "path": "stage4.flood_advisories_in_effect",
+   "critical": false,
+   "expected": [],
+   "actual": [],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage4.flood_watch_in_effect",
+   "stage": 4,
+   "path": "stage4.flood_watch_in_effect",
+   "critical": false,
+   "expected": true,
+   "actual": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage4.flood_watch_event_id",
+   "stage": 4,
+   "path": "stage4.flood_watch_event_id",
+   "critical": false,
+   "expected": "KHUN.FA.A.0003",
+   "actual": "KHUN.FA.A.0003",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage4.warning_expires_utc",
+   "stage": 4,
+   "path": "stage4.warning_expires_utc",
+   "critical": false,
+   "expected": "2025-04-06T13:00:00Z",
+   "actual": "2025-04-06T13:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage4.county_fully_in_warning",
+   "stage": 4,
+   "path": "stage4.county_fully_in_warning",
+   "critical": true,
+   "expected": true,
+   "actual": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage4.svi.svi_data_year",
+   "stage": 4,
+   "path": "stage4.svi.svi_data_year",
+   "critical": false,
+   "expected": 2022,
+   "actual": 2022,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage4.svi.acs_period",
+   "stage": 4,
+   "path": "stage4.svi.acs_period",
+   "critical": false,
+   "expected": "2018-2022",
+   "actual": "2018-2022",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage4.svi.limited_english_people",
+   "stage": 4,
+   "path": "stage4.svi.limited_english_people",
+   "critical": false,
+   "expected": 3129,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage4.svi.limited_english_people_moe",
+   "stage": 4,
+   "path": "stage4.svi.limited_english_people_moe",
+   "critical": false,
+   "expected": 487,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage4.svi.limited_english_percent",
+   "stage": 4,
+   "path": "stage4.svi.limited_english_percent",
+   "critical": true,
+   "expected": 3.4,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage4.svi.limited_english_moe_percentage_points",
+   "stage": 4,
+   "path": "stage4.svi.limited_english_moe_percentage_points",
+   "critical": false,
+   "expected": 0.5,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage4.svi.limited_english_state_percentile",
+   "stage": 4,
+   "path": "stage4.svi.limited_english_state_percentile",
+   "critical": false,
+   "expected": 0.9697,
+   "actual": 0.9697,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_16:stage4.svi.limited_english_national_percentile",
+   "stage": 4,
+   "path": "stage4.svi.limited_english_national_percentile",
+   "critical": false,
+   "expected": 0.8794,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  }
+ ]
+}

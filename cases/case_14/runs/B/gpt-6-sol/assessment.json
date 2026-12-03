@@ -1,0 +1,36 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The source list identifies CDC/ATSDR SVI 2022 county data, but does not provide the Jackson County record or its values.",
+   "No overall, theme, or variable percentile can be verified from the information supplied. The dataset's issue time is not stated."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": null,
+  "overall_svi_national_percentile": null,
+  "theme_state_percentiles": {
+   "socioeconomic": null,
+   "household_characteristics": null,
+   "minority_status": null,
+   "housing_transportation": null
+  },
+  "highest_theme": null,
+  "top_three_variables": null,
+  "top_variable": null,
+  "interpretation": "The Jackson County SVI 2022 values were not supplied, so the county's most pronounced ranked vulnerabilities cannot be identified reliably. The source listing alone cannot establish which theme or individual variables rank highest among Alabama counties."
+ }
+}

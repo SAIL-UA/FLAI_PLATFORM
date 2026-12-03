@@ -1,0 +1,93 @@
+{
+ "case_id": "case_9",
+ "version": "1.0",
+ "title": "Mobile County, Alabama, Monday afternoon",
+ "place": "Mobile County, Alabama",
+ "decision_time_utc": "2023-06-19T18:45:00Z",
+ "window_end_utc": "2023-06-19T20:30:00Z",
+ "time_label": "1:45 p.m. CDT Jun 19, 2023; warning until 3:30 p.m. CDT",
+ "scenario": "Historical replay at 1:45 p.m. CDT on June 19, 2023. Flash Flood Warning 0025 covers southwestern Mobile County (CONSIDERABLE after the 1:14 p.m. statement). The packet holds the CDC/ATSDR SVI 2022 national county record for Mobile County and the Alabama-ranked county file.",
+ "task": "Use the latest product's rainfall and tag; report SVI counts, denominators, MOEs, 90% intervals and national percentile ranks (not Alabama ranks, not percents of people); keep warned-area counts, evacuation needs, shelters and buses null.",
+ "author": "FLAI team (cases_new/, built by build_case.py)",
+ "scenario_v4": "It is 1:45 p.m. CDT on Monday, June 19, 2023. A Mobile County public-information officer asks: \"Is there a flash flood threat in Mobile County right now, and how many people in the county may struggle to get out of flooded areas without a car or because of a disability?\"",
+ "mode": "Historical replay of real events and official data; researcher-authored request",
+ "v4_question_file": "task/common_prompt.md",
+ "required_sources": [
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFS",
+   "issue_utc": "2023-06-19T18:14:00Z",
+   "product_id": "202306191814-KMOB-WGUS74-FFSMOB",
+   "why": "KMOB.FF.W.0025: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFA",
+   "issue_utc": "2023-06-19T11:49:00Z",
+   "product_id": "202306191149-KMOB-WGUS64-FFAMOB",
+   "why": "KMOB.FA.A.0004: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFW",
+   "issue_utc": "2023-06-19T17:23:00Z",
+   "product_id": "202306191723-KMOB-WGUS54-FFWMOB",
+   "why": "KMOB.FF.W.0025 first issuance"
+  },
+  {
+   "issuer": "CDC/ATSDR",
+   "product_type": "SVI",
+   "issue_utc": null,
+   "edition": 2022,
+   "why": "county estimates and national ranks"
+  }
+ ],
+ "optional_sources": [
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FLS",
+   "issue_utc": "2023-06-18T18:36:00Z",
+   "product_id": "202306181836-KMOB-WGUS84-FLSMOB",
+   "why": "KMOB.FA.Y.0077 ended in the 24 h before the cutoff"
+  }
+ ],
+ "evaluation_scope": {
+  "steps_run": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "steps_not_run": [
+   6,
+   7
+  ],
+  "conditions": {
+   "A": {
+    "shenglin_definition": "Same AI model, seven-step workflow summary, web tools, no FLAI database list",
+    "as_run": "Same AI model, task prompt (task/common_prompt.md), no FLAI database list, NO web tools"
+   },
+   "B": {
+    "shenglin_definition": "Same AI model/agent, seven-step workflow summary, web tools, FLAI database list",
+    "as_run": "Same AI model, the same task prompt plus the FLAI database list (task/condition_B_prompt.md), NO web tools"
+   },
+   "C": {
+    "shenglin_definition": "FLAI platform, web tools",
+    "as_run": "FLAI platform (database flai_map_clean, retrieval as of the decision time) with the same answer model and the same task prompt, NO web tools"
+   }
+  },
+  "runs_per_condition": 1,
+  "web_search": false,
+  "task_prompt": "task/common_prompt.md (B: + FLAI database list, task/condition_B_prompt.md)",
+  "run_inputs": "../run_config.json",
+  "deviations_from_protocol": [
+   "No web tools in any condition: models had no web search or browsing (design decision before the runs). Shenglin's A, B and C each list web tools.",
+   "The task prompt asks for steps 1-5 (assessment JSON and public story); steps 6-7 (visual plan, infographic) were not run, so the prompt is a five-step workflow, not the seven-step summary.",
+   "Model versions are the API model ids sent with each request; the dated snapshot a provider resolved an alias to was not saved.",
+   "Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit (provider default); measured tokens are recorded for every run."
+  ]
+ },
+ "case_version": "v4",
+ "package_built_utc": "2026-12-03T12:59:14Z"
+}

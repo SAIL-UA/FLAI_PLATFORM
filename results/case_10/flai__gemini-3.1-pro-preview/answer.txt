@@ -1,0 +1,43 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_10",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period_year": 2024
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events Database",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Filtered flood_event_history records for dates beginning with '2024'.",
+        "Found 4 total events: 2024-03-01 (Flood), 2024-05-09 (Flash Flood), 2024-09-14 (Flash Flood), and 2024-09-14 (Flash Flood).",
+        "Grouped the 4 events into 3 distinct dates to determine episode count.",
+        "Split counts by type: 3 Flash Flood records, 1 Flood record."
+      ]
+    },
+    "stage4": {
+      "flood_event_count": 4,
+      "flash_flood_event_count": 3,
+      "flood_type_event_count": 1,
+      "episode_count": 3,
+      "event_dates": [
+        "2024-03-01",
+        "2024-05-09",
+        "2024-09-14"
+      ],
+      "most_recent_event_date": "2024-09-14",
+      "interpretation": "In 2024, Jefferson County recorded exactly four flood events in the NCEI Storm Events database, distributed across three storm episodes. The majority of the records were Flash Floods, underscoring the rapid-onset nature of the region's flood hazards."
+    }
+  },
+  "story_md": "Jefferson County, Alabama belongs to Timezone: America/Chicago (Central Time).\n\n*Note: This is a historical replay based on information available as of 10:00 a.m. CDT on June 2, 2025.*\n\nFor the annual hazard report, a review of the NOAA National Centers for Environmental Information (NCEI) Storm Events database shows that Jefferson County recorded exactly four flood events during the 2024 calendar year.\n\nThese four records are split into two categories: three were classified as Flash Floods, and one was classified as a regular Flood. The database indicates that these events occurred during three distinct storm episodes. The recorded dates for these episodes were March 1 (Flood), May 9 (Flash Flood), and September 14 (two Flash Flood reports). The most recent flood events of the year happened on September 14, 2024.\n\nIt is helpful to know what a Storm Events record does and does not count. The database tallies reported occurrences of significant weather phenomena that cause damage, disrupt transportation, or pose a threat to life and property. However, because it relies on post-storm reports from emergency management, local law enforcement, and the public, it does not count every minor puddle or overflowing drainage ditch. What is not known from this count alone is the localized severity, the extent of undocumented nuisance flooding, or the specific financial toll of each incident.\n\nBecause flash floods account for the majority of these events, residents should remember that dangerous water levels can rise in minutes. Always have multiple ways to receive weather alerts. If you encounter a flooded roadway, remember to turn around, don't drown—it only takes a small amount of moving water to sweep away a vehicle. \n\n**Sources Used:**\n- NOAA NCEI Storm Events Database (Issue time: null, accessed via historical data valid up to June 2, 2025)."
+}
+```

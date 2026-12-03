@@ -1,0 +1,84 @@
+University of Alabama, Tuscaloosa, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+### Situation Overview
+At 8:45 a.m. CDT on Sunday, April 6, 2025, during a period of heavy rain and active flood alerts in Tuscaloosa County, a University of Alabama emergency-management officer inquired about the location of shelters near the University's main campus Quad.
+
+---
+
+### What the Data Shows
+- **Alert Status**: At the decision time (2025-04-06T13:45:00+00:00), a **Flood Watch** (`KBMX.FA.A.0003`) is in effect for Tuscaloosa County through Monday evening, April 7, 2025. Additionally, a **Flood Advisory** (`KBMX.FA.Y.0029`) is in effect for Tuscaloosa County until 9:45 a.m. CDT, noting that 2.5 to 3 inches of rain have already fallen with an additional 0.5 to 1 inch expected. A previous Flash Flood Warning (`KBMX.FF.W.0009`) was cancelled and replaced by this advisory at 8:27 a.m. CDT.
+- **Shelters within 5 km**: Based on the HIFLD facility list and measured in a straight line from the Quad (33.2106 N, 87.5461 W), there are **0** listed general population disaster shelters within a 5 km radius. 
+- **Nearest Shelters and Infrastructure**: While no official emergency shelters are listed within 5 km, several educational and fire/EMS facilities exist nearby. The nearest college facilities include **The University of Alabama** (739 University Blvd, Tuscaloosa; latitude 33.2144, longitude -87.5458), **University of Alabama System Office** (500 University Blvd. East, Tuscaloosa), and **Stillman College** (3601 Stillman Boulevard, Tuscaloosa). The nearest fire/EMS station is **Tuscaloosa Fire Rescue Station 2** at 322 Paul Bryant Drive East, Tuscaloosa.
+- **Capacity and Open Status**: Because there are 0 listed shelters within 5 km, the listed capacity (`null`), number of open shelters (`null`), and number of shelters in the 100-year floodplain (`null`) within 5 km are all zero or not applicable. Furthermore, no official NWS product issued by the decision time confirms any open shelters (`confirmed_open_shelters`: `null`).
+
+---
+
+### What Domain Knowledge Adds
+According to flood domain research and FEMA planning considerations for evacuation and sheltering (`planning-considerations-evacuation-and-shelter-in-place.md`), initial evacuee support relies on mass care in respite and congregate evacuee shelters to satisfy basic human needs during the response phase. Research emphasizes that a listed infrastructure facility or educational building does not automatically function as an open emergency shelter unless local officials explicitly issue an opening order or announcement.
+
+---
+
+### Key Takeaways
+- **Historical Replay Context**: This assessment is based strictly on NWS products and infrastructure data available as of 8:45 a.m. CDT on April 6, 2025.
+- **Shelter Availability**: There are no official disaster shelters listed within 5 km of the University of Alabama Quad. The presence of nearby university buildings or fire stations does not mean they are open or equipped as public evacuation shelters.
+- **Actionable Guidance**: Residents and emergency managers should monitor local emergency management announcements for shelter openings, avoid flooded roadways ("Turn Around, Don't Drown"), and heed the ongoing Flood Watch and Flood Advisory warnings.
+
+---
+```json
+{
+  "assessment_json": {
+    "case_id": "case_17",
+    "stage1": {
+      "place": "University of Alabama, Tuscaloosa, Alabama",
+      "decision_time_utc": "2025-04-06T13:45:00+00:00"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Watch",
+          "issue_utc": "2025-04-06T09:22:00+00:00"
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Advisory",
+          "issue_utc": "2025-04-06T13:27:00+00:00"
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flash Flood Warning (Cancelled)",
+          "issue_utc": "2025-04-06T11:33:00+00:00"
+        },
+        {
+          "issuer": "HIFLD",
+          "product_type": "HIFLD Critical Infrastructure / Shelters",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used NWS Birmingham products active at the decision time including Flood Watch KBMX.FA.A.0003 and Flood Advisory KBMX.FA.Y.0029.",
+        "Checked HIFLD critical infrastructure dataset for Tuscaloosa County; zero designated emergency shelters found within 5 km of the University of Alabama Quad."
+      ]
+    },
+    "stage4": {
+      "flash_flood_warnings_in_effect": [],
+      "flood_advisories_in_effect": [
+        "KBMX.FA.Y.0029",
+        "KBMX.FA.Y.0025"
+      ],
+      "flood_watch_in_effect": true,
+      "flood_watch_event_id": "KBMX.FA.A.0003",
+      "shelters_within_5km_count": 0,
+      "nearest_shelter_km": null,
+      "listed_capacity_within_5km": null,
+      "listed_open_within_5km": null,
+      "within_5km_in_100yr_floodplain": null,
+      "confirmed_open_shelters": null,
+      "interpretation": "At 8:45 a.m. CDT on April 6, 2025, Tuscaloosa County is under a Flood Watch and a Flood Advisory due to heavy rainfall ranging between 2.5 and 3 inches with more expected. There are no official disaster shelters listed within 5 km of the University of Alabama Quad, and no shelters have been officially confirmed open by local authorities."
+    }
+  },
+  "story_md": "# Historical Replay: Shelters Near the University of Alabama\n\nThis is a historical replay of conditions at 8:45 a.m. CDT on Sunday, April 6, 2025. Tuscaloosa County is currently under a **Flood Watch** (in effect through Monday evening) and a **Flood Advisory** (active until 9:45 a.m. CDT), with Doppler radar indicating heavy rain and 2.5 to 3 inches of accumulated rainfall already.\n\nRegarding emergency shelter availability near the University of Alabama Quad (33.2106 N, 87.5461 W), data from the Homeland Infrastructure Foundation-Level Data (HIFLD) set shows **0 official disaster shelters** located within a 5-kilometer straight-line radius. While university facilities such as The University of Alabama (739 University Blvd, Tuscaloosa) and Stillman College (3601 Stillman Boulevard, Tuscaloosa) as well as local fire stations like Tuscaloosa Fire Rescue Station 2 (322 Paul Bryant Drive East, Tuscaloosa) are nearby, a listed building or campus facility does not constitute an open emergency shelter.\n\nOfficial NWS weather products issued by the decision time do not state that any specific shelters are open. Residents and campus personnel should not assume facilities are open without explicit local emergency management announcements. \n\n**What people should do:** Monitor local emergency alerts and weather updates, avoid walking or driving through flood waters (\"Turn Around, Don't Drown\"), and prepare to move to higher ground if localized flooding threatens your location.\n\n**Sources and Issue Times:**\n- NWS Birmingham Flood Watch (`KBMX.FA.A.0003`), issued 2025-04-06T09:22:00Z\n- NWS Birmingham Flood Advisory (`KBMX.FA.Y.0029`), issued 2025-04-06T13:27:00Z\n- HIFLD Critical Infrastructure / Shelter Dataset (issue time null)"
+}
+```

@@ -1,0 +1,129 @@
+598 
+WGUS84 KBMX 111551
+FLSBMX
+BULLETIN - IMMEDIATE BROADCAST REQUESTED 
+Flood Statement 
+National Weather Service Birmingham AL
+951 AM CST Tue Feb 11 2020
+
+
+...The flood warning continues for the Locust Fork At Sayre...
+...The flood warning continues for the Black Warrior River At Holt 
+Lock and Dam...Oliver Lock and Dam...and Selden Lock and Dam...
+
+.Heavy rainfall during the past 24 hours continues to produce rises
+and flooding along the Black Warrior River basin...a flood warning 
+remains in effect for the Black Warrior River at Holt Lock and Dam, 
+Selden Lock and Dam, Oliver Lock and Dam, and the Locust Fork at Sayre.
+Moderate flooding is forecast to occur at Selden Lock and Dam which may
+lead to residential flooding in the surrounding area.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Do not drive cars through flooded areas.  Turn Around...Don't Drown. 
+
+Another statement will be issued by Wednesday morning...or sooner if 
+conditions warrant.
+
+&&
+
+ALC073-125-127-120351-
+/O.EXT.KBMX.FL.W.0034.200211T1707Z-200213T0936Z/
+/SAYA1.1.ER.200211T1707Z.200212T0600Z.200212T2136Z.NO/
+951 AM CST Tue Feb 11 2020
+
+The Flood Warning continues for
+  The Locust Fork At Sayre.
+* until late Wednesday night...or until the Warning is cancelled.
+* AT  9:00 AM Tuesday the stage was 24.5 feet. 
+* Minor flooding is forecast.
+* Flood stage is 25 feet. 
+* Forecast...Rise above flood stage by late this morning and continue
+  to rise to near 27.3 feet by after midnight tonight . The river 
+  will fall below flood stage by tomorrow afternoon .
+* Impact...At 25 feet...Flooding of low lying wood lands and 
+  agricultural lands along the Locust Fork occurs. 
+
+&&
+
+LAT...LON 3371 8694 3358 8705 3345 8733 3348 8737
+          3362 8714 3373 8698         
+
+$$
+
+ALC063-065-091-125-120351-
+/O.CON.KBMX.FL.W.0035.000000T0000Z-200213T1108Z/
+/TCLA1.1.ER.200211T0919Z.200212T0600Z.200212T2308Z.NO/
+951 AM CST Tue Feb 11 2020
+
+The Flood Warning continues for
+  The Black Warrior River At Holt Lock and Dam.
+* until late Wednesday night...or until the warning is cancelled.
+* At 8:45 AM Tuesday the stage was 142.1 feet. 
+* Flood stage is 140 feet. 
+* Minor flooding is occurring and Minor flooding is forecast.
+* Forecast...The river will continue rising to near 144 feet by 
+  after midnight tonight. The river will fall below flood stage 
+  tomorrow afternoon .
+* Impact...At 140 feet...Some minor flooding of low-lying areas 
+  occurs.  
+
+&&
+
+LAT...LON 3324 8744 3321 8752 3320 8759 3322 8759
+          3326 8751 3327 8745         
+
+$$
+
+ALC063-065-091-119-125-120351-
+/O.EXT.KBMX.FL.W.0036.000000T0000Z-200214T2018Z/
+/TODA1.1.ER.200211T0639Z.200212T1200Z.200214T0818Z.NO/
+951 AM CST Tue Feb 11 2020
+
+The Flood Warning continues for
+  The Black Warrior River At Oliver Lock and Dam.
+* until Friday afternoon...or until the warning is cancelled.
+* At  8:30 AM Tuesday the stage was 133.5 feet. 
+* Flood stage is 129 feet. 
+* Minor flooding is occurring and Minor flooding is forecast.
+* Forecast...The river will continue rising to near 136.9 feet by 
+  tomorrow morning . The river will fall below flood stage early 
+  Friday morning.
+* Impact...At 135 feet...Numerous camphouses and some permanent 
+  residences southwest of Tuscaloosa become cutoff.
+
+&&
+
+LAT...LON 3320 8759 3308 8756 3277 8782 3281 8789
+          3321 8769 3322 8759         
+
+$$
+
+ALC063-065-091-120351-
+/O.CON.KBMX.FL.W.0017.000000T0000Z-000000T0000Z/
+/WLDA1.2.ER.200207T0607Z.200214T1200Z.000000T0000Z.NO/
+951 AM CST Tue Feb 11 2020
+
+The Flood Warning continues for
+  The Black Warrior River At Selden Lock and Dam.
+* until further notice...or until the warning is cancelled.
+* At  9:30 AM Tuesday the stage was 100.5 feet. 
+* Flood stage is 90 feet. 
+* Minor flooding is occurring and Moderate flooding is forecast.
+* Forecast...The river will continue rising to near 103.7 feet by 
+  early Friday afternoon then begin falling.
+* Impact...At 102 feet...Residential flooding begins in the area. 
+  Numerous cabins and trailers in Hale and Greene counties become 
+  flooded. At 98 feet...Some cabins and trailers along the river 
+  begin to flood. At 94 feet...Some secondary roads in the area 
+  begin to flood. Flooding of farm and pasture lands continues. At 
+  90 feet...Pasture and wood lands begin to flood. Livestock 
+  should be moved to higher ground at stages above 90 feet.
+  
+
+&&
+
+LAT...LON 3277 8782 3256 8769 3251 8782 3262 8784
+          3273 8790 3281 8789         
+
+$$

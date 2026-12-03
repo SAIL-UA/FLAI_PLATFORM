@@ -1,0 +1,75 @@
+{
+ "case_id": "case_20",
+ "stage1": {
+  "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+  "decision_time_utc": "2020-02-11T16:00:00Z",
+  "window_end_utc": "2020-02-14T16:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Statement for KBMX.FL.W.0036 (Black Warrior River at Oliver Lock and Dam)",
+    "issue_utc": "2020-02-11T15:51:00Z"
+   },
+   {
+    "issuer": "NWS RFC/NWS AHPS",
+    "product_type": "River Forecast (TODA1 - Oliver Lock and Dam)",
+    "issue_utc": "2020-02-11T15:30:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Hydrologic Statement (RVSBMX)",
+    "issue_utc": "2020-02-11T15:33:00Z"
+   },
+   {
+    "issuer": "USGS",
+    "product_type": "USGS elevation data (county statistics)",
+    "issue_utc": null
+   },
+   {
+    "issuer": "USGS",
+    "product_type": "USGS elevation data (site elevation near Oliver Lock and Dam)",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "KBMX.FL.W.0036 Flood Statement issued 2020-02-11T15:51Z is current at the decision time (10:00 AM CST) and provides the latest observation and forecast for Oliver Lock and Dam (TODA1).",
+   "Earlier KBMX.FL.W.0036 products are superseded; used only to extract the prior observation for change calculations.",
+   "The NWS River Forecast (issued 2020-02-11T15:30Z) for TODA1 confirms a crest of 136.9 ft on 2020-02-12T12:00Z; used for cross-check.",
+   "The Hydrologic Statement (RVSBMX, 2020-02-11T15:33Z) lists Oliver Lock and Dam with the same forecast trend; supportive but not the primary source.",
+   "USGS elevation datasets provide county-level minimum elevation (55.77 ft) and a point elevation near Oliver Lock and Dam (124.67 ft), but do not specify the absolute lowest point within the City of Tuscaloosa. Gauge datum needed for direct elevation comparison is not provided in the available sources."
+  ],
+  "gauge_id": "TODA1",
+  "warning_event_id": "KBMX.FL.W.0036",
+  "selected_product_issued_utc": "2020-02-11T15:51:00Z",
+  "bulletin_age_minutes": 9,
+  "observed_age_minutes": 90
+ },
+ "stage4": {
+  "latest_stage_ft": 133.5,
+  "latest_observation_utc": "2020-02-11T14:30:00Z",
+  "prior_stage_ft": 130.4,
+  "prior_observation_utc": "2020-02-11T08:30:00Z",
+  "observed_change_ft": 3.1,
+  "flood_stage_ft": 129.0,
+  "above_flood_stage_ft": 4.5,
+  "current_category": "minor",
+  "forecast_category": "minor",
+  "forecast_crest_ft": 136.9,
+  "forecast_crest_time_encoded_utc": "2020-02-12T12:00:00Z",
+  "fall_below_flood_stage_encoded_utc": "2020-02-14T08:18:00Z",
+  "current_flood_warning": true,
+  "warning_end_utc": "2020-02-14T20:18:00Z",
+  "conditional_impact_levels_ft": [
+   135.0
+  ],
+  "gauge_datum_ft": null,
+  "gauge_datum_vertical": null,
+  "forecast_crest_elevation_ft": null,
+  "lowest_point_above_crest": null,
+  "interpretation": "At 10:00 AM CST, the Black Warrior River at Oliver Lock and Dam (TODA1) is at 133.5 ft and rising, with a forecast crest of 136.9 ft around 12:00Z on Feb 12. Because the gauge datum (vertical reference) is not provided, we cannot convert the crest stage to an elevation above sea level to compare with the city\u2019s lowest-elevation point. The county minimum elevation is 55.77 ft, but a stage reading cannot be compared to that without the gauge\u2019s vertical datum."
+ }
+}

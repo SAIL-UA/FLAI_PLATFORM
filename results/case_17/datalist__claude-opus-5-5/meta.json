@@ -1,0 +1,17 @@
+{
+ "case": "case_17",
+ "setup": "datalist",
+ "model": "claude-opus-5-5",
+ "seconds": 21.0,
+ "prompt_tokens": 1566,
+ "completion_tokens": 2084,
+ "answer_cost_usd": 0.04794,
+ "flai_helpers": null,
+ "provider": "anthropic",
+ "cost_usd": 0.04794,
+ "parsed": true,
+ "database": null,
+ "as_of": null,
+ "started": "2026-12-03T06:34:13Z",
+ "at": "2026-12-03T06:34:34Z"
+}

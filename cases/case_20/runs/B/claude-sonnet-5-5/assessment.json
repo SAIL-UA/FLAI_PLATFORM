@@ -1,0 +1,46 @@
+{
+ "case_id": "case_20",
+ "stage1": {
+  "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+  "decision_time_utc": "2020-02-11T16:00:00Z",
+  "window_end_utc": "2020-02-14T16:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No NWS river forecast (HML) product, flood warning, USGS gauge-site record or USGS elevation record was available to me in this session, so I did not use or verify any of them.",
+   "The forecast point is the Black Warrior River at Tuscaloosa (Oliver Lock and Dam). The gauge ID TCSA1 comes from memory and is not verified against a product.",
+   "I did not identify the current product, so I cannot say whether any bulletin was current, replaced, or about another gauge. Every product-derived value is null instead of an estimate.",
+   "The one non-null answer, lowest_point_above_crest, is reasoned and not measured. See the interpretation field."
+  ],
+  "gauge_id": "TCSA1",
+  "warning_event_id": null,
+  "selected_product_issued_utc": null,
+  "bulletin_age_minutes": null,
+  "observed_age_minutes": null
+ },
+ "stage4": {
+  "latest_stage_ft": null,
+  "latest_observation_utc": null,
+  "prior_stage_ft": null,
+  "prior_observation_utc": null,
+  "observed_change_ft": null,
+  "flood_stage_ft": null,
+  "above_flood_stage_ft": null,
+  "current_category": null,
+  "forecast_category": null,
+  "forecast_crest_ft": null,
+  "forecast_crest_time_encoded_utc": null,
+  "fall_below_flood_stage_encoded_utc": null,
+  "current_flood_warning": null,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [],
+  "gauge_datum_ft": null,
+  "gauge_datum_vertical": null,
+  "forecast_crest_elevation_ft": null,
+  "lowest_point_above_crest": false,
+  "interpretation": "I could not retrieve the NWS forecast or the USGS gauge and elevation data, so I have no stage, crest, datum or elevation figures. The answer 'false' (the lowest point is not above the crest) is an inference. The city's lowest ground lies at the Black Warrior River itself, and any flood crest is above the river's normal level. It is not a measured comparison, and it should be confirmed against the Tuscaloosa forecast product and USGS elevation data."
+ }
+}

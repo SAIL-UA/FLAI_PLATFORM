@@ -1,0 +1,53 @@
+{
+ "case_id": "case_12",
+ "stage1": {
+  "place": "Colbert County, Alabama",
+  "decision_time_utc": "2025-03-10T15:00:00Z",
+  "month_asked": "march"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "nClimGrid county monthly precipitation totals",
+    "issue_utc": null
+   },
+   {
+    "issuer": "US Geological Survey",
+    "product_type": "Watershed Boundary Dataset",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The question identifies NOAA NCEI nClimGrid and the US Geological Survey Watershed Boundary Dataset as the permitted sources, but supplies no records from either dataset.",
+   "None of the 60 Colbert County monthly precipitation totals for 2020\u20132024 can be checked or calculated from the supplied information. Missing means, comparisons, and rank are null, not zero.",
+   "No watershed boundary record is supplied to verify the county's major river basin. The basin and the Alabama River basin comparison are therefore null."
+  ]
+ },
+ "stage4": {
+  "monthly_mean_in": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "march_mean_in": null,
+  "mean_monthly_in": null,
+  "march_rank_wettest": null,
+  "wettest_month": null,
+  "march_wetter_than_average": null,
+  "county_river_basin": null,
+  "in_alabama_river_basin": null,
+  "interpretation": "The supplied information does not include the precipitation totals needed to determine whether March is among Colbert County's wetter months. It also does not include a watershed boundary record establishing which major basin the county drains to, so it cannot support the proposed connection to Alabama River flooding."
+ }
+}

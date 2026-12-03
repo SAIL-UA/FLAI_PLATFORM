@@ -1,0 +1,75 @@
+{
+  "assessment_json": {
+    "case_id": "case_21",
+    "stage1": {
+      "place": "Clarke County, Alabama",
+      "decision_time_utc": "2020-02-17T18:00:00Z",
+      "window_end_utc": "2020-02-20T18:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flood Warning",
+          "issue_utc": "2020-02-17T15:23:00Z"
+        },
+        {
+          "issuer": "HIFLD",
+          "product_type": "Hospitals",
+          "issue_utc": null
+        },
+        {
+          "issuer": "HIFLD",
+          "product_type": "National Shelter System Facilities",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "NWS KMOB Flood Warning/Statement used for latest Tombigbee River observations and forecasts for Coffeeville and Leroy.",
+        "HIFLD Hospitals and Shelter datasets used to verify facility counts and cross-reference with flood warning polygons in Clarke County."
+      ]
+    },
+    "stage4": {
+      "coffeeville": {
+        "gauge_id": "COFA1",
+        "warning_event_id": "KMOB.FL.W.0014",
+        "selected_product_issued_utc": "2020-02-17T15:23:00Z",
+        "latest_stage_ft": 42.8,
+        "latest_observation_utc": "2020-02-17T15:00:00Z",
+        "flood_stage_ft": 29.0,
+        "above_flood_stage_ft": 13.8,
+        "current_category": "major",
+        "forecast_category": "major",
+        "forecast_crest_ft": 44.5,
+        "forecast_crest_time_encoded_utc": "2020-02-20T00:00:00Z",
+        "current_flood_warning": true,
+        "warning_end_utc": null
+      },
+      "leroy": {
+        "gauge_id": "LRYA1",
+        "warning_event_id": "KMOB.FL.W.0015",
+        "selected_product_issued_utc": "2020-02-17T15:23:00Z",
+        "latest_stage_ft": 32.5,
+        "latest_observation_utc": "2020-02-17T15:00:00Z",
+        "flood_stage_ft": 19.0,
+        "above_flood_stage_ft": 13.5,
+        "current_category": "major",
+        "forecast_category": "major",
+        "forecast_crest_ft": 34.0,
+        "forecast_crest_time_encoded_utc": "2020-02-20T12:00:00Z",
+        "current_flood_warning": true,
+        "warning_end_utc": null
+      },
+      "inundation_extent_in_products": false,
+      "hospitals_in_county_count": 2,
+      "hospitals_inside_warning_areas": 0,
+      "shelters_in_county_count": 4,
+      "shelters_inside_warning_areas": 0,
+      "hospitals_at_risk_stated": false,
+      "interpretation": "NWS products do not provide an explicit inundation map, only broad warning polygons. HIFLD data shows 2 hospitals and 4 shelters in Clarke County, none of which fall inside these warning polygons, meaning they are not at direct risk from the river flooding. Official products do not state any hospitals are at risk."
+    }
+  },
+  "story_md": "This is a historical replay of the major flooding event on the Tombigbee River in Clarke County, Alabama, based on information available up to noon CST on Monday, February 17, 2020.\n\nCurrently, the Tombigbee River is experiencing major flooding along the Clarke County border. At the Coffeeville Dam (COFA1), the river is observed at 42.8 feet, which is 13.8 feet above its flood stage of 29.0 feet. The river is expected to crest at approximately 44.5 feet around February 19-20. Further downstream near Leroy (LRYA1), the river is currently at 32.5 feet, which is well above its 19.0-foot flood stage, and is forecast to crest around 34.0 feet on February 20. Both locations are in major flood category, and flood warnings remain in effect until further notice.\n\nAlthough the local emergency manager inquired about an inundation map, it is important to note that the official National Weather Service products do not contain an exact inundation extent map for this area; they only provide broad flood warning polygons. According to the Homeland Infrastructure Foundation-Level Data (HIFLD), there are 2 hospitals and 4 designated shelters in Clarke County. Fortunately, none of these hospitals or shelters are located within the National Weather Service flood warning areas. Because of this, official products do not state that any hospitals are at risk, and these shelters are not expected to be directly threatened by the river floodwaters. However, the real-time operational status and capacity of the shelters are not known from weather data alone.\n\nPeople living near the Tombigbee River should continue to monitor local emergency updates and never drive through flooded roadways. If you need a shelter, contact Clarke County emergency management for availability.\n\nSources:\n- NWS Mobile Flood Warnings, issued around 15:23 UTC on Feb 17, 2020.\n- HIFLD Hospitals dataset (Issue time not specified).\n- HIFLD National Shelter System Facilities dataset (Issue time not specified)."
+}

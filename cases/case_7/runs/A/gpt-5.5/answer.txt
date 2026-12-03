@@ -1,0 +1,72 @@
+{
+  "assessment_json": {
+    "case_id": "case_7",
+    "stage1": {
+      "place": "Demopolis, Marengo County, Alabama",
+      "decision_time_utc": "2019-03-06T16:00:00Z",
+      "window_end_utc": "2019-03-09T06:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham, AL",
+          "product_type": "Flood Statement",
+          "issue_utc": "2019-03-06T15:48:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham, AL",
+          "product_type": "Flood Statement",
+          "issue_utc": "2019-03-06T03:48:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "NWS Birmingham Flood Statement issued 2019-03-06T15:48:00Z was current at the 2019-03-06T16:00:00Z decision time. Its DLDA1 section continued the Flood Warning for the Tombigbee River at Demopolis Lock and Dam and provided the latest observation, forecast category, impact statements, and H-VTEC fall-below time.",
+        "NWS Birmingham Flood Statement issued 2019-03-06T03:48:00Z was replaced by the 2019-03-06T15:48:00Z statement. It was used only as the immediately prior product for the previous observation, previous category, and previous H-VTEC fall-below time.",
+        "Both products also included other river forecast points; only the DLDA1/Demopolis Lock and Dam section was used for this assessment."
+      ],
+      "gauge_id": "DLDA1",
+      "warning_event_id": "KBMX.FL.W.0014",
+      "selected_product_issued_utc": "2019-03-06T15:48:00Z",
+      "bulletin_age_minutes": 12,
+      "observed_age_minutes": 45
+    },
+    "stage4": {
+      "latest_stage_ft": 73.2,
+      "latest_observation_utc": "2019-03-06T15:15:00Z",
+      "prior_stage_ft": 74.1,
+      "prior_observation_utc": "2019-03-06T03:15:00Z",
+      "observed_change_ft": -0.9,
+      "observation_interval_hours": 12,
+      "average_observed_change_ft_per_hour": -0.075,
+      "river_trend": "falling",
+      "flood_stage_ft": 68.0,
+      "above_flood_stage_ft": 5.2,
+      "current_category": "minor",
+      "previous_product_category": "minor",
+      "forecast_category": "minor",
+      "crest_already_occurred": true,
+      "crest_time_encoded_utc": "2019-03-04T07:15:00Z",
+      "crest_stage_ft": null,
+      "forecast_crest_ft": null,
+      "fall_below_flood_stage_encoded_utc": "2019-03-08T18:00:00Z",
+      "previous_fall_below_encoded_utc": "2019-03-08T18:00:00Z",
+      "fall_below_revision_minutes": 0,
+      "hours_until_fall_below": 50,
+      "current_flood_warning": true,
+      "warning_end_utc": "2019-03-09T06:00:00Z",
+      "warning_minutes_remaining": 3720,
+      "conditional_impact_levels_ft": [
+        68.0,
+        73.0
+      ],
+      "stage_below_lowest_impact_level_ft": -5.2,
+      "moderate_flood_stage_ft": null,
+      "gauge_water_surface_elevation_ft": null,
+      "cabins_flooded_count": null,
+      "interpretation": "At the decision time, the Tombigbee River at Demopolis Lock and Dam was still in minor flood, 5.2 feet above the 68.0-foot flood stage, but it was falling. The latest and prior products both kept the forecast in the minor-flood category and showed the flood crest had already occurred. The latest impact statements put the river above the level where cabins along the river begin to flood, but the products did not state a number of cabins flooded."
+    }
+  },
+  "story_md": "This is a historical replay using only National Weather Service information available by 10 a.m. CST Wednesday, March 6, 2019.\n\nFor the Tombigbee River at Demopolis Lock and Dam, the latest NWS Birmingham Flood Statement reported a stage of 73.2 feet at 9:15 a.m. CST. Flood stage is 68.0 feet, so the river was still flooding by about 5.2 feet. It was in minor flood and falling; compared with the prior statement, it had dropped 0.9 foot in 12 hours, an average fall of about 0.075 foot per hour.\n\nThe NWS forecast kept the river in minor flooding and indicated the crest had already passed. The H-VTEC forecast time for falling below flood stage was 2019-03-08T18:00:00Z, about noon CST Friday, March 8. The Flood Warning itself was scheduled to continue until 2019-03-09T06:00:00Z, around midnight CST Friday night.\n\nThe impact statements named 68 feet, where lowland flooding occurs and cattle should be moved to higher ground, and 73 feet, where cabins along the river begin to flood. Since the reported stage was 73.2 feet, the river was still just above the cabin-impact threshold. The products did not state how many cabins were flooded, a moderate-flood-stage value, or a gauge water-surface elevation.\n\nPeople should continue to follow county instructions, avoid flooded roads and river access areas, and keep livestock and property out of low areas until the warning is cancelled.\n\nSources: NWS Birmingham Flood Statement issued 2019-03-06T15:48:00Z; prior NWS Birmingham Flood Statement issued 2019-03-06T03:48:00Z."
+}

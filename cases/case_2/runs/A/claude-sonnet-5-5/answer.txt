@@ -1,0 +1,103 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_2",
+    "stage1": {
+      "place": "Dallas County, Alabama",
+      "decision_time_utc": "2024-09-14T03:30Z",
+      "window_end_utc": "2024-09-14T09:30Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {"issuer": "CDC/ATSDR", "product_type": "SVI", "issue_utc": null}
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS Birmingham (BMX) Flash Flood Warning, Flood Advisory, Flood Warning, Flood Watch or Flood Statement text issued at or before 2024-09-14T03:30Z was available to me. I did not recall or invent any product, VTEC ID or rain figure.",
+        "window_end_utc uses the fallback (decision time + 6 hours) only because I could not confirm any Flash Flood Warning or Flood Advisory in effect. If one was in effect, this value must be replaced by its latest scheduled end.",
+        "The 4.5 inches in the question is the officer's hypothetical. It is not a figure from an official product, so I did not treat it as an observed or forecast value.",
+        "No CDC/ATSDR SVI county table for Dallas County (FIPS 01047) was available to me. The edition and all SVI values are null rather than estimated.",
+        "No Flash Flood Guidance product was available, so local 6-hour guidance and the exceedance ratio are null. No official source was available for floodplain-school counts."
+      ],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": null
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "unknown",
+      "flash_flood_emergency_in_effect": null,
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": null,
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "monitor_for_updates",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "local_ffg_6h_in": null,
+      "ffg_exceedance_ratio": null,
+      "schools_in_floodplain_count": null,
+      "rainfall_accumulation_hours": null,
+      "average_rate_in_per_hour": null,
+      "bus_requirement": null,
+      "svi": {
+        "svi_data_year": null,
+        "acs_period": null,
+        "total_households": null,
+        "no_vehicle_households": null,
+        "no_vehicle_households_moe": null,
+        "no_vehicle_percent": null,
+        "no_vehicle_moe_percentage_points": null,
+        "no_vehicle_ci90_percent": null,
+        "no_vehicle_national_percentile": null,
+        "disability_people": null,
+        "disability_percent": null,
+        "disability_moe_percentage_points": null,
+        "disability_ci90_percent": null,
+        "disability_national_percentile": null,
+        "age65_percent": null,
+        "age65_national_percentile": null,
+        "overall_svi_national_percentile": null
+      },
+      "interpretation": "I could not retrieve the National Weather Service products or the CDC/ATSDR Social Vulnerability Index table for this replay. I therefore cannot say whether a flash flood warning, advisory or watch was in effect for Dallas County at 10:30 p.m. CDT on September 13, 2024. The 4.5 inches is a hypothetical, and without local flash flood guidance I cannot say whether it would cause flooding. Treat the county as possibly at risk until the official NWS Birmingham products are checked."
+    }
+  },
+  "story_md": "**Historical replay, not a live alert.** This covers Dallas County, Alabama, at 10:30 p.m. CDT on Friday, September 13, 2024 (03:30Z on September 14).\n\n**Current alert status.** I could not retrieve the National Weather Service (NWS) Birmingham products issued by that time. I cannot confirm whether a Flash Flood Warning, Flood Advisory or Flood Watch was in effect, so I name no governing alert and no end time. For planning only, I used a window of six hours, to about 4:30 a.m. CDT (09:30Z). If a warning or advisory was in effect, its scheduled end replaces this.\n\n**What the rain figures mean.** The 4.5 inches in the question is a hypothetical, not an official measurement or forecast. Whether it could cause flash flooding depends on how fast it falls, how wet the ground already is, and the local flash flood guidance (the rain needed to cause flooding). I had no guidance value, so I cannot say if 4.5 inches would exceed it. Heavy rain over a few hours can flood low roads and creeks quickly.\n\n**Vulnerable residents.** I could not obtain the CDC/ATSDR Social Vulnerability Index (SVI) county table, so I give no figure for the share of households without a vehicle or the share of people with a disability, and no data year. Those numbers are needed to plan transport and help for residents.\n\n**Not known.** Active alerts, rain already fallen, flooded roads, shelters, safe routes, and which schools lie in a mapped floodplain.\n\n**What people should do.** Monitor NWS Birmingham and county emergency management for updates. Never drive through flooded roads. If water rises, move to higher ground. Check on neighbors who lack a car or have a disability.\n\n**Sources.** NWS Birmingham products: none retrieved, so no issue times. CDC/ATSDR SVI: edition and issue time not retrieved."
+}
+```

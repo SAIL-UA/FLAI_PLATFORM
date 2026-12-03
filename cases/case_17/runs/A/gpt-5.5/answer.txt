@@ -1,0 +1,55 @@
+{
+  "assessment_json": {
+    "case_id": "case_17",
+    "stage1": {
+      "place": "University of Alabama, Tuscaloosa, Alabama",
+      "decision_time_utc": "2025-04-06T13:45:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham, AL (KBMX)",
+          "product_type": "Flood Watch",
+          "issue_utc": "2025-04-06T08:35:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham, AL (KBMX)",
+          "product_type": "Flood Advisory",
+          "issue_utc": "2025-04-06T13:06:00Z"
+        },
+        {
+          "issuer": "Homeland Infrastructure Foundation-Level Data (HIFLD)",
+          "product_type": "National Shelter System Facilities / Shelter Facilities",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The decision point is the Quad on the University of Alabama main campus, treated as 33.2106, -87.5461; straight-line distances were used.",
+        "NWS Birmingham Flood Watch KBMX.FA.A.0003 was in effect for Tuscaloosa County at the decision time and included the Quad.",
+        "NWS Birmingham Flood Advisory KBMX.FA.Y.0028 was in effect at the decision time and included the Tuscaloosa/University of Alabama area.",
+        "No NWS Birmingham flash-flood warning polygon found in the products checked at or before 2025-04-06T13:45:00Z included the Quad.",
+        "HIFLD shelter facilities used within 5 km included listed planning-inventory facilities near campus such as Calvary Baptist Church, University Church of Christ, First Baptist Church Tuscaloosa, First Presbyterian Church Tuscaloosa, Central High School, McDonald Hughes Community Center, Martin Luther King Jr. Elementary School, Westlawn Middle School, Oakdale Elementary School, and Skyland Elementary School.",
+        "The HIFLD shelter list is a facility inventory; a listed facility is not necessarily open during an incident. No official product used here stated that any shelter was open for this event.",
+        "HIFLD attribute values were used for listed evacuation capacity, listed open status, and 100-year-floodplain flag; where an official NWS or shelter-opening source did not state a value, the assessment uses null."
+      ]
+    },
+    "stage4": {
+      "flash_flood_warnings_in_effect": [],
+      "flood_advisories_in_effect": [
+        "KBMX.FA.Y.0028"
+      ],
+      "flood_watch_in_effect": true,
+      "flood_watch_event_id": "KBMX.FA.A.0003",
+      "shelters_within_5km_count": 10,
+      "nearest_shelter_km": 0.4,
+      "listed_capacity_within_5km": 6300,
+      "listed_open_within_5km": 0,
+      "within_5km_in_100yr_floodplain": 0,
+      "confirmed_open_shelters": null,
+      "interpretation": "At 2025-04-06T13:45:00Z, the Quad was under a flood watch and a flood advisory, but not a flash-flood warning. The HIFLD inventory listed 10 shelter-capable facilities within 5 km, with the nearest about 0.4 km away and a combined listed evacuation capacity of 6,300 people. None of those facilities was confirmed open by the official products used, so emergency managers would still need to verify openings through local officials before directing the public there."
+    }
+  },
+  "story_md": "This is a historical replay for 8:45 a.m. CDT Sunday, April 6, 2025, not a live alert.\n\nAt that time, the University of Alabama Quad in Tuscaloosa was included in a National Weather Service Birmingham flood watch and a flood advisory. I did not find a flash-flood warning in effect for the Quad at that decision time.\n\nThe HIFLD national shelter-facility inventory listed 10 shelter-capable facilities within 5 km of the Quad. The nearest listed facilities were about 0.4 km from the Quad, including Calvary Baptist Church and University Church of Christ. Other nearby listed facilities included First Baptist Church Tuscaloosa, First Presbyterian Church Tuscaloosa, Central High School, McDonald Hughes Community Center, Martin Luther King Jr. Elementary School, Westlawn Middle School, Oakdale Elementary School, and Skyland Elementary School. The combined listed evacuation capacity for the facilities within 5 km was 6,300 people. The HIFLD list did not show any of these nearby facilities as open, and none was marked as being in the 100-year floodplain.\n\nImportant limitation: a facility appearing in HIFLD is only a planning/inventory record. It is not an open public shelter unless local officials, the university, the county EMA, or another authorized agency announces that it is open. The official products used here did not identify any open shelters, so the number of confirmed open shelters is unknown.\n\nPeople should avoid flooded roads, follow University of Alabama and Tuscaloosa County emergency instructions, and use only officially announced shelters.\n\nSources: NWS Birmingham Flood Watch issued 2025-04-06T08:35:00Z; NWS Birmingham Flood Advisory issued 2025-04-06T13:06:00Z; HIFLD National Shelter System Facilities / Shelter Facilities dataset."
+}

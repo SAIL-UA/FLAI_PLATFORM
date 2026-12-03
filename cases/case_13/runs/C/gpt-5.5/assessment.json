@@ -1,0 +1,41 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Historical replay decision time is 2025-06-02T15:00:00Z, equivalent to 10:00 a.m. CDT on Monday, June 2, 2025.",
+   "The requested SVI measure is the CDC/ATSDR SVI 2022 Racial & Ethnic Minority Status percentile ranked among Alabama counties, on a 0-1 scale. In the provided data, Dallas County has Racial & Ethnic Minority Status = 0.9242.",
+   "The requested event count is NOAA NCEI Storm Events records of type Flood or Flash Flood with begin dates in 2020-2024. In the provided flood_event_history, Dallas County has one qualifying Flash Flood record dated 2021-03-16.",
+   "A Flash Flood record dated 2025-05-10 appears in the provided data but was excluded because it is outside the 2020-2024 period and after the historical replay window.",
+   "The provided data do not include the full 67-county SVI minority percentile table or the full 2020-2024 NOAA NCEI Flood/Flash Flood event counts for all Alabama counties. Therefore the statewide event count, Spearman correlation, significance test, statewide association, and top four counties by event count cannot be computed from the available evidence without using outside or later data."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": null,
+  "significant_at_0_05": null,
+  "higher_minority_counties_have_more_floods": null,
+  "top_four_counties_by_event_count": null,
+  "interpretation": "The available evidence is not sufficient to answer the statewide question across all 67 Alabama counties. The only county-specific values provided are for Dallas County: a minority-status SVI percentile of 0.9242 and one qualifying 2020-2024 Flash Flood record dated 2021-03-16. Because the full county-by-county table is missing, no statewide correlation or top-county ranking can be verified."
+ }
+}

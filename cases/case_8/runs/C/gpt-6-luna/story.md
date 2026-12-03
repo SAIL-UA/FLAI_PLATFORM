@@ -1,0 +1,9 @@
+Tuscaloosa belongs to Timezone: America/Chicago (Central Time)
+
+This is a historical replay using only National Weather Service products issued by 8:45 a.m. CDT on Sunday, April 6, 2025 (2025-04-06T13:45:00Z). At that decision time, Tuscaloosa was **not under a Flash Flood Warning**. The warning for southwestern Tuscaloosa County had been cancelled at 8:27 a.m. CDT and replaced with Flood Advisory **KBMX.FA.Y.0029**, in effect until 9:45 a.m. CDT (2025-04-06T14:45:00Z). A second advisory, **KBMX.FA.Y.0025**, also included Tuscaloosa County and was scheduled to last until 11:30 a.m. CDT (2025-04-06T16:30:00Z). A Flood Watch remained in effect through Monday evening, April 7, ending at 7:00 p.m. CDT (2025-04-08T00:00:00Z).
+
+The governing advisory said Doppler radar indicated heavy rain and estimated **2.5–3 inches (63.5–76.2 mm) had fallen**. It said **another 0.5–1 inch (12.7–25.4 mm) was expected**. These are an estimated amount already fallen and a forecast additional amount—not a guaranteed storm total. The advisory warned of minor flooding in low-lying and poor-drainage areas. The record does not establish local flood depths, flooded-road counts, rescues, home impacts, open shelters, or safe routes.
+
+Tell people to turn around rather than drive into flooded roads, report observed flooding to emergency services when safe, and monitor official updates. The NWS watch advised people in flood-prone areas to be ready to act if flooding develops. No evacuation order is stated in these products.
+
+**Sources (issue times UTC):** NWS Birmingham Flash Flood Warning KBMX.FF.W.0009, 2025-04-06T11:33:00Z; cancellation statement and replacement Flood Advisory KBMX.FA.Y.0029, 2025-04-06T13:27:00Z; Flood Advisory KBMX.FA.Y.0025, 2025-04-06T10:33:00Z; Flood Watch KBMX.FA.A.0003 latest continuation, 2025-04-06T09:22:00Z.

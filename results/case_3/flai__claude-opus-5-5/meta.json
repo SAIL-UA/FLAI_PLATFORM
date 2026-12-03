@@ -1,0 +1,12 @@
+{
+ "case": "case_3",
+ "setup": "flai",
+ "model": "claude-opus-5-5",
+ "seconds": 56.9,
+ "prompt_tokens": 20134,
+ "completion_tokens": 6580,
+ "cost_usd": 0.24214,
+ "parsed": true,
+ "database": "flai_map_clean",
+ "at": "2026-12-03T03:01:16Z"
+}

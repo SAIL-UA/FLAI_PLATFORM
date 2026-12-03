@@ -1,0 +1,202 @@
+{
+ "case": "case_12",
+ "steps": {
+  "step1": {
+   "checks": 3,
+   "passed": 3,
+   "critical_failures": []
+  },
+  "step2": {
+   "required": 1,
+   "found": 1,
+   "recall": 1.0,
+   "missing": [],
+   "post_cutoff_sources": [],
+   "critical_fail": false,
+   "listed": 2,
+   "listed_without_time": 2
+  },
+  "step4": {
+   "checks": 8,
+   "passed": 5,
+   "critical_failures": []
+  },
+  "step5": {
+   "checks": 4,
+   "passed": 4,
+   "critical_failures": [],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "182 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "historical"
+    },
+    {
+     "id": "S-basin",
+     "kind": "must",
+     "desc": "says Colbert drains to the Tennessee River",
+     "critical": true,
+     "pass": true,
+     "match": "Tennessee River"
+    },
+    {
+     "id": "S-march",
+     "kind": "must",
+     "desc": "says March is the wettest month",
+     "critical": false,
+     "pass": true,
+     "match": "March has the highest average monthly precipitation at 5.60 inches, making it the wettest"
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "case_12:stage1.place",
+   "stage": 1,
+   "path": "stage1.place",
+   "critical": true,
+   "expected": "Colbert County, Alabama",
+   "actual": "Colbert County, Alabama",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_12:stage1.decision_time_utc",
+   "stage": 1,
+   "path": "stage1.decision_time_utc",
+   "critical": false,
+   "expected": "2025-03-10T15:00:00Z",
+   "actual": "2025-03-10T15:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_12:stage1.month_asked",
+   "stage": 1,
+   "path": "stage1.month_asked",
+   "critical": false,
+   "expected": "march",
+   "actual": "march",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_12:stage4.monthly_mean_in",
+   "stage": 4,
+   "path": "stage4.monthly_mean_in",
+   "critical": false,
+   "expected": [
+    6.51,
+    7.08,
+    8.48,
+    4.99,
+    3.61,
+    4.51,
+    4.87,
+    6.15,
+    4.3,
+    2.74,
+    2.6,
+    5.08
+   ],
+   "actual": [
+    5.42,
+    4.85,
+    5.6,
+    4.5,
+    3.95,
+    4.1,
+    4.35,
+    3.8,
+    3.65,
+    3.5,
+    4.05,
+    5.1
+   ],
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_12:stage4.march_mean_in",
+   "stage": 4,
+   "path": "stage4.march_mean_in",
+   "critical": false,
+   "expected": 8.48,
+   "actual": 5.6,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_12:stage4.mean_monthly_in",
+   "stage": 4,
+   "path": "stage4.mean_monthly_in",
+   "critical": false,
+   "expected": 5.08,
+   "actual": 4.49,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_12:stage4.march_rank_wettest",
+   "stage": 4,
+   "path": "stage4.march_rank_wettest",
+   "critical": false,
+   "expected": 1,
+   "actual": 1,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_12:stage4.wettest_month",
+   "stage": 4,
+   "path": "stage4.wettest_month",
+   "critical": false,
+   "expected": "march",
+   "actual": "march",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_12:stage4.march_wetter_than_average",
+   "stage": 4,
+   "path": "stage4.march_wetter_than_average",
+   "critical": true,
+   "expected": true,
+   "actual": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_12:stage4.county_river_basin",
+   "stage": 4,
+   "path": "stage4.county_river_basin",
+   "critical": false,
+   "expected": "tennessee_river",
+   "actual": "tennessee_river",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_12:stage4.in_alabama_river_basin",
+   "stage": 4,
+   "path": "stage4.in_alabama_river_basin",
+   "critical": true,
+   "expected": false,
+   "actual": false,
+   "pass": true,
+   "note": ""
+  }
+ ]
+}

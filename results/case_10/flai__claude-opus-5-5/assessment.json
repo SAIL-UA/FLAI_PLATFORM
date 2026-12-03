@@ -1,0 +1,45 @@
+{
+ "case_id": "case_10",
+ "stage1": {
+  "place": "Jefferson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period_year": 2024
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database (flood_event_history extract, Flood and Flash Flood records, Jefferson County)",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NWS Birmingham AL (BMX)",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2025-06-02T11:44:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Four records in flood_event_history with county 'Jefferson' have 2024 dates: Flood on 2024-03-01 (33.6571, -87.0556; 12.17 mi from the query point); Flash Flood on 2024-05-09 (33.347, -86.8421; 12.84 mi); Flash Flood on 2024-09-14 (33.558, -86.8648; 8.2 mi); Flash Flood on 2024-09-14 (33.5492, -86.8271; 9.81 mi). All four have warning_zone 'JEFFERSON CO.'",
+   "Main doubt: the extract has exactly 30 records, sorted by distance from the county reference point (33.4914, -86.9824). None is farther than 13.2 miles. The county covers about 1,132 sq mi, so 2024 records in its outer parts may be left out. The count of 4 is the number found in the available extract and should be treated as a minimum until the full NCEI Storm Events query for county FIPS 01073 is checked.",
+   "The extract has no episode IDs, event IDs, begin/end times, damage, injury or narrative fields. episode_count is therefore null. The two 2024-09-14 records probably belong to one storm episode, and the three distinct dates suggest three episodes, but the data does not confirm this.",
+   "The time basis of the 'date' field is not stated. It is treated as the Storm Events local (Central) begin date. None of the four 2024 dates falls near midnight on a year boundary, so the year assignment is not in doubt.",
+   "Records dated 2025 (2025-02-12 Flood, 2025-04-06 and 2025-05-18 Flash Flood) were excluded because they fall outside the 2024 period. Two records with warning_zone 'SHELBY CO.' are dated 2021 and 2022, so they do not affect the 2024 count.",
+   "Event snapshot at the decision time: no flood watches, warnings, ended products or river forecasts for Jefferson County. The BMX AFD of 2025-06-02 11:44Z lists 'BMX WATCHES/WARNINGS/ADVISORIES... None.' This was used only for current-status context, not for the 2024 count."
+  ]
+ },
+ "stage4": {
+  "flood_event_count": 4,
+  "flash_flood_event_count": 3,
+  "flood_type_event_count": 1,
+  "episode_count": null,
+  "event_dates": [
+   "2024-03-01",
+   "2024-05-09",
+   "2024-09-14"
+  ],
+  "most_recent_event_date": "2024-09-14",
+  "interpretation": "The NCEI Storm Events records available for Jefferson County show 4 flood records that began in 2024: 3 Flash Flood and 1 Flood, on three dates (March 1, May 9 and September 14, with two Flash Flood records on September 14). The extract contains only the 30 records nearest the county reference point, so this is a minimum count that should be confirmed against the full NCEI database before it goes into the hazard report. Episode groupings are not in the data, so the number of distinct storms is not established."
+ }
+}

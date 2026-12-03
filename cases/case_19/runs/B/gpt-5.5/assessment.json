@@ -1,0 +1,55 @@
+{
+ "case_id": "case_19",
+ "stage1": {
+  "place": "Montgomery, Montgomery County, Alabama",
+  "decision_time_utc": "2020-02-21T16:00:00Z",
+  "window_end_utc": "2020-02-24T16:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham, AL",
+    "product_type": "Flood Statement",
+    "issue_utc": "2020-02-21T15:33:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham, AL",
+    "product_type": "Flood Statement",
+    "issue_utc": "2020-02-21T03:35:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The 2020-02-21T15:33:00Z NWS Birmingham Flood Statement was current at the 2020-02-21T16:00:00Z decision time, covered the Alabama River at Montgomery gauge, and supplied the latest reported observation and forecast.",
+   "The 2020-02-21T03:35:00Z NWS Birmingham Flood Statement covered the same Alabama River at Montgomery gauge but had been replaced by the 2020-02-21T15:33:00Z statement before the decision time."
+  ],
+  "gauge_id": "MGMA1",
+  "warning_event_id": "KBMX.FL.W.0013",
+  "selected_product_issued_utc": "2020-02-21T15:33:00Z",
+  "bulletin_age_minutes": 27,
+  "observed_age_minutes": 60
+ },
+ "stage4": {
+  "latest_stage_ft": 48.5,
+  "latest_observation_utc": "2020-02-21T15:00:00Z",
+  "prior_stage_ft": 47.3,
+  "prior_observation_utc": "2020-02-21T03:00:00Z",
+  "observed_change_ft": 1.2,
+  "flood_stage_ft": 35.0,
+  "above_flood_stage_ft": 13.5,
+  "current_category": "moderate",
+  "forecast_category": "moderate",
+  "forecast_crest_ft": 51.7,
+  "forecast_crest_time_encoded_utc": "2020-02-23T18:00:00Z",
+  "fall_below_flood_stage_encoded_utc": null,
+  "current_flood_warning": true,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [
+   35.0,
+   45.0,
+   50.0
+  ],
+  "interpretation": "At the decision time, the latest NWS report placed the Alabama River at Montgomery at 48.5 feet as of 9:00 a.m. CST, 13.5 feet above the 35.0-foot flood stage. Moderate flooding was occurring, and the product forecast the river to continue rising to a crest near 51.7 feet on Sunday. The warning was in effect until further notice, so no encoded end time was available."
+ }
+}

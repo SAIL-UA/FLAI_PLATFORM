@@ -1,7 +1,0 @@
-**Tuscaloosa, Alabama — 8:45 a.m. CDT, Sunday, April 6, 2025.** No Flash Flood Warning is in effect for Tuscaloosa County. At 8:27 a.m., the National Weather Service in Birmingham cancelled the warning for southwestern Tuscaloosa County and replaced it with a Flood Advisory. Two advisories and a broader Flood Watch remain in effect. The cancellation is not an all-clear for travel.
-
-When NWS issued the warning at 6:33 a.m., radar indicated that 1.5 to 2 inches of rain had fallen. By 8:27 a.m., radar indicated 2.5 to 3 inches in the replacement advisory area, which includes Tuscaloosa, Northport and Holt. Another 0.5 to 1 inch is expected there. Watch for minor flooding along small streams and where streets drain poorly.
-
-The replacement advisory is scheduled to end at **9:45 a.m.** A separate advisory issued at 5:33 a.m. covers parts of Tuscaloosa and four other counties through **11:30 a.m.** Neither time tells drivers when water will leave a road. With the storm system moving slowly, the Flood Watch continued at 4:22 a.m. remains in effect through **7 p.m. CDT Monday, April 7**.
-
-The morning bulletins do not identify how many roads are flooded, verify a safe route or confirm open shelters. Check NWS and local updates before traveling. If water covers the road, turn around rather than trying to cross. Report flooding to local emergency services when you can do so safely.

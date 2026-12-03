@@ -1,85 +1,55 @@
-# **FLAI Platform — Flood Language AI**
-### *Bridging Hydrological Data and Actionable Communication*
+# FLAI platform evaluation
 
-The **FLAI Platform (Flood Language AI)** is an end-to-end intelligence suite designed to enhance flood-risk communication. By integrating **Neuro-Symbolic AI** and **geospatial intelligence**, FLAI transforms complex hydrological models into clear, human-centered, and actionable insights.
+Does a flood-information platform (FLAI) help general-purpose AI models answer real emergency-management questions?
+This repository holds the cases, scoring code, model outputs and results of that evaluation.
 
----
+## Design
 
-## 🚀 Getting Started
+- **20 cases** (`case_2` … `case_21`), each a real Alabama flood situation frozen at a decision time: a local official's
+  question about a place and time between 2020 and 2025.
+- **3 conditions**, the same task prompt in each, no web tools:
+  - **A**: the model alone.
+  - **B**: the model plus the list of data sources FLAI holds.
+  - **C**: the model answering through the FLAI platform, which retrieves from its database as of the decision time.
+- **9 models**: gpt-5, gpt-5.5, gpt-6-luna, gpt-6-sol, claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5,
+  gemini-3.1-pro-preview, gemini-3.5-flash-lite. One run per model, condition and case: 540 runs.
+- **Scoring**, steps 1-5, by code checks only (no LLM judge): 1 scope, 2 sources used, 3 warning and event status,
+  4 hazard and exposure values, 5 the public story. Critical failures are counted separately.
 
-Follow these steps to run the full platform on a new machine.
+## Results
 
-### Prerequisites
-*   **Docker Desktop** (Must be running)
-*   **Git**
+[`results/RESULTS.md`](results/RESULTS.md) has the table by model and condition; [`results/COSTS.csv`](results/COSTS.csv)
+has tokens, cost and score per run. Total spend was $38.34.
 
-### 1. Clone & Configure
+## Layout
+
+| Folder | What |
+|---|---|
+| `cases/` | One self-contained package per case: question, prompts per condition, evidence, reference answer, runs A/B/C, verifier. See each case's `README.md`. `run_config.json`: models, prices, conditions. |
+| `results/` | `RESULTS.md`, `COSTS.csv`, `COMPLETION.md` (run notes) and the raw output of every run: `<case>/<setup>__<model>/` (`alone` = A, `datalist` = B, `flai` = C). |
+| `scripts/` | The pipeline: `build_keys.py`, `build_new.py` (answer keys), `make_questions.py`, `run.py` (model runs), `export_packages.py` (builds `cases/`), `leak_check.py`. |
+| `scripts/scoring/` | The scorer: `score.py`, `evaluate.py`, `story_checks.py`, `story_new.py`. |
+| `data/` | `case_definitions/` (questions, keys, required sources), `reference_stories/`, `cache/` (NWS products from the IEM archive), `original_cases/` (reference answers of the first 8 cases). |
+
+## Reproduce
+
+Score any answer, no API calls:
+
 ```bash
-git clone --recurse-submodules -b riskscribe-platform git@github.com:SAIL-UA/FLAI_PLATFORM.git
-cd FLAI_PLATFORM
-# if already cloned without submodules:
-git submodule update --init
-
-# Copy configuration (root)
-cp .env.example .env
+python3 cases/case_2/verifier/verify.py --submission cases/case_2/reference
+python3 scripts/scoring/score.py --selftest
 ```
 
-**⚠️ Important:** Open `.env` and fill in your API keys (`GOOGLE_API`, `OPENAI_API_KEY`).
+Re-run the models (paid calls; needs the FLAI platform's Docker stack with database `flai_map_clean`, and
+`OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY` in the environment):
 
-### 2. Start the Platform
-Run the entire stack in the background. Database creation and seeding for the map happen automatically via the `create-flai-map-db` / `seed-flai-map-db` one-off services.
 ```bash
-docker compose up --build -d
-```
-*The first build takes about 10 minutes (RiskScribe installs its Python pipeline). Wait a minute after `up` for the containers to start.*
-
-### 3. Access the Platform
-*   **Main Hub**: [http://localhost/](http://localhost/)
-*   **Flood Map**: [http://localhost/map/](http://localhost/map/)
-*   **RiskScribe**: [http://localhost/riskscribe](http://localhost/riskscribe)
-
-### 4. Try the map → infographic flow
-1. Open the map, open the chat (bottom-right), ask *"What is the land cover distribution in Mobile County, Alabama?"*.
-2. Click **Build an infographic from this chat →** under the answer. RiskScribe opens with the question prefilled and the chat in a side panel.
-3. **Parse request → Continue to Data** (the Knowledge graph evidence card sits under the PostGIS table) → Chart → Story → Layout → Preview → **Generate infographic**.
-4. Go back to the map with the **Map** button; the **Infographics** pill lights up when a render is ready and opens the gallery.
-
-### Optional: final decoration step (branch `riskscribe-platform-decoration`)
-That branch is identical to `riskscribe-platform` plus `RISKSCRIBE_DECORATE=1` on the `riskscribe` service. With the flag on, every rendered infographic is additionally restyled by the OpenAI image model (`backend/decorate_infographic.py` in RiskScribe, about one extra minute per render); the Preview step then offers a Decorated / Original toggle and PNG + SVG downloads.
-
-### 5. Run the end-to-end checks (optional)
-With the stack running:
-```bash
-cd riskscribe/frontend && npm ci && node scripts/platform-e2e.mjs
-```
-45 checks: routing, shared database retrieval, a real render, the handoff, the knowledge-graph card, notifications, and layout down to 1024 px.
-
----
-
-## 🧩 Modules & Services
-
-| Module | Port | Description |
-| :--- | :--- | :--- |
-| **Gateway (Hub)** | `3000` | The central landing page and navigation hub. |
-| **FLAI-Geo: Geospatial Intelligence** | `3001` | Interactive geospatial flood risk visualization. |
-| **RiskScribe** | `3002` | Automated flood-risk report generator. |
-
-## 📂 Repository Structure
-
-```plaintext
-FLAI/
-├── flai-platform/                   # Next.js Gateway (The Hub)
-├── AI-ASSIST-MAP/                   # Node.js/Express Geospatial Map
-├── riskscribe/                      # Next.js + Python report pipeline (submodule)
-└── README.md                        # This file
+python3 scripts/run.py plan
+CAP_USD=40 python3 scripts/run.py go
+python3 scripts/run.py score
+python3 scripts/export_packages.py
 ```
 
-## 🏗 System Architecture
-
-FLAI adopts a **Multi-Module Monolith architecture**, balancing modular development with unified system integration.
-
-### **Tech Stack**
-*   **Frontend**: Next.js (Gateway, RiskScribe), Vanilla JS (Map)
-*   **Backend**: Node.js, Python
-*   **Database**: PostGIS (PostgreSQL)
-*   **Infrastructure**: Docker, Shell Orchestration
+Rebuilding the answer keys (`build_new.py`) needs the raw public files in `data/raw/`, which are not in git:
+NOAA Storm Events details 2019-2025, NOAA climate-division precipitation (`climdiv-pcpncy`), CDC/ATSDR SVI 2022,
+and the USGS gauge 02465005 site and elevation files.

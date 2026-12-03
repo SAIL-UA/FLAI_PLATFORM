@@ -1,0 +1,39 @@
+{
+ "case_id": "case_16",
+ "stage1": {
+  "place": "Marshall County, Alabama",
+  "decision_time_utc": "2025-04-06T11:15:00Z",
+  "window_end_utc": null
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No NWS text products (Flash Flood Warnings, Flash Flood Statements, Flood Watches, Flood Advisories) for Marshall County were retrieved from the FLAI archive, so no warning, advisory, or watch in effect at 2025-04-06T11:15:00Z could be confirmed or ruled out.",
+   "window_end_utc is null because the rule depends on whether any Flash Flood Warning was in effect, which could not be verified. The six-hour fallback was not applied because it would have required asserting that no warning existed.",
+   "The CDC/ATSDR SVI 2022 county record for Marshall County, Alabama was not read, so no limited English proficiency count, percentage, margin of error, or percentile is available.",
+   "The SVI 2022 limited-English variable is based on ACS 5-year estimates, which I expect to be the 2018-2022 period. This was not confirmed against the file, so acs_period is left null.",
+   "No values were estimated from memory or inferred from other counties or years. Every unverified field is null rather than 0 or a guess."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "warning_expires_utc": null,
+  "county_fully_in_warning": null,
+  "svi": {
+   "svi_data_year": 2022,
+   "acs_period": null,
+   "limited_english_people": null,
+   "limited_english_people_moe": null,
+   "limited_english_percent": null,
+   "limited_english_moe_percentage_points": null,
+   "limited_english_state_percentile": null,
+   "limited_english_national_percentile": null
+  },
+  "interpretation": "The limited English proficiency share and count for Marshall County could not be determined from the sources available in this session, so no percentage or count is given. The flood warning status at the decision time is also unknown, so it is not possible to say which area would need translated alerts right now. Once the SVI 2022 county record and the NWS products are checked, the count and its margin of error should be used to decide how many translated messages to prepare."
+ }
+}

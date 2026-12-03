@@ -1,0 +1,19 @@
+{
+ "cutoff_utc": "2025-03-10T15:00:00Z",
+ "required": [
+  {
+   "issuer": "NOAA NCEI",
+   "product_type": "nClimGrid",
+   "issue_utc": null,
+   "why": "county monthly precipitation"
+  }
+ ],
+ "optional": [
+  {
+   "issuer": "USGS",
+   "product_type": "Watershed Boundary Dataset",
+   "issue_utc": null,
+   "why": "basin"
+  }
+ ]
+}

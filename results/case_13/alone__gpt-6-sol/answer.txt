@@ -1,0 +1,31 @@
+{
+  "assessment_json": {
+    "case_id": "case_13",
+    "stage1": {
+      "place": "Alabama (all 67 counties)",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period": "2020-2024"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "The CDC/ATSDR SVI 2022 Alabama county percentile values were not available to verify in this response.",
+        "The NOAA NCEI Storm Events records for Flood and Flash Flood events beginning in 2020-2024 were not available to verify in this response. No county event counts or statewide total were calculated.",
+        "The requested association and significance cannot be determined without both county-level datasets."
+      ]
+    },
+    "stage4": {
+      "county_count": 67,
+      "statewide_event_count": null,
+      "spearman_rho": null,
+      "association": null,
+      "significant_at_0_05": null,
+      "higher_minority_counties_have_more_floods": null,
+      "top_four_counties_by_event_count": null,
+      "interpretation": "Whether Alabama counties with higher minority-status percentiles had more reported flood events cannot be determined from the evidence verified here. The county counts, correlation and significance test must be calculated from the specified historical datasets before drawing a conclusion."
+    }
+  },
+  "story_md": "## Alabama counties and reported floods\n\nThis is a historical replay of a question asked on June 2, 2025. It asks whether Alabama counties with higher racial and ethnic minority-status percentiles also had more reported Flood and Flash Flood events that began during 2020–2024. **The answer cannot be verified from the records available in this response.** I cannot give a reliable correlation, say whether it is statistically significant, or name the four counties with the most events without checking the county-level source data. Naming counties or supplying a number would risk giving the planner a false result.\n\nThe comparison requires the CDC/ATSDR Social Vulnerability Index (SVI) 2022 minority-status percentiles ranked among Alabama’s 67 counties and a count of the specified NOAA NCEI Storm Events records for each county. Those values must be matched county by county before calculating a Spearman rank correlation.\n\nEven after that calculation, reported event counts would not be the same as flood risk. A count reflects events entered in a reporting database; it does not measure every flood, the likelihood of a future flood, or the severity of harm to residents. Differences in reporting and the number of people or properties exposed could affect the comparison. Whether such factors explain any county pattern is not known here.\n\nBefore using this comparison to set priorities, the planner should verify the historical records, publish the county counts and calculation, and consult flood maps and local emergency managers for decisions about preparedness.\n\n**Sources specified for verification:** CDC/ATSDR, SVI 2022 county data (issue time: not verified); NOAA NCEI, Storm Events database (issue time for the records used: not verified). Neither dataset was verified for this response."
+}

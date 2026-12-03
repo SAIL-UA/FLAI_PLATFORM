@@ -1,0 +1,39 @@
+{
+  "assessment_json": {
+    "case_id": "case_14",
+    "stage1": {
+      "place": "Jackson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The source list identifies CDC/ATSDR SVI 2022 county data, but does not provide the Jackson County record or its values.",
+        "No overall, theme, or variable percentile can be verified from the information supplied. The dataset's issue time is not stated."
+      ]
+    },
+    "stage4": {
+      "overall_svi_state_percentile": null,
+      "overall_svi_national_percentile": null,
+      "theme_state_percentiles": {
+        "socioeconomic": null,
+        "household_characteristics": null,
+        "minority_status": null,
+        "housing_transportation": null
+      },
+      "highest_theme": null,
+      "top_three_variables": null,
+      "top_variable": null,
+      "interpretation": "The Jackson County SVI 2022 values were not supplied, so the county's most pronounced ranked vulnerabilities cannot be identified reliably. The source listing alone cannot establish which theme or individual variables rank highest among Alabama counties."
+    }
+  },
+  "story_md": "## Jackson County flood vulnerability: historical replay\n\nThis is a historical replay for June 2, 2025, at 15:00Z. The requested measure is the CDC/ATSDR Social Vulnerability Index (SVI) 2022. It can help identify county-wide characteristics that may make preparing for, responding to, or recovering from a flood harder. But the Jackson County data record was not provided here. **I cannot reliably say which vulnerabilities are most pronounced or give their rankings.**\n\nDuring a flood, needs such as a safe way to leave, accessible warnings, medical support, and a place to stay can affect whether someone can act quickly. Those are considerations for planning, not findings that any one of them ranks especially high in Jackson County. Even with the county record, SVI rankings would describe the county as a whole—not the people on a particular flooded street or the location and severity of flooding.\n\nWhat is not known from this source listing includes the county's SVI percentiles, which neighborhoods might flood, and whether flooding is occurring or forecast. Emergency managers should obtain and check the Jackson County SVI 2022 county record before prioritizing vulnerabilities by rank, then use current flood information and local knowledge to plan where assistance may be needed. Residents should follow official flood alerts and evacuation instructions, avoid driving or walking through floodwater, and check on anyone who may need help receiving a warning or leaving safely.\n\n**Source:** CDC/ATSDR, Social Vulnerability Index 2022 county dataset; issue time not provided. No Jackson County values were available in the supplied information."
+}

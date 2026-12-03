@@ -1,0 +1,12 @@
+{
+ "case": "case_5",
+ "setup": "alone",
+ "model": "gpt-5",
+ "seconds": 28.3,
+ "prompt_tokens": 1619,
+ "completion_tokens": 4616,
+ "cost_usd": 0.04818,
+ "parsed": true,
+ "database": null,
+ "at": "2026-12-03T03:25:35Z"
+}

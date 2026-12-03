@@ -1,0 +1,9 @@
+{
+ "producer": "CURATED_REFERENCE",
+ "run_type": "REFERENCE",
+ "case_id": "case_3",
+ "steps_1_4": "reference/assessment.json = v4 scripted answer key (values from the official sources, provenance inside)",
+ "step_5": "reference/story.md = original curated reference story, passes the step 5 code checks",
+ "steps_6_7": "original curated references (earlier case version)",
+ "notes": "Not an output of FLAI or of any model run."
+}

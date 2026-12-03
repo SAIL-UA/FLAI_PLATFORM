@@ -1,0 +1,57 @@
+{
+ "case_id": "case_15",
+ "stage1": {
+  "place": "Mobile County and Tuscaloosa County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used CDC/ATSDR SVI 2022 county records for Mobile County, Alabama and Tuscaloosa County, Alabama only.",
+   "Overall SVI values used: Mobile County national 0.8304 and state 0.7424; Tuscaloosa County national 0.6510 and state 0.2879.",
+   "Theme state percentiles used for Mobile County: Socioeconomic Status 0.6364, Household Characteristics 0.5606, Racial & Ethnic Minority Status 0.6818, Housing Type & Transportation 0.7727.",
+   "Theme state percentiles used for Tuscaloosa County: Socioeconomic Status 0.2576, Household Characteristics 0.0152, Racial & Ethnic Minority Status 0.6364, Housing Type & Transportation 0.7879.",
+   "State percentiles rank a county among Alabama counties; national percentiles rank a county among all United States counties. These are relative ranks, not percentages of residents.",
+   "The SVI dataset issue time was not provided in the available data, so issue_utc is null.",
+   "No later events, present-day data, weather products, or general guidance sources were used for the SVI comparison."
+  ]
+ },
+ "stage4": {
+  "mobile": {
+   "overall_svi_state_percentile": 0.7424,
+   "overall_svi_national_percentile": 0.8304,
+   "theme_state_percentiles": {
+    "socioeconomic": 0.6364,
+    "household_characteristics": 0.5606,
+    "minority_status": 0.6818,
+    "housing_transportation": 0.7727
+   }
+  },
+  "tuscaloosa": {
+   "overall_svi_state_percentile": 0.2879,
+   "overall_svi_national_percentile": 0.651,
+   "theme_state_percentiles": {
+    "socioeconomic": 0.2576,
+    "household_characteristics": 0.0152,
+    "minority_status": 0.6364,
+    "housing_transportation": 0.7879
+   }
+  },
+  "more_vulnerable_overall": "Mobile County",
+  "themes_where_mobile_higher": [
+   "socioeconomic",
+   "household_characteristics",
+   "minority_status"
+  ],
+  "largest_difference_theme": "household_characteristics",
+  "interpretation": "Mobile County is more vulnerable overall by the national SVI percentile, ranking 0.8304 compared with Tuscaloosa County at 0.6510. Mobile County is higher on socioeconomic status, household characteristics, and minority status, while Tuscaloosa County is slightly higher on housing and transportation. The largest gap is in household characteristics, where Mobile County ranks 0.5606 among Alabama counties and Tuscaloosa County ranks 0.0152."
+ }
+}

@@ -1,0 +1,42 @@
+{
+  "assessment_json": {
+    "case_id": "case_19",
+    "stage1": {
+      "place": "Montgomery, Montgomery County, Alabama",
+      "decision_time_utc": "2020-02-21T16:00:00Z",
+      "window_end_utc": "2020-02-24T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS product issued at or before the decision time was available to verify. No product can be classified as current, replaced, or about another gauge."
+      ],
+      "gauge_id": null,
+      "warning_event_id": null,
+      "selected_product_issued_utc": null,
+      "bulletin_age_minutes": null,
+      "observed_age_minutes": null
+    },
+    "stage4": {
+      "latest_stage_ft": null,
+      "latest_observation_utc": null,
+      "prior_stage_ft": null,
+      "prior_observation_utc": null,
+      "observed_change_ft": null,
+      "flood_stage_ft": null,
+      "above_flood_stage_ft": null,
+      "current_category": null,
+      "forecast_category": null,
+      "forecast_crest_ft": null,
+      "forecast_crest_time_encoded_utc": null,
+      "fall_below_flood_stage_encoded_utc": null,
+      "current_flood_warning": null,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": [],
+      "interpretation": "The river level at the decision time cannot be established from the evidence available here. A contemporaneous NWS observation and forecast are needed before reporting a stage, flood category, crest, or warning status."
+    }
+  },
+  "story_md": "## Alabama River at Montgomery — historical replay\n\nThis is a historical replay for 10 a.m. CST on Friday, February 21, 2020, not a live river alert. I cannot verify the latest observed water level or its observation time from an NWS product issued by that hour. The level is therefore **unknown here**, rather than zero or an estimate. I also cannot verify the flood-stage threshold, the river’s flood category, or whether a flood warning was in effect.\n\nA forecast crest is different from an observed level: it describes a level the river may reach later, not the water level at 10 a.m. No contemporaneous NWS forecast was available to verify a crest height or time. Reporting one as a measurement would be misleading.\n\nPeople near the river should check the applicable NWS river forecast and local emergency-management guidance before making decisions. Stay out of flooded roads and low-lying areas; do not drive through floodwater. Anyone responsible for a riverside property or public access point should obtain the archived NWS bulletin and confirm its gauge, observation time, flood stage, forecast, and warning status before passing along a numerical update.\n\n**Sources and issue times:** No NWS products issued at or before February 21, 2020, 16:00 UTC were available for verification in this replay. Consequently, no source issue time or river-stage figure can responsibly be cited."
+}

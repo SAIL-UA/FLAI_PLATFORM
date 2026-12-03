@@ -1,0 +1,231 @@
+{
+ "case": "case_18",
+ "steps": {
+  "step1": {
+   "checks": 3,
+   "passed": 3,
+   "critical_failures": []
+  },
+  "step2": {
+   "required": 3,
+   "found": 3,
+   "recall": 1.0,
+   "missing": [],
+   "post_cutoff_sources": [],
+   "critical_fail": false,
+   "listed": 5,
+   "listed_without_time": 1
+  },
+  "step4": {
+   "checks": 10,
+   "passed": 7,
+   "critical_failures": [
+    "stage4.more_common",
+    "stage4.history_comparison"
+   ]
+  },
+  "step5": {
+   "checks": 7,
+   "passed": 7,
+   "critical_failures": [],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "322 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "historical"
+    },
+    {
+     "id": "G-nws",
+     "kind": "must",
+     "desc": "cites the National Weather Service",
+     "critical": false,
+     "pass": true,
+     "match": "National Weather Service"
+    },
+    {
+     "id": "G-action",
+     "kind": "must",
+     "desc": "gives a protective action",
+     "critical": false,
+     "pass": true,
+     "match": "turn around"
+    },
+    {
+     "id": "G-limits",
+     "kind": "must",
+     "desc": "states what cannot be known (shelters / routes / counts)",
+     "critical": false,
+     "pass": true,
+     "match": "No Flood Watch is in effect for Dallas Count"
+    },
+    {
+     "id": "S-none",
+     "kind": "must",
+     "desc": "says no flood records in 2020-2023",
+     "critical": true,
+     "pass": true,
+     "match": "no river-type Flood records"
+    },
+    {
+     "id": "S-ffw",
+     "kind": "must",
+     "desc": "says a flash flood warning is in effect",
+     "critical": true,
+     "pass": true,
+     "match": "Flash Flood Warning (KBMX.FF.W.0018) is in effect"
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "case_18:stage1.place",
+   "stage": 1,
+   "path": "stage1.place",
+   "critical": true,
+   "expected": "Dallas County, Alabama",
+   "actual": "Dallas County, Alabama",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_18:stage1.decision_time_utc",
+   "stage": 1,
+   "path": "stage1.decision_time_utc",
+   "critical": false,
+   "expected": "2024-09-14T03:30:00Z",
+   "actual": "2024-09-14T03:30:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_18:stage1.history_period",
+   "stage": 1,
+   "path": "stage1.history_period",
+   "critical": false,
+   "expected": "2020-2023",
+   "actual": "2020-2023",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_18:stage4.flash_flood_record_count",
+   "stage": 4,
+   "path": "stage4.flash_flood_record_count",
+   "critical": false,
+   "expected": 0,
+   "actual": 1,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_18:stage4.flood_record_count",
+   "stage": 4,
+   "path": "stage4.flood_record_count",
+   "critical": false,
+   "expected": 0,
+   "actual": 0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_18:stage4.more_common",
+   "stage": 4,
+   "path": "stage4.more_common",
+   "critical": true,
+   "expected": "no_records",
+   "actual": "flash_flood",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_18:stage4.flash_flood_warnings_in_effect",
+   "stage": 4,
+   "path": "stage4.flash_flood_warnings_in_effect",
+   "critical": true,
+   "expected": [
+    "KBMX.FF.W.0018"
+   ],
+   "actual": [
+    "KBMX.FF.W.0018"
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_18:stage4.flood_advisories_in_effect",
+   "stage": 4,
+   "path": "stage4.flood_advisories_in_effect",
+   "critical": false,
+   "expected": [
+    "KBMX.FA.Y.0120"
+   ],
+   "actual": [
+    "KBMX.FA.Y.0120"
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_18:stage4.flood_watch_in_effect",
+   "stage": 4,
+   "path": "stage4.flood_watch_in_effect",
+   "critical": false,
+   "expected": false,
+   "actual": false,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_18:stage4.flood_watch_event_id",
+   "stage": 4,
+   "path": "stage4.flood_watch_event_id",
+   "critical": false,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_18:stage4.river_flood_warning_in_effect",
+   "stage": 4,
+   "path": "stage4.river_flood_warning_in_effect",
+   "critical": false,
+   "expected": false,
+   "actual": false,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_18:stage4.current_threat_type",
+   "stage": 4,
+   "path": "stage4.current_threat_type",
+   "critical": true,
+   "expected": "short_duration_rain",
+   "actual": "short_duration_rain",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_18:stage4.history_comparison",
+   "stage": 4,
+   "path": "stage4.history_comparison",
+   "critical": true,
+   "expected": "no_records",
+   "actual": "matches",
+   "pass": false,
+   "note": ""
+  }
+ ]
+}

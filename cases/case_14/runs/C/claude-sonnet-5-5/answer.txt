@@ -1,0 +1,48 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_14",
+    "stage1": {
+      "place": "Jackson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Jackson County belongs to Timezone: America/Chicago (Central Time). The decision time of 10:00 CDT on 2025-06-02 equals 2025-06-02T15:00:00Z.",
+        "Only the CDC/ATSDR SVI 2022 county record was used. NWS products in the snapshot (HUN forecast discussion issued 2025-06-02T11:25:00Z, river forecasts, no watches or warnings) and the knowledge-graph text were not used for the vulnerability ranking.",
+        "Overall SVI: state percentile 0.5909 (among Alabama counties) and national percentile 0.7194 (among US counties).",
+        "Theme state percentiles available: Socioeconomic Status 0.7879, Household Characteristics 0.7273, Housing Type & Transportation 0.2879. The Minority Status theme percentile is not in the record, so it is null.",
+        "Variable state percentiles available (7 of 16): crowd 0.8030, nohsdp 0.7424, age65 0.7273, pov150 0.6515, unemp 0.6364, mobile 0.4848, noveh 0.2273.",
+        "State percentiles for hburd, uninsur, age17, disabl, sngpnt, limeng, minrty, munit and groupq are not in the record. The true top three of all 16 variables, the top variable and the highest theme therefore cannot be established and are null. Among the seven stated variables only, the highest are crowd, nohsdp and age65.",
+        "Disability is only stated as a county estimate: 11,283 people (MOE 726), 21.7% of the civilian noninstitutionalized population (90% interval 20.3% to 23.1%), national percentile 0.8864. No Alabama state percentile is given, and a national percentile is not comparable to the state ranks.",
+        "No vehicle: 954 households (MOE 213) of 20,670 (MOE 401), 4.6% (90% interval 3.6% to 5.6%), national percentile 0.3551, state percentile 0.2273. This is a relative strength in the state.",
+        "Percentile ranks are rankings among counties, not shares of residents."
+      ]
+    },
+    "stage4": {
+      "overall_svi_state_percentile": 0.5909,
+      "overall_svi_national_percentile": 0.7194,
+      "theme_state_percentiles": {
+        "socioeconomic": 0.7879,
+        "household_characteristics": 0.7273,
+        "minority_status": null,
+        "housing_transportation": 0.2879
+      },
+      "highest_theme": null,
+      "top_three_variables": null,
+      "top_variable": null,
+      "interpretation": "Jackson County is mid-range for Alabama overall (state 0.5909) but higher nationally (0.7194). Among the values published in the record, crowded housing (0.8030), no high school diploma (0.7424) and older adults (0.7273) rank highest, and the Socioeconomic and Household Characteristics themes are elevated. Vehicle access and housing type rank lower, but the record is missing nine variables and the Minority Status theme, so a full top-three cannot be confirmed."
+    }
+  },
+  "story_md": "**Jackson County, Alabama belongs to Timezone: America/Chicago (Central Time).**\n\nThis is a historical replay for 10 a.m. CDT, Monday, June 2, 2025. It uses only the CDC/ATSDR Social Vulnerability Index (SVI) 2022.\n\n**What stands out.** Jackson County ranks in the middle of Alabama counties overall (0.5909) but higher among all U.S. counties (0.7194). Of the values published, three stand out among Alabama counties: crowded housing (0.8030), adults without a high school diploma (0.7424), and older adults aged 65 and over (0.7273). The Socioeconomic theme (0.7879) and the Household Characteristics theme (0.7273) are elevated. Disability is also notable: about 11,283 people (margin of error 726), or 21.7% of the civilian noninstitutionalized population (plus or minus 1.4 points), which is high nationally (0.8864).\n\n**What this means in a flood.** Crowded homes, limited schooling, older age and disability can make it harder to get warnings, leave quickly, find transportation, or recover. Vehicle access is a relative strength: about 954 households (4.6%, plus or minus 1.0 point) have no vehicle, and the state rank is low (0.2273).\n\n**Limits.** These are county-wide rankings, not a count of people at any flooded street. A percentile is a rank, not a share of residents. The record does not state the Minority Status theme or nine of the 16 variables, so the single highest theme and the true top three cannot be confirmed. This replay says nothing about current weather or flood risk.\n\n**What people should do.** Check on older neighbors and people with disabilities. Plan a way out and a place to go. Never drive through flood water. Follow the National Weather Service and local officials.\n\n**Sources.** CDC/ATSDR SVI 2022 (dataset; no issue time stated)."
+}
+```

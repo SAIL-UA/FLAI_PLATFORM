@@ -1,0 +1,1 @@
+{"query":"USGS WBD MapServer layers 2 (HU4) and 4 (HU8), Colbert County polygon from AI-ASSIST-MAP/alabama_county_boundaries.geojson simplified 0.002 deg, retrieved 2026-12-03","hu4":[{"huc4":"0603","name":"Middle Tennessee-Elk"}],"hu8":[{"huc8":"06030006","name":"Bear"},{"huc8":"06030005","name":"Pickwick Lake"}]}

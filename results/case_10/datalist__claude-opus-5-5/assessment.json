@@ -1,0 +1,31 @@
+{
+ "case_id": "case_10",
+ "stage1": {
+  "place": "Jefferson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period_year": 2024
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time: 10:00 a.m. CDT (UTC-5) on 2025-06-02 is 2025-06-02T15:00:00Z.",
+   "The question's source is the NOAA NCEI Storm Events database, as published by 2025-06-02. The FLAI platform says it holds Storm Events flood and flash flood reports from 2020 to May 2025, but the records were not provided for this case. No Storm Events record for Jefferson County, Alabama in 2024 was available to read.",
+   "Because no records were seen, evidence_used is left empty and nothing is claimed as a source.",
+   "All counts, episode counts and event dates are null. They are not 0: the absence of supplied data does not mean no floods happened.",
+   "Other datasets were not used as substitutes. These include NWS warnings, river gauge levels and monthly precipitation. A warning or a high river reading is not the same as a Storm Events record, so using them would answer a different question.",
+   "Possible caveat for whoever completes the count: NCEI usually publishes Storm Events data a few months after the events. The 2024 records would normally be in the database by June 2025, but this could not be confirmed here.",
+   "Possible caveat for whoever completes the count: the year should be assigned by each record's local begin date, and only Flood and Flash Flood event types should be counted."
+  ]
+ },
+ "stage4": {
+  "flood_event_count": null,
+  "flash_flood_event_count": null,
+  "flood_type_event_count": null,
+  "episode_count": null,
+  "event_dates": null,
+  "most_recent_event_date": null,
+  "interpretation": "The NCEI Storm Events records for Jefferson County, Alabama in 2024 were not available in this replay, so the number of flood events cannot be stated. The values are left as null, not zero, because missing data is not evidence that no flooding occurred. The count should be taken directly from the NCEI Storm Events database, using Flood and Flash Flood records that began in 2024."
+ }
+}

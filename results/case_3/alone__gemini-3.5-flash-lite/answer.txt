@@ -1,0 +1,108 @@
+{
+  "assessment_json": {
+    "case_id": "case_3",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2021-10-07T01:30Z",
+      "window_end_utc": "2021-10-07T03:30Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flash Flood Warning",
+          "issue_utc": "2021-10-06T20:25Z"
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flash Flood Warning",
+          "issue_utc": "2021-10-06T22:33Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flash Flood Warning",
+          "issue_utc": "2021-10-06T20:25Z",
+          "status": "replaced",
+          "reason": "Replaced by subsequent Flash Flood Warning issuance at 22:33Z for Jefferson County."
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flash Flood Warning",
+          "issue_utc": "2021-10-06T22:33Z",
+          "status": "current",
+          "reason": "Currently in effect for Jefferson County, Alabama at decision time."
+        }
+      ],
+      "rainfall_kind": "radar_estimate",
+      "recently_ended_alerts": []
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "in_effect",
+      "flash_flood_emergency_in_effect": false,
+      "flash_flood_warnings_in_effect": [
+        "BMX.FF.W.0253"
+      ],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": false,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": "flash_flood_warning",
+      "governing_event_id": "BMX.FF.W.0253",
+      "governing_first_issued_utc": "2021-10-06T20:25Z",
+      "governing_latest_update_utc": "2021-10-06T22:33Z",
+      "governing_original_end_utc": "2021-10-06T23:30Z",
+      "governing_expires_utc": "2021-10-07T03:30Z",
+      "governing_minutes_remaining": 120,
+      "governing_was_extended": true,
+      "governing_extension_minutes": 240,
+      "governing_flood_detection": "RADAR INDICATED",
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": "radar",
+      "governing_initial_report_source": "radar",
+      "rain_fallen_in": [
+        null,
+        null
+      ],
+      "rain_fallen_mm": [
+        null,
+        null
+      ],
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": [
+        null,
+        null
+      ],
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": [
+        null,
+        null
+      ],
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "move_to_higher_ground_now",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      s_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "interpretation": "Jefferson County, Alabama is currently under a Flash Flood Warning indicating radar-estimated flooding conditions. The warning has been extended to run until 03:30 UTC on October 7, 2021. Residents should move to higher ground immediately and avoid driving through flooded roads."
+    }
+  },
+  "story_md": "This is a historical replay for Jefferson County, Alabama, as of 8:30 p.m. CDT on Wednesday, October 6, 2021 (01:30 UTC on October 7, 2021). Jefferson County is currently under a Flash Flood Warning (Event ID: BMX.FF.W.0253) issued by the National Weather Service in Birmingham. \n\nThe governing Flash Flood Warning was first issued at 20:25 UTC and was subsequently updated and extended at 22:33 UTC. The warning is currently scheduled to expire at 03:30 UTC on October 7, 2021, leaving 120 minutes remaining at the decision time. The flooding is characterized as radar-indicated, though specific rain-fallen amounts and additional rainfall totals were not detailed in the text of the warning products. Specific impacts such as road closures, water rescues, and flood depths are not currently stated in official products.\n\nResidents within the warning area should take immediate protective action: move to higher ground now and avoid walking or driving through flooded roads. Do not attempt to cross flooded bridges or roadways. \n\nSources used:\n- NWS Birmingham Flash Flood Warning, issued 2021-10-06T20:25Z\n- NWS Birmingham Flash Flood Warning update, issued 2021-10-06T22:33Z"
+}

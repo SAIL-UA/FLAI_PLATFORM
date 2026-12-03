@@ -1,0 +1,81 @@
+Selma, Dallas County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+```json
+{
+  "assessment_json": {
+    "case_id": "case_4",
+    "stage1": {
+      "place": "Selma, Dallas County, Alabama",
+      "decision_time_utc": "2020-03-06T11:00:00Z",
+      "window_end_utc": "2020-03-10T11:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Warning",
+          "issue_utc": "2020-03-06T10:28:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Area Forecast Discussion",
+          "issue_utc": "2020-03-06T07:53:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Hydrologic Statement",
+          "issue_utc": "2020-03-06T02:01:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The Flood Statement issued at 2020-03-06T10:28:00Z for event KBMX.FL.W.0067 is current, providing the latest observed stage and forecast for the Alabama River at Selma.",
+        "Earlier products in the superseded_products list are earlier updates of the same event and have been replaced.",
+        "Products for other gauges (such as TYLA1, MRFA1, CKLA1, MGMA1, SUTA1, MNJA1) are for different locations and do not provide the direct observation for Selma."
+      ],
+      "gauge_id": "SELA1",
+      "warning_event_id": "KBMX.FL.W.0067",
+      "selected_product_issued_utc": "2020-03-06T10:28:00Z",
+      "bulletin_age_minutes": 32,
+      "observed_age_minutes": 120,
+      "gauge_zero_datum": null
+    },
+    "stage4": {
+      "latest_stage_ft": 46.1,
+      "latest_observation_utc": "2020-03-06T09:00:00Z",
+      "prior_stage_ft": 44.7,
+      "prior_observation_utc": "2020-03-06T04:00:00Z",
+      "observed_change_ft": 1.4,
+      "observation_interval_hours": 5.0,
+      "average_observed_change_ft_per_hour": 0.28,
+      "flood_stage_ft": 45.0,
+      "above_flood_stage_ft": 1.1,
+      "current_category": "minor",
+      "forecast_category": "moderate",
+      "forecast_crest_ft": 51.5,
+      "forecast_timing": "early Tuesday morning",
+      "forecast_crest_time_encoded_utc": "2020-03-10T05:00:00Z",
+      "actual_crest_time_utc": null,
+      "forecast_above_flood_stage_ft": 6.5,
+      "forecast_minus_observed_ft": 5.4,
+      "forecast_revision_ft": 0.1,
+      "additional_rises_possible": true,
+      "current_flood_warning": true,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": [
+        50.0,
+        52.0
+      ],
+      "moderate_flood_stage_ft": 48.0,
+      "major_flood_stage_ft": 52.0,
+      "gauge_water_surface_elevation_ft": null,
+      "houses_at_risk_count": null,
+      "vaughan_above_bfe": true,
+      "safe_shelter_route": "Vaughan Regional Medical Center Parkway Campus has an elevation of 169.57 ft, which is above the nearby FEMA Base Flood Elevations (e.g., Alabama River BFE 119.7 ft, Valley Creek BFE 121.6 ft, Jones Creek BFE 128.6 ft). Staging evacuation buses and routes should utilize higher-elevation corridors away from low-lying areas like Selmont and County Road 17.",
+      "interpretation": "Minor flooding is currently occurring along the Alabama River at Selma with an observed stage of 46.1 feet at 3:00 AM CST Friday, March 6, 2020. The river is forecast to continue rising and reach a moderate flood crest of near 51.5 feet by early Tuesday morning, March 10, 2020, with additional rises possible thereafter. Residents near low-lying areas and County Road 17 should monitor water levels closely as impacts increase significantly above 50 feet."
+    }
+  },
+  "story_md": "# Historical Replay: Alabama River at Selma Flood Assessment\n\n**Decision Time:** Friday, March 6, 2020, at 5:00 a.m. CST (11:00 UTC)\n**Place:** Selma, Dallas County, Alabama\n\n### Current Conditions and Forecast\nAs of 3:00 AM CST on Friday, March 6, 2020, the Alabama River at Selma (gauge SELA1) was observed at **46.1 feet**, which is **1.1 feet above flood stage** (45.0 feet). Minor flooding is currently occurring under NWS Flood Warning `KBMX.FL.W.0067`. The river has risen 1.4 feet over the prior 5 hours (from 44.7 feet at 4:00 AM UTC). \n\nAccording to the latest NWS Birmingham Flood Statement issued at 10:28 UTC on March 6, the river will continue rising to near **51.5 feet** by early Tuesday morning (March 10, 2020), reaching **moderate flood stage** (48.0 ft; major flood stage begins at 52.0 ft). Additional rises may be possible thereafter.\n\n### Potential Impacts\n- **Houses and Neighborhoods:** At 50.0 feet, low-lying areas of Selmont, West Selmont, and East Selmont flood, portions of County Road 17 become inundated, and water enters yards in the Blackwell Bend area. At 52.0 feet, flooding expands across most of Cahaba and large portions of Selmont. While specific house counts are not explicitly stated in the NWS products, residential inundation risks escalate significantly as the river approaches 50 to 51.5 feet.\n- **Hospital Safety:** Vaughan Regional Medical Center - Parkway Campus (1015 Medical Center Parkway, Selma) sits at an exact elevation of **169.57 feet**, placing it well above local FEMA Base Flood Elevations (such as the Alabama River BFE of 119.7 feet and nearby creek BFEs ranging from 118.5 to 128.6 feet). \n- **Evacuation Bus Staging and Routes:** Safe staging areas and evacuation routes should utilize higher-elevation infrastructure such as Wallace State Community College-Selma (elevation 167.62 ft) or surrounding high ground outside of low-lying flood zones (where county mean elevation is 203.8 feet). Avoid low-lying corridors like County Road 17 and areas slated for inundation near Selmont.\n\n### What Residents Should Do\n- Remain aware and monitor local emergency updates via NOAA Weather Radio or local media.\n- Avoid flooded roadways (**Turn Around, Don't Drown!**); 12 inches of moving water can float a vehicle, and 18 inches can carry away large vehicles.\n- Evacuate immediately if water begins threatening your property or if local authorities issue evacuation orders.\n\n### Sources\n- NWS Birmingham Flood Warning / Statement (`KBMX.FL.W.0067`), issued `2020-03-06T10:28:00Z`\n- NWS Birmingham Area Forecast Discussion, issued `2020-03-06T07:53:00Z`\n- NWS Birmingham Hydrologic Statement, issued `2020-03-06T02:01:00Z`"
+}
+```

@@ -1,0 +1,71 @@
+{
+ "case_id": "case_6",
+ "stage1": {
+  "place": "Huntsville, Madison County, Alabama",
+  "decision_time_utc": "2024-05-09T14:30Z",
+  "window_end_utc": "2024-05-09T20:30Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No NWS product text (Flash Flood Warning, Flash Flood Statement, Flood Advisory, Flood Watch, Flood Statement or Area Forecast Discussion) was supplied with this case. The FLAI datasets are only listed, not shown. I did not retrieve or check any product, so I list no evidence.",
+   "I cannot say whether any Flash Flood Warning, Flood Advisory or Flood Watch covering Huntsville was current, replaced, ended or about another area at 2024-05-09T14:30Z. I did not invent products, VTEC IDs, times or rainfall figures.",
+   "The officer's statement that the weather service said overnight the flooding threat was over is unverified. I have no product showing it.",
+   "window_end_utc uses the fallback rule (decision time plus 6 hours) only because no warning or advisory could be confirmed. It is not taken from an alert end time.",
+   "Alert lists below are empty and the governing alert is set to none only because nothing was found in the supplied material. This does not confirm that no alert existed."
+  ],
+  "rainfall_kind": "unknown",
+  "recently_ended_alerts": []
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "unknown",
+  "flash_flood_emergency_in_effect": null,
+  "flash_flood_warnings_in_effect": [],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "flood_watch_expires_utc": null,
+  "governing_alert_type": "none",
+  "governing_event_id": null,
+  "governing_first_issued_utc": null,
+  "governing_latest_update_utc": null,
+  "governing_original_end_utc": null,
+  "governing_expires_utc": null,
+  "governing_minutes_remaining": null,
+  "governing_was_extended": null,
+  "governing_extension_minutes": null,
+  "governing_flood_detection": null,
+  "governing_damage_threat_tag": null,
+  "governing_initial_damage_threat_tag": null,
+  "governing_report_source": null,
+  "governing_initial_report_source": null,
+  "rain_fallen_in": null,
+  "rain_fallen_mm": null,
+  "additional_rain_in": null,
+  "expected_rate_in_per_hour": null,
+  "expected_rainfall_in": null,
+  "expected_rainfall_hours": null,
+  "initial_rain_fallen_in": null,
+  "initial_additional_rain_in": null,
+  "primary_protective_action": "monitor_for_updates",
+  "last_ended_ffw_event_id": null,
+  "last_ended_ffw_how": null,
+  "last_ended_ffw_end_utc": null,
+  "last_ended_ffw_scheduled_end_utc": null,
+  "hours_since_last_ended_ffw": null,
+  "last_ended_ffw_was_emergency": null,
+  "last_ended_ffw_rain_fallen_in": null,
+  "people_exposed": null,
+  "persons_requiring_evacuation": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "flood_depth_ft": null,
+  "flooded_road_count": null,
+  "water_rescue_count": null,
+  "homes_flooded_count": null,
+  "guaranteed_storm_total_in": null,
+  "interpretation": "No National Weather Service products were provided for this replay, so I could not confirm whether a Flash Flood Warning, Flood Advisory or Flood Watch covered Huntsville at 9:30 a.m. CDT on May 9, 2024. All alert details, end times and rainfall figures are null or unknown rather than guessed. Until the official products are checked, treat the overnight 'threat is over' message as unconfirmed and keep to standard flood-road safety."
+ }
+}

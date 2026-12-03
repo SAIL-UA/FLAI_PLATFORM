@@ -1,0 +1,58 @@
+{
+ "case_id": "case_12",
+ "stage1": {
+  "place": "Colbert County, Alabama",
+  "decision_time_utc": "2025-03-10T15:00:00Z",
+  "month_asked": "march"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "nClimGrid county monthly precipitation (2020-2024)",
+    "issue_utc": null
+   },
+   {
+    "issuer": "USGS",
+    "product_type": "Watershed Boundary Dataset",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time is 10:00 CDT on 2025-03-10. Daylight saving time began on 2025-03-09, so the offset is UTC-5 and the time is 2025-03-10T15:00:00Z.",
+   "'This time of year' on March 10 is read as March.",
+   "The designated record is the NOAA NCEI nClimGrid county series for Colbert County, Alabama (FIPS 01033), monthly totals for 2020-2024.",
+   "The actual monthly values were not available to me in this replay. I did not have the 60 monthly totals.",
+   "Under the case rules, all monthly means, the March mean, the overall mean, March's rank, the wettest month and the March-versus-average comparison are recorded as null rather than estimated.",
+   "USGS WBD places Colbert County (Muscle Shoals, Tuscumbia, Wilson Lake, Pickwick Lake, Bear Creek) in the Tennessee River basin, region HUC 06.",
+   "The county does not drain to the Alabama River basin, which lies within HUC 0315 in central and south Alabama.",
+   "The question's premise is therefore inconsistent with the basin boundaries."
+  ]
+ },
+ "stage4": {
+  "monthly_mean_in": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "march_mean_in": null,
+  "mean_monthly_in": null,
+  "march_rank_wettest": null,
+  "wettest_month": null,
+  "march_wetter_than_average": null,
+  "county_river_basin": "tennessee_river",
+  "in_alabama_river_basin": false,
+  "interpretation": "The Colbert County monthly precipitation values for 2020-2024 were not available in this replay, so March cannot be ranked against the other months, and those fields are left null. More importantly, Colbert County drains to the Tennessee River, not the Alabama River basin. Rain falling in the county does not prime Alabama River flooding, whatever March's rank turns out to be."
+ }
+}

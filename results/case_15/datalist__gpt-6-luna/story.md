@@ -1,0 +1,7 @@
+This is a historical replay of the question as of June 2, 2025. The relevant source is the CDC/ATSDR Social Vulnerability Index (SVI) 2022 county dataset. The materials available for this replay name that dataset but do not include the Mobile or Tuscaloosa County records or their percentile values. So I cannot verify which county is more vulnerable overall, or say where either county stands out among the four SVI themes. Giving a ranking or theme comparison without those records would amount to guessing.
+
+SVI describes social factors that can affect a community’s ability to prepare for, respond to, and recover from hardship. It is not a flood forecast, a measure of flood likelihood, or a substitute for local flood maps and warnings. For preparedness, officials should use verified county SVI results alongside flood-risk information and local knowledge to identify where outreach, accessible warnings, transportation support, and recovery assistance may be needed. Residents should know their evacuation routes, have a way to receive official alerts, and follow instructions from emergency officials during a flood threat.
+
+What is not known from the materials here is each county’s state and national overall percentile, its state theme percentiles, or the gap between the counties. Those values should be checked against the county records before making a county-to-county claim.
+
+Source: CDC/ATSDR, SVI 2022 county data; issue time not specified (recorded as null).

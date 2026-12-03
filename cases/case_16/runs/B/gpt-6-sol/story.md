@@ -1,0 +1,9 @@
+## Marshall County: historical replay
+
+This is a historical replay for 6:15 a.m. CDT on April 6, 2025, not a live alert. The material supplied identifies where National Weather Service products and CDC/ATSDR Social Vulnerability Index data can be found, but it does not include their contents. As a result, I cannot verify which Flash Flood Warning, if any, covered Marshall County at that time, how much of the county was included, or when a warning was scheduled to end. I would not announce a warning duration based on this record alone.
+
+The requested measure is the share of people aged 5 and older who speak English “less than well.” Although the specified SVI data year is 2022, no Marshall County count, percentage, or margin of error was supplied. The limited-English share and count, including their uncertainty, are therefore **unknown**, not zero. A county-wide percentage also would not necessarily equal the percentage within a warning covering only part of the county.
+
+Translated alerts may be needed, but this record cannot establish how many recipients would need them or which languages to prioritize. The emergency manager should check the NWS warning text and its mapped boundary, then retrieve the Marshall County SVI 2022 values before stating a percentage. For immediate safety decisions, people should follow verified local emergency instructions and current NWS alerts; they should not use this historical replay as an active warning.
+
+**Sources needed but not available for verification:** applicable NWS warning, advisory, and watch products (issue times unavailable); CDC/ATSDR SVI 2022 Marshall County data (dataset issue time unavailable).

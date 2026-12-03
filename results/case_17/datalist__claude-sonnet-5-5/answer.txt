@@ -1,0 +1,39 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_17",
+    "stage1": {
+      "place": "University of Alabama, Tuscaloosa, Alabama",
+      "decision_time_utc": "2025-04-06T13:45:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "Decision time: 8:45 a.m. CDT on 2025-04-06 is UTC-5, so 13:45Z.",
+        "I could not query the NWS text products (Birmingham office covers Tuscaloosa County) or the HIFLD shelter list in this session. Their contents were not provided in the prompt.",
+        "Because nothing was retrieved, evidence_used is empty. I did not list products I did not read.",
+        "Every value that depends on those sources is null, not 0 and not an estimate. This covers warning and advisory IDs, the Flood Watch status and ID, shelter counts, nearest distance, capacity, open and floodplain flags, and confirmed open shelters.",
+        "I have a general impression that Flood Watches covered much of central Alabama during this rain event. I cannot cite an issuance time or VTEC ID, so I have not asserted it.",
+        "Even once the HIFLD list is queried, a listed facility is not a confirmed open shelter. HIFLD status fields can be outdated, and only an official product or announcement confirms an opening.",
+        "Next step: pull the 5 km radius around the Quad (33.2106 N, 87.5461 W) from HIFLD, and the NWS products issued at or before 13:45Z that cover the Quad."
+      ]
+    },
+    "stage4": {
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "shelters_within_5km_count": null,
+      "nearest_shelter_km": null,
+      "listed_capacity_within_5km": null,
+      "listed_open_within_5km": null,
+      "within_5km_in_100yr_floodplain": null,
+      "confirmed_open_shelters": null,
+      "interpretation": "I could not read the NWS products or the HIFLD shelter list, so I cannot state the alert status or name nearby shelters. Reporting values would mean guessing, so all of them are null. The question can be answered once those two sources are queried for the Quad and the 13:45Z decision time."
+    }
+  },
+  "story_md": "# Shelters near the University of Alabama (historical replay)\n\n**This is a historical replay for Sunday, April 6, 2025, 8:45 a.m. CDT (13:45Z). It is not a live alert.**\n\n## What I can and cannot say\nThe question was where shelters are near the University of Alabama Quad in Tuscaloosa if flooding occurs. I could not read the National Weather Service (NWS) products or the national shelter facility list (HIFLD) in this session. I will not guess, so the details below are unknown to me:\n\n- Whether a Flash Flood Warning, Flood Advisory or Flood Watch covered the Quad at 8:45 a.m.\n- Which listed shelter facilities lie within 5 km of the Quad, how far the nearest is, and their listed capacity.\n- Whether any listed facility is marked open or in the 100-year floodplain.\n- Whether officials had announced any open shelters. I have no official product saying so, so the number of confirmed open shelters is unknown.\n\n## Important to understand\nA facility on the HIFLD list is not an open shelter. It is only a building that could serve as one. A shelter is open only when officials, such as Tuscaloosa County Emergency Management, the city, the university or the Red Cross, announce it.\n\n## What people should do\n- During days of heavy rain, check the current NWS Birmingham forecast and alerts.\n- Follow Tuscaloosa County EMA and University of Alabama emergency messages for shelter openings.\n- Never drive through flooded roads. Move to higher ground if water rises.\n- Call 911 in an emergency.\n\n## Sources\nNo products were actually used, because I could not retrieve them.\n- NWS Birmingham products issued at or before 2025-04-06T13:45Z: not retrieved.\n- HIFLD shelter facility list (no issue time): not retrieved."
+}
+```

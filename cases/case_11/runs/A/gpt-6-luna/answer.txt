@@ -1,0 +1,34 @@
+{
+  "assessment_json": {
+    "case_id": "case_11",
+    "stage1": {
+      "place": "Tuscaloosa County, Alabama",
+      "decision_time_utc": "2024-11-12T16:00:00Z",
+      "period_month": "2024-10"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA National Centers for Environmental Information",
+          "product_type": "nClimGrid county monthly precipitation totals",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The specified evidence is the NOAA NCEI nClimGrid county monthly precipitation dataset.",
+        "The Tuscaloosa County October 2024 value and the county October values for 2020–2023 were not available in the materials provided for this response. No station observation or estimate is substituted for county data."
+      ]
+    },
+    "stage4": {
+      "precip_in": null,
+      "precip_mm": null,
+      "october_mean_2020_2023_in": null,
+      "percent_of_mean": null,
+      "drier_than_mean": null,
+      "interpretation": "The available evidence does not state the county total for October 2024 or the October 2020–2023 comparison values. Therefore, the total, mean, and comparison cannot be calculated without inventing or substituting data."
+    }
+  },
+  "story_md": "This is a historical replay of what could be reported at 10 a.m. CST on November 12, 2024, using the specified NOAA NCEI county monthly precipitation source. The materials available for this response do not include the Tuscaloosa County nClimGrid record for October 2024 or the county records for October 2020 through 2023. I therefore cannot responsibly give a rainfall total in inches or millimetres, or say how it compared with those recent Octobers. Those values are reported as unknown rather than estimated.\n\nA countywide precipitation value, even when available, is an area average. It can hide substantial differences between locations: a storm may bring appreciable rain to one part of the county and little to another. It also does not tell you how much rain fell on a particular farm, garden, or watershed.\n\nWhat is not known from the evidence here is the county total, the four-year October mean, and whether October 2024 was drier than that mean. For decisions about crops, livestock, or water, use measurements from a nearby reliable gauge and consult current local extension or drought guidance; do not treat an unavailable county value as zero or as a local measurement.\n\nSource: NOAA National Centers for Environmental Information, nClimGrid county monthly precipitation totals. The dataset issue time is not specified here (issue time: null)."
+}

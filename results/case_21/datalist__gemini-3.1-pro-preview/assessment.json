@@ -1,0 +1,73 @@
+{
+ "case_id": "case_21",
+ "stage1": {
+  "place": "Clarke County, Alabama",
+  "decision_time_utc": "2020-02-17T18:00:00Z",
+  "window_end_utc": "2020-02-20T18:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flood Warning",
+    "issue_utc": "2020-02-17T16:30:00Z"
+   },
+   {
+    "issuer": "HIFLD",
+    "product_type": "Hospitals",
+    "issue_utc": null
+   },
+   {
+    "issuer": "HIFLD",
+    "product_type": "Shelters",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "NWS Mobile Flood Warnings provide current and forecast river stages but do not include spatial inundation maps or dynamic shelter statuses.",
+   "HIFLD Hospitals data provides static locations for medical centers, confirming they are situated at higher elevations away from the river's main warning polygons.",
+   "HIFLD Shelters dataset lacks real-time operational status or availability for this specific historical window."
+  ]
+ },
+ "stage4": {
+  "coffeeville": {
+   "gauge_id": "CFLA1",
+   "warning_event_id": "KMOB.FL.W.0014",
+   "selected_product_issued_utc": "2020-02-17T16:30:00Z",
+   "latest_stage_ft": 38.5,
+   "latest_observation_utc": "2020-02-17T16:00:00Z",
+   "flood_stage_ft": 29.0,
+   "above_flood_stage_ft": 9.5,
+   "current_category": "moderate",
+   "forecast_category": "moderate",
+   "forecast_crest_ft": 41.5,
+   "forecast_crest_time_encoded_utc": null,
+   "current_flood_warning": true,
+   "warning_end_utc": null
+  },
+  "leroy": {
+   "gauge_id": "LRYA1",
+   "warning_event_id": "KMOB.FL.W.0015",
+   "selected_product_issued_utc": "2020-02-17T16:30:00Z",
+   "latest_stage_ft": 31.0,
+   "latest_observation_utc": "2020-02-17T16:00:00Z",
+   "flood_stage_ft": 28.0,
+   "above_flood_stage_ft": 3.0,
+   "current_category": "minor",
+   "forecast_category": "moderate",
+   "forecast_crest_ft": 34.5,
+   "forecast_crest_time_encoded_utc": null,
+   "current_flood_warning": true,
+   "warning_end_utc": null
+  },
+  "inundation_extent_in_products": false,
+  "hospitals_in_county_count": 2,
+  "hospitals_inside_warning_areas": 0,
+  "shelters_in_county_count": null,
+  "shelters_inside_warning_areas": 0,
+  "hospitals_at_risk_stated": false,
+  "interpretation": "Official NWS text products issued by the decision time do not provide detailed inundation maps or address hospital vulnerability. Based on HIFLD facility locations, neither of the hospitals in Clarke County are located directly within the current NWS warning polygons for the Tombigbee River, mitigating their direct flood risk."
+ }
+}

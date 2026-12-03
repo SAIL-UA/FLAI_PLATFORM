@@ -1,0 +1,59 @@
+{
+ "case_id": "case_15",
+ "stage1": {
+  "place": "Mobile County and Tuscaloosa County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022 Alabama county data",
+    "issue_utc": null
+   },
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022 United States county data",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used the CDC/ATSDR Social Vulnerability Index 2022 county records for Mobile County, Alabama, FIPS 01097, and Tuscaloosa County, Alabama, FIPS 01125.",
+   "Used Alabama county SVI records for state percentile values and United States county SVI records for national overall percentile values.",
+   "SVI percentiles are relative rankings; they do not measure flood depth, forecast rainfall, river stage, evacuation status, or real-time infrastructure outages.",
+   "No later events or post-decision-time datasets were used."
+  ]
+ },
+ "stage4": {
+  "mobile": {
+   "overall_svi_state_percentile": 0.7576,
+   "overall_svi_national_percentile": 0.8377,
+   "theme_state_percentiles": {
+    "socioeconomic": 0.6515,
+    "household_characteristics": 0.7121,
+    "minority_status": 0.7424,
+    "housing_transportation": 0.6061
+   }
+  },
+  "tuscaloosa": {
+   "overall_svi_state_percentile": 0.5455,
+   "overall_svi_national_percentile": 0.735,
+   "theme_state_percentiles": {
+    "socioeconomic": 0.6061,
+    "household_characteristics": 0.2121,
+    "minority_status": 0.6667,
+    "housing_transportation": 0.8182
+   }
+  },
+  "more_vulnerable_overall": "Mobile County",
+  "themes_where_mobile_higher": [
+   "socioeconomic",
+   "household_characteristics",
+   "minority_status"
+  ],
+  "largest_difference_theme": "household_characteristics",
+  "interpretation": "Mobile County is more socially vulnerable overall than Tuscaloosa County using the national SVI percentile. Mobile is higher on socioeconomic, household-characteristics, and minority-status vulnerability, while Tuscaloosa is higher on housing and transportation vulnerability. The largest gap is in household characteristics, indicating Mobile has a larger relative concentration of populations that may need extra support during preparedness, warning, evacuation, and recovery."
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used CDC/ATSDR SVI 2022 record for Jackson County, Alabama, release_year 2022.",
+   "Used overall_ranking.state = 0.5909 and overall_ranking.national = 0.7194.",
+   "Used theme state percentile ranks provided in the record: Socioeconomic Status = 0.7879, Household Characteristics = 0.7273, Housing Type & Transportation = 0.2879. Minority Status was not provided in the available SVI data, so it is null.",
+   "Used available variable state percentile ranks: Unemployed = 0.6364, Below 150% Poverty = 0.6515, Aged 65 & Older = 0.7273, No Vehicle = 0.2273, Crowding (>1 person/room) = 0.8030, Mobile Homes = 0.4848.",
+   "SVI variable values for hburd, nohsdp, uninsur, age17, disabl, sngpnt, limeng, minrty, munit, and groupq were not provided in the available record; they were not estimated.",
+   "Used county_estimates where present: no_vehicle = 954 households without a vehicle out of 20,670 occupied housing units, 4.6% with 90% margin of error \u00b11.0 percentage point, national county percentile rank 0.3551; disability = 11,283 people with a disability, 21.7% of the civilian noninstitutionalized population with 90% margin of error \u00b11.4 percentage points, national county percentile rank 0.8864. These estimates do not provide Alabama state percentile ranks unless separately listed in the variables field."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": 0.5909,
+  "overall_svi_national_percentile": 0.7194,
+  "theme_state_percentiles": {
+   "socioeconomic": 0.7879,
+   "household_characteristics": 0.7273,
+   "minority_status": null,
+   "housing_transportation": 0.2879
+  },
+  "highest_theme": "socioeconomic",
+  "top_three_variables": [
+   "crowd",
+   "age65",
+   "pov150"
+  ],
+  "top_variable": "crowd",
+  "interpretation": "Jackson County\u2019s most pronounced SVI theme in the available data is socioeconomic status, with a state percentile rank of 0.7879 among Alabama counties. The highest available individual variable is crowding, with a state percentile rank of 0.8030, followed by aged 65 and older at 0.7273 and below 150% poverty at 0.6515. These are county-wide rankings and do not identify which specific neighborhoods, roads, or homes would flood."
+ }
+}

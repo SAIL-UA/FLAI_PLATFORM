@@ -1,0 +1,29 @@
+{
+ "case_id": "case_17",
+ "stage1": {
+  "place": "University of Alabama, Tuscaloosa, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No NWS products or HIFLD shelter records were available to verify for this replay. Alert coverage at the Quad, facility locations, capacities, and operating status could not be checked.",
+   "An empty evidence list does not establish that no alerts or shelters existed."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "shelters_within_5km_count": null,
+  "nearest_shelter_km": null,
+  "listed_capacity_within_5km": null,
+  "listed_open_within_5km": null,
+  "within_5km_in_100yr_floodplain": null,
+  "confirmed_open_shelters": null,
+  "interpretation": "The NWS alert status at the Quad cannot be determined from the information available here. The nearest listed shelters, their capacities, and whether any shelter was open also cannot be verified; a facility listing alone is not an announcement that it is open."
+ }
+}

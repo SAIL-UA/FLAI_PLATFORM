@@ -1,0 +1,56 @@
+{
+  "assessment_json": {
+    "case_id": "case_12",
+    "stage1": {
+      "place": "Colbert County, Alabama",
+      "decision_time_utc": "2025-03-10T16:00:00Z",
+      "month_asked": "march"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA National Centers for Environmental Information",
+          "product_type": "nClimGrid county monthly precipitation totals, 2020-2024",
+          "issue_utc": null
+        },
+        {
+          "issuer": "U.S. Geological Survey",
+          "product_type": "Watershed Boundary Dataset",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The requested period is the five full calendar years 2020-2024, and March is the month meant by “this time of year.”",
+        "The county-month precipitation records or their values were not available in the supplied material, so no monthly totals or calculated means can be verified. Nulls below mean unavailable, not zero.",
+        "Colbert County drains to the Tennessee River basin, not the Alabama River basin."
+      ]
+    },
+    "stage4": {
+      "monthly_mean_in": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "march_mean_in": null,
+      "mean_monthly_in": null,
+      "march_rank_wettest": null,
+      "wettest_month": null,
+      "march_wetter_than_average": null,
+      "county_river_basin": "tennessee_river",
+      "in_alabama_river_basin": false,
+      "interpretation": "The supplied material does not include the county-month precipitation values needed to compare March with other months or calculate a five-year average. Colbert County drains to the Tennessee River basin, so its rainfall does not directly prime the Alabama River basin; local flooding remains a separate concern."
+    }
+  },
+  "story_md": "This is a historical replay for 10 a.m. CDT on March 10, 2025. It is not a statement about current rainfall or current river conditions.\n\nThe requested comparison is Colbert County’s average precipitation for each month across 2020–2024. The county-month nClimGrid records were not included in the material available for this assessment, so I cannot verify March’s mean, rank it against the other months, or say whether it was wetter than the average month. Those values are shown as unavailable, not as zero, and I have not substituted estimates.\n\nThe watershed boundary information identifies Colbert County with the Tennessee River basin, not the Alabama River basin. That distinction matters: even if March proved to be a relatively wet month in Colbert County, it would not establish that rainfall there primes the Alabama River basin for flooding. Rainfall averages alone also cannot determine whether a river will flood; the location, timing and amount of rain, soil conditions, and river levels matter.\n\nPeople should use local National Weather Service alerts and river forecasts, and follow guidance from local emergency management. Do not use a monthly average as a substitute for a flood warning or a site-specific forecast.\n\nSources: NOAA NCEI, nClimGrid county monthly precipitation totals for 2020–2024 (dataset issue time: not supplied); U.S. Geological Survey, Watershed Boundary Dataset (dataset issue time: not supplied)."
+}

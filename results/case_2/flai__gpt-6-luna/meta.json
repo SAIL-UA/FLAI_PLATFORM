@@ -1,0 +1,12 @@
+{
+ "case": "case_2",
+ "setup": "flai",
+ "model": "gpt-6-luna",
+ "seconds": 37.2,
+ "prompt_tokens": 16502,
+ "completion_tokens": 4650,
+ "cost_usd": 0.03398,
+ "parsed": true,
+ "database": "flai_map_clean",
+ "at": "2026-12-03T02:46:32Z"
+}

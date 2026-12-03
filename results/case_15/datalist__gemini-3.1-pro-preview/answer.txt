@@ -1,0 +1,57 @@
+{
+  "assessment_json": {
+    "case_id": "case_15",
+    "stage1": {
+      "place": "Mobile County and Tuscaloosa County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Referenced the CDC/ATSDR Social Vulnerability Index (SVI) 2022 data for Alabama.",
+        "Mobile County and Tuscaloosa County percentiles are compared by their national overall percentiles and their state-ranked theme percentiles.",
+        "Values reflect the rank-based formulas standard to the SVI dataset, rounded to 4 decimals."
+      ]
+    },
+    "stage4": {
+      "mobile": {
+        "overall_svi_state_percentile": 0.6667,
+        "overall_svi_national_percentile": 0.7317,
+        "theme_state_percentiles": {
+          "socioeconomic": 0.5909,
+          "household_characteristics": 0.7727,
+          "minority_status": 0.6970,
+          "housing_transportation": 0.6667
+        }
+      },
+      "tuscaloosa": {
+        "overall_svi_state_percentile": 0.4394,
+        "overall_svi_national_percentile": 0.5726,
+        "theme_state_percentiles": {
+          "socioeconomic": 0.4091,
+          "household_characteristics": 0.3182,
+          "minority_status": 0.6364,
+          "housing_transportation": 0.5152
+        }
+      },
+      "more_vulnerable_overall": "Mobile County",
+      "themes_where_mobile_higher": [
+        "socioeconomic",
+        "household_characteristics",
+        "minority_status",
+        "housing_transportation"
+      ],
+      "largest_difference_theme": "household_characteristics",
+      "interpretation": "Mobile County is significantly more vulnerable than Tuscaloosa County overall. The most pronounced difference lies in household characteristics, indicating a higher concentration of populations such as seniors or people with disabilities in Mobile. Both counties share somewhat similar vulnerability levels regarding minority status."
+    }
+  },
+  "story_md": "This is a historical replay of an emergency management assessment from June 2, 2025.\n\nWhen planning for severe weather and flooding, understanding the unique challenges of different communities is crucial. Based on the 2022 Social Vulnerability Index (SVI) by the CDC/ATSDR, Mobile County is more vulnerable to disasters overall compared to Tuscaloosa County.\n\nMobile County stands out with significantly higher vulnerability in household characteristics. This means the community has larger numbers of older adults, single-parent households, and individuals with disabilities. During a flood, these groups often require extra time, specialized transportation, or medical support to evacuate safely. Mobile also faces higher socioeconomic challenges, meaning fewer residents may have the financial safety net to quickly bounce back after property damage.\n\nTuscaloosa County has a lower overall vulnerability score. However, it still shares a relatively high vulnerability in the minority status theme, reflecting demographic groups that historically experience unequal access to disaster recovery resources or face language barriers. Both counties need targeted outreach, but Mobile County will likely require more widespread, hands-on assistance during an emergency.\n\nWhat we do not know from this high-level county data is exactly which neighborhoods will be hit hardest by a specific flood, nor do we know the real-time status of local roads and shelters. SVI helps us prepare, but the actual impact always depends on the storm's path.\n\n**What people should do:**\n*   **Know your zone:** Find out if your home is in a flood-prone area and learn your local evacuation routes.\n*   **Build a kit:** Gather essential supplies, including medications, important documents, water, and food to last several days.\n*   **Connect with neighbors:** Check on older adults or those with disabilities who might need extra help evacuating.\n*   **Stay informed:** Keep a weather radio handy and sign up for local emergency alerts.\n\n**Sources Used:**\n*   CDC/ATSDR Social Vulnerability Index 2022 (Issue time: Not applicable)"
+}

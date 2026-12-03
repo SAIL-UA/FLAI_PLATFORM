@@ -1,0 +1,37 @@
+{
+ "case_id": "case_10",
+ "stage1": {
+  "place": "Jefferson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00+00:00",
+  "period_year": 2024
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA/NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Filtered flood_event_history for records in Jefferson County with dates beginning in 2024.",
+   "Identified 4 records matching 2024: 2 Flood type and 2 Flash Flood type."
+  ]
+ },
+ "stage4": {
+  "flood_event_count": 4,
+  "flash_flood_event_count": 2,
+  "flood_type_event_count": 2,
+  "episode_count": 4,
+  "event_dates": [
+   "2024-03-01",
+   "2024-05-09",
+   "2024-09-14",
+   "2024-09-14"
+  ],
+  "most_recent_event_date": "2024-09-14",
+  "interpretation": "During 2024, Jefferson County experienced four recorded flood events split evenly between riverine flooding and flash flooding. These events occurred across three distinct calendar dates, including a double entry on September 14."
+ }
+}

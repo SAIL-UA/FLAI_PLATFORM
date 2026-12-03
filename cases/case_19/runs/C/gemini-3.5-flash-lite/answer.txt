@@ -1,0 +1,30 @@
+Montgomery, Montgomery County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+### Situation Overview
+At 10:00 a.m. CST on Friday, February 21, 2020, following an extended period of heavy rainfall across Central Alabama, a Montgomery County public-information officer requested the current water level of the Alabama River at Montgomery.
+
+---
+
+### What the Data Shows
+According to the National Weather Service flood product archive for Birmingham, AL (`KBMX.FL.W.0031`, issued at 14:37 UTC on February 21, 2020), the current status of the **Alabama River At Montgomery** (Gauge ID: `MGMA1`) is as follows:
+
+* **Observed Stage:** **42.0 feet** at 8:00 a.m. CST on Friday, February 21, 2020 (`2020-02-21T14:00:00Z`).
+* **Flood Stage:** **35.0 feet**.
+* **Above Flood Stage:** The river is currently **+7.0 feet** above flood stage.
+* **Current Category:** **minor** flooding is occurring and forecast.
+* **Forecast Crest:** The river is forecast to continue rising to near **44.2 feet** by Saturday morning (February 22, 2020) around 06:00 UTC before beginning to fall.
+* **Previous Observation:** In the preceding product update (`2020-02-20T14:38:00Z`), the observed stage was **39.8 feet** at 8:00 a.m. Thursday, resulting in an observed 24-hour rise of **+2.2 feet**.
+* **Flood Warning Status:** A Flood Warning (`KBMX.FL.W.0031`) remains *in effect* until further notice.
+* **Impact Statements:** At 45 feet, residential flooding begins in portions of North Montgomery, and evacuations will likely be needed at stages around 50 feet or higher. Widespread lowland flooding continues.
+
+---
+
+### What Domain Knowledge Adds
+Research in flood science and NWS safety protocols emphasize that during river flood events, water levels and flow rates can change rapidly, and secondary rises or prolonged saturation create continued hazards (*NWS Flood Safety / During a Flood guidance*). According to established emergency response guidelines, residents in low-lying or flood-prone areas should remain vigilant, monitor NOAA Weather Radio, avoid walking or driving through floodwaters ("Turn Around, Don't Drown!"), and prepare to obey local evacuation orders if water levels approach critical impact thresholds.
+
+---
+
+### Key Takeaways
+* **Current Level:** The Alabama River at Montgomery was observed at **42.0 feet** at 8:00 a.m. CST on February 21, 2020, which is 7 feet above the 35-foot flood stage.
+* **Crest Forecast:** The river is expected to peak at **44.2 feet** by Saturday morning, February 22, before receding.
+* **Action Required:** Monitor local updates closely, avoid flooded roads or low-lying areas, and stay prepared for potential residential flood impacts in North Montgomery if levels approach the 45-foot threshold.

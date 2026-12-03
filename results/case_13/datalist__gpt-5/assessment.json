@@ -1,0 +1,44 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "SVI: Use the county-level Racial & Ethnic Minority Status percentile ranked among Alabama counties from SVI 2022 (state-based percentile field, e.g., EPL_MINRTY), with values on 0\u20131 scale.",
+   "SVI: Confirm Alabama has 67 counties; join by county FIPS to ensure name alignment.",
+   "Storm Events: Filter NCEI Storm Events to State = 'AL', Event Type in {'Flood','Flash Flood'}, and Begin Date between 2020-01-01 and 2024-12-31 inclusive (UTC-insensitive; use event begin timestamps and count by calendar year).",
+   "Storm Events: Count records by county using the County/Parish field (location type 'C'); exclude events that lack a county or are zone-only ('Z') if any occur for these event types.",
+   "Storm Events: Each NCEI event record is a separate occurrence; do not deduplicate by episode_id\u2014multi-county events should be counted once per county record.",
+   "Correlation: Compute Spearman rank correlation between each county\u2019s SVI minority percentile and its 2020\u20132024 Flood/Flash Flood event count; two-sided p-value for significance at alpha = 0.05.",
+   "Uncertainty: Exact SVI field names and the presence of any county boundary changes or naming variants should be double-checked before final joins.",
+   "Limitation: Within this interface, the precise per-county event counts and percentile values were not retrievable, so numerical outputs below are left null rather than estimated."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": null,
+  "significant_at_0_05": null,
+  "higher_minority_counties_have_more_floods": null,
+  "top_four_counties_by_event_count": null,
+  "interpretation": "The county-by-county event totals and minority percentiles were not accessible here, so the association could not be calculated. Reported flood events reflect where impacts are observed and documented, which may differ from underlying flood hazard and community exposure."
+ }
+}

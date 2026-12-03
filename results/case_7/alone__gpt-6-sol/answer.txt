@@ -1,0 +1,56 @@
+{
+  "assessment_json": {
+    "case_id": "case_7",
+    "stage1": {
+      "place": "Demopolis, Marengo County, Alabama",
+      "decision_time_utc": "2019-03-06T16:00:00Z",
+      "window_end_utc": null
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS product issued at or before the decision time was available to verify. The latest product, its predecessor, and any products about other gauges cannot be identified."
+      ],
+      "gauge_id": null,
+      "warning_event_id": null,
+      "selected_product_issued_utc": null,
+      "bulletin_age_minutes": null,
+      "observed_age_minutes": null
+    },
+    "stage4": {
+      "latest_stage_ft": null,
+      "latest_observation_utc": null,
+      "prior_stage_ft": null,
+      "prior_observation_utc": null,
+      "observed_change_ft": null,
+      "observation_interval_hours": null,
+      "average_observed_change_ft_per_hour": null,
+      "river_trend": null,
+      "flood_stage_ft": null,
+      "above_flood_stage_ft": null,
+      "current_category": null,
+      "previous_product_category": null,
+      "forecast_category": null,
+      "crest_already_occurred": null,
+      "crest_time_encoded_utc": null,
+      "crest_stage_ft": null,
+      "forecast_crest_ft": null,
+      "fall_below_flood_stage_encoded_utc": null,
+      "previous_fall_below_encoded_utc": null,
+      "fall_below_revision_minutes": null,
+      "hours_until_fall_below": null,
+      "current_flood_warning": null,
+      "warning_end_utc": null,
+      "warning_minutes_remaining": null,
+      "conditional_impact_levels_ft": [],
+      "stage_below_lowest_impact_level_ft": null,
+      "moderate_flood_stage_ft": null,
+      "gauge_water_surface_elevation_ft": null,
+      "cabins_flooded_count": null,
+      "interpretation": "The decision time is March 6, 2019, at 16:00 UTC. Without an NWS product issued by then, the river stage, trend, forecast, warning status, and cabin impacts cannot be verified."
+    }
+  },
+  "story_md": "## Demopolis flood assessment — historical replay\n\nThis is a historical replay for 10 a.m. CST on Wednesday, March 6, 2019, not a live river alert. I cannot give a verified stage for the Tombigbee River at Demopolis at that time: no National Weather Service observation or flood-warning product issued by the decision time was available to check. That also means I cannot establish whether the river was still above flood stage, whether it was rising or falling, or how quickly its level had changed.\n\nThe current and forecast flood categories are unknown. So are the forecast time for a return below flood stage and the scheduled end of any flood warning. Those times should not be inferred from the date of this question. I also cannot verify the stages named in NWS impact statements for riverside cabins or determine whether any cabins were flooded. An impact statement tied to a particular river stage describes a possible effect at that stage; it is not a count of flooded cabins.\n\nFor a public update, obtain the NWS flood-warning product and gauge observations that were available by 10 a.m. CST, then check the observation time, forecast, warning end time, and cabin-impact wording before publishing figures or assurances. People near the river should follow local emergency officials and avoid floodwater; this replay cannot establish whether a particular cabin was safe.\n\n**Sources and issue times:** No contemporaneous NWS product was available for verification, so none can be cited."
+}

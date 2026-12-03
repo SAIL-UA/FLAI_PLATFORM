@@ -1,0 +1,11 @@
+Tuscaloosa belongs to Timezone: America/Chicago (Central Time)
+
+This is a historical replay as of 10:00 a.m. CST on Tuesday, February 11, 2020—not a live alert. At the Black Warrior River at Oliver Lock and Dam (NWS gauge TODA1), the latest supplied NWS product reported a stage of 133.5 feet at 8:30 a.m. CST. It forecast a crest near 136.9 feet at 6:00 a.m. CST on Wednesday, February 12. The reported stage had risen 3.1 feet from the prior supplied reading of 130.4 feet. Flood stage was 129 feet, and the NWS described minor flooding as occurring and forecast.
+
+A river stage is a reading relative to the gauge, not an elevation above sea level or a water depth at a property. The NWS product’s impact statement says that at 135 feet, numerous camphouses and some permanent residences southwest of Tuscaloosa become cut off. The warning’s encoded river forecast gives a time below flood stage of 2:18 a.m. CST Friday, February 14; that is not a guarantee that flooding or impacts end then. The warning itself was scheduled to end at 2:18 p.m. CST that day.
+
+The answer to whether Tuscaloosa’s lowest point is above the projected crest is **not established by the available records**. They do not provide a verified elevation for the city’s lowest point or the gauge’s zero elevation and vertical datum, which are needed to compare land elevation with the forecast stage. The supplied Tuscaloosa input-location elevation is 233.08 feet, but it is not identified as the city’s lowest point; the county minimum statistic of 55.77 feet does not establish a city low point either.
+
+People in low areas near the river should heed the active flood warning, prepare for possible access cutoffs, and follow local instructions. The supplied data does not establish whether any particular property is above or below floodwater.
+
+**Sources:** NWS KBMX Flood Statement continuing warning KBMX.FL.W.0036, issued 2020-02-11T15:51:00Z; prior TODA1 warning product, issued 2020-02-11T09:37:00Z; NWS TODA1 river forecast, issued 2020-02-11T15:30:00Z; NWS Hydrologic Statement, issued 2020-02-11T15:33:00Z; supplied location-elevation and county-statistics records (issue times not provided).

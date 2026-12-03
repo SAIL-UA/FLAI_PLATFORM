@@ -1,0 +1,7 @@
+This is a historical replay for noon CST on February 17, 2020, not a live flood alert. I cannot verify the archived NWS products or the historical HIFLD facility extracts needed to report the Coffeeville Dam and Leroy gauge readings, flood categories, forecast crests, or warning end times. Those values are therefore not supplied rather than guessed.
+
+I also cannot confirm from verified product text whether an inundation map was issued by the decision time. The HIFLD hospital and emergency-shelter lists are facility inventories, not live reports of whether a shelter was open or a hospital was operating. Without the historical facility coordinates and the actual NWS warning polygons, the county counts and the number of facilities inside warning areas are unknown. I cannot confirm that an official product stated a hospital was at risk.
+
+People near the Tombigbee should not treat the absence of verified facility information here as evidence that a location is safe or that a shelter is available. Check with Clarke County emergency management for current shelter arrangements and follow official NWS warnings and local instructions. Avoid flooded roads and move away from rising water if directed by authorities.
+
+Sources required for a complete replay: NWS flood warning products for the Tombigbee River at Coffeeville Dam and Leroy, issued no later than the decision time (exact issue times not verified); HIFLD Hospitals dataset (issue time not stated); and HIFLD Emergency Shelters dataset (issue time not stated).

@@ -1,0 +1,63 @@
+{
+ "case": "case_16",
+ "setup": "flai",
+ "model": "gpt-5",
+ "seconds": 62.4,
+ "prompt_tokens": 11438,
+ "completion_tokens": 4882,
+ "answer_cost_usd": 0.06312,
+ "flai_helpers": {
+  "calls": 5,
+  "prompt_tokens": 6692,
+  "completion_tokens": 244,
+  "cost_usd": 0.01917
+ },
+ "provider": "openai",
+ "cost_usd": 0.08229,
+ "parsed": true,
+ "database": "flai_map_clean",
+ "as_of": "2025-04-06T11:15:00Z",
+ "started": "2026-12-03T06:22:36Z",
+ "at": "2026-12-03T06:23:39Z",
+ "condition": "C",
+ "condition_description": "FLAI platform with the same model",
+ "condition_definition": {
+  "shenglin_definition": "FLAI platform, web tools",
+  "as_run": "FLAI platform (database flai_map_clean, retrieval as of the decision time) with the same answer model and the same task prompt, NO web tools"
+ },
+ "declared_inputs": {
+  "model_id": "gpt-5",
+  "provider": "openai",
+  "model_version_note": "API model id as sent; resolved snapshot not recorded",
+  "endpoint": "POST https://api.openai.com/v1/chat/completions",
+  "parameters": {},
+  "declared_max_output_tokens": null,
+  "reasoning_effort": "provider default",
+  "declared_max_input_tokens": null,
+  "temperature": "provider default",
+  "task_prompt": "task/common_prompt.md",
+  "web_tools": false,
+  "runs": 1,
+  "flai": {
+   "database": "flai_map_clean",
+   "as_of": "case decision time (FLAI_AS_OF_TIME)",
+   "retrieval_helper_model": "gpt-4o (FLAI's internal query/summary steps; tokens and cost in flai_helpers)",
+   "answer_model": "gpt-5",
+   "answer_system_prompt": "FLAI's own (get_flood_context.py)"
+  }
+ },
+ "scope": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "stages_not_run": {
+  "6": "NOT_RUN",
+  "7": "NOT_RUN"
+ },
+ "runs_per_condition": 1,
+ "web_search": false,
+ "prompt_file": "prompt.md (exact text sent)"
+}

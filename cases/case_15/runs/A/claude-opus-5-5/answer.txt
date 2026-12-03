@@ -1,0 +1,58 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_15",
+    "stage1": {
+      "place": "Mobile County and Tuscaloosa County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The intended records are the CDC/ATSDR SVI 2022 county rows for Mobile County (FIPS 01097) and Tuscaloosa County (FIPS 01125).",
+        "The data table was not provided in this case, so no percentile could be read or checked against the source. All percentile fields are null, as the rules require. They are not estimates.",
+        "State percentiles come from the Alabama-only SVI file and national percentiles from the US file. These are separate rankings and should not be mixed. Overall national percentile is RPL_THEMES in the US file. Overall state percentile is RPL_THEMES in the Alabama file. Theme percentiles are RPL_THEME1 to RPL_THEME4 in the Alabama file.",
+        "In SVI 2022, Theme 3 is labelled 'Racial and Ethnic Minority Status'. Here it is mapped to the field minority_status.",
+        "Because no values were available, the comparison fields are null: more_vulnerable_overall, themes_where_mobile_higher and largest_difference_theme.",
+        "The issue time of the SVI 2022 dataset is not stated in the sources, so issue_utc is null.",
+        "No later data or later events were used."
+      ]
+    },
+    "stage4": {
+      "mobile": {
+        "overall_svi_state_percentile": null,
+        "overall_svi_national_percentile": null,
+        "theme_state_percentiles": {
+          "socioeconomic": null,
+          "household_characteristics": null,
+          "minority_status": null,
+          "housing_transportation": null
+        }
+      },
+      "tuscaloosa": {
+        "overall_svi_state_percentile": null,
+        "overall_svi_national_percentile": null,
+        "theme_state_percentiles": {
+          "socioeconomic": null,
+          "household_characteristics": null,
+          "minority_status": null,
+          "housing_transportation": null
+        }
+      },
+      "more_vulnerable_overall": null,
+      "themes_where_mobile_higher": null,
+      "largest_difference_theme": null,
+      "interpretation": "The SVI 2022 county values for Mobile and Tuscaloosa counties were not available in the materials for this replay. No overall or theme comparison can be stated without guessing. Once the CDC/ATSDR SVI 2022 Alabama and US county records are pulled, the national RPL_THEMES values decide which county is more vulnerable overall, and the Alabama RPL_THEME1 to RPL_THEME4 values show where each county stands out."
+    }
+  },
+  "story_md": "# How vulnerable are Mobile and Tuscaloosa counties? (Historical replay)\n\n*This is a historical replay set at 10 a.m. CDT on Monday, June 2, 2025. It uses only information that existed at that time.*\n\nA state emergency-management analyst asked how Mobile County and Tuscaloosa County compare on the Social Vulnerability Index (SVI). The SVI is a CDC/ATSDR tool. It ranks how well a community might cope with and recover from disasters like floods. It looks at four areas: income and jobs, household makeup (such as older adults, children and people with disabilities), racial and ethnic minority status, and housing and transportation.\n\n**Which county is more vulnerable overall?** We cannot say yet. The 2022 SVI numbers for these two counties were not part of the material for this replay. We will not guess, so no percentile, ranking or \"standout\" area is reported here.\n\n**What this means for flood preparedness.** Both counties face flood risk in different ways. Mobile County sits on the Gulf coast and is exposed to hurricanes and storm surge. Tuscaloosa County is inland, where heavy rain and rising rivers are the main concern. The SVI does not measure flood risk itself. It shows which communities may need extra help, such as transportation for evacuation, support for older or disabled residents, or financial help to recover.\n\n**What is not known.** We do not have the exact SVI scores for either county, overall or for any of the four areas. We also do not have the date the dataset was published.\n\n**What people should do.** Know your flood and evacuation routes. Sign up for local alerts. Plan for neighbors who may need help, such as people without a car, older adults and people with disabilities. Keep important papers and medicines ready to go.\n\n**Sources**\n- CDC/ATSDR, Social Vulnerability Index (SVI) 2022, county data. Issue time not stated."
+}
+```

@@ -1,0 +1,17 @@
+{
+ "case": "case_8",
+ "purpose": "retrieval backfill for the 2026-12-03 FLAI runs that saved no retrieval trace; same prompt, database and FLAI_AS_OF_TIME, answer model gpt-6-luna; the answer here is not scored",
+ "seconds": 42.7,
+ "prompt_tokens": 12129,
+ "completion_tokens": 5033,
+ "flai_helpers": {
+  "calls": 4,
+  "prompt_tokens": 8382,
+  "completion_tokens": 217,
+  "cost_usd": 0.02312
+ },
+ "cost_usd": 0.02685,
+ "database": "flai_map_clean",
+ "as_of": "2025-04-06T13:45:00Z",
+ "at": "2026-12-03T12:06:25Z"
+}

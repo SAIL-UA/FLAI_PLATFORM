@@ -1,0 +1,9 @@
+Mobile County belongs to Timezone: America/Chicago (Central Time). Tuscaloosa County belongs to Timezone: America/Chicago (Central Time).
+
+This is a historical replay using CDC/ATSDR Social Vulnerability Index (SVI) 2022 county data available for the June 2, 2025 decision time (10 a.m. CDT, or 15:00 UTC). Mobile County ranks higher overall: its national SVI percentile is 0.8304, compared with 0.6510 for Tuscaloosa County. Among Alabama counties, the overall percentiles are 0.7424 for Mobile and 0.2879 for Tuscaloosa.
+
+Mobile stands out in the comparable state-ranked themes for socioeconomic status (0.6364 versus 0.2576) and household characteristics (0.5606 versus 0.0152). Tuscaloosa is slightly higher in housing and transportation (0.7879 versus 0.7727). Tuscaloosa's minority-status theme percentile is 0.6364, but the supplied Mobile data has no value for that theme, so a comparison is not possible. The largest comparable theme gap is household characteristics: 0.5454 percentile points.
+
+For flood preparedness, these rankings can help guide attention: plan outreach and support around differing community needs, including accessible information and transportation assistance. SVI is a county-level screening measure, not a prediction of who will be flooded or a measure of any individual resident's circumstances. The data does not establish neighborhood-level exposure, household needs, or current flood conditions. Residents should follow official local alerts, make a household evacuation plan, and arrange needed transportation and assistance ahead of time.
+
+**Source:** CDC/ATSDR, *SVI 2022* (dataset issue time not provided; issue time: null).

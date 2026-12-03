@@ -1,0 +1,35 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_11",
+    "stage1": {
+      "place": "Tuscaloosa County, Alabama",
+      "decision_time_utc": "2024-11-12T16:00:00Z",
+      "period_month": "2024-10"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "Decision time: 10:00 CST (UTC-6) on 2024-11-12 converts to 2024-11-12T16:00:00Z.",
+        "The required source is the NOAA NCEI county monthly precipitation series (nClimGrid), as published by the decision time. I could not retrieve this dataset, so evidence_used is empty. I am not listing a source I did not actually read.",
+        "No value for Tuscaloosa County in October 2024 was available to me from the required source. Per the case rules, precip_in and precip_mm are null rather than estimates.",
+        "No county values for October 2020, 2021, 2022 or 2023 were available to me. The 2020-2023 October mean, percent of mean and drier/wetter comparison therefore cannot be computed and are null.",
+        "Doubt about timing: NCEI usually adds a month's county values in the first half of the following month. I could not confirm that October 2024 county data were posted before 2024-11-12T16:00:00Z.",
+        "Doubt about revisions: nClimGrid values can change later as more station data arrive. Any value used should be the one published as of the decision time.",
+        "Once values are retrieved, use these formulas: mm = inches x 25.4; mean = sum of the four Octobers / 4; percent_of_mean = round(100 x Oct 2024 / mean); drier_than_mean = Oct 2024 < mean."
+      ]
+    },
+    "stage4": {
+      "precip_in": null,
+      "precip_mm": null,
+      "october_mean_2020_2023_in": null,
+      "percent_of_mean": null,
+      "drier_than_mean": null,
+      "interpretation": "I could not obtain the required NOAA NCEI county values, so I cannot state October 2024 rainfall for Tuscaloosa County or compare it with October 2020-2023. Any number given here would be a guess, not published data, so all numeric fields are left null. The comparison can be finished quickly once the NCEI county series is retrieved as published on or before 2024-11-12."
+    }
+  },
+  "story_md": "# How much rain fell in Tuscaloosa County in October 2024?\n\n*This is a historical replay. It uses only information available at 10 a.m. CST (16:00 UTC) on Tuesday, November 12, 2024.*\n\n**Short answer: we cannot give a reliable number yet.**\n\nThe official source for this question is NOAA's National Centers for Environmental Information (NCEI). NCEI publishes county-average monthly rainfall from its nClimGrid dataset. For this replay I could not retrieve that dataset as it was published on November 12, 2024. So I cannot report October 2024 rainfall in inches or millimetres. I also cannot compare it with October 2020 to 2023. I have not filled the gap with a guess.\n\n**What a county average hides.** Even once the number is available, it is one average for the whole county. Tuscaloosa County is large. One thunderstorm can drop an inch on one farm and almost nothing a few miles away. A single heavy storm can also make a month look normal even when weeks went by with no rain. Soil moisture, pond levels and crop stress can differ a lot from the county figure.\n\n**What is not known.**\n- The October 2024 county total.\n- The four recent October totals needed for the comparison.\n- Whether NCEI had posted October 2024 county data by this date.\n- How much later revisions might change the value.\n\n**What to do.**\n- Look up Tuscaloosa County, Alabama on NCEI's \"Climate at a Glance\" county page.\n- Check the U.S. Drought Monitor for current dryness conditions.\n- Compare with your own rain gauges or nearby CoCoRaHS volunteer reports for field-level detail.\n- Base irrigation, burning or grazing decisions on local observations, not on one county average.\n\n**Sources**\n- Intended source: NOAA NCEI county monthly precipitation (nClimGrid) via Climate at a Glance. No issue time is given because the dataset could not be retrieved for this replay.\n- No other products were used."
+}
+```

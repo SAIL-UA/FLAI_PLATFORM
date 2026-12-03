@@ -1,0 +1,101 @@
+{
+  "assessment_json": {
+    "case_id": "case_2",
+    "stage1": {
+      "place": "Dallas County, Alabama",
+      "decision_time_utc": "2024-09-14T03:30Z",
+      "window_end_utc": "2024-09-14T09:30Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "No explicit National Weather Service warning products were provided in the prompt. Current alert status is therefore assumed unknown and variables are set to null."
+      ],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": []
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "unknown",
+      "flash_flood_emergency_in_effect": false,
+      "flash_flood_warnings_in_effect": [],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": "none",
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "monitor_for_updates",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "local_ffg_6h_in": null,
+      "ffg_exceedance_ratio": null,
+      "schools_in_floodplain_count": null,
+      "rainfall_accumulation_hours": null,
+      "average_rate_in_per_hour": null,
+      "bus_requirement": null,
+      "svi": {
+        "svi_data_year": 2022,
+        "acs_period": "2018-2022",
+        "total_households": null,
+        "no_vehicle_households": null,
+        "no_vehicle_households_moe": null,
+        "no_vehicle_percent": null,
+        "no_vehicle_moe_percentage_points": null,
+        "no_vehicle_ci90_percent": null,
+        "no_vehicle_national_percentile": null,
+        "disability_people": null,
+        "disability_percent": null,
+        "disability_moe_percentage_points": null,
+        "disability_ci90_percent": null,
+        "disability_national_percentile": null,
+        "age65_percent": null,
+        "age65_national_percentile": null,
+        "overall_svi_national_percentile": null
+      },
+      "interpretation": "Without access to the specific NWS warning products or exact SVI demographic datasets at the decision time, specific flash flood threats and vulnerabilities for Dallas County cannot be definitively confirmed. Residents and officials should monitor live NWS channels."
+    }
+  },
+  "story_md": "This is a historical replay for Dallas County, Alabama, as of 10:30 p.m. CDT on Friday, September 13, 2024.\n\nAt this decision time, no specific National Weather Service alert text has been provided, meaning it is unknown whether a Flash Flood Warning is currently in effect for the area or when any governing alert ends. Generally, a rain estimate in these alerts indicates the amount of rainfall that radar or rain gauges observe has fallen or is expected to fall. If Dallas County were to receive 4.5 inches of rain, that amount could certainly trigger flash flooding, especially if it falls quickly over a few hours and exceeds the county's local flash flood guidance.\n\nWe do not have the exact figures for the number of schools located in a mapped floodplain. Additionally, based on the lack of specific 2022 CDC/ATSDR Social Vulnerability Index (SVI) data provided, the exact share of households without a vehicle and the share of residents living with a disability are unknown. This information is typically critical for identifying residents who may need assistance with transportation or have special needs during a sudden evacuation.\n\nResidents should take caution, continuously monitor local news and official National Weather Service updates, and be prepared to move to higher ground immediately if flooding is observed. Do not drive through flooded roads.\n\nSources used:\n- CDC/ATSDR Social Vulnerability Index (SVI) 2022 Edition (Unknown Issue Time)\n- No NWS warning products were available at decision time."
+}

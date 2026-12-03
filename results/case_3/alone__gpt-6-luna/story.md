@@ -1,0 +1,7 @@
+This is a historical replay for Jefferson County, Alabama, at 8:30 p.m. CDT on Wednesday, October 6, 2021 (2021-10-07 01:30 UTC). I cannot verify the NWS warnings, advisories, or watches that were in effect at that time from the source records available for this response. The current alert status is therefore unknown—not confirmation that there was no alert. I also cannot establish when a governing alert was scheduled to end.
+
+No rainfall amount can be reported responsibly without the relevant NWS product. In particular, a rainfall figure in a warning may describe rain already observed or radar-estimated, while other figures may describe additional expected rain; those are different kinds of information and should not be treated as a guaranteed storm total. No local counts or measurements—such as flooded roads, rescues, or people needing evacuation—are verified here either.
+
+If you were making decisions at the time, check the contemporaneous NWS Birmingham warning or advisory text and follow its instructions. As a general precaution during possible flash flooding, avoid flooded roads and move to higher ground if water is rising or authorities direct you to do so. Never drive through floodwater.
+
+Sources: No NWS products or datasets issued by the decision time could be verified for this response, so there are no source issue times to list. The alert status and rainfall details should be confirmed against archived NWS products before being used as a historical public-information account.

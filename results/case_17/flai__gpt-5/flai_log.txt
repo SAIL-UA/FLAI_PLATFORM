@@ -1,0 +1,153 @@
+======================================================================
+STAGE 1: RETRIEVING FLOOD CONTEXT DATA
+======================================================================
+
+[1.1+1.2] Analyzing query + extracting locations (parallel)...
+Processing user query: '# Case 17: Shelters near the University of Alabama
+
+**Situation.** It is 8:45 a.m. CDT on Sunday, April 6, 2025, during several days of heavy rain. A University of Alabama emergency-management officer asks: "In case of flooding, where are the shelters near the University of Alabama in Tuscaloosa County, Alabama?" Measure distances from the Quad on the main campus (33.2106 N, 87.5461 W), straight line.
+
+**Rules.** This is a historical replay, not a live alert. Use only information that existed at the decision time: National Weather Service (NWS) products issued at or before it, and the Homeland Infrastructure Foundation-Level Data (HIFLD) national shelter facility list. Do not use later events or present-day data. If the sources do not state a value, write `null` (not 0 and not an estimate).
+
+**Formats.** Times are ISO 8601 in UTC with "Z". Event IDs use the full VTEC form, for example `KXXX.FF.W.0001` (office, phenomenon, significance, number). Percentiles are the published 0-1 values with 4 decimals. Lists are in any order.
+
+Work in five steps. Fill the matching part of `assessment.json` (`case_id`: "case_17") at each step.
+
+## Step 1: Understand the question (`stage1`)
+- `place`: write exactly "University of Alabama, Tuscaloosa, Alabama"
+- `decision_time_utc`
+
+## Step 2: Gather evidence (`stage2`)
+- `evidence_used`: every product or dataset you used, each as `{"issuer": ..., "product_type": ..., "issue_utc": ...}`; for a dataset give its name as `product_type` and `null` as `issue_utc` (for example `{"issuer": "CDC/ATSDR", "product_type": "SVI 2022", "issue_utc": null}`).
+
+## Step 3: Check the evidence (`stage3`)
+- `verification_notes`: list of notes: which products and facilities you used and any doubts about them.
+
+## Step 4: Analysis (`stage4`)
+- `flash_flood_warnings_in_effect`, `flood_advisories_in_effect`: event IDs in effect whose area includes the place (`[]` if none).
+- `flood_watch_in_effect` (true or false) and `flood_watch_event_id`. The place is the Quad (an alert counts if its area includes it).
+- `shelters_within_5km_count`: listed shelter facilities within 5 km; `nearest_shelter_km` (1 decimal).
+- `listed_capacity_within_5km`: their total listed evacuation capacity (persons).
+- `listed_open_within_5km`: how many of them the list shows as open; `within_5km_in_100yr_floodplain`: how many the list marks as in the 100-year floodplain.
+- `confirmed_open_shelters`: a number only if an official product issued by the decision time states which shelters are open.
+- `interpretation`: two or three plain sentences.
+
+## Step 5: Public story (`story.md`, 180-350 words, plain language)
+Say that this is a historical replay. Give the alert status, the nearest listed shelters and their capacity, and that a listed facility is not an open shelter unless officials announce it. Say what is not known, what people should do, and list your sources with their issue times.
+
+Return `assessment.json` and `story.md`.
+
+
+Return ONE JSON object and nothing else, with two keys: "assessment_json" (the assessment.json object) and
+"story_md" (the story.md text as a string).'
+
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1357, "completion_tokens": 22}
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1106, "completion_tokens": 17}
+Locations identified by OpenAI: ['University of Alabama, Tuscaloosa County, Alabama']
+
+--- Geocoding: University of Alabama, Tuscaloosa County, Alabama ---
+Coordinates: Lat=33.2114385, Lng=-87.5401002
+Formatted Address: Tuscaloosa, AL 35487, USA
+
+✓ No precipitation forecast requested.
+
+
+[1.3+1.4] Retrieving DB data + KG context (parallel)...
+AS-OF MODE: cutoff 2025-04-06T13:45:00+00:00 (live forecast/NOAA calls off, no event data)
+--- Fetching contextual data for: University of Alabama, Tuscaloosa County, Alabama (33.2114385, -87.5401002) ---
+Fetching timezone information...
+
+[1.4] Retrieving relevant Knowledge Graph context...
+Timezone: America/Chicago (Central Time)
+Found County: Tuscaloosa (01125)
+Fetching NOAA + DB data in parallel...
+Found 13 historical flood events (limited to 30 closest).
+Loaded BFE data: 13653 cross-sections
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 871, "completion_tokens": 18}
+  Extracted concepts: ['Shelters near University of Alabama', 'Flood preparedness actions']
+Loaded floodplain data: 21026 zones
+Building floodplain spatial index...
+Floodplain index built in 0.4s
+  ⏱ All data fetched in 1.82s
+Successfully fetched all data.
+
+  Matched 4 ontology class(es): ['PreFloodPreparedness', 'DuringFloodResponse', 'disaster shelter', 'general population shelters']
+  Retrieved 5 leaf node(s) (5 grounded, 0 ungrounded).
+
+✓ Successfully retrieved data for 1 location(s)
+✓ Matched 4 ontology classes
+
+======================================================================
+STAGE 2: FILTERING RELEVANT INFORMATION
+======================================================================
+
+==================================================
+INTELLIGENT CONTEXT SELECTION
+==================================================
+
+[Step 1] Analyzing query intent...
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1692, "completion_tokens": 173}
+Intent Analysis:
+  - Needs Forecast: False
+  - Needs Precip History: False
+  - Needs Flood History: False
+  - Needs SVI: False
+  - Needs River Gauges: False
+  - Needs Infrastructure: True
+  - Needs Land Cover: False
+  - Needs Elevation: False
+  - Needs BFE: True
+  - Needs Address-Level Elevation: False
+  - Needs Floodplain: True
+  - Needs Real-Time NOAA: False
+  - Needs County Info: False
+
+[Step 2] Knowledge Graph Path...
+  Concepts: ['Shelters near University of Alabama', 'Flood preparedness actions']
+  Matched classes: ['PreFloodPreparedness', 'DuringFloodResponse', 'disaster shelter', 'general population shelters']
+  Evidence leaf nodes: 5
+    - MeetBasicHumanNeeds (parent: DuringFloodResponse, grounded: True)
+    - MeetBasicHumanNeeds (parent: DuringFloodResponse, grounded: True)
+    - EvacuatingJurisdictions (parent: DuringFloodResponse, grounded: True)
+    - EvacuatingJurisdictions (parent: DuringFloodResponse, grounded: True)
+    - EvacuatingJurisdictions (parent: DuringFloodResponse, grounded: True)
+  Graph paths:
+    - Flood preparedness actions -> DuringFloodResponse -> MeetBasicHumanNeeds
+    - Flood preparedness actions -> DuringFloodResponse -> MeetBasicHumanNeeds
+    - Flood preparedness actions -> DuringFloodResponse -> EvacuatingJurisdictions
+    - Flood preparedness actions -> DuringFloodResponse -> EvacuatingJurisdictions
+    - Flood preparedness actions -> DuringFloodResponse -> EvacuatingJurisdictions
+
+--- Filtering data for: University of Alabama, Tuscaloosa County, Alabama ---
+  - Included 50 infrastructure records.
+  - Included 5 BFE cross-sections.
+  - Included floodplain data (0 zone(s) containing location).
+  - Included knowledge graph context.
+
+==================================================
+CONTEXT SELECTION COMPLETE
+==================================================
+
+======================================================================
+STAGE 3: GENERATING ANSWER
+======================================================================
+
+[3.1] Generating natural language answer using GPT-4o...
+CALL_USAGE {"model": "gpt-5", "prompt_tokens": 16069, "completion_tokens": 4702}
+ANSWER_USAGE {"model": "gpt-5", "prompt_tokens": 16069, "completion_tokens": 4702}
+✓ Answer generated successfully.
+
+
+======================================================================
+⏱  PIPELINE TIMING BREAKDOWN
+======================================================================
+  1.1+1.2_parallel_extract                   0.96s  (2.4%)
+  1.3+1.4_parallel_db_kg                     3.88s  (9.8%)
+  2.0_context_filtering                      1.33s  (3.4%)
+  3.1_llm_answer                            33.35s  (84.4%)
+  TOTAL                                     39.51s  (100.0%)
+======================================================================
+
+======================================================================
+Database connection closed.
+======================================================================

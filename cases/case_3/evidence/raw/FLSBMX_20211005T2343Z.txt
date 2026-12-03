@@ -1,0 +1,54 @@
+099 
+WGUS84 KBMX 052343
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+643 PM CDT Tue Oct 5 2021
+
+ALC073-117-060545-
+/O.NEW.KBMX.FA.Y.0185.211005T2343Z-211006T0545Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jefferson AL-Shelby AL-
+643 PM CDT Tue Oct 5 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Jefferson County in central Alabama...
+  Shelby County in central Alabama...
+
+* Until 1245 AM CDT Wednesday.
+
+* At 643 PM CDT, Doppler radar indicated heavy rain due to 
+  thunderstorms. This will cause urban and small stream flooding. 
+  Between 1 and 1.5 inches of rain have fallen.
+
+* Some locations that will experience flooding include...
+  Birmingham, Hoover, Vestavia Hills, Alabaster, Bessemer, Homewood, 
+  Pelham, Mountain Brook, Trussville, Helena, Hueytown, Gardendale, 
+  Irondale, Leeds, Calera, Fairfield, Chelsea, Fultondale, 
+  Montevallo and Columbiana.
+
+Additional rainfall amounts of 1 to 2 inches are expected over the 
+area. This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3325 8703 3325 8706 3335 8712 3363 8712
+      3366 8706 3379 8701 3379 8697 3384 8688
+      3384 8676 3377 8665 3377 8659 3302 8655
+      3306 8662 3307 8661 3307 8688 3305 8690
+      3310 8697 3316 8697 3317 8702
+
+$$
+
+32/Davis

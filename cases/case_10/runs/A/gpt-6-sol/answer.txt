@@ -1,0 +1,29 @@
+{
+  "assessment_json": {
+    "case_id": "case_10",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period_year": 2024
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NOAA NCEI Storm Events records or publication snapshots were available to check for this response.",
+        "Without the records as published by the decision time, the event types, begin dates, and episode identifiers cannot be verified. Unknown values are null, not zero."
+      ]
+    },
+    "stage4": {
+      "flood_event_count": null,
+      "flash_flood_event_count": null,
+      "flood_type_event_count": null,
+      "episode_count": null,
+      "event_dates": null,
+      "most_recent_event_date": null,
+      "interpretation": "The number of qualifying 2024 records cannot be established from the evidence available here. This does not mean that Jefferson County had no floods; it means the historical Storm Events records have not been verified."
+    }
+  },
+  "story_md": "## Jefferson County’s 2024 flood-event count\n\nThis is a historical replay, viewed as of 10 a.m. CDT on June 2, 2025. The number of 2024 flood events recorded for Jefferson County, Alabama, is **not verified** here. The split between Flash Flood and Flood records is also unknown, as are the dates on which those events began. These unknowns should not be read as zero.\n\nFor this report, an event would mean one Jefferson County record in NOAA’s Storm Events database classified as **Flood** or **Flash Flood** and beginning in 2024. A record is a database entry, not necessarily one distinct storm, one flooded property, or one person’s experience. Several records can belong to the same storm episode. Conversely, the database count would not establish how many homes flooded or how many people were affected.\n\nThe needed historical records were not available to verify this answer. Before publishing a number, the planner should obtain the NCEI Storm Events records available by June 2, 2025, filter them by county, event type, and local begin year, then check their episode identifiers and begin dates. Residents should continue to follow local warnings and avoid driving through floodwater; an unverified annual count is not a measure of current safety.\n\n**Source specified for verification:** NOAA National Centers for Environmental Information, Storm Events database (dataset; issue time: not applicable). No database records were retrieved or used for this response."
+}

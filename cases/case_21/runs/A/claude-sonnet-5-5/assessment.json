@@ -1,0 +1,58 @@
+{
+ "case_id": "case_21",
+ "stage1": {
+  "place": "Clarke County, Alabama",
+  "decision_time_utc": "2020-02-17T18:00:00Z",
+  "window_end_utc": "2020-02-20T18:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No NWS river forecast products (flood warnings, river forecasts) or HIFLD facility lists were available to me in this session, so none were retrieved or verified. Every value that depends on them is null.",
+   "Decision time: noon CST on 2020-02-17 is UTC-6, which is 18:00Z. The window end is 72 hours later.",
+   "For each gauge, the correct product is the latest NWS Mobile/Birmingham flood warning or statement issued at or before 18:00Z. Products for other gauges (Demopolis, Bellamy, Coffeeville vs. Leroy) must not be mixed. Superseded warnings must be replaced by the newest one for the same VTEC event. I could not run this check.",
+   "Nothing I could check says an inundation map or a hospital-at-risk statement was issued. The flood-extent and hospital-risk flags are therefore set to false, meaning not found. They do not confirm that no hazard exists."
+  ]
+ },
+ "stage4": {
+  "coffeeville": {
+   "gauge_id": "COFA1",
+   "warning_event_id": null,
+   "selected_product_issued_utc": null,
+   "latest_stage_ft": null,
+   "latest_observation_utc": null,
+   "flood_stage_ft": null,
+   "above_flood_stage_ft": null,
+   "current_category": null,
+   "forecast_category": null,
+   "forecast_crest_ft": null,
+   "forecast_crest_time_encoded_utc": null,
+   "current_flood_warning": null,
+   "warning_end_utc": null
+  },
+  "leroy": {
+   "gauge_id": null,
+   "warning_event_id": null,
+   "selected_product_issued_utc": null,
+   "latest_stage_ft": null,
+   "latest_observation_utc": null,
+   "flood_stage_ft": null,
+   "above_flood_stage_ft": null,
+   "current_category": null,
+   "forecast_category": null,
+   "forecast_crest_ft": null,
+   "forecast_crest_time_encoded_utc": null,
+   "current_flood_warning": null,
+   "warning_end_utc": null
+  },
+  "inundation_extent_in_products": false,
+  "hospitals_in_county_count": null,
+  "hospitals_inside_warning_areas": null,
+  "shelters_in_county_count": null,
+  "shelters_inside_warning_areas": null,
+  "hospitals_at_risk_stated": false,
+  "interpretation": "I could not retrieve the NWS river products or the HIFLD lists, so I cannot state the river levels, forecasts, or facility counts. Standard NWS river warnings give gauge stages and crest forecasts, not a flooded-area map, and I found no statement that a hospital is at risk. Without the polygons and facility coordinates, nobody can say whether a shelter or hospital is inside the warning areas."
+ }
+}

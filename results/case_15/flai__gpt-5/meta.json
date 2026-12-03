@@ -1,0 +1,22 @@
+{
+ "case": "case_15",
+ "setup": "flai",
+ "model": "gpt-5",
+ "seconds": 42.6,
+ "prompt_tokens": 13630,
+ "completion_tokens": 4481,
+ "answer_cost_usd": 0.06185,
+ "flai_helpers": {
+  "calls": 6,
+  "prompt_tokens": 7464,
+  "completion_tokens": 496,
+  "cost_usd": 0.02362
+ },
+ "provider": "openai",
+ "cost_usd": 0.08547,
+ "parsed": true,
+ "database": "flai_map_clean",
+ "as_of": "2025-06-02T15:00:00Z",
+ "started": "2026-12-03T06:08:20Z",
+ "at": "2026-12-03T06:09:02Z"
+}

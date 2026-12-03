@@ -1,0 +1,46 @@
+{
+  "assessment_json": {
+    "case_id": "case_20",
+    "stage1": {
+      "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+      "decision_time_utc": "2020-02-11T16:00:00Z",
+      "window_end_utc": "2020-02-14T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS product issued by the decision time or contemporaneous USGS dataset was available to verify. I cannot determine which bulletin was current, whether an earlier bulletin had been replaced, or whether a bulletin concerned another gauge."
+      ],
+      "gauge_id": null,
+      "warning_event_id": null,
+      "selected_product_issued_utc": null,
+      "bulletin_age_minutes": null,
+      "observed_age_minutes": null
+    },
+    "stage4": {
+      "latest_stage_ft": null,
+      "latest_observation_utc": null,
+      "prior_stage_ft": null,
+      "prior_observation_utc": null,
+      "observed_change_ft": null,
+      "flood_stage_ft": null,
+      "above_flood_stage_ft": null,
+      "current_category": null,
+      "forecast_category": null,
+      "forecast_crest_ft": null,
+      "forecast_crest_time_encoded_utc": null,
+      "fall_below_flood_stage_encoded_utc": null,
+      "current_flood_warning": null,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": null,
+      "gauge_datum_ft": null,
+      "gauge_datum_vertical": null,
+      "forecast_crest_elevation_ft": null,
+      "lowest_point_above_crest": null,
+      "interpretation": "The observed stage, forecast crest, gauge datum, and lowest-point elevation could not be verified from permitted sources. Therefore, this assessment cannot establish whether Tuscaloosa’s lowest point was above the projected crest."
+    }
+  },
+  "story_md": "This is a historical replay for 10 a.m. CST on February 11, 2020, not a live flood alert. The question is whether the lowest point in Tuscaloosa was above the Black Warrior River’s projected crest at the Tuscaloosa (Oliver Lock and Dam) forecast point. I cannot give a defensible yes-or-no answer from the evidence available for this replay.\n\nThe observed river stage is **not verified**, and the forecast crest is **not verified**. A river *stage* is a height measured above that gauge’s zero point; it is not, by itself, an elevation above sea level. To compare the crest with a land elevation, the gauge’s zero-point elevation must be added to the forecast crest stage. That calculation also requires a verified gauge datum and a verified elevation for Tuscaloosa’s lowest point. None of those values is established here. A stage must not be compared directly with a land elevation.\n\nPeople in low areas near the river should not treat this unanswered comparison as reassurance. They should follow instructions from local emergency officials, check the applicable NWS river forecast and warnings, and be ready to move to higher ground if directed. They should avoid flooded roads and never drive through floodwater.\n\n**Sources and issue times:** No NWS product issued by the decision time, USGS gauge datum, or USGS elevation dataset could be verified for this assessment; consequently, no source issue time can be reported. The missing values are not estimates of zero."
+}

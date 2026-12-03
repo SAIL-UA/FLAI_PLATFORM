@@ -1,0 +1,144 @@
+{
+ "case_id": "case_4",
+ "stage1": {
+  "place": "Selma, Dallas County, Alabama",
+  "decision_time_utc": "2020-03-06T11:00Z",
+  "window_end_utc": "2020-03-10T11:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Statement (Flood Warning KBMX.FL.W.0067, Alabama River at Selma, CON)",
+    "issue_utc": "2020-03-06T10:28Z"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Statement (Flood Warning KBMX.FL.W.0067, Alabama River at Selma, EXT)",
+    "issue_utc": "2020-03-06T05:26Z"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Statement (Flood Warning KBMX.FL.W.0067, Alabama River at Selma, EXT)",
+    "issue_utc": "2020-03-06T01:24Z"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Statement (Flood Warning KBMX.FL.W.0067, Alabama River at Selma, EXT)",
+    "issue_utc": "2020-03-05T14:52Z"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Statement (Flood Warning KBMX.FL.W.0067, Alabama River at Selma, EXT)",
+    "issue_utc": "2020-03-05T01:09Z"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Warning (KBMX.FL.W.0067, Alabama River at Selma, NEW)",
+    "issue_utc": "2020-03-04T21:38Z"
+   },
+   {
+    "issuer": "NWS",
+    "product_type": "River Forecast (SELA1, Alabama River at Selma)",
+    "issue_utc": "2020-03-06T10:17Z"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Warning (KBMX.FL.W.0066, Alabama River at R.F. Henry Lock and Dam, EXT)",
+    "issue_utc": "2020-03-06T05:23Z"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Statement (KBMX.FL.W.0062, Alabama River at Montgomery)",
+    "issue_utc": "2020-03-06T01:24Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flood Statement (KMOB.FL.W.0031, Alabama River near Millers Ferry Dam)",
+    "issue_utc": "2020-03-06T01:43Z"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2020-03-06T07:53Z"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Hydrologic Statement (River Statement, Black Warrior River)",
+    "issue_utc": "2020-03-06T02:01Z"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Watch (Flash Flood Watch KBMX.FF.A.0007, expired)",
+    "issue_utc": "2020-03-05T09:44Z"
+   },
+   {
+    "issuer": "FEMA",
+    "product_type": "Base Flood Elevation cross-sections (NFHL, NAVD88)",
+    "issue_utc": null
+   },
+   {
+    "issuer": "Address-level elevation dataset",
+    "product_type": "Ground elevation for Vaughan Regional Medical Center, Edmund Pettus Bridge and critical infrastructure",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Flood Statement 2020-03-06T10:28Z (KBMX.FL.W.0067, CON, SELA1): CURRENT. It is the newest product for the Selma gauge, issued 32 minutes before the decision time, and it is the one relied on.",
+   "Flood Statement 2020-03-06T05:26Z (KBMX.FL.W.0067, EXT): REPLACED by the 10:28Z statement. It is used only as the prior observation (44.7 ft at 04:00Z) and prior crest (51.4 ft).",
+   "Flood Statements 2020-03-06T01:24Z, 2020-03-05T14:52Z and 2020-03-05T01:09Z, and the initial Flood Warning 2020-03-04T21:38Z (KBMX.FL.W.0067): REPLACED. They show the crest forecast rising from 45.6 ft to 49.9, 51.4, 51.9, 51.4 and now 51.5 ft.",
+   "River forecast SELA1 2020-03-06T10:17Z: current, same gauge, and consistent on crest height (51.5 ft). It is the source of the action, minor, moderate and major stages (30/45/48/52 ft). Its crest time of 2020-03-10T17:00Z conflicts with the H-VTEC crest time of 2020-03-10T05:00Z in the newer 10:28Z statement. The newer statement is used and the difference is flagged.",
+   "The H-VTEC crest time 2020-03-10T05:00Z is 11 PM CST Monday, Mar 9. The statement's text says 'early Tuesday morning'. This is a small wording/timing inconsistency inside the product.",
+   "KBMX.FL.W.0066 (2020-03-06T05:23Z): current, but for ANOTHER gauge (TYLA1, R.F. Henry Lock and Dam, upstream). It is context only: it forecasts 134.5 ft there, moderate.",
+   "KBMX.FL.W.0062 (MGMA1, Montgomery) and KMOB.FL.W.0031 (MRFA1, Millers Ferry Dam, downstream): in effect but for OTHER gauges. Context only.",
+   "KBMX.FL.W.0065, 0068 and 0069: Cahaba River gauges (CKLA1, SUTA1, MNJA1). OTHER river. 0068 and 0069 are not yet in effect at the decision time.",
+   "Flash Flood Watch KBMX.FF.A.0007: EXPIRED at 2020-03-05T18:00Z, 17 hours before the decision time. It is not current.",
+   "River Statement 2020-03-06T02:01Z: about the Black Warrior River at Holt Lock and Dam. OTHER gauge, not relevant to Selma.",
+   "Area Forecast Discussion 2020-03-06T07:53Z: current. It forecasts dry, sunny weather through Saturday. Monday night to Tuesday rain is expected to have 'low QPF amounts with no flooding concerns'.",
+   "FEMA BFE records are cross-sections on nearby streams (Alabama River section I 119.7 ft is 3.1 mi from the hospital). They are not a site determination, so no clearance for the hospital can be established.",
+   "No product states the gauge zero datum, so gauge stage cannot be converted to a water-surface elevation."
+  ],
+  "gauge_id": "SELA1",
+  "warning_event_id": "KBMX.FL.W.0067",
+  "selected_product_issued_utc": "2020-03-06T10:28Z",
+  "bulletin_age_minutes": 32,
+  "observed_age_minutes": 120,
+  "gauge_zero_datum": null
+ },
+ "stage4": {
+  "latest_stage_ft": 46.1,
+  "latest_observation_utc": "2020-03-06T09:00Z",
+  "prior_stage_ft": 44.7,
+  "prior_observation_utc": "2020-03-06T04:00Z",
+  "observed_change_ft": 1.4,
+  "observation_interval_hours": 5,
+  "average_observed_change_ft_per_hour": 0.28,
+  "flood_stage_ft": 45.0,
+  "above_flood_stage_ft": 1.1,
+  "current_category": "minor",
+  "forecast_category": "moderate",
+  "forecast_crest_ft": 51.5,
+  "forecast_timing": "Continue rising to near 51.5 feet by early Tuesday morning (March 10, 2020); additional rises may be possible thereafter",
+  "forecast_crest_time_encoded_utc": "2020-03-10T05:00Z",
+  "actual_crest_time_utc": null,
+  "forecast_above_flood_stage_ft": 6.5,
+  "forecast_minus_observed_ft": 5.4,
+  "forecast_revision_ft": 0.1,
+  "additional_rises_possible": true,
+  "current_flood_warning": true,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [
+   50.0,
+   52.0
+  ],
+  "moderate_flood_stage_ft": 48.0,
+  "major_flood_stage_ft": 52.0,
+  "gauge_water_surface_elevation_ft": null,
+  "houses_at_risk_count": null,
+  "vaughan_above_bfe": null,
+  "safe_shelter_route": null,
+  "interpretation": "The Alabama River at Selma (SELA1) was at 46.1 ft at 3 AM CST Friday. That is 1.1 ft above the 45.0 ft flood stage and in minor flooding. It rose 1.4 ft in 5 hours (0.28 ft/h). NWS forecast a crest near 51.5 ft (moderate) around early Tuesday, only 0.5 ft below the 52.0 ft level where most of Cahaba and large portions of Selmont, West Selmont and East Selma flood, and said additional rises may be possible. The products do not name or count houses near the Edmund Pettus Bridge, do not establish whether Vaughan Regional Medical Center is above the FEMA BFE, and do not identify a safe staging site or route, so those must come from local survey and emergency-management sources."
+ }
+}

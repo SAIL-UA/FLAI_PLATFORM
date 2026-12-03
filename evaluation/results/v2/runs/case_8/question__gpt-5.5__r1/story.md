@@ -1,7 +1,0 @@
-### Tuscaloosa flood status briefing — 8:45 a.m. CDT Sunday, April 6, 2025
-
-For Tuscaloosa and Tuscaloosa County, the flash flood warning was **not still in effect** at the 8:45 a.m. CDT decision time. NWS Birmingham had issued Flash Flood Warning **KBMX.FF.W.0009** earlier Sunday morning, but a later Flash Flood Statement issued about **8:42 a.m. CDT** cancelled that warning before the inquiry time. A separate flash flood warning was active elsewhere in central Alabama, but it did **not** cover Tuscaloosa County.
-
-The cancellation did **not** mean “no flood alerts.” NWS Birmingham replaced the warning-level concern with Flood Advisory **KBMX.FA.Y.0029**, also issued about **8:42 a.m. CDT**, for Tuscaloosa County until **11:45 a.m. CDT**. The advisory cited roughly **2 to 4 inches** of rain that had fallen, with up to about **1 additional inch** possible. The county also remained under Flood Watch **KBMX.FA.A.0003** through Sunday evening, expiring around **7:00 p.m. CDT**.
-
-Recommended public message this morning: the flash flood warning has ended, but minor flooding and dangerous water-covered roads may still be present. People should not drive through flooded roadways, should allow extra travel time, and should keep monitoring NWS, local officials and road-condition updates through the advisory period. The official products available at decision time did **not** provide a verified number of flooded roads, confirmed open shelters, guaranteed safe routes or a guaranteed storm-total rainfall amount.

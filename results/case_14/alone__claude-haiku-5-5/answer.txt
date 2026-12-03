@@ -1,0 +1,45 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_14",
+    "stage1": {
+      "place": "Jackson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Intended source: CDC/ATSDR Social Vulnerability Index 2022, county-level data for Alabama, Jackson County (FIPS 01071). The county row could not be retrieved and read in this session, so no published values were copied into this assessment.",
+        "All percentile fields are null rather than estimated or inferred from memory, per the rule that unstated values are null.",
+        "The SVI 2022 dataset does not provide an issue timestamp in the form used here, so issue_utc is null, following the dataset convention in the format instructions.",
+        "Decision time is 10:00 a.m. CDT on 2025-06-02, which is 15:00Z. Only SVI 2022 information available before that time is eligible.",
+        "Before any operational use, the Jackson County row of the SVI 2022 Alabama county table should be pulled and checked for the overall RPL, the four theme RPLs, and the 16 variable percentiles. Those checks would replace the null fields.",
+        "The SVI measures county-level social vulnerability. It does not identify individual households or flood-exposed locations."
+      ]
+    },
+    "stage4": {
+      "overall_svi_state_percentile": null,
+      "overall_svi_national_percentile": null,
+      "theme_state_percentiles": {
+        "socioeconomic": null,
+        "household_characteristics": null,
+        "minority_status": null,
+        "housing_transportation": null
+      },
+      "highest_theme": null,
+      "top_three_variables": [],
+      "top_variable": null,
+      "interpretation": "The SVI 2022 values for Jackson County could not be verified in this replay, so no overall, theme, or variable percentile is reported and no vulnerability is claimed as the most pronounced. The answer to the emergency manager's question remains open until the Alabama county table is checked against the county row."
+    }
+  },
+  "story_md": "# Jackson County, Alabama: Flood Vulnerabilities (Historical Replay)\n\nThis is a historical replay. The question was asked at 10 a.m. CDT on Monday, June 2, 2025: if flooding happened in Jackson County, Alabama, which vulnerabilities would stand out most?\n\n## What we could confirm\n\nThe answer depends on the CDC/ATSDR Social Vulnerability Index (SVI) 2022 county table. In this replay we could not read Jackson County's scores and rankings from that table. This story therefore does not name a top vulnerability. Publishing numbers we could not check would mislead people.\n\n## Why it matters in a flood\n\nThe SVI measures how hard it is for a community to prepare for, respond to, and recover from a hazard. Counties that rank high on income, age, disability, language, housing type, or access to a vehicle often need more help leaving an area, warnings in accessible formats, and more support during recovery.\n\nThese are county-wide rankings. They do not describe any particular person, household, or flooded street.\n\n## What is not known\n\nWe do not yet know Jackson County's overall rank, its four theme ranks, or which of the 16 SVI variables score highest. We also do not know which low-lying areas would flood.\n\n## What people should do\n\nEmergency managers should pull the SVI 2022 Alabama county table, confirm Jackson County's values, and compare them with local flood zones, shelter locations, and evacuation routes. Residents should learn their flood zone, sign up for local alerts, and plan a way out that does not depend on a single vehicle. Keep medicines, chargers, and important papers in a waterproof bag.\n\n## Sources\n\n- CDC/ATSDR Social Vulnerability Index 2022, county data. Dataset; no issue time is stated in this replay."
+}
+```

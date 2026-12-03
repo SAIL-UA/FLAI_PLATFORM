@@ -1,0 +1,7 @@
+This is a historical replay for noon CST on Monday, February 17, 2020—not a live flood alert. The decision time is 18:00 UTC, and the requested forecast window ends at 18:00 UTC on February 20.
+
+The material provided for this replay lists NWS river forecasts and warnings and HIFLD hospital and shelter datasets, but it does not include their actual records or product text. I therefore cannot reliably report the Coffeeville and Leroy gauge levels, flood categories, forecasts, warning boundaries, or issue times. I also cannot calculate how many listed hospitals or shelters were in Clarke County or inside either warning area. Those unknown counts should not be read as zero, and the available material does not establish whether a hospital was at risk or whether a shelter was available.
+
+No inundation map is included in the material provided here; without checking the eligible issued products, I cannot confirm whether one existed in the historical product set. People near a river should follow official warnings, avoid flooded roads, and use local emergency-management instructions about evacuation and shelter. These are general safety steps, not a statement of what officials advised in Clarke County at the historical decision time.
+
+Sources available in the prompt: a catalog of NWS product types and HIFLD facility datasets. No individual NWS product issue times or HIFLD facility records were supplied, so there are no source issue times to list.

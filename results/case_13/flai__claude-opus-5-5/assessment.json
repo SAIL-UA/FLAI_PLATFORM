@@ -1,0 +1,55 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NWS Birmingham (BMX)",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2025-06-02T11:44:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (BMX)",
+    "product_type": "Hydrologic Statement (River Statement)",
+    "issue_utc": "2025-06-01T13:17:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "SVI 2022: the data has a Racial & Ethnic Minority Status state percentile for only one county, 0.9242. The payload does not name that county, but the paired flood records point to Dallas County. The other 66 county values are missing.",
+   "SVI 2022 for that same county: overall state rank 0.8485 and national rank 0.9189. These were not needed for the correlation.",
+   "Storm Events: the data has only 2 Flood/Flash Flood records, chosen by distance from a point near the center of the state. This is not a statewide extract.",
+   "Record 2025-05-10 (Flash Flood, Dallas) falls outside 2020-2024 and was excluded.",
+   "Record 2021-03-16 (Flash Flood) is inside the period. However, its county field says Dallas while its warning_zone says WILCOX CO., so its county assignment is uncertain.",
+   "Per-county 2020-2024 event counts for the 67 counties are not in the data. Because of this, the statewide count, the Spearman rho, its significance and the top-four list are null.",
+   "NWS products at the decision time: no flood watches or warnings in effect. The BMX discussion of 2025-06-02 11:44Z reports none. These products were used only as context, not in the analysis.",
+   "The knowledge-graph evidence (flood timing, sinkhole hydrology) does not address the minority-flood relation and was not used.",
+   "The general guidance pages were retrieved in 2026, after the decision time. They were used only for generic safety advice, not as evidence."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": null,
+  "significant_at_0_05": null,
+  "higher_minority_counties_have_more_floods": null,
+  "top_four_counties_by_event_count": null,
+  "interpretation": "The data provided holds the minority status percentile for only one county (0.9242) and only two nearby flood records, one of them in 2021. Per-county 2020-2024 Flood and Flash Flood counts are missing, so the rank correlation cannot be computed. The question remains open until all 67 county counts from the NCEI Storm Events database are joined to the SVI 2022 minority percentiles."
+ }
+}

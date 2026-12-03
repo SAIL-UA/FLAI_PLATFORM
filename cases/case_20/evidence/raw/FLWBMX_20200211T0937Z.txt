@@ -1,0 +1,54 @@
+016 
+WGUS44 KBMX 110937
+FLWBMX
+
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Flood Warning 
+National Weather Service Birmingham AL 
+337 AM CST Tue Feb 11 2020
+
+...Forecast Flooding Changed from Minor to Moderate Severity for the 
+following rivers in Alabama...
+  Black Warrior River At Oliver Lock and Dam affecting Greene...
+  Hale...Marengo...Sumter and Tuscaloosa Counties.
+
+.Heavy rainfall over the past 24 hours is producing rises along the
+Black Warrior River basin... a flood warning is now in effect for the 
+Black Warrior River At Oliver Lock and Dam.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Do not drive cars through flooded areas.  Turn Around...Don't Drown. 
+
+Another statement will be issued by Tuesday morning...or sooner if 
+conditions warrant.
+
+&&
+
+ALC063-065-091-119-125-112136-
+/O.EXT.KBMX.FL.W.0036.200211T0935Z-200214T2100Z/
+/TODA1.2.ER.200211T0639Z.200212T1800Z.200214T0900Z.NO/
+337 AM CST Tue Feb 11 2020
+
+...Forecast flooding increased from Minor to Moderate severity...
+The Flood Warning continues for 
+  the Black Warrior River At Oliver Lock and Dam.
+* until Friday afternoon...or until the warning is cancelled.
+* At  2:30 AM Tuesday The stage Was 130.4 feet. 
+* Flood stage is 129.0 feet. 
+* Minor flooding is occurring AND Moderate flooding is forecast.
+* Forecast...The river will continue rising to near 138.0 feet by 
+  tomorrow early afternoon . The river will fall below flood stage 
+  early Friday morning.
+* Impact...At 140.0 feet...Flooding of portions of Jack Warner Parkway
+  can be expected. Some industrial property may also begin to flood 
+  along Jack Warner Parkway. Residential flooding will commence in 
+  areas southwest of Tuscaloosa at stages above 140 feet. 
+
+&&
+
+LAT...LON 3320 8759 3308 8756 3277 8782 3281 8789
+          3321 8769 3322 8759         
+
+$$

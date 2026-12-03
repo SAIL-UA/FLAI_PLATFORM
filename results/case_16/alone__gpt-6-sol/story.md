@@ -1,0 +1,7 @@
+This is a historical replay for 6:15 a.m. CDT on April 6, 2025, not a live alert. The question refers to a flash flood warning area in Marshall County, Alabama, but the NWS products issued by that time could not be verified here. Consequently, this assessment cannot identify the warning, say which parts of the county it covered, or establish when it was scheduled to end. Its remaining duration is unknown.
+
+The requested limited-English measure is the share of people aged 5 and over who speak English less than well. CDC/ATSDR’s 2022 Social Vulnerability Index uses 2018–2022 census survey data. The Marshall County record was not available for verification, so the share, number of people, and their margins of error are **unknown**, not zero. Even a verified countywide figure would not necessarily describe the people inside a warning covering only part of the county.
+
+Emergency managers should check the NWS warning text and mapped area that were available at the decision time, then consult the Marshall County SVI 2022 record before quoting a percentage. Meanwhile, they should not wait for a demographic estimate to make alerts accessible: use established translated-alert procedures and trusted local language partners where appropriate. People facing flooding should follow official NWS and local emergency instructions and avoid flooded roads.
+
+Sources: CDC/ATSDR, *SVI 2022* (dataset; no issue time supplied; county values unverified). NWS products: none could be verified, so no product issue times can be listed.

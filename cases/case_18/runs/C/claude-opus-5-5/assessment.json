@@ -1,0 +1,72 @@
+{
+ "case_id": "case_18",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "history_period": "2020-2023"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NWS Birmingham AL (KBMX)",
+    "product_type": "Flash Flood Warning",
+    "issue_utc": "2024-09-14T03:16:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham AL (KBMX)",
+    "product_type": "Flood Advisory",
+    "issue_utc": "2024-09-14T01:51:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham AL (KBMX)",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2024-09-14T01:36:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham AL (KBMX)",
+    "product_type": "Flood Watch",
+    "issue_utc": "2024-09-13T07:58:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham AL (KBMX)",
+    "product_type": "Flood Advisory",
+    "issue_utc": "2024-09-12T21:09:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Historical record: the flood event history contains one Dallas County entry for 2020-2023. It is a Flash Flood on 2021-03-16 at 32.23N, -87.40W, about 15.1 miles from the county reference point. There are no records of type Flood in that period.",
+   "Doubt about the 2021 record: its warning_zone field reads 'WILCOX CO.' while its county field reads 'Dallas'. The coordinates fall in western Dallas County, so it was counted for Dallas.",
+   "Doubt about completeness: the history extract is a single record. We cannot confirm that it is the complete NCEI Storm Events listing for the county, and one record is a very small sample.",
+   "KBMX.FF.W.0018: a Flash Flood Warning (VTEC action NEW, issued 2024-09-14T03:16Z, RADAR INDICATED) covering FIPS 01047 (Dallas) and parts of Bibb, Chilton and Perry. It is in effect until 2024-09-14T06:15Z, 165 minutes after the decision time. It reports 2 to 5 inches of rain already fallen. There are no superseding updates.",
+   "KBMX.FA.Y.0120: a Flood Advisory (issued 2024-09-14T01:51Z) covering Chilton, Dallas and Perry. It is in effect until 2024-09-14T03:45Z, only 15 minutes after the decision time. It reports 1 to 3 inches of rain fallen. The newer Flash Flood Warning now covers the same area at a higher level.",
+   "No Flood Watch is in effect for Dallas County. Watch KBMX.FA.A.0005, which included 01047, was cancelled at 2024-09-13T07:58Z. Its earlier versions were NEW at 2024-09-12T03:10Z, EXT at 08:05Z and CON at 19:34Z.",
+   "Conflict between products: the AFD (2024-09-14T01:36Z) says 'The Flash Flood Watch remains in effect'. However, its watch county list does not include Dallas, and the decoded watch list for the county is empty. The watch was therefore treated as not in effect for Dallas.",
+   "KBMX.FA.Y.0108 (Flood Advisory, Dallas) expired at 2024-09-13T00:15Z, 27.25 hours before the decision time. It is not current.",
+   "No river data was available for the county: river_forecasts is empty and river_statement is null. No river Flood Warning for a county gauge was found. River stages are unknown rather than confirmed low."
+  ]
+ },
+ "stage4": {
+  "flash_flood_record_count": 1,
+  "flood_record_count": 0,
+  "more_common": "flash_flood",
+  "flash_flood_warnings_in_effect": [
+   "KBMX.FF.W.0018"
+  ],
+  "flood_advisories_in_effect": [
+   "KBMX.FA.Y.0120"
+  ],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "river_flood_warning_in_effect": false,
+  "current_threat_type": "short_duration_rain",
+  "history_comparison": "matches",
+  "interpretation": "In 2020-2023 the county's flood records show one Flash Flood event (2021-03-16) and no river Flood events, so recent flooding has been of the flash flood type, though the sample is very small. At 10:30 p.m. CDT the alerts in effect are a radar-indicated Flash Flood Warning (KBMX.FF.W.0018, 2 to 5 inches already fallen, until 06:15Z) and a Flood Advisory (KBMX.FA.Y.0120, until 03:45Z), with no Flood Watch and no river forecast or river warning for county gauges. Tonight's threat is short-duration heavy rain, which matches the historical pattern."
+ }
+}

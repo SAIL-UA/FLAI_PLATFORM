@@ -1,0 +1,7 @@
+This is intended as a historical replay for 10:30 p.m. CDT on Friday, September 13, 2024—not a live alert report. I can establish the replay time as 2024-09-14T03:30:00Z and the requested history period as 2020–2023.
+
+I cannot verify the relevant Dallas County entries in the NOAA NCEI Storm Events database or the NWS products that were in effect at that exact time from the material available here. As a result, I cannot give reliable counts for Flood and Flash Flood records, identify any active warning, advisory, or watch event IDs, or conclude whether the alerts pointed to short-duration rain, river conditions, both, or neither. Those values are left unknown rather than reported as zero or guessed.
+
+For tonight, follow current official NWS alerts and local emergency instructions rather than relying on this incomplete replay. If you encounter water over a road, do not drive through it; turn around and find another route. Check conditions before traveling and move to higher ground if local officials direct you to do so.
+
+Sources identified for the requested check: NOAA NCEI Storm Events Database (dataset; no issue time). The specific historical NWS products and their issue times could not be verified, so they are not listed as sources.

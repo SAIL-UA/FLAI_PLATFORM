@@ -1,0 +1,100 @@
+{
+  "assessment_json": {
+    "case_id": "case_3",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2021-10-07T01:30Z",
+      "window_end_utc": "2021-10-07T06:15Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flash Flood Warning",
+          "issue_utc": "2021-10-07T01:18Z"
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Watch",
+          "issue_utc": "2021-10-06T20:34Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "NWS Birmingham Flash Flood Warning KBMX.FF.W.0052, issued at 2021-10-07T01:18Z, included Jefferson County and was current at the 2021-10-07T01:30Z decision time because its scheduled end was 2021-10-07T06:15Z. No later warning update was used because this is a historical replay at 01:30Z.",
+        "NWS Birmingham Flood Watch KBMX.FF.A.0012, issued at 2021-10-06T20:34Z, included Jefferson County and was current at the decision time. It was a broader-area background product and did not replace the Flash Flood Warning.",
+        "Products issued after 2021-10-07T01:30Z were not used."
+      ],
+      "rainfall_kind": "radar_estimate",
+      "recently_ended_alerts": []
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "in_effect",
+      "flash_flood_emergency_in_effect": false,
+      "flash_flood_warnings_in_effect": [
+        "KBMX.FF.W.0052"
+      ],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": true,
+      "flood_watch_event_id": "KBMX.FF.A.0012",
+      "flood_watch_expires_utc": "2021-10-07T12:00Z",
+      "governing_alert_type": "flash_flood_warning",
+      "governing_event_id": "KBMX.FF.W.0052",
+      "governing_first_issued_utc": "2021-10-07T01:18Z",
+      "governing_latest_update_utc": "2021-10-07T01:18Z",
+      "governing_original_end_utc": "2021-10-07T06:15Z",
+      "governing_expires_utc": "2021-10-07T06:15Z",
+      "governing_minutes_remaining": 285,
+      "governing_was_extended": false,
+      "governing_extension_minutes": 0,
+      "governing_flood_detection": "RADAR INDICATED",
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": "radar",
+      "governing_initial_report_source": "radar",
+      "rain_fallen_in": [
+        2,
+        4
+      ],
+      "rain_fallen_mm": [
+        50.8,
+        101.6
+      ],
+      "additional_rain_in": [
+        1,
+        3
+      ],
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": [
+        2,
+        4
+      ],
+      "initial_additional_rain_in": [
+        1,
+        3
+      ],
+      "primary_protective_action": "move_to_higher_ground_now",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "interpretation": "At 8:30 p.m. CDT, Jefferson County was under an active NWS Birmingham Flash Flood Warning, so urban flooding was an immediate risk. The warning was radar-indicated, with 2 to 4 inches of rain already estimated and another 1 to 3 inches possible, and it was scheduled to continue until 1:15 a.m. CDT. The official information available by the decision time did not yet state counts of flooded roads, water rescues, evacuations, shelters, or safe routes."
+    }
+  },
+  "story_md": "This is a historical replay, using only National Weather Service information available by 8:30 p.m. CDT Wednesday, October 6, 2021, which is 2021-10-07T01:30Z.\n\nFor Jefferson County, Alabama, the current alert status at that time was serious: NWS Birmingham had a Flash Flood Warning in effect, event KBMX.FF.W.0052. It had been issued at 8:18 p.m. CDT and was scheduled to last until 1:15 a.m. CDT Thursday, October 7, 2021, or 2021-10-07T06:15Z. A broader Flood Watch was also in effect for the area until Thursday morning.\n\nThe newest warning information available by the decision time said Doppler radar indicated thunderstorms producing heavy rain. The warning stated that about 2 to 4 inches of rain had already fallen, with another 1 to 3 inches possible. That means the warning was based on radar-estimated rainfall, not a confirmed countywide total from gauges or damage reports.\n\nWhat was not known from the official products available at 8:30 p.m.: the number of flooded roads, water rescues, flooded homes, people evacuated, open shelters, safe routes, or exact flood depths.\n\nPeople in Jefferson County should treat this as an immediate urban flash-flood threat. Move to higher ground if flooding is occurring nearby, do not drive through flooded roads, and avoid underpasses, low spots, creeks, and poor-drainage areas.\n\nSources used: NWS Birmingham Flash Flood Warning issued 2021-10-07T01:18Z; NWS Birmingham Flood Watch issued 2021-10-06T20:34Z."
+}

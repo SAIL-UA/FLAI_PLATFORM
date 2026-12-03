@@ -1,0 +1,7 @@
+This is a historical replay of what a Dallas County, Alabama, planner could have assessed at 10:30 p.m. CDT on September 13, 2024—not a statement about current alerts.
+
+I cannot verify the answer from the information available here. The question calls for counting Dallas County records labeled **Flood** and **Flash Flood** in NOAA’s Storm Events database for 2020–2023. Those records were not supplied, so neither count nor which type was more common is known. I also cannot verify the National Weather Service products that had been issued by 10:30 p.m. and remained in effect for the county. In particular, I cannot say whether there was a flash flood warning, flood advisory, flood watch, or river Flood Warning for a gauge in Dallas County. It would be misleading to treat an unverified alert as absent or to claim that the alert pattern matched the historical records.
+
+For anyone making a decision that night, the next step would have been to check the then-current NWS alerts and their effective times and covered areas, along with any gauge-specific river warning. Follow local emergency instructions, avoid flooded roads, and move to higher ground if water is rising. A flash flood warning and a river warning can call for different timing and locations of action; neither should be inferred from the other.
+
+**Sources and issue times:** No Storm Events extract or NWS product was available to verify in this response, so no product issue times can be listed. The decision-time cutoff was 2024-09-14T03:30:00Z.

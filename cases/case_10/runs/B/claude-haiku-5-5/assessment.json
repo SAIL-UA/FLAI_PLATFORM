@@ -1,0 +1,35 @@
+{
+ "case_id": "case_10",
+ "stage1": {
+  "place": "Jefferson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period_year": 2024
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database, 2024 details file (Flood and Flash Flood records, Jefferson County, AL)",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The 2024 Storm Events records for Jefferson County, Alabama were not retrieved in this session, so no record was counted or checked individually.",
+   "No record-level values (begin dates, event types, episode IDs) were read, so every count and date field is null rather than an estimate.",
+   "The NCEI issue time for the 2024 details file as it stood on 2025-06-02 could not be confirmed, so issue_utc is null.",
+   "Storm Events records are reports, not a complete census of floods. Counts depend on what was reported and entered, and they can be revised after publication.",
+   "Flood and Flash Flood records are counted together for flood_flood_event_count. The type split is also null because the record-level data was not read."
+  ]
+ },
+ "stage4": {
+  "flood_event_count": null,
+  "flash_flood_event_count": null,
+  "flood_type_event_count": null,
+  "episode_count": null,
+  "event_dates": null,
+  "most_recent_event_date": null,
+  "interpretation": "The number of 2024 flood events in Jefferson County cannot be stated from the evidence available in this session, so the count, type split, episode count and dates are all left null. A zero or an estimate would not be supported by the sources. The planner should query the NCEI Storm Events database directly for Jefferson County, Alabama, 2024 Flood and Flash Flood records before using a figure in the hazard report."
+ }
+}

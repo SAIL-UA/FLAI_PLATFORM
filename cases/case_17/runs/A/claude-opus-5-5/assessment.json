@@ -1,0 +1,35 @@
+{
+ "case_id": "case_17",
+ "stage1": {
+  "place": "University of Alabama, Tuscaloosa, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time: 8:45 a.m. CDT (UTC-5) on 2025-04-06 converts to 2025-04-06T13:45:00Z.",
+   "The responsible forecast office for Tuscaloosa County is NWS Birmingham (BMX). I could not retrieve any archived BMX product from this session, so I used no NWS product.",
+   "This covers Flood Watch, Flash Flood Warning, Flood Advisory and Flood Warning products. I cannot check which VTEC events were active at 13:45Z. I cannot check whether their areas include the Quad at 33.2106 N, 87.5461 W.",
+   "I could not retrieve the HIFLD national shelter facility list. I cannot compute shelter counts, distances, listed capacity, listed open status or floodplain flags. I did not estimate these values from memory.",
+   "Several alert fields are set to null rather than false or []. A value of false or [] would claim that no alert was in effect, and I have no source that shows that.",
+   "Where to verify: the NWS BMX product archive (for example the Iowa Environmental Mesonet VTEC archive for KBMX FA.A, FF.W, FA.Y and FL.W events). Then filter the HIFLD shelter list by straight-line distance of 5 km or less from 33.2106, -87.5461.",
+   "No official product issued by the decision time is available to me that names open shelters, so confirmed_open_shelters is null.",
+   "Under the replay rules I used no later events or present-day data."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "shelters_within_5km_count": null,
+  "nearest_shelter_km": null,
+  "listed_capacity_within_5km": null,
+  "listed_open_within_5km": null,
+  "within_5km_in_100yr_floodplain": null,
+  "confirmed_open_shelters": null,
+  "interpretation": "I could not retrieve the archived NWS Birmingham products or the HIFLD shelter list, so I cannot confirm the alert status or the nearby listed shelters at 13:45Z on April 6, 2025. Even with the list, a listed facility is not an open shelter unless officials announce that it is open. No official product available to me named any open shelter at the decision time."
+ }
+}

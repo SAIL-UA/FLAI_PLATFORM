@@ -1,9 +1,0 @@
-At **1:45 p.m. CDT Monday, June 19, 2023**, a flash flood warning remained in effect for **southwestern Mobile County and southwestern Baldwin County**, not all of Mobile County. NWS Mobile named Theodore, Grand Bay and Bayou La Batre among the threatened communities. Life-threatening flash flooding was underway or expected shortly along creeks, on streets and highways, and in underpasses. The warning had **105 minutes** until its scheduled 3:30 p.m. CDT expiry; that was not a promise roads would be safe then.
-
-The 12:23 p.m. warning estimated 1–4 inches of rain had fallen. By the 1:14 p.m. update, radar indicated **3–6 inches** (76.2–152.4 mm), and NWS added the damage-threat tag **CONSIDERABLE**. Thunderstorms were expected to produce 2–3 inches in one hour, with another 2–4 inches possible in the warned area.
-
-The CDC/ATSDR 2022 Social Vulnerability Index, based on the 2018–2022 American Community Survey, gives countywide estimates, not a count of people stranded. An estimated **10,773 of 159,605 households** had no vehicle: **6.7%**, with a 90% margin of ±0.5 percentage points, or 9,922–11,624 households. An estimated **56,536 people** (±1,676) had a disability: **13.8% of the civilian noninstitutionalized population**, ±0.4 percentage points. The national county ranks were 0.6853 for no vehicle and 0.3159 for disability; these compare counties, not percentages of residents.
-
-Those households and people cannot be added. The figures do not show who was inside the warning area, who needed a ride, how many buses were needed or which shelters were open.
-
-For residents facing rising water, the advice was to move to higher ground without crossing floodwater. Never walk or drive through a flooded road. Ask local emergency management about accessible transportation; call 911 if trapped. Follow NWS updates and local instructions. Coastal residents should consult official storm-surge warnings separately.

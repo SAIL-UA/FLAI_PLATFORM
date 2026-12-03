@@ -1,0 +1,47 @@
+{
+ "case_id": "case_20",
+ "stage1": {
+  "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+  "decision_time_utc": "2020-02-11T16:00:00Z",
+  "window_end_utc": "2020-02-14T16:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No NWS river forecast (HML) for the Tuscaloosa forecast point (Oliver Lock and Dam) was available for this replay, so no issuance could be checked as current or replaced.",
+   "No NWS flood warning, flood statement, or hydrologic statement for the Black Warrior River at Tuscaloosa was available, so the warning event ID cannot be confirmed.",
+   "No USGS gauge record for the Tuscaloosa Black Warrior River site was available, so the gauge ID and observation times cannot be confirmed.",
+   "No USGS elevation value for the lowest point in Tuscaloosa was available.",
+   "Because no product or dataset was retrieved, all values that depend on them are null rather than estimated."
+  ],
+  "gauge_id": null,
+  "warning_event_id": null,
+  "selected_product_issued_utc": null,
+  "bulletin_age_minutes": null,
+  "observed_age_minutes": null
+ },
+ "stage4": {
+  "latest_stage_ft": null,
+  "latest_observation_utc": null,
+  "prior_stage_ft": null,
+  "prior_observation_utc": null,
+  "observed_change_ft": null,
+  "flood_stage_ft": null,
+  "above_flood_stage_ft": null,
+  "current_category": null,
+  "forecast_category": null,
+  "forecast_crest_ft": null,
+  "forecast_crest_time_encoded_utc": null,
+  "fall_below_flood_stage_encoded_utc": null,
+  "current_flood_warning": null,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": null,
+  "gauge_datum_ft": null,
+  "gauge_datum_vertical": null,
+  "forecast_crest_elevation_ft": null,
+  "lowest_point_above_crest": null,
+  "interpretation": "The question cannot be answered from the evidence available for this replay, because no forecast, gauge reading, or elevation value was retrieved. The observed stage, forecast crest, gauge datum, and lowest-point elevation are all unknown, so the comparison of the lowest point with the crest is null. A correct answer requires the Tuscaloosa HML issuance, the matching USGS gauge data, and USGS elevation data for the lowest point, all dated at or before 2020-02-11T16:00:00Z."
+ }
+}

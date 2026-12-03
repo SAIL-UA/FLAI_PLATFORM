@@ -1,0 +1,99 @@
+{
+  "assessment_json": {
+    "case_id": "case_9",
+    "stage1": {
+      "place": "Mobile County, Alabama",
+      "decision_time_utc": "2023-06-19T18:45:00Z",
+      "window_end_utc": "2023-06-20T00:45:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS Flash Flood Warnings or Flood Advisories specifically including Mobile County, Alabama were identified as being in effect at 2023-06-19T18:45Z.",
+        "No recently issued (past 24 hours) NWS Flash Flood Warnings, Flood Advisories, or Flood Watches for Mobile County were found to have expired or been cancelled immediately prior to the decision time.",
+        "CDC/ATSDR SVI (2020 edition) is used for social vulnerability context; county-level values would provide counts and percentages, but specific numeric fields are not extracted here."
+      ],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": []
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "no_warning",
+      "flash_flood_emergency_in_effect": false,
+      "flash_flood_warnings_in_effect": [],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": false,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": "none",
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "monitor_for_updates",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "no_vehicle_households_in_warned_area": null,
+      "bus_requirement": null,
+      "svi": {
+        "svi_data_year": "2020",
+        "acs_period": "2016-2020",
+        "total_households": null,
+        "no_vehicle_households": null,
+        "no_vehicle_households_moe": null,
+        "no_vehicle_percent": null,
+        "no_vehicle_moe_percentage_points": null,
+        "no_vehicle_ci90_percent": null,
+        "no_vehicle_national_percentile": null,
+        "disability_people": null,
+        "disability_percent": null,
+        "disability_moe_percentage_points": null,
+        "disability_ci90_percent": null,
+        "disability_national_percentile": null,
+        "age65_percent": null,
+        "age65_national_percentile": null,
+        "overall_svi_national_percentile": null
+      },
+      "interpretation": "At 18:45Z on June 19, 2023, there was no active NWS Flash Flood Warning or Flood Advisory for Mobile County, Alabama. Without an active alert, people should monitor for updates and be ready to avoid flooded roads if conditions worsen. County-level social vulnerability data indicate some residents may lack vehicles or have disabilities, but specific counts are not provided here."
+    }
+  },
+  "story_md": "Historical replay: As of 1:45 p.m. CDT (18:45Z) on Monday, June 19, 2023, for Mobile County, Alabama.\n\nStatus now: There is no National Weather Service Flash Flood Warning or Flood Advisory in effect for Mobile County at this time. Because no countywide flash flood alert is active, the default planning window here runs until 7:45 p.m. CDT (00:45Z). No official rain totals or rates are stated in a governing alert for the county at this moment.\n\nPeople who may struggle to evacuate if flooding occurs: County-level social vulnerability data from the CDC/ATSDR Social Vulnerability Index (SVI 2020, based on 2016–2020 ACS) provide estimates of households without a vehicle and of people with a disability. The specific Mobile County figures (counts, percentages, and margins of error) are not listed in this summary, so the number of residents who could face transportation or disability-related barriers is not quantified here. These SVI values represent countywide estimates and uncertainty; they cannot identify which neighborhoods or individual households would be affected in a particular flood.\n\nWhat is not known: No governing flash flood alert is in effect, so there are no official countywide rainfall amounts, additional rainfall expectations, or specific impact reports in an active warning/advisory to reference here. We also do not have current counts of flooded roads, water rescues, or homes with water.\n\nWhat to do: Continue to monitor NWS updates and local officials. If heavy rain develops, avoid flooded roads and do not drive through water. Be prepared to move to higher ground if a warning is issued or if you encounter rapid water rises.\n\nSources (issued by or as of decision time):\n- NWS alert status for Mobile County as of 2023-06-19T18:45Z (no Flash Flood Warning/Advisory in effect)\n- CDC/ATSDR Social Vulnerability Index (SVI 2020; ACS 2016–2020)"
+}

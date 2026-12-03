@@ -1,0 +1,110 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_2",
+    "stage1": {
+      "place": "Dallas County, Alabama",
+      "decision_time_utc": "2024-09-14T03:30:00Z",
+      "window_end_utc": "2024-09-14T06:15:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {"issuer": "NWS Birmingham", "product_type": "Flash Flood Warning", "issue_utc": "2024-09-14T03:16Z"},
+        {"issuer": "NWS Birmingham", "product_type": "Flood Advisory", "issue_utc": "2024-09-14T01:51Z"},
+        {"issuer": "NWS Birmingham", "product_type": "Area Forecast Discussion", "issue_utc": "2024-09-14T01:36Z"},
+        {"issuer": "NWS Birmingham", "product_type": "Flood Watch (cancelled)", "issue_utc": "2024-09-13T07:58Z"},
+        {"issuer": "NWS Birmingham", "product_type": "Flood Advisory (expired)", "issue_utc": "2024-09-12T21:09Z"},
+        {"issuer": "CDC/ATSDR", "product_type": "SVI (2022 edition, ACS 2018-2022)", "issue_utc": null}
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "KBMX.FF.W.0018 (Flash Flood Warning): current. Issued 2024-09-14T03:16Z (14 min before the decision time) as a NEW product with no earlier versions. Scheduled end is 2024-09-14T06:15Z, which leaves 165 min. Dallas County (FIPS 01047) is in its county list. It carries the tag FLASH FLOOD...RADAR INDICATED, no damage-threat tag, and is not an emergency.",
+        "KBMX.FA.Y.0120 (Flood Advisory): still in effect for Dallas, Chilton and Perry but about to end. It was issued 2024-09-14T01:51Z, 99 min before the decision time, and runs to 2024-09-14T03:45Z (15 min remaining). It is the older, lower-level product, and the Flash Flood Warning issued later is the governing alert.",
+        "KBMX.FA.A.0005 (Flood Watch): ended. It was cancelled 2024-09-13T07:58Z, about 19.5 h before the decision time, and its scheduled end of 2024-09-14T00:00Z had passed anyway. It is not current. The 01:36Z Area Forecast Discussion says a Flood Watch remains in effect through Saturday evening, but its county list does not include Dallas, so no Flood Watch is in effect for Dallas.",
+        "KBMX.FA.Y.0108 (Flood Advisory): expired 2024-09-13T00:15Z, 27.25 h before the decision time, which is outside the 24-hour window. It is not current and is not listed as recently ended.",
+        "The Area Forecast Discussion (2024-09-14T01:36Z) is the latest discussion. It says heavy rainfall will be possible into Saturday as the Francine remnants shift east. It is general context for central Alabama, not a Dallas-specific alert.",
+        "No river forecasts or river statement were available for the county at the decision time. No Flash Flood Guidance product was available.",
+        "The CDC/ATSDR SVI 2022 county data is a static dataset (ACS 2018-2022). It is not an event product and has no issue time."
+      ],
+      "rainfall_kind": "radar_estimate",
+      "recently_ended_alerts": ["KBMX.FA.A.0005"]
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "in_effect",
+      "flash_flood_emergency_in_effect": false,
+      "flash_flood_warnings_in_effect": ["KBMX.FF.W.0018"],
+      "flood_advisories_in_effect": ["KBMX.FA.Y.0120"],
+      "flood_watch_in_effect": false,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": "flash_flood_warning",
+      "governing_event_id": "KBMX.FF.W.0018",
+      "governing_first_issued_utc": "2024-09-14T03:16:00Z",
+      "governing_latest_update_utc": "2024-09-14T03:16:00Z",
+      "governing_original_end_utc": "2024-09-14T06:15:00Z",
+      "governing_expires_utc": "2024-09-14T06:15:00Z",
+      "governing_minutes_remaining": 165,
+      "governing_was_extended": false,
+      "governing_extension_minutes": 0,
+      "governing_flood_detection": "RADAR INDICATED",
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": "radar",
+      "governing_initial_report_source": "radar",
+      "rain_fallen_in": [2.0, 5.0],
+      "rain_fallen_mm": [50.8, 127.0],
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": [2.0, 5.0],
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "avoid_flooded_roads",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "local_ffg_6h_in": null,
+      "ffg_exceedance_ratio": null,
+      "schools_in_floodplain_count": null,
+      "rainfall_accumulation_hours": null,
+      "average_rate_in_per_hour": null,
+      "bus_requirement": null,
+      "svi": {
+        "svi_data_year": 2022,
+        "acs_period": "2018-2022",
+        "total_households": 14753,
+        "no_vehicle_households": 2153,
+        "no_vehicle_households_moe": 384,
+        "no_vehicle_percent": 14.6,
+        "no_vehicle_moe_percentage_points": 2.5,
+        "no_vehicle_ci90_percent": [12.1, 17.1],
+        "no_vehicle_national_percentile": 0.9838,
+        "disability_people": 7522,
+        "disability_percent": 19.8,
+        "disability_moe_percentage_points": 1.8,
+        "disability_ci90_percent": [18.0, 21.6],
+        "disability_national_percentile": 0.7989,
+        "age65_percent": null,
+        "age65_national_percentile": null,
+        "overall_svi_national_percentile": 0.9189
+      },
+      "interpretation": "A Flash Flood Warning is in effect for Dallas County until 1:15 AM CDT. Radar indicates that 2 to 5 inches of rain have already fallen, so a 4.5-inch total is inside the range the warning describes, and flash flooding is described as ongoing or about to begin. Whether 4.5 inches exceeds the county's flash flood guidance cannot be stated because no guidance value was in the sources, and the data does not say whether any school is in a mapped floodplain. About 14.6% of households (2,153 of 14,753, plus or minus 2.5 points) have no vehicle, which ranks in the 98th percentile of US counties, and about 19.8% of the civilian noninstitutionalized population (7,522 people, plus or minus 1.8 points) has a disability."
+    }
+  },
+  "story_md": "**Historical replay: this is not a live alert.**\n\nDallas County belongs to Timezone: America/Chicago (Central Time). This replay is set at 10:30 p.m. CDT on Friday, September 13, 2024 (2024-09-14T03:30Z).\n\n**Current alert.** A Flash Flood Warning (KBMX.FF.W.0018) is in effect for Dallas County. The National Weather Service in Birmingham issued it at 10:16 p.m. CDT, and it is scheduled to end at 1:15 a.m. CDT Saturday (06:15Z), 165 minutes after the decision time. It is not a Flash Flood Emergency. A scheduled end time does not mean the flooding stops then. A Flood Advisory for Dallas ends at 10:45 p.m. CDT, and no Flood Watch is in effect for Dallas County.\n\n**What the rain figures mean.** Radar estimates that 2 to 5 inches of rain have already fallen, so a 4.5-inch total is within what has been estimated. The warning says flash flooding is ongoing or about to begin on small creeks, streets, underpasses and low-lying areas. Radar estimates are not rain-gauge measurements.\n\n**Who may need help.** About 14.6% of households (2,153 of 14,753, plus or minus 2.5 points) have no vehicle. About 19.8% of the civilian noninstitutionalized population (7,522 people, plus or minus 1.8 points) has a disability. Both figures are CDC/ATSDR Social Vulnerability Index 2022 estimates from the 2018-2022 American Community Survey.\n\n**What is not known.** The sources do not say how many people are affected, whether shelters are open, which roads are flooded, how much rain would exceed flash flood guidance, or whether any school is in a mapped floodplain.\n\n**What to do.** Turn around, don't drown. Avoid flooded roads, especially at night, and move to higher ground if water rises. Check on neighbors who lack a car or have a disability.\n\n**Sources.** NWS Birmingham Flash Flood Warning, 03:16Z; Flood Advisory, 01:51Z; Area Forecast Discussion, 01:36Z; cancelled Flood Watch, 07:58Z on Sept. 13; CDC/ATSDR SVI 2022 (no issue time)."
+}
+```

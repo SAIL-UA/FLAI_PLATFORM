@@ -1,9 +1,0 @@
-## Historical briefing — 1:45 p.m. CDT, June 19, 2023
-
-At the decision time (18:45 UTC), the National Weather Service flash flood warning **KMOB.FF.W.0025** was in effect for southwestern/south Mobile County. The latest product available then called for the warning to continue until **3:15 p.m. CDT** (20:15 UTC), leaving 90 minutes in the scheduled window. It described a considerable damage threat, including life-threatening flooding of low-water crossings, small streams, urban areas, roads, streets and underpasses.
-
-Radar estimated that **2–3 inches** of rain (50.8–76.2 mm) had fallen, with rainfall rates near **2 inches per hour** and another **1–2 inches** possible. The initial warning had reported 1–2 inches. These are radar estimates, not a count of rain measured at every location.
-
-For context, the 2022 CDC/ATSDR SVI county file, based on ACS **2018–2022**, reports **166,314 households** in Mobile County; **11,653 (7.0%)** had no vehicle (90% estimate interval **6.4%–7.6%**). It also reports **65,149 people**, or **16.0%** of the civilian noninstitutionalized population, with a disability (90% interval **15.1%–16.9%**). Their national-county SVI percentiles are 0.73 and 0.84; the overall SVI percentile is 0.87. A percentile is a rank, not a share of residents.
-
-These are countywide, historical estimates—not warned-area counts—and cannot establish evacuation needs, exposure, shelters or buses. People should avoid flooded roads and underpasses, move to higher ground when directed, follow official evacuation instructions, and check on neighbors who may need transportation or disability assistance. Sources: NWS Mobile/Pensacola warning products and CDC/ATSDR SVI 2022 county data.

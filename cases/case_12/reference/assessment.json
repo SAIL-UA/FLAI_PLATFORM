@@ -1,0 +1,107 @@
+{
+ "case_id": "case_12",
+ "stage1": {
+  "place": "Colbert County, Alabama",
+  "decision_time_utc": "2025-03-10T15:00:00Z",
+  "month_asked": "march"
+ },
+ "stage4": {
+  "monthly_mean_in": [
+   6.51,
+   7.08,
+   8.48,
+   4.99,
+   3.61,
+   4.51,
+   4.87,
+   6.15,
+   4.3,
+   2.74,
+   2.6,
+   5.08
+  ],
+  "march_mean_in": 8.48,
+  "mean_monthly_in": 5.08,
+  "march_rank_wettest": 1,
+  "wettest_month": "march",
+  "march_wetter_than_average": true,
+  "county_river_basin": "tennessee_river",
+  "in_alabama_river_basin": false
+ },
+ "provenance": {
+  "source": "raw/climdiv-pcpncy-v1.0.0-20261105.txt",
+  "values_in": {
+   "2020": [
+    10.0,
+    12.7,
+    9.5,
+    6.27,
+    3.73,
+    5.98,
+    6.18,
+    7.49,
+    4.18,
+    4.93,
+    1.78,
+    5.32
+   ],
+   "2021": [
+    3.21,
+    4.47,
+    11.8,
+    3.2,
+    3.47,
+    7.81,
+    5.64,
+    10.96,
+    4.56,
+    5.35,
+    1.83,
+    4.71
+   ],
+   "2022": [
+    6.54,
+    8.07,
+    7.18,
+    4.56,
+    3.47,
+    2.71,
+    4.49,
+    4.7,
+    3.39,
+    2.7,
+    4.15,
+    6.95
+   ],
+   "2023": [
+    5.27,
+    4.84,
+    7.59,
+    5.13,
+    2.58,
+    3.55,
+    3.81,
+    6.72,
+    0.38,
+    0.5,
+    2.48,
+    3.56
+   ],
+   "2024": [
+    7.51,
+    5.33,
+    6.33,
+    5.8,
+    4.82,
+    2.51,
+    4.24,
+    0.87,
+    9.01,
+    0.21,
+    2.74,
+    4.86
+   ]
+  },
+  "basin": "USGS WBD query with the Colbert County polygon: HU4 0603 Middle Tennessee-Elk only (HU8 06030005 Pickwick Lake, 06030006 Bear); cached in raw/wbd_colbert_huc.json"
+ }
+}

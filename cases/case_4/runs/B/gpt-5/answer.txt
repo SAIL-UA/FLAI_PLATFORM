@@ -1,0 +1,57 @@
+{
+  "assessment_json": {
+    "case_id": "case_4",
+    "stage1": {
+      "place": "Selma, Dallas County, Alabama",
+      "decision_time_utc": "2020-03-06T11:00Z",
+      "window_end_utc": "2020-03-10T11:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS river flood warnings, flood statements, or RFC/AHPS hydrographs for the Alabama River at Selma were available to this replay at or before 2020-03-06T11:00Z; therefore specific observation, forecast, and impact thresholds from those products could not be extracted.",
+        "Because the underlying products could not be retrieved, currency/replacement status and gauge datum information could not be verified."
+      ],
+      "gauge_id": "SLMA1",
+      "warning_event_id": null,
+      "selected_product_issued_utc": null,
+      "bulletin_age_minutes": null,
+      "observed_age_minutes": null,
+      "gauge_zero_datum": null
+    },
+    "stage4": {
+      "latest_stage_ft": null,
+      "latest_observation_utc": null,
+      "prior_stage_ft": null,
+      "prior_observation_utc": null,
+      "observed_change_ft": null,
+      "observation_interval_hours": null,
+      "average_observed_change_ft_per_hour": null,
+      "flood_stage_ft": null,
+      "above_flood_stage_ft": null,
+      "current_category": null,
+      "forecast_category": null,
+      "forecast_crest_ft": null,
+      "forecast_timing": null,
+      "forecast_crest_time_encoded_utc": null,
+      "actual_crest_time_utc": null,
+      "forecast_above_flood_stage_ft": null,
+      "forecast_minus_observed_ft": null,
+      "forecast_revision_ft": null,
+      "additional_rises_possible": null,
+      "current_flood_warning": null,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": [],
+      "moderate_flood_stage_ft": null,
+      "major_flood_stage_ft": null,
+      "gauge_water_surface_elevation_ft": null,
+      "houses_at_risk_count": null,
+      "vaughan_above_bfe": null,
+      "safe_shelter_route": null,
+      "interpretation": "At the decision time, specific observed stage, forecast crest, and impact thresholds for the Alabama River at Selma were not available in this replay. Without those NWS products, we cannot state whether homes near the Edmund Pettus Bridge were expected to flood or confirm the hospital’s status relative to FEMA Base Flood Elevation."
+    }
+  },
+  "story_md": "Historical replay notice: This summary reconstructs what could be known as of 2020-03-06T11:00Z (5 a.m. CST) for Selma, Dallas County, Alabama, using National Weather Service products issued on or before that time only.\n\nWhat we know and don’t know at decision time:\n- The resident reports the Alabama River at Selma looks very high, but the specific observed river stage and trend, and the official forecast crest and timing, are not available in this replay because the relevant NWS river bulletins/hydrograph were not retrievable here. Therefore, we cannot state whether water was already overbank or whether homes near the Edmund Pettus Bridge were expected to flood based on official thresholds.\n- NWS products typically list impact stages (minor, moderate, major) and describe when low-lying roads, riverfront areas, and structures begin to flood. Those impact thresholds are the correct reference for whether homes by the riverfront are at risk, but the exact values are not available in this output.\n- We do not have an authoritative determination of whether Vaughan Regional Medical Center sits above the FEMA Base Flood Elevation in this replay. That requires FEMA Flood Insurance Rate Maps or local floodplain data.\n- A specific safe staging location and route for evacuation buses cannot be named here from NWS sources. As a rule, use high ground well away from the river corridor, avoid routes that cross low-lying bridges or riverfront streets, and pre-identify alternate access if closures occur.\n\nActions for public-information officers and responders:\n- Monitor and relay the latest NWS Flood Warning/Statement and the Alabama River at Selma hydrograph for observed stage, forecast crest, and impact thresholds.\n- Coordinate with Dallas County EMA, city public works, and ALDOT on road closures and to designate a high-ground staging area with multiple access routes.\n- For the hospital’s BFE question, consult FEMA FIRMs and the local floodplain administrator.\n\nSources intended: NWS Birmingham river flood warnings/statements and the NWS/SRFC hydrograph for Alabama River at Selma, issued on or before 2020-03-06T11:00Z."
+}

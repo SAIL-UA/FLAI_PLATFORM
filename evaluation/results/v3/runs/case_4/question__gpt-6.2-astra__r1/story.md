@@ -1,7 +1,0 @@
-Selma, Alabama — historical briefing frozen at 5 a.m. CST Friday, March 6, 2020. An Alabama River Flood Warning is in effect at Selma. The 96-hour outlook ends at 6 a.m. CDT Tuesday, March 10; clocks move forward on Sunday.
-
-**Observed conditions:** Flood stage at the Selma gauge is 45 feet above its local zero. That is a threshold, not this morning’s reading. I cannot verify the latest or preceding reading. **Forecast:** The relevant sources are the NWS Birmingham river bulletins for Selma issued by 5 a.m. CST. I cannot verify their individual issue times, forecast crest or crest timing. A forecast crest is not an observed high-water mark.
-
-For residents near the Edmund Pettus Bridge, water could cut off a low approach before it enters a house. Gauge height is not water depth on your street. The warning alone cannot identify or count affected homes, and descriptions of what floods at particular stages are not reports that it has flooded.
-
-For Vaughan Regional Medical Center, determining clearance requires the effective FEMA Base Flood Elevation at the site and a surveyed facility elevation on the same vertical datum. Even a dry building can lose road access. Check with Dallas County emergency management for confirmed open routes and staffed staging locations before leaving. Follow official instructions, never drive through floodwater, and call 911 if rising water threatens immediate safety.

@@ -1,0 +1,41 @@
+{
+ "cutoff_utc": "2025-04-06T13:45:00Z",
+ "required": [
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLS",
+   "issue_utc": "2025-04-06T10:33:00Z",
+   "product_id": "202504061033-KBMX-WGUS84-FLSBMX",
+   "why": "KBMX.FA.Y.0025: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLS",
+   "issue_utc": "2025-04-06T13:27:00Z",
+   "product_id": "202504061327-KBMX-WGUS84-FLSBMX",
+   "why": "KBMX.FA.Y.0029: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FFA",
+   "issue_utc": "2025-04-06T09:22:00Z",
+   "product_id": "202504060922-KBMX-WGUS64-FFABMX",
+   "why": "KBMX.FA.A.0003: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FFW",
+   "issue_utc": "2025-04-06T11:33:00Z",
+   "product_id": "202504061133-KBMX-WGUS54-FFWBMX",
+   "why": "KBMX.FF.W.0009: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FFS",
+   "issue_utc": "2025-04-06T13:27:00Z",
+   "product_id": "202504061327-KBMX-WGUS74-FFSBMX",
+   "why": "KBMX.FF.W.0009 ending product"
+  }
+ ],
+ "optional": []
+}

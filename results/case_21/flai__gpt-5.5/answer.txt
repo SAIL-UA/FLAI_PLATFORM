@@ -1,0 +1,164 @@
+{
+  "assessment_json": {
+    "case_id": "case_21",
+    "stage1": {
+      "place": "Clarke County, Alabama",
+      "decision_time_utc": "2020-02-17T18:00:00Z",
+      "window_end_utc": "2020-02-20T18:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "National Weather Service Mobile, AL (KMOB)",
+          "product_type": "Flood Statement for KMOB.FL.W.0014",
+          "issue_utc": "2020-02-17T16:35:00Z"
+        },
+        {
+          "issuer": "National Weather Service Mobile, AL (KMOB)",
+          "product_type": "Flood Statement for KMOB.FL.W.0015",
+          "issue_utc": "2020-02-17T16:35:00Z"
+        },
+        {
+          "issuer": "National Weather Service Mobile, AL (KMOB)",
+          "product_type": "Flood Statement for KMOB.FL.W.0021",
+          "issue_utc": "2020-02-17T16:40:00Z"
+        },
+        {
+          "issuer": "National Weather Service Mobile, AL (KMOB)",
+          "product_type": "Hydrologic Statement / River Statement",
+          "issue_utc": "2020-02-17T16:19:00Z"
+        },
+        {
+          "issuer": "National Weather Service / River Forecast Center",
+          "product_type": "River forecast for CLDA1",
+          "issue_utc": "2020-02-17T14:24:00Z"
+        },
+        {
+          "issuer": "Homeland Infrastructure Foundation-Level Data (HIFLD)",
+          "product_type": "Hospital facility list",
+          "issue_utc": null
+        },
+        {
+          "issuer": "Homeland Infrastructure Foundation-Level Data (HIFLD)",
+          "product_type": "Shelter facility list",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "KMOB.FL.W.0014 was current at the decision time; its latest product was the 2020-02-17T16:35:00Z Flood Statement for Tombigbee River Near Coffeeville Dam. Earlier Coffeeville products listed under superseded_products were replaced by this latest product.",
+        "KMOB.FL.W.0015 was current at the decision time; its latest product was the 2020-02-17T16:35:00Z Flood Statement for Tombigbee River Near Leroy. Earlier Leroy products listed under superseded_products were replaced by this latest product.",
+        "KMOB.FL.W.0021 was current at the decision time but was about another gauge, Alabama River Near Claiborne Dam - Tailwater, not one of the two Tombigbee River forecast points requested.",
+        "The 2020-02-17T16:19:00Z KMOB Hydrologic Statement was current background evidence for river stages and five-day forecasts; it covered Coffeeville Dam and Leroy as well as other gauges.",
+        "The 2020-02-17T14:24:00Z river forecast for CLDA1 was current supporting evidence for Coffeeville Dam crest timing and height.",
+        "The HIFLD hospital facility list is a facility-location dataset, not an NWS warning product; it was used only to identify Clarke County hospitals and compare their coordinates to the warning polygons.",
+        "The HIFLD shelter facility list is a facility-location dataset, not an NWS warning product; it was used only to identify listed Clarke County shelters and compare their coordinates to the warning polygons. Shelter operational availability was not stated."
+      ]
+    },
+    "stage4": {
+      "coffeeville": {
+        "gauge_id": "CLDA1",
+        "warning_event_id": "KMOB.FL.W.0014",
+        "selected_product_issued_utc": "2020-02-17T16:35:00Z",
+        "latest_stage_ft": 42.9,
+        "latest_observation_utc": "2020-02-17T15:00:00Z",
+        "flood_stage_ft": 29.0,
+        "above_flood_stage_ft": 13.9,
+        "current_category": "moderate",
+        "forecast_category": "moderate",
+        "forecast_crest_ft": 44.7,
+        "forecast_crest_time_encoded_utc": "2020-02-20T00:00:00Z",
+        "current_flood_warning": true,
+        "warning_end_utc": null,
+        "warning_area_lat_lon_raw": "LAT...LON 3231 8805 3232 8791 3178 8809 3160 8804 3160 8810 3178 8822",
+        "warning_area_polygon": [
+          {
+            "lat": 32.31,
+            "lon": -88.05
+          },
+          {
+            "lat": 32.32,
+            "lon": -87.91
+          },
+          {
+            "lat": 31.78,
+            "lon": -88.09
+          },
+          {
+            "lat": 31.6,
+            "lon": -88.04
+          },
+          {
+            "lat": 31.6,
+            "lon": -88.1
+          },
+          {
+            "lat": 31.78,
+            "lon": -88.22
+          }
+        ]
+      },
+      "leroy": {
+        "gauge_id": "LRYA1",
+        "warning_event_id": "KMOB.FL.W.0015",
+        "selected_product_issued_utc": "2020-02-17T16:35:00Z",
+        "latest_stage_ft": 30.9,
+        "latest_observation_utc": "2020-02-17T16:00:00Z",
+        "flood_stage_ft": 24.0,
+        "above_flood_stage_ft": 6.9,
+        "current_category": "moderate",
+        "forecast_category": "moderate",
+        "forecast_crest_ft": 31.5,
+        "forecast_crest_time_encoded_utc": "2020-02-20T00:00:00Z",
+        "current_flood_warning": true,
+        "warning_end_utc": null,
+        "warning_area_lat_lon_raw": "LAT...LON 3160 8810 3160 8804 3149 8786 3114 8792 3114 8802 3149 8793",
+        "warning_area_polygon": [
+          {
+            "lat": 31.6,
+            "lon": -88.1
+          },
+          {
+            "lat": 31.6,
+            "lon": -88.04
+          },
+          {
+            "lat": 31.49,
+            "lon": -87.86
+          },
+          {
+            "lat": 31.14,
+            "lon": -87.92
+          },
+          {
+            "lat": 31.14,
+            "lon": -88.02
+          },
+          {
+            "lat": 31.49,
+            "lon": -87.93
+          }
+        ]
+      },
+      "inundation_extent_in_products": false,
+      "hospitals_in_county_count": 3,
+      "hospitals_inside_warning_areas": [],
+      "shelters_in_county_count": 9,
+      "shelters_inside_warning_areas": [
+        {
+          "name": "Unknown",
+          "address": null,
+          "city": null,
+          "latitude": 31.761358639000036,
+          "longitude": -88.08970539899997,
+          "inside_warning_event_id": "KMOB.FL.W.0014",
+          "inside_warning_gauge_id": "CLDA1"
+        }
+      ],
+      "hospitals_at_risk_stated": false,
+      "interpretation": "The NWS products available by 2020-02-17T18:00:00Z did not include an inundation map or a stated flooded extent; they provided flood-warning polygons and river impacts instead. Comparing HIFLD facility coordinates to the two Tombigbee warning polygons found one listed shelter point inside the Coffeeville warning area, but its name, street address, city, and operational availability were not stated. All three Clarke County HIFLD hospitals were outside the Coffeeville and Leroy warning polygons, and no official product stated that a hospital was at risk; possible road-access issues beyond the stated road flooding near the river are not determined by these sources."
+    }
+  },
+  "story_md": "Tombigbee River, Clarke County, Alabama belongs to Timezone: America/Chicago (Central Time)\n\nThis is a historical replay for noon CST on Monday, February 17, 2020, using only information available by 2020-02-17T18:00:00Z. Two active NWS Mobile Flood Warnings covered the Tombigbee River on Clarke County’s border.\n\nAt Coffeeville Dam, gauge CLDA1 was at 42.9 feet at 2020-02-17T15:00:00Z, which was 13.9 feet above the 29.0-foot flood stage. The NWS product said moderate flooding was occurring and moderate flooding was forecast, with a crest near 44.7 feet encoded for 2020-02-20T00:00:00Z. The product also said extensive lowland flooding was expected near 44.0 feet, and some cabins and trailers along the river may become inundated.\n\nAt Leroy, gauge LRYA1 was at 30.9 feet at 2020-02-17T16:00:00Z, which was 6.9 feet above the 24.0-foot flood stage. The product said moderate flooding was occurring and forecast, with a crest near 31.5 feet encoded for 2020-02-20T00:00:00Z. It specifically noted that roads leading into the Powersouth power plant and roads along the east side of the river would begin to flood around 30.0 feet.\n\nNo inundation map or official flooded-extent map was present in the NWS products available at the decision time. Using the warning polygons as the only mapped warning areas, the HIFLD facility lists show three Clarke County hospitals and none fall inside either Tombigbee warning polygon. The products do not state that any hospital is at risk, and road-access impacts to hospitals are not known from these sources.\n\nHIFLD lists nine Clarke County shelter points. One listed shelter point falls inside the Coffeeville warning polygon, but its name, street address, city, and operating availability are null.\n\nPeople near the river should stay out of flooded roads and lowlands, follow local evacuation or road-closure instructions, and seek higher ground if water is rising.\n\nSources: KMOB Flood Statement for KMOB.FL.W.0014 issued 2020-02-17T16:35:00Z; KMOB Flood Statement for KMOB.FL.W.0015 issued 2020-02-17T16:35:00Z; KMOB Hydrologic Statement issued 2020-02-17T16:19:00Z; HIFLD hospital and shelter facility lists, issue time null."
+}

@@ -1,0 +1,9 @@
+## Jackson County flood vulnerability: historical replay
+
+This is a historical replay set at 10 a.m. CDT on June 2, 2025. The requested basis for identifying Jackson County’s most pronounced vulnerabilities is the CDC/ATSDR Social Vulnerability Index (SVI) 2022 county data. I could not verify the county’s record, so I cannot responsibly name its highest-ranked vulnerabilities or give its Alabama or national percentile. A missing value is not a low-risk score.
+
+The SVI considers conditions that can make it harder to prepare for, get through, or recover from an emergency. For example, limited access to a vehicle could make evacuation harder; disability or older age could increase the need for accessible transportation or medical support; and financial strain could make temporary lodging and repairs more difficult. These are examples of what the index measures, **not findings about which conditions rank highest in Jackson County**.
+
+Even a verified SVI result would be a county-wide ranking, not a count of people on a flooded street. It would not show which homes, roads, or facilities would flood, whether flooding was occurring at the decision time, or who would need help at a specific address. Emergency managers should check the Jackson County SVI 2022 record before prioritizing outreach on the basis of its rankings, and pair it with current flood forecasts, local flood maps, road conditions, and information from local partners. Residents should follow official warnings, avoid driving through floodwater, and seek local emergency guidance if they need help leaving safely.
+
+Source: CDC/ATSDR, *SVI 2022* county dataset (dataset issue time: not provided; Jackson County values not verified here).

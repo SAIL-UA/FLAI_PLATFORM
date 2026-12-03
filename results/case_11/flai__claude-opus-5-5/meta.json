@@ -1,0 +1,22 @@
+{
+ "case": "case_11",
+ "setup": "flai",
+ "model": "claude-opus-5-5",
+ "seconds": 38.1,
+ "prompt_tokens": 14129,
+ "completion_tokens": 3572,
+ "answer_cost_usd": 0.12796,
+ "flai_helpers": {
+  "calls": 4,
+  "prompt_tokens": 4422,
+  "completion_tokens": 228,
+  "cost_usd": 0.01333
+ },
+ "provider": "anthropic",
+ "cost_usd": 0.14129,
+ "parsed": true,
+ "database": "flai_map_clean",
+ "as_of": "2024-11-12T16:00:00Z",
+ "started": "2026-12-03T05:22:02Z",
+ "at": "2026-12-03T05:22:40Z"
+}

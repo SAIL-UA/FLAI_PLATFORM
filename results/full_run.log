@@ -1,0 +1,1075 @@
+case_2 alone gpt-5
+  26.4s $0.042 parsed=True
+case_2 alone gpt-5.5
+  88.1s $0.232 parsed=True
+case_2 alone gpt-6-luna
+  20.8s $0.002 parsed=True
+case_2 alone gpt-6-sol
+  14.1s $0.023 parsed=True
+case_2 alone claude-opus-5-5
+  41.1s $0.104 parsed=True
+case_2 alone claude-sonnet-5-5
+  24.3s $0.042 parsed=True
+case_2 alone claude-haiku-5-5
+  28.0s $0.004 parsed=True
+case_2 datalist gpt-5
+  33.2s $0.056 parsed=True
+case_2 datalist gpt-5.5
+  73.8s $0.197 parsed=True
+case_2 datalist gpt-6-luna
+  22.6s $0.002 parsed=True
+case_2 datalist gpt-6-sol
+  18.0s $0.028 parsed=True
+case_2 datalist claude-opus-5-5
+  40.4s $0.106 parsed=True
+case_2 datalist claude-sonnet-5-5
+  26.6s $0.044 parsed=True
+case_2 datalist claude-haiku-5-5
+  26.1s $0.004 parsed=True
+case_2 flai gpt-5
+  46.9s $0.116 parsed=True
+case_2 flai gpt-5.5
+  62.6s $0.275 parsed=True
+case_2 flai gpt-6-luna
+  37.2s $0.034 parsed=True
+case_2 flai gpt-6-sol
+  28.5s $0.092 parsed=True
+case_2 flai claude-opus-5-5
+  57.7s $0.263 parsed=True
+case_2 flai claude-sonnet-5-5
+  45.9s $0.142 parsed=True
+case_2 flai claude-haiku-5-5
+  104.6s $0.045 parsed=True
+case_3 alone gpt-5
+  36.3s $0.059 parsed=True
+case_3 alone gpt-5.5
+  73.4s $0.179 parsed=True
+case_3 alone gpt-6-luna
+  18.6s $0.002 parsed=True
+case_3 alone gpt-6-sol
+  15.6s $0.024 parsed=True
+case_3 alone claude-opus-5-5
+  29.8s $0.077 parsed=True
+case_3 alone claude-sonnet-5-5
+  18.2s $0.031 parsed=True
+case_3 alone claude-haiku-5-5
+  17.2s $0.002 parsed=True
+case_3 datalist gpt-5
+  29.5s $0.051 parsed=True
+case_3 datalist gpt-5.5
+  89.1s $0.211 parsed=True
+case_3 datalist gpt-6-luna
+  17.7s $0.002 parsed=True
+case_3 datalist gpt-6-sol
+  10.4s $0.018 parsed=True
+case_3 datalist claude-opus-5-5
+  27.3s $0.072 parsed=True
+case_3 datalist claude-sonnet-5-5
+  16.1s $0.029 parsed=True
+case_3 datalist claude-haiku-5-5
+  21.6s $0.003 parsed=True
+case_3 flai gpt-5
+  47.2s $0.116 parsed=True
+case_3 flai gpt-5.5
+  61.5s $0.257 parsed=True
+case_3 flai gpt-6-luna
+  32.6s $0.033 parsed=True
+case_3 flai gpt-6-sol
+  28.9s $0.087 parsed=True
+case_3 flai claude-opus-5-5
+  56.9s $0.242 parsed=True
+case_3 flai claude-sonnet-5-5
+  47.9s $0.137 parsed=True
+case_3 flai claude-haiku-5-5
+case_3 flai claude-haiku-5-5
+  66.9s $0.040 parsed=True
+case_4 alone gpt-5
+  26.8s $0.043 parsed=True
+case_4 alone gpt-5.5
+  94.1s $0.207 parsed=True
+case_4 alone gpt-6-luna
+  24.7s $0.002 parsed=True
+case_4 alone gpt-6-sol
+  14.7s $0.019 parsed=True
+case_4 alone claude-opus-5-5
+  24.2s $0.060 parsed=True
+case_4 alone claude-sonnet-5-5
+  17.8s $0.027 parsed=True
+case_4 alone claude-haiku-5-5
+  17.4s $0.002 parsed=True
+case_4 datalist gpt-5
+  25.9s $0.044 parsed=True
+case_4 datalist gpt-5.5
+  66.0s $0.156 parsed=True
+case_4 datalist gpt-6-luna
+  14.3s $0.001 parsed=True
+case_4 datalist gpt-6-sol
+  10.4s $0.015 parsed=True
+case_4 datalist claude-opus-5-5
+  25.0s $0.064 parsed=True
+case_4 datalist claude-sonnet-5-5
+  16.7s $0.027 parsed=True
+case_4 datalist claude-haiku-5-5
+  17.7s $0.002 parsed=True
+case_4 flai gpt-5
+  71.1s $0.210 parsed=True
+case_4 flai gpt-5.5
+  78.3s $0.721 parsed=True
+case_4 flai gpt-6-luna
+  33.9s $0.038 parsed=True
+case_4 flai gpt-6-sol
+  25.4s $0.177 parsed=True
+case_4 flai claude-opus-5-5
+  50.5s $0.495 parsed=True
+case_4 flai claude-sonnet-5-5
+  66.1s $0.301 parsed=True
+case_4 flai claude-haiku-5-5
+  58.9s $0.045 parsed=True
+case_5 alone gpt-5
+  28.3s $0.048 parsed=True
+case_5 alone gpt-5.5
+  77.9s $0.195 parsed=True
+case_5 alone gpt-6-luna
+  24.7s $0.002 parsed=True
+case_5 alone gpt-6-sol
+  16.9s $0.024 parsed=True
+case_5 alone claude-opus-5-5
+  37.3s $0.090 parsed=True
+case_5 alone claude-sonnet-5-5
+  22.0s $0.036 parsed=True
+case_5 alone claude-haiku-5-5
+  18.8s $0.002 parsed=True
+case_5 datalist gpt-5
+  22.3s $0.038 parsed=True
+case_5 datalist gpt-5.5
+  74.9s $0.181 parsed=True
+case_5 datalist gpt-6-luna
+  25.9s $0.002 parsed=True
+case_5 datalist gpt-6-sol
+  11.3s $0.019 parsed=True
+case_5 datalist claude-opus-5-5
+  33.1s $0.084 parsed=True
+case_5 datalist claude-sonnet-5-5
+  19.3s $0.033 parsed=True
+case_5 datalist claude-haiku-5-5
+  15.9s $0.002 parsed=True
+case_5 flai gpt-5
+  47.8s $0.154 parsed=True
+case_5 flai gpt-5.5
+  63.9s $0.305 parsed=True
+case_5 flai gpt-6-luna
+  32.6s $0.036 parsed=True
+case_5 flai gpt-6-sol
+  36.8s $0.150 parsed=True
+case_5 flai claude-opus-5-5
+  75.2s $0.434 parsed=True
+case_5 flai claude-sonnet-5-5
+  64.7s $0.190 parsed=True
+case_5 flai claude-haiku-5-5
+  95.7s $0.048 parsed=True
+case_6 alone gpt-5
+  27.5s $0.047 parsed=True
+case_6 alone gpt-5.5
+  85.3s $0.219 parsed=True
+case_6 alone gpt-6-luna
+  18.8s $0.002 parsed=True
+case_6 alone gpt-6-sol
+  11.4s $0.019 parsed=True
+case_6 alone claude-opus-5-5
+  28.6s $0.074 parsed=True
+case_6 alone claude-sonnet-5-5
+  16.9s $0.028 parsed=True
+case_6 alone claude-haiku-5-5
+  16.4s $0.002 parsed=True
+case_6 datalist gpt-5
+  23.9s $0.039 parsed=True
+case_6 datalist gpt-5.5
+  84.8s $0.210 parsed=True
+case_6 datalist gpt-6-luna
+  12.5s $0.001 parsed=True
+case_6 datalist gpt-6-sol
+  11.7s $0.020 parsed=True
+case_6 datalist claude-opus-5-5
+  26.1s $0.072 parsed=True
+case_6 datalist claude-sonnet-5-5
+  17.5s $0.031 parsed=True
+case_6 datalist claude-haiku-5-5
+  15.5s $0.002 parsed=True
+case_6 flai gpt-5
+  39.3s $0.108 parsed=True
+case_6 flai gpt-5.5
+  60.8s $0.258 parsed=True
+case_6 flai gpt-6-luna
+  35.6s $0.034 parsed=True
+case_6 flai gpt-6-sol
+  29.4s $0.089 parsed=True
+case_6 flai claude-opus-5-5
+  67.0s $0.264 parsed=True
+case_6 flai claude-sonnet-5-5
+  47.7s $0.134 parsed=True
+case_6 flai claude-haiku-5-5
+  75.5s $0.041 parsed=True
+case_8 alone gpt-5
+  18.9s $0.036 parsed=True
+case_8 alone gpt-6-luna
+  21.9s $0.002 parsed=True
+case_8 alone gpt-6-sol
+  14.9s $0.023 parsed=True
+case_8 alone claude-opus-5-5
+  27.5s $0.072 parsed=True
+case_8 alone claude-haiku-5-5
+  22.9s $0.003 parsed=True
+case_8 datalist gpt-5
+  18.6s $0.036 parsed=True
+case_8 datalist gpt-6-luna
+  14.2s $0.001 parsed=True
+case_8 datalist gpt-6-sol
+  11.6s $0.019 parsed=True
+case_8 datalist claude-opus-5-5
+  26.4s $0.072 parsed=True
+case_8 datalist claude-haiku-5-5
+  16.5s $0.002 parsed=True
+case_8 flai gpt-5
+  40.4s $0.104 parsed=True
+case_8 flai gpt-6-luna
+  32.8s $0.033 parsed=True
+case_8 flai gpt-6-sol
+  28.5s $0.084 parsed=True
+case_8 flai claude-opus-5-5
+  72.0s $0.276 parsed=True
+case_8 flai claude-haiku-5-5
+  77.1s $0.041 parsed=True
+case_9 alone gpt-5
+  25.9s $0.047 parsed=True
+case_9 alone gpt-5.5
+  89.2s $0.223 parsed=True
+case_9 alone gpt-6-luna
+  28.2s $0.002 parsed=True
+case_9 alone gpt-6-sol
+  13.1s $0.022 parsed=True
+case_9 alone claude-opus-5-5
+  32.1s $0.084 parsed=True
+case_9 alone claude-sonnet-5-5
+  23.9s $0.039 parsed=True
+case_9 alone claude-haiku-5-5
+  19.2s $0.003 parsed=True
+case_9 datalist gpt-5
+  28.8s $0.049 parsed=True
+case_9 datalist gpt-5.5
+  81.9s $0.217 parsed=True
+case_9 datalist gpt-6-luna
+  16.9s $0.002 parsed=True
+case_9 datalist gpt-6-sol
+  14.1s $0.023 parsed=True
+case_9 datalist claude-opus-5-5
+  31.1s $0.079 parsed=True
+case_9 datalist claude-sonnet-5-5
+  27.1s $0.042 parsed=True
+case_9 datalist claude-haiku-5-5
+  20.4s $0.003 parsed=True
+case_9 flai gpt-5
+  43.5s $0.109 parsed=True
+case_9 flai gpt-5.5
+  53.7s $0.239 parsed=False
+case_9 flai gpt-6-luna
+  34.5s $0.034 parsed=True
+case_9 flai gpt-6-sol
+  28.4s $0.088 parsed=True
+case_9 flai claude-opus-5-5
+  63.6s $0.259 parsed=True
+case_9 flai claude-sonnet-5-5
+  61.5s $0.149 parsed=True
+case_9 flai claude-haiku-5-5
+case_2 alone gemini-4-carbon
+case_10 alone gpt-5
+  16.6s $0.023 parsed=True
+case_10 alone gpt-5.5
+  85.7s $0.185 parsed=True
+case_10 alone gpt-6-luna
+  16.7s $0.001 parsed=True
+case_10 alone gpt-6-sol
+  8.6s $0.011 parsed=True
+case_10 alone claude-opus-5-5
+  22.6s $0.050 parsed=True
+case_10 alone claude-sonnet-5-5
+  14.0s $0.019 parsed=True
+case_10 alone claude-haiku-5-5
+  16.9s $0.002 parsed=False
+case_10 alone gemini-3.1-pro-preview
+  32.8s $0.059 parsed=True
+case_10 alone gemini-3.5-flash-lite
+  2.3s $0.002 parsed=True
+case_10 datalist gpt-5
+  30.2s $0.033 parsed=True
+case_10 datalist gpt-5.5
+  77.9s $0.180 parsed=True
+case_10 datalist gpt-6-luna
+  15.0s $0.001 parsed=True
+case_10 datalist gpt-6-sol
+  8.6s $0.011 parsed=True
+case_10 datalist claude-opus-5-5
+  22.7s $0.049 parsed=True
+case_10 datalist claude-sonnet-5-5
+  12.2s $0.018 parsed=True
+case_10 datalist claude-haiku-5-5
+  12.3s $0.001 parsed=True
+case_10 datalist gemini-3.1-pro-preview
+  39.2s $0.078 parsed=True
+case_10 datalist gemini-3.5-flash-lite
+  2.2s $0.002 parsed=True
+case_10 flai gpt-5
+  43.1s $0.068 parsed=True
+case_10 flai gpt-5.5
+  28.7s $0.127 parsed=True
+case_10 flai gpt-6-luna
+  20.8s $0.015 parsed=True
+case_10 flai gpt-6-sol
+  16.4s $0.048 parsed=True
+case_10 flai claude-opus-5-5
+  42.9s $0.161 parsed=True
+case_10 flai claude-sonnet-5-5
+  28.3s $0.077 parsed=True
+case_10 flai claude-haiku-5-5
+  41.3s $0.019 parsed=True
+case_10 flai gemini-3.1-pro-preview
+  30.6s $0.092 parsed=True
+case_10 flai gemini-3.5-flash-lite
+  9.2s $0.019 parsed=True
+case_11 alone gpt-5
+  36.1s $0.046 parsed=True
+case_11 alone gpt-5.5
+  60.4s $0.136 parsed=True
+case_11 alone gpt-6-luna
+  15.6s $0.001 parsed=True
+case_11 alone gpt-6-sol
+  9.7s $0.013 parsed=True
+case_11 alone claude-opus-5-5
+  23.1s $0.052 parsed=True
+case_11 alone claude-sonnet-5-5
+  16.3s $0.023 parsed=True
+case_11 alone claude-haiku-5-5
+  14.0s $0.002 parsed=False
+case_11 alone gemini-3.1-pro-preview
+  43.2s $0.088 parsed=True
+case_11 alone gemini-3.5-flash-lite
+  2.4s $0.002 parsed=True
+case_11 datalist gpt-5
+  20.5s $0.026 parsed=True
+case_11 datalist gpt-5.5
+  45.7s $0.107 parsed=True
+case_11 datalist gpt-6-luna
+  10.8s $0.001 parsed=True
+case_11 datalist gpt-6-sol
+  7.4s $0.012 parsed=True
+case_11 datalist claude-opus-5-5
+  20.0s $0.045 parsed=True
+case_11 datalist claude-sonnet-5-5
+  16.1s $0.022 parsed=True
+case_11 datalist claude-haiku-5-5
+  15.1s $0.002 parsed=True
+case_11 datalist gemini-3.1-pro-preview
+  26.2s $0.052 parsed=True
+case_11 datalist gemini-3.5-flash-lite
+  2.1s $0.002 parsed=True
+case_11 flai gpt-5
+  52.7s $0.074 parsed=True
+case_11 flai gpt-5.5
+  29.5s $0.118 parsed=True
+case_11 flai gpt-6-luna
+  17.7s $0.015 parsed=True
+case_11 flai gpt-6-sol
+  15.2s $0.045 parsed=True
+case_11 flai claude-opus-5-5
+  38.1s $0.141 parsed=True
+case_11 flai claude-sonnet-5-5
+  26.7s $0.069 parsed=True
+case_11 flai claude-haiku-5-5
+  45.4s $0.019 parsed=True
+case_11 flai gemini-3.1-pro-preview
+  39.3s $0.088 parsed=True
+case_11 flai gemini-3.5-flash-lite
+  9.0s $0.019 parsed=True
+case_12 alone gpt-5
+  28.2s $0.031 parsed=True
+case_12 alone gpt-5.5
+  47.2s $0.123 parsed=True
+case_12 alone gpt-6-luna
+  14.5s $0.001 parsed=True
+case_12 alone gpt-6-sol
+  15.7s $0.018 parsed=True
+case_12 alone claude-opus-5-5
+  23.7s $0.053 parsed=True
+case_12 alone claude-sonnet-5-5
+  16.6s $0.024 parsed=True
+case_12 alone claude-haiku-5-5
+  13.9s $0.002 parsed=False
+case_12 alone gemini-3.1-pro-preview
+  25.0s $0.047 parsed=True
+case_12 alone gemini-3.5-flash-lite
+  2.4s $0.002 parsed=True
+case_12 datalist gpt-5
+  21.6s $0.030 parsed=True
+case_12 datalist gpt-5.5
+  35.4s $0.090 parsed=True
+case_12 datalist gpt-6-luna
+  15.2s $0.001 parsed=True
+case_12 datalist gpt-6-sol
+  11.8s $0.016 parsed=True
+case_12 datalist claude-opus-5-5
+  21.3s $0.051 parsed=True
+case_12 datalist claude-sonnet-5-5
+  15.8s $0.023 parsed=True
+case_12 datalist claude-haiku-5-5
+  15.3s $0.002 parsed=False
+case_12 datalist gemini-3.1-pro-preview
+  26.0s $0.054 parsed=True
+case_12 datalist gemini-3.5-flash-lite
+  2.2s $0.002 parsed=True
+case_12 flai gpt-5
+  51.1s $0.086 parsed=True
+case_12 flai gpt-5.5
+  35.0s $0.141 parsed=True
+case_12 flai gpt-6-luna
+  21.3s $0.017 parsed=True
+case_12 flai gpt-6-sol
+  25.2s $0.060 parsed=True
+case_12 flai claude-opus-5-5
+  39.7s $0.151 parsed=True
+case_12 flai claude-sonnet-5-5
+  32.4s $0.101 parsed=True
+case_12 flai claude-haiku-5-5
+  49.0s $0.022 parsed=True
+case_12 flai gemini-3.1-pro-preview
+  31.3s $0.089 parsed=True
+case_12 flai gemini-3.5-flash-lite
+  8.8s $0.022 parsed=True
+case_13 alone gpt-5
+  42.2s $0.051 parsed=True
+case_13 alone gpt-5.5
+  40.5s $0.093 parsed=True
+case_13 alone gpt-6-luna
+  11.9s $0.001 parsed=True
+case_13 alone gpt-6-sol
+  11.3s $0.013 parsed=True
+case_13 alone claude-opus-5-5
+  23.5s $0.053 parsed=True
+case_13 alone claude-sonnet-5-5
+  14.9s $0.020 parsed=True
+case_13 alone claude-haiku-5-5
+  17.1s $0.002 parsed=False
+case_13 alone gemini-3.1-pro-preview
+  24.6s $0.048 parsed=True
+case_13 alone gemini-3.5-flash-lite
+  3.2s $0.003 parsed=True
+case_13 datalist gpt-5
+  33.5s $0.042 parsed=True
+case_13 datalist gpt-5.5
+  35.7s $0.085 parsed=True
+case_13 datalist gpt-6-luna
+  9.9s $0.001 parsed=True
+case_13 datalist gpt-6-sol
+  9.1s $0.013 parsed=True
+case_13 datalist claude-opus-5-5
+  23.8s $0.054 parsed=True
+case_13 datalist claude-sonnet-5-5
+  15.5s $0.022 parsed=True
+case_13 datalist claude-haiku-5-5
+  19.6s $0.002 parsed=True
+case_13 datalist gemini-3.1-pro-preview
+  32.0s $0.071 parsed=True
+case_13 datalist gemini-3.5-flash-lite
+  2.8s $0.003 parsed=True
+case_13 flai gpt-5
+  36.3s $0.070 parsed=True
+case_13 flai gpt-5.5
+  30.6s $0.123 parsed=True
+case_13 flai gpt-6-luna
+  23.1s $0.020 parsed=True
+case_13 flai gpt-6-sol
+  21.3s $0.052 parsed=True
+case_13 flai claude-opus-5-5
+  32.5s $0.128 parsed=True
+case_13 flai claude-sonnet-5-5
+  30.6s $0.076 parsed=True
+case_13 flai claude-haiku-5-5
+  44.0s $0.023 parsed=True
+case_13 flai gemini-3.1-pro-preview
+  55.1s $0.132 parsed=True
+case_13 flai gemini-3.5-flash-lite
+  9.2s $0.023 parsed=True
+case_14 alone gpt-5
+  25.4s $0.034 parsed=True
+case_14 alone gpt-5.5
+  78.8s $0.175 parsed=True
+case_14 alone gpt-6-luna
+  17.1s $0.001 parsed=True
+case_14 alone gpt-6-sol
+  10.4s $0.014 parsed=True
+case_14 alone claude-opus-5-5
+  21.8s $0.053 parsed=True
+case_14 alone claude-sonnet-5-5
+  12.2s $0.018 parsed=True
+case_14 alone claude-haiku-5-5
+  16.1s $0.002 parsed=True
+case_14 alone gemini-3.1-pro-preview
+  50.5s $0.095 parsed=True
+case_14 alone gemini-3.5-flash-lite
+  2.6s $0.002 parsed=True
+case_14 datalist gpt-5
+  25.2s $0.030 parsed=True
+case_14 datalist gpt-5.5
+  62.9s $0.155 parsed=True
+case_14 datalist gpt-6-luna
+  12.9s $0.001 parsed=True
+case_14 datalist gpt-6-sol
+  8.9s $0.012 parsed=True
+case_14 datalist claude-opus-5-5
+  19.8s $0.047 parsed=True
+case_14 datalist claude-sonnet-5-5
+  12.3s $0.019 parsed=True
+case_14 datalist claude-haiku-5-5
+  14.7s $0.002 parsed=True
+case_14 datalist gemini-3.1-pro-preview
+  42.5s $0.080 parsed=True
+case_14 datalist gemini-3.5-flash-lite
+  2.5s $0.002 parsed=True
+case_14 flai gpt-5
+  39.6s $0.077 parsed=True
+case_14 flai gpt-5.5
+  24.5s $0.108 parsed=True
+case_14 flai gpt-6-luna
+  22.3s $0.020 parsed=True
+case_14 flai gpt-6-sol
+  21.2s $0.050 parsed=True
+case_14 flai claude-opus-5-5
+  44.6s $0.159 parsed=True
+case_14 flai claude-sonnet-5-5
+  29.2s $0.075 parsed=True
+case_14 flai claude-haiku-5-5
+  49.5s $0.025 parsed=False
+case_14 flai gemini-3.1-pro-preview
+  52.5s $0.120 parsed=True
+case_14 flai gemini-3.5-flash-lite
+  10.6s $0.024 parsed=True
+case_15 alone gpt-5
+  37.4s $0.049 parsed=True
+case_15 alone gpt-5.5
+  64.8s $0.156 parsed=True
+case_15 alone gpt-6-luna
+  19.4s $0.001 parsed=True
+case_15 alone gpt-6-sol
+  13.1s $0.015 parsed=True
+case_15 alone claude-opus-5-5
+  22.8s $0.054 parsed=True
+case_15 alone claude-sonnet-5-5
+  19.7s $0.023 parsed=True
+case_15 alone claude-haiku-5-5
+  14.6s $0.002 parsed=True
+case_15 alone gemini-3.1-pro-preview
+  43.6s $0.079 parsed=True
+case_15 alone gemini-3.5-flash-lite
+  2.8s $0.003 parsed=True
+case_15 datalist gpt-5
+start 2026-12-03T06:04:31Z pid 10161
+case_15 datalist gpt-5
+  26.2s $0.030 parsed=True
+case_15 datalist gpt-5.5
+  68.9s $0.157 parsed=True
+case_15 datalist gpt-6-luna
+  18.0s $0.001 parsed=True
+case_15 datalist gpt-6-sol
+  11.1s $0.015 parsed=True
+case_15 datalist claude-opus-5-5
+  20.7s $0.049 parsed=True
+case_15 datalist claude-sonnet-5-5
+  14.9s $0.023 parsed=True
+case_15 datalist claude-haiku-5-5
+  13.5s $0.002 parsed=True
+case_15 datalist gemini-3.1-pro-preview
+  51.6s $0.095 parsed=True
+case_15 datalist gemini-3.5-flash-lite
+  3.0s $0.003 parsed=True
+case_15 flai gpt-5
+  42.6s $0.085 parsed=True
+case_15 flai gpt-5.5
+  34.5s $0.157 parsed=True
+case_15 flai gpt-6-luna
+  21.6s $0.026 parsed=True
+case_15 flai gpt-6-sol
+  20.1s $0.065 parsed=True
+case_15 flai claude-opus-5-5
+  49.3s $0.209 parsed=True
+case_15 flai claude-sonnet-5-5
+  34.6s $0.106 parsed=True
+case_15 flai claude-haiku-5-5
+  46.3s $0.030 parsed=True
+case_15 flai gemini-3.1-pro-preview
+  45.5s $0.126 parsed=True
+case_15 flai gemini-3.5-flash-lite
+  12.0s $0.031 parsed=True
+case_16 alone gpt-5
+  30.3s $0.040 parsed=True
+case_16 alone gpt-5.5
+  87.8s $0.193 parsed=True
+case_16 alone gpt-6-luna
+  21.9s $0.001 parsed=True
+case_16 alone gpt-6-sol
+  15.0s $0.018 parsed=True
+case_16 alone claude-opus-5-5
+  31.8s $0.070 parsed=True
+case_16 alone claude-sonnet-5-5
+  16.5s $0.024 parsed=True
+case_16 alone claude-haiku-5-5
+  17.9s $0.002 parsed=True
+case_16 alone gemini-3.1-pro-preview
+  44.8s $0.083 parsed=True
+case_16 alone gemini-3.5-flash-lite
+  3.0s $0.003 parsed=True
+case_16 datalist gpt-5
+  38.9s $0.047 parsed=True
+case_16 datalist gpt-5.5
+  105.1s $0.226 parsed=True
+case_16 datalist gpt-6-luna
+  14.9s $0.001 parsed=True
+case_16 datalist gpt-6-sol
+  10.0s $0.014 parsed=True
+case_16 datalist claude-opus-5-5
+  25.8s $0.060 parsed=True
+case_16 datalist claude-sonnet-5-5
+  17.5s $0.027 parsed=True
+case_16 datalist claude-haiku-5-5
+  16.7s $0.002 parsed=True
+case_16 datalist gemini-3.1-pro-preview
+  49.1s $0.080 parsed=True
+case_16 datalist gemini-3.5-flash-lite
+  2.8s $0.003 parsed=True
+case_16 flai gpt-5
+  62.4s $0.082 parsed=True
+case_16 flai gpt-5.5
+  51.2s $0.195 parsed=True
+case_16 flai gpt-6-luna
+  22.3s $0.022 parsed=True
+case_16 flai gpt-6-sol
+  18.1s $0.059 parsed=True
+case_16 flai claude-opus-5-5
+  44.3s $0.179 parsed=True
+case_16 flai claude-sonnet-5-5
+  33.1s $0.095 parsed=True
+case_16 flai claude-haiku-5-5
+  46.0s $0.026 parsed=True
+case_16 flai gemini-3.1-pro-preview
+  43.6s $0.118 parsed=True
+case_16 flai gemini-3.5-flash-lite
+  10.2s $0.027 parsed=True
+case_17 alone gpt-5
+  53.9s $0.064 parsed=True
+case_17 alone gpt-5.5
+  66.9s $0.149 parsed=True
+case_17 alone gpt-6-luna
+  21.7s $0.002 parsed=True
+case_17 alone gpt-6-sol
+  8.8s $0.012 parsed=True
+case_17 alone claude-opus-5-5
+  23.2s $0.054 parsed=True
+case_17 alone claude-sonnet-5-5
+  15.6s $0.023 parsed=True
+case_17 alone claude-haiku-5-5
+  16.6s $0.002 parsed=True
+case_17 alone gemini-3.1-pro-preview
+  33.8s $0.063 parsed=True
+case_17 alone gemini-3.5-flash-lite
+  2.5s $0.002 parsed=True
+case_17 datalist gpt-5
+  29.2s $0.038 parsed=True
+case_17 datalist gpt-5.5
+  74.8s $0.166 parsed=True
+case_17 datalist gpt-6-luna
+  9.9s $0.001 parsed=True
+case_17 datalist gpt-6-sol
+  9.0s $0.012 parsed=True
+case_17 datalist claude-opus-5-5
+  21.0s $0.048 parsed=True
+case_17 datalist claude-sonnet-5-5
+  15.7s $0.023 parsed=True
+case_17 datalist claude-haiku-5-5
+  15.6s $0.002 parsed=True
+case_17 datalist gemini-3.1-pro-preview
+  49.4s $0.064 parsed=True
+case_17 datalist gemini-3.5-flash-lite
+  2.4s $0.002 parsed=True
+case_17 flai gpt-5
+  41.4s $0.082 parsed=True
+case_17 flai gpt-5.5
+  54.0s $0.222 parsed=True
+case_17 flai gpt-6-luna
+  22.4s $0.018 parsed=True
+case_17 flai gpt-6-sol
+  21.3s $0.066 parsed=True
+case_17 flai claude-opus-5-5
+  60.3s $0.248 parsed=True
+case_17 flai claude-sonnet-5-5
+  34.7s $0.141 parsed=True
+case_17 flai claude-haiku-5-5
+  50.2s $0.025 parsed=True
+case_17 flai gemini-3.1-pro-preview
+  51.0s $0.149 parsed=True
+case_17 flai gemini-3.5-flash-lite
+  12.7s $0.026 parsed=True
+case_18 alone gpt-5
+  33.4s $0.040 parsed=True
+case_18 alone gpt-5.5
+  85.9s $0.195 parsed=True
+case_18 alone gpt-6-luna
+  38.6s $0.003 parsed=True
+case_18 alone gpt-6-sol
+  10.4s $0.014 parsed=True
+case_18 alone claude-opus-5-5
+  21.7s $0.050 parsed=True
+case_18 alone claude-sonnet-5-5
+  16.6s $0.021 parsed=True
+case_18 alone claude-haiku-5-5
+  15.3s $0.002 parsed=True
+case_18 alone gemini-3.1-pro-preview
+  28.1s $0.059 parsed=True
+case_18 alone gemini-3.5-flash-lite
+  2.7s $0.003 parsed=True
+case_18 datalist gpt-5
+  41.9s $0.056 parsed=True
+case_18 datalist gpt-5.5
+  78.3s $0.183 parsed=True
+case_18 datalist gpt-6-luna
+  16.0s $0.001 parsed=True
+case_18 datalist gpt-6-sol
+  11.1s $0.013 parsed=True
+case_18 datalist claude-opus-5-5
+  21.5s $0.052 parsed=True
+case_18 datalist claude-sonnet-5-5
+  15.4s $0.023 parsed=True
+case_18 datalist claude-haiku-5-5
+  12.5s $0.002 parsed=True
+case_18 datalist gemini-3.1-pro-preview
+  45.2s $0.081 parsed=True
+case_18 datalist gemini-3.5-flash-lite
+  2.5s $0.002 parsed=True
+case_18 flai gpt-5
+  37.0s $0.075 parsed=True
+case_18 flai gpt-5.5
+  40.7s $0.166 parsed=True
+case_18 flai gpt-6-luna
+  26.7s $0.018 parsed=True
+case_18 flai gpt-6-sol
+  21.0s $0.057 parsed=True
+case_18 flai claude-opus-5-5
+  46.6s $0.183 parsed=True
+case_18 flai claude-sonnet-5-5
+  36.9s $0.097 parsed=True
+case_18 flai claude-haiku-5-5
+  54.4s $0.022 parsed=True
+case_18 flai gemini-3.1-pro-preview
+  39.0s $0.104 parsed=True
+case_18 flai gemini-3.5-flash-lite
+  9.9s $0.022 parsed=True
+case_19 alone gpt-5
+  45.3s $0.043 parsed=True
+case_19 alone gpt-5.5
+  73.6s $0.162 parsed=True
+case_19 alone gpt-6-luna
+  26.9s $0.002 parsed=True
+case_19 alone gpt-6-sol
+  10.7s $0.014 parsed=True
+case_19 alone claude-opus-5-5
+  20.3s $0.047 parsed=True
+case_19 alone claude-sonnet-5-5
+  17.7s $0.022 parsed=True
+case_19 alone claude-haiku-5-5
+  15.9s $0.002 parsed=True
+case_19 alone gemini-3.1-pro-preview
+  43.5s $0.078 parsed=True
+case_19 alone gemini-3.5-flash-lite
+  3.3s $0.003 parsed=True
+case_19 datalist gpt-5
+  69.7s $0.071 parsed=True
+case_19 datalist gpt-5.5
+  93.7s $0.208 parsed=True
+case_19 datalist gpt-6-luna
+  15.0s $0.001 parsed=True
+case_19 datalist gpt-6-sol
+  9.9s $0.013 parsed=True
+case_19 datalist claude-opus-5-5
+  23.9s $0.054 parsed=True
+case_19 datalist claude-sonnet-5-5
+  14.7s $0.023 parsed=True
+case_19 datalist claude-haiku-5-5
+  15.2s $0.002 parsed=True
+case_19 datalist gemini-3.1-pro-preview
+  34.3s $0.077 parsed=True
+case_19 datalist gemini-3.5-flash-lite
+  3.1s $0.004 parsed=True
+case_19 flai gpt-5
+  49.1s $0.103 parsed=True
+case_19 flai gpt-5.5
+  56.9s $0.266 parsed=True
+case_19 flai gpt-6-luna
+  29.4s $0.020 parsed=True
+case_19 flai gpt-6-sol
+  23.0s $0.111 parsed=True
+case_19 flai claude-opus-5-5
+  55.3s $0.258 parsed=True
+case_19 flai claude-sonnet-5-5
+  40.9s $0.131 parsed=True
+case_19 flai claude-haiku-5-5
+  58.5s $0.028 parsed=True
+case_19 flai gemini-3.1-pro-preview
+  59.3s $0.186 parsed=True
+case_19 flai gemini-3.5-flash-lite
+  11.1s $0.031 parsed=False
+case_2 alone gemini-3.1-pro-preview
+  46.6s $0.104 parsed=True
+case_2 alone gemini-3.5-flash-lite
+  4.2s $0.005 parsed=True
+case_2 datalist gemini-3.1-pro-preview
+  52.6s $0.119 parsed=True
+case_2 datalist gemini-3.5-flash-lite
+  3.7s $0.005 parsed=True
+case_2 flai gemini-3.1-pro-preview
+  51.5s $0.169 parsed=True
+case_2 flai gemini-3.5-flash-lite
+  18.3s $0.049 parsed=True
+case_20 alone gpt-5
+  51.8s $0.059 parsed=True
+case_20 alone gpt-5.5
+  78.0s $0.188 parsed=True
+case_20 alone gpt-6-luna
+  32.6s $0.003 parsed=True
+case_20 alone gpt-6-sol
+  14.1s $0.018 parsed=True
+case_20 alone claude-opus-5-5
+  35.4s $0.079 parsed=True
+case_20 alone claude-sonnet-5-5
+  17.6s $0.027 parsed=True
+case_20 alone claude-haiku-5-5
+  18.4s $0.002 parsed=False
+case_20 alone gemini-3.1-pro-preview
+  33.9s $0.066 parsed=True
+case_20 alone gemini-3.5-flash-lite
+  4.0s $0.004 parsed=True
+case_20 datalist gpt-5
+  37.0s $0.056 parsed=True
+case_20 datalist gpt-5.5
+  108.2s $0.243 parsed=True
+case_20 datalist gpt-6-luna
+  22.2s $0.002 parsed=True
+case_20 datalist gpt-6-sol
+  12.2s $0.015 parsed=True
+case_20 datalist claude-opus-5-5
+  35.0s $0.078 parsed=True
+case_20 datalist claude-sonnet-5-5
+  18.4s $0.030 parsed=True
+case_20 datalist claude-haiku-5-5
+  14.7s $0.002 parsed=True
+case_20 datalist gemini-3.1-pro-preview
+  46.0s $0.106 parsed=True
+case_20 datalist gemini-3.5-flash-lite
+  3.4s $0.004 parsed=True
+case_20 flai gpt-5
+  64.0s $0.120 parsed=True
+case_20 flai gpt-5.5
+  65.2s $0.401 parsed=True
+case_20 flai gpt-6-luna
+  37.9s $0.023 parsed=True
+case_20 flai gpt-6-sol
+  23.7s $0.145 parsed=True
+case_20 flai claude-opus-5-5
+  62.0s $0.399 parsed=True
+case_20 flai claude-sonnet-5-5
+  46.3s $0.225 parsed=True
+case_20 flai claude-haiku-5-5
+  51.1s $0.027 parsed=False
+case_20 flai gemini-3.1-pro-preview
+  54.3s $0.247 parsed=True
+case_20 flai gemini-3.5-flash-lite
+  13.5s $0.043 parsed=True
+case_21 alone gpt-5
+  34.9s $0.049 parsed=True
+case_21 alone gpt-5.5
+  95.8s $0.227 parsed=True
+case_21 alone gpt-6-luna
+  25.9s $0.002 parsed=True
+case_21 alone gpt-6-sol
+  21.9s $0.027 parsed=True
+case_21 alone claude-opus-5-5
+  30.8s $0.070 parsed=True
+case_21 alone claude-sonnet-5-5
+  23.0s $0.032 parsed=True
+case_21 alone claude-haiku-5-5
+  21.5s $0.003 parsed=False
+case_21 alone gemini-3.1-pro-preview
+  36.2s $0.075 parsed=True
+case_21 alone gemini-3.5-flash-lite
+  3.8s $0.004 parsed=True
+case_21 datalist gpt-5
+  52.3s $0.061 parsed=True
+case_21 datalist gpt-5.5
+  103.4s $0.231 parsed=True
+case_21 datalist gpt-6-luna
+  18.3s $0.001 parsed=True
+case_21 datalist gpt-6-sol
+  12.8s $0.017 parsed=True
+case_21 datalist claude-opus-5-5
+  34.2s $0.082 parsed=True
+case_21 datalist claude-sonnet-5-5
+  21.0s $0.029 parsed=True
+case_21 datalist claude-haiku-5-5
+  15.1s $0.002 parsed=True
+case_21 datalist gemini-3.1-pro-preview
+  35.0s $0.069 parsed=True
+case_21 datalist gemini-3.5-flash-lite
+  3.3s $0.003 parsed=True
+case_21 flai gpt-5
+  85.9s $0.160 parsed=True
+case_21 flai gpt-5.5
+  60.5s $0.286 parsed=True
+case_21 flai gpt-6-luna
+  39.4s $0.022 parsed=True
+case_21 flai gpt-6-sol
+  22.3s $0.110 parsed=True
+case_21 flai claude-opus-5-5
+  84.9s $0.409 parsed=True
+case_21 flai claude-sonnet-5-5
+  64.4s $0.208 parsed=False
+case_21 flai claude-haiku-5-5
+  99.0s $0.031 parsed=True
+case_21 flai gemini-3.1-pro-preview
+  60.5s $0.181 parsed=True
+case_21 flai gemini-3.5-flash-lite
+  12.8s $0.035 parsed=True
+case_3 alone gemini-3.1-pro-preview
+  41.6s $0.094 parsed=True
+case_3 alone gemini-3.5-flash-lite
+  3.9s $0.005 parsed=False
+case_3 datalist gemini-3.1-pro-preview
+  51.9s $0.119 parsed=True
+case_3 datalist gemini-3.5-flash-lite
+  2.7s $0.003 parsed=True
+case_3 flai gemini-3.1-pro-preview
+  34.8s $0.115 parsed=True
+case_3 flai gemini-3.5-flash-lite
+  13.3s $0.034 parsed=True
+case_4 alone gemini-3.1-pro-preview
+  24.0s $0.049 parsed=True
+case_4 alone gemini-3.5-flash-lite
+  4.2s $0.005 parsed=True
+case_4 datalist gemini-3.1-pro-preview
+  44.6s $0.091 parsed=True
+case_4 datalist gemini-3.5-flash-lite
+  3.9s $0.004 parsed=True
+case_4 flai gemini-3.1-pro-preview
+  48.0s $0.253 parsed=True
+case_4 flai gemini-3.5-flash-lite
+  15.5s $0.046 parsed=True
+case_5 alone gemini-3.1-pro-preview
+  47.4s $0.114 parsed=True
+case_5 alone gemini-3.5-flash-lite
+  3.6s $0.004 parsed=True
+case_5 datalist gemini-3.1-pro-preview
+  37.9s $0.086 parsed=True
+case_5 datalist gemini-3.5-flash-lite
+  4.1s $0.005 parsed=True
+case_5 flai gemini-3.1-pro-preview
+  49.6s $0.221 parsed=True
+case_5 flai gemini-3.5-flash-lite
+  12.5s $0.042 parsed=True
+case_6 alone gemini-3.1-pro-preview
+  45.6s $0.091 parsed=True
+case_6 alone gemini-3.5-flash-lite
+  2.7s $0.003 parsed=True
+case_6 datalist gemini-3.1-pro-preview
+  55.5s $0.126 parsed=True
+case_6 datalist gemini-3.5-flash-lite
+  3.8s $0.004 parsed=True
+case_6 flai gemini-3.1-pro-preview
+  54.3s $0.154 parsed=True
+case_6 flai gemini-3.5-flash-lite
+  11.1s $0.032 parsed=True
+case_7 alone gpt-5
+  58.9s $0.062 parsed=True
+case_7 alone gpt-5.5
+  103.9s $0.233 parsed=True
+case_7 alone gpt-6-luna
+  26.2s $0.002 parsed=True
+case_7 alone gpt-6-sol
+  15.3s $0.020 parsed=True
+case_7 alone claude-opus-5-5
+  23.3s $0.059 parsed=True
+case_7 alone claude-sonnet-5-5
+  17.5s $0.024 parsed=True
+case_7 alone claude-haiku-5-5
+  15.8s $0.002 parsed=False
+case_7 alone gemini-3.1-pro-preview
+  31.9s $0.072 parsed=True
+case_7 alone gemini-3.5-flash-lite
+  4.6s $0.005 parsed=True
+case_7 datalist gpt-5
+  21.3s $0.025 parsed=True
+case_7 datalist gpt-5.5
+  93.4s $0.215 parsed=True
+case_7 datalist gpt-6-luna
+  11.8s $0.001 parsed=True
+case_7 datalist gpt-6-sol
+  11.5s $0.016 parsed=True
+case_7 datalist claude-opus-5-5
+  24.3s $0.061 parsed=True
+case_7 datalist claude-sonnet-5-5
+  13.7s $0.024 parsed=True
+case_7 datalist claude-haiku-5-5
+  15.7s $0.002 parsed=True
+case_7 datalist gemini-3.1-pro-preview
+  42.4s $0.097 parsed=True
+case_7 datalist gemini-3.5-flash-lite
+  4.0s $0.004 parsed=True
+case_7 flai gpt-5
+  47.5s $0.136 parsed=True
+case_7 flai gpt-5.5
+  47.4s $0.241 parsed=True
+case_7 flai gpt-6-luna
+  32.1s $0.022 parsed=True
+case_7 flai gpt-6-sol
+  24.4s $0.081 parsed=True
+case_7 flai claude-opus-5-5
+  54.6s $0.252 parsed=True
+case_7 flai claude-sonnet-5-5
+  51.2s $0.186 parsed=True
+case_7 flai claude-haiku-5-5
+  71.2s $0.029 parsed=False
+case_7 flai gemini-3.1-pro-preview
+  46.0s $0.152 parsed=True
+case_7 flai gemini-3.5-flash-lite
+  12.1s $0.036 parsed=True
+case_8 alone gemini-3.1-pro-preview
+  50.9s $0.124 parsed=True
+case_8 alone gemini-3.5-flash-lite
+  2.7s $0.003 parsed=True
+case_8 datalist gemini-3.1-pro-preview
+  36.0s $0.090 parsed=True
+case_8 datalist gemini-3.5-flash-lite
+  2.5s $0.003 parsed=True
+case_8 flai gemini-3.1-pro-preview
+  49.0s $0.142 parsed=True
+case_8 flai gemini-3.5-flash-lite
+  12.1s $0.033 parsed=True
+case_9 alone gemini-3.1-pro-preview
+  36.0s $0.089 parsed=True
+case_9 alone gemini-3.5-flash-lite
+  4.6s $0.006 parsed=True
+case_9 datalist gemini-3.1-pro-preview
+  59.4s $0.138 parsed=True
+case_9 datalist gemini-3.5-flash-lite
+  4.0s $0.005 parsed=False
+case_9 flai claude-haiku-5-5
+  78.8s $0.044 parsed=True
+case_9 flai gemini-3.1-pro-preview
+  42.7s $0.140 parsed=True
+case_9 flai gemini-3.5-flash-lite
+  13.6s $0.045 parsed=True
+go exited 0 2026-12-03T08:21:04Z
+done 2026-12-03T08:21:06Z

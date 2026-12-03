@@ -1,0 +1,12 @@
+{
+ "case": "case_3",
+ "setup": "datalist",
+ "model": "claude-opus-5-5",
+ "seconds": 27.3,
+ "prompt_tokens": 2800,
+ "completion_tokens": 3065,
+ "cost_usd": 0.0725,
+ "parsed": true,
+ "database": null,
+ "at": "2026-12-03T02:56:51Z"
+}

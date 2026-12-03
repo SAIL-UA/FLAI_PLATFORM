@@ -1,5 +1,0 @@
-system,kind,model,tier,runs,checks_pct_mean,checks_pct_sd,ci95_low,ci95_high,checks_passed_per_run,checks_total,critical_fails_per_run,briefing_mean_of_20,cost_per_case_usd,seconds_per_case
-FLAI (answer: gpt-5.5),flai,gpt-5.5,frontier,2,97.1,0.2,95.4,98.7,285.5,294,0.0,18.8,0.3067,56.0
-FLAI (answer: gpt-5.6-luna),flai,gpt-5.6-luna,cheap,2,95.2,0.5,93.0,97.2,280.0,294,2.5,17.8,0.0399,39.6
-"gpt-5.5, question only",question,gpt-5.5,frontier,2,50.2,2.2,46.2,53.8,147.5,294,17.5,3.8,0.2145,95.7
-"gpt-5.6-luna, question only",question,gpt-5.6-luna,cheap,2,45.4,2.2,40.6,50.7,133.5,294,22.0,2.5,0.0052,44.1

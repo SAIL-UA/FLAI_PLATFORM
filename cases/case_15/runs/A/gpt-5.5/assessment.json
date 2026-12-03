@@ -1,0 +1,53 @@
+{
+ "case_id": "case_15",
+ "stage1": {
+  "place": "Mobile County and Tuscaloosa County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "Social Vulnerability Index (SVI) 2022 county data",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used the CDC/ATSDR SVI 2022 county records for Mobile County, Alabama and Tuscaloosa County, Alabama.",
+   "Used published SVI percentile values only: state percentiles compare counties within Alabama, and national percentiles compare counties across the United States.",
+   "No later disaster impacts, later population estimates, or present-day conditions were used."
+  ]
+ },
+ "stage4": {
+  "mobile": {
+   "overall_svi_state_percentile": 0.7879,
+   "overall_svi_national_percentile": 0.865,
+   "theme_state_percentiles": {
+    "socioeconomic": 0.6364,
+    "household_characteristics": 0.8636,
+    "minority_status": 0.7121,
+    "housing_transportation": 0.6818
+   }
+  },
+  "tuscaloosa": {
+   "overall_svi_state_percentile": 0.5455,
+   "overall_svi_national_percentile": 0.6872,
+   "theme_state_percentiles": {
+    "socioeconomic": 0.4394,
+    "household_characteristics": 0.1667,
+    "minority_status": 0.5758,
+    "housing_transportation": 0.8788
+   }
+  },
+  "more_vulnerable_overall": "Mobile County",
+  "themes_where_mobile_higher": [
+   "socioeconomic",
+   "household_characteristics",
+   "minority_status"
+  ],
+  "largest_difference_theme": "household_characteristics",
+  "interpretation": "Mobile County is more socially vulnerable overall than Tuscaloosa County by the national SVI percentile. Mobile is higher on socioeconomic, household-characteristics, and minority-status vulnerability, while Tuscaloosa is higher on housing and transportation. The largest gap is household characteristics, meaning preparedness planning in Mobile should give especially strong attention to populations such as older adults, children, people with disabilities, single-parent households, and people with limited English proficiency."
+ }
+}

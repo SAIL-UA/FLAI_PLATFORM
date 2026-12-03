@@ -1,0 +1,12 @@
+{
+ "case": "case_3",
+ "setup": "datalist",
+ "model": "claude-sonnet-5-5",
+ "seconds": 16.1,
+ "prompt_tokens": 2800,
+ "completion_tokens": 2333,
+ "cost_usd": 0.02893,
+ "parsed": true,
+ "database": null,
+ "at": "2026-12-03T02:57:08Z"
+}

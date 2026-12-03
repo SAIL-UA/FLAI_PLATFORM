@@ -1,0 +1,44 @@
+{
+ "case_id": "case_18",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "history_period": "2020-2023"
+ },
+ "stage4": {
+  "flash_flood_record_count": 0,
+  "flood_record_count": 0,
+  "more_common": "no_records",
+  "flash_flood_warnings_in_effect": [
+   "KBMX.FF.W.0018"
+  ],
+  "flood_advisories_in_effect": [
+   "KBMX.FA.Y.0120"
+  ],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "river_flood_warning_in_effect": false,
+  "current_threat_type": "short_duration_rain",
+  "history_comparison": "no_records"
+ },
+ "provenance": {
+  "storm_events": [
+   "raw/StormEvents_details-ftp_v1.0_d2020_c20261119.csv.gz",
+   "raw/StormEvents_details-ftp_v1.0_d2021_c20261119.csv.gz",
+   "raw/StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz",
+   "raw/StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz"
+  ],
+  "note": "no Flood or Flash Flood record with CZ_FIPS 047 in 2019-2024; flai_map_clean has one 2021-03-16 flash flood point coded 01047 whose warning zone is Wilcox County",
+  "alerts": [
+   {
+    "event_id": "KBMX.FA.Y.0120",
+    "last": "202409140151-KBMX-WGUS84-FLSBMX"
+   },
+   {
+    "event_id": "KBMX.FF.W.0018",
+    "last": "202409140316-KBMX-WGUS54-FFWBMX"
+   }
+  ],
+  "river_check": "IEM vtec_events_byugc ALC047 2024-09-01..15: no FL.W event"
+ }
+}

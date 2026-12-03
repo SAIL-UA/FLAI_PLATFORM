@@ -1,9 +1,0 @@
-### Historical briefing: Southern Mobile County, June 19, 2023
-
-At **1:45 p.m. CDT Monday**, a National Weather Service flash flood warning was in effect for part of southern Mobile County, not the entire county. A warning means flash flooding is occurring or imminent in the warned area. Low-lying roads and underpasses can become dangerous quickly. The scheduled end time, rainfall already fallen, and any further rainfall stated in the latest update could not be verified for this briefing. Those details should come from the last NWS product issued by 1:45 p.m., not the earlier issuance or a later report.
-
-For transportation planning, the CDC/ATSDR **2022 Social Vulnerability Index** uses 2018–2022 American Community Survey estimates. The no-vehicle indicator counts **households without a vehicle available**, as a share of all county households. The disability indicator counts **people with a disability**, as a share of the civilian noninstitutionalized population. The Mobile County estimates and their 90% margins of error were not verified here. A margin of error for a share is expressed in percentage points; a national percentile is a rank among counties, not a share of residents. The indicators cannot be added, and neither tells us who was inside the warning area, who needed a ride, or how many buses or open shelters were available.
-
-The protective advice at the time was to move to higher ground if threatened and never drive or walk through floodwater. If you need help leaving, contact local officials early; call 911 if you are trapped or in immediate danger.
-
-**Sources:** NWS Mobile/Pensacola warning event `KMOB.FF.W.0025`; CDC/ATSDR 2022 SVI national county dataset and documentation.

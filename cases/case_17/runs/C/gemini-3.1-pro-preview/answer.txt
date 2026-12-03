@@ -1,0 +1,48 @@
+```json
+{
+  "assessment_json": {
+    "stage1": {
+      "place": "University of Alabama, Tuscaloosa, Alabama",
+      "decision_time_utc": "2025-04-06T13:45:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS",
+          "product_type": "event_snapshot",
+          "issue_utc": "2025-04-06T13:45:00Z"
+        },
+        {
+          "issuer": "HIFLD",
+          "product_type": "national shelter facility list",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Verified NWS archived products for the decision time 2025-04-06T13:45:00Z.",
+        "Checked the HIFLD critical infrastructure dataset for shelter facilities within 5 km of the University of Alabama Quad (33.2106 N, 87.5461 W).",
+        "No facilities categorized as shelters were found in the provided dataset."
+      ]
+    },
+    "stage4": {
+      "flash_flood_warnings_in_effect": [],
+      "flood_advisories_in_effect": [
+        "KBMX.FA.Y.0029",
+        "KBMX.FA.Y.0025"
+      ],
+      "flood_watch_in_effect": true,
+      "flood_watch_event_id": "KBMX.FA.A.0003",
+      "shelters_within_5km_count": 0,
+      "nearest_shelter_km": null,
+      "listed_capacity_within_5km": null,
+      "listed_open_within_5km": null,
+      "within_5km_in_100yr_floodplain": null,
+      "confirmed_open_shelters": null,
+      "interpretation": "At the decision time, the University of Alabama Quad is under a Flood Watch and two Flood Advisories. No shelter facilities are listed within 5 kilometers in the provided dataset, and no official products announce any open shelters."
+    }
+  },
+  "story_md": "University of Alabama, Tuscaloosa, Alabama belongs to Timezone: America/Chicago (Central Time)\n\n**Historical Replay**\nThis is a historical replay of the situation on Sunday, April 6, 2025, at 8:45 a.m. CDT (13:45 UTC). It is not a live alert.\n\n**Situation Overview**\nThe University of Alabama Quad in Tuscaloosa is under a Flood Watch (KBMX.FA.A.0003) in effect until Monday evening. It is also directly included in two active Flood Advisories (KBMX.FA.Y.0029 and KBMX.FA.Y.0025) valid until 9:45 a.m. CDT and 11:30 a.m. CDT, respectively. These advisories explicitly mention the University of Alabama Quad and Bryant Denny Stadium as locations expected to experience minor flooding. A previous Flash Flood Warning in the county was cancelled and replaced by an advisory.\n\n**Shelter Information**\nBased on the Homeland Infrastructure Foundation-Level Data (HIFLD) national shelter facility list, there are currently no shelter facilities listed within a 5-kilometer radius of the main campus Quad. Therefore, the listed capacity is null. Importantly, a listed facility is not an open shelter unless local officials officially announce it. At this decision time, no official National Weather Service products or local emergency management announcements confirm any open or activated shelters in this area.\n\n**What You Should Do**\nStudents and residents should stay alert and monitor local media or official emergency management channels for potential shelter openings if evacuations become necessary. Do not attempt to walk or drive through flooded roads—turn around, don't drown. Move to higher ground immediately if you encounter rising waters on or near campus.\n\n**Sources**\n- NWS event_snapshot (Flood Watches and Advisories), issued at 2025-04-06T13:45:00Z\n- HIFLD national shelter facility list, issue time: null"
+}
+```

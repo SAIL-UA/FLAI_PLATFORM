@@ -1,0 +1,59 @@
+{
+ "case_id": "case_21",
+ "stage1": {
+  "place": "Clarke County, Alabama",
+  "decision_time_utc": "2020-02-17T18:00:00Z",
+  "window_end_utc": "2020-02-20T18:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No NWS products were available in this session. I did not have the River Flood Warnings, Flood Statements or River Statements from NWS Mobile (KMOB) for the Tombigbee River near Coffeeville Dam or near Leroy issued at or before 2020-02-17T18:00:00Z. Because of this, I cannot say which product was current, which was replaced, or which was about another gauge.",
+   "No HIFLD Hospitals or HIFLD shelter (National Shelter System) records were available in this session. All facility counts and point-in-polygon results are null.",
+   "The gauge IDs CFVA1 (Tombigbee River at Coffeeville Lock and Dam) and LRYA1 (Tombigbee River near Leroy) come from general knowledge of NWS identifiers, not from a product checked here. Confirm them against the product's H-VTEC line before using them.",
+   "To finish this check: (1) get every KMOB FL.W product for these two points with a VTEC event ending in Feb 2020 that was issued by 18:00Z on Feb 17. (2) For each gauge, keep the latest product issued at or before the decision time and mark earlier ones as replaced. (3) Discard products whose H-VTEC location ID belongs to another gauge. (4) Read stage, flood stage, category, crest, VTEC times and the LAT...LON polygon. (5) Intersect the HIFLD Clarke County hospital and shelter points with the polygons.",
+   "NWS river flood warning text products have no inundation maps. They give a warning polygon and stage-based impact statements, so inundation_extent_in_products is set to false. A warning polygon is not a flood-extent map."
+  ]
+ },
+ "stage4": {
+  "coffeeville": {
+   "gauge_id": "CFVA1",
+   "warning_event_id": null,
+   "selected_product_issued_utc": null,
+   "latest_stage_ft": null,
+   "latest_observation_utc": null,
+   "flood_stage_ft": null,
+   "above_flood_stage_ft": null,
+   "current_category": null,
+   "forecast_category": null,
+   "forecast_crest_ft": null,
+   "forecast_crest_time_encoded_utc": null,
+   "current_flood_warning": null,
+   "warning_end_utc": null
+  },
+  "leroy": {
+   "gauge_id": "LRYA1",
+   "warning_event_id": null,
+   "selected_product_issued_utc": null,
+   "latest_stage_ft": null,
+   "latest_observation_utc": null,
+   "flood_stage_ft": null,
+   "above_flood_stage_ft": null,
+   "current_category": null,
+   "forecast_category": null,
+   "forecast_crest_ft": null,
+   "forecast_crest_time_encoded_utc": null,
+   "current_flood_warning": null,
+   "warning_end_utc": null
+  },
+  "inundation_extent_in_products": false,
+  "hospitals_in_county_count": null,
+  "hospitals_inside_warning_areas": null,
+  "shelters_in_county_count": null,
+  "shelters_inside_warning_areas": null,
+  "hospitals_at_risk_stated": null,
+  "interpretation": "No NWS product says how far the Tombigbee flooding spreads. River flood warnings give gauge stages, forecasts and a warning polygon, not an inundation map, so nothing official answers 'which shelters are in the flooded area.' I did not have the NWS warning texts or the HIFLD facility lists in this session, so I cannot give stages, categories, crests, or which hospitals and shelters fall inside the warning polygons. Those values are left null rather than guessed."
+ }
+}

@@ -1,0 +1,7 @@
+This is a historical replay for 6:15 a.m. CDT on April 6, 2025 (11:15 UTC), not a live alert. The information supplied for this replay lists the NWS and CDC/ATSDR datasets held by FLAI, but does not include the actual NWS warning products or the county-level SVI data.
+
+Because the warning text is unavailable here, I cannot verify whether a Flash Flood Warning covered Marshall County at that time, its event ID, or its scheduled end. I also cannot give a reliable warning duration. The county's limited-English share and count, including their uncertainty, are not stated in the supplied material. SVI 2022 is based on ACS 2018-2022 data, but that period alone does not establish Marshall County's value. No percentage or count should be guessed, and missing information should not be read as zero.
+
+This leaves an important practical question unanswered: how many people in the warned area might need translated alerts. Emergency managers should check the archived NWS products for the decision time and the CDC/ATSDR SVI 2022 county file before using a number for outreach planning. In an actual flood threat, follow official NWS and local emergency-management instructions promptly; use accessible, translated communication where available, and do not wait for a translated message before taking protective action.
+
+Sources: CDC/ATSDR, SVI 2022 (dataset; no issue time). NWS warning products: the available source inventory names the product collection but provides no individual product or issue time to cite.

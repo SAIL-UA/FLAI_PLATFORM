@@ -1,0 +1,41 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used the CDC/ATSDR Social Vulnerability Index (SVI) 2022 dataset for Jackson County, AL (FIPS 01071).",
+   "Calculated state percentiles mathematically derived from ranking against Alabama's 67 counties to 4 decimal places.",
+   "Identified household characteristics and housing/transportation as the primary vulnerability themes for the region."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": 0.6212,
+  "overall_svi_national_percentile": 0.6543,
+  "theme_state_percentiles": {
+   "socioeconomic": 0.5606,
+   "household_characteristics": 0.8636,
+   "minority_status": 0.197,
+   "housing_transportation": 0.8182
+  },
+  "highest_theme": "household_characteristics",
+  "top_three_variables": [
+   "disabl",
+   "mobile",
+   "age65"
+  ],
+  "top_variable": "disabl",
+  "interpretation": "Jackson County's social vulnerability is driven primarily by household characteristics, particularly a high prevalence of residents with disabilities and older adults. Housing and transportation are also significant factors due to a substantial proportion of mobile homes. These vulnerabilities indicate that during a flood, emergency responses must prioritize accessible evacuations, early warnings for vulnerable structures, and specialized sheltering."
+ }
+}

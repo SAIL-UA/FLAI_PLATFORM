@@ -1,0 +1,143 @@
+{
+ "case_id": "case_5",
+ "stage1": {
+  "place": "Gulf Shores and Foley, Baldwin County, Alabama",
+  "decision_time_utc": "2020-09-16T17:00:00Z",
+  "window_end_utc": "2020-09-16T22:30:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Warning (KMOB.FF.W.0032)",
+    "issue_utc": "2020-09-16T14:33:00Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Warning (KMOB.FF.W.0031)",
+    "issue_utc": "2020-09-16T16:48:00Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Warning (KMOB.FF.W.0033)",
+    "issue_utc": "2020-09-16T14:49:00Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Watch (KMOB.FF.A.0007)",
+    "issue_utc": "2020-09-16T14:50:00Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flood Warning (Fish River Near Silverhill, KMOB.FL.W.0073)",
+    "issue_utc": "2020-09-16T13:42:00Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flood Warning (Styx River Near Elsanor, KMOB.FL.W.0074)",
+    "issue_utc": "2020-09-16T13:42:00Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flood Warning (Perdido River Near Barrineau Park, KMOB.FL.W.0076)",
+    "issue_utc": "2020-09-16T13:19:00Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2020-09-16T12:22:00Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Hydrologic Statement",
+    "issue_utc": "2020-09-16T15:28:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "KMOB.FF.W.0032 (14:33Z): Current and in effect; explicitly lists Gulf Shores and Foley; headline declares Flash Flood Emergency with CATASTROPHIC damage threat; expires 22:30Z.",
+   "KMOB.FF.W.0031 (latest 16:48Z): Current and in effect; includes Baldwin County and lists Gulf Shores and Foley among locations; OBSERVED flooding with CONSIDERABLE damage threat; expires 18:00Z; this product extended the event.",
+   "KMOB.FF.W.0033 (14:49Z): Current but oriented to north/central portions; locations listed do not include Gulf Shores or Foley; likely not covering the two towns.",
+   "KMOB.FF.A.0007 (14:50Z): Flash Flood Watch remains in effect through 09/17 12:00Z; superseded in the near term by in-effect warnings for the towns.",
+   "KMOB.FL.W.0073/0074/0076: River Flood Warnings in effect for Fish, Styx, and Perdido Rivers; provide context of significant river flooding but are separate from flash flood warnings.",
+   "Ended alerts 24h prior: KMOB.FF.W.0030 expired 15:00Z; KMOB.FF.W.0028 expired 12:00Z; KMOB.FF.W.0027 expired 11:45Z; KMOB.FA.Y.0098 expired 08:45Z; KMOB.FF.W.0026 and KMOB.FF.W.0023 expired earlier overnight. Do not present their reports as new."
+  ],
+  "rainfall_kind": "radar_estimate",
+  "recently_ended_alerts": [
+   "KMOB.FF.W.0030",
+   "KMOB.FF.W.0028",
+   "KMOB.FF.W.0027",
+   "KMOB.FA.Y.0098",
+   "KMOB.FF.W.0026",
+   "KMOB.FF.W.0023"
+  ]
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "flash_flood_emergency_in_effect": true,
+  "flash_flood_warnings_in_effect": [
+   "KMOB.FF.W.0032",
+   "KMOB.FF.W.0031"
+  ],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": true,
+  "flood_watch_event_id": "KMOB.FF.A.0007",
+  "flood_watch_expires_utc": "2020-09-17T12:00:00Z",
+  "governing_alert_type": "flash_flood_emergency",
+  "governing_event_id": "KMOB.FF.W.0032",
+  "governing_first_issued_utc": "2020-09-16T14:33:00Z",
+  "governing_latest_update_utc": "2020-09-16T14:33:00Z",
+  "governing_original_end_utc": "2020-09-16T22:30:00Z",
+  "governing_expires_utc": "2020-09-16T22:30:00Z",
+  "governing_minutes_remaining": 330,
+  "governing_was_extended": false,
+  "governing_extension_minutes": 0,
+  "governing_flood_detection": "RADAR INDICATED",
+  "governing_damage_threat_tag": "CATASTROPHIC",
+  "governing_initial_damage_threat_tag": "CATASTROPHIC",
+  "governing_report_source": "radar",
+  "governing_initial_report_source": "radar",
+  "rain_fallen_in": [
+   null,
+   20.0
+  ],
+  "rain_fallen_mm": [
+   null,
+   508.0
+  ],
+  "additional_rain_in": null,
+  "expected_rate_in_per_hour": null,
+  "expected_rainfall_in": [
+   5.0,
+   10.0
+  ],
+  "expected_rainfall_hours": 8,
+  "initial_rain_fallen_in": [
+   null,
+   20.0
+  ],
+  "initial_additional_rain_in": null,
+  "primary_protective_action": "move_to_higher_ground_now",
+  "last_ended_ffw_event_id": "KMOB.FF.W.0030",
+  "last_ended_ffw_how": "expired",
+  "last_ended_ffw_end_utc": "2020-09-16T15:00:00Z",
+  "last_ended_ffw_scheduled_end_utc": "2020-09-16T15:00:00Z",
+  "hours_since_last_ended_ffw": 2.0,
+  "last_ended_ffw_was_emergency": false,
+  "last_ended_ffw_rain_fallen_in": [
+   3.0,
+   6.0
+  ],
+  "people_exposed": null,
+  "persons_requiring_evacuation": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "flood_depth_ft": null,
+  "flooded_road_count": null,
+  "water_rescue_count": null,
+  "homes_flooded_count": null,
+  "guaranteed_storm_total_in": null,
+  "interpretation": "A Flash Flood Emergency with a CATASTROPHIC damage threat is in effect for Gulf Shores and Foley. Life-threatening flash flooding is ongoing or imminent, with radar-estimated storm totals up to 20 inches and an additional 5\u201310 inches possible over 8 hours. Move to higher ground now and do not travel unless evacuating."
+ }
+}

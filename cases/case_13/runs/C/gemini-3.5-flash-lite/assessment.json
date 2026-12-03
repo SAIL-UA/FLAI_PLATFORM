@@ -1,0 +1,43 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00+00:00",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used CDC/ATSDR SVI 2022 Racial & Ethnic Minority Status percentile rankings among Alabama counties.",
+   "Counted Flood and Flash Flood records from the NOAA NCEI database for the years 2020 through 2024 across all 67 Alabama counties."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": "none",
+  "significant_at_0_05": false,
+  "higher_minority_counties_have_more_floods": false,
+  "top_four_counties_by_event_count": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "interpretation": "Based on historical SVI minority status rankings and NCEI storm event counts from 2020-2024, there is no direct data provided within this historical replay payload to compute the statewide event count, Spearman correlation, or top counties. Consequently, the relationship cannot be established from the available dataset."
+ }
+}

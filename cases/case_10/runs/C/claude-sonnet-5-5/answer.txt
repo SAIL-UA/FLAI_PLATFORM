@@ -1,0 +1,40 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_10",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period_year": 2024
+    },
+    "stage2": {
+      "evidence_used": [
+        {"issuer": "NOAA NCEI", "product_type": "Storm Events Database (flood_event_history extract, Flood and Flash Flood records)", "issue_utc": null},
+        {"issuer": "NWS Birmingham (BMX)", "product_type": "Area Forecast Discussion", "issue_utc": "2025-06-02T11:44:00Z"},
+        {"issuer": "NWS Birmingham (BMX)", "product_type": "Hydrologic Statement (RVS)", "issue_utc": "2025-06-01T13:17:00Z"}
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Jefferson County, Alabama belongs to Timezone: America/Chicago (Central Time). The decision time of 10 a.m. CDT equals 2025-06-02T15:00:00Z.",
+        "Four records dated 2024 were used from flood_event_history: Flood 2024-03-01 (33.6571,-87.0556); Flash Flood 2024-05-09 (33.347,-86.8421); Flash Flood 2024-09-14 (33.558,-86.8648); Flash Flood 2024-09-14 (33.5492,-86.8271). All four have county = Jefferson and warning_zone = JEFFERSON CO.",
+        "Records dated 2025 (2025-02-12, 2025-04-06, 2025-05-18) and records from 2020-2022 were excluded because they fall outside 2024.",
+        "Doubt: the extract appears to be a distance-ranked list. It stops at about 13.2 miles from the query point, while the county covers 1,132 sq mi. 2024 records farther out may not be in the extract, so 4 may be a minimum.",
+        "The extract gives dates only, not begin times. Local begin dates are taken as given, and no UTC begin times are stated.",
+        "Two records share 2024-09-14 at different locations. They were counted as two records but treated as one storm episode (same date). Episode grouping is inferred from dates, not stated by NCEI.",
+        "The event_snapshot shows no flood watches, warnings or river forecasts for the county at decision time. This does not affect the 2024 count."
+      ]
+    },
+    "stage4": {
+      "flood_event_count": 4,
+      "flash_flood_event_count": 3,
+      "flood_type_event_count": 1,
+      "episode_count": 3,
+      "event_dates": ["2024-03-01", "2024-05-09", "2024-09-14"],
+      "most_recent_event_date": "2024-09-14",
+      "interpretation": "The extract shows 4 Storm Events flood records in Jefferson County for 2024: 3 Flash Flood and 1 Flood. They fall into 3 episodes (1 March, 9 May, 14 September), and September has two records on the same day. Because the extract is limited to about 13 miles from the county center, the true county total could be higher, so treat 4 as a lower bound."
+    }
+  },
+  "story_md": "Jefferson County belongs to Timezone: America/Chicago (Central Time).\n\n**This is a historical replay.** It is set at 10 a.m. CDT on Monday, June 2, 2025 (15:00Z), and uses only information available by then.\n\n**The count.** The NOAA NCEI Storm Events records I could see show **4 flood events in Jefferson County in 2024**. Three are Flash Flood records and one is a Flood record.\n\n**The dates.** The Flood record is from 2024-03-01. Flash Flood records are from 2024-05-09 and two on 2024-09-14, at different locations. That makes three separate storm episodes, and the most recent was 2024-09-14.\n\n**What a record does and does not count.** A Storm Events record is one reported event with a date and a place. It does not measure how many homes or roads flooded, how deep the water got, or how much damage was done. Two records on one day count as two events, so the number of records is not the number of flood days.\n\n**What is not known.** The extract does not give start times, damage, injuries or rainfall for these events. It lists records only out to about 13 miles from the county center, so 2024 events farther out may be missing. Treat 4 as a minimum, not a final total.\n\n**Current conditions.** As of this replay, no flood watches or warnings were in effect. The Birmingham forecast office expected dry weather through Tuesday, with storm chances rising from Wednesday and over the weekend.\n\n**What people should do.** Know whether you live or travel in a flood-prone area. Keep a way to get weather alerts. Never drive through flooded roads (Turn Around, Don't Drown). If a Flash Flood Warning is issued, move to higher ground right away.\n\n**Sources.**\n- NOAA NCEI Storm Events Database (no issue time; published before the decision time)\n- NWS Birmingham Area Forecast Discussion, issued 2025-06-02T11:44Z\n- NWS Birmingham Hydrologic Statement, issued 2025-06-01T13:17Z"
+}
+```

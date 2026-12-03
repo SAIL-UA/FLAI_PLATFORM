@@ -1,0 +1,49 @@
+191 
+WGUS84 KBMX 062343
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+643 PM CDT Wed Oct 6 2021
+
+ALC073-070245-
+/O.NEW.KBMX.FA.Y.0191.211006T2343Z-211007T0245Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Jefferson AL-
+643 PM CDT Wed Oct 6 2021
+
+The National Weather Service in Birmingham has issued a
+
+* Urban and Small Stream Flood Advisory for...
+  Northeastern Jefferson County in central Alabama...
+
+* Until 945 PM CDT.
+
+* At 643 PM CDT, emergency management reported heavy rain in the 
+  advisory area due to thunderstorms. This will cause urban and 
+  small stream flooding. Between 1 and 3 inches of rain have fallen.
+
+* Some locations that will experience flooding include...
+  Birmingham, Homewood, Mountain Brook, Trussville, Gardendale, 
+  Irondale, Fultondale, Center Point, Clay, Pinson, Tarrant, 
+  Warrior, Kimberly, Morris, Brookside, Trafford, County Line, 
+  Ketona Lakes, Birmingham Airport and Kingston.
+
+Additional rainfall amounts of 1 to 2 inches are expected over the 
+area. This additional rain will result in minor flooding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+&&
+
+LAT...LON 3383 8691 3384 8688 3384 8676 3376 8664
+      3364 8659 3345 8680 3356 8692
+
+$$
+
+17/KLAWS

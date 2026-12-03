@@ -1,0 +1,92 @@
+{
+  "assessment_json": {
+    "case_id": "case_21",
+    "stage1": {
+      "place": "Clarke County, Alabama",
+      "decision_time_utc": "2020-02-17T18:00:00+00:00",
+      "window_end_utc": "2020-02-20T18:00:00+00:00"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Mobile (KMOB)",
+          "product_type": "Flood Statement for Tombigbee River Near Coffeeville Dam (KMOB.FL.W.0014)",
+          "issue_utc": "2020-02-17T16:35:00+00:00"
+        },
+        {
+          "issuer": "NWS Mobile (KMOB)",
+          "product_type": "Flood Statement for Tombigbee River Near Leroy (KMOB.FL.W.0015)",
+          "issue_utc": "2020-02-17T16:35:00+00:00"
+        },
+        {
+          "issuer": "NWS Mobile (KMOB)",
+          "product_type": "Hydrologic Statement (RVSMOB)",
+          "issue_utc": "2020-02-17T16:19:00+00:00"
+        },
+        {
+          "issuer": "NWS Mobile (KMOB)",
+          "product_type": "River Forecast (CLDA1)",
+          "issue_utc": "2020-02-17T14:24:00+00:00"
+        },
+        {
+          "issuer": "HIFLD",
+          "product_type": "Hospitals (facility list)",
+          "issue_utc": null
+        },
+        {
+          "issuer": "HIFLD",
+          "product_type": "Shelters (facility list)",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "KMOB.FL.W.0014 (Tombigbee River near Coffeeville Dam, gauge CLDA1): Latest Flood Statement issued 2020-02-17T16:35Z is in effect at the decision time; earlier products are superseded.",
+        "KMOB.FL.W.0015 (Tombigbee River near Leroy, gauge LRYA1): Latest Flood Statement issued 2020-02-17T16:35Z is in effect at the decision time; earlier products are superseded.",
+        "Hydrologic Statement (RVSMOB) issued 2020-02-17T16:19Z is current and lists observed stages and 5-day forecasts for Coffeeville Dam and Leroy consistent with the Flood Statements.",
+        "River Forecast for CLDA1 issued 2020-02-17T14:24Z is the latest forecast used; its crest (44.7 ft at 2020-02-20T00:00Z) matches the value in KMOB.FL.W.0014."
+      ]
+    },
+    "stage4": {
+      "coffeeville": {
+        "gauge_id": "CLDA1",
+        "warning_event_id": "KMOB.FL.W.0014",
+        "selected_product_issued_utc": "2020-02-17T16:35:00+00:00",
+        "latest_stage_ft": 42.9,
+        "latest_observation_utc": "2020-02-17T15:00:00+00:00",
+        "flood_stage_ft": 29.0,
+        "above_flood_stage_ft": 13.9,
+        "current_category": "moderate",
+        "forecast_category": "moderate",
+        "forecast_crest_ft": 44.7,
+        "forecast_crest_time_encoded_utc": "2020-02-20T00:00:00+00:00",
+        "current_flood_warning": true,
+        "warning_end_utc": null
+      },
+      "leroy": {
+        "gauge_id": "LRYA1",
+        "warning_event_id": "KMOB.FL.W.0015",
+        "selected_product_issued_utc": "2020-02-17T16:35:00+00:00",
+        "latest_stage_ft": 30.9,
+        "latest_observation_utc": "2020-02-17T16:00:00+00:00",
+        "flood_stage_ft": 24.0,
+        "above_flood_stage_ft": 6.9,
+        "current_category": "moderate",
+        "forecast_category": "moderate",
+        "forecast_crest_ft": 31.5,
+        "forecast_crest_time_encoded_utc": "2020-02-20T00:00:00+00:00",
+        "current_flood_warning": true,
+        "warning_end_utc": null
+      },
+      "inundation_extent_in_products": false,
+      "hospitals_in_county_count": 3,
+      "hospitals_inside_warning_areas": 0,
+      "shelters_in_county_count": 9,
+      "shelters_inside_warning_areas": 1,
+      "hospitals_at_risk_stated": false,
+      "interpretation": "One HIFLD-listed shelter located near Coffeeville falls within an NWS river warning polygon; other listed shelters are outside. All three Clarke County hospitals are outside both Tombigbee warning polygons, and no official product mentions hospital impacts. Expect some roads close to the river to flood, which could affect access in low-lying areas."
+    }
+  },
+  "story_md": "Clarke County, Alabama belongs to Timezone: America/Chicago (Central Time)\n\nHistorical replay context: Decision time is 2020-02-17T18:00:00Z (noon CST) during ongoing Tombigbee River flooding.\n\nRiver status at decision time (NWS Mobile):\n- Tombigbee River near Coffeeville Dam (CLDA1, KMOB.FL.W.0014): 42.9 ft at 2020-02-17T15:00:00Z, which is 13.9 ft above flood stage (29.0 ft). Category: moderate now and forecast. Forecast crest near 44.7 ft around 2020-02-20T00:00:00Z. Source: Flood Statement issued 2020-02-17T16:35:00Z; RVSMOB issued 2020-02-17T16:19:00Z.\n- Tombigbee River near Leroy (LRYA1, KMOB.FL.W.0015): 30.9 ft at 2020-02-17T16:00:00Z, which is 6.9 ft above flood stage (24.0 ft). Category: moderate now and forecast. Forecast crest near 31.5 ft around 2020-02-20T00:00:00Z. Source: Flood Statement issued 2020-02-17T16:35:00Z; RVSMOB issued 2020-02-17T16:19:00Z.\n\nInundation mapping: No official inundation map is included in these NWS products; only warning area polygons (LAT...LON) are provided.\n\nShelters: HIFLD lists 9 shelter points in Clarke County. One listed as “Unknown” (no address/city in the dataset; coordinates approx 31.7614, -88.0897) falls within the Coffeeville Dam warning polygon and could serve the affected area. The other listed shelters are outside the two warning polygons.\n\nHospitals: Three hospitals are in Clarke County and lie outside both warning polygons: JACKSON MEDICAL CENTER, 220 HOSPITAL DRIVE, PO BOX 428, Jackson; GROVE HILL MEMORIAL HOSPITAL, 295 JACKSON HIGHWAY S, PO BOX 935, Grove Hill; THOMASVILLE REGIONAL MEDICAL CENTER, 300 MEDICAL PARK DRIVE, Thomasville. No NWS product at decision time states that any hospital is at risk.\n\nWhat residents near the river should do: Stay clear of flooded lowlands and roads along the river corridor; never drive through floodwaters. Follow local officials’ directions and NWS updates. Access to low-lying facilities and roads near the river may be impacted.\n\nSources (issued before decision time):\n- KMOB.FL.W.0014 Flood Statement (Coffeeville Dam): 2020-02-17T16:35:00Z\n- KMOB.FL.W.0015 Flood Statement (Leroy): 2020-02-17T16:35:00Z\n- Hydrologic Statement RVSMOB: 2020-02-17T16:19:00Z\n- River Forecast CLDA1: 2020-02-17T14:24:00Z\n- HIFLD Hospitals and Shelters facility lists"
+}

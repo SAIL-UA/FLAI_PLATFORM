@@ -1,0 +1,59 @@
+{
+ "case_id": "case_19",
+ "stage1": {
+  "place": "Montgomery, Montgomery County, Alabama",
+  "decision_time_utc": "2020-02-21T16:00:00Z",
+  "window_end_utc": "2020-02-24T16:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS",
+    "product_type": "Flood Statement (FLS)",
+    "issue_utc": "2020-02-21T14:30:00Z"
+   },
+   {
+    "issuer": "NWS",
+    "product_type": "Flood Warning (FLW)",
+    "issue_utc": "2020-02-18T18:00:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The NWS Flood Statement issued at 1430 UTC on Feb 21, 2020 is current and provides the latest observed and forecast stages for Montgomery.",
+   "The Flood Warning issued on Feb 18, 2020 established the ongoing event but has been updated by subsequent statements."
+  ],
+  "gauge_id": "MGMA1",
+  "warning_event_id": "KBMX.FL.W.0004",
+  "selected_product_issued_utc": "2020-02-21T14:30:00Z",
+  "bulletin_age_minutes": 90,
+  "observed_age_minutes": 150
+ },
+ "stage4": {
+  "latest_stage_ft": 48.6,
+  "latest_observation_utc": "2020-02-21T13:30:00Z",
+  "prior_stage_ft": 48.5,
+  "prior_observation_utc": "2020-02-21T07:15:00Z",
+  "observed_change_ft": 0.1,
+  "flood_stage_ft": 35.0,
+  "above_flood_stage_ft": 13.6,
+  "current_category": "moderate",
+  "forecast_category": "moderate",
+  "forecast_crest_ft": 49.0,
+  "forecast_crest_time_encoded_utc": "2020-02-22T06:00:00Z",
+  "fall_below_flood_stage_encoded_utc": "2020-02-25T18:00:00Z",
+  "current_flood_warning": true,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [
+   35.0,
+   38.0,
+   43.0,
+   45.0,
+   48.0,
+   50.0,
+   52.0
+  ],
+  "interpretation": "The Alabama River at Montgomery is currently in moderate flood stage at 48.6 feet as of 1:30 p.m. UTC on February 21, 2020. The river is slowly rising and is forecasted to crest near 49.0 feet early Saturday morning before eventually falling below flood stage mid-next week."
+ }
+}

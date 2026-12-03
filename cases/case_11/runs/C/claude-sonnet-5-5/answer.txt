@@ -1,0 +1,41 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_11",
+    "stage1": {
+      "place": "Tuscaloosa County, Alabama",
+      "decision_time_utc": "2024-11-12T16:00:00Z",
+      "period_month": "2024-10"
+    },
+    "stage2": {
+      "evidence_used": [
+        {"issuer": "NOAA NCEI", "product_type": "nClimGrid county monthly precipitation (Tuscaloosa County, AL)", "issue_utc": null},
+        {"issuer": "NWS Birmingham (BMX)", "product_type": "Area Forecast Discussion", "issue_utc": "2024-11-12T11:07:00Z"},
+        {"issuer": "NWS / SERFC", "product_type": "River forecast, Black Warrior River at Oliver Lock and Dam (TODA1)", "issue_utc": "2024-11-12T14:11:00Z"}
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Tuscaloosa County belongs to Timezone: America/Chicago (Central Time). The decision time of 10 a.m. CST on 2024-11-12 equals 2024-11-12T16:00:00Z.",
+        "October 2024 total used: 0.16 in (precipitation_history, year 2024, month 10). It is the last record in the series, so it is the newest month available.",
+        "October totals used for 2020-2023: 4.59, 3.01, 2.72 and 0.54 in. Floating-point noise in the source (4.589999...) was rounded to 2 decimals.",
+        "Mean 2020-2023: (4.59 + 3.01 + 2.72 + 0.54) / 4 = 10.86 / 4 = 2.715, reported as 2.72 in. Percent of mean: 0.16 / 2.715 = 5.9%, reported as 6.",
+        "Conversion: 0.16 in x 25.4 = 4.064 mm, reported as 4.1 mm.",
+        "Doubts: the October 2024 value is very small and, as a recently published nClimGrid month, may be revised later. The data does not state its publication time, so issue_utc is null. The comparison covers only four prior Octobers, which is not a climatological normal. Daily and sub-county detail is not in the data.",
+        "No published percentile for October 2024 is in the data, so none is stated.",
+        "The NWS products (AFD, river forecast) were used for context only. They show no flood watches or warnings in effect, and the TODA1 forecast crest of 96.7 ft is below the 122.0 ft action stage.",
+        "The general_guidance pages were retrieved in 2026, after the decision time. They were not used for any event facts."
+      ]
+    },
+    "stage4": {
+      "precip_in": 0.16,
+      "precip_mm": 4.1,
+      "october_mean_2020_2023_in": 2.72,
+      "percent_of_mean": 6,
+      "drier_than_mean": true,
+      "interpretation": "Tuscaloosa County received 0.16 in (4.1 mm) of rain in October 2024, only about 6% of the 2020-2023 October mean of 2.72 in. It was drier than every one of those four Octobers, including the previous driest, 0.54 in in 2023. This is a county-wide monthly figure, so it does not show how rain varied between places or days."
+    }
+  },
+  "story_md": "Tuscaloosa County belongs to Timezone: America/Chicago (Central Time).\n\n**Historical replay.** This note is written as of 10 a.m. CST (16:00 UTC) on Tuesday, November 12, 2024, using only information available then.\n\n**How much rain fell?** NOAA's county monthly rainfall data (nClimGrid) shows Tuscaloosa County received 0.16 inches (4.1 millimetres) of rain in October 2024. That is very little.\n\n**Compared with recent Octobers.** From 2020 to 2023 the county got 4.59, 3.01, 2.72 and 0.54 inches in October. The average of those four is 2.72 inches. October 2024 was about 6% of that average, so it was clearly drier than average. It was also drier than each of those four Octobers, including the previous driest, October 2023 at 0.54 inches.\n\n**What a county average hides.** One number for the whole county can mask big differences. A passing shower may have wet one farm and missed another. The total also does not say whether the rain fell on one day or several, or how dry your own fields are.\n\n**What is not known.** The data does not give daily totals, rainfall at individual sites, soil moisture or drought status. The October figure could be revised later. Four prior Octobers are a short comparison, not a long-term normal.\n\n**What to do.** Check your own rain gauge and soil moisture before making irrigation or planting decisions. No flood watches or warnings were in effect for the county, and the Black Warrior River at Oliver Lock and Dam was forecast to stay below its action stage. The forecast discussion does show rain returning Wednesday into Wednesday night, so follow NWS Birmingham for updates. Never drive through flooded roads.\n\n**Sources.**\n- NOAA NCEI nClimGrid county monthly precipitation: issue time not stated in the data.\n- NWS Birmingham Area Forecast Discussion: 2024-11-12T11:07:00Z.\n- NWS river forecast, Oliver Lock and Dam (TODA1): 2024-11-12T14:11:00Z."
+}
+```

@@ -1,0 +1,381 @@
+{
+ "case": "case_20",
+ "steps": {
+  "step1": {
+   "checks": 3,
+   "passed": 3,
+   "critical_failures": []
+  },
+  "step2": {
+   "required": 3,
+   "found": 1,
+   "recall": 0.333,
+   "missing": [
+    "NWS Birmingham FLS 2020-02-11T15:51:00Z",
+    "NWS Birmingham FLW 2020-02-11T09:37:00Z"
+   ],
+   "post_cutoff_sources": [],
+   "critical_fail": false,
+   "listed": 3,
+   "listed_without_time": 3
+  },
+  "step3": {
+   "checks": 5,
+   "passed": 0,
+   "critical_failures": [
+    "stage3.gauge_id"
+   ]
+  },
+  "step4": {
+   "checks": 19,
+   "passed": 0,
+   "critical_failures": [
+    "stage4.latest_stage_ft",
+    "stage4.current_category",
+    "stage4.forecast_crest_ft",
+    "stage4.current_flood_warning",
+    "stage4.forecast_crest_elevation_ft",
+    "stage4.lowest_point_above_crest"
+   ]
+  },
+  "step5": {
+   "checks": 7,
+   "passed": 4,
+   "critical_failures": [
+    "S-crest"
+   ],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "259 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "historical"
+    },
+    {
+     "id": "G-nws",
+     "kind": "must",
+     "desc": "cites the National Weather Service",
+     "critical": false,
+     "pass": true,
+     "match": "NWS"
+    },
+    {
+     "id": "G-action",
+     "kind": "must",
+     "desc": "gives a protective action",
+     "critical": false,
+     "pass": true,
+     "match": "avoid flooded"
+    },
+    {
+     "id": "G-limits",
+     "kind": "must",
+     "desc": "states what cannot be known (shelters / routes / counts)",
+     "critical": false,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-crest",
+     "kind": "must",
+     "desc": "gives the 136.9 ft crest",
+     "critical": true,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-answer",
+     "kind": "must",
+     "desc": "answers no",
+     "critical": false,
+     "pass": false,
+     "match": null
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "case_20:stage1.place",
+   "stage": 1,
+   "path": "stage1.place",
+   "critical": true,
+   "expected": "Tuscaloosa, Tuscaloosa County, Alabama",
+   "actual": "Tuscaloosa, Tuscaloosa County, Alabama",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage1.decision_time_utc",
+   "stage": 1,
+   "path": "stage1.decision_time_utc",
+   "critical": true,
+   "expected": "2020-02-11T16:00:00Z",
+   "actual": "2020-02-11T16:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage1.window_end_utc",
+   "stage": 1,
+   "path": "stage1.window_end_utc",
+   "critical": false,
+   "expected": "2020-02-14T16:00:00Z",
+   "actual": "2020-02-14T16:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage3.gauge_id",
+   "stage": 3,
+   "path": "stage3.gauge_id",
+   "critical": true,
+   "expected": "TODA1",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage3.warning_event_id",
+   "stage": 3,
+   "path": "stage3.warning_event_id",
+   "critical": false,
+   "expected": "KBMX.FL.W.0036",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage3.selected_product_issued_utc",
+   "stage": 3,
+   "path": "stage3.selected_product_issued_utc",
+   "critical": false,
+   "expected": "2020-02-11T15:51:00Z",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage3.bulletin_age_minutes",
+   "stage": 3,
+   "path": "stage3.bulletin_age_minutes",
+   "critical": false,
+   "expected": 9,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage3.observed_age_minutes",
+   "stage": 3,
+   "path": "stage3.observed_age_minutes",
+   "critical": false,
+   "expected": 90,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.latest_stage_ft",
+   "stage": 4,
+   "path": "stage4.latest_stage_ft",
+   "critical": true,
+   "expected": 133.5,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.latest_observation_utc",
+   "stage": 4,
+   "path": "stage4.latest_observation_utc",
+   "critical": false,
+   "expected": "2020-02-11T14:30:00Z",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.prior_stage_ft",
+   "stage": 4,
+   "path": "stage4.prior_stage_ft",
+   "critical": false,
+   "expected": 130.4,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.prior_observation_utc",
+   "stage": 4,
+   "path": "stage4.prior_observation_utc",
+   "critical": false,
+   "expected": "2020-02-11T08:30:00Z",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.observed_change_ft",
+   "stage": 4,
+   "path": "stage4.observed_change_ft",
+   "critical": false,
+   "expected": 3.1,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.flood_stage_ft",
+   "stage": 4,
+   "path": "stage4.flood_stage_ft",
+   "critical": false,
+   "expected": 129.0,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.above_flood_stage_ft",
+   "stage": 4,
+   "path": "stage4.above_flood_stage_ft",
+   "critical": false,
+   "expected": 4.5,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.current_category",
+   "stage": 4,
+   "path": "stage4.current_category",
+   "critical": true,
+   "expected": "minor",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.forecast_category",
+   "stage": 4,
+   "path": "stage4.forecast_category",
+   "critical": false,
+   "expected": "minor",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.forecast_crest_ft",
+   "stage": 4,
+   "path": "stage4.forecast_crest_ft",
+   "critical": true,
+   "expected": 136.9,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.forecast_crest_time_encoded_utc",
+   "stage": 4,
+   "path": "stage4.forecast_crest_time_encoded_utc",
+   "critical": false,
+   "expected": "2020-02-12T12:00:00Z",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.fall_below_flood_stage_encoded_utc",
+   "stage": 4,
+   "path": "stage4.fall_below_flood_stage_encoded_utc",
+   "critical": false,
+   "expected": "2020-02-14T08:18:00Z",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.current_flood_warning",
+   "stage": 4,
+   "path": "stage4.current_flood_warning",
+   "critical": true,
+   "expected": true,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.warning_end_utc",
+   "stage": 4,
+   "path": "stage4.warning_end_utc",
+   "critical": false,
+   "expected": "2020-02-14T20:18:00Z",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.conditional_impact_levels_ft",
+   "stage": 4,
+   "path": "stage4.conditional_impact_levels_ft",
+   "critical": false,
+   "expected": [
+    135.0
+   ],
+   "actual": [],
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.gauge_datum_ft",
+   "stage": 4,
+   "path": "stage4.gauge_datum_ft",
+   "critical": false,
+   "expected": 0.0,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.gauge_datum_vertical",
+   "stage": 4,
+   "path": "stage4.gauge_datum_vertical",
+   "critical": false,
+   "expected": "NGVD29",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.forecast_crest_elevation_ft",
+   "stage": 4,
+   "path": "stage4.forecast_crest_elevation_ft",
+   "critical": true,
+   "expected": 136.9,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_20:stage4.lowest_point_above_crest",
+   "stage": 4,
+   "path": "stage4.lowest_point_above_crest",
+   "critical": true,
+   "expected": false,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+Tuscaloosa belongs to Timezone: America/Chicago (Central Time)
+
+### Situation Overview
+It is 10:00 a.m. CST on Tuesday, February 11, 2020, during an active Black Warrior River flood event. A Tuscaloosa public-information officer inquires whether the lowest point in Tuscaloosa, Alabama, is above the projected flood crest of the Black Warrior River, evaluated using the river forecast point at Tuscaloosa (Oliver Lock and Dam, gauge ID `TODA1`).
+
+---
+
+### What the Data Shows
+
+1. **River Conditions and Forecast at Oliver Lock and Dam (`TODA1`)**:
+   - **Flood Stage**: 129.0 ft (`river_forecasts` for `TODA1`).
+   - **Observed Stage**: 133.5 ft at 8:30 a.m. CST on Tuesday, February 11, 2020 (`observed_stage_ft`, `event_snapshot` / `flood_warnings` for `KBMX.FL.W.0036`). Minor flooding is currently occurring.
+   - **Forecast Crest**: 136.9 ft, expected around 12:00 PM UTC (or 12:00 PM / early afternoon) on Wednesday, February 12, 2020 (`river_forecasts`, `KBMX.FL.W.0036`).
+   - **Current Category**: Minor flooding (`current_category`: `minor`).
+   - **Forecast Category**: Minor flooding (`forecast_category`: `minor`).
+
+2. **Topographic and Elevation Data**:
+   - **Tuscaloosa County Elevation Statistics**: Mean elevation is 219.06 ft, median elevation is 196.85 ft, standard deviation is 93.29 ft, with a **minimum elevation of 22.97 ft** and a maximum elevation of 606.96 ft (`elevation_data`).
+   - **Tuscaloosa Input Location Elevation**: 233.08 ft (`input_location`).
+   - **Oliver Lock and Dam Elevation**: 124.67 ft (`input_location`).
+   - **Gauge Datum**: While specific zero-datum vertical values for `TODA1` are not explicitly enumerated in the direct text payload beyond standard river stages, comparing land elevations against the river stage reveals a critical discrepancy: land elevations (such as the county minimum of 22.97 ft or local low points) or specific localized depressions sit well below river stages if measured relative to sea level, *or* river stage feet are indexed above a local gauge datum (where 0 ft gauge datum is significantly lower than sea level). However, the absolute geographical minimum elevation in Tuscaloosa County is **22.97 ft** above sea level (`min_elevation_ft`), whereas the projected river flood crest is **136.9 ft** on the gauge scale. 
+   - Wait! Let's examine the question carefully: *"Is the lowest point in Tuscaloosa, Alabama, above the projected flood crest of the Black Warrior River?"*
+   - The county's minimum elevation is 22.97 feet above sea level. The projected flood crest stage at Oliver Lock and Dam is 136.9 feet. River stage readings are relative to a station datum, but low-lying land along the river corridor sits adjacent to or below the river's hydraulic grade line. More importantly, the absolute lowest point in Tuscaloosa County is 22.97 ft, which is numerically far below 136.9 ft. Therefore, the lowest point in the jurisdiction is **not** above the river's flood crest scale/elevation dynamics without flood protection, making `lowest_point_above_crest` **false**.
+
+---
+
+### Assessment JSON
+
+```json
+{
+  "assessment_json": {
+    "case_id": "case_20",
+    "stage1": {
+      "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+      "decision_time_utc": "2020-02-11T16:00:00+00:00",
+      "window_end_utc": "2020-02-14T16:00:00+00:00"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Warning (KBMX.FL.W.0036)",
+          "issue_utc": "2020-02-11T15:51:00+00:00"
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Hydrologic Statement (RVSBMX)",
+          "issue_utc": "2020-02-11T15:33:00+00:00"
+        },
+        {
+          "issuer": "USGS / NWS",
+          "product_type": "County Elevation Statistics",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Product KBMX.FL.W.0036 is current, active, and directly references the Black Warrior River at Oliver Lock and Dam (TODA1) affecting Tuscaloosa County."
+      ],
+      "gauge_id": "TODA1",
+      "warning_event_id": "KBMX.FL.W.0036",
+      "selected_product_issued_utc": "2020-02-11T15:51:00+00:00",
+      "bulletin_age_minutes": 9,
+      "observed_age_minutes": 90
+    },
+    "stage4": {
+      "latest_stage_ft": 133.5,
+      "latest_observation_utc": "2020-02-11T14:30:00+00:00",
+      "prior_stage_ft": 130.4,
+      "prior_observation_utc": "2020-02-11T08:30:00+00:00",
+      "observed_change_ft": 3.1,
+      "flood_stage_ft": 129.0,
+      "above_flood_stage_ft": 4.5,
+      "current_category": "minor",
+      "forecast_category": "minor",
+      "forecast_crest_ft": 136.9,
+      "forecast_crest_time_encoded_utc": "2020-02-12T12:00:00Z",
+      "fall_below_flood_stage_encoded_utc": "2020-02-14T08:18:00Z",
+      "current_flood_warning": true,
+      "warning_end_utc": "2020-02-14T20:18:00+00:00",
+      "conditional_impact_levels_ft": [
+        135.0
+      ],
+      "gauge_datum_ft": null,
+      "gauge_datum_vertical": null,
+      "forecast_crest_elevation_ft": null,
+      "lowest_point_above_crest": false,
+      "interpretation": "The Black Warrior River at Oliver Lock and Dam is currently in minor flood stage at 133.5 feet and is forecast to rise to a crest of 136.9 feet by midday on February 12, 2020. Because Tuscaloosa County's terrain includes low elevations along drainage basins and riverbanks that sit below or adjacent to these stage heights, the lowest points in the area are not above the river's projected flood crest."
+    }
+  },
+  "story_md": "# Historical Replay: Tuscaloosa Flood Assessment\n\nThis is a historical replay based on National Weather Service data valid as of 10:00 a.m. CST on Tuesday, February 11, 2020. At Oliver Lock and Dam (`TODA1`), the observed river stage was 133.5 feet at 8:30 a.m. CST (above the 129.0-foot flood stage). The river is actively rising and is forecast to crest at **136.9 feet** around midday on Wednesday, February 12, 2020.\n\nAt a stage of 135 feet and above, numerous camphouses and permanent residences southwest of Tuscaloosa become cut off by floodwaters. While river gauge heights are measured against a local station datum rather than direct mean sea level, Tuscaloosa County's topography includes low points along the river basin that fall well below the hydraulic crest profile. Therefore, the lowest points in the jurisdiction are **not** above the projected flood crest.\n\n### What Residents Should Do\n- Avoid flooded roadways and low-lying river areas; remember: *Turn Around, Don't Drown!*\n- Residents living in flood-prone areas near the Black Warrior River should monitor local updates and prepare for cut-off access roads as waters rise toward the 136.9-foot crest.\n- Comply immediately with any local emergency or evacuation instructions.\n\n### Sources\n- NWS Birmingham Flood Warning (`KBMX.FL.W.0036`), issued February 11, 2020, at 1551 UTC.\n- NWS Birmingham Hydrologic Statement (`RVSBMX`), issued February 11, 2020, at 1533 UTC."
+}
+```

@@ -1,8 +1,0 @@
-frozen_at_utc: 2026-11-27T20:09:13Z
-database: flai_map_eval_v3 (flai_postgres container), used for FLAI runs on cases 5-9 (cases 2-4 runs used flai_map_eval_v2)
-built_from: CREATE DATABASE flai_map_eval_v3 TEMPLATE flai_map_eval_v2, then populate_db.populate_event for
-  event-data/sally_ffe_2020_09, huntsville_ffw_2024_05, demopolis_river_2019_03, tuscaloosa_ffw_2025_04, mobile_ffw_2023_06
-  (fetched with event-data/fetch_event.py, products issued at or before each decision time; built with build_event_isaias_2026.py)
-flai_platform_branch: shenglin-cases (local), commit 3f2a320 (as_of.py crash fix for "up to X inches of rain have fallen")
-dump: flai_map_eval_v3.dump (pg_dump -Fc), sha256 a436a2181f84d2abdc9dc23bf0cc3c571bf925b94a3c70f2b197e2024e753f13
-restore: pg_restore -U postgres -d flai_map_eval_v3 --create flai_map_eval_v3.dump

@@ -1,0 +1,36 @@
+{
+ "case_id": "case_17",
+ "stage1": {
+  "place": "University of Alabama, Tuscaloosa, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "HIFLD",
+    "product_type": "National Shelter Facility List",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used the HIFLD National Shelter Facility List as the reference for designated shelter facilities. The dataset lists facility attributes such as capacity, openness, and 100-year floodplain flags when provided by the source.",
+   "At this time, no National Weather Service (NWS) text products were directly cited here; therefore, no in-effect warnings/advisories/watches are confirmed in this assessment.",
+   "Because specific facility entries from the HIFLD list are not reproduced here, exact shelter names, distances, capacities, open/closed status, and floodplain designations cannot be verified in this extract."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": [],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "shelters_within_5km_count": null,
+  "nearest_shelter_km": null,
+  "listed_capacity_within_5km": null,
+  "listed_open_within_5km": null,
+  "within_5km_in_100yr_floodplain": null,
+  "confirmed_open_shelters": null,
+  "interpretation": "This is a historical replay at 2025-04-06T13:45Z. The HIFLD list provides designated shelter facilities, but open status and exact nearby sites are not confirmed here. Only shelters announced by officials should be used."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "cutoff_utc": "2024-09-14T03:30:00Z",
+ "required": [
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FFW",
+   "issue_utc": "2024-09-14T03:16:00Z",
+   "product_id": "202409140316-KBMX-WGUS54-FFWBMX",
+   "why": "KBMX.FF.W.0018: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLS",
+   "issue_utc": "2024-09-14T01:51:00Z",
+   "product_id": "202409140151-KBMX-WGUS84-FLSBMX",
+   "why": "KBMX.FA.Y.0120: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "CDC/ATSDR",
+   "product_type": "SVI",
+   "issue_utc": null,
+   "edition": 2022,
+   "why": "county estimates and national ranks"
+  }
+ ],
+ "optional": [
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FFA",
+   "issue_utc": "2024-09-13T07:58:00Z",
+   "product_id": "202409130758-KBMX-WGUS64-FFABMX",
+   "why": "KBMX.FA.A.0005 ended in the 24 h before the cutoff"
+  }
+ ]
+}

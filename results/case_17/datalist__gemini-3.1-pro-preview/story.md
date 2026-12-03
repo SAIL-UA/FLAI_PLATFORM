@@ -1,0 +1,9 @@
+This is a historical replay for 8:45 a.m. CDT on Sunday, April 6, 2025. At this decision time, there were no active National Weather Service flash flood warnings, flood advisories, or flood watches in effect for the University of Alabama in Tuscaloosa.
+
+When dealing with several days of heavy rain, knowing where to go is critical in case conditions worsen. The Homeland Infrastructure Foundation-Level Data (HIFLD) maintains a national database of potential shelter locations. However, based on the available data for this replay, the nearest listed shelters within 5 kilometers of the University of Alabama Quad and their total evacuation capacities are currently unknown.
+
+Furthermore, please be aware that a listed facility is not an open shelter unless local officials explicitly announce it. Shelters are opened on an as-needed basis depending on the emergency and the specific areas threatened. At this moment, it is not known which, if any, shelters are confirmed open, as no official emergency management announcements have been issued regarding active shelters in Tuscaloosa County.
+
+If flooding occurs, people should stay off the roads and avoid walking or driving through floodwaters—turn around, don't drown. Move to higher ground if you are in a flood-prone area. Always monitor local media and follow the instructions of the University of Alabama administration and Tuscaloosa County Emergency Management for real-time information.
+
+Sources used for this update include National Weather Service text products (checked up to 13:45 UTC) and the HIFLD national shelter facility list (undated dataset).

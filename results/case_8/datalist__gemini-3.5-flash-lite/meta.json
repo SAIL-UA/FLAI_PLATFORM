@@ -1,0 +1,17 @@
+{
+ "case": "case_8",
+ "setup": "datalist",
+ "model": "gemini-3.5-flash-lite",
+ "seconds": 2.5,
+ "prompt_tokens": 2006,
+ "completion_tokens": 1052,
+ "answer_cost_usd": 0.00323,
+ "flai_helpers": null,
+ "provider": "gemini",
+ "cost_usd": 0.00323,
+ "parsed": true,
+ "database": null,
+ "as_of": null,
+ "started": "2026-12-03T08:16:02Z",
+ "at": "2026-12-03T08:16:04Z"
+}

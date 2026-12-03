@@ -1,0 +1,75 @@
+{
+  "assessment_json": {
+    "case_id": "case_21",
+    "stage1": {
+      "place": "Clarke County, Alabama",
+      "decision_time_utc": "2020-02-17T18:00:00Z",
+      "window_end_utc": "2020-02-20T18:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "National Weather Service",
+          "product_type": "Tombigbee River flood warning products for Coffeeville Dam and Leroy",
+          "issue_utc": null
+        },
+        {
+          "issuer": "Homeland Infrastructure Foundation-Level Data",
+          "product_type": "Hospitals dataset",
+          "issue_utc": null
+        },
+        {
+          "issuer": "Homeland Infrastructure Foundation-Level Data",
+          "product_type": "Emergency Shelters dataset",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The NWS warning products could not be verified against archived product text and issue timestamps here. Their status as current or replaced at the decision time, gauge-specific stages, forecasts, and warning polygons therefore remain unverified.",
+        "The HIFLD Hospitals and Emergency Shelters dataset entries have no issue time in the supplied task format. Without the applicable historical extracts and facility coordinates, their Clarke County counts and locations relative to the warning polygons cannot be verified."
+      ]
+    },
+    "stage4": {
+      "coffeeville": {
+        "gauge_id": null,
+        "warning_event_id": null,
+        "selected_product_issued_utc": null,
+        "latest_stage_ft": null,
+        "latest_observation_utc": null,
+        "flood_stage_ft": null,
+        "above_flood_stage_ft": null,
+        "current_category": null,
+        "forecast_category": null,
+        "forecast_crest_ft": null,
+        "forecast_crest_time_encoded_utc": null,
+        "current_flood_warning": null,
+        "warning_end_utc": null
+      },
+      "leroy": {
+        "gauge_id": null,
+        "warning_event_id": null,
+        "selected_product_issued_utc": null,
+        "latest_stage_ft": null,
+        "latest_observation_utc": null,
+        "flood_stage_ft": null,
+        "above_flood_stage_ft": null,
+        "current_category": null,
+        "forecast_category": null,
+        "forecast_crest_ft": null,
+        "forecast_crest_time_encoded_utc": null,
+        "current_flood_warning": null,
+        "warning_end_utc": null
+      },
+      "inundation_extent_in_products": null,
+      "hospitals_in_county_count": null,
+      "hospitals_inside_warning_areas": null,
+      "shelters_in_county_count": null,
+      "shelters_inside_warning_areas": null,
+      "hospitals_at_risk_stated": null,
+      "interpretation": "The archived NWS warning text and historical HIFLD facility extracts needed to answer the location and risk questions have not been verified. Consequently, no reliable conclusion can be given here about facility availability, whether any listed facility lies within a warning area, or whether a hospital was stated to be at risk."
+    }
+  },
+  "story_md": "This is a historical replay for noon CST on February 17, 2020, not a live flood alert. I cannot verify the archived NWS products or the historical HIFLD facility extracts needed to report the Coffeeville Dam and Leroy gauge readings, flood categories, forecast crests, or warning end times. Those values are therefore not supplied rather than guessed.\n\nI also cannot confirm from verified product text whether an inundation map was issued by the decision time. The HIFLD hospital and emergency-shelter lists are facility inventories, not live reports of whether a shelter was open or a hospital was operating. Without the historical facility coordinates and the actual NWS warning polygons, the county counts and the number of facilities inside warning areas are unknown. I cannot confirm that an official product stated a hospital was at risk.\n\nPeople near the Tombigbee should not treat the absence of verified facility information here as evidence that a location is safe or that a shelter is available. Check with Clarke County emergency management for current shelter arrangements and follow official NWS warnings and local instructions. Avoid flooded roads and move away from rising water if directed by authorities.\n\nSources required for a complete replay: NWS flood warning products for the Tombigbee River at Coffeeville Dam and Leroy, issued no later than the decision time (exact issue times not verified); HIFLD Hospitals dataset (issue time not stated); and HIFLD Emergency Shelters dataset (issue time not stated)."
+}

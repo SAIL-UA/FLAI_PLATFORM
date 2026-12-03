@@ -1,0 +1,43 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The contents of the FLAI datasets were not provided in this session. Every county value, event count and statistic below is therefore null. Nothing has been estimated or recalled from memory.",
+   "Minority measure: the SVI 2022 county file ranked within Alabama, field RPL_THEME3 (Racial & Ethnic Minority Status, 0-1 percentile). The state-ranked file must be used, not the US-ranked file. Any value of -999 should be treated as missing.",
+   "Event measure: NCEI Storm Events records with EVENT_TYPE 'Flood' or 'Flash Flood', STATE 'ALABAMA' and BEGIN_DATE from 2020-01-01 to 2024-12-31. Only records already published by 2025-06-02 should be used. Events beginning in 2025 are excluded.",
+   "Records filed by NWS forecast zone (CZ_TYPE Z) must be mapped to their county. Records that span several counties are counted once per county listed.",
+   "Counties with no matching records count as a true 0 in the correlation. This is different from missing data.",
+   "Planned test: Spearman's rho on average ranks with ties, n = 67, two-sided. With n = 67, |rho| must be about 0.24 or more to be significant at 0.05.",
+   "Caveat: Storm Events counts reflect reporting density (population, spotter networks, NWS office practice across the Birmingham, Huntsville, Mobile and Tallahassee areas) as much as flood occurrence."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": null,
+  "significant_at_0_05": null,
+  "higher_minority_counties_have_more_floods": null,
+  "top_four_counties_by_event_count": null,
+  "interpretation": "The SVI 2022 and NCEI Storm Events values could not be read in this session, so the correlation was not computed and no direction or strength is claimed. The method is fixed: Spearman correlation across all 67 counties between the state-ranked minority percentile and the 2020-2024 Flood plus Flash Flood count. Any result should be read as a link with reported events, not with true flood risk."
+ }
+}

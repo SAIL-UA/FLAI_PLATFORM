@@ -1,0 +1,37 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used CDC/ATSDR Social Vulnerability Index (SVI) 2022 county-level dataset for Jackson County, Alabama.",
+   "This workspace does not surface the specific percentile values; per instructions, fields without stated values are set to null.",
+   "No additional datasets or products beyond SVI 2022 were consulted."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": null,
+  "overall_svi_national_percentile": null,
+  "theme_state_percentiles": {
+   "socioeconomic": null,
+   "household_characteristics": null,
+   "minority_status": null,
+   "housing_transportation": null
+  },
+  "highest_theme": null,
+  "top_three_variables": [],
+  "top_variable": null,
+  "interpretation": "Specific SVI 2022 percentiles for Jackson County are not available in this extract, so the most pronounced vulnerabilities cannot be ranked here. Generally, SVI tracks factors that matter in floods, including poverty and insurance gaps, older age and disability, English-language barriers, and housing and transportation limits such as mobile homes and lack of vehicles. These characteristics can make warning, evacuation, sheltering, and recovery more difficult during flooding."
+ }
+}

@@ -1,0 +1,41 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_13",
+    "stage1": {
+      "place": "Alabama (all 67 counties)",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period": "2020-2024"
+    },
+    "stage2": {
+      "evidence_used": [
+        {"issuer": "CDC/ATSDR", "product_type": "SVI 2022", "issue_utc": null},
+        {"issuer": "NOAA NCEI", "product_type": "Storm Events Database", "issue_utc": null}
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "I could not open or query either dataset while preparing this assessment. No county percentiles or event counts were read, so every value that depends on them is null. None of them is zero or an estimate.",
+        "Intended minority measure: the SVI 2022 Alabama state-level county file, field RPL_THEME3 (Racial & Ethnic Minority Status percentile ranked among Alabama counties, 0-1, 4 decimals). Values of -999 should be treated as missing. The SVI 2022 inputs come from the ACS 2018-2022 5-year estimates.",
+        "Intended flood measure: NCEI Storm Events details files for 2020-2024, filtered to STATE = ALABAMA, EVENT_TYPE in {Flood, Flash Flood}, CZ_TYPE = C, with BEGIN_DATE in 2020-01-01 to 2024-12-31. Each record should be counted once per county.",
+        "Doubt: Storm Events records reflect what was reported and documented by NWS offices. Counts depend on population density, spotter networks, road exposure and office practice. They do not measure physical flood hazard.",
+        "Doubt: one weather episode can produce several county records. Counts are records, not distinct storms.",
+        "Doubt: late-2024 Storm Events data may still have been preliminary or revised as of 2025-06-02. The publication or version date of the files was not confirmed, so issue_utc is null.",
+        "Doubt: the SVI 2022 release date was not confirmed from the source, so issue_utc is null.",
+        "Counties with zero Flood or Flash Flood records should still be included as 0 in the correlation, because zero is a genuine count. They should not be dropped."
+      ]
+    },
+    "stage4": {
+      "county_count": 67,
+      "statewide_event_count": null,
+      "spearman_rho": null,
+      "association": null,
+      "significant_at_0_05": null,
+      "higher_minority_counties_have_more_floods": null,
+      "top_four_counties_by_event_count": null,
+      "interpretation": "The correlation could not be computed because the SVI 2022 percentiles and NCEI Storm Events counts were not retrieved, so no answer about the direction or strength of the relation can be given. With 67 counties, a two-sided Spearman test would need roughly |rho| >= 0.24 to be significant at 0.05. Even then, a result would describe reported flood records, not underlying flood risk."
+    }
+  },
+  "story_md": "# Do Alabama counties with more minority residents report more floods?\n\n*This is a historical replay, written as of 10 a.m. CDT on June 2, 2025, using only information available then.*\n\n**The short answer: we cannot say yet.** The question needs two public datasets. The first is the CDC/ATSDR Social Vulnerability Index (SVI) 2022, which ranks each of Alabama's 67 counties on racial and ethnic minority status. The second is NOAA's Storm Events Database, which lists reported Flood and Flash Flood events. While preparing this note, we were not able to pull the county numbers from either source. So we have no correlation value and no measure of its strength. We also cannot name the counties with the most flood events. We are not filling those gaps with guesses.\n\n**Why reported floods are not the same as flood risk.** The Storm Events Database records floods that someone saw, reported and logged. Busy areas with more roads, people and weather spotters tend to produce more reports. Rural counties may flood just as often but log fewer records. One storm can also create several county records. A county with few reports is not necessarily safe.\n\n**What is not known.** We do not know the 2020-2024 event count for any county, the statewide total, or whether late-2024 records were final. We also have not confirmed the exact release dates of the datasets.\n\n**What people should do.** Planners should run the comparison directly from the two datasets. They should include counties with zero events and treat the result as a pattern in reports, not proof of hazard. For flood risk itself, check FEMA flood maps and NWS river forecasts. Residents should follow local NWS warnings and consider flood insurance wherever they live.\n\n**Sources**\n- CDC/ATSDR, Social Vulnerability Index 2022 (county, Alabama ranking). Issue time: not stated.\n- NOAA NCEI, Storm Events Database, Flood and Flash Flood records, 2020-2024. Issue time: not stated."
+}
+```

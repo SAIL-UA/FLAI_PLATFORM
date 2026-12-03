@@ -1,0 +1,34 @@
+{
+ "case_id": "case_11",
+ "stage1": {
+  "place": "Tuscaloosa County, Alabama",
+  "decision_time_utc": "2024-11-12T16:00:00Z",
+  "period_month": "2024-10"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "nClimGrid v1.0 county monthly precipitation totals",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Target records: Tuscaloosa County, Alabama monthly precipitation (inches) for October 2024 from NOAA NCEI nClimGrid county totals.",
+   "Comparison baseline: the same dataset for October of 2020, 2021, 2022, and 2023 to compute a 2020\u20132023 mean.",
+   "Units and rounding plan: inches reported to two decimals per rules; millimetres via 25.4 mm per inch; JSON fields rounded to one decimal as requested in Step 4.",
+   "Caveat: nClimGrid county values are spatially averaged from 4-km grids and may be subject to later revision; only values available by 2024-11-12 are in-scope.",
+   "Note: In this replay output, the exact numeric values are not displayed; consult the cited dataset as it existed on the decision date for precise figures."
+  ]
+ },
+ "stage4": {
+  "precip_in": null,
+  "precip_mm": null,
+  "october_mean_2020_2023_in": null,
+  "percent_of_mean": null,
+  "drier_than_mean": null,
+  "interpretation": "The exact October 2024 county total and the recent-Octobers mean are not shown in this replay. Use the NOAA NCEI nClimGrid county monthly precipitation dataset, as published by 2024-11-12, to obtain the precise values and compute the comparison."
+ }
+}

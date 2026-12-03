@@ -1,0 +1,77 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_8",
+    "stage1": {
+      "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+      "decision_time_utc": "2025-04-06T13:45Z",
+      "window_end_utc": null
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "Decision time: 8:45 a.m. CDT (UTC-5) on 2025-04-06 is 2025-04-06T13:45Z.",
+        "No NWS product text was provided for this case. The FLAI datasets are listed by name only, with no contents. No Flash Flood Warning, Flash Flood Statement, Flood Advisory, Flood Warning, Flood Watch, Hydrologic Statement or Area Forecast Discussion from NWS Birmingham could be read or checked.",
+        "So no product can be classed as current, replaced, ended or about another area. Every alert-dependent field is set to null or 'unknown' rather than guessed.",
+        "window_end_utc is null. The rule depends on which Flash Flood Warnings or Flood Advisories were in effect, and that cannot be determined. The fallback of decision time + 6 h (2025-04-06T19:45Z) applies only if it is confirmed that no such alert was in effect, and that was not confirmed.",
+        "Lists of event IDs are null, not []. An empty list would wrongly claim that no alerts existed.",
+        "Local impact facts (rescues, flooded roads, shelters, depths) are null because no official product stating them was available."
+      ],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": null
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "unknown",
+      "flash_flood_emergency_in_effect": null,
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": null,
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "monitor_for_updates",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null
+    },
+    "interpretation": "None of the NWS Birmingham product texts for this case were available, so it cannot be confirmed whether Tuscaloosa was under a Flash Flood Warning, Flood Advisory or Flood Watch at 13:45Z on April 6, 2025. Every alert and rainfall field is left null or unknown rather than estimated. Given several days of heavy rain, the safe message is to check official NWS alerts directly and avoid flooded roads."
+  },
+  "story_md": "# Tuscaloosa flood status: Sunday morning, April 6, 2025\n\n*This is a historical replay, not a live alert.*\n\n**Place:** Tuscaloosa, Tuscaloosa County, Alabama\n**Decision time:** 8:45 a.m. CDT Sunday, April 6, 2025 (13:45 UTC)\n\n## Current alert status: not confirmed\n\nWe could not confirm whether Tuscaloosa is under a Flash Flood Warning this morning. The National Weather Service (NWS) Birmingham alert texts for this time were not available to us. We will not guess.\n\nWe also cannot say:\n- whether any Flood Advisory or Flood Watch is in effect,\n- when any alert ends,\n- how much rain has fallen or how much more is expected.\n\n## What we do not know\n\nNo official figures were available for any of the following:\n- flooded roads\n- water rescues\n- flooded homes\n- water depths\n- open shelters\n- safe routes\n- storm rain totals\n\nAny number you hear for these should be checked against an official source before you share it.\n\n## What people should do\n\nSeveral days of heavy rain mean the ground is soaked. Creeks, low spots and underpasses can flood quickly.\n\n- **Check official alerts now:** weather.gov/bmx (NWS Birmingham), a NOAA Weather Radio, or Wireless Emergency Alerts on your phone.\n- **If a Flash Flood Warning is issued for your area,** move to higher ground right away.\n- **Never drive or walk into flooded roads.** Just six inches of moving water can knock you down, and a foot can carry away a car. Turn around, don't drown.\n- **Keep your phone charged** and follow Tuscaloosa city and county emergency management for local road and shelter updates.\n\n## Sources\n\nNo NWS products could be read for this replay, so no product issue times can be listed. The authoritative sources to check are the NWS Birmingham Flash Flood Warnings, Flash Flood Statements, Flood Advisories and Flood Watches issued at or before 13:45 UTC on April 6, 2025.\n"
+}
+```

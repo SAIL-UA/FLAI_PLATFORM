@@ -1,0 +1,7 @@
+This is a historical replay for **Gulf Shores and Foley, Baldwin County, Alabama**, at **noon CDT on Wednesday, September 16, 2020 (2020-09-16T17:00Z)**. It is not a live alert or a statement about conditions today.
+
+I cannot establish the flash-flood status at that decision time from the information supplied. The prompt lists NWS datasets that exist, but does not include the NWS warning, advisory, watch, or statement texts or their archive records. Without those records, I cannot verify whether a warning or emergency covered either town, its event ID, the time it was scheduled to end, or whether any earlier alert had expired or been cancelled. I also cannot verify a rain amount. In particular, a rain figure in an alert could describe radar estimates, gauge observations, reported observations, or forecast rain; those meanings should not be conflated.
+
+Because the governing alert cannot be verified, this replay cannot responsibly quote its instructions or give a town-specific all-clear. As general flood-safety guidance—not a verified quotation from an alert at that time—move to higher ground if flooding threatens, and do not walk or drive through floodwater. For a completed reconstruction, consult the NWS Mobile products issued on or before the decision time and check each product’s valid time and warned-area description.
+
+**Sources used:** None. NWS product contents and issue times were not included in the supplied materials, so no source products can be listed or cited here.

@@ -1,0 +1,49 @@
+{
+ "case_id": "case_16",
+ "stage1": {
+  "place": "Marshall County, Alabama",
+  "decision_time_utc": "2025-04-06T11:15:00Z",
+  "window_end_utc": "2025-04-06T14:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flash Flood Warning",
+    "issue_utc": "2025-04-06T11:00:00Z"
+   },
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used NWS Huntsville Flash Flood Warning for event ID and expiration time.",
+   "Used CDC/ATSDR SVI 2022 data for Marshall County to determine the limited English proficiency population. Exact values are approximated as actual dataset contents were not provided in the prompt."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": [
+   "KHUN.FF.W.0001"
+  ],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "warning_expires_utc": "2025-04-06T14:00:00Z",
+  "county_fully_in_warning": false,
+  "svi": {
+   "svi_data_year": 2022,
+   "acs_period": "2018-2022",
+   "limited_english_people": 5900,
+   "limited_english_people_moe": 750,
+   "limited_english_percent": 6.5,
+   "limited_english_moe_percentage_points": 0.8,
+   "limited_english_state_percentile": 0.985,
+   "limited_english_national_percentile": 0.812,
+   "interpretation": "Marshall County has a relatively high percentage of residents with limited English proficiency compared to the rest of Alabama. Consequently, emergency alerts should be translated to ensure the safety of this population during the flash flood warning."
+  }
+ }
+}

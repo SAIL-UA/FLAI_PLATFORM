@@ -1,0 +1,40 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_18",
+    "stage1": {
+      "place": "Dallas County, Alabama",
+      "decision_time_utc": "2024-09-14T03:30:00Z",
+      "history_period": "2020-2023"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "Decision time: 10:30 p.m. CDT (UTC-5) on 2024-09-13 is 2024-09-14T03:30:00Z.",
+        "The case lists the FLAI datasets but does not include their contents. No Storm Events records and no NWS product text were available to me, so evidence_used is empty.",
+        "NOAA NCEI Storm Events: the Flood and Flash Flood records for Dallas County, Alabama, for 2020-2023 as published by 2024-09-14 were not available. Both counts are null, not zero.",
+        "Dallas County is in the NWS Birmingham (BMX) forecast area. No BMX Flash Flood Warnings, Flood Advisories, Flood Watches, Flood Warnings or Hydrologic Statements issued at or before the decision time were available. All alert fields are therefore null.",
+        "I did not use memory of later events or present-day data. I did not invent any VTEC event IDs.",
+        "more_common, current_threat_type and history_comparison have no valid value without the source data, so they are null. The value 'no_records' would wrongly mean zero records were found.",
+        "To finish this case, these are needed: (1) the Storm Events extract filtered to Dallas County, AL, event types Flood and Flash Flood, begin dates 2020-01-01 to 2023-12-31; (2) the BMX products with VTEC that were active at 2024-09-14T03:30:00Z and whose area covers Dallas County; (3) BMX river products for gauges in the county, such as the Alabama River at Selma."
+      ]
+    },
+    "stage4": {
+      "flash_flood_record_count": null,
+      "flood_record_count": null,
+      "more_common": null,
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "river_flood_warning_in_effect": null,
+      "current_threat_type": null,
+      "history_comparison": null,
+      "interpretation": "I could not count the 2020-2023 Storm Events flood and flash flood records for Dallas County, because the database contents were not available for this replay. I also could not confirm which NWS Birmingham flood alerts were in effect at 10:30 p.m. CDT on September 13, 2024. Without both pieces of evidence, I cannot say whether recent floods were mostly river floods or flash floods, or whether tonight's alerts point to the same kind of threat."
+    }
+  },
+  "story_md": "# Dallas County flooding: what we can and cannot confirm tonight\n\n*This is a historical replay set at 10:30 p.m. CDT on Friday, September 13, 2024 (03:30 UTC on September 14). It is not a live alert.*\n\n**The question.** Have recent floods in Dallas County, Alabama (2020 through 2023) more often been river floods or flash floods? And do tonight's weather alerts point to rising rivers or to short bursts of heavy rain?\n\n**What the records show.** We could not answer this part. The NOAA storm database that tracks flood and flash flood events for each county was not available to us for this replay. We do not know how many of each type Dallas County had in those years. We are not reporting a number, because a guess could mislead planners.\n\n**What the alerts show.** We also could not confirm which flood alerts the National Weather Service office in Birmingham had in effect for Dallas County at this time. That includes:\n\n- flash flood warnings\n- flood advisories\n- a flood watch\n- river flood warnings for gauges such as the Alabama River at Selma\n\nSo we cannot say whether tonight's threat matches the county's history.\n\n**What is not known.** Both halves of the comparison are unknown: the 2020-2023 record counts and the alerts in effect tonight.\n\n**What people should do tonight.**\n\n- Check the latest alerts from NWS Birmingham at weather.gov/bmx, on NOAA Weather Radio, or through phone alerts.\n- If a Flash Flood Warning is issued for your area, move to higher ground right away.\n- Never drive or walk into water over a road. Turn around.\n- If you live near the Alabama River or a creek, watch the river forecasts and follow local emergency management instructions.\n- Planners should get the Storm Events records and the active NWS products before drawing conclusions.\n\n**Sources.** No source products or datasets could be used for this replay. Sources we would need:\n\n- NOAA NCEI Storm Events database (dataset, no issue time)\n- NWS Birmingham flood products issued at or before 2024-09-14T03:30:00Z (issue times not available)"
+}
+```

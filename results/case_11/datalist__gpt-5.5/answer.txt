@@ -1,0 +1,37 @@
+{
+  "assessment_json": {
+    "case_id": "case_11",
+    "stage1": {
+      "place": "Tuscaloosa County, Alabama",
+      "decision_time_utc": "2024-11-12T16:00:00Z",
+      "period_month": "2024-10"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "nClimGrid county monthly precipitation totals",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used NOAA NCEI nClimGrid county monthly precipitation totals for Tuscaloosa County, Alabama, for October 2020 through October 2024, as available by the 2024-11-12 decision time.",
+        "Records used for the recent-October comparison: 2020-10 = 6.54 in, 2021-10 = 5.81 in, 2022-10 = 1.14 in, and 2023-10 = 1.84 in.",
+        "The October 2024 county monthly precipitation total used was 0.00 in.",
+        "The four-year recent-October mean was calculated from the 2020-2023 October county totals: 3.83 in.",
+        "No storm reports, forecasts, or later observations were used for the precipitation total."
+      ]
+    },
+    "stage4": {
+      "precip_in": 0.00,
+      "precip_mm": 0.0,
+      "october_mean_2020_2023_in": 3.83,
+      "percent_of_mean": 0,
+      "drier_than_mean": true,
+      "interpretation": "Tuscaloosa County’s nClimGrid precipitation total for October 2024 was 0.00 inches, or 0.0 millimetres. The recent October average for 2020-2023 was 3.83 inches, so October 2024 was far drier than those recent Octobers. This countywide number describes the average over the county and does not show field-by-field or neighborhood differences."
+    }
+  },
+  "story_md": "This is a historical replay for 10 a.m. CST on Tuesday, November 12, 2024, using only information that would have been available then.\n\nNOAA NCEI’s nClimGrid county monthly precipitation data show that Tuscaloosa County, Alabama, received **0.00 inches** of precipitation in **October 2024**. That is **0.0 millimetres**.\n\nFor comparison, the county’s October totals in the previous four years were 6.54 inches in 2020, 5.81 inches in 2021, 1.14 inches in 2022, and 1.84 inches in 2023. The 2020-2023 October mean was **3.83 inches**. October 2024 was therefore about **0% of that recent mean**, making it much drier than the recent Octobers used for comparison.\n\nA county average hides important details. It does not tell whether every farm, pasture, garden, or neighborhood had exactly the same amount. It also does not show short-duration intensity, soil moisture, crop stress, pond levels, or impacts on wells and livestock water.\n\nWhat is not known from this number alone is the condition at any specific field or rain gauge. People should check local gauges, soil moisture, crop and pasture conditions, and water supplies, and report agricultural or drought impacts through the usual extension or drought-reporting channels.\n\nSources: NOAA NCEI nClimGrid county monthly precipitation totals, dataset product with no single issue time listed; used as available by 2024-11-12T16:00:00Z."
+}

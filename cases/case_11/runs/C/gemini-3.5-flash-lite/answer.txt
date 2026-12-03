@@ -1,0 +1,37 @@
+Tuscaloosa County belongs to Timezone: America/Chicago (Central Time)
+
+```json
+{
+  "assessment_json": {
+    "case_id": "case_11",
+    "stage1": {
+      "place": "Tuscaloosa County, Alabama",
+      "decision_time_utc": "2024-11-12T16:00:00+00:00",
+      "period_month": "2024-10"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "nClimGrid county monthly precipitation totals",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used Tuscaloosa County precipitation history data from precipitation_history for October 2024 (0.16 inches) and October totals for 2020 through 2023 (2020: 4.59 in, 2021: 3.01 in, 2022: 2.72 in, 2023: 0.54 in)."
+      ]
+    },
+    "stage4": {
+      "precip_in": 0.16,
+      "precip_mm": 4.1,
+      "october_mean_2020_2023_in": 2.72,
+      "percent_of_mean": 6,
+      "drier_than_mean": true,
+      "interpretation": "Tuscaloosa County experienced an exceptionally dry October 2024, receiving only 0.16 inches (4.1 mm) of precipitation. This total is significantly lower than the 2020-2023 October mean of 2.72 inches, coming in at just 6 percent of that historical average."
+    }
+  },
+  "story_md": "This is a historical replay assessing rainfall in Tuscaloosa County, Alabama, for October 2024. According to NOAA NCEI county monthly precipitation totals (nClimGrid), Tuscaloosa County recorded a total of 0.16 inches (4.1 mm) of rain during October 2024. \n\nWhen compared with recent years, October 2024 was drastically drier. The mean October precipitation over the 2020-2023 period was 2.72 inches (comprising 4.59 inches in 2020, 3.01 inches in 2021, 2.72 inches in 2022, and 0.54 inches in 2023). The October 2024 total represents only 6 percent of that four-year average.\n\nAgricultural and extension personnel should note that county-wide averages can mask significant spatial variations, as local rainfall amounts often differ across different watersheds and microclimates within a 1,371-square-mile county. While this historical data provides monthly totals, exact local soil moisture impacts at specific farm sites remain unmeasured by broad county sums. Residents and agricultural operators should continue monitoring local weather conditions and consult local extension advisories regarding dry soil management. Sources used include NOAA NCEI county monthly precipitation totals (nClimGrid, issue time null)."
+}
+```

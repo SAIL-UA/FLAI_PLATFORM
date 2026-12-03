@@ -1,0 +1,78 @@
+{
+ "case_id": "case_7",
+ "version": "1.0",
+ "title": "Tombigbee River at Demopolis",
+ "place": "Demopolis, Marengo County, Alabama",
+ "decision_time_utc": "2019-03-06T16:00:00Z",
+ "window_end_utc": "2019-03-11T02:00:00Z",
+ "time_label": "10 a.m. CST Mar 6, 2019; warning until 9 p.m. CDT Mar 10 (DST in the window)",
+ "scenario": "Historical replay at 10 a.m. CST on March 6, 2019, four days after the Tombigbee River crested at Demopolis Lock and Dam. The latest Flood Statement reports 75.8 ft, minor flooding (moderate in the previous statement), falling, below flood stage forecast Sunday morning, with a finite warning end.",
+ "task": "Use the latest observation and category; compute observed change and rate; decode the past H-VTEC crest time and the fall-below target across the DST change; keep crest stage, future crest, thresholds, datum and counts null; treat impact levels as conditional.",
+ "author": "FLAI team (cases_new/, built by build_case.py)",
+ "scenario_v4": "It is 10 a.m. CST on Wednesday, March 6, 2019, during a Tombigbee River flood. A Marengo County, Alabama public-information officer asks: \"How close is the Tombigbee River to flooding at Demopolis right now? Is it still flooding, how fast is it going down, when will it be back below flood stage, and are the riverside cabins still flooding?\"",
+ "mode": "Historical replay of real events and official data; researcher-authored request",
+ "v4_question_file": "task/common_prompt.md",
+ "required_sources": [
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLS",
+   "issue_utc": "2019-03-06T15:25:00Z",
+   "product_id": "201903061525-KBMX-WGUS84-FLSBMX",
+   "why": "latest Demopolis statement"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLS",
+   "issue_utc": "2019-03-06T01:45:00Z",
+   "product_id": "201903060145-KBMX-WGUS84-FLSBMX",
+   "why": "preceding statement"
+  }
+ ],
+ "optional_sources": [
+  {
+   "issuer": "NWS",
+   "product_type": "NWSI 10-1703",
+   "issue_utc": null,
+   "why": "VTEC/H-VTEC definitions"
+  }
+ ],
+ "evaluation_scope": {
+  "steps_run": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "steps_not_run": [
+   6,
+   7
+  ],
+  "conditions": {
+   "A": {
+    "shenglin_definition": "Same AI model, seven-step workflow summary, web tools, no FLAI database list",
+    "as_run": "Same AI model, task prompt (task/common_prompt.md), no FLAI database list, NO web tools"
+   },
+   "B": {
+    "shenglin_definition": "Same AI model/agent, seven-step workflow summary, web tools, FLAI database list",
+    "as_run": "Same AI model, the same task prompt plus the FLAI database list (task/condition_B_prompt.md), NO web tools"
+   },
+   "C": {
+    "shenglin_definition": "FLAI platform, web tools",
+    "as_run": "FLAI platform (database flai_map_clean, retrieval as of the decision time) with the same answer model and the same task prompt, NO web tools"
+   }
+  },
+  "runs_per_condition": 1,
+  "web_search": false,
+  "task_prompt": "task/common_prompt.md (B: + FLAI database list, task/condition_B_prompt.md)",
+  "run_inputs": "../run_config.json",
+  "deviations_from_protocol": [
+   "No web tools in any condition: models had no web search or browsing (design decision before the runs). Shenglin's A, B and C each list web tools.",
+   "The task prompt asks for steps 1-5 (assessment JSON and public story); steps 6-7 (visual plan, infographic) were not run, so the prompt is a five-step workflow, not the seven-step summary.",
+   "Model versions are the API model ids sent with each request; the dated snapshot a provider resolved an alias to was not saved.",
+   "Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit (provider default); measured tokens are recorded for every run."
+  ]
+ },
+ "case_version": "v4",
+ "package_built_utc": "2026-12-03T12:59:14Z"
+}

@@ -1,0 +1,47 @@
+{
+ "case_id": "case_16",
+ "stage1": {
+  "place": "Marshall County, Alabama",
+  "decision_time_utc": "2025-04-06T11:15:00Z",
+  "window_end_utc": "2025-04-06T13:00:00Z"
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": [
+   "KHUN.FF.W.0014"
+  ],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": true,
+  "flood_watch_event_id": "KHUN.FA.A.0003",
+  "warning_expires_utc": "2025-04-06T13:00:00Z",
+  "county_fully_in_warning": true,
+  "svi": {
+   "svi_data_year": 2022,
+   "acs_period": "2018-2022",
+   "limited_english_people": 3129,
+   "limited_english_people_moe": 487,
+   "limited_english_percent": 3.4,
+   "limited_english_moe_percentage_points": 0.5,
+   "limited_english_state_percentile": 0.9697,
+   "limited_english_national_percentile": 0.8794
+  }
+ },
+ "provenance": {
+  "warnings": [
+   {
+    "event_id": "KHUN.FF.W.0014",
+    "products": [
+     "202504060805-KHUN-WGUS54-FFWHUN",
+     "202504061050-KHUN-WGUS54-FFWHUN"
+    ]
+   },
+   {
+    "event_id": "KHUN.FA.A.0003",
+    "products": [
+     "202504051526-KHUN-WGUS64-FFAHUN"
+    ]
+   }
+  ],
+  "county_in_warning_text": "'Marshall County in northeastern Alabama' listed with no direction",
+  "svi": "raw/svi2022_Alabama_county.csv, raw/svi2022_SVI_2022_US_county.csv (FIPS 01095)"
+ }
+}

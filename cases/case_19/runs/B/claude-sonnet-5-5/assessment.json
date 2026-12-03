@@ -1,0 +1,42 @@
+{
+ "case_id": "case_19",
+ "stage1": {
+  "place": "Montgomery, Montgomery County, Alabama",
+  "decision_time_utc": "2020-02-21T16:00:00Z",
+  "window_end_utc": "2020-02-24T16:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No NWS product text (HML river forecast, Flood Warning, Flood Statement) was supplied or retrievable in this session, so no product could be checked and none is cited.",
+   "The gauge identifier MGMA1 (Alabama River at Montgomery) comes from general knowledge, not from a product, and should be confirmed against the Birmingham (KBMX) river forecast for that point.",
+   "Other Alabama River gauges (for example Selma or Millers Ferry) are different locations and must not be used for the Montgomery level.",
+   "Whether a given bulletin was current or replaced at 16:00Z on 2020-02-21 could not be determined, so no values are asserted from any product."
+  ],
+  "gauge_id": "MGMA1",
+  "warning_event_id": null,
+  "selected_product_issued_utc": null,
+  "bulletin_age_minutes": null,
+  "observed_age_minutes": null
+ },
+ "stage4": {
+  "latest_stage_ft": null,
+  "latest_observation_utc": null,
+  "prior_stage_ft": null,
+  "prior_observation_utc": null,
+  "observed_change_ft": null,
+  "flood_stage_ft": null,
+  "above_flood_stage_ft": null,
+  "current_category": null,
+  "forecast_category": null,
+  "forecast_crest_ft": null,
+  "forecast_crest_time_encoded_utc": null,
+  "fall_below_flood_stage_encoded_utc": null,
+  "current_flood_warning": null,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [],
+  "interpretation": "The NWS river forecast and warning text in effect at 10 a.m. CST on February 21, 2020 was not available to me. I therefore cannot state the current level, flood category, forecast crest or warning status for the Alabama River at Montgomery. Every value is left null rather than estimated."
+ }
+}

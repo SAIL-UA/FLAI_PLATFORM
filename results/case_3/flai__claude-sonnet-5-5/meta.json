@@ -1,0 +1,12 @@
+{
+ "case": "case_3",
+ "setup": "flai",
+ "model": "claude-sonnet-5-5",
+ "seconds": 47.9,
+ "prompt_tokens": 20134,
+ "completion_tokens": 6704,
+ "cost_usd": 0.13731,
+ "parsed": true,
+ "database": "flai_map_clean",
+ "at": "2026-12-03T03:02:04Z"
+}

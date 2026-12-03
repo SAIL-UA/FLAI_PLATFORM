@@ -1,0 +1,36 @@
+{
+  "assessment_json": {
+    "case_id": "case_10",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period_year": 2024
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA National Centers for Environmental Information (NCEI)",
+          "product_type": "Storm Events Database",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The required source is the NCEI Storm Events Database, and the requested unit is a county-level Flood or Flash Flood record beginning in calendar year 2024.",
+        "No row-level extract or verified query results are available here. Therefore the record counts, episode count, and dates cannot be established without guessing.",
+        "Null values below mean the requested values could not be verified; they do not mean there were no events."
+      ]
+    },
+    "stage4": {
+      "flood_event_count": null,
+      "flash_flood_event_count": null,
+      "flood_type_event_count": null,
+      "episode_count": null,
+      "event_dates": null,
+      "most_recent_event_date": null,
+      "interpretation": "The NCEI Storm Events Database is the specified source, but its Jefferson County 2024 Flood and Flash Flood records were not verified in this replay. Consequently, neither the count nor the associated dates and episodes can be reported reliably."
+    }
+  },
+  "story_md": "This is a historical replay set at 10 a.m. CDT on June 2, 2025. The question is how many NCEI Storm Events Database records classified as Flood or Flash Flood began in Jefferson County during 2024. I cannot verify the county’s row-level records from the material available for this replay, so the total and its split by type are **not established**. The dates, most recent date, and number of distinct storm episodes are also not established. These unknowns should not be read as zero.\n\nA Storm Events record is a database entry for a reported event, classified by event type and associated with a location and time. Counting records is not the same as counting every flooded road, property, or call for help. Nor does a record count, by itself, measure the full severity or extent of flooding. To give a defensible number, the 2024 database records must be filtered to Jefferson County and the Flood and Flash Flood event types, then checked for their beginning dates and episode identifiers.\n\nFor this report, the requested count and dates remain unknown rather than estimated. Before publishing a number, the planner should retrieve and retain the relevant NCEI records, verify the county and event types, and document any record-level decisions. Residents should follow local emergency-management alerts and avoid driving through floodwater; this advice does not depend on the unresolved historical count.\n\n**Source:** NOAA National Centers for Environmental Information, *Storm Events Database* (dataset; no single issue time supplied)."
+}

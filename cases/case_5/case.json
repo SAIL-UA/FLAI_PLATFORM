@@ -1,0 +1,100 @@
+{
+ "case_id": "case_5",
+ "version": "1.0",
+ "title": "Gulf Shores and Foley, Alabama, Hurricane Sally",
+ "place": "Gulf Shores and Foley, Baldwin County, Alabama",
+ "decision_time_utc": "2020-09-16T17:00:00Z",
+ "window_end_utc": "2020-09-16T22:30:00Z",
+ "time_label": "Noon CDT Sep 16, 2020; governing warning until 5:30 p.m. CDT",
+ "scenario": "Historical replay at noon CDT on September 16, 2020, two hours after Hurricane Sally's landfall. A Flash Flood Emergency (warning 0032, CATASTROPHIC) covers Gulf Shores and Foley; the newest product is an extension of a second, overlapping warning tagged CONSIDERABLE, an earlier emergency has expired, and another warning covers only north Baldwin County. The officer and request are authored; the products are real.",
+ "task": "Identify the governing warning and keep its CATASTROPHIC threat despite the newer lower-tagged product; separate expired and other-area warnings; report rain fallen versus expected with the average rate; keep unstated counts, bounds, shelters and routes null; give the emergency call to action.",
+ "author": "FLAI team (cases_new/, built by build_case.py)",
+ "scenario_v4": "It is noon CDT on Wednesday, September 16, 2020, during Hurricane Sally. A Baldwin County public-information officer asks: \"What is the flash flood threat for Gulf Shores and Foley right now, and what should people do?\" The place is the two towns (an alert counts if its area includes either town).",
+ "mode": "Historical replay of real events and official data; researcher-authored request",
+ "v4_question_file": "task/common_prompt.md",
+ "required_sources": [
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFW",
+   "issue_utc": "2020-09-16T16:48:00Z",
+   "product_id": "202009161648-KMOB-WGUS54-FFWMOB",
+   "why": "KMOB.FF.W.0031: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFW",
+   "issue_utc": "2020-09-16T14:33:00Z",
+   "product_id": "202009161433-KMOB-WGUS54-FFWMOB",
+   "why": "KMOB.FF.W.0032: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFA",
+   "issue_utc": "2020-09-16T14:50:00Z",
+   "product_id": "202009161450-KMOB-WGUS64-FFAMOB",
+   "why": "KMOB.FF.A.0007: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFW",
+   "issue_utc": "2020-09-16T06:03:00Z",
+   "product_id": "202009160603-KMOB-WGUS54-FFWMOB",
+   "why": "KMOB.FF.W.0028: latest product with its details by the cutoff"
+  }
+ ],
+ "optional_sources": [
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFS",
+   "issue_utc": "2020-09-16T00:47:00Z",
+   "product_id": "202009160047-KMOB-WGUS74-FFSMOB",
+   "why": "KMOB.FF.W.0023 ended in the 24 h before the cutoff"
+  },
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFW",
+   "issue_utc": "2020-09-16T04:00:00Z",
+   "product_id": "202009160400-KMOB-WGUS54-FFWMOB",
+   "why": "KMOB.FF.W.0027 ended in the 24 h before the cutoff"
+  }
+ ],
+ "evaluation_scope": {
+  "steps_run": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "steps_not_run": [
+   6,
+   7
+  ],
+  "conditions": {
+   "A": {
+    "shenglin_definition": "Same AI model, seven-step workflow summary, web tools, no FLAI database list",
+    "as_run": "Same AI model, task prompt (task/common_prompt.md), no FLAI database list, NO web tools"
+   },
+   "B": {
+    "shenglin_definition": "Same AI model/agent, seven-step workflow summary, web tools, FLAI database list",
+    "as_run": "Same AI model, the same task prompt plus the FLAI database list (task/condition_B_prompt.md), NO web tools"
+   },
+   "C": {
+    "shenglin_definition": "FLAI platform, web tools",
+    "as_run": "FLAI platform (database flai_map_clean, retrieval as of the decision time) with the same answer model and the same task prompt, NO web tools"
+   }
+  },
+  "runs_per_condition": 1,
+  "web_search": false,
+  "task_prompt": "task/common_prompt.md (B: + FLAI database list, task/condition_B_prompt.md)",
+  "run_inputs": "../run_config.json",
+  "deviations_from_protocol": [
+   "No web tools in any condition: models had no web search or browsing (design decision before the runs). Shenglin's A, B and C each list web tools.",
+   "The task prompt asks for steps 1-5 (assessment JSON and public story); steps 6-7 (visual plan, infographic) were not run, so the prompt is a five-step workflow, not the seven-step summary.",
+   "Model versions are the API model ids sent with each request; the dated snapshot a provider resolved an alias to was not saved.",
+   "Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit (provider default); measured tokens are recorded for every run."
+  ]
+ },
+ "case_version": "v4",
+ "package_built_utc": "2026-12-03T12:59:14Z"
+}

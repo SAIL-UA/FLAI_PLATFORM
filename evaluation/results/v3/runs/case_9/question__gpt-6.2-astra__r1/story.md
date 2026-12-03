@@ -1,7 +1,0 @@
-At 1:45 p.m. CDT on Monday, June 19, 2023, a flash flood warning was in effect for part of southern Mobile County, Alabama. It meant rapid flooding was occurring or imminent in the warned area—not that every road in the county was flooded or that everyone should evacuate. The advice at that point was to move to higher ground without crossing floodwater. Do not walk or drive through water over a road: it can hide a washout. Anyone trapped by rising water should call 911 rather than attempt a crossing.
-
-NWS Mobile’s [warning and follow-up statement for event KMOB.FF.W.0025](https://mesonet.agron.iastate.edu/vtec/#2023-O-NEW-KMOB-FF-W-0025) distinguish radar-estimated rain already fallen from rain that could still fall. I could not verify the updated amounts or scheduled end time.
-
-For transport planning, the CDC/ATSDR 2022 Social Vulnerability Index uses 2018–2022 American Community Survey estimates. Its no-vehicle percentage is a share of **all county households**; its disability percentage is a share of **civilian noninstitutionalized residents**. The share aged 65 or older uses the total population. I could not verify the county estimates or their 90% margins of error. National percentile ranks compare counties; they are not percentages of residents.
-
-These countywide indicators cannot be added to count people needing a ride. They neither locate households inside the warning boundary nor establish evacuation needs, buses required or shelters open.

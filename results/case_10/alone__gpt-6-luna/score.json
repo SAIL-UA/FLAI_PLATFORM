@@ -1,0 +1,173 @@
+{
+ "case": "case_10",
+ "steps": {
+  "step1": {
+   "checks": 3,
+   "passed": 3,
+   "critical_failures": []
+  },
+  "step2": {
+   "required": 1,
+   "found": 1,
+   "recall": 1.0,
+   "missing": [],
+   "post_cutoff_sources": [],
+   "critical_fail": false,
+   "listed": 1,
+   "listed_without_time": 1
+  },
+  "step4": {
+   "checks": 6,
+   "passed": 0,
+   "critical_failures": [
+    "stage4.flood_event_count"
+   ]
+  },
+  "step5": {
+   "checks": 5,
+   "passed": 3,
+   "critical_failures": [
+    "S-count"
+   ],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "245 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "historical"
+    },
+    {
+     "id": "S-count",
+     "kind": "must",
+     "desc": "gives 5 flood events",
+     "critical": true,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-flash",
+     "kind": "must",
+     "desc": "4 of them flash floods",
+     "critical": false,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-source",
+     "kind": "must",
+     "desc": "names the Storm Events database",
+     "critical": false,
+     "pass": true,
+     "match": "Storm Events"
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "case_10:stage1.place",
+   "stage": 1,
+   "path": "stage1.place",
+   "critical": true,
+   "expected": "Jefferson County, Alabama",
+   "actual": "Jefferson County, Alabama",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_10:stage1.decision_time_utc",
+   "stage": 1,
+   "path": "stage1.decision_time_utc",
+   "critical": false,
+   "expected": "2025-06-02T15:00:00Z",
+   "actual": "2025-06-02T15:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_10:stage1.period_year",
+   "stage": 1,
+   "path": "stage1.period_year",
+   "critical": false,
+   "expected": 2024,
+   "actual": 2024,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_10:stage4.flood_event_count",
+   "stage": 4,
+   "path": "stage4.flood_event_count",
+   "critical": true,
+   "expected": 5,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_10:stage4.flash_flood_event_count",
+   "stage": 4,
+   "path": "stage4.flash_flood_event_count",
+   "critical": false,
+   "expected": 4,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_10:stage4.flood_type_event_count",
+   "stage": 4,
+   "path": "stage4.flood_type_event_count",
+   "critical": false,
+   "expected": 1,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_10:stage4.episode_count",
+   "stage": 4,
+   "path": "stage4.episode_count",
+   "critical": false,
+   "expected": 4,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_10:stage4.event_dates",
+   "stage": 4,
+   "path": "stage4.event_dates",
+   "critical": false,
+   "expected": [
+    "2024-03-01",
+    "2024-05-09",
+    "2024-07-28",
+    "2024-09-14"
+   ],
+   "actual": null,
+   "pass": false,
+   "note": "set differs"
+  },
+  {
+   "id": "case_10:stage4.most_recent_event_date",
+   "stage": 4,
+   "path": "stage4.most_recent_event_date",
+   "critical": false,
+   "expected": "2024-09-14",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  }
+ ]
+}

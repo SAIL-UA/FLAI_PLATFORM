@@ -1,0 +1,188 @@
+{
+ "case_id": "case_5",
+ "stage1": {
+  "place": "Gulf Shores and Foley, Baldwin County, Alabama",
+  "decision_time_utc": "2020-09-16T17:00Z",
+  "window_end_utc": "2020-09-16T22:30Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Warning (Flash Flood Emergency) KMOB.FF.W.0032",
+    "issue_utc": "2020-09-16T14:33Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Warning KMOB.FF.W.0031 (NEW)",
+    "issue_utc": "2020-09-16T10:00Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Warning KMOB.FF.W.0031 (EXT)",
+    "issue_utc": "2020-09-16T16:48Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Warning KMOB.FF.W.0033",
+    "issue_utc": "2020-09-16T14:49Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flood Watch (Flash Flood Watch) KMOB.FF.A.0007",
+    "issue_utc": "2020-09-16T14:50Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Warning KMOB.FF.W.0030",
+    "issue_utc": "2020-09-16T08:58Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Warning KMOB.FF.W.0028",
+    "issue_utc": "2020-09-16T06:03Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Warning KMOB.FF.W.0027",
+    "issue_utc": "2020-09-16T04:00Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flood Statement (Flood Advisory) KMOB.FA.Y.0098",
+    "issue_utc": "2020-09-16T02:54Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Statement KMOB.FF.W.0026",
+    "issue_utc": "2020-09-16T01:48Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flash Flood Statement KMOB.FF.W.0023",
+    "issue_utc": "2020-09-16T00:47Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flood Warning KMOB.FL.W.0073 (Fish River near Silverhill)",
+    "issue_utc": "2020-09-16T13:42Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flood Warning KMOB.FL.W.0074 (Styx River near Elsanor)",
+    "issue_utc": "2020-09-16T13:42Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flood Warning KMOB.FL.W.0076 (Perdido River near Barrineau Park)",
+    "issue_utc": "2020-09-16T13:19Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "River forecasts (FSHA1, STXA1, WBYA1)",
+    "issue_utc": "2020-09-16T13:11Z"
+   },
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Hydrologic Statement (RVS)",
+    "issue_utc": "2020-09-16T15:28Z"
+   },
+   {
+    "issuer": "NWS Mobile (issued by NWS Key West)",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2020-09-16T12:22Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "KMOB.FF.W.0032 (issued 14:33Z, NEW, no later update): CURRENT. Flash Flood Emergency for southeastern Baldwin County. It lists Gulf Shores and Foley. It runs until 22:30Z (5:30 PM CDT), 330 minutes after the decision time. Tags: RADAR INDICATED, CATASTROPHIC. This is the governing alert.",
+   "KMOB.FF.W.0031: CURRENT. The latest product is the EXT issued 16:48Z, which replaces the 10:00Z NEW. It covers all of Baldwin County and lists Gulf Shores and Foley. It runs until 18:00Z (1:00 PM CDT), 60 minutes remaining. The detection tag changed from RADAR INDICATED to OBSERVED (emergency management report), and the CONSIDERABLE damage threat tag was added. The end time was extended from an original 16:00Z.",
+   "KMOB.FF.W.0033 (issued 14:49Z): in effect but ABOUT ANOTHER AREA. It covers north central Baldwin and interior south-central Alabama. Its polygon's southern edge is near 30.86N. Its town list (Bay Minette, Atmore and others) does not include Gulf Shores or Foley.",
+   "KMOB.FF.A.0007 Flash Flood Watch: CURRENT. The latest CON was issued 14:50Z and replaces 12 earlier products. It covers Baldwin Coastal and Central zones and names Gulf Shores and Foley. It runs until 2020-09-17T12:00Z.",
+   "KMOB.FF.W.0028 (issued 06:03Z): ENDED. It expired 12:00Z, 5.00 h before the decision time. It was a Flash Flood Emergency (CATASTROPHIC) for Baldwin and Escambia FL. Its reports are not new.",
+   "KMOB.FF.W.0027 (issued 04:00Z): ENDED. It expired 11:45Z, covering Baldwin, Mobile and Florida Panhandle counties. Its exact area text is not in the data.",
+   "KMOB.FA.Y.0098 (issued 02:54Z): ENDED. It expired 08:45Z, covering the same county set as 0031. Its exact area text is not in the data.",
+   "KMOB.FF.W.0026 (latest statement 01:48Z, southern Baldwin) and KMOB.FF.W.0023 (latest statement 00:47Z, southeastern Baldwin): ENDED. Both expired 2020-09-16T04:15Z.",
+   "KMOB.FF.W.0030 (issued 08:58Z): ENDED. It expired 15:00Z. Its county list is identical to 0033's (north central Baldwin and interior counties), so it is treated as another area. Its text and polygon are not in the data, so this is not fully verified.",
+   "River Flood Warnings 0073 (Fish River near Silverhill), 0074 (Styx River near Elsanor) and 0076 (Perdido River near Barrineau Park): CURRENT for Baldwin County. Their polygons are along those rivers, not over the Gulf Shores and Foley town areas. They are used as county context only.",
+   "The Area Forecast Discussion (12:22Z, backup by Key West) lists 'AL...None' for watches and warnings. This conflicts with the active products. The newer warning and watch products govern.",
+   "The River Statement (15:28Z) covers Alabama, Tombigbee and Mobile rivers and Mississippi rivers, not the Gulf Shores and Foley streams. The Weeks Bay tide gauge forecast crest is below action stage."
+  ],
+  "rainfall_kind": "radar_estimate",
+  "recently_ended_alerts": [
+   "KMOB.FF.W.0028",
+   "KMOB.FF.W.0027",
+   "KMOB.FF.W.0026",
+   "KMOB.FF.W.0023",
+   "KMOB.FA.Y.0098"
+  ]
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "flash_flood_emergency_in_effect": true,
+  "flash_flood_warnings_in_effect": [
+   "KMOB.FF.W.0032",
+   "KMOB.FF.W.0031"
+  ],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": true,
+  "flood_watch_event_id": "KMOB.FF.A.0007",
+  "flood_watch_expires_utc": "2020-09-17T12:00Z",
+  "governing_alert_type": "flash_flood_emergency",
+  "governing_event_id": "KMOB.FF.W.0032",
+  "governing_first_issued_utc": "2020-09-16T14:33Z",
+  "governing_latest_update_utc": "2020-09-16T14:33Z",
+  "governing_original_end_utc": "2020-09-16T22:30Z",
+  "governing_expires_utc": "2020-09-16T22:30Z",
+  "governing_minutes_remaining": 330,
+  "governing_was_extended": false,
+  "governing_extension_minutes": 0,
+  "governing_flood_detection": "RADAR INDICATED",
+  "governing_damage_threat_tag": "CATASTROPHIC",
+  "governing_initial_damage_threat_tag": "CATASTROPHIC",
+  "governing_report_source": "radar",
+  "governing_initial_report_source": "radar",
+  "rain_fallen_in": [
+   null,
+   20
+  ],
+  "rain_fallen_mm": [
+   null,
+   508
+  ],
+  "additional_rain_in": null,
+  "expected_rate_in_per_hour": null,
+  "expected_rainfall_in": [
+   5,
+   10
+  ],
+  "expected_rainfall_hours": 8,
+  "initial_rain_fallen_in": [
+   null,
+   20
+  ],
+  "initial_additional_rain_in": null,
+  "primary_protective_action": "move_to_higher_ground_now",
+  "last_ended_ffw_event_id": "KMOB.FF.W.0028",
+  "last_ended_ffw_how": "expired",
+  "last_ended_ffw_end_utc": "2020-09-16T12:00Z",
+  "last_ended_ffw_scheduled_end_utc": "2020-09-16T12:00Z",
+  "hours_since_last_ended_ffw": 5.0,
+  "last_ended_ffw_was_emergency": true,
+  "last_ended_ffw_rain_fallen_in": [
+   null,
+   20
+  ],
+  "people_exposed": null,
+  "persons_requiring_evacuation": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "flood_depth_ft": null,
+  "flooded_road_count": null,
+  "water_rescue_count": null,
+  "homes_flooded_count": null,
+  "guaranteed_storm_total_in": null,
+  "interpretation": "At noon CDT a Flash Flood Emergency (KMOB.FF.W.0032, CATASTROPHIC, radar indicated) is in effect for southeastern Baldwin County including Gulf Shores and Foley until 5:30 PM CDT. It reports up to 20 inches of rain already fallen, 5-10 more inches expected in 8 hours, and multiple water rescues with water entering homes. A second Flash Flood Warning (KMOB.FF.W.0031, CONSIDERABLE, flash flooding observed by emergency management) runs only until 1:00 PM CDT, and the Flash Flood Watch runs through 7 AM CDT Thursday. The threat is life-threatening and ongoing, and the official call to action is to move to higher ground now and not travel unless fleeing flooding."
+ }
+}

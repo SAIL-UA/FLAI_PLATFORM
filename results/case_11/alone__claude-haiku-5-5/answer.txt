@@ -1,0 +1,34 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_11",
+    "stage1": {
+      "place": "Tuscaloosa County, Alabama",
+      "decision_time_utc": "2024-11-12T16:00:00Z",
+      "period_month": "2024-10"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No October 2024 county value for Tuscaloosa County was retrieved from the NOAA NCEI nClimGrid county monthly precipitation record in this assessment, so precip_in and precip_mm are null rather than estimated.",
+        "No 2020-2023 October values for Tuscaloosa County were retrieved, so october_mean_2020_2023_in is null and no mean, percent, or drier-than-mean comparison can be made.",
+        "Decision time 10 a.m. CST on 2024-11-12 is 16:00Z, since CST is UTC-6 and daylight saving time had ended on 2024-11-03.",
+        "The nClimGrid product is a gridded, area-averaged county value. It is not a single rain gauge reading, and local totals can differ substantially from the county mean.",
+        "No later data or post-decision-time information was used."
+      ]
+    },
+    "stage4": {
+      "precip_in": null,
+      "precip_mm": null,
+      "october_mean_2020_2023_in": null,
+      "percent_of_mean": null,
+      "drier_than_mean": null,
+      "interpretation": "The October 2024 county total and the 2020-2023 October mean could not be confirmed from the records used here, so the comparison is left unresolved. Without those two values, it cannot be said whether October 2024 was wetter or drier than recent Octobers. The NCEI nClimGrid county record for Tuscaloosa County should be checked directly before any conclusion is drawn."
+    }
+  },
+  "story_md": "# Tuscaloosa County October 2024 rain: a historical replay\n\nThis is a historical replay. It describes what was known on Tuesday, November 12, 2024, at 10 a.m. Central time, for Tuscaloosa County, Alabama. It is not a current forecast or observation.\n\n**The question:** How much rain fell in Tuscaloosa County in October 2024, and how does that compare with recent Octobers?\n\n**What we can say:** I could not confirm the county's October 2024 total from the NOAA county record, so this story does not give a figure in inches or millimetres. I also could not confirm the 2020 to 2023 October average, so no comparison with recent Octobers can be made. Printing a number I had not checked would mean guessing.\n\n**What a county average hides:** A county total is an average over a large area. Thunderstorms and heavy rain bands can soak one part of the county and miss another. A farm, a neighborhood, or a street can differ a lot from the county figure.\n\n**What is not known:** The exact October 2024 total, whether that month was wetter or drier than the 2020 to 2023 Octobers, and how nearby rain gauges compare with the county average.\n\n**What to do:**\n- Check the NOAA NCEI nClimGrid county record for Tuscaloosa County for October 2024 and for October 2020 through 2023.\n- Compare the result with your own rain gauge or the nearest National Weather Service cooperative station.\n- For irrigation, soil moisture, or planting decisions, follow updates from your local Alabama Cooperative Extension System office.\n\n**Sources (issue times as stated, or not stated):**\n- NOAA NCEI, nClimGrid county monthly precipitation, Tuscaloosa County, Alabama. Dataset; issue time not stated. No values were retrieved for this assessment."
+  }
+}
+```

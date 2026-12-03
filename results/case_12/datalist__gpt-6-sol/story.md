@@ -1,0 +1,9 @@
+## Colbert County rainfall in March
+
+This is a historical replay of a question asked at 10 a.m. CDT on March 10, 2025. The requested comparison is March rainfall against the other months in Colbert County, using monthly averages calculated from the full years 2020–2024. The rainfall records themselves were not supplied. That means March’s average, its rank among the 12 months, and whether it is wetter than the monthly average are **not known from the available information**. A missing value is not a dry month.
+
+The watershed boundary records were not supplied either. Consequently, this assessment cannot verify which major river basin Colbert County drains to or use a verified basin assignment to answer the Alabama River part of the question. Even if March proved relatively wet in the county, a county rainfall average alone would not establish that it primes a particular river basin for flooding. Flooding also depends on where rain falls across that basin, antecedent conditions, and subsequent weather.
+
+Before using this comparison for planning, obtain the 60 NOAA county monthly totals for 2020–2024, calculate each calendar month’s five-year average, and check Colbert County’s drainage against the watershed boundaries. For an actual flood concern, follow current official weather and river information rather than treating a historical monthly average as a forecast.
+
+**Sources identified for this replay:** NOAA NCEI nClimGrid county monthly precipitation totals (dataset; issue time not provided); US Geological Survey Watershed Boundary Dataset (dataset; issue time not provided). Neither dataset’s underlying records were available here.

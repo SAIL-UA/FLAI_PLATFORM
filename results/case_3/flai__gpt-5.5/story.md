@@ -1,0 +1,9 @@
+Jefferson County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+This is a historical replay, using only information available at 8:30 p.m. CDT Wednesday, October 6, 2021, which is 2021-10-07T01:30:00Z. At that time, Jefferson County was under an in-effect Flash Flood Warning, event KBMX.FF.W.0063. The governing alert was the newest Flash Flood Statement from NWS Birmingham, issued at 2021-10-07T01:14:00Z. It kept the warning in effect until 2021-10-07T03:15:00Z, or 10:15 p.m. CDT, 105 minutes after the decision time.
+
+The warning said Doppler radar indicated thunderstorms producing heavy rain. It estimated that 3 to 5 inches of rain had already fallen, equal to 76.2 to 127.0 mm, and that another 3 to 5 inches was possible. The alert carried the tags FLASH FLOOD...RADAR INDICATED and FLASH FLOOD DAMAGE THREAT...CONSIDERABLE. It described the hazard as life-threatening flash flooding and specifically warned of flooding of creeks and streams, urban areas, highways, streets and underpasses. Locations listed included Birmingham, Hoover, Vestavia Hills, Bessemer, Homewood, Mountain Brook, Trussville, Gardendale, Irondale, Fairfield, Center Point, Pleasant Grove and Clay.
+
+A Flood Advisory, KBMX.FA.Y.0191, was also in effect until 2021-10-07T02:45:00Z, and a Flash Flood Watch, KBMX.FF.A.0008, was in effect through 2021-10-07T12:00:00Z. What is not known from these official products: exact flood depth, flooded-road count, water-rescue count, homes flooded, people exposed, open shelters, or verified safe routes.
+
+People should move to higher ground now if in a flood-prone or threatened area, avoid flooded roads, and be especially cautious at night. Sources: NWS Birmingham Flash Flood Warning issued 2021-10-07T00:17:00Z; Flash Flood Statement issued 2021-10-07T01:14:00Z; Flood Advisory issued 2021-10-06T23:43:00Z; Flood Watch issued 2021-10-06T20:05:00Z; Area Forecast Discussion issued 2021-10-06T20:47:00Z.

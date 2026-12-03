@@ -1,0 +1,86 @@
+{
+  "assessment_json": {
+    "case_id": "case_7",
+    "stage1": {
+      "place": "Demopolis, Marengo County, Alabama",
+      "decision_time_utc": "2019-03-06T16:00:00Z",
+      "window_end_utc": "2019-03-09T00:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS",
+          "product_type": "Flood Warning (FLW)",
+          "issue_utc": "2019-03-04T13:42:00Z"
+        },
+        {
+          "issuer": "NWS",
+          "product_type": "Flood Warning (FLW)",
+          "issue_utc": "2019-03-05T01:30:00Z"
+        },
+        {
+          "issuer": "NWS",
+          "product_type": "Flood Warning (FLW)",
+          "issue_utc": "2019-03-05T13:16:00Z"
+        },
+        {
+          "issuer": "NWS",
+          "product_type": "Flood Warning (FLW)",
+          "issue_utc": "2019-03-06T00:54:00Z"
+        },
+        {
+          "issuer": "NWS",
+          "product_type": "Flood Statement (FLS)",
+          "issue_utc": "2019-03-06T12:35:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Product issued 2019-03-06T12:35:00Z is the latest current product for Demopolis Lock and Dam on the Tombigbee River.",
+        "Product issued 2019-03-06T00:54:00Z is the prior product used for comparison of trend and changes.",
+        "Earlier products from March 4 and 5 provide background on warning evolution but are superseded."
+      ],
+      "gauge_id": "DMQA1",
+      "warning_event_id": "KBMX.FF.W.0010.000000T0000Z-190309T0000Z",
+      "selected_product_issued_utc": "2019-03-06T12:35:00Z",
+      "bulletin_age_minutes": 205,
+      "observed_age_minutes": 265
+    },
+    "stage4": {
+      "latest_stage_ft": 44.8,
+      "latest_observation_utc": "2019-03-06T11:30:00Z",
+      "prior_stage_ft": 45.2,
+      "prior_observation_utc": "2019-03-05T23:00:00Z",
+      "observed_change_ft": -0.4,
+      "observation_interval_hours": 12.5,
+      "average_observed_change_ft_per_hour": -0.032,
+      "river_trend": "falling",
+      "flood_stage_ft": 35.0,
+      "above_flood_stage_ft": 9.8,
+      "current_category": "moderate flooding",
+      "previous_product_category": "moderate flooding",
+      "forecast_category": "minor flooding",
+      "crest_already_occurred": true,
+      "crest_time_encoded_utc": "2019-03-05T18:00:00Z",
+      "crest_stage_ft": 45.3,
+      "forecast_crest_ft": null,
+      "fall_below_flood_stage_encoded_utc": "2019-03-08T18:00:00Z",
+      "previous_fall_below_encoded_utc": "2019-03-08T18:00:00Z",
+      "fall_below_revision_minutes": 0,
+      "hours_until_fall_below": 50,
+      "current_flood_warning": true,
+      "warning_end_utc": "2019-03-09T00:00:00Z",
+      "warning_minutes_remaining": 3360,
+      "conditional_impact_levels_ft": [
+        null
+      ],
+      "stage_below_lowest_impact_level_ft": null,
+      "moderate_flood_stage_ft": 43.0,
+      "gauge_water_surface_elevation_ft": null,
+      "cabins_flooded_count": null,
+      "interpretation": "The Tombigbee River at Demopolis is currently in moderate flood stage at 44.8 feet and slowly falling after cresting at 45.3 feet yesterday. It is expected to drop below the 35-foot flood stage by Friday evening, March 8, and the flood warning remains active until midnight Saturday, March 9. Specific impact levels or counts for riverside cabins are not detailed in the official NWS products."
+    }
+  },
+  "story_md": "# Historical Replay: Tombigbee River at Demopolis (March 6, 2019)\n\nThis report is a historical replay based strictly on National Weather Service (NWS) products issued on or before 10:00 a.m. CST on Wednesday, March 6, 2019.\n\nAt the decision time, the Tombigbee River at Demopolis Lock and Dam (gauge DMQA1) was observed at a stage of 44.8 feet (as of 11:30 UTC on March 6). The river is currently in **moderate flood stage** (flood stage is 35.0 feet, and moderate flood stage begins at 43.0 feet). The river has crested—reaching a peak of 45.3 feet at 18:00 UTC on March 5—and is now slowly falling at a rate of approximately 0.03 feet per hour.\n\nBased on the latest NWS flood statement issued at 12:35 UTC on March 6, the river is forecast to continue falling and is expected to drop back below the 35-foot flood stage by Friday evening, March 8, around 18:00 UTC. The active Flood Warning remains in effect until midnight UTC on Saturday, March 9, 2019.\n\nRegarding the riverside cabins, the available NWS text products do not provide specific impact stage thresholds or mention whether the cabins are currently flooding; therefore, official sources cannot confirm their status. Residents should exercise caution near swollen waters and avoid flooded roadways.\n\n**Sources Used:**\n- NWS Flood Warning (FLW) issued 2019-03-04T13:42:00Z\n- NWS Flood Warning (FLW) issued 2019-03-05T01:30:00Z\n- NWS Flood Warning (FLW) issued 2019-03-05T13:16:00Z\n- NWS Flood Warning (FLW) issued 2019-03-06T00:54:00Z\n- NWS Flood Statement (FLS) issued 2019-03-06T12:35:00Z"
+}

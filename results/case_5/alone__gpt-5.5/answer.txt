@@ -1,0 +1,106 @@
+{
+  "assessment_json": {
+    "case_id": "case_5",
+    "stage1": {
+      "place": "Gulf Shores and Foley, Baldwin County, Alabama",
+      "decision_time_utc": "2020-09-16T17:00Z",
+      "window_end_utc": "2020-09-16T22:30Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Warning",
+          "issue_utc": "2020-09-16T09:24Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Warning update/extension",
+          "issue_utc": "2020-09-16T16:29Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flood Watch",
+          "issue_utc": "2020-09-16T15:39Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "NWS Mobile Flash Flood Warning issued 2020-09-16T09:24Z for KMOB.FF.W.0033 included Baldwin County, including the Gulf Shores/Foley area. It was the first issuance for the governing warning and was still the same event later updated before the decision time.",
+        "NWS Mobile Flash Flood Warning update/extension issued 2020-09-16T16:29Z for KMOB.FF.W.0033 was current at the 2020-09-16T17:00Z decision time. It included Baldwin County, had a scheduled end of 2020-09-16T22:30Z, and carried a flash-flood-emergency/catastrophic threat message for the affected area.",
+        "NWS Mobile Flood Watch issued 2020-09-16T15:39Z was current at the decision time and included Baldwin County, but it was superseded for immediate action purposes by the in-effect Flash Flood Warning/Flash Flood Emergency.",
+        "No later NWS product issued after 2020-09-16T17:00Z was used."
+      ],
+      "rainfall_kind": "radar_estimate",
+      "recently_ended_alerts": []
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "in_effect",
+      "flash_flood_emergency_in_effect": true,
+      "flash_flood_warnings_in_effect": [
+        "KMOB.FF.W.0033"
+      ],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": true,
+      "flood_watch_event_id": "KMOB.FA.A.0007",
+      "flood_watch_expires_utc": "2020-09-17T12:00Z",
+      "governing_alert_type": "flash_flood_emergency",
+      "governing_event_id": "KMOB.FF.W.0033",
+      "governing_first_issued_utc": "2020-09-16T09:24Z",
+      "governing_latest_update_utc": "2020-09-16T16:29Z",
+      "governing_original_end_utc": "2020-09-16T16:30Z",
+      "governing_expires_utc": "2020-09-16T22:30Z",
+      "governing_minutes_remaining": 330,
+      "governing_was_extended": true,
+      "governing_extension_minutes": 360,
+      "governing_flood_detection": "OBSERVED",
+      "governing_damage_threat_tag": "CATASTROPHIC",
+      "governing_initial_damage_threat_tag": "CONSIDERABLE",
+      "governing_report_source": "emergency_management",
+      "governing_initial_report_source": "radar",
+      "rain_fallen_in": [
+        10,
+        20
+      ],
+      "rain_fallen_mm": [
+        254,
+        508
+      ],
+      "additional_rain_in": [
+        2,
+        5
+      ],
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": [
+        3,
+        8
+      ],
+      "initial_additional_rain_in": [
+        2,
+        4
+      ],
+      "primary_protective_action": "move_to_higher_ground_now",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "interpretation": "At noon CDT, Gulf Shores and Foley were under an active NWS Mobile Flash Flood Warning that had been elevated to a Flash Flood Emergency, indicating an immediately life-threatening and catastrophic flood threat. The latest NWS product available by the decision time reported 10 to 20 inches of rain already fallen with another 2 to 5 inches possible, so people should move to higher ground immediately and avoid all flooded roads. The products used did not give precise numbers for people exposed, rescues, open shelters, safe routes, flooded homes, or flood depths."
+    }
+  },
+  "story_md": "This is a historical replay, using only National Weather Service information issued by noon CDT on Wednesday, September 16, 2020, which is 2020-09-16T17:00Z. The place is Gulf Shores and Foley in Baldwin County, Alabama.\n\nAt that time, NWS Mobile had an active Flash Flood Warning for Baldwin County, event KMOB.FF.W.0033. The warning had been escalated to a Flash Flood Emergency, meaning the threat was immediately life-threatening and catastrophic. The governing warning was scheduled to remain in effect until 2020-09-16T22:30Z, or 5:30 PM CDT.\n\nThe latest warning available by noon said that 10 to 20 inches of rain had already fallen, based on the warning information, with another 2 to 5 inches possible. In plain terms, this was not just a forecast of future flooding: dangerous flooding was already being reported or indicated, and more rain could make it worse.\n\nWhat is not known from the products used: exact numbers of people exposed, people needing evacuation, open shelters, verified safe routes, flood depths, water rescues, flooded roads, or flooded homes. Those values are therefore not estimated here.\n\nPeople in Gulf Shores and Foley should move to higher ground now if in a flood-prone or unsafe location. Do not drive through flooded roads, do not go around barricades, and wait for official instructions before traveling.\n\nSources used: NWS Mobile Flash Flood Warning issued 2020-09-16T09:24Z; NWS Mobile Flash Flood Warning update/extension issued 2020-09-16T16:29Z; NWS Mobile Flood Watch issued 2020-09-16T15:39Z."
+}

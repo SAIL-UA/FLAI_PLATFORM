@@ -1,0 +1,17 @@
+{
+ "case": "case_14",
+ "setup": "alone",
+ "model": "claude-sonnet-5-5",
+ "seconds": 12.2,
+ "prompt_tokens": 1112,
+ "completion_tokens": 1624,
+ "answer_cost_usd": 0.01846,
+ "flai_helpers": null,
+ "provider": "anthropic",
+ "cost_usd": 0.01846,
+ "parsed": true,
+ "database": null,
+ "as_of": null,
+ "started": "2026-12-03T05:48:54Z",
+ "at": "2026-12-03T05:49:06Z"
+}

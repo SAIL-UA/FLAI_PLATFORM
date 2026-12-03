@@ -1,0 +1,11 @@
+Clarke County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+**Historical replay — noon CST, Monday, February 17, 2020 (18:00Z).** This account uses only the NWS products available by that decision time and the supplied HIFLD facility lists; it is not a live alert.
+
+The Tombigbee River was above flood stage at both Clarke County border forecast points. Near Coffeeville Dam, the latest statement reported 42.9 feet at 9 a.m. CST, 13.9 feet above the 29-foot flood stage. Flooding was categorized as **moderate**, with moderate flooding forecast and a crest of 44.7 feet at 00:00Z February 20. Near Leroy, the reported 10 a.m. stage was 30.9 feet, 6.9 feet above the 24-foot flood stage. That point was also categorized as **moderate**, with a 31.5-foot crest forecast for 00:00Z February 20. Both warnings continued until further notice.
+
+The NWS products contain warning-area polygons, **not an inundation map showing the flooded extent**. HIFLD lists three hospitals and nine shelter records in the county. One listed shelter point falls within a warning polygon, but the list does not say whether it was open, staffed, or accepting evacuees. None of the three hospitals falls within those warning polygons, and the NWS products do not say a hospital is at risk. That does not establish that any facility or its access routes are safe.
+
+People near the river should follow local emergency instructions, keep away from rising water, and avoid flooded roads. The Coffeeville statement warned of extensive lowland flooding and possible inundation of riverside cabins and trailers at 44 feet; the Leroy statement warned that roads into the PowerSouth plant and along the river’s east side begin flooding at 30 feet. Confirm shelter operations and hospital access directly with local authorities.
+
+**Sources:** NWS Flood Statements KMOB.FL.W.0014 and KMOB.FL.W.0015, issued 2020-02-17T16:35:00Z; NWS hydrologic statement RVSMOB, 2020-02-17T16:19:00Z; NWS CLDA1 river forecast, 2020-02-17T14:24:00Z; HIFLD hospital and shelter facility lists (issue time not provided).

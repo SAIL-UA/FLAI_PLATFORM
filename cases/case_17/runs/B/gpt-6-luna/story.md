@@ -1,0 +1,7 @@
+This is a historical replay for 8:45 a.m. CDT on Sunday, April 6, 2025 (13:45 UTC), not a live alert. I cannot verify from the material provided whether a flash flood warning, flood advisory, or flood watch covered the University of Alabama Quad at that time. I also cannot identify the nearest listed shelters or their listed capacity: the underlying NWS archive products and HIFLD shelter records were not included here. That does not mean there were no alerts or nearby facilities.
+
+A facility appearing in a shelter database is not necessarily an open shelter. A listed facility should not be treated as open unless officials announce that it is operating. Its listed capacity, if available, is not confirmation that space is currently available. The open-shelter count and the number of facilities in the 100-year floodplain are also unverified.
+
+For an actual flooding emergency, check current National Weather Service alerts and follow instructions from local emergency management. Do not enter floodwater; if flooding threatens, move to higher ground and call 911 for an immediate emergency. Confirm any shelter’s operating status, location, and accessibility with officials before traveling there.
+
+**Sources and issue times:** No individual NWS products or HIFLD shelter records could be verified from the information supplied, so there are no source issue times to report. The permitted source collections named in the prompt are NWS products from the relevant offices and the HIFLD national shelter facility list.

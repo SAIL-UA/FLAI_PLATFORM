@@ -1,0 +1,51 @@
+{
+ "case": "case_5",
+ "setup": "datalist",
+ "model": "claude-opus-5-5",
+ "seconds": 33.1,
+ "prompt_tokens": 2839,
+ "completion_tokens": 3636,
+ "cost_usd": 0.08408,
+ "parsed": true,
+ "database": null,
+ "at": "2026-12-03T03:31:40Z",
+ "condition": "B",
+ "condition_description": "model + list of the data sources FLAI holds",
+ "condition_definition": {
+  "shenglin_definition": "Same AI model/agent, seven-step workflow summary, web tools, FLAI database list",
+  "as_run": "Same AI model, the same task prompt plus the FLAI database list (task/condition_B_prompt.md), NO web tools"
+ },
+ "declared_inputs": {
+  "model_id": "claude-opus-5-5",
+  "provider": "anthropic",
+  "model_version_note": "API model id as sent; resolved snapshot not recorded",
+  "endpoint": "POST https://api.anthropic.com/v1/messages (anthropic-version 2023-06-01)",
+  "parameters": {
+   "max_tokens": 32000,
+   "output_config": {
+    "effort": "high"
+   }
+  },
+  "declared_max_output_tokens": 32000,
+  "reasoning_effort": "high",
+  "declared_max_input_tokens": null,
+  "temperature": "provider default",
+  "task_prompt": "task/common_prompt.md + FLAI database list (task/condition_B_prompt.md)",
+  "web_tools": false,
+  "runs": 1
+ },
+ "scope": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "stages_not_run": {
+  "6": "NOT_RUN",
+  "7": "NOT_RUN"
+ },
+ "runs_per_condition": 1,
+ "web_search": false,
+ "prompt_file": "prompt.md (exact text sent)"
+}

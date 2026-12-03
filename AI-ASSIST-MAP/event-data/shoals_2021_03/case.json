@@ -1,7 +1,0 @@
-{
- "name": "Severe storms and flash flooding, March 2021",
- "decision_time_utc": "2021-03-16T12:00Z",
- "window_hours": 48,
- "note": "Products issued at or before 7 a.m. CDT Tuesday, March 16, 2021.",
- "tailwater_as_stage": true
-}

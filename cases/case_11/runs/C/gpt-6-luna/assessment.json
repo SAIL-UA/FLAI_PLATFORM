@@ -1,0 +1,34 @@
+{
+ "case_id": "case_11",
+ "stage1": {
+  "place": "Tuscaloosa County, Alabama",
+  "decision_time_utc": "2024-11-12T16:00:00Z",
+  "period_month": "2024-10"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "nClimGrid county monthly precipitation totals",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used the October records for 2020\u20132024 in the provided precipitation history: 4.59, 3.01, 2.72, 0.54, and 0.16 inches, respectively.",
+   "The 2020\u20132023 October mean is (4.59 + 3.01 + 2.72 + 0.54) / 4 = 2.715 inches, rounded to 2.72 inches.",
+   "The October 2024 total is 0.16 inches. Conversion: 0.16 \u00d7 25.4 = 4.064 mm, rounded to 4.1 mm.",
+   "0.16 / 2.715 \u00d7 100 = 5.9%, rounded to 6% of the 2020\u20132023 mean; therefore it was drier than that mean.",
+   "The data provided do not specify a separate publication timestamp or show how rainfall varied within the county."
+  ]
+ },
+ "stage4": {
+  "precip_in": 0.16,
+  "precip_mm": 4.1,
+  "october_mean_2020_2023_in": 2.72,
+  "percent_of_mean": 6,
+  "drier_than_mean": true,
+  "interpretation": "Tuscaloosa County recorded 0.16 inches of precipitation in October 2024, about 6% of the 2.72-inch mean for October 2020\u20132023. This was substantially drier than that recent four-year comparison mean."
+ }
+}

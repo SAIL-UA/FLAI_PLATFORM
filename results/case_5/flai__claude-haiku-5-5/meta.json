@@ -1,0 +1,12 @@
+{
+ "case": "case_5",
+ "setup": "flai",
+ "model": "claude-haiku-5-5",
+ "seconds": 95.7,
+ "prompt_tokens": 57659,
+ "completion_tokens": 23639,
+ "cost_usd": 0.04759,
+ "parsed": true,
+ "database": "flai_map_clean",
+ "at": "2026-12-03T03:39:11Z"
+}

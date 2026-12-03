@@ -1,0 +1,69 @@
+{
+  "assessment_json": {
+    "case_id": "case_19",
+    "stage1": {
+      "place": "Montgomery, Montgomery County, Alabama",
+      "decision_time_utc": "2020-02-21T16:00:00Z",
+      "window_end_utc": "2020-02-24T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Statement, Alabama River at Montgomery (MGMA1)",
+          "issue_utc": "2020-02-21T14:37:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Statement, Alabama River at Montgomery (MGMA1)",
+          "issue_utc": "2020-02-21T02:09:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Statement, Alabama River at Montgomery (MGMA1)",
+          "issue_utc": "2020-02-20T14:38:00Z"
+        },
+        {
+          "issuer": "NWS",
+          "product_type": "River forecast, Alabama River at Montgomery (MGMA1)",
+          "issue_utc": "2020-02-21T14:17:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The NWS Birmingham Flood Statement issued 2020-02-21T14:37:00Z is the latest supplied MGMA1 warning product at the decision time. Event KBMX.FL.W.0031 is in effect; this product supplies the selected observation and forecast.",
+        "The MGMA1 Flood Statement issued 2020-02-21T02:09:00Z was replaced by the 2020-02-21T14:37:00Z statement. It gives no observed stage or observation time, so those fields cannot be filled from the immediately preceding product.",
+        "The MGMA1 Flood Statement issued 2020-02-20T14:38:00Z was replaced. It reports 39.8 feet at 2020-02-20T14:00:00Z, but it is not the product immediately preceding the selected statement.",
+        "The MGMA1 river forecast issued 2020-02-21T14:17:00Z concerns the correct gauge and corroborates the 44.2-foot forecast crest. It does not supply a newer observation than the selected Flood Statement."
+      ],
+      "gauge_id": "MGMA1",
+      "warning_event_id": "KBMX.FL.W.0031",
+      "selected_product_issued_utc": "2020-02-21T14:37:00Z",
+      "bulletin_age_minutes": 83,
+      "observed_age_minutes": 120
+    },
+    "stage4": {
+      "latest_stage_ft": 42.0,
+      "latest_observation_utc": "2020-02-21T14:00:00Z",
+      "prior_stage_ft": null,
+      "prior_observation_utc": null,
+      "observed_change_ft": null,
+      "flood_stage_ft": 35.0,
+      "above_flood_stage_ft": 7.0,
+      "current_category": "minor",
+      "forecast_category": "minor",
+      "forecast_crest_ft": 44.2,
+      "forecast_crest_time_encoded_utc": "2020-02-22T06:00:00Z",
+      "fall_below_flood_stage_encoded_utc": null,
+      "current_flood_warning": true,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": [
+        45,
+        50
+      ],
+      "interpretation": "The latest reported MGMA1 stage was 42.0 feet, or 42.0 − 35.0 = 7.0 feet above flood stage; the NWS described the flooding as minor. Its forecast crest of 44.2 feet is a prediction, not an observation. The immediately preceding product contains no observation, so a change between those two products cannot be calculated."
+    }
+  },
+  "story_md": "Montgomery, Montgomery County, Alabama belongs to Timezone: America/Chicago (Central Time)\n\nAt 10 a.m. CST on Friday, February 21, 2020 (2020-02-21T16:00:00Z), this **historical replay** asks for the Alabama River’s water level at Montgomery—not a present-day reading. The latest observation in the NWS products available by that decision time was **42.0 feet at 8 a.m. CST (2020-02-21T14:00:00Z)** at the Alabama River at Montgomery gauge, MGMA1. The NWS Flood Statement issued at 2020-02-21T14:37:00Z reported that reading.\n\nFlood stage at this gauge is 35.0 feet, making the observed stage **7.0 feet above flood stage**. The statement said minor flooding was occurring and minor flooding was forecast. Flood Warning KBMX.FL.W.0031 remained in effect until further notice.\n\n**Forecast, not observation:** The NWS expected the river to rise to near **44.2 feet** by Saturday morning; the statement’s encoded crest time is 2020-02-22T06:00:00Z. Its impact statement says residential flooding begins in portions of North Montgomery at 45 feet and that evacuations would likely be needed around 50 feet or higher. Those are conditional impact levels, not reported conditions at individual homes. The statement gives no time when the river will fall below flood stage, and it does not establish the river’s exact level at 10 a.m. CST or water depth at any property.\n\nPeople near the river should stay away from flooded lowlands, never drive through floodwater, follow local officials’ instructions and monitor subsequent NWS updates. **Sources:** NWS Birmingham Flood Statement issued 2020-02-21T14:37:00Z; NWS river forecast issued 2020-02-21T14:17:00Z. For the observation-history check, earlier NWS Birmingham Flood Statements were issued 2020-02-21T02:09:00Z and 2020-02-20T14:38:00Z."
+}

@@ -1,0 +1,29 @@
+{
+ "case_id": "case_10",
+ "stage1": {
+  "place": "Jefferson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period_year": 2024
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No Storm Events records were available to me in this task. The dataset is listed but its contents were not provided, so I did not read any 2024 Jefferson County records.",
+   "Because no records were read, I did not count or estimate flood events. All count and date fields are null, not 0.",
+   "The intended source is the NOAA NCEI Storm Events database, filtered to county Jefferson, Alabama, event types Flood and Flash Flood, begin dates in 2024, as published by 2025-06-02.",
+   "Known caveat: NCEI Storm Events data for recent months is often preliminary and can be revised or added to after publication. Any count as of June 2025 may change.",
+   "A Storm Events record is a reported event with a begin date and a type. One storm can produce several records, so the record count is not the same as the number of storms or the number of flooded places."
+  ]
+ },
+ "stage4": {
+  "flood_event_count": null,
+  "flash_flood_event_count": null,
+  "flood_type_event_count": null,
+  "episode_count": null,
+  "event_dates": null,
+  "most_recent_event_date": null,
+  "interpretation": "The number of 2024 flood events in Jefferson County cannot be stated from the information I was given, because the Storm Events records were not provided. I am not guessing a number. The planner should query the NCEI Storm Events database for Flood and Flash Flood records in Jefferson County, Alabama, beginning in 2024, and note that recent data may still be revised."
+ }
+}

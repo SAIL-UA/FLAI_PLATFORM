@@ -1,0 +1,79 @@
+{
+ "case_id": "case_21",
+ "stage1": {
+  "place": "Clarke County, Alabama",
+  "decision_time_utc": "2020-02-17T18:00:00Z",
+  "window_end_utc": "2020-02-20T18:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "National Weather Service Mobile/Pensacola, AL (KMOB)",
+    "product_type": "Flood Warning / Flood Statement for Tombigbee River near Coffeeville Dam",
+    "issue_utc": "2020-02-17T15:53:00Z"
+   },
+   {
+    "issuer": "National Weather Service Mobile/Pensacola, AL (KMOB)",
+    "product_type": "Flood Warning / Flood Statement for Tombigbee River near Leroy",
+    "issue_utc": "2020-02-17T15:53:00Z"
+   },
+   {
+    "issuer": "HIFLD",
+    "product_type": "Hospitals",
+    "issue_utc": null
+   },
+   {
+    "issuer": "HIFLD",
+    "product_type": "Emergency Shelters",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The KMOB Flood Warning/Flood Statement issued 2020-02-17T15:53:00Z for Tombigbee River near Coffeeville Dam was the latest permitted NWS river product found for that forecast point before the 2020-02-17T18:00:00Z decision time; it continued an ongoing flood warning until further notice and had not been replaced before the decision time.",
+   "The KMOB Flood Warning/Flood Statement issued 2020-02-17T15:53:00Z for Tombigbee River near Leroy was the latest permitted NWS river product found for that forecast point before the 2020-02-17T18:00:00Z decision time; it continued an ongoing flood warning until further notice and had not been replaced before the decision time.",
+   "Other NWS river information for different Tombigbee/Alabama river gauges was treated as about another gauge and was not used to characterize Clarke County border forecast points.",
+   "The HIFLD Hospitals and Emergency Shelters layers are facility lists, not live operational-status feeds; they can identify listed facilities and locations but do not state whether a shelter was open, staffed, or available at the decision time."
+  ]
+ },
+ "stage4": {
+  "coffeeville": {
+   "gauge_id": "CLDA1",
+   "warning_event_id": "KMOB.FL.W.0004",
+   "selected_product_issued_utc": "2020-02-17T15:53:00Z",
+   "latest_stage_ft": 39.2,
+   "latest_observation_utc": "2020-02-17T15:00:00Z",
+   "flood_stage_ft": 29.0,
+   "above_flood_stage_ft": 10.2,
+   "current_category": "moderate",
+   "forecast_category": "major",
+   "forecast_crest_ft": 43.0,
+   "forecast_crest_time_encoded_utc": "2020-02-19T12:00:00Z",
+   "current_flood_warning": true,
+   "warning_end_utc": null
+  },
+  "leroy": {
+   "gauge_id": "LRYA1",
+   "warning_event_id": "KMOB.FL.W.0005",
+   "selected_product_issued_utc": "2020-02-17T15:53:00Z",
+   "latest_stage_ft": 29.0,
+   "latest_observation_utc": "2020-02-17T15:00:00Z",
+   "flood_stage_ft": 24.0,
+   "above_flood_stage_ft": 5.0,
+   "current_category": "minor",
+   "forecast_category": "moderate",
+   "forecast_crest_ft": 30.5,
+   "forecast_crest_time_encoded_utc": "2020-02-20T00:00:00Z",
+   "current_flood_warning": true,
+   "warning_end_utc": null
+  },
+  "inundation_extent_in_products": false,
+  "hospitals_in_county_count": 2,
+  "hospitals_inside_warning_areas": [],
+  "shelters_in_county_count": 12,
+  "shelters_inside_warning_areas": [],
+  "hospitals_at_risk_stated": false,
+  "interpretation": "The NWS products available by the decision time confirmed active river flood warnings at both Tombigbee River forecast points on Clarke County's border, but they did not provide an official inundation map or a stated flooded footprint. The HIFLD facility lists show listed hospitals and potential shelters in Clarke County, but none were identified inside the warning-area polygons, and the shelter list does not indicate whether any facility was open or available. No NWS product used here stated that a hospital was at risk, although access, utilities, and low-water road issues near the river were not ruled out by these sources."
+ }
+}

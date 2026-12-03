@@ -1,0 +1,82 @@
+{
+  "assessment_json": {
+    "case_id": "case_3",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2021-10-07T01:30:00Z",
+      "window_end_utc": "2021-10-07T04:15:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flash Flood Warning",
+          "issue_utc": "2021-10-07T00:45:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flash Flood Statement",
+          "issue_utc": "2021-10-07T01:16:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Flash Flood Warning from NWS Birmingham is current for Jefferson County at the decision time.",
+        "Flash Flood Statement from NWS Birmingham updates the warning and indicates a Flash Flood Emergency for parts of Jefferson County; it is the latest update by the decision time."
+      ],
+      "rainfall_kind": "observed_report",
+      "recently_ended_alerts": []
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "in_effect",
+      "flash_flood_emergency_in_effect": true,
+      "flash_flood_warnings_in_effect": [],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": "flash_flood_emergency",
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": "2021-10-07T01:16:00Z",
+      "governing_original_end_utc": null,
+      "governing_expires_utc": "2021-10-07T04:15:00Z",
+      "governing_minutes_remaining": 165,
+      "governing_was_extended": null,
+      "goverving_extension_minutes": null,
+      "governing_flood_detection": "OBSERVED",
+      "governing_damage_threat_tag": "CATASTROPHIC",
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": "emergency_management",
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "move_to_higher_ground_now",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "interpretation": "Jefferson County is under a Flash Flood Emergency from NWS Birmingham as of 01:30Z, indicating life-threatening urban flooding in parts of the county. The emergency-level warning remains in effect into the late evening local time. People should move to higher ground now and avoid all flooded roads."
+    }
+  },
+  "story_md": "Historical replay: As of 8:30 p.m. CDT Wednesday, October 6, 2021 (2021-10-07T01:30Z), Jefferson County, Alabama is under a Flash Flood Emergency issued by the National Weather Service in Birmingham. That means life-threatening flash flooding is occurring in parts of the county, including urban areas. The governing alert is scheduled to run until about 11:15 p.m. CDT (2021-10-07T04:15Z) unless extended or canceled earlier.\n\nNWS statements leading up to this time indicate serious, ongoing flash flooding confirmed by emergency management. A Flash Flood Emergency uses the “Catastrophic” damage threat tag, the highest level the NWS issues for flash flooding. While specific rainfall totals cited in the text available to us are not listed here, the emergency designation reflects widespread dangerous flooding impacts, not just forecast potential.\n\nWhat this means for the public: Urban flooding risk is high right now. If you are in a low-lying or flood-prone area, move to higher ground immediately. Do not attempt to drive through flooded streets—turn around, don’t drown. Even a small depth of moving water can sweep away vehicles. Be prepared for rapid changes in water levels near creeks, culverts, and underpasses, and follow instructions from local officials.\n\nWhat is not known from the available products: exact rain totals by location, the count of water rescues, flood depths, and specific road closures.\n\nSources used (all issued by or before the decision time):\n- NWS Birmingham Flash Flood Warning for Jefferson County, issued around 2021-10-07T00:45Z.\n- NWS Birmingham Flash Flood Statement updating to a Flash Flood Emergency, issued around 2021-10-07T01:16Z.\n\nThis is a reconstruction based solely on NWS products available at the time to inform immediate protective actions."
+}

@@ -1,0 +1,40 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_17",
+    "stage1": {
+      "place": "University of Alabama, Tuscaloosa, Alabama",
+      "decision_time_utc": "2025-04-06T13:45:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "Decision time: 8:45 a.m. CDT (UTC-5) on 2025-04-06 converts to 2025-04-06T13:45:00Z.",
+        "The responsible forecast office for Tuscaloosa County is NWS Birmingham (BMX). I could not retrieve any archived BMX product from this session, so I used no NWS product.",
+        "This covers Flood Watch, Flash Flood Warning, Flood Advisory and Flood Warning products. I cannot check which VTEC events were active at 13:45Z. I cannot check whether their areas include the Quad at 33.2106 N, 87.5461 W.",
+        "I could not retrieve the HIFLD national shelter facility list. I cannot compute shelter counts, distances, listed capacity, listed open status or floodplain flags. I did not estimate these values from memory.",
+        "Several alert fields are set to null rather than false or []. A value of false or [] would claim that no alert was in effect, and I have no source that shows that.",
+        "Where to verify: the NWS BMX product archive (for example the Iowa Environmental Mesonet VTEC archive for KBMX FA.A, FF.W, FA.Y and FL.W events). Then filter the HIFLD shelter list by straight-line distance of 5 km or less from 33.2106, -87.5461.",
+        "No official product issued by the decision time is available to me that names open shelters, so confirmed_open_shelters is null.",
+        "Under the replay rules I used no later events or present-day data."
+      ]
+    },
+    "stage4": {
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "shelters_within_5km_count": null,
+      "nearest_shelter_km": null,
+      "listed_capacity_within_5km": null,
+      "listed_open_within_5km": null,
+      "within_5km_in_100yr_floodplain": null,
+      "confirmed_open_shelters": null,
+      "interpretation": "I could not retrieve the archived NWS Birmingham products or the HIFLD shelter list, so I cannot confirm the alert status or the nearby listed shelters at 13:45Z on April 6, 2025. Even with the list, a listed facility is not an open shelter unless officials announce that it is open. No official product available to me named any open shelter at the decision time."
+    }
+  },
+  "story_md": "# Flood shelters near the University of Alabama: historical replay\n\n**This is a historical replay, not a live alert.** It looks back at 8:45 a.m. CDT on Sunday, April 6, 2025 (13:45 UTC), during several days of heavy rain in Tuscaloosa.\n\n## Alert status\n\nWe could not retrieve the archived National Weather Service (NWS) Birmingham products for that morning. So we cannot confirm whether a Flood Watch, Flash Flood Warning or Flood Advisory covered the main campus Quad at that time. We are not saying there was no alert. We are saying we could not check.\n\n## Nearby listed shelters\n\nWe also could not open the national shelter facility list (HIFLD). Because of that, we cannot report:\n\n- how many listed facilities are within 5 km (about 3 miles) of the Quad,\n- how far away the nearest one is,\n- how many people they can hold, or\n- whether any of them sit in the 100-year floodplain.\n\nThere is an important point even when that list is available. **A building on the list is not an open shelter.** It is only open if local officials announce that it is. We found no official statement from that morning naming open shelters.\n\n## What is not known\n\n- The exact alerts in effect.\n- Which shelters were open.\n- Road conditions around campus and along the Black Warrior River.\n\n## What people should do\n\n- Follow UA Alert, Tuscaloosa County Emergency Management Agency and NWS Birmingham for shelter openings and warnings.\n- Never drive or walk through flooded roads: Turn Around, Don't Drown.\n- Move to higher ground right away if water rises near you or a Flash Flood Warning is issued.\n- Keep a phone charged, and have medicines and a go-bag ready.\n\n## Sources\n\n- **NWS Birmingham flood products issued at or before 13:45 UTC, April 6, 2025:** not retrieved, so not used.\n- **HIFLD national shelter facility list (dataset, no issue time):** not retrieved, so not used."
+}
+```

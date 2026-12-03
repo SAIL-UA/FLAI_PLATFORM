@@ -1,0 +1,53 @@
+{
+  "assessment_json": {
+    "case_id": "case_12",
+    "stage1": {
+      "place": "Colbert County, Alabama",
+      "decision_time_utc": "2025-03-10T15:00:00Z",
+      "month_asked": "march"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "nClimGrid county monthly precipitation totals, 2020-2024",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used the 60 supplied Colbert County monthly precipitation totals for the five full years 2020-2024; excluded the supplied 2025 totals.",
+        "Each monthly mean is the sum of that month's five annual totals divided by 5. March: (9.50 + 11.80 + 7.18 + 7.59 + 6.33) / 5 = 8.48 inches.",
+        "The mean across all 60 totals is 60.924 / 12 = 5.077 inches per month, rounded to 5.08 inches.",
+        "The requested US Geological Survey Watershed Boundary Dataset record or county-to-watershed overlay was not supplied. Basin fields are therefore null rather than an unverified classification.",
+        "No issue time was supplied for the precipitation dataset."
+      ]
+    },
+    "stage4": {
+      "monthly_mean_in": [
+        6.51,
+        7.08,
+        8.48,
+        4.99,
+        3.61,
+        4.51,
+        4.87,
+        6.15,
+        4.30,
+        2.74,
+        2.60,
+        5.08
+      ],
+      "march_mean_in": 8.48,
+      "mean_monthly_in": 5.08,
+      "march_rank_wettest": 1,
+      "wettest_month": "march",
+      "march_wetter_than_average": true,
+      "county_river_basin": null,
+      "in_alabama_river_basin": null,
+      "interpretation": "March was Colbert County's wettest month by average precipitation over 2020-2024: 8.48 inches, compared with a 5.08-inch average across months. That supports calling March a wetter time of year locally, but monthly rainfall averages do not establish river-flood conditions. Without the requested watershed-boundary record, this assessment cannot verify which major basin receives the county's drainage or whether the Alabama River basin is implicated."
+    }
+  },
+  "story_md": "Colbert County, Alabama belongs to Timezone: America/Chicago (Central Time)\n\nThis is a historical replay for 10:00 a.m. CDT on Monday, March 10, 2025. Looking only at Colbert County's full-year monthly precipitation totals from 2020 through 2024, March was the wettest month on average. Its five March totals were 9.50, 11.80, 7.18, 7.59 and 6.33 inches. Together, they give a March average of **8.48 inches**. February ranked next at **7.08 inches**; the average across all 12 monthly means was **5.08 inches**. March was therefore **3.40 inches wetter** than that overall monthly average.\n\nThe rainfall record supports saying that March was a relatively wet time of year in Colbert County during these five years. It does **not**, by itself, show that rivers were approaching flood stage or that a particular downstream basin was primed to flood. Those questions require information about watershed boundaries and conditions such as recent rainfall and river flows, which the permitted precipitation totals do not provide.\n\nThe question specifically asks about the **Alabama River basin**. The US Geological Survey Watershed Boundary Dataset was specified for checking where Colbert County drains, but no watershed-boundary record or county-to-watershed overlay was supplied here. Consequently, this assessment cannot verify the county's river-basin classification or claim that its March rainfall primes the Alabama River basin. A planner should check the watershed boundary before making that connection and use contemporaneous official river information for any operational flood decision. Residents should follow local flood instructions and never drive through flooded roads.\n\n**Sources:** NOAA NCEI nClimGrid, supplied Colbert County monthly precipitation totals for 2020–2024 (dataset issue time: null). US Geological Survey Watershed Boundary Dataset was requested but no usable record was supplied (issue time: null)."
+}

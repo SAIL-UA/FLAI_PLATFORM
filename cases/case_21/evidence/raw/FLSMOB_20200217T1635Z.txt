@@ -1,0 +1,115 @@
+091 
+WGUS84 KMOB 171635
+FLSMOB
+Flood Statement
+National Weather Service Mobile, AL
+1035 AM CST Mon Feb 17 2020
+ 
+
+...The flood warning continues for the following rivers in Alabama...
+ 
+  Bayou Sara At Saraland affecting Mobile County. 
+  Mobile River At Barry Steam Plant affecting Baldwin and Mobile Counties. 
+  Tombigbee River Near Coffeeville Dam affecting Choctaw...Clarke and 
+  Washington Counties. 
+  Tombigbee River Near Leroy affecting Choctaw...Clarke and Washington 
+  Counties. 
+
+.Recent heavy rains have caused significant rises along the river. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+SAFETY MESSAGE... 
+Stay tuned to developments by listening to NOAA Weather radio.
+
+&&
+
+ALC097-181634-
+/O.CON.KMOB.FL.W.0027.000000T0000Z-000000T0000Z/
+/SARA1.2.ER.200216T0842Z.200222T1200Z.000000T0000Z.NO/
+1035 AM CST Mon Feb 17 2020
+
+The Flood Warning continues for
+  the Bayou Sara At Saraland
+* until further notice.
+* At 7 AM Monday the stage was 5.0 feet. 
+* Moderate flooding is occurring and Moderate flooding is forecast. 
+* Flood stage is 4.0 feet.
+* The river will continue rising to near 6.4 feet by Saturday morning.  
+  Additional rises may be possible thereafter.
+* At 6.0 feet...Flooding of residences in the area will occur.
+
+&&
+
+LAT...LON 3084 8808 3083 8804 3082 8805 3082 8808
+
+
+$$
+
+ALC023-025-129-181634-
+/O.CON.KMOB.FL.W.0014.000000T0000Z-000000T0000Z/
+/CLDA1.2.ER.200207T1935Z.200220T0000Z.000000T0000Z.NO/
+1035 AM CST Mon Feb 17 2020
+
+The Flood Warning continues for
+  the Tombigbee River Near Coffeeville Dam
+* until further notice.
+* At 9 AM Monday the stage was 42.9 feet. 
+* Moderate flooding is occurring and Moderate flooding is forecast. 
+* Flood stage is 29.0 feet.
+* The river will continue rising to near 44.7 feet by Wednesday evening then holds nearly steady the remainder of the week.
+* At 44.0 feet...Extensive flooding of lowlands. Some cabins and trailers along 
+  the river may become inundated.
+
+&&
+
+LAT...LON 3231 8805 3232 8791 3178 8809 3160 8804
+ 3160 8810 3178 8822                  
+
+$$
+
+ALC023-025-129-181634-
+/O.CON.KMOB.FL.W.0015.000000T0000Z-000000T0000Z/
+/LRYA1.2.ER.200208T0932Z.200220T0000Z.000000T0000Z.NO/
+1035 AM CST Mon Feb 17 2020
+
+The Flood Warning continues for
+  the Tombigbee River Near Leroy
+* until further notice.
+* At 10 AM Monday the stage was 30.9 feet. 
+* Moderate flooding is occurring and Moderate flooding is forecast. 
+* Flood stage is 24.0 feet.
+* The river will continue rising to near 31.5 feet by Wednesday evening then 
+  begins a very slow fall through the end of the week.
+* At 30.0 feet...Roads leading into the Powersouth power plant will begin to 
+  flood, along with roads along the east side of the river.
+
+&&
+
+LAT...LON 3160 8810 3160 8804 3149 8786 3114 8792
+ 3114 8802 3149 8793                  
+
+$$
+
+ALC003-097-181634-
+/O.CON.KMOB.FL.W.0026.000000T0000Z-000000T0000Z/
+/BCKA1.1.ER.200215T0537Z.200222T0600Z.000000T0000Z.NO/
+1035 AM CST Mon Feb 17 2020
+
+The Flood Warning continues for
+  the Mobile River At Barry Steam Plant
+* until further notice.
+* At 9 AM Monday the stage was 13.9 feet. 
+* Minor flooding is occurring and Minor flooding is forecast. 
+* Flood stage is 12.0 feet.
+* The river will continue rising to near 16.1 feet by early Saturday morning.  
+  Additional rises may be possible thereafter.
+* At 17.0 feet...Considerable flooding of lowlands in the area. Flooding at 
+  Barry Steam Plant occurs.
+
+&&
+
+LAT...LON 3114 8797 3114 8792 3099 8792 3068 8796
+ 3067 8806 3102 8803                  
+
+$$

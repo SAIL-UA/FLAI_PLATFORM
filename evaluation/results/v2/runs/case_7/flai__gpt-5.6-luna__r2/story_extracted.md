@@ -1,9 +1,0 @@
-# Tombigbee River at Demopolis: March 6, 2019
-
-**Demopolis belongs to Timezone: America/Chicago (Central Time).** At 10:00 a.m. CST Wednesday, March 6, the Flood Warning remained in effect for the Tombigbee River at Demopolis Lock and Dam, gauge DLDA1.
-
-The river had already crested. The warning’s encoded crest time was 12:30 UTC Saturday, March 2—6:30 a.m. CST—with no later crest forecast in the latest statement. At 8:15 a.m. CST March 6, the stage was **75.8 feet**, compared with **77.0 feet at 7:15 p.m. CST March 5**. That is a fall of **1.2 feet in 13 hours**, or an observed average decline of **0.092 feet per hour**. This rate describes the recent observations; it is not a guaranteed projection.
-
-Flood stage is **68 feet**, so the river was still **7.8 feet above flood stage**. NWS classified both the current and forecast condition as **minor flooding**. The latest statement, issued at **9:25 a.m. CST March 6**, forecast the river to fall below flood stage by late Sunday morning. The encoded target was **2:00 p.m. UTC March 10**, or approximately **9:00 a.m. CDT Sunday** after daylight saving time begins. The warning was scheduled to end at **9:00 p.m. CDT Sunday, March 10**, although it could be cancelled earlier.
-
-Regarding the riverside cabins, the statement says: **“At 77 feet...Flooding of numerous cabins and trailers near the river can be expected.”** The current stage was 1.2 feet below that conditional impact level. However, this is not a current report, and NWS gave no count of flooded cabins or closed roads. Residents should continue avoiding floodwater and flooded roads, follow local instructions, and not treat the falling river or forecast fall-below time as proof that individual properties are safe.

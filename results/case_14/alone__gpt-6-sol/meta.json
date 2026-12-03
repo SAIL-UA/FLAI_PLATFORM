@@ -1,0 +1,17 @@
+{
+ "case": "case_14",
+ "setup": "alone",
+ "model": "gpt-6-sol",
+ "seconds": 10.4,
+ "prompt_tokens": 736,
+ "completion_tokens": 1214,
+ "answer_cost_usd": 0.01361,
+ "flai_helpers": null,
+ "provider": "openai",
+ "cost_usd": 0.01361,
+ "parsed": true,
+ "database": null,
+ "as_of": null,
+ "started": "2026-12-03T05:48:22Z",
+ "at": "2026-12-03T05:48:32Z"
+}

@@ -1,0 +1,11 @@
+Huntsville belongs to Timezone: America/Chicago (Central Time)
+
+## Historical replay — Huntsville, Thursday, May 9, 2024
+
+This is a historical replay using only NWS products available by **9:30 a.m. CDT (2024-05-09T14:30:00Z)**. Yes: a Flash Flood Warning was in effect for Huntsville. Two warnings covered the city: **KHUN.FF.W.0004**, for central Madison County including Huntsville, and **KHUN.FF.W.0007**, which included southern Huntsville. The governing warning is KHUN.FF.W.0004; its latest product scheduled it to end at **12:00 p.m. CDT (2024-05-09T17:00:00Z)**, 150 minutes after the decision time. A scheduled end is not a guarantee that flooding will stop then.
+
+The governing warning says the public reported **2–4 inches (50.8–101.6 mm) had already fallen**. That is an observed report, not a forecast total. Its expected rainfall-rate tag is **0.25–0.5 inch per hour**; the product does not give a cumulative additional-rain amount. The separate warning KHUN.FF.W.0007 reported 2–3 inches fallen and 1–1.5 inches more possible in its warned area. The archived products also show a Madison County Flood Warning for Indian Creek, not a Flood Advisory or Flood Watch.
+
+The earlier flash-flood warning KHUN.FF.W.0002 had been cancelled at 1:53 a.m. CDT, but later warnings were active by this decision time. The NWS warned of numerous roads with water over them; the current warnings do not give a count of flooded roads, rescues, or people affected. Drivers should **turn around and do not drive through flooded roads**; the warning says to find another route, and mudslides were also a hazard in the broader warned area. Do not assume a road is safe because the overnight warning ended.
+
+**Sources (issue times UTC):** NWS Huntsville KHUN.FF.W.0004 first issuance, 2024-05-09T11:06:00Z; latest extension, 2024-05-09T14:03:00Z. KHUN.FF.W.0007, 2024-05-09T13:53:00Z. Cancellation statement for KHUN.FF.W.0002, 2024-05-09T06:53:00Z. Madison County Flood Warning KHUN.FA.W.0003, 2024-05-09T10:32:00Z; latest extension, 2024-05-09T13:12:00Z. NWS Huntsville Area Forecast Discussion, 2024-05-09T14:25:00Z.

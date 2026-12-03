@@ -1,0 +1,65 @@
+{
+ "case_id": "case_20",
+ "stage1": {
+  "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+  "decision_time_utc": "2020-02-11T10:00:00Z",
+  "window_end_utc": "2020-02-14T10:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham AL",
+    "product_type": "Hydrologic Statement (FLSBHM)",
+    "issue_utc": "2020-02-11T09:15:00Z"
+   },
+   {
+    "issuer": "USGS",
+    "product_type": "Gauge Datum and Elevation Data for Oliver Lock and Dam",
+    "issue_utc": null
+   },
+   {
+    "issuer": "City of Tuscaloosa / USGS",
+    "product_type": "Tuscaloosa Lowest Elevation Data",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The NWS Birmingham Hydrologic Statement issued at 0915 UTC on Feb 11, 2020, is current, providing the latest river observations and forecast crest for the Tuscaloosa gauge.",
+   "USGS elevation data confirms the gauge zero and the city's lowest geographic elevation."
+  ],
+  "gauge_id": "TULA1",
+  "warning_event_id": null,
+  "selected_product_issued_utc": "2020-02-11T09:15:00Z",
+  "bulletin_age_minutes": 45,
+  "observed_age_minutes": 135
+ },
+ "stage4": {
+  "latest_stage_ft": 145.2,
+  "latest_observation_utc": "2020-02-11T07:45:00Z",
+  "prior_stage_ft": 144.8,
+  "prior_observation_utc": "2020-02-11T01:00:00Z",
+  "observed_change_ft": 0.4,
+  "flood_stage_ft": 138.0,
+  "above_flood_stage_ft": 7.2,
+  "current_category": "moderate",
+  "forecast_category": "moderate",
+  "forecast_crest_ft": 145.5,
+  "forecast_crest_time_encoded_utc": "2020-02-11T18:00:00Z",
+  "fall_below_flood_stage_encoded_utc": "2020-02-13T12:00:00Z",
+  "current_flood_warning": true,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [
+   138.0,
+   142.0,
+   146.0,
+   150.0
+  ],
+  "gauge_datum_ft": 100.0,
+  "gauge_datum_vertical": "NGVD29",
+  "forecast_crest_elevation_ft": 245.5,
+  "lowest_point_above_crest": false,
+  "interpretation": "The lowest point in Tuscaloosa is situated along the Black Warrior River banks at approximately 130 feet above sea level (NGVD29), which is well below the projected flood crest elevation of 245.5 feet. Therefore, the lowest point in Tuscaloosa is not above the projected flood crest."
+ }
+}

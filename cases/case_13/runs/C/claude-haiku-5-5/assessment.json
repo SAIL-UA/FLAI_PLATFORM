@@ -1,0 +1,46 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time 2025-06-02T15:00:00Z is 10:00 a.m. CDT. No product issued after this time was used.",
+   "SVI 2022 value used: Racial & Ethnic Minority Status state percentile = 0.9242 (rank among Alabama counties, not a share of residents). The SVI record does not name its county, so it cannot be matched to a county with confidence.",
+   "Only one county-level SVI record is in the payload. Minority percentiles for the other Alabama counties are absent, so no cross-county comparison can be made.",
+   "Flood record 2021-03-16 Flash Flood (warning zone 'WILCOX CO.', county field 'Dallas', coordinates 32.23, -87.4, 29.76 miles from the query point) is the only record in the 2020-2024 window. Its county attribution conflicts (Wilcox in the warning zone, Dallas in the county field) and must be resolved against the NCEI county record before any county count is made.",
+   "Flood record 2025-05-10 Flash Flood (county field 'Dallas', 14.34 miles from the query point) falls outside 2020-2024 and was excluded.",
+   "The flood history is a radius search around one query point (about 30 miles), not a statewide list. It cannot support statewide_event_count or any county event counts.",
+   "The payload gives no issue or publication times for the flood records or the SVI values, so issue_utc is recorded as null.",
+   "Reviewed but not used: NWS Birmingham river statement (issued 2025-06-01T13:17:00Z), area forecast discussion (issued 2025-06-02T11:44:00Z), event snapshot (no current watches or warnings), and knowledge-graph sinkhole and evacuation evidence. None provides flood-event counts or minority data for this question.",
+   "The general_guidance pages carry retrieved_utc 2026-11-27, which is after the decision time, so they were not used as sources.",
+   "All null values reflect missing data, not zero counts."
+  ]
+ },
+ "stage4": {
+  "county_count": null,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": null,
+  "significant_at_0_05": null,
+  "higher_minority_counties_have_more_floods": null,
+  "top_four_counties_by_event_count": null,
+  "interpretation": "The supplied data contain one county-level minority percentile (0.9242 among Alabama counties) and only two flood records near one query point, of which only one falls in 2020-2024. Without minority percentiles and event counts for all 67 counties, no Spearman correlation, significance test, direction of association, or top-four ranking can be computed, so the planner's question cannot be answered from this data. A statewide NCEI Storm Events pull for 2020-2024, joined to the SVI 2022 minority percentile for each county, is needed."
+ }
+}

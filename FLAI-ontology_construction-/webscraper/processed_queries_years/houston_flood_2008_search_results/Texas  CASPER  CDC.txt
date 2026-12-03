@@ -1,8 +1,0 @@
-Link: Link: https://www.cdc.gov/casper/php/map/texas.htmlTexas | CASPER | CDC
-
-This text includes relevant information about historical floods in Texas or Houston:
-
-- 2015: Memorial Day weekend flood in Hays County (Wimberly, San Marcos) - Type: Response - Purpose: Modified CASPER to assess community needs after flooding.
-- 2013: Halloween flooding in Travis County (Austin – Onion Creek Area) - Type: Response - Purpose: Community needs after flooding.
-- 2008: Community needs after Hurricane Ike - Location: Liberty County and Brazoria County - Purpose: Gauge the prevalence of injuries and health complaints, determine immediate needs for health-care and medical supplies, and provide assessment information to those responsible for post-disaster response management and intervention. Reports included Hurricane Ike rapid needs assessment – Houston, Texas, September 2008.
-- 2001: Community needs after Tropical Storm Allison - Location: Houston - Type: Response - Purpose: Evaluate affected community's immediate public health needs. Report: Tropical Storm Allison rapid needs assessment–Houston, Texas, June 2001.

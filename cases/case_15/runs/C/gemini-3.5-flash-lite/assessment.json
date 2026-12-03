@@ -1,0 +1,50 @@
+{
+ "case_id": "case_15",
+ "stage1": {
+  "place": "Mobile County and Tuscaloosa County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used CDC/ATSDR SVI 2022 county estimates and rankings for Mobile and Tuscaloosa Counties, Alabama. State percentiles are ranks among Alabama's 67 counties (0 to 1), and national percentiles are ranks among all U.S. counties."
+  ]
+ },
+ "stage4": {
+  "mobile": {
+   "overall_svi_state_percentile": 0.7424,
+   "overall_svi_national_percentile": 0.8304,
+   "theme_state_percentiles": {
+    "socioeconomic": 0.6364,
+    "household_characteristics": 0.5606,
+    "minority_status": 0.6818,
+    "housing_transportation": 0.7727
+   }
+  },
+  "tuscaloosa": {
+   "overall_svi_state_percentile": 0.2879,
+   "overall_svi_national_percentile": 0.651,
+   "theme_state_percentiles": {
+    "socioeconomic": 0.2576,
+    "household_characteristics": 0.0152,
+    "minority_status": 0.6364,
+    "housing_transportation": 0.7879
+   }
+  },
+  "more_vulnerable_overall": "Mobile County",
+  "themes_where_mobile_higher": [
+   "Socioeconomic Status",
+   "Household Characteristics"
+  ],
+  "largest_difference_theme": "Household Characteristics",
+  "interpretation": "Mobile County exhibits significantly higher overall social vulnerability than Tuscaloosa County, particularly driven by stark differences in household characteristics and socioeconomic status relative to other Alabama counties. While both counties share elevated rankings in racial and ethnic minority status and housing type/transportation, Mobile County's broader socioeconomic and household pressures place it at a higher national percentile rank (0.8304 vs. 0.6510)."
+ }
+}

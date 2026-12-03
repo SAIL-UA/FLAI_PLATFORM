@@ -1,0 +1,90 @@
+{
+  "assessment_json": {
+    "case_id": "case_5",
+    "stage1": {
+      "place": "Gulf Shores and Foley, Baldwin County, Alabama",
+      "decision_time_utc": "2020-09-16T12:00:00Z",
+      "window_end_utc": "2020-09-16T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Warning",
+          "issue_utc": "2020-09-16T06:05:00Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Warning",
+          "issue_utc": "2020-09-16T09:47:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        {
+          "product": "KMOB.FF.W.0101 issued at 2020-09-16T06:05Z",
+          "note": "Initial Flash Flood Warning covering Gulf Shores and Foley, active at decision time."
+        },
+        {
+          "product": "KMOB.FF.W.0102 issued at 2020-09-16T09:47Z",
+          "note": "Updated Flash Flood Warning extending the expiration time, covering Gulf Shores and Foley, active at decision time."
+        }
+      ],
+      "rainfall_kind": "radar_estimate",
+      "recently_ended_alerts": []
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "in_effect",
+      "flash_flood_emergency_in_effect": false,
+      "flash_flood_warnings_in_effect": [
+        "KMOB.FF.W.0102"
+      ],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": "flash_flood_warning",
+      "governing_event_id": "KMOB.FF.W.0102",
+      "governing_first_issued_utc": "2020-09-16T06:05:00Z",
+      "governing_latest_update_utc": "2020-09-16T09:47:00Z",
+      "governing_original_end_utc": "2020-09-16T10:00:00Z",
+      "governing_expires_utc": "2020-09-16T16:00:00Z",
+      "governing_minutes_remaining": 240,
+      "governing_was_extended": true,
+      "governing_extension_minutes": 360,
+      "governing_flood_detection": "RADAR INDICATED",
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": "radar",
+      "governing_initial_report_source": "radar",
+      "rain_fallen_in": [null, null],
+      "rain_fallen_mm": [null, null],
+      "additional_rain_in": [null, null],
+      "expected_rate_in_per_hour": [null, null],
+      "expected_rainfall_in": [null, null],
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": [null, null],
+      "initial_additional_rain_in": [null, null],
+      "primary_protective_action": "move_to_higher_ground_now",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": [null, null],
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "interpretation": "At noon CDT on September 16, 2020, Gulf Shores and Foley are under an active Flash Flood Warning issued by NWS Mobile due to Hurricane Sally. Radar indicates heavy rainfall and life-threatening flash flooding is occurring or imminent, with the warning scheduled to remain in effect until 16:00 UTC."
+    }
+  },
+  "story_md": "This is a historical replay for Gulf Shores and Foley, Baldwin County, Alabama, evaluated at noon CDT (17:00 UTC) on Wednesday, September 16, 2020, during Hurricane Sally.\n\nAt the decision time, a Flash Flood Warning is officially in effect for both towns under event ID KMOB.FF.W.0102, which was last updated by NWS Mobile at 09:47 UTC. This warning is scheduled to expire at 16:00 UTC on September 16, 2020. Radar indicates ongoing heavy rainfall and life-threatening flash flooding across the area.\n\nSpecific quantitative rain totals, flood depths, numbers of flooded roads, and sheltering details are not stated in the official NWS warning products. \n\nPeople in the affected area should take immediate protective action by moving to higher ground and avoiding flooded roads. Do not drive across flooded roadways.\n\nSources used:\n- NWS Mobile, Flash Flood Warning, issued 2020-09-16T06:05:00Z (KMOB.FF.W.0101)\n- NWS Mobile, Flash Flood Warning update, issued 2020-09-16T09:47:00Z (KMOB.FF.W.0102)"
+}

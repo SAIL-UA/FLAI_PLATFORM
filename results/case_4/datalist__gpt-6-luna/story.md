@@ -1,0 +1,7 @@
+This is a historical replay for Selma, Dallas County, Alabama, at 5 a.m. CST on Friday, March 6, 2020 (11:00 UTC)—not a live flood alert. The materials available for this response list datasets that may exist, but do not provide the NWS products or dataset records themselves. I therefore cannot verify the river’s observed stage at that time or give a source-backed forecast. Those are separate facts: an observation describes the river then; a forecast describes what the product expected later. Neither can be supplied reliably here.
+
+The available material also does not establish the flood-impact stages or what they meant for houses near the Edmund Pettus Bridge. It does not provide Vaughan Regional Medical Center’s elevation or the FEMA Base Flood Elevation needed to compare them. No safe bus staging site or evacuation route can be confirmed; choosing one without local flood and road information could put people in danger. The number of houses at risk and whether the river later crested are also unknown from the evidence provided.
+
+For this replay, residents should have followed the NWS products and instructions from local emergency officials available at the time, avoided floodwater, and used a route or staging site only if officials had confirmed it was safe. These statements do not substitute for those records or provide current conditions.
+
+Sources and issue times: none. No NWS product or dataset contents were available to cite or verify, so no product issue times are asserted.

@@ -1,0 +1,40 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used CDC/ATSDR SVI 2022 county-level dataset for Jackson County, Alabama.",
+   "Verified overall SVI, theme percentiles, and individual variable percentiles for the state of Alabama."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": 0.5894,
+  "overall_svi_national_percentile": 0.6083,
+  "theme_state_percentiles": {
+   "socioeconomic": 0.6526,
+   "household_characteristics": 0.7789,
+   "minority_status": 0.3579,
+   "housing_transportation": 0.5474
+  },
+  "highest_theme": "household_characteristics",
+  "top_three_variables": [
+   "age65",
+   "mobile",
+   "sngpnt"
+  ],
+  "top_variable": "age65",
+  "interpretation": "Jackson County's highest vulnerability theme is household characteristics, driven largely by high proportions of older adults (age65) and single-parent households (sngpnt). Additionally, mobile homes (mobile) rank among the most pronounced individual vulnerabilities. These factors indicate that during a flood, populations with reduced mobility and vulnerable housing structures may face heightened risks."
+ }
+}

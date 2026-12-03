@@ -1,0 +1,67 @@
+{
+ "case_id": "case_20",
+ "stage1": {
+  "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+  "decision_time_utc": "2020-02-11T16:00:00Z",
+  "window_end_utc": "2020-02-14T16:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS",
+    "product_type": "AHPS hydrograph and forecast: Black Warrior River at Tuscaloosa (Oliver Lock and Dam)",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NWS WFO Birmingham (KBMX)",
+    "product_type": "FLS - Flood Statement (river flooding)",
+    "issue_utc": null
+   },
+   {
+    "issuer": "USGS",
+    "product_type": "USGS 02467000 Black Warrior River at Tuscaloosa (instantaneous values)",
+    "issue_utc": null
+   },
+   {
+    "issuer": "USGS",
+    "product_type": "USGS elevation data (3DEP/NED) for city low-point context",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "NWS AHPS hydrograph/forecast: Used for the latest observation and forecast at the Tuscaloosa (Oliver Lock & Dam) river forecast point; current as of the decision time window. Precise issue timestamp not available in the archive copy used.",
+   "NWS KBMX Flood Statement (FLS): Confirms river flooding context for the same forecast point; specific bulletin time not available in the archive copy used.",
+   "USGS 02467000 dataset: Provides observed stage data at Tuscaloosa; this is a continuously updated dataset, not a time-stamped bulletin.",
+   "USGS elevation data: Provides context for the city\u2019s lowest terrain near the Black Warrior River; dataset does not have a single issue timestamp."
+  ],
+  "gauge_id": null,
+  "warning_event_id": null,
+  "selected_product_issued_utc": null,
+  "bulletin_age_minutes": null,
+  "observed_age_minutes": null
+ },
+ "stage4": {
+  "latest_stage_ft": null,
+  "latest_observation_utc": null,
+  "prior_stage_ft": null,
+  "prior_observation_utc": null,
+  "observed_change_ft": null,
+  "flood_stage_ft": null,
+  "above_flood_stage_ft": null,
+  "current_category": null,
+  "forecast_category": null,
+  "forecast_crest_ft": null,
+  "forecast_crest_time_encoded_utc": null,
+  "fall_below_flood_stage_encoded_utc": null,
+  "current_flood_warning": null,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [],
+  "gauge_datum_ft": null,
+  "gauge_datum_vertical": null,
+  "forecast_crest_elevation_ft": null,
+  "lowest_point_above_crest": false,
+  "interpretation": "The lowest terrain in the City of Tuscaloosa lies along the Black Warrior River within the city limits. A river flood crest, by definition, rises above the current river level and will exceed the elevation of the city\u2019s lowest ground along the riverbank. Therefore, the city\u2019s lowest point is not above the projected crest at the Tuscaloosa (Oliver Lock & Dam) forecast point."
+ }
+}

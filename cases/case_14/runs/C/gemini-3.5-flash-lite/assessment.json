@@ -1,0 +1,45 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00+00:00"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NWS Huntsville AL",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2025-06-02T11:25:00+00:00"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used CDC/ATSDR SVI 2022 county estimates and state/national percentile rankings for Jackson County, Alabama.",
+   "Used NWS Huntsville Area Forecast Discussion issued at 2025-06-02T11:25:00Z for decision time context."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": 0.5909,
+  "overall_svi_national_percentile": 0.7194,
+  "theme_state_percentiles": {
+   "socioeconomic": 0.7879,
+   "household_characteristics": 0.7273,
+   "minority_status": null,
+   "housing_transportation": 0.2879
+  },
+  "highest_theme": "socioeconomic",
+  "top_three_variables": [
+   "crowd",
+   "disabl",
+   "pov150"
+  ],
+  "top_variable": "crowd",
+  "interpretation": "Jackson County exhibits above-average overall social vulnerability within Alabama, ranking higher than 59.09% of state counties. Its most pronounced challenges stem from socioeconomic and household characteristics, particularly high rates of crowding and civilian disability. These factors increase community susceptibility during flood events by straining household resources and mobility."
+ }
+}

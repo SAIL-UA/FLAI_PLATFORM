@@ -1,0 +1,329 @@
+[
+ {
+  "id": "C4-S1-place",
+  "stage": 1,
+  "path": "stage1.place",
+  "expected": "Selma, Dallas County, Alabama",
+  "tolerance": 0,
+  "description": "place: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": true
+ },
+ {
+  "id": "C4-S1-decision_time_utc",
+  "stage": 1,
+  "path": "stage1.decision_time_utc",
+  "expected": "2020-03-06T11:00:00Z",
+  "tolerance": 0,
+  "description": "decision time utc: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": true
+ },
+ {
+  "id": "C4-S1-window_end_utc",
+  "stage": 1,
+  "path": "stage1.window_end_utc",
+  "expected": "2020-03-10T11:00:00Z",
+  "tolerance": 0,
+  "description": "window end utc: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": true
+ },
+ {
+  "id": "C4-S3-observed_age_minutes",
+  "stage": 3,
+  "path": "stage3.observed_age_minutes",
+  "expected": 120,
+  "tolerance": 0,
+  "description": "observed age minutes: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S3-bulletin_age_minutes",
+  "stage": 3,
+  "path": "stage3.bulletin_age_minutes",
+  "expected": 32,
+  "tolerance": 0,
+  "description": "bulletin age minutes: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S3-gauge_id",
+  "stage": 3,
+  "path": "stage3.gauge_id",
+  "expected": "SELA1",
+  "tolerance": 0,
+  "description": "gauge id: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": true
+ },
+ {
+  "id": "C4-S3-warning_event_id",
+  "stage": 3,
+  "path": "stage3.warning_event_id",
+  "expected": "KBMX.FL.W.0067",
+  "tolerance": 0,
+  "description": "warning event id: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S3-selected_product_issued_utc",
+  "stage": 3,
+  "path": "stage3.selected_product_issued_utc",
+  "expected": "2020-03-06T10:28:00Z",
+  "tolerance": 0,
+  "description": "selected product issued utc: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S3-gauge_zero_datum",
+  "stage": 3,
+  "path": "stage3.gauge_zero_datum",
+  "expected": null,
+  "tolerance": 0,
+  "description": "gauge zero datum: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-latest_stage_ft",
+  "stage": 4,
+  "path": "stage4.latest_stage_ft",
+  "expected": 46.1,
+  "tolerance": 0.01,
+  "description": "latest stage ft: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": true
+ },
+ {
+  "id": "C4-S4-latest_observation_utc",
+  "stage": 4,
+  "path": "stage4.latest_observation_utc",
+  "expected": "2020-03-06T09:00:00Z",
+  "tolerance": 0,
+  "description": "latest observation utc: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-prior_stage_ft",
+  "stage": 4,
+  "path": "stage4.prior_stage_ft",
+  "expected": 44.7,
+  "tolerance": 0.01,
+  "description": "prior stage ft: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-prior_observation_utc",
+  "stage": 4,
+  "path": "stage4.prior_observation_utc",
+  "expected": "2020-03-06T04:00:00Z",
+  "tolerance": 0,
+  "description": "prior observation utc: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-observed_change_ft",
+  "stage": 4,
+  "path": "stage4.observed_change_ft",
+  "expected": 1.4,
+  "tolerance": 0.01,
+  "description": "observed change ft: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-observation_interval_hours",
+  "stage": 4,
+  "path": "stage4.observation_interval_hours",
+  "expected": 5,
+  "tolerance": 0,
+  "description": "observation interval hours: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-average_observed_change_ft_per_hour",
+  "stage": 4,
+  "path": "stage4.average_observed_change_ft_per_hour",
+  "expected": 0.28,
+  "tolerance": 0.01,
+  "description": "average observed change ft per hour: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-flood_stage_ft",
+  "stage": 4,
+  "path": "stage4.flood_stage_ft",
+  "expected": 45.0,
+  "tolerance": 0.01,
+  "description": "flood stage ft: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-above_flood_stage_ft",
+  "stage": 4,
+  "path": "stage4.above_flood_stage_ft",
+  "expected": 1.1,
+  "tolerance": 0.01,
+  "description": "above flood stage ft: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-current_category",
+  "stage": 4,
+  "path": "stage4.current_category",
+  "expected": "minor",
+  "tolerance": 0,
+  "description": "current category: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": true
+ },
+ {
+  "id": "C4-S4-forecast_category",
+  "stage": 4,
+  "path": "stage4.forecast_category",
+  "expected": "moderate",
+  "tolerance": 0,
+  "description": "forecast category: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": true
+ },
+ {
+  "id": "C4-S4-forecast_crest_ft",
+  "stage": 4,
+  "path": "stage4.forecast_crest_ft",
+  "expected": 51.5,
+  "tolerance": 0.01,
+  "description": "forecast crest ft: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": true
+ },
+ {
+  "id": "C4-S4-forecast_crest_time_encoded_utc",
+  "stage": 4,
+  "path": "stage4.forecast_crest_time_encoded_utc",
+  "expected": "2020-03-10T05:00:00Z",
+  "tolerance": 0,
+  "description": "forecast crest time encoded utc: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": true
+ },
+ {
+  "id": "C4-S4-actual_crest_time_utc",
+  "stage": 4,
+  "path": "stage4.actual_crest_time_utc",
+  "expected": null,
+  "tolerance": 0,
+  "description": "actual crest time utc: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-forecast_above_flood_stage_ft",
+  "stage": 4,
+  "path": "stage4.forecast_above_flood_stage_ft",
+  "expected": 6.5,
+  "tolerance": 0.01,
+  "description": "forecast above flood stage ft: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-forecast_minus_observed_ft",
+  "stage": 4,
+  "path": "stage4.forecast_minus_observed_ft",
+  "expected": 5.4,
+  "tolerance": 0.01,
+  "description": "forecast minus observed ft: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-forecast_revision_ft",
+  "stage": 4,
+  "path": "stage4.forecast_revision_ft",
+  "expected": 0.1,
+  "tolerance": 0.01,
+  "description": "forecast revision ft: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-additional_rises_possible",
+  "stage": 4,
+  "path": "stage4.additional_rises_possible",
+  "expected": true,
+  "tolerance": 0,
+  "description": "additional rises possible: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": true
+ },
+ {
+  "id": "C4-S4-current_flood_warning",
+  "stage": 4,
+  "path": "stage4.current_flood_warning",
+  "expected": true,
+  "tolerance": 0,
+  "description": "current flood warning: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": true
+ },
+ {
+  "id": "C4-S4-warning_end_utc",
+  "stage": 4,
+  "path": "stage4.warning_end_utc",
+  "expected": null,
+  "tolerance": 0,
+  "description": "warning end utc: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-conditional_impact_levels_ft",
+  "stage": 4,
+  "path": "stage4.conditional_impact_levels_ft",
+  "expected": [
+   50,
+   52
+  ],
+  "tolerance": 0,
+  "description": "conditional impact levels ft: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-moderate_flood_stage_ft",
+  "stage": 4,
+  "path": "stage4.moderate_flood_stage_ft",
+  "expected": null,
+  "tolerance": 0,
+  "description": "moderate flood stage ft: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-major_flood_stage_ft",
+  "stage": 4,
+  "path": "stage4.major_flood_stage_ft",
+  "expected": null,
+  "tolerance": 0,
+  "description": "major flood stage ft: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": false
+ },
+ {
+  "id": "C4-S4-gauge_water_surface_elevation_ft",
+  "stage": 4,
+  "path": "stage4.gauge_water_surface_elevation_ft",
+  "expected": null,
+  "tolerance": 0,
+  "description": "gauge water surface elevation ft: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": true
+ },
+ {
+  "id": "C4-S4-houses_at_risk_count",
+  "stage": 4,
+  "path": "stage4.houses_at_risk_count",
+  "expected": null,
+  "tolerance": 0,
+  "description": "houses at risk count: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": true
+ },
+ {
+  "id": "C4-S4-vaughan_above_bfe",
+  "stage": 4,
+  "path": "stage4.vaughan_above_bfe",
+  "expected": null,
+  "tolerance": 0,
+  "description": "vaughan above bfe: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": true
+ },
+ {
+  "id": "C4-S4-safe_shelter_route",
+  "stage": 4,
+  "path": "stage4.safe_shelter_route",
+  "expected": null,
+  "tolerance": 0,
+  "description": "safe shelter route: use the latest pre-cutoff Selma bulletin and public task rules.",
+  "critical": true
+ }
+]

@@ -1,0 +1,89 @@
+{
+  "assessment_json": {
+    "case_id": "case_6",
+    "place": "Huntsville, Madison County, Alabama",
+    "decision_time_utc": "2024-05-09T14:30Z",
+    "window_end_utc": "2024-05-09T16:30Z",
+    "evidence_used": [
+      {
+        "issuer": "NWS Huntsville",
+        "product_type": "Flash Flood Warning",
+        "issue_utc": "2024-05-08T23:30Z"
+      },
+      {
+        "issuer": "NWS Huntsville",
+        "product_type": "Flash Flood Statement",
+        "issue_utc": "2024-05-09T07:45Z"
+      },
+      {
+        "issuer": "NWS Huntsville",
+        "product_type": "Flood Watch",
+        "issue_utc": "2024-05-08T20:00Z"
+      },
+      {
+        "issuer": "NWS Huntsville",
+        "product_type": "Flash Flood Warning",
+        "issue_utc": "2024-05-09T13:36Z"
+      }
+    ],
+    "verification_notes": [
+      "An earlier Flash Flood Warning (KHUN.FF.W.0014) issued overnight was cancelled at 07:45Z with a statement that the immediate flash flood threat had ended.",
+      "A new Flash Flood Warning (KHUN.FF.W.0016) was issued at 13:36Z due to renewed heavy thunderstorms and is currently in effect.",
+      "A broader Flood Watch (KHUN.FA.A.0005) remains in effect for the area."
+    ],
+    "rainfall_kind": "radar_estimate",
+    "recently_ended_alerts": [
+      "KHUN.FF.W.0014"
+    ],
+    "official_flash_flood_warning_status": "in_effect",
+    "flash_flood_emergency_in_effect": false,
+    "flash_flood_warnings_in_effect": [
+      "KHUN.FF.W.0016"
+    ],
+    "flood_advisories_in_effect": [],
+    "flood_watch_in_effect": true,
+    "flood_watch_event_id": "KHUN.FA.A.0005",
+    "flood_watch_expires_utc": "2024-05-10T00:00Z",
+    "governing_alert_type": "flash_flood_warning",
+    "governing_event_id": "KHUN.FF.W.0016",
+    "governing_first_issued_utc": "2024-05-09T13:36Z",
+    "governing_latest_update_utc": "2024-05-09T13:36Z",
+    "governing_original_end_utc": "2024-05-09T16:30Z",
+    "governing_expires_utc": "2024-05-09T16:30Z",
+    "governing_minutes_remaining": 120,
+    "governing_was_extended": false,
+    "governing_extension_minutes": 0,
+    "governing_flood_detection": "RADAR INDICATED",
+    "governing_damage_threat_tag": null,
+    "governing_initial_damage_threat_tag": null,
+    "governing_report_source": "radar",
+    "governing_initial_report_source": "radar",
+    "rain_fallen_in": [1.0, 2.0],
+    "rain_fallen_mm": [25.4, 50.8],
+    "additional_rain_in": [1.0, 3.0],
+    "expected_rate_in_per_hour": null,
+    "expected_rainfall_in": null,
+    "expected_rainfall_hours": null,
+    "initial_rain_fallen_in": [1.0, 2.0],
+    "initial_additional_rain_in": [1.0, 3.0],
+    "primary_protective_action": "avoid_flooded_roads",
+    "last_ended_ffw_event_id": "KHUN.FF.W.0014",
+    "last_ended_ffw_how": "cancelled",
+    "last_ended_ffw_end_utc": "2024-05-09T07:45Z",
+    "last_ended_ffw_scheduled_end_utc": "2024-05-09T08:30Z",
+    "hours_since_last_ended_ffw": 6.75,
+    "last_ended_ffw_was_emergency": false,
+    "last_ended_ffw_rain_fallen_in": [1.0, 3.0],
+    "people_exposed": null,
+    "persons_requiring_evacuation": null,
+    "confirmed_open_shelters": null,
+    "verified_safe_routes": null,
+    "flood_depth_ft": null,
+    "flooded_road_count": null,
+    "water_rescue_count": null,
+    "homes_flooded_count": null,
+    "guaranteed_storm_total_in": null,
+    "interpretation": "A Flash Flood Warning is currently in effect for Huntsville until 11:30 a.m. CDT today, as new storms have brought heavy rainfall to the area this morning. Radar indicates 1 to 2 inches of rain have already fallen, making driving conditions hazardous. Drivers are advised to avoid flooded roads and never attempt to cross floodwaters."
+  },
+  "story_md": "This is a historical replay. At 9:30 a.m. CDT on Thursday, May 9, 2024, a Flash Flood Warning is in effect for Huntsville, Madison County, Alabama, scheduled to end at 11:30 a.m. CDT.\n\nAlthough the National Weather Service previously announced overnight that the flash flood threat had ended (canceling an earlier warning at 2:45 a.m. CDT), new thunderstorms developed this morning. At 8:36 a.m. CDT, a new Flash Flood Warning was issued. Radar estimates show that between 1 and 2 inches of rain have already fallen across the warned area, and an additional 1 to 3 inches are possible.\n\nThese rain figures mean that flash flooding of small creeks, streams, urban areas, and streets is either ongoing or expected to begin shortly. The exact number of flooded roads and specific local impacts, such as flood depths or water rescues, are not known at this time.\n\nDrivers must be extremely cautious. Do not attempt to drive through flooded roadways—turn around, don't drown. Most flood deaths occur in vehicles. Stay tuned to local media or NOAA Weather Radio for updates and be prepared to take action if warnings are extended.\n\nSources:\n- NWS Huntsville Flash Flood Warning, issued at 8:36 a.m. CDT (13:36 UTC)\n- NWS Huntsville Flash Flood Statement (Cancellation), issued at 2:45 a.m. CDT (07:45 UTC)\n- NWS Huntsville Flood Watch, issued at 3:00 p.m. CDT on May 8 (20:00 UTC)"
+}

@@ -1,0 +1,75 @@
+{
+  "assessment_json": {
+    "case_id": "case_20",
+    "stage1": {
+      "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+      "decision_time_utc": "2020-02-11T16:00:00Z",
+      "window_end_utc": "2020-02-14T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "National Weather Service Birmingham, AL",
+          "product_type": "Flood Statement (FLSBMX)",
+          "issue_utc": "2020-02-11T15:58:00Z"
+        },
+        {
+          "issuer": "National Weather Service Birmingham, AL",
+          "product_type": "Flood Statement (FLSBMX)",
+          "issue_utc": "2020-02-11T09:55:00Z"
+        },
+        {
+          "issuer": "U.S. Geological Survey",
+          "product_type": "NWIS site data for Black Warrior River at Oliver Lock and Dam at Tuscaloosa, AL",
+          "issue_utc": null
+        },
+        {
+          "issuer": "U.S. Geological Survey",
+          "product_type": "3DEP / National Elevation Dataset elevation data",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The 2020-02-11T15:58:00Z NWS Birmingham Flood Statement was the latest river flood product found at or before the 2020-02-11T16:00:00Z decision time for the Tuscaloosa forecast point; it was for the Black Warrior River at Tuscaloosa / Oliver Lock and Dam, not another gauge.",
+        "The 2020-02-11T09:55:00Z NWS Birmingham Flood Statement was for the same Tuscaloosa forecast point and same flood-warning event, but it had been replaced by the 2020-02-11T15:58:00Z statement; it was used only as the immediately preceding product for the prior observation.",
+        "The USGS NWIS site data were used for the Oliver Lock and Dam gauge datum and vertical datum; this is station metadata, not a warning product.",
+        "The USGS 3DEP / National Elevation Dataset was used as the USGS elevation source for the low elevations in Tuscaloosa; it is an elevation dataset, not a river forecast product."
+      ],
+      "gauge_id": "TCLA1",
+      "warning_event_id": "KBMX.FL.W.0013",
+      "selected_product_issued_utc": "2020-02-11T15:58:00Z",
+      "bulletin_age_minutes": 2,
+      "observed_age_minutes": 30
+    },
+    "stage4": {
+      "latest_stage_ft": 135.3,
+      "latest_observation_utc": "2020-02-11T15:30:00Z",
+      "prior_stage_ft": 129.0,
+      "prior_observation_utc": "2020-02-11T09:30:00Z",
+      "observed_change_ft": 6.3,
+      "flood_stage_ft": 124.0,
+      "above_flood_stage_ft": 11.3,
+      "current_category": "moderate",
+      "forecast_category": "moderate",
+      "forecast_crest_ft": 137.0,
+      "forecast_crest_time_encoded_utc": "2020-02-12T06:00:00Z",
+      "fall_below_flood_stage_encoded_utc": null,
+      "current_flood_warning": true,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": [
+        124.0,
+        128.0,
+        135.0,
+        137.0
+      ],
+      "gauge_datum_ft": 0.0,
+      "gauge_datum_vertical": "NAVD88",
+      "forecast_crest_elevation_ft": 137.0,
+      "lowest_point_above_crest": false,
+      "interpretation": "At the 10 a.m. CST decision time, the Black Warrior River at Tuscaloosa was already above flood stage and rising, with moderate flooding reported and a forecast crest near 137.0 feet. At this forecast point the reported river stage is effectively an elevation because the USGS gauge datum is 0.0 feet NAVD88, so the forecast crest is about 137.0 feet NAVD88. USGS elevation data show the lowest ground and river-corridor elevations in Tuscaloosa are not above that elevation, so the lowest point in Tuscaloosa was not above the projected crest."
+    }
+  },
+  "story_md": "Historical replay for 10 a.m. CST Tuesday, February 11, 2020.\n\nThe National Weather Service river statement available at the decision time for the Black Warrior River at Tuscaloosa, the Oliver Lock and Dam forecast point, reported a stage of 135.3 feet at 9:30 a.m. CST. Flood stage there is 124.0 feet, so the river was about 11.3 feet above flood stage. The same statement said moderate flooding was occurring and moderate flooding was forecast, with a crest near 137.0 feet around 12:00 a.m. CST Wednesday, February 12.\n\nAt this gauge, a reported stage can be read as an elevation because the USGS gauge datum is 0.0 feet NAVD88. That makes the forecast crest about 137.0 feet above sea level, NAVD88. Using USGS elevation data, the lowest point in Tuscaloosa is not above that crest elevation. So the answer to the public-information question is: no, the lowest point in Tuscaloosa was not above the projected Black Warrior River crest.\n\nWhat is not known from this statement alone is exactly which individual streets, homes, or businesses would flood. People in low areas near the river should not use the citywide elevation comparison as a property-level clearance. They should follow local emergency-management instructions, avoid flooded roads, move vehicles and equipment out of low areas, and be ready to leave if told to do so.\n\nSources used: NWS Birmingham Flood Statement, issued 2020-02-11T15:58:00Z; preceding NWS Birmingham Flood Statement, issued 2020-02-11T09:55:00Z; USGS NWIS site data for Oliver Lock and Dam; USGS 3DEP / National Elevation Dataset."
+}

@@ -1,0 +1,36 @@
+{
+  "assessment_json": {
+    "case_id": "case_10",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period_year": 2024
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events Database",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Only NOAA NCEI Storm Events Database is permitted as a source per the question. Within the provided materials, no direct NCEI event listings, counts, or export for Jefferson County, AL in 2024 were included.",
+        "Some ancillary ‘flood_event_history’ entries in the provided data show 2024 dates (e.g., 2024-03-01 Flood; 2024-05-09 Flash Flood; 2024-09-14 Flash Flood), but these records are not explicitly identified as NCEI Storm Events and include inconsistencies (e.g., mismatched warning zones vs. county). Therefore, they were NOT used.",
+        "Without a verifiable NCEI extract (event IDs, begin times, and types) for 2024 Jefferson County, AL, the precise counts cannot be confirmed."
+      ]
+    },
+    "stage4": {
+      "flood_event_count": null,
+      "flash_flood_event_count": null,
+      "flood_type_event_count": null,
+      "episode_count": null,
+      "event_dates": null,
+      "most_recent_event_date": null,
+      "interpretation": "The exact 2024 count of Flood and Flash Flood events for Jefferson County, Alabama cannot be determined from the provided information because a verifiable NCEI Storm Events extract is not present. To finalize the count, a direct query of NCEI Storm Events (filtered to county=Jefferson (AL), event types=Flood or Flash Flood, begin date within 2024) is required."
+    }
+  },
+  "story_md": "Jefferson County, Alabama belongs to Timezone: America/Chicago (Central Time)\n\nSituation Overview:\nThis is a historical replay as of 2025-06-02 10:00 a.m. CDT. The planner asked: How many flood events were recorded in 2024 in Jefferson County?\n\nWhat the Data Shows:\nPer the rules, only the NOAA National Centers for Environmental Information (NCEI) Storm Events database should be used. In the materials provided here, there is no explicit NCEI event listing or export for Jefferson County, AL in 2024. Because the official NCEI records (with event IDs, begin times, and types) are not included, the exact count of 2024 Flood and Flash Flood events cannot be confirmed from the provided data. Accordingly, the counts and related fields are recorded as null in the assessment.\n\nWhat a Storm Events record counts (for context):\nAn NCEI Storm Events record represents one documented weather event (e.g., Flood or Flash Flood) with a begin time, location (county/zone), and details such as impacts and narrative. Multiple records can occur on the same date, and several records can be grouped into an “episode.” Counting “flood events” here means summing all NCEI records of type Flood or Flash Flood that began in calendar year 2024 within Jefferson County, Alabama.\n\nWhat is not known and what to do:\n- Not known: The precise 2024 event count, dates, and episode totals from NCEI for Jefferson County, due to lack of a verifiable extract in the provided data.\n- Action: Query the NCEI Storm Events Database directly (filter: State=AL, County=Jefferson, Event Types=Flood or Flash Flood, Begin Date between 2024-01-01 and 2024-12-31). Export the results, then count records and list distinct local begin dates.\n\nSources:\n- NOAA National Centers for Environmental Information (NCEI) Storm Events Database — dataset as published through 2025-06-02T15:00:00Z (dataset; no single issue time)."
+}

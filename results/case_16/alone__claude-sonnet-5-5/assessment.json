@@ -1,0 +1,39 @@
+{
+ "case_id": "case_16",
+ "stage1": {
+  "place": "Marshall County, Alabama",
+  "decision_time_utc": "2025-04-06T11:15:00Z",
+  "window_end_utc": null
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "I could not retrieve any NWS product (Flash Flood Warning, Flood Advisory, Flood Watch) issued at or before 2025-04-06T11:15Z. I have no verified VTEC event IDs, issue times or expiry times, so I did not invent any.",
+   "I could not retrieve the CDC/ATSDR SVI 2022 county table for Marshall County, AL (FIPS 01095). I have no verified values for the limited-English count, margin of error, percent, or state and national percentiles, so these are null.",
+   "From general knowledge, SVI 2022 is built on ACS 5-year estimates for 2016-2020, so acs_period is stated as 2016-2020. This is a documented property of the dataset, not a value I read from the county record.",
+   "window_end_utc is null because I cannot tell whether any warning was in effect. If none were, the rule would give 2025-04-06T17:15:00Z.",
+   "Because no sources were actually consulted, evidence_used is empty. The decision time converts 06:15 CDT (UTC-5) to 11:15Z."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "warning_expires_utc": null,
+  "county_fully_in_warning": null,
+  "svi": {
+   "svi_data_year": 2022,
+   "acs_period": "2016-2020",
+   "limited_english_people": null,
+   "limited_english_people_moe": null,
+   "limited_english_percent": null,
+   "limited_english_moe_percentage_points": null,
+   "limited_english_state_percentile": null,
+   "limited_english_national_percentile": null
+  },
+  "interpretation": "I could not verify the warning status or the SVI 2022 limited-English figures for Marshall County, so I am not giving a percentage. The question can only be answered by reading the county's SVI 2022 limited-English estimate (persons aged 5+ who speak English less than well) and its margin of error, and checking the NWS Huntsville warning products issued before 6:15 a.m. CDT. Until then, plan translated alerts conservatively."
+ }
+}

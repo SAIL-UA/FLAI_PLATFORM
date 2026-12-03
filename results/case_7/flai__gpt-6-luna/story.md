@@ -1,0 +1,9 @@
+Demopolis belongs to Timezone: America/Chicago (Central Time)
+
+This is a historical replay using NWS information available by 10 a.m. CST Wednesday, March 6, 2019—not a live alert. The latest NWS Flood Statement, issued at 9:25 a.m. CST (2019-03-06T15:25:00Z), reported the Tombigbee River at Demopolis Lock and Dam at 75.8 feet at 8:15 a.m. CST. Flood stage was 68 feet, so the river stood 7.8 feet above it. It was falling: the prior product reported 77.0 feet at 7:15 p.m. CST Tuesday, a decrease of 1.2 feet over 13 hours, or an average of about 0.092 feet per hour.
+
+The latest statement classified flooding as minor now and forecast minor flooding to continue. It said the river would fall below flood stage by late Sunday morning, March 10; the encoded forecast time is 2019-03-10T14:00:00Z. The flood warning was still in effect and was scheduled to end at 2019-03-11T02:00:00Z. That scheduled end is not a guarantee that flooding or its impacts would stop then.
+
+For riverside cabins, the NWS impact statement says flooding of numerous cabins and trailers near the river can be expected at 77 feet. The latest stage was 1.2 feet below that impact level, but this does not establish that any particular cabin was dry: the product gives no flooded-cabin count or individual property conditions. It also does not state a moderate flood stage or a separate water-surface elevation.
+
+Residents should follow official updates and local instructions, stay away from floodwater, and never drive through a flooded road. Sources: NWS Flood Statement for Demopolis, issued 2019-03-06T15:25:00Z; preceding Demopolis Flood Statement, issued 2019-03-06T01:45:00Z; and NWS daily river forecast Hydrologic Statement, issued 2019-03-06T15:25:00Z.

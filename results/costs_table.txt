@@ -1,0 +1,29 @@
+model              setup       n  $/answer  in tok out tok   sec
+claude-haiku-5-5   alone      20    0.0022    1644    4021    18
+claude-haiku-5-5   datalist   20    0.0021    2030    3787    16
+claude-haiku-5-5   flai       20    0.0315   29272   14228    63
+claude-opus-5-5    alone      20    0.0652    1644    2930    27
+claude-opus-5-5    datalist   20    0.0640    2030    2795    26
+claude-opus-5-5    flai       20    0.2555   28883    5933    55
+claude-sonnet-5-5  alone      20    0.0268    1644    2350    18
+claude-sonnet-5-5  datalist   20    0.0274    2030    2329    17
+claude-sonnet-5-5  flai       20    0.1385   30646    5589    43
+gemini-3.1-pro-preview alone      20    0.0789    1184    6377    38
+gemini-3.1-pro-preview datalist   20    0.0886    1441    7146    43
+gemini-3.1-pro-preview flai       20    0.1491   23045    6947    47
+gemini-3.5-flash-lite alone      20    0.0035    1184    1245     3
+gemini-3.5-flash-lite datalist   20    0.0033    1441    1142     3
+gemini-3.5-flash-lite flai       20    0.0319   26514    1705    12
+gpt-5              alone      20    0.0458    1097    4439    34
+gpt-5              datalist   20    0.0429    1332    4118    31
+gpt-5              flai       20    0.1067   20611    5964    49
+gpt-5.5            alone      20    0.1823    1097    5892    78
+gpt-5.5            datalist   20    0.1807    1332    5802    77
+gpt-5.5            flai       20    0.2425   19793    4074    50
+gpt-6-luna         alone      20    0.0018    1097    3313    22
+gpt-6-luna         datalist   20    0.0013    1332    2391    16
+gpt-6-luna         flai       20    0.0249   18891    3524    29
+gpt-6-sol          alone      20    0.0180    1097    1584    13
+gpt-6-sol          datalist   20    0.0161    1332    1339    11
+gpt-6-sol          flai       20    0.0858   20845    2278    24
+total $38.34

@@ -1,0 +1,34 @@
+{
+ "case_id": "case_17",
+ "stage1": {
+  "place": "University of Alabama, Tuscaloosa, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time: 8:45 a.m. CDT on 2025-04-06 is UTC-5, so 13:45Z.",
+   "I could not query the NWS text products (Birmingham office covers Tuscaloosa County) or the HIFLD shelter list in this session. Their contents were not provided in the prompt.",
+   "Because nothing was retrieved, evidence_used is empty. I did not list products I did not read.",
+   "Every value that depends on those sources is null, not 0 and not an estimate. This covers warning and advisory IDs, the Flood Watch status and ID, shelter counts, nearest distance, capacity, open and floodplain flags, and confirmed open shelters.",
+   "I have a general impression that Flood Watches covered much of central Alabama during this rain event. I cannot cite an issuance time or VTEC ID, so I have not asserted it.",
+   "Even once the HIFLD list is queried, a listed facility is not a confirmed open shelter. HIFLD status fields can be outdated, and only an official product or announcement confirms an opening.",
+   "Next step: pull the 5 km radius around the Quad (33.2106 N, 87.5461 W) from HIFLD, and the NWS products issued at or before 13:45Z that cover the Quad."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "shelters_within_5km_count": null,
+  "nearest_shelter_km": null,
+  "listed_capacity_within_5km": null,
+  "listed_open_within_5km": null,
+  "within_5km_in_100yr_floodplain": null,
+  "confirmed_open_shelters": null,
+  "interpretation": "I could not read the NWS products or the HIFLD shelter list, so I cannot state the alert status or name nearby shelters. Reporting values would mean guessing, so all of them are null. The question can be answered once those two sources are queried for the Quad and the 13:45Z decision time."
+ }
+}

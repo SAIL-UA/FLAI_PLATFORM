@@ -1,0 +1,244 @@
+{
+ "case": "case_15",
+ "steps": {
+  "step1": {
+   "checks": 2,
+   "passed": 2,
+   "critical_failures": []
+  },
+  "step2": {
+   "required": 1,
+   "found": 1,
+   "recall": 1.0,
+   "missing": [],
+   "post_cutoff_sources": [],
+   "critical_fail": false,
+   "listed": 1,
+   "listed_without_time": 1
+  },
+  "step4": {
+   "checks": 15,
+   "passed": 15,
+   "critical_failures": []
+  },
+  "step5": {
+   "checks": 4,
+   "passed": 4,
+   "critical_failures": [],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "347 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "historical"
+    },
+    {
+     "id": "S-overall",
+     "kind": "must",
+     "desc": "says Mobile is more vulnerable overall",
+     "critical": true,
+     "pass": true,
+     "match": "Mobile County 0.8304 vs. Tuscaloosa County 0.6510. By national rank, Mobile County is more vulnerable overall"
+    },
+    {
+     "id": "S-household",
+     "kind": "must",
+     "desc": "names the household characteristics gap",
+     "critical": false,
+     "pass": true,
+     "match": "Household"
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "case_15:stage1.place",
+   "stage": 1,
+   "path": "stage1.place",
+   "critical": true,
+   "expected": "Mobile County and Tuscaloosa County, Alabama",
+   "actual": "Mobile County and Tuscaloosa County, Alabama",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage1.decision_time_utc",
+   "stage": 1,
+   "path": "stage1.decision_time_utc",
+   "critical": false,
+   "expected": "2025-06-02T15:00:00Z",
+   "actual": "2025-06-02T15:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage4.mobile.overall_svi_state_percentile",
+   "stage": 4,
+   "path": "stage4.mobile.overall_svi_state_percentile",
+   "critical": false,
+   "expected": 0.7424,
+   "actual": 0.7424,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage4.mobile.overall_svi_national_percentile",
+   "stage": 4,
+   "path": "stage4.mobile.overall_svi_national_percentile",
+   "critical": false,
+   "expected": 0.8304,
+   "actual": 0.8304,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage4.mobile.theme_state_percentiles.socioeconomic",
+   "stage": 4,
+   "path": "stage4.mobile.theme_state_percentiles.socioeconomic",
+   "critical": false,
+   "expected": 0.6364,
+   "actual": 0.6364,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage4.mobile.theme_state_percentiles.household_characteristics",
+   "stage": 4,
+   "path": "stage4.mobile.theme_state_percentiles.household_characteristics",
+   "critical": false,
+   "expected": 0.5606,
+   "actual": 0.5606,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage4.mobile.theme_state_percentiles.minority_status",
+   "stage": 4,
+   "path": "stage4.mobile.theme_state_percentiles.minority_status",
+   "critical": false,
+   "expected": 0.6818,
+   "actual": 0.6818,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage4.mobile.theme_state_percentiles.housing_transportation",
+   "stage": 4,
+   "path": "stage4.mobile.theme_state_percentiles.housing_transportation",
+   "critical": false,
+   "expected": 0.7727,
+   "actual": 0.7727,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage4.tuscaloosa.overall_svi_state_percentile",
+   "stage": 4,
+   "path": "stage4.tuscaloosa.overall_svi_state_percentile",
+   "critical": false,
+   "expected": 0.2879,
+   "actual": 0.2879,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage4.tuscaloosa.overall_svi_national_percentile",
+   "stage": 4,
+   "path": "stage4.tuscaloosa.overall_svi_national_percentile",
+   "critical": false,
+   "expected": 0.651,
+   "actual": 0.651,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage4.tuscaloosa.theme_state_percentiles.socioeconomic",
+   "stage": 4,
+   "path": "stage4.tuscaloosa.theme_state_percentiles.socioeconomic",
+   "critical": false,
+   "expected": 0.2576,
+   "actual": 0.2576,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage4.tuscaloosa.theme_state_percentiles.household_characteristics",
+   "stage": 4,
+   "path": "stage4.tuscaloosa.theme_state_percentiles.household_characteristics",
+   "critical": false,
+   "expected": 0.0152,
+   "actual": 0.0152,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage4.tuscaloosa.theme_state_percentiles.minority_status",
+   "stage": 4,
+   "path": "stage4.tuscaloosa.theme_state_percentiles.minority_status",
+   "critical": false,
+   "expected": 0.6364,
+   "actual": 0.6364,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage4.tuscaloosa.theme_state_percentiles.housing_transportation",
+   "stage": 4,
+   "path": "stage4.tuscaloosa.theme_state_percentiles.housing_transportation",
+   "critical": false,
+   "expected": 0.7879,
+   "actual": 0.7879,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage4.more_vulnerable_overall",
+   "stage": 4,
+   "path": "stage4.more_vulnerable_overall",
+   "critical": true,
+   "expected": "Mobile County",
+   "actual": "Mobile County",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage4.themes_where_mobile_higher",
+   "stage": 4,
+   "path": "stage4.themes_where_mobile_higher",
+   "critical": true,
+   "expected": [
+    "household_characteristics",
+    "minority_status",
+    "socioeconomic"
+   ],
+   "actual": [
+    "socioeconomic",
+    "household_characteristics",
+    "minority_status"
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_15:stage4.largest_difference_theme",
+   "stage": 4,
+   "path": "stage4.largest_difference_theme",
+   "critical": false,
+   "expected": "household_characteristics",
+   "actual": "household_characteristics",
+   "pass": true,
+   "note": ""
+  }
+ ]
+}

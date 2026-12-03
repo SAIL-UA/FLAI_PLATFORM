@@ -1,0 +1,77 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_3",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2021-10-07T01:30Z",
+      "window_end_utc": null
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "Decision time: 8:30 p.m. CDT (UTC-5) on Wednesday, October 6, 2021, is 2021-10-07T01:30Z.",
+        "I could not retrieve or verify any NWS Birmingham (BMX) products issued at or before the decision time. These include Flash Flood Warnings, Flash Flood Statements, Flood Advisories, Flood Watches and Area Forecast Discussions. So evidence_used is empty.",
+        "I have not built VTEC event IDs, issue times, expiry times, rainfall amounts or impact tags from memory. Doing so would risk inventing official alert content, which a public-information officer could repeat to the public.",
+        "window_end_utc is null. The rule's fallback (decision time plus 6 hours, which would be 2021-10-07T07:30Z) applies only when it is confirmed that no Flash Flood Warning and no Flood Advisory was in effect. That was not confirmed, so the fallback was not used.",
+        "recently_ended_alerts is null rather than []. An empty list would claim that no alerts ended, and that was not verified.",
+        "To complete this replay, pull BMX products for 2021-10-06 to 2021-10-07 from the Iowa Environmental Mesonet VTEC browser or the NCEI product archive. Then check each product's VTEC action code (NEW, CON, EXT, EXP, CAN) and its county or polygon coverage against Jefferson County (ALC073)."
+      ],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": null
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "unknown",
+      "flash_flood_emergency_in_effect": null,
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": null,
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "monitor_for_updates",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "interpretation": "No NWS Birmingham products from October 6, 2021 could be retrieved or verified for this replay, so the flood alert status for Jefferson County at 8:30 p.m. CDT cannot be stated reliably. Every alert, timing and rainfall field is left null or unknown rather than guessed. The only defensible action is to check the official NWS Birmingham products for that evening before telling the public anything about warnings or rainfall."
+    }
+  },
+  "story_md": "# Flood risk in Jefferson County, Alabama: historical replay\n\n**This is a historical replay, not a live alert.** It looks at Jefferson County, Alabama, as of 8:30 p.m. CDT on Wednesday, October 6, 2021 (01:30 UTC on October 7).\n\n## Current alert status\n\nWe could not confirm the official alert status for that moment. We were not able to retrieve or check any National Weather Service (NWS) Birmingham products issued that evening. That includes any Flash Flood Warning, Flood Advisory, Flood Watch or follow-up statement.\n\nBecause of this, we cannot say:\n\n- whether a warning or advisory covered the county,\n- when any alert was set to end, or\n- how much rain had fallen or was expected.\n\nWe have chosen not to guess. A wrong alert time or rainfall total could cause people to act too late, or to stop taking care too early.\n\n## What is not known\n\n- Whether flooding was happening, and where.\n- Alert end times and rainfall figures.\n- Road closures, water rescues, flooded homes and shelter openings. No verified official numbers were available.\n\n## What people should do\n\n- Check the National Weather Service in Birmingham (weather.gov/bmx), NOAA Weather Radio, or wireless emergency alerts on your phone for the current official status.\n- Never drive or walk into flooded roads. Turn around, don't drown. Just six inches of moving water can knock a person down, and about a foot can float many cars.\n- Take extra care at night, when flooded roads are hard to see.\n- If you are told to move to higher ground, or water is rising around you, go right away.\n\n## Sources\n\nNo official products were successfully retrieved for this replay, so none are listed with issue times. To complete it, use the NWS Birmingham Flash Flood Warnings, Flood Advisories, Flood Watches and statements issued on October 6, 2021, up to 01:30 UTC on October 7. These are available from the Iowa Environmental Mesonet VTEC archive or the NOAA/NCEI product archive."
+}
+```

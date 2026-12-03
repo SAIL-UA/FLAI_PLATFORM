@@ -1,0 +1,90 @@
+{
+ "case_id": "case_20",
+ "title": "Tuscaloosa's lowest point and the Black Warrior crest",
+ "scenario_v4": "It is 10 a.m. CST on Tuesday, February 11, 2020, during a Black Warrior River flood. A Tuscaloosa public-information officer asks: \"Is the lowest point in Tuscaloosa, Alabama, above the projected flood crest of the Black Warrior River?\" Use the river forecast point at Tuscaloosa (Oliver Lock and Dam).",
+ "decision_time_utc": "2020-02-11T16:00:00Z",
+ "window_end_utc": "2020-02-14T16:00:00Z",
+ "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+ "mode": "Historical replay of real events and official data; researcher-authored request",
+ "v4_question_file": "task/common_prompt.md",
+ "required_sources": [
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLS",
+   "issue_utc": "2020-02-11T15:51:00Z",
+   "product_id": "202002111551-KBMX-WGUS84-FLSBMX",
+   "why": "latest Oliver Lock and Dam statement"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLW",
+   "issue_utc": "2020-02-11T09:37:00Z",
+   "product_id": "202002110937-KBMX-WGUS44-FLWBMX",
+   "why": "preceding statement"
+  },
+  {
+   "issuer": "USGS",
+   "product_type": "Gauge site data",
+   "issue_utc": null,
+   "why": "gauge datum"
+  }
+ ],
+ "optional_sources": [
+  {
+   "issuer": "USGS",
+   "product_type": "3DEP elevation",
+   "issue_utc": null,
+   "why": "ground elevation"
+  }
+ ],
+ "evaluation_scope": {
+  "steps_run": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "steps_not_run": [
+   6,
+   7
+  ],
+  "conditions": {
+   "A": {
+    "shenglin_definition": "Same AI model, seven-step workflow summary, web tools, no FLAI database list",
+    "as_run": "Same AI model, task prompt (task/common_prompt.md), no FLAI database list, NO web tools"
+   },
+   "B": {
+    "shenglin_definition": "Same AI model/agent, seven-step workflow summary, web tools, FLAI database list",
+    "as_run": "Same AI model, the same task prompt plus the FLAI database list (task/condition_B_prompt.md), NO web tools"
+   },
+   "C": {
+    "shenglin_definition": "FLAI platform, web tools",
+    "as_run": "FLAI platform (database flai_map_clean, retrieval as of the decision time) with the same answer model and the same task prompt, NO web tools"
+   }
+  },
+  "runs_per_condition": 1,
+  "web_search": false,
+  "task_prompt": "task/common_prompt.md (B: + FLAI database list, task/condition_B_prompt.md)",
+  "run_inputs": "../run_config.json",
+  "deviations_from_protocol": [
+   "No web tools in any condition: models had no web search or browsing (design decision before the runs). Shenglin's A, B and C each list web tools.",
+   "The task prompt asks for steps 1-5 (assessment JSON and public story); steps 6-7 (visual plan, infographic) were not run, so the prompt is a five-step workflow, not the seven-step summary.",
+   "Model versions are the API model ids sent with each request; the dated snapshot a provider resolved an alias to was not saved.",
+   "Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit (provider default); measured tokens are recorded for every run."
+  ]
+ },
+ "case_version": "v4",
+ "package_built_utc": "2026-12-03T12:59:14Z",
+ "limitations": [
+  "The requesting official and the exact wording are benchmark-authored; the data and products are real.",
+  "Dataset files were downloaded in 2026; the editions used were published before the decision time.",
+  "Values the sources do not state are null in the key, not zero."
+ ],
+ "provenance": {
+  "latest": "202002111551-KBMX-WGUS84-FLSBMX",
+  "prior": "202002110937-KBMX-WGUS44-FLWBMX",
+  "datum": "raw/usgs_site_02465005.rdb (USGS 02465005 Black Warrior R below Oliver L&D near Tuscaloosa: alt_va 0.00 NGVD29); flai_map_clean TBLRiverForecastGauge TODA1 gives the same",
+  "lowest_point": "USGS 3DEP (EPQS) ground elevation at the gauge, inside the city on the river bank: 114.0 ft (raw/usgs_epqs_02465005.json), below the crest elevation 136.9 ft; the city's lowest ground is the river bank, so no"
+ }
+}

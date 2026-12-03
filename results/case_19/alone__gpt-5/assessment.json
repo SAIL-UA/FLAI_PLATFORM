@@ -1,0 +1,46 @@
+{
+ "case_id": "case_19",
+ "stage1": {
+  "place": "Montgomery, Montgomery County, Alabama",
+  "decision_time_utc": "2020-02-21T16:00:00Z",
+  "window_end_utc": "2020-02-24T16:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS",
+    "product_type": "AHPS hydrologic observations and forecast (site: Alabama River at Montgomery, likely LID MGMA1)",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "AHPS hydrologic page/dataset referenced for the Alabama River at Montgomery (MGMA1) as of the decision time, but a specific time-stamped NWS text product with the latest observation could not be retrieved in this replay.",
+   "No specific WFO Birmingham (KBMX) Flood Statement (RVS) or Flood Warning (FL.W) with an issue time at or before 2020-02-21T16:00:00Z was available to verify; therefore, no single product could be designated as current."
+  ],
+  "gauge_id": "MGMA1",
+  "warning_event_id": null,
+  "selected_product_issued_utc": null,
+  "bulletin_age_minutes": null,
+  "observed_age_minutes": null
+ },
+ "stage4": {
+  "latest_stage_ft": null,
+  "latest_observation_utc": null,
+  "prior_stage_ft": null,
+  "prior_observation_utc": null,
+  "observed_change_ft": null,
+  "flood_stage_ft": null,
+  "above_flood_stage_ft": null,
+  "current_category": null,
+  "forecast_category": null,
+  "forecast_crest_ft": null,
+  "forecast_crest_time_encoded_utc": null,
+  "fall_below_flood_stage_encoded_utc": null,
+  "current_flood_warning": false,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [],
+  "interpretation": "This is a historical replay for 2020-02-21 at 16:00Z. Within the products available in this replay, a specific, time-stamped NWS report of the latest observed stage at the Alabama River at Montgomery could not be identified. As a result, the exact current stage, category, and forecast crest are not stated here."
+ }
+}

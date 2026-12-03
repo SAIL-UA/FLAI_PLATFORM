@@ -1,0 +1,33 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "I could not open or query the CDC/ATSDR SVI 2022 county file (Jackson County, Alabama, FIPS 01071) in this session, so I have no verified values from it.",
+   "I did not use memory or estimates for the percentiles. The rules say to write null when a value is not stated in the sources, so every numeric field is null.",
+   "Because no record was read, evidence_used is empty. The intended source is CDC/ATSDR SVI 2022, a dataset with no issue time.",
+   "The state percentiles (ranked among Alabama counties) and national percentiles (ranked among all U.S. counties) must be kept separate. Any answer should be checked against the SVI 2022 county table for FIPS 01071.",
+   "The theme ranking, the top three variables and the top variable cannot be determined without the data, so they are null or empty."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": null,
+  "overall_svi_national_percentile": null,
+  "theme_state_percentiles": {
+   "socioeconomic": null,
+   "household_characteristics": null,
+   "minority_status": null,
+   "housing_transportation": null
+  },
+  "highest_theme": null,
+  "top_three_variables": [],
+  "top_variable": null,
+  "interpretation": "I could not read the SVI 2022 values for Jackson County, so I cannot say which vulnerabilities are most pronounced. Naming them without the data would be guessing. The county's SVI 2022 record should be retrieved and its theme and variable percentiles compared before any conclusion is drawn."
+ }
+}

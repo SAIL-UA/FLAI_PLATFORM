@@ -1,0 +1,7 @@
+This is intended as a historical replay for 10 a.m. CST on March 6, 2019 (16:00 UTC), not a live river alert. I cannot verify the NWS river statement or warning products issued by that time from the material available here, so I cannot responsibly give Demopolis’s observed stage, say whether it was rising or falling, or identify its flood category. I also cannot establish the forecast time for falling below flood stage or the scheduled warning expiration.
+
+The cabin question cannot be answered from a verified impact statement. A river stage listed as an impact threshold would describe conditions expected at that stage; it would not, by itself, confirm how many cabins were actually flooded. No verified impact thresholds or flooded-cabin count are available here. The moderate-flood threshold and gauge water-surface elevation are likewise unknown.
+
+Because the observation and forecast have not been verified, treat these details as unknown—not as zero, and not as evidence that flooding has ended. For a decision made at that historical time, the appropriate sources would be the latest NWS river statement and flood warning for the Tombigbee at Demopolis, checked against the preceding statement. People should follow instructions from local emergency management and consult the applicable NWS products; do not use this incomplete replay to make a current safety decision.
+
+Sources with issue times: none could be verified from the information available for this response.

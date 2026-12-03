@@ -1,0 +1,68 @@
+{
+ "case_id": "case_10",
+ "stage1": {
+  "place": "Jefferson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period_year": 2024
+ },
+ "stage4": {
+  "flood_event_count": 5,
+  "flash_flood_event_count": 4,
+  "flood_type_event_count": 1,
+  "episode_count": 4,
+  "event_dates": [
+   "2024-03-01",
+   "2024-05-09",
+   "2024-07-28",
+   "2024-09-14"
+  ],
+  "most_recent_event_date": "2024-09-14"
+ },
+ "provenance": {
+  "source": "raw/StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz",
+  "event_ids": [
+   "1154393",
+   "1167223",
+   "1188591",
+   "1203056",
+   "1203059"
+  ],
+  "records": [
+   {
+    "EVENT_ID": "1154393",
+    "EPISODE_ID": "187953",
+    "EVENT_TYPE": "Flood",
+    "date": "2024-03-01",
+    "BEGIN_LOCATION": "PALOS"
+   },
+   {
+    "EVENT_ID": "1188591",
+    "EPISODE_ID": "192575",
+    "EVENT_TYPE": "Flash Flood",
+    "date": "2024-07-28",
+    "BEGIN_LOCATION": "COOLEY"
+   },
+   {
+    "EVENT_ID": "1167223",
+    "EPISODE_ID": "189812",
+    "EVENT_TYPE": "Flash Flood",
+    "date": "2024-05-09",
+    "BEGIN_LOCATION": "PARKWOOD"
+   },
+   {
+    "EVENT_ID": "1203059",
+    "EPISODE_ID": "194597",
+    "EVENT_TYPE": "Flash Flood",
+    "date": "2024-09-14",
+    "BEGIN_LOCATION": "NORTH BIRMINGHAM"
+   },
+   {
+    "EVENT_ID": "1203056",
+    "EPISODE_ID": "194597",
+    "EVENT_TYPE": "Flash Flood",
+    "date": "2024-09-14",
+    "BEGIN_LOCATION": "THOMAS"
+   }
+  ]
+ }
+}

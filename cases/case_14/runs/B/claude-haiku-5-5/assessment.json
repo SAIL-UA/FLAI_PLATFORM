@@ -1,0 +1,40 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time is 10:00 a.m. CDT on 2025-06-02, which is 15:00 UTC (CDT is UTC-5).",
+   "The CDC/ATSDR Social Vulnerability Index 2022 county data is the dataset this question requires. The Jackson County, Alabama row was not provided in this session, so its values could not be read or verified.",
+   "Because no Jackson County SVI values were verified, every overall, theme and variable percentile is null. None are estimated, and none are taken from memory.",
+   "The SVI 2022 dataset does not state a release timestamp in the materials available here, so issue_utc is null. Its release date was not checked against the decision time.",
+   "No other FLAI datasets (NWS products, river forecasts, Storm Events, precipitation, land cover, elevation, HIFLD infrastructure) were used, because the question concerns county social vulnerability only.",
+   "Percentile scales: state percentiles rank a county among Alabama counties, and national percentiles rank it among all U.S. counties. These are not yet filled in, because the values are unverified."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": null,
+  "overall_svi_national_percentile": null,
+  "theme_state_percentiles": {
+   "socioeconomic": null,
+   "household_characteristics": null,
+   "minority_status": null,
+   "housing_transportation": null
+  },
+  "highest_theme": null,
+  "top_three_variables": null,
+  "top_variable": null,
+  "interpretation": "The Jackson County SVI values needed to answer the question were not available in this session, so no vulnerability can be named as most pronounced. Any ranking would be a county-wide comparison, not a finding about specific neighborhoods or residents, and it would need the verified SVI 2022 county row before it could be stated."
+ }
+}

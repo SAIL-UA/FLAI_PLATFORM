@@ -1,0 +1,9 @@
+Huntsville, Madison County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+This is a historical replay using only information available at 9:30 a.m. CDT Thursday, May 9, 2024, which is 2024-05-09T14:30:00Z. At that time, there was a Flash Flood Warning for Huntsville. In fact, two active Flash Flood Warnings included parts of the city: KHUN.FF.W.0004 for central Madison County, listing Huntsville, and KHUN.FF.W.0007 for southern Madison County, listing Southern Huntsville. Both were scheduled to run until noon CDT, or 2024-05-09T17:00:00Z.
+
+The governing alert is KHUN.FF.W.0004, issued by NWS Huntsville and last updated at 2024-05-09T14:03:00Z. It said the public reported thunderstorms producing heavy rain across central Madison County, with numerous roads having water over them. The warning stated that 2 to 4 inches of rain had fallen, which is 50.8 to 101.6 mm using 25.4 mm per inch, and carried the tag FLASH FLOOD...OBSERVED. It also listed an expected rainfall rate of 0.25 to 0.5 inches in 1 hour.
+
+An earlier overnight Flash Flood Warning, KHUN.FF.W.0002, had been cancelled at 2024-05-09T06:53:00Z, about 7.62 hours before the decision time, but that cancellation did not mean the later morning warnings were gone. What is not known from the products: exact flooded-road count, flood depth, water rescues, homes flooded, safe routes, shelters, or people exposed.
+
+Drivers should turn around and not cross flooded roads. Most flood deaths occur in vehicles, and the warning’s scheduled end time is not proof that roads become safe at noon. Sources: NWS Huntsville Flash Flood Warning KHUN.FF.W.0004 issued 2024-05-09T14:03:00Z; KHUN.FF.W.0007 issued 2024-05-09T13:53:00Z; cancelled KHUN.FF.W.0002 statement issued 2024-05-09T06:53:00Z; Area Forecast Discussion issued 2024-05-09T14:25:00Z.

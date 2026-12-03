@@ -1,0 +1,11 @@
+Mobile County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+**Historical replay — Monday, June 19, 2023, 1:45 p.m. CDT (2023-06-19T18:45:00Z).** Yes: an NWS Mobile Flash Flood Warning was in effect for southwestern Mobile County, including places such as Theodore, Grand Bay and Bayou La Batre. The latest statement called the flooding life-threatening and carried a **CONSIDERABLE** damage-threat tag. The warning was scheduled to end at 3:30 p.m. CDT (2023-06-19T20:30:00Z), 105 minutes after this assessment; that scheduled time does not establish when flooding would stop. A countywide Flood Watch also remained in effect through 9 p.m. CDT.
+
+NWS said radar indicated that **3–6 inches** of rain had fallen in the warned area. That is a radar-based estimate, not a measurement of water depth at a home or road. The statement gave an expected rainfall rate of **2–3 inches in one hour** and said another **2–4 inches was possible**; it did not state a precipitation probability or guarantee that additional amount.
+
+CDC/ATSDR’s **2022 SVI**, using **2018–2022 ACS** estimates, counted **10,773 ± 851 households without a vehicle** among **159,605 county households**. That is **6.7% ± 0.5 percentage points**, or a 90% interval of **6.2%–7.2%**. It estimated **56,536 ± 1,676 people with a disability**, or **13.8% ± 0.4 percentage points** of the *civilian noninstitutionalized population*—a **13.4%–14.2%** interval. The corresponding national county percentile ranks are **0.6853** and **0.3159**; among Alabama counties they are **0.5758** and **0.0758**. These ranks are not percentages of residents. Household and person counts cannot be added, and countywide data cannot tell how many people in the warned area lack a car, need assistance, or require evacuation. Safe routes, flood depths and shelter availability are not established here.
+
+**What residents should do:** Do not drive onto flooded roads; turn around. Monitor NWS updates and seek higher ground if flooding threatens your location.
+
+**Sources:** NWS Mobile Flash Flood Warning, issued 2023-06-19T17:23:00Z; latest Flash Flood Statement, 2023-06-19T18:14:00Z; Flood Watch, 2023-06-19T11:49:00Z; CDC/ATSDR SVI 2022 (issue time not supplied).

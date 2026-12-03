@@ -1,7 +1,0 @@
-As of 8:45 a.m. CDT on Sunday, April 6, 2025, in Tuscaloosa, Alabama, the National Weather Service (NWS) has cancelled the Flash Flood Warning that was previously in effect for the area. The cancellation took place at 7:00 a.m. CDT, relieving the immediate threat of flash floods. However, residents should remain cautious, as a Flood Advisory continues in effect until 2:00 a.m. CDT tomorrow, indicating that minor flooding is still possible.
-
-The current rainfall has accumulated between 1.5 and 2.0 inches, with additional rainfall expected to range from 0.5 to 1.0 inches. This suggests that low-lying areas and locations with poor drainage could still experience some flooding. Therefore, it is important to remain vigilant and avoid driving on flooded roads.
-
-Moreover, a Flood Watch remains in place for Tuscaloosa County, which extends until 1:00 a.m. CDT on Monday. Residents should closely monitor weather updates, as conditions may change, and it's essential to stay informed about potential hazards over the next several hours.
-
-For your safety, avoid travelling through areas where water covers the roadway, and seek alternative routes if necessary. Continue to stay updated with information from the NWS and local authorities for potential further advisories. This weather update is based on NWS reports issued today at 7:00 a.m. CDT for the advisory and 8:00 a.m. CDT for the cancellation notice.

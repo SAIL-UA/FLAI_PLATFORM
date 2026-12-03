@@ -1,0 +1,181 @@
+======================================================================
+STAGE 1: RETRIEVING FLOOD CONTEXT DATA
+======================================================================
+
+[1.1+1.2] Analyzing query + extracting locations (parallel)...
+Processing user query: '# Case 7: Tombigbee River at Demopolis
+
+**Situation.** It is 10 a.m. CST on Wednesday, March 6, 2019, during a Tombigbee River flood. A Marengo County, Alabama public-information officer asks: "How close is the Tombigbee River to flooding at Demopolis right now? Is it still flooding, how fast is it going down, when will it be back below flood stage, and are the riverside cabins still flooding?"
+
+**Rules.** This is a historical replay, not a live alert. Use only information that existed at the decision time: National Weather Service (NWS) products issued at or before it. Do not use later events or present-day data. If the sources do not state a value, write `null` (not 0 and not an estimate).
+
+**Formats.** Times are ISO 8601 in UTC with "Z". Event IDs use the full VTEC form, for example `KXXX.FF.W.0001` (office, phenomenon, significance, number). Percentiles are the published 0-1 values with 4 decimals. Lists are in any order. Stages are in feet as the product reports them.
+
+Work in five steps. Fill the matching part of `assessment.json` (`case_id`: "case_7") at each step.
+
+## Step 1: Understand the question (`stage1`)
+- `place`: write exactly "Demopolis, Marengo County, Alabama"
+- `decision_time_utc`
+- `window_end_utc`: the scheduled end of the flood warning in the latest product (`null` if none).
+
+## Step 2: Gather evidence (`stage2`)
+- `evidence_used`: every product or dataset you used, each as `{"issuer": ..., "product_type": ..., "issue_utc": ...}`; for a dataset give its name as `product_type` and `null` as `issue_utc` (for example `{"issuer": "CDC/ATSDR", "product_type": "SVI 2022", "issue_utc": null}`).
+
+## Step 3: Check the evidence (`stage3`)
+- `verification_notes`: list of notes. For each product, say whether it is current, replaced, or about another gauge, and why.
+- `gauge_id` (NWS location identifier, for example `XXXA1`), `warning_event_id`, `selected_product_issued_utc` (the product you rely on for the latest observation and forecast).
+- `bulletin_age_minutes` (decision time minus that product's issue time) and `observed_age_minutes` (decision time minus its observation time).
+
+## Step 4: Analysis (`stage4`)
+- `latest_stage_ft`, `latest_observation_utc` (latest product); `prior_stage_ft`, `prior_observation_utc` (the product just before it); `observed_change_ft` (latest minus prior); `observation_interval_hours`; `average_observed_change_ft_per_hour` (change divided by interval, 3 decimals).
+- `river_trend`: `rising`, `falling` or `steady`.
+- `flood_stage_ft`, `above_flood_stage_ft`; `current_category`, `previous_product_category` (the product just before) and `forecast_category`, lowercase in the products' words.
+- `crest_already_occurred` (true or false); `crest_time_encoded_utc` (H-VTEC crest time); `crest_stage_ft` (the crest stage, if a product states it); `forecast_crest_ft` (`null` if no crest is forecast).
+- `fall_below_flood_stage_encoded_utc` (H-VTEC, latest product) and `previous_fall_below_encoded_utc` (the product just before); `fall_below_revision_minutes` (latest minus previous); `hours_until_fall_below` (from the decision time, integer).
+- `current_flood_warning` (true or false), `warning_end_utc`, `warning_minutes_remaining` (integer).
+- `conditional_impact_levels_ft`: the stages named in the impact statements, ascending; `stage_below_lowest_impact_level_ft` (lowest impact stage minus the latest stage).
+- `moderate_flood_stage_ft`, `gauge_water_surface_elevation_ft`, `cabins_flooded_count`: a number only if a product states it.
+- `interpretation`: two or three plain sentences.
+
+## Step 5: Public story (`story.md`, 180-350 words, plain language)
+Say that this is a historical replay. Give the observed stage and trend, the categories, when the river is expected to fall below flood stage and when the warning ends, what the impact stages mean for the cabins, and what is not known. Say what is not known, what people should do, and list your sources with their issue times.
+
+Return `assessment.json` and `story.md`.
+
+
+Return ONE JSON object and nothing else, with two keys: "assessment_json" (the assessment.json object) and
+"story_md" (the story.md text as a string).'
+
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1380, "completion_tokens": 37}
+Locations identified by OpenAI: ['Tombigbee River at Demopolis, Marengo County, Alabama', 'Demopolis, Marengo County, Alabama', 'Marengo County, Alabama']
+
+--- Geocoding: Tombigbee River at Demopolis, Marengo County, Alabama ---
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1631, "completion_tokens": 22}
+Coordinates: Lat=32.5176361, Lng=-87.83640199999999
+Formatted Address: Demopolis, AL, USA
+
+--- Geocoding: Demopolis, Marengo County, Alabama ---
+Coordinates: Lat=32.5176361, Lng=-87.83640199999999
+Formatted Address: Demopolis, AL, USA
+
+--- Geocoding: Marengo County, Alabama ---
+Coordinates: Lat=32.2459085, Lng=-87.77633329999999
+Formatted Address: Marengo County, AL, USA
+
+✓ No precipitation forecast requested.
+
+
+[1.3+1.4] Retrieving DB data + KG context (parallel)...
+AS-OF MODE: cutoff 2019-03-06T16:00:00+00:00 (live forecast/NOAA calls off, no event data)
+--- Fetching contextual data for: Tombigbee River at Demopolis, Marengo County, Alabama (32.5176361, -87.83640199999999) ---
+Fetching timezone information...
+
+[1.4] Retrieving relevant Knowledge Graph context...
+Timezone: America/Chicago (Central Time)
+Found County: Marengo (01091)
+Fetching NOAA + DB data in parallel...
+Loaded BFE data: 13653 cross-sections
+  ⏱ All data fetched in 0.64s
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1145, "completion_tokens": 18}
+  Extracted concepts: ['Flood stage and timing', 'Impact on riverside cabins']
+Successfully fetched all data.
+
+--- Fetching contextual data for: Demopolis, Marengo County, Alabama (32.5176361, -87.83640199999999) ---
+Fetching timezone information...
+Timezone: America/Chicago (Central Time)
+Found County: Marengo (01091)
+Fetching NOAA + DB data in parallel...
+  ⏱ All data fetched in 0.02s
+Successfully fetched all data.
+
+--- Fetching contextual data for: Marengo County, Alabama (32.2459085, -87.77633329999999) ---
+Fetching timezone information...
+Timezone: America/Chicago (Central Time)
+Found County: Marengo (01091)
+Fetching NOAA + DB data in parallel...
+  ⏱ All data fetched in 0.02s
+Successfully fetched all data.
+
+  Matched 4 ontology class(es): ['Flood Timing', 'Impact Phase', 'tourism impact', 'Community Impact']
+  Warning: no leaf nodes matched via class filter, using top-3 ungrounded.
+  Retrieved 3 leaf node(s) (0 grounded, 3 ungrounded).
+
+✓ Successfully retrieved data for 3 location(s)
+✓ Matched 4 ontology classes
+
+======================================================================
+STAGE 2: FILTERING RELEVANT INFORMATION
+======================================================================
+
+==================================================
+INTELLIGENT CONTEXT SELECTION
+==================================================
+
+[Step 1] Analyzing query intent...
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1966, "completion_tokens": 170}
+Intent Analysis:
+  - Needs Forecast: False
+  - Needs Precip History: False
+  - Needs Flood History: False
+  - Needs SVI: False
+  - Needs River Gauges: True
+  - Needs Infrastructure: False
+  - Needs Land Cover: False
+  - Needs Elevation: False
+  - Needs BFE: False
+  - Needs Address-Level Elevation: False
+  - Needs Floodplain: False
+  - Needs Real-Time NOAA: False
+  - Needs County Info: False
+
+[Step 2] Knowledge Graph Path...
+  Concepts: ['Flood stage and timing', 'Impact on riverside cabins']
+  Matched classes: ['Flood Timing', 'Impact Phase', 'tourism impact', 'Community Impact']
+  Evidence leaf nodes: 3
+    - FloodTiming (parent: FloodEvent, grounded: False)
+    - TrustInWarningSystems (parent: WarningSystem, grounded: False)
+    - FloodTiming (parent: FloodEvent, grounded: False)
+  Graph paths:
+    -  -> FloodEvent -> FloodTiming
+    -  -> WarningSystem -> TrustInWarningSystems
+    -  -> FloodEvent -> FloodTiming
+
+--- Filtering data for: Tombigbee River at Demopolis, Marengo County, Alabama ---
+  - Included 0 river gauge records.
+  - Included knowledge graph context.
+
+--- Filtering data for: Demopolis, Marengo County, Alabama ---
+  - Included 0 river gauge records.
+  - Included knowledge graph context.
+
+--- Filtering data for: Marengo County, Alabama ---
+  - Included 0 river gauge records.
+  - Included knowledge graph context.
+
+==================================================
+CONTEXT SELECTION COMPLETE
+==================================================
+
+======================================================================
+STAGE 3: GENERATING ANSWER
+======================================================================
+
+[3.1] Generating natural language answer using GPT-4o...
+CALL_USAGE {"model": "gpt-5", "prompt_tokens": 51079, "completion_tokens": 5457}
+ANSWER_USAGE {"model": "gpt-5", "prompt_tokens": 51079, "completion_tokens": 5457}
+✓ Answer generated successfully.
+
+
+======================================================================
+⏱  PIPELINE TIMING BREAKDOWN
+======================================================================
+  1.1+1.2_parallel_extract                   1.50s  (3.3%)
+  1.3+1.4_parallel_db_kg                     3.35s  (7.3%)
+  2.0_context_filtering                      1.23s  (2.7%)
+  3.1_llm_answer                            39.94s  (86.8%)
+  TOTAL                                     46.02s  (100.0%)
+======================================================================
+
+======================================================================
+Database connection closed.
+======================================================================

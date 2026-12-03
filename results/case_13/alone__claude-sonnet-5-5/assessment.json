@@ -1,0 +1,30 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No data were retrieved in this session. I had no access to the CDC/ATSDR SVI 2022 county file or the NOAA NCEI Storm Events database, so I did not use either one.",
+   "The planned inputs were the SVI 2022 Racial & Ethnic Minority Status percentile ranked within Alabama (RPL_THEME3-style 0-1 values) and Storm Events records with event type Flood or Flash Flood and a begin date from 2020-01-01 to 2024-12-31.",
+   "Without those records I could not compute county counts, a statewide total, a rank correlation or a p-value. I left those fields null instead of estimating them.",
+   "County count of 67 is the known number of Alabama counties.",
+   "Doubts to check when the data are available: SVI percentiles within the state are not the same as national percentiles. Storm Events counts depend on how events are split by forecast zone or county. Reporting practices differ between counties. Ties in the counts will need average ranks in the Spearman calculation."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": null,
+  "significant_at_0_05": null,
+  "higher_minority_counties_have_more_floods": null,
+  "top_four_counties_by_event_count": null,
+  "interpretation": "The question could not be answered because the SVI 2022 and NOAA Storm Events data were not available in this session. No correlation, direction or significance is claimed. The analysis should be run on the actual county data before any conclusion is drawn."
+ }
+}

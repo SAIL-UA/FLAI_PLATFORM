@@ -1,0 +1,9 @@
+This is a historical replay for Dallas County, Alabama, at 10:30 p.m. CDT on Friday, September 13, 2024 (2024-09-14T03:30Z). I cannot verify which NWS flood alerts covered the county at that time, whether a flash flood warning or emergency was in effect, or when a governing alert was scheduled to end. Do not treat this assessment as an all-clear or as a live alert.
+
+A rain *estimate* may describe rain that has already fallen, rather than a forecast of what is still to come. Without the alert text, I cannot tell which meaning applies here or identify how the figure was obtained. Four and a half inches equals 114.3 millimeters. That amount could pose a serious concern, but it cannot by itself establish whether flash flooding would occur in Dallas County: how quickly the rain falls and the local flash flood guidance matter, and neither is verified here.
+
+The number of schools in a mapped floodplain is unknown. The number and share of households without a vehicle, and the number and share of people with a disability, are also unknown; no CDC/ATSDR SVI data year could be verified. Transport needs must not be inferred from an unverified percentage. Shelter availability and safe routes are likewise unknown.
+
+Check the NWS products that were current at the decision time before issuing an alert-status statement. If flooding threatens, move to higher ground and never drive through floodwater. Coordinate directly with local officials to identify residents who need accessible transport or other assistance.
+
+Sources and issue times: No NWS product or CDC/ATSDR SVI edition was available for verification, so no source issue time can be listed.

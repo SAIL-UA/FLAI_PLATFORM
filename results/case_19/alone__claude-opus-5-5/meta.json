@@ -1,0 +1,17 @@
+{
+ "case": "case_19",
+ "setup": "alone",
+ "model": "claude-opus-5-5",
+ "seconds": 20.3,
+ "prompt_tokens": 1307,
+ "completion_tokens": 2086,
+ "answer_cost_usd": 0.04695,
+ "flai_helpers": null,
+ "provider": "anthropic",
+ "cost_usd": 0.04695,
+ "parsed": true,
+ "database": null,
+ "as_of": null,
+ "started": "2026-12-03T06:57:52Z",
+ "at": "2026-12-03T06:58:12Z"
+}

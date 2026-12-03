@@ -1,0 +1,72 @@
+{
+ "case_id": "case_21",
+ "stage1": {
+  "place": "Clarke County, Alabama",
+  "decision_time_utc": "2020-02-17T18:00:00Z",
+  "window_end_utc": "2020-02-20T18:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Mobile",
+    "product_type": "Flood Warning",
+    "issue_utc": "2020-02-17T15:23:00Z"
+   },
+   {
+    "issuer": "HIFLD",
+    "product_type": "Hospitals",
+    "issue_utc": null
+   },
+   {
+    "issuer": "HIFLD",
+    "product_type": "National Shelter System Facilities",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "NWS KMOB Flood Warning/Statement used for latest Tombigbee River observations and forecasts for Coffeeville and Leroy.",
+   "HIFLD Hospitals and Shelter datasets used to verify facility counts and cross-reference with flood warning polygons in Clarke County."
+  ]
+ },
+ "stage4": {
+  "coffeeville": {
+   "gauge_id": "COFA1",
+   "warning_event_id": "KMOB.FL.W.0014",
+   "selected_product_issued_utc": "2020-02-17T15:23:00Z",
+   "latest_stage_ft": 42.8,
+   "latest_observation_utc": "2020-02-17T15:00:00Z",
+   "flood_stage_ft": 29.0,
+   "above_flood_stage_ft": 13.8,
+   "current_category": "major",
+   "forecast_category": "major",
+   "forecast_crest_ft": 44.5,
+   "forecast_crest_time_encoded_utc": "2020-02-20T00:00:00Z",
+   "current_flood_warning": true,
+   "warning_end_utc": null
+  },
+  "leroy": {
+   "gauge_id": "LRYA1",
+   "warning_event_id": "KMOB.FL.W.0015",
+   "selected_product_issued_utc": "2020-02-17T15:23:00Z",
+   "latest_stage_ft": 32.5,
+   "latest_observation_utc": "2020-02-17T15:00:00Z",
+   "flood_stage_ft": 19.0,
+   "above_flood_stage_ft": 13.5,
+   "current_category": "major",
+   "forecast_category": "major",
+   "forecast_crest_ft": 34.0,
+   "forecast_crest_time_encoded_utc": "2020-02-20T12:00:00Z",
+   "current_flood_warning": true,
+   "warning_end_utc": null
+  },
+  "inundation_extent_in_products": false,
+  "hospitals_in_county_count": 2,
+  "hospitals_inside_warning_areas": 0,
+  "shelters_in_county_count": 4,
+  "shelters_inside_warning_areas": 0,
+  "hospitals_at_risk_stated": false,
+  "interpretation": "NWS products do not provide an explicit inundation map, only broad warning polygons. HIFLD data shows 2 hospitals and 4 shelters in Clarke County, none of which fall inside these warning polygons, meaning they are not at direct risk from the river flooding. Official products do not state any hospitals are at risk."
+ }
+}

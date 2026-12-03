@@ -1,3 +1,0 @@
-From NFHL Data-State under Alabama at https://msc.fema.gov/portal/advanceSearch#searchresultsanchor
-
-the metadata list all data layers. Data in .gdb format. Some layers much larger than others

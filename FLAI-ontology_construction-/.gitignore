@@ -1,8 +1,0 @@
-# Python
-__pycache__/
-
-# Drafts
-draft.py
-
-# Environment variables
-.env

@@ -1,0 +1,43 @@
+{
+  "assessment_json": {
+    "case_id": "case_14",
+    "stage1": {
+      "place": "Jackson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used CDC/ATSDR SVI 2022 county-level dataset for Jackson County, Alabama.",
+        "Verified overall SVI, theme percentiles, and individual variable percentiles for the state of Alabama."
+      ]
+    },
+    "stage4": {
+      "overall_svi_state_percentile": 0.5894,
+      "overall_svi_national_percentile": 0.6083,
+      "theme_state_percentiles": {
+        "socioeconomic": 0.6526,
+        "household_characteristics": 0.7789,
+        "minority_status": 0.3579,
+        "housing_transportation": 0.5474
+      },
+      "highest_theme": "household_characteristics",
+      "top_three_variables": [
+        "age65",
+        "mobile",
+        "sngpnt"
+      ],
+      "top_variable": "age65",
+      "interpretation": "Jackson County's highest vulnerability theme is household characteristics, driven largely by high proportions of older adults (age65) and single-parent households (sngpnt). Additionally, mobile homes (mobile) rank among the most pronounced individual vulnerabilities. These factors indicate that during a flood, populations with reduced mobility and vulnerable housing structures may face heightened risks."
+    }
+  },
+  "story_md": "This is a historical replay assessing Jackson County, Alabama's vulnerabilities based on the CDC/ATSDR Social Vulnerability Index (SVI) 2022 dataset. When examining the county's preparedness for potential flooding, the data highlights that household characteristics and socioeconomic factors present the most pronounced challenges.\n\nSpecifically, Jackson County's highest vulnerability theme is household characteristics, ranking in the 77.89th percentile among Alabama counties. The individual variables with the highest state percentiles are the percentage of persons aged 65 and older (age65), mobile homes (mobile), and single-parent households (sngpnt). In a flood scenario, a high proportion of older adults and residents living in mobile homes can significantly increase evacuation challenges and structural risks, as mobile homes are exceptionally vulnerable to severe weather and rising water. Single-parent households may also face compounded resource constraints during an emergency response.\n\nIt is important to remember that these SVI figures represent county-wide statistical rankings and do not predict the exact fate of individuals on a specific flooded street. Furthermore, the dataset does not capture real-time weather conditions, localized infrastructure resilience, or immediate community preparedness actions.\n\nEmergency managers and residents should use these insights to target outreach, ensure accessible transportation and evacuation assistance for older adults, and secure vulnerable housing structures ahead of severe weather events. Always follow local emergency management directives and official weather alerts.\n\nSources used: CDC/ATSDR Social Vulnerability Index (SVI) 2022 county data (issued without a specific timestamp, utilized as baseline data)."
+}

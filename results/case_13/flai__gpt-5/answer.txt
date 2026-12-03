@@ -1,0 +1,44 @@
+{
+  "assessment_json": {
+    "case_id": "case_13",
+    "stage1": {
+      "place": "Alabama (all 67 counties)",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period": "2020-2024"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        },
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events Database (Flood and Flash Flood, 2020-2024)",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "SVI: The analysis requires the CDC/ATSDR SVI 2022 county-level Racial & Ethnic Minority Status percentile (state rank 0–1) for each of Alabama’s 67 counties. Example available in provided data: Dallas County shows Racial & Ethnic Minority Status percentile 0.9242 among Alabama counties; note this is a percentile rank, not a percent of residents.",
+        "NCEI events: We must count NCEI Storm Events records whose event types are 'Flood' or 'Flash Flood' with BEGIN_DATE between 2020-01-01 and 2024-12-31, grouped by county across Alabama.",
+        "The full, county-by-county SVI percentiles and the complete NCEI event counts for all 67 Alabama counties are not present in the provided materials, so statewide computations (totals, rankings, correlation) cannot be verified here.",
+        "Events after 2024 (e.g., any 2025 floods) are out of scope and were excluded by rule.",
+        "Because the required statewide NCEI counts are missing, statistical outputs (Spearman’s rho, significance, and top counties by event count) cannot be computed from the provided evidence."
+      ]
+    },
+    "stage4": {
+      "county_count": 67,
+      "statewide_event_count": null,
+      "spearman_rho": null,
+      "association": null,
+      "significant_at_0_05": null,
+      "higher_minority_counties_have_more_floods": null,
+      "top_four_counties_by_event_count": null,
+      "interpretation": "The correlation between county minority status percentile and 2020–2024 flood-event counts cannot be determined from the provided data because the statewide NCEI event counts and full SVI percentiles for all 67 counties were not supplied. Note that SVI minority status is a percentile rank (0–1) among Alabama counties, not a share of the population; for example, Dallas County’s minority status percentile is 0.9242."
+    }
+  },
+  "story_md": "Alabama belongs to Timezone: America/Chicago (Central Time)\n\nSituation Overview (historical replay as of 10:00 a.m. CDT, Monday, June 2, 2025): A state planner asked whether Alabama counties with higher minority populations also have higher counts of historical flood events.\n\nWhat the Data Shows: By rule, this analysis should pair the CDC/ATSDR Social Vulnerability Index (SVI) 2022 county-level Racial & Ethnic Minority Status percentile (ranked 0–1 among Alabama’s 67 counties) with NOAA NCEI Storm Events counts for “Flood” and “Flash Flood” that began between 2020-01-01 and 2024-12-31. An example from the provided materials shows Dallas County with a Racial & Ethnic Minority Status percentile of 0.9242 (state percentile rank). However, the complete, county-by-county SVI percentiles and the full set of 2020–2024 NCEI flood event counts for all 67 Alabama counties are not included here. Without those statewide counts, we cannot compute the correlation (Spearman’s rho), statistical significance, or identify which counties had the most events.\n\nBased on general understanding: Reported flood events reflect both hazard and reporting/exposure factors (e.g., population density, infrastructure, and observer/reporting coverage). Therefore, NCEI event tallies are not a direct measure of flood risk. SVI percentiles are ranks, not percentages of residents; for example, a county percentile of 0.80 means it ranks above 80% of Alabama counties on that variable, not that 80% of its residents are minorities.\n\nWhat’s Unknown Here: The statewide event totals for 2020–2024, the top counties by event count, and the strength/direction of the association (Spearman’s rho) are all indeterminate from the provided evidence.\n\nWhat to Do: To finish this study, query NCEI for 2020–2024 Flood/Flash Flood events by Alabama county and merge with SVI 2022 minority-status percentiles; then compute Spearman’s rho and a two-sided p-value.\n\nSources (issue times as provided):\n- CDC/ATSDR SVI 2022 (issue_utc: null)\n- NOAA NCEI Storm Events Database, Flood and Flash Flood, 2020–2024 (issue_utc: null)\n"
+}

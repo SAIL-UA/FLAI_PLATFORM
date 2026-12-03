@@ -1,0 +1,84 @@
+{
+ "case_id": "case_19",
+ "stage1": {
+  "place": "Montgomery, Montgomery County, Alabama",
+  "decision_time_utc": "2020-02-21T16:00:00Z",
+  "window_end_utc": "2020-02-24T16:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Statement, Alabama River At Montgomery (MGMA1), event KBMX.FL.W.0031, VTEC action CON (selected product)",
+    "issue_utc": "2020-02-21T14:37:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Statement, Alabama River At Montgomery (MGMA1), event KBMX.FL.W.0031, VTEC action CON (product immediately before the selected one)",
+    "issue_utc": "2020-02-21T02:09:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Statement, Alabama River At Montgomery (MGMA1), event KBMX.FL.W.0031, VTEC action CON (earlier observation, context only)",
+    "issue_utc": "2020-02-20T14:38:00Z"
+   },
+   {
+    "issuer": "NWS",
+    "product_type": "River forecast MGMA1, Alabama River at Montgomery (flood stages action 26 ft, minor 35 ft, moderate 45 ft, major 53 ft)",
+    "issue_utc": "2020-02-21T14:17:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2020-02-21T12:00:00Z"
+   },
+   {
+    "issuer": "Iowa Environmental Mesonet",
+    "product_type": "NWS product archive (event snapshot, 2019-2025)",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time 2020-02-21T16:00:00Z is 10:00 a.m. CST. Location timezone: America/Chicago (Central Time).",
+   "The question names the Alabama River at Montgomery, which is gauge MGMA1. Its current warning is event KBMX.FL.W.0031, status in effect, latest VTEC action CON.",
+   "Selected product: Flood Statement issued 2020-02-21T14:37:00Z (8:37 a.m. CST). It is the newest MGMA1 product before the decision time, so it is current. It reports the 8:00 a.m. CST (14:00Z) stage of 42.0 ft.",
+   "The Flood Statement issued 2020-02-21T02:09:00Z for MGMA1 is replaced by the 14:37Z product. It gives a forecast only and no observed stage.",
+   "Prior observation: the product just before the selected one has no observed stage, so prior_stage_ft, prior_observation_utc and observed_change_ft are null. The last earlier observation in the record is 39.8 ft at 2020-02-20T14:00Z, reported in the product issued 2020-02-20T14:38Z. It is not used as the prior value because it is not in the product just before the selected one.",
+   "The MGMA1 river forecast issued 2020-02-21T14:17Z (forecast crest 44.2 ft at 2020-02-22T06:00Z, minor flood stage or higher) agrees with the selected product. It is older, so the selected product is used for the forecast.",
+   "KBMX.FL.W.0045 covers the Tallapoosa River at the Tallapoosa Water Plant (MGYA1, 32.7 ft at 14:00Z). It is a different gauge and is not used for the Alabama River level.",
+   "KBMX.FL.W.0057 covers Catoma Creek near U.S. 331 (CATA1, 18.4 ft at 14:00Z). It is a different gauge and is not used.",
+   "KBMX.HY.S.0000 covers the Tallapoosa River at Milstead (MILA1). Its latest product is from 2020-02-18T19:47Z, it is stale, and it is a different gauge. It is not used.",
+   "The BMX River Statement issued 2020-02-21T15:51Z covers the Black Warrior River at Oliver Lock and Dam, a different river. It is not used.",
+   "KBMX.FA.Y.0053 (Flood Advisory) and KBMX.FF.A.0006 (Flash Flood Watch) expired at 2020-02-21T00:00Z. They are not current and are not used.",
+   "No product in the data gives an end time for the MGMA1 warning, which runs until further notice."
+  ],
+  "gauge_id": "MGMA1",
+  "warning_event_id": "KBMX.FL.W.0031",
+  "selected_product_issued_utc": "2020-02-21T14:37:00Z",
+  "bulletin_age_minutes": 83,
+  "observed_age_minutes": 120
+ },
+ "stage4": {
+  "latest_stage_ft": 42.0,
+  "latest_observation_utc": "2020-02-21T14:00:00Z",
+  "prior_stage_ft": null,
+  "prior_observation_utc": null,
+  "observed_change_ft": null,
+  "flood_stage_ft": 35.0,
+  "above_flood_stage_ft": 7.0,
+  "current_category": "minor",
+  "forecast_category": "minor",
+  "forecast_crest_ft": 44.2,
+  "forecast_crest_time_encoded_utc": "2020-02-22T06:00:00Z",
+  "fall_below_flood_stage_encoded_utc": null,
+  "current_flood_warning": true,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [
+   45.0,
+   50.0
+  ],
+  "interpretation": "The Alabama River at Montgomery (MGMA1) read 42.0 ft at 8:00 a.m. CST Friday, which is 7.0 ft above the 35.0 ft flood stage and minor flooding under the 14:37 UTC Flood Statement, which is still in effect until further notice. The forecast crest of 44.2 ft around 06:00 UTC on 2020-02-22 stays below the 45 ft moderate threshold, but the product gives no time for the river to fall below flood stage. The product before the selected one has no observed stage, so the observed change from a prior reading is not computed."
+ }
+}

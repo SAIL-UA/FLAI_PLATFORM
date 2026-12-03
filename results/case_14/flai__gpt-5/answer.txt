@@ -1,0 +1,47 @@
+{
+  "assessment_json": {
+    "case_id": "case_14",
+    "stage1": {
+      "place": "Jackson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used SVI 2022 overall ranks: national=0.7194, state=0.5909 for Jackson County.",
+        "Used theme percentiles (state ranks): Socioeconomic Status=0.7879; Household Characteristics=0.7273; Housing Type & Transportation=0.2879.",
+        "Minority Status & Language theme value not present in provided data; set to null.",
+        "Variable percentiles used when available: Below 150% Poverty=0.6515; Unemployed=0.6364; Housing Cost Burden=0.5455; Single-Parent Households=0.4394; Civilian with a Disability=0.7879; Aged 17 & Younger=0.2121; Aged 65 & Older=0.7273; No Vehicle=0.2273; Crowding (>1 person/room)=0.8030; Mobile Homes=0.4848.",
+        "Several SVI variable fields (nohsdp, uninsur, limeng, minrty, munit, groupq) not provided; set to null where needed.",
+        "County estimates used as provided: households without a vehicle=954 of 20,670 households (4.6% ±1.0 pp; national percentile rank 0.3551); people with a disability=11,283 of the civilian noninstitutionalized population (21.7% ±1.4 pp; national percentile rank 0.8864)."
+      ]
+    },
+    "stage4": {
+      "overall_svi_state_percentile": 0.5909,
+      "overall_svi_national_percentile": 0.7194,
+      "theme_state_percentiles": {
+        "socioeconomic": 0.7879,
+        "household_characteristics": 0.7273,
+        "minority_status": null,
+        "housing_transportation": 0.2879
+      },
+      "highest_theme": "socioeconomic",
+      "top_three_variables": [
+        "crowd",
+        "disabl",
+        "age65"
+      ],
+      "top_variable": "crowd",
+      "interpretation": "Jackson County’s most pronounced vulnerabilities relate to socioeconomic challenges and sensitive household characteristics. Crowded housing, a higher share of residents with disabilities, and an older population stand out in state rankings. Transportation vulnerability is lower relative to other Alabama counties, but a measurable number of households still lack a vehicle."
+    }
+  },
+  "story_md": "Jackson County, Alabama belongs to Timezone: America/Chicago (Central Time)\n\nHistorical replay as of 2025-06-02T15:00:00Z. If flooding were to occur in Jackson County, the Social Vulnerability Index (SVI) 2022 points to several pronounced, county-wide vulnerabilities (these are rankings among Alabama counties, not conditions on a specific street):\n\n• Socioeconomic challenges are elevated (theme state percentile 0.7879). Contributing factors include higher ranks for households below 150% of poverty (0.6515), unemployment (0.6364), and housing cost burden (0.5455). In a flood, fewer financial cushions can slow recovery and complicate temporary relocation.\n• Household characteristics are also relatively vulnerable (0.7273). Two standouts are disability (0.7879) and older adults age 65+ (0.7273). Practically, more residents may need assistance to receive warnings, evacuate, or access medical support. County estimates show 11,283 people with a disability (21.7% ±1.4 percentage points of the civilian noninstitutionalized population; national county percentile 0.8864).\n• Crowded housing is the highest individual variable (0.8030). Crowding can increase exposure during sheltering and strain emergency housing capacity.\n• Housing and transportation vulnerability ranks lower (0.2879), yet 954 households lack a vehicle out of 20,670 occupied housing units (4.6% ±1.0 percentage points; national county percentile 0.3551). Those households may still need organized transportation during evacuations.\n\nWhat’s unknown here: We do not have the Minority Status & Language theme value, detailed neighborhood locations, floodplain boundaries, or real-time conditions in this summary.\n\nWhat to do: Plan for accessible warnings and evacuation support, especially for older adults and people with disabilities; pre-identify transportation assistance for households without vehicles; and anticipate shelter capacity and accessibility needs if crowding is an issue.\n\nSources (issue_utc):\n• CDC/ATSDR Social Vulnerability Index (SVI) 2022, county data for Jackson County, Alabama (issue_utc: null)."
+}

@@ -1,0 +1,55 @@
+{
+ "case_id": "case_18",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "history_period": "2020-2023"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham AL",
+    "product_type": "Flash Flood Warning",
+    "issue_utc": "2024-09-14T03:16:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham AL",
+    "product_type": "Flood Advisory",
+    "issue_utc": "2024-09-14T01:51:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham AL",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2024-09-14T01:36:00Z"
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used NCEI Storm Events historical records for Dallas County for 2020-2023, showing 0 flood records and 0 flash flood records directly within the county bounds (one flash flood event listed occurred in Wilcox County at 15.1 miles distance).",
+   "Checked current NWS Birmingham products active at the 2024-09-14T03:30:00Z decision time, identifying active Flash Flood Warning KBMX.FF.W.0018 and Flood Advisory KBMX.FA.Y.0120."
+  ]
+ },
+ "stage4": {
+  "flash_flood_record_count": 0,
+  "flood_record_count": 0,
+  "more_common": "no_records",
+  "flash_flood_warnings_in_effect": [
+   "KBMX.FF.W.0018"
+  ],
+  "flood_advisories_in_effect": [
+   "KBMX.FA.Y.0120"
+  ],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "river_flood_warning_in_effect": false,
+  "current_threat_type": "short_duration_rain",
+  "history_comparison": "no_records",
+  "interpretation": "Historical Storm Events records for Dallas County from 2020 to 2023 show no direct flood or flash flood events within county boundaries, yielding no historical baseline to declare either more common. Conversely, the active alerts at the decision time point entirely to short-duration intense rainfall causing flash flooding and minor low-lying inundation, driven by the tropical remnants of Francine."
+ }
+}

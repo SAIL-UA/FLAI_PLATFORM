@@ -1,0 +1,60 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_7",
+    "stage1": {
+      "place": "Demopolis, Marengo County, Alabama",
+      "decision_time_utc": "2019-03-06T16:00:00Z",
+      "window_end_utc": null
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS product text (flood warning, flood statement, HML river forecast) was supplied with this case. Only dataset names were listed, with no contents.",
+        "I could not check whether any product is current, replaced, or about another gauge, because I have none to check.",
+        "Because I cannot read the products, I did not use remembered values or estimates for the gauge ID, VTEC event number, stages or times. Those fields are null."
+      ],
+      "gauge_id": null,
+      "warning_event_id": null,
+      "selected_product_issued_utc": null,
+      "bulletin_age_minutes": null,
+      "observed_age_minutes": null
+    },
+    "stage4": {
+      "latest_stage_ft": null,
+      "latest_observation_utc": null,
+      "prior_stage_ft": null,
+      "prior_observation_utc": null,
+      "observed_change_ft": null,
+      "observation_interval_hours": null,
+      "average_observed_change_ft_per_hour": null,
+      "river_trend": null,
+      "flood_stage_ft": null,
+      "above_flood_stage_ft": null,
+      "current_category": null,
+      "previous_product_category": null,
+      "forecast_category": null,
+      "crest_already_occurred": null,
+      "crest_time_encoded_utc": null,
+      "crest_stage_ft": null,
+      "forecast_crest_ft": null,
+      "fall_below_flood_stage_encoded_utc": null,
+      "previous_fall_below_encoded_utc": null,
+      "fall_below_revision_minutes": null,
+      "hours_until_fall_below": null,
+      "current_flood_warning": null,
+      "warning_end_utc": null,
+      "warning_minutes_remaining": null,
+      "conditional_impact_levels_ft": [],
+      "stage_below_lowest_impact_level_ft": null,
+      "moderate_flood_stage_ft": null,
+      "gauge_water_surface_elevation_ft": null,
+      "cabins_flooded_count": null,
+      "interpretation": "The only value I can state is the decision time, 10 a.m. CST on March 6, 2019, which is 16:00Z. No National Weather Service product for the Tombigbee River at Demopolis was provided, so I cannot say whether the river is still in flood, how fast it is falling, or when it drops below flood stage. I also cannot say whether the cabins are flooding. I left these fields null instead of guessing."
+    }
+  },
+  "story_md": "# Tombigbee River at Demopolis: historical replay\n\n**This is a historical replay for March 6, 2019, 10 a.m. CST (16:00Z). It is not a live alert.**\n\nThe question was how close the Tombigbee River at Demopolis is to flooding, whether it is still flooding, how fast it is falling, when it will drop below flood stage, and whether the riverside cabins are still flooding.\n\n**What I can say.** I was not given any National Weather Service flood warning, flood statement, or river forecast issued at or before the decision time. I will not invent numbers, so I cannot report the observed stage or trend. I also cannot report the flood category, the expected time the river falls below flood stage, or the warning end time.\n\n**What is not known.**\n- The current river level and whether it is rising, falling or steady.\n- The flood stage and the stages at which the cabins flood. Without the impact statements I cannot say what the stages mean for them.\n- Whether any cabins are flooded now, and how many.\n- When the river will drop below flood stage and when the warning ends.\n\n**What people should do.** Do not rely on this summary for decisions. Check the latest National Weather Service river forecast for the Demopolis gauge and the current Flood Warning from the NWS Birmingham office. Stay out of floodwater, avoid flooded roads, and follow Marengo County emergency management instructions. Cabin owners should keep away from flooded areas until the river is confirmed below the level where water reaches the cabins.\n\n**Sources.** No NWS products were available for this case, so none are cited with issue times. Once the products are supplied, I can fill in the numbers and complete the answer."
+}
+```

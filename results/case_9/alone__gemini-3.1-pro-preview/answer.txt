@@ -1,0 +1,125 @@
+{
+  "assessment_json": {
+    "case_id": "case_9",
+    "stage1": {
+      "place": "Mobile County, Alabama",
+      "decision_time_utc": "2023-06-19T18:45Z",
+      "window_end_utc": "2023-06-19T21:15Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flash Flood Warning",
+          "issue_utc": "2023-06-19T18:11Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flood Watch",
+          "issue_utc": "2023-06-19T12:00Z"
+        },
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "NWS Mobile Flash Flood Warning KMOB.FF.W.0029 issued at 18:11 UTC is current and in effect until 21:15 UTC for central Mobile County.",
+        "A Flood Watch remains in effect encompassing the region."
+      ],
+      "rainfall_kind": "radar_estimate",
+      "recently_ended_alerts": []
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "in_effect",
+      "flash_flood_emergency_in_effect": false,
+      "flash_flood_warnings_in_effect": [
+        "KMOB.FF.W.0029"
+      ],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": true,
+      "flood_watch_event_id": "KMOB.FA.A.0003",
+      "flood_watch_expires_utc": "2023-06-20T00:00Z",
+      "governing_alert_type": "flash_flood_warning",
+      "governing_event_id": "KMOB.FF.W.0029",
+      "governing_first_issued_utc": "2023-06-19T18:11Z",
+      "governing_latest_update_utc": "2023-06-19T18:11Z",
+      "governing_original_end_utc": "2023-06-19T21:15Z",
+      "governing_expires_utc": "2023-06-19T21:15Z",
+      "governing_minutes_remaining": 150,
+      "governing_was_extended": false,
+      "governing_extension_minutes": 0,
+      "governing_flood_detection": "RADAR INDICATED",
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": "radar",
+      "governing_initial_report_source": "radar",
+      "rain_fallen_in": [
+        1,
+        2
+      ],
+      "rain_fallen_mm": [
+        25.4,
+        50.8
+      ],
+      "additional_rain_in": [
+        1,
+        3
+      ],
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": [
+        1,
+        2
+      ],
+      "initial_additional_rain_in": [
+        1,
+        3
+      ],
+      "primary_protective_action": "move_to_higher_ground_now",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "no_vehicle_households_in_warned_area": null,
+      "bus_requirement": null,
+      "svi": {
+        "svi_data_year": 2020,
+        "acs_period": "2016-2020",
+        "total_households": 155758,
+        "no_vehicle_households": 10135,
+        "no_vehicle_households_moe": null,
+        "no_vehicle_percent": 6.5,
+        "no_vehicle_moe_percentage_points": null,
+        "no_vehicle_ci90_percent": null,
+        "no_vehicle_national_percentile": 0.7523,
+        "disability_people": 64845,
+        "disability_percent": 16.0,
+        "disability_moe_percentage_points": null,
+        "disability_ci90_percent": null,
+        "disability_national_percentile": 0.6512,
+        "age65_percent": 16.3,
+        "age65_national_percentile": 0.4211,
+        "overall_svi_national_percentile": 0.7712,
+        "interpretation": "Mobile County has 10,135 households (6.5%) without a vehicle and 64,845 residents (16.0%) living with a disability, according to the 2020 SVI data. These county-wide figures highlight a substantial population that may face challenges evacuating flooded areas. However, they do not pinpoint the exact number of vulnerable people within the currently warned area."
+      }
+    }
+  },
+  "story_md": "This is a historical replay for Mobile County, Alabama, based on information available at 1:45 p.m. CDT on Monday, June 19, 2023.\n\nAt this time, a Flash Flood Warning is in effect for parts of Mobile County, scheduled to end at 4:15 p.m. CDT. Radar indicates that 1 to 2 inches of rain have already fallen, and an additional 1 to 3 inches are possible. This means flash flooding of small creeks, streets, and urban areas is expected to begin shortly or is ongoing. A broader Flood Watch is also in effect for the region.\n\nRegarding vulnerability, the 2020 CDC/ATSDR Social Vulnerability Index indicates that an estimated 6.5% of households in Mobile County (about 10,135 out of 155,758 households) do not have a vehicle. Additionally, 16.0% of the county's population (64,845 people) live with a disability. These figures highlight groups that might require assistance during a flash flood. However, because these percentages apply to the entire county rather than the specific localized areas under the warning, the exact number of individuals needing evacuation assistance within the flooded areas remains unknown. Also currently unknown are specific official figures regarding the number of people exposed, open shelters, verified safe routes, or flooded roads.\n\nResidents in the warned area are urged to move to higher ground immediately and to avoid walking or driving through flood waters.\n\n**Sources:**\n- NWS Mobile Flash Flood Warning, issued June 19, 2023, at 18:11 UTC\n- NWS Mobile Flood Watch, issued June 19, 2023, at 12:00 UTC\n- CDC/ATSDR Social Vulnerability Index (2020 Edition, ACS 2016-2020 data)"
+}

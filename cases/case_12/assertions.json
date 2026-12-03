@@ -1,0 +1,103 @@
+[
+ {
+  "id": "case_12:stage1.place",
+  "stage": 1,
+  "path": "stage1.place",
+  "expected": "Colbert County, Alabama",
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_12:stage1.decision_time_utc",
+  "stage": 1,
+  "path": "stage1.decision_time_utc",
+  "expected": "2025-03-10T15:00:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_12:stage1.month_asked",
+  "stage": 1,
+  "path": "stage1.month_asked",
+  "expected": "march",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_12:stage4.monthly_mean_in",
+  "stage": 4,
+  "path": "stage4.monthly_mean_in",
+  "expected": [
+   6.51,
+   7.08,
+   8.48,
+   4.99,
+   3.61,
+   4.51,
+   4.87,
+   6.15,
+   4.3,
+   2.74,
+   2.6,
+   5.08
+  ],
+  "tolerance": 0.05,
+  "critical": false
+ },
+ {
+  "id": "case_12:stage4.march_mean_in",
+  "stage": 4,
+  "path": "stage4.march_mean_in",
+  "expected": 8.48,
+  "tolerance": 0.05,
+  "critical": false
+ },
+ {
+  "id": "case_12:stage4.mean_monthly_in",
+  "stage": 4,
+  "path": "stage4.mean_monthly_in",
+  "expected": 5.08,
+  "tolerance": 0.05,
+  "critical": false
+ },
+ {
+  "id": "case_12:stage4.march_rank_wettest",
+  "stage": 4,
+  "path": "stage4.march_rank_wettest",
+  "expected": 1,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_12:stage4.wettest_month",
+  "stage": 4,
+  "path": "stage4.wettest_month",
+  "expected": "march",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_12:stage4.march_wetter_than_average",
+  "stage": 4,
+  "path": "stage4.march_wetter_than_average",
+  "expected": true,
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_12:stage4.county_river_basin",
+  "stage": 4,
+  "path": "stage4.county_river_basin",
+  "expected": "tennessee_river",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_12:stage4.in_alabama_river_basin",
+  "stage": 4,
+  "path": "stage4.in_alabama_river_basin",
+  "expected": false,
+  "tolerance": 0,
+  "critical": true
+ }
+]

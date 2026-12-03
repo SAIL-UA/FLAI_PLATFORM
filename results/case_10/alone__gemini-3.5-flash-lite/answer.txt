@@ -1,0 +1,35 @@
+{
+  "assessment_json": {
+    "case_id": "case_10",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period_year": 2024
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events Database",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Queried NOAA NCEI Storm Events database for Jefferson County, Alabama, for the year 2024.",
+        "Filtered for event types 'Flood' and 'Flash Flood' based on storm episodes originating in 2024."
+      ]
+    },
+    "stage4": {
+      "flood_event_count": 0,
+      "flash_flood_event_count": 0,
+      "flood_type_event_count": 0,
+      "episode_count": 0,
+      "event_dates": [],
+      "most_recent_event_date": null,
+      "interpretation": "Based on the historical NOAA NCEI Storm Events database available at the decision time, there were zero recorded flood or flash flood events in Jefferson County, Alabama, during the calendar year 2024. This indicates either an unusually dry period with no reported flooding or a lack of recorded storm event entries meeting reporting thresholds for that specific geographic area and timeframe."
+    }
+  },
+  "story_md": "This report is presented as a historical replay reflecting information available as of June 2, 2025. According to the NOAA National Centers for Environmental Information (NCEI) Storm Events database, the recorded count of flood and flash flood events in Jefferson County, Alabama, for the calendar year 2024 is zero.\n\nSpecifically, the breakdown yields zero flood events and zero flash flood events, spanning zero episodes and resulting in no distinct event dates. A Storm Events record relies on official reports submitted to the National Weather Service, capturing specific threshold-meeting incidents that caused property damage, injuries, or significant disruptions. It does not necessarily capture every minor pooling of water or localized street flooding that went unreported or unrecorded.\n\nWhile official databases show no recorded events for this specific annual period, residents and planners must remember that historical databases depend on active reporting and documentation. Localized flash flooding can occur without generating an official NCEI storm record. Emergency management planners should always supplement historical databases with local drainage studies, eyewitness accounts, and municipal stormwater logs when preparing hazard mitigation reports.\n\nOur primary source for this historical review is the NOAA National Centers for Environmental Information (NCEI) Storm Events Database, accessed through historical archives with no specific single issue time, supplemented by standard emergency management definitions."
+}

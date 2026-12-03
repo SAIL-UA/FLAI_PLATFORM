@@ -1,0 +1,34 @@
+{
+  "assessment_json": {
+    "case_id": "case_11",
+    "stage1": {
+      "place": "Tuscaloosa County, Alabama",
+      "decision_time_utc": "2024-11-12T16:00:00Z",
+      "period_month": "2024-10"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Monthly precipitation totals by county, 2020-2025",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Historical replay operating at decision time November 12, 2024.",
+        "Monthly precipitation data for October 2024 in Tuscaloosa County is not available in the provided prompt context and is represented as null."
+      ]
+    },
+    "stage4": {
+      "precip_in": null,
+      "precip_mm": null,
+      "october_mean_2020_2023_in": null,
+      "percent_of_mean": null,
+      "drier_than_mean": null,
+      "interpretation": "Without accessible monthly precipitation data for Tuscaloosa County for October 2024 and preceding years in the historical replay context, exact rainfall totals and comparisons cannot be computed. County-wide averages can also mask significant localized variations in precipitation intensity."
+    }
+  },
+  "story_md": "This is a historical replay set at 10 a.m. CST on Tuesday, November 12, 2024. A Tuscaloosa County extension agent has inquired about the total rainfall in Tuscaloosa County for October 2024 and how it compares to recent Octobers. \n\nBased on the strict historical replay rules and available information within the decision framework, the exact monthly precipitation total in inches and millimetres for Tuscaloosa County in October 2024 is currently unknown (null), as are the specific comparative figures for recent Octobers (2020-2023). Consequently, a precise percentage of mean and a determination of whether the month was drier than average cannot be established. \n\nIt is important to remember that a single county-wide average rainfall figure often hides substantial geographic variation, as convective showers and localized storm systems can drop vastly different amounts of rain from one end of the county to the other. \n\nBecause exact figures are not available in our historical dataset, agricultural and extension personnel should consult local rain gauge networks, Cooperative Observer Program (COOP) stations, or historical local climate reports from the National Weather Service in Birmingham for localized precipitation records before making operational decisions. \n\nSources used in this assessment include: NOAA NCEI Monthly precipitation totals by county, 2020-2025 (issue time: null)."
+}

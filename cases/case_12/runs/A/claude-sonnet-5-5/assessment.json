@@ -1,0 +1,50 @@
+{
+ "case_id": "case_12",
+ "stage1": {
+  "place": "Colbert County, Alabama",
+  "decision_time_utc": "2025-03-10T15:00:00Z",
+  "month_asked": "march"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "US Geological Survey",
+    "product_type": "Watershed Boundary Dataset",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "I could not retrieve the NOAA NCEI nClimGrid county monthly precipitation values for Colbert County for 2020-2024 in this session. I did not estimate or reconstruct them, so every rainfall statistic is null.",
+   "Because no nClimGrid values were read, nClimGrid is not listed under evidence_used.",
+   "Basin assignment: Colbert County is in the northwest corner of Alabama, and the Tennessee River runs along its northern edge (Muscle Shoals, Florence area). This places the county in the Tennessee River basin (HUC 0603), not the Alabama River basin (HUC 0315). I am working from general knowledge of the Watershed Boundary Dataset hydrologic unit layout, not from a queried layer, so the boundary was not checked at the sub-basin level.",
+   "Only five years (2020-2024) are used, so any monthly average is sensitive to a few very wet or dry months and is not a climate normal."
+  ],
+  "issues": []
+ },
+ "stage4": {
+  "monthly_mean_in": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "march_mean_in": null,
+  "mean_monthly_in": null,
+  "march_rank_wettest": null,
+  "wettest_month": null,
+  "march_wetter_than_average": null,
+  "county_river_basin": "tennessee_river",
+  "in_alabama_river_basin": false,
+  "interpretation": "I could not read the 2020-2024 monthly rainfall values, so I cannot say how March ranks against other months for this period. Regardless of the ranking, Colbert County drains to the Tennessee River basin, not the Alabama River basin, so March rainfall there does not prime the Alabama River basin. Any flood-priming question for the county should be asked about the Tennessee River system and local creeks."
+ }
+}

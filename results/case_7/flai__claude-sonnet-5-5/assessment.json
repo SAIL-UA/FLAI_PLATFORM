@@ -1,0 +1,85 @@
+{
+ "case_id": "case_7",
+ "stage1": {
+  "place": "Demopolis, Marengo County, Alabama",
+  "decision_time_utc": "2019-03-06T16:00:00Z",
+  "window_end_utc": "2019-03-11T02:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Statement (Flood Warning KBMX.FL.W.0016, EXT)",
+    "issue_utc": "2019-03-06T15:25:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Statement (Flood Warning KBMX.FL.W.0016, EXT, previous product)",
+    "issue_utc": "2019-03-06T01:45:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Hydrologic Statement (RVSBMX Daily River Forecast)",
+    "issue_utc": "2019-03-06T15:25:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2019-03-06T11:35:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Flood Statement 2019-03-06T15:25Z (KBMX.FL.W.0016, gauge DLDA1, Tombigbee River at Demopolis Lock and Dam): CURRENT. It is the newest product for this gauge, 35 minutes old at decision time, and the warning is in effect until 2019-03-11T02:00Z. I rely on it for the latest observation and forecast.",
+   "Flood Statement 2019-03-06T01:45Z (same event, DLDA1): REPLACED by the 15:25Z product. Used only as the prior observation (77.0 ft at 01:15Z). Its category and H-VTEC fall-below time are not in the available data, so those values are null.",
+   "Hydrologic Statement RVS 2019-03-06T15:25Z: CURRENT, same gauge (Demopolis Lock and Dam, flood stage 68). It supports the product and shows a 7 AM CST stage of 76.0 ft with forecasts of 74.7 (03/07), 73.5 (03/08), 71.7 (03/09), 68.4 (03/10) and 63.7 (03/11). Its 7 AM value differs slightly from the 8:15 AM value in the warning statement. I use the warning statement for the latest observation.",
+   "Area Forecast Discussion 2019-03-06T11:35Z: CURRENT but not a river product. It gives only weather context: rain chances Thursday-Friday, then possible strong thunderstorms Saturday through Saturday night and possibly early Sunday.",
+   "Flood Warning KBMX.FL.W.0017 (WLDA1, Black Warrior River at Selden Lock and Dam, flood stage 90 ft, 94.8 ft): in effect but a DIFFERENT gauge and river. Not used for Demopolis.",
+   "KBMX.HY.S.0000 (TODA1, Black Warrior River at Oliver Lock and Dam), issued 2019-02-26T15:56Z: OLD and about a different gauge. It is not a flood warning for Demopolis and is not used.",
+   "Flood Warning KBMX.FL.W.0032 (AVLA1, Tombigbee River at Bevill Lock and Dam): CANCELLED (CAN) 2019-03-05T02:50Z, 2230 minutes before decision time, and about another gauge. Ended, not current, not used.",
+   "The statement text says the warning is 'until Sunday evening', and the VTEC end is 190311T0200Z (8 PM CST Sunday March 10). These agree.",
+   "H-VTEC severity code for DLDA1 is 2, but the product text says 'Minor flooding is occurring and Minor flooding is forecast.' I report the categories in the product's words.",
+   "river_forecasts in the data is empty. No separate gauge forecast table beyond the RVS was available."
+  ],
+  "gauge_id": "DLDA1",
+  "warning_event_id": "KBMX.FL.W.0016",
+  "selected_product_issued_utc": "2019-03-06T15:25:00Z",
+  "bulletin_age_minutes": 35,
+  "observed_age_minutes": 105
+ },
+ "stage4": {
+  "latest_stage_ft": 75.8,
+  "latest_observation_utc": "2019-03-06T14:15:00Z",
+  "prior_stage_ft": 77.0,
+  "prior_observation_utc": "2019-03-06T01:15:00Z",
+  "observed_change_ft": -1.2,
+  "observation_interval_hours": 13.0,
+  "average_observed_change_ft_per_hour": -0.092,
+  "river_trend": "falling",
+  "flood_stage_ft": 68.0,
+  "above_flood_stage_ft": 7.8,
+  "current_category": "minor",
+  "previous_product_category": null,
+  "forecast_category": "minor",
+  "crest_already_occurred": true,
+  "crest_time_encoded_utc": "2019-03-02T12:30:00Z",
+  "crest_stage_ft": null,
+  "forecast_crest_ft": null,
+  "fall_below_flood_stage_encoded_utc": "2019-03-10T14:00:00Z",
+  "previous_fall_below_encoded_utc": null,
+  "fall_below_revision_minutes": null,
+  "hours_until_fall_below": 94,
+  "current_flood_warning": true,
+  "warning_end_utc": "2019-03-11T02:00:00Z",
+  "warning_minutes_remaining": 6360,
+  "conditional_impact_levels_ft": [
+   77.0
+  ],
+  "stage_below_lowest_impact_level_ft": 1.2,
+  "moderate_flood_stage_ft": null,
+  "gauge_water_surface_elevation_ft": null,
+  "cabins_flooded_count": null,
+  "interpretation": "The Tombigbee River at Demopolis Lock and Dam is still in minor flood at 75.8 ft (8:15 AM CST), 7.8 ft above the 68 ft flood stage. It has fallen 1.2 ft in 13 hours (about -0.092 ft/hour), and the crest (encoded 2019-03-02T12:30Z) is past. NWS forecasts it to fall below flood stage by late Sunday morning (H-VTEC 2019-03-10T14:00Z, about 94 hours after decision time), while the warning runs to 2019-03-11T02:00Z. The only impact statement is at 77 ft (numerous cabins and trailers near the river, with considerable lowland flooding continuing); the river is 1.2 ft below that level, but no product says how many cabins are flooded or which ones."
+ }
+}

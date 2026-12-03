@@ -1,0 +1,61 @@
+{
+ "case_id": "case_19",
+ "stage1": {
+  "place": "Montgomery, Montgomery County, Alabama",
+  "decision_time_utc": "2020-02-21T16:00:00Z",
+  "window_end_utc": "2020-02-24T16:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham (KBMX), archived by Iowa Environmental Mesonet",
+    "product_type": "Flood Statement \u2014 Alabama River at Montgomery, KBMX.FL.W.0031 (latest product)",
+    "issue_utc": "2020-02-21T14:37:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX), archived by Iowa Environmental Mesonet",
+    "product_type": "Flood Statement \u2014 Alabama River at Montgomery (preceding product)",
+    "issue_utc": "2020-02-21T02:09:00Z"
+   },
+   {
+    "issuer": "NWS Advanced Hydrologic Prediction Service",
+    "product_type": "River forecast \u2014 Alabama River at Montgomery (MGMA1)",
+    "issue_utc": "2020-02-21T14:17:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The 2020-02-21T14:37:00Z Flood Statement is the latest Montgomery-gauge product available by the decision time. It reports MGMA1 at 42.0 feet at 14:00Z and includes the forecast and flood-category statements used below.",
+   "The preceding Montgomery Flood Statement, issued 2020-02-21T02:09:00Z, was superseded by the 14:37Z product. The available record for that preceding product contains no observed stage or observation time, so a prior observation and stage change cannot be determined.",
+   "The NWS river forecast for MGMA1 was issued at 2020-02-21T14:17:00Z, before the decision time. It corroborates a forecast crest of 44.2 feet at 2020-02-22T06:00:00Z; the 14:37Z Flood Statement is relied on as the latest product.",
+   "The Montgomery Flood Warning event KBMX.FL.W.0031 was in effect at the decision time and has no scheduled end time; the latest product says it continues until further notice."
+  ],
+  "gauge_id": "MGMA1",
+  "warning_event_id": "KBMX.FL.W.0031",
+  "selected_product_issued_utc": "2020-02-21T14:37:00Z",
+  "bulletin_age_minutes": 83,
+  "observed_age_minutes": 120
+ },
+ "stage4": {
+  "latest_stage_ft": 42.0,
+  "latest_observation_utc": "2020-02-21T14:00:00Z",
+  "prior_stage_ft": null,
+  "prior_observation_utc": null,
+  "observed_change_ft": null,
+  "flood_stage_ft": 35.0,
+  "above_flood_stage_ft": 7.0,
+  "current_category": "minor",
+  "forecast_category": "minor",
+  "forecast_crest_ft": 44.2,
+  "forecast_crest_time_encoded_utc": "2020-02-22T06:00:00Z",
+  "fall_below_flood_stage_encoded_utc": null,
+  "current_flood_warning": true,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [
+   45,
+   50
+  ],
+  "interpretation": "At 14:00Z, the Alabama River at Montgomery was at 42.0 feet, 7.0 feet above its 35.0-foot flood stage; the latest product describes minor flooding as occurring. The product forecasts a separate crest of 44.2 feet at 2020-02-22T06:00:00Z and forecasts minor flooding. The preceding available product has no reported observation, so a change from the prior reading cannot be calculated."
+ }
+}

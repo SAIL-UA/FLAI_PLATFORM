@@ -1,0 +1,55 @@
+{
+ "case_id": "case_16",
+ "stage1": {
+  "place": "Marshall County, Alabama",
+  "decision_time_utc": "2025-04-06T11:15:00+00:00",
+  "window_end_utc": "2025-04-06T13:00:00+00:00"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS",
+    "product_type": "Flash Flood Warning",
+    "issue_utc": "2025-04-06T10:50:00+00:00"
+   },
+   {
+    "issuer": "NWS",
+    "product_type": "Flood Watch",
+    "issue_utc": "2025-04-05T15:26:00+00:00"
+   },
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Flash Flood Warning KHUN.FF.W.0014 is currently in effect and expires at 13:00 UTC.",
+   "The SVI 2022 dataset provides a state percentile for limited English proficiency (0.9697) but omits the raw counts and percentage estimates for Marshall County.",
+   "The flash flood warning polygon covers a portion of Marshall County, meaning county-wide estimates (if available) would only be an upper bound for the warned population."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": [
+   "KHUN.FF.W.0014"
+  ],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": true,
+  "flood_watch_event_id": "KHUN.FA.A.0003",
+  "warning_expires_utc": "2025-04-06T13:00:00+00:00",
+  "county_fully_in_warning": false,
+  "svi": {
+   "svi_data_year": 2022,
+   "acs_period": "2018-2022",
+   "limited_english_people": null,
+   "limited_english_people_moe": null,
+   "limited_english_percent": null,
+   "limited_english_moe_percentage_points": null,
+   "limited_english_state_percentile": 0.9697,
+   "limited_english_national_percentile": null,
+   "interpretation": "Marshall County has a very high state percentile (0.9697) for limited English proficiency, indicating a substantial relative need for translated alerts compared to other Alabama counties. However, the exact count and percentage of affected individuals are not provided in the available data. Furthermore, because the flash flood warning only covers a portion of the county, the exact population requiring translated alerts within the warned area cannot be precisely determined."
+  }
+ }
+}

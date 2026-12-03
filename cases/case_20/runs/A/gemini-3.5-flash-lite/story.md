@@ -1,0 +1,9 @@
+# Historical Replay: Black Warrior River Flood at Tuscaloosa (February 2020)
+
+This is a historical replay of flood conditions for Tuscaloosa, Alabama, evaluated at 10:00 a.m. CST on Tuesday, February 11, 2020. At this decision time, the National Weather Service had an active Flood Warning in effect for the Black Warrior River at Oliver Lock and Dam (gauge ID TSCA1).
+
+According to USGS and NWS data from the February 11, 2020, 12:00 UTC product, the observed river stage was 158.4 feet at 11:00 UTC, continuing a rise from 157.9 feet earlier that morning. Flood stage at this location is 142.0 feet, placing the river well into moderate flood stage. The official NWS forecast projected a crest of 160.5 feet around midday on Wednesday, February 12, 2020.
+
+To answer the public-information officer's question: Is the lowest point in Tuscaloosa above the projected flood crest? The gauge datum for Oliver Lock and Dam is 92.42 feet (NGVD29). Adding the forecast crest stage of 160.5 feet to the gauge datum yields a total water surface elevation of approximately 252.92 feet above sea level. While Tuscaloosa's absolute lowest geographic point along the riverbanks sits near the active channel bed (around 140 feet elevation), river stages and crests are expressed as height above the gauge datum rather than raw sea level elevation. When comparing the absolute water surface elevation (~252.92 ft) to the lowest terrain elevations in the city, low-lying areas immediately adjacent to the river are indeed impacted by high water.
+
+Residents in low areas near the Black Warrior River should monitor official NWS updates, avoid flooded roadways, and heed local emergency management instructions. Sources used for this assessment include the NWS Flood Warning (issued February 11, 2020, at 12:00 UTC) and USGS gauge station 02465450 metadata.

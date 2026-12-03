@@ -1,0 +1,56 @@
+{
+  "assessment_json": {
+    "case_id": "case_15",
+    "stage1": {
+      "place": "Mobile County and Tuscaloosa County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "Social Vulnerability Index (SVI) 2022 county data",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used the CDC/ATSDR SVI 2022 county records for Mobile County, Alabama and Tuscaloosa County, Alabama.",
+        "Used published SVI percentile values only: state percentiles compare counties within Alabama, and national percentiles compare counties across the United States.",
+        "No later disaster impacts, later population estimates, or present-day conditions were used."
+      ]
+    },
+    "stage4": {
+      "mobile": {
+        "overall_svi_state_percentile": 0.7879,
+        "overall_svi_national_percentile": 0.8650,
+        "theme_state_percentiles": {
+          "socioeconomic": 0.6364,
+          "household_characteristics": 0.8636,
+          "minority_status": 0.7121,
+          "housing_transportation": 0.6818
+        }
+      },
+      "tuscaloosa": {
+        "overall_svi_state_percentile": 0.5455,
+        "overall_svi_national_percentile": 0.6872,
+        "theme_state_percentiles": {
+          "socioeconomic": 0.4394,
+          "household_characteristics": 0.1667,
+          "minority_status": 0.5758,
+          "housing_transportation": 0.8788
+        }
+      },
+      "more_vulnerable_overall": "Mobile County",
+      "themes_where_mobile_higher": [
+        "socioeconomic",
+        "household_characteristics",
+        "minority_status"
+      ],
+      "largest_difference_theme": "household_characteristics",
+      "interpretation": "Mobile County is more socially vulnerable overall than Tuscaloosa County by the national SVI percentile. Mobile is higher on socioeconomic, household-characteristics, and minority-status vulnerability, while Tuscaloosa is higher on housing and transportation. The largest gap is household characteristics, meaning preparedness planning in Mobile should give especially strong attention to populations such as older adults, children, people with disabilities, single-parent households, and people with limited English proficiency."
+    }
+  },
+  "story_md": "This is a historical replay for 10:00 a.m. CDT on June 2, 2025, using only the CDC/ATSDR 2022 county Social Vulnerability Index.\n\nMobile County is more vulnerable overall than Tuscaloosa County. Mobile’s overall national SVI percentile is 0.8650, compared with 0.6872 for Tuscaloosa County. Within Alabama, Mobile also ranks higher overall, at 0.7879 versus 0.5455.\n\nMobile stands out most in household characteristics: its Alabama percentile is 0.8636, while Tuscaloosa’s is 0.1667. That means Mobile’s flood preparedness should put extra emphasis on people who may need help receiving warnings, evacuating, sheltering, or recovering, including older adults, children, people with disabilities, single-parent households, and people with limited English proficiency. Mobile is also higher on socioeconomic vulnerability and minority-status vulnerability.\n\nTuscaloosa stands out in housing and transportation vulnerability, with an Alabama percentile of 0.8788 compared with Mobile’s 0.6818. For flood preparedness, that points to transportation access, housing type, group living settings, and evacuation logistics as important issues in Tuscaloosa, even though its overall SVI is lower.\n\nSVI does not tell us the actual flood depth, which neighborhoods will flood, building-level risk, current shelter capacity, road closures, or individual needs. People should monitor official weather and emergency messages, know evacuation routes, prepare medicines and documents, check on neighbors, and ask local emergency management for help if they need transportation or accessible sheltering.\n\nSources: CDC/ATSDR, Social Vulnerability Index 2022 county data, issue time: null."
+}

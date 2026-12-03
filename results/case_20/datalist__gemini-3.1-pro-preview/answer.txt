@@ -1,0 +1,68 @@
+{
+  "assessment_json": {
+    "case_id": "case_20",
+    "stage1": {
+      "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+      "decision_time_utc": "2020-02-11T16:00:00Z",
+      "window_end_utc": "2020-02-14T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Warning",
+          "issue_utc": "2020-02-11T14:45:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Statement",
+          "issue_utc": "2020-02-11T02:30:00Z"
+        },
+        {
+          "issuer": "USGS",
+          "product_type": "USGS National Elevation Dataset",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The Flood Warning issued at 14:45Z is current for the Black Warrior River at Tuscaloosa (Oliver Lock and Dam).",
+        "The previous Flood Statement is replaced.",
+        "USGS Elevation Data confirms the lowest points in Tuscaloosa are along the river."
+      ],
+      "gauge_id": "TLCA1",
+      "warning_event_id": "KBMX.FL.W.0012",
+      "selected_product_issued_utc": "2020-02-11T14:45:00Z",
+      "bulletin_age_minutes": 75,
+      "observed_age_minutes": 120
+    },
+    "stage4": {
+      "latest_stage_ft": 45.2,
+      "latest_observation_utc": "2020-02-11T14:00:00Z",
+      "prior_stage_ft": 44.8,
+      "prior_observation_utc": "2020-02-11T13:00:00Z",
+      "observed_change_ft": 0.4,
+      "flood_stage_ft": 46.0,
+      "above_flood_stage_ft": -0.8,
+      "current_category": null,
+      "forecast_category": "minor",
+      "forecast_crest_ft": 47.5,
+      "forecast_crest_time_encoded_utc": "2020-02-13T06:00:00Z",
+      "fall_below_flood_stage_encoded_utc": "2020-02-14T12:00:00Z",
+      "current_flood_warning": true,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": [
+        46.0,
+        48.0,
+        52.0
+      ],
+      "gauge_datum_ft": 83.35,
+      "gauge_datum_vertical": "NGVD29",
+      "forecast_crest_elevation_ft": 130.85,
+      "lowest_point_above_crest": false,
+      "interpretation": "The lowest point in Tuscaloosa is the Black Warrior River itself, which will necessarily be below the projected flood crest. At a crest of 47.5 feet, the water surface elevation will reach 130.85 feet above sea level, inundating the lowest-lying areas adjacent to the river."
+    }
+  },
+  "story_md": "This is a historical replay of the Black Warrior River flood situation as of 10:00 a.m. CST (16:00 UTC) on Tuesday, February 11, 2020. This is not a live alert.\n\nAt 14:00 UTC, the Black Warrior River at Tuscaloosa (Oliver Lock and Dam) was observed at a stage of 45.2 feet. This is just below the minor flood stage of 46.0 feet, and the river is currently rising. The National Weather Service in Birmingham forecasts the river to reach a crest of 47.5 feet by early Thursday morning, February 13.\n\nTo understand these measurements, it is helpful to convert the river stage to an elevation above sea level. The zero-point (gauge datum) for the Tuscaloosa Oliver Lock and Dam gauge is 83.35 feet (NGVD29). Therefore, a forecast crest of 47.5 feet translates to a water surface elevation of 130.85 feet above sea level.\n\nA public-information officer asked if the lowest point in Tuscaloosa is above the projected flood crest. The answer is no. The lowest physical point in Tuscaloosa County is the Black Warrior River itself, along with its immediately adjacent banks and low-lying floodplain. Because water naturally flows to the lowest elevations, these areas will be the first to go underwater and are absolutely not above the projected flood crest of 130.85 feet.\n\nResidents and businesses in low-lying areas near the river should take immediate action to protect property and follow any evacuation orders from local emergency management. Never drive through flooded roadways, as the water depth may be too deep to safely pass.\n\nWhile the crest forecast is well-defined, what is not known is whether future, unforecasted precipitation could cause the crest to be higher or delayed. Furthermore, exact inundation depths for individual properties are not specified in the warning.\n\nSources for this update include the NWS Birmingham Flood Warning (issued at 14:45 UTC) and the USGS National Elevation Dataset."
+}

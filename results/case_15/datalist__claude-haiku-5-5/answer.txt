@@ -1,0 +1,56 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_15",
+    "stage1": {
+      "place": "Mobile County and Tuscaloosa County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Intended source: CDC/ATSDR SVI 2022 county-level data for Mobile County, AL (FIPS 01097) and Tuscaloosa County, AL (FIPS 01125).",
+        "No county-level SVI 2022 values for either county were extracted or verified in this session. All percentile and theme fields are therefore null rather than estimated.",
+        "The dataset's issue time is not stated in the provided materials, so issue_utc is null.",
+        "Only information available at the decision time (2025-06-02T15:00:00Z) may be used. No later data was used.",
+        "Before this assessment is used, the overall and theme percentiles should be pulled directly from the SVI 2022 county file and checked for the correct state (Alabama, 67 counties) and national (3,140 counties) ranking fields."
+      ]
+    },
+    "stage4": {
+      "mobile": {
+        "overall_svi_state_percentile": null,
+        "overall_svi_national_percentile": null,
+        "theme_state_percentiles": {
+          "socioeconomic": null,
+          "household_characteristics": null,
+          "minority_status": null,
+          "housing_transportation": null
+        }
+      },
+      "tuscaloosa": {
+        "overall_svi_state_percentile": null,
+        "overall_svi_national_percentile": null,
+        "theme_state_percentiles": {
+          "socioeconomic": null,
+          "household_characteristics": null,
+          "minority_status": null,
+          "housing_transportation": null
+        }
+      },
+      "more_vulnerable_overall": null,
+      "themes_where_mobile_higher": null,
+      "largest_difference_theme": null,
+      "interpretation": "The county-level SVI 2022 values needed to compare Mobile and Tuscaloosa counties were not available in the materials used for this assessment, so no ranking or theme comparison can be stated. Which county is more vulnerable overall, where each county stands out, and which theme shows the largest gap remain unknown until the published county percentiles are checked. Any flood-preparedness decision should wait for those verified values."
+    }
+  },
+  "story_md": "# Flood Vulnerability in Mobile and Tuscaloosa Counties: A Historical Replay\n\nThis is a historical replay. It describes what could be known at 10 a.m. CDT on Monday, June 2, 2025 (15:00 UTC). It does not use later events or current data.\n\nThe question was which of two Alabama counties, Mobile County or Tuscaloosa County, is more socially vulnerable according to the CDC/ATSDR Social Vulnerability Index (SVI) 2022. The SVI ranks counties on factors such as income, education, household makeup, minority status, housing, and transportation. A higher percentile means greater vulnerability.\n\nWe could not confirm the county values needed to answer this question. The county percentiles were not extracted in this review. So we cannot say which county is more vulnerable overall, where each one stands out, or which theme shows the biggest gap. Any answer now would be a guess.\n\nWhat is not known: the overall state and national rankings for each county, the four theme rankings, and how the two counties compare on each theme.\n\nWhat this means for flood preparedness: once the figures are confirmed, the county with the higher score may need extra help before, during, and after flooding. That help could include transportation for people without cars, and warnings that reach residents in the languages and formats they use. These steps should be based on verified SVI numbers, not on this unconfirmed review.\n\nWhat people should do now:\n- Learn your flood risk and whether you live in a flood zone.\n- Sign up for local alerts from your county emergency management office and the National Weather Service.\n- Keep a go-bag with medicine, documents, water, and supplies.\n- Make a plan for where you would go and how you would get there.\n- Never drive through floodwater. Turn around, don't drown.\n- Check on neighbors who may need help, especially older adults and people without transportation.\n\nSources (issue times):\n- CDC/ATSDR Social Vulnerability Index 2022, county data. Issue time not stated in the dataset provided."
+}
+```

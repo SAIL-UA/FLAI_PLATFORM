@@ -1,0 +1,72 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_18",
+    "stage1": {
+      "place": "Dallas County, Alabama",
+      "decision_time_utc": "2024-09-14T03:30:00Z",
+      "history_period": "2020-2023"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "Flash Flood Warning KBMX.FF.W.0018",
+          "issue_utc": "2024-09-14T03:16:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "Flood Advisory KBMX.FA.Y.0120",
+          "issue_utc": "2024-09-14T01:51:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "Area Forecast Discussion (BMX)",
+          "issue_utc": "2024-09-14T01:36:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "Flood Watch KBMX.FA.A.0005 cancellation (CAN), checked as ended",
+          "issue_utc": "2024-09-13T07:58:00Z"
+        },
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events Database, Dallas County flood history extract 2020-2023",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Storm Events extract: one record returned for the county. Type Flash Flood, date 2021-03-16, county field 'Dallas', warning_zone field 'WILCOX CO.', point 32.23, -87.40, 15.1 miles from the query point. The county field and the warning zone disagree, so the Dallas County attribution is doubtful. If the event belongs to Wilcox County, the Dallas flash flood count would be 0.",
+        "The extract contains no Flood-type (river) records. The flood count of 0 applies only to this extract; the extract does not state its full query scope, so it is not a verified NCEI total.",
+        "One record is too few to establish a pattern. The comparison with the alerts is weak evidence.",
+        "KBMX.FF.W.0018 (Flash Flood Warning): latest product NEW at 2024-09-14T03:16:00Z, in effect at the decision time, ends 2024-09-14T06:15:00Z (165 minutes remaining). County FIPS 01047 (Dallas) is listed and the product text names Dallas County. Tags: FLASH FLOOD RADAR INDICATED. Rain already fallen: 2 to 5 inches (radar indicated, not gauge measured).",
+        "KBMX.FA.Y.0120 (Flood Advisory): latest product NEW at 2024-09-14T01:51:00Z, in effect, ends 2024-09-14T03:45:00Z (15 minutes remaining). County FIPS 01047 (Dallas) is listed and the text names Dallas County. Rain already fallen: 1 to 3 inches. Impacts described as minor flooding.",
+        "KBMX.FA.A.0005 (Flood Watch) was cancelled at 2024-09-13T07:58:00Z (CAN, expires 2024-09-14T00:00:00Z). It is an ended watch, not current, and was not counted as in effect although its county list includes 01047.",
+        "KBMX.FA.Y.0108 (Flood Advisory) expired at 2024-09-13T00:15:00Z. It is not current and was not counted.",
+        "No flood watch products are listed as in effect. The BMX Area Forecast Discussion (issued 2024-09-14T01:36:00Z) says a Flash Flood Watch remains in effect, but its own Flood Watch county list (Autauga through Winston) does not include Dallas County. This is an internal inconsistency; flood_watch_in_effect is set to false because no watch product for Dallas County is in effect.",
+        "River data: river_forecasts is empty and river_statement is null, so no river gauge stage or river Flood Warning is present in the decision-time products. river_flood_warning_in_effect is false on that basis. The data does not show river stages at all.",
+        "General guidance pages were retrieved_utc 2026-11-27, after the decision time, so they were excluded as evidence.",
+        "The knowledge graph evidence was used only for background framing; no counts or alert values come from it.",
+        "No timezone_id field is present in the data. Dallas County, Alabama lies in Central Time (America/Chicago), based on general knowledge, not on the provided data.",
+        "SVI and critical infrastructure data were not needed for this question and were not used."
+      ]
+    },
+    "stage4": {
+      "flash_flood_record_count": 1,
+      "flood_record_count": 0,
+      "more_common": "flash_flood",
+      "flash_flood_warnings_in_effect": ["KBMX.FF.W.0018"],
+      "flood_advisories_in_effect": ["KBMX.FA.Y.0120"],
+      "flood_watch_in_effect": false,
+      "flood_watch_event_id": null,
+      "river_flood_warning_in_effect": false,
+      "current_threat_type": "short_duration_rain",
+      "history_comparison": "matches",
+      "interpretation": "The 2020-2023 records retrieved for Dallas County contain one flash flood (2021-03-16) and no river floods, so flash flooding is the only recorded type in the extract. The alerts in effect at 2024-09-14T03:30:00Z are a radar-indicated Flash Flood Warning (KBMX.FF.W.0018) and a Flood Advisory (KBMX.FA.Y.0120), with no river flood warning and no Flood Watch for Dallas County, which points to short-duration rain. The pattern matches the history, but the single historical record and its doubtful county attribution make the comparison weak."
+    }
+  },
+  "story_md": "Dallas County, Alabama belongs to Timezone: America/Chicago (Central Time).\n\nThis is a historical replay, not a live alert. It reflects what was known at 10:30 p.m. CDT on Friday, September 13, 2024 (03:30 UTC on September 14).\n\nWhat the records show: The 2020 to 2023 flood records retrieved for Dallas County list one flash flood, on March 16, 2021, and no river floods. That is a very small sample. The record's warning zone is named for Wilcox County, so it may not belong to Dallas County at all. Flash floods look more common here than river floods, but the evidence is thin.\n\nWhat the alerts show now: A Flash Flood Warning (KBMX.FF.W.0018, issued 10:16 p.m. CDT) covers Dallas County until 1:15 a.m. CDT Saturday. Radar showed 2 to 5 inches of rain already fallen, and flash flooding of streams, streets and low areas was ongoing or expected. A Flood Advisory (KBMX.FA.Y.0120, issued 8:51 p.m. CDT) covers Dallas County until 10:45 p.m. CDT, with 1 to 3 inches of rain and minor flooding. No river flood warning and no Flood Watch for Dallas County are in effect. The alerts point to short-duration heavy rain, which matches the history, although the history is limited.\n\nWhat is not known: The data has no river gauge readings, no rainfall forecast totals for Dallas County, and no details on which roads will flood. The historical record may also be incomplete.\n\nWhat people should do tonight: Turn around, don't drown. Never drive or walk through flooded roads, since 6 inches of moving water can knock you down and 12 inches can float a car. Be especially careful at night. If you live in a low-lying or poor-drainage area, move to higher ground now. Keep a radio, TV or NOAA Weather Radio on, and follow instructions from local officials.\n\nSources:\n- NWS Birmingham (KBMX), Flash Flood Warning KBMX.FF.W.0018, issued 2024-09-14 03:16 UTC\n- NWS Birmingham (KBMX), Flood Advisory KBMX.FA.Y.0120, issued 2024-09-14 01:51 UTC\n- NWS Birmingham (KBMX), Area Forecast Discussion, issued 2024-09-14 01:36 UTC\n- NWS Birmingham (KBMX), Flood Watch KBMX.FA.A.0005 cancellation, issued 2024-09-13 07:58 UTC (ended, not current)\n- NOAA NCEI Storm Events, Dallas County extract for 2020-2023 (issue time not stated)"
+}
+```

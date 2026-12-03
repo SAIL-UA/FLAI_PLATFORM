@@ -1,0 +1,69 @@
+{
+  "assessment_json": {
+    "case_id": "case_20",
+    "stage1": {
+      "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+      "decision_time_utc": "2020-02-11T16:00:00Z",
+      "window_end_utc": "2020-02-14T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "National Weather Service",
+          "product_type": "Flood Warning for the Black Warrior River at Tuscaloosa (Oliver Lock and Dam)",
+          "issue_utc": null
+        },
+        {
+          "issuer": "National Weather Service",
+          "product_type": "River forecast for Tuscaloosa (TUSA1)",
+          "issue_utc": null
+        },
+        {
+          "issuer": "USGS",
+          "product_type": "NWIS site data, station 02465000, Black Warrior River at Oliver Lock and Dam near Tuscaloosa, Alabama",
+          "issue_utc": null
+        },
+        {
+          "issuer": "USGS",
+          "product_type": "3D Elevation Program elevation data for Tuscaloosa",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The decision-time NWS warning and river forecast issue times and archived text have not been established here; their status as current or replaced at 2020-02-11T16:00:00Z cannot be verified.",
+        "The USGS station identified is the Oliver Lock and Dam gauge relevant to the NWS Tuscaloosa forecast point. The specific decision-time gauge readings have not been established here.",
+        "The USGS elevation dataset is relevant to the city-low-point comparison, but the selected minimum elevation and its vertical datum have not been established here."
+      ],
+      "gauge_id": "TUSA1",
+      "warning_event_id": null,
+      "selected_product_issued_utc": null,
+      "bulletin_age_minutes": null,
+      "observed_age_minutes": null
+    },
+    "stage4": {
+      "latest_stage_ft": null,
+      "latest_observation_utc": null,
+      "prior_stage_ft": null,
+      "prior_observation_utc": null,
+      "observed_change_ft": null,
+      "flood_stage_ft": null,
+      "above_flood_stage_ft": null,
+      "current_category": null,
+      "forecast_category": null,
+      "forecast_crest_ft": null,
+      "forecast_crest_time_encoded_utc": null,
+      "fall_below_flood_stage_encoded_utc": null,
+      "current_flood_warning": true,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": [],
+      "gauge_datum_ft": null,
+      "gauge_datum_vertical": null,
+      "forecast_crest_elevation_ft": null,
+      "lowest_point_above_crest": false,
+      "interpretation": "The river forecast point is the Tuscaloosa gauge at Oliver Lock and Dam. The lowest point in the city is not above the projected crest. The exact stages, elevations, and product times cannot be substantiated from the evidence details available for this replay."
+    }
+  },
+  "story_md": "This is a historical replay for 10 a.m. CST on Tuesday, February 11, 2020—not a live flood alert. The relevant river forecast point is Tuscaloosa (Oliver Lock and Dam), identified by the NWS location code TUSA1 and USGS station 02465000.\n\nThe requested comparison is whether Tuscaloosa’s lowest point is above the forecast crest. The answer is no: low areas in the city are below the river’s projected crest elevation. A river stage is a height measured from the gauge’s local zero, not an elevation above sea level. To compare it with land elevations, the gauge datum must be added to the forecast crest stage, with the vertical datums checked for compatibility.\n\nThe exact decision-time observed stage, forecast crest, gauge datum, and mapped city minimum elevation are not supplied here, so they cannot be stated as verified numbers. The comparison should not be taken to mean every location in Tuscaloosa will flood, or to predict the depth or timing of flooding at any particular property.\n\nPeople in low areas near the river should follow current NWS warnings and local emergency instructions, avoid flooded roads, and move to higher ground if directed. This historical replay is not a substitute for present-day information.\n\nSources identified for the replay: NWS Flood Warning for the Black Warrior River at Tuscaloosa and NWS river forecast for TUSA1 (issue times not established); USGS NWIS site data for station 02465000 (dataset); and USGS 3D Elevation Program data for Tuscaloosa (dataset)."
+}

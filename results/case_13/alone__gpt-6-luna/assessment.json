@@ -1,0 +1,38 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022 county data",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The requested measures are the Alabama county Racial & Ethnic Minority Status percentiles in SVI 2022 and county Flood and Flash Flood records with begin dates in 2020-2024.",
+   "The source files and county-level records were not independently retrieved or checked for this response. Consequently, the event counts, percentiles, and derived statistics cannot be verified; no values have been estimated."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": null,
+  "significant_at_0_05": null,
+  "higher_minority_counties_have_more_floods": null,
+  "top_four_counties_by_event_count": null,
+  "interpretation": "The association cannot be determined from the evidence verified here. County event counts and minority-status percentiles are needed to calculate its direction and strength, test statistical significance, and identify the counties with the most records."
+ }
+}

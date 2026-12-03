@@ -1,0 +1,51 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_14",
+    "stage1": {
+      "place": "Jackson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {"issuer": "CDC/ATSDR", "product_type": "SVI 2022", "issue_utc": null},
+        {"issuer": "NWS Huntsville (HUN)", "product_type": "Area Forecast Discussion", "issue_utc": "2025-06-02T11:25:00Z"},
+        {"issuer": "NWS", "product_type": "River forecast, Tennessee River near Scottsboro (SCRA1)", "issue_utc": "2025-06-02T04:08:00Z"},
+        {"issuer": "NWS", "product_type": "River forecast, Paint Rock River near Woodville (WDVA1)", "issue_utc": "2025-06-02T13:17:00Z"}
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Timezone: Jackson County, Alabama is in America/Chicago (Central Time). The decision time of 10:00 a.m. CDT on 2025-06-02 is 2025-06-02T15:00:00Z.",
+        "The SVI 2022 values come from the social_vulnerability_index record (release_year 2022). The overall state rank is 0.5909 and the national rank is 0.7194.",
+        "Theme state percentiles used: Socioeconomic Status 0.7879, Household Characteristics 0.7273, Housing Type & Transportation 0.2879.",
+        "The Racial & Ethnic Minority Status theme is not in the data, so minority_status is null. 'Highest theme' is therefore socioeconomic among the three themes available.",
+        "Variable state percentiles are available for only 9 of the 16 variables: crowd 0.8030, nohsdp 0.7424, age65 0.7273, pov150 0.6515, unemp 0.6364, hburd 0.5455, mobile 0.4848, noveh 0.2273, age17 0.2121.",
+        "State percentiles are missing for uninsur, disabl, sngpnt, limeng, minrty, munit and groupq. The top-three list is restricted to the available variables and could change if those values were known.",
+        "Disability has only a national percentile (0.8864) and a county estimate: 11,283 +/- 726 people, or 21.7% +/- 1.4 points of the civilian noninstitutionalized population, giving a 90% interval of 20.3%-23.1%. Its state percentile is unknown, so it is not ranked in top_three_variables, but it is flagged as a pronounced vulnerability.",
+        "No vehicle: 954 +/- 213 of 20,670 +/- 401 households, or 4.6% +/- 1.0 points, giving a 90% interval of 3.6%-5.6%. The national percentile is 0.3551 and the state percentile is 0.2273, so this is comparatively low.",
+        "Percentile ranks are rankings among counties, not shares of residents.",
+        "Context at the decision time: the event snapshot lists no flood watches or warnings, either in effect or ended.",
+        "River forecasts were below action stage at both gauges. SCRA1 crest is 20.09 ft against 21.5 ft action stage (2025-06-06T17:00Z). WDVA1 crest is 5.8 ft against 13.0 ft action stage (2025-06-02T18:00Z).",
+        "The HUN Area Forecast Discussion (11:25Z) gives 60-70% storm chances Friday-Saturday and says flooding could become a concern if the front ends up farther south.",
+        "General safety guidance pages were retrieved in 2026, after the decision time. They are not cited as sources; only standard flood-safety practice is used in the advice."
+      ]
+    },
+    "stage4": {
+      "overall_svi_state_percentile": 0.5909,
+      "overall_svi_national_percentile": 0.7194,
+      "theme_state_percentiles": {
+        "socioeconomic": 0.7879,
+        "household_characteristics": 0.7273,
+        "minority_status": null,
+        "housing_transportation": 0.2879
+      },
+      "highest_theme": "socioeconomic",
+      "top_three_variables": ["crowd", "nohsdp", "age65"],
+      "top_variable": "crowd",
+      "interpretation": "Jackson County's flood vulnerability comes mainly from socioeconomic stress (theme 0.7879 among Alabama counties) and household characteristics (0.7273), led by crowded housing (0.8030), adults without a high school diploma (0.7424) and older residents (0.7273). Disability is also notable: an estimated 21.7% +/- 1.4 points of civilian noninstitutionalized residents, ranking 0.8864 among US counties. Housing type and transportation is comparatively low (0.2879), with only about 4.6% +/- 1.0 points of households lacking a vehicle, but seven variables and the minority theme are missing, so the ranking is incomplete."
+    }
+  },
+  "story_md": "Jackson County, Alabama belongs to Timezone: America/Chicago (Central Time)\n\n**Historical replay.** This uses only information available at 10:00 a.m. CDT on Monday, June 2, 2025 (15:00 UTC).\n\n**Current conditions.** No flood watches or warnings were in effect at that time. River forecasts kept the Tennessee River near Scottsboro (crest 20.09 ft) and the Paint Rock River near Woodville (crest 5.8 ft) below action stage. NWS Huntsville did say storms Friday and Saturday could raise flooding concerns if a slow front settles farther south.\n\n**Most pronounced vulnerabilities (CDC SVI 2022).** These figures rank Jackson County against other Alabama counties:\n- **Overall:** 0.5909 among Alabama counties and 0.7194 nationally.\n- **Economic strain is the strongest theme (0.7879).**\n- **Crowded homes (0.8030):** people may have little room to take in displaced relatives.\n- **Adults without a high school diploma (0.7424):** warnings need to be simple and clear.\n- **Residents 65 and older (0.7273):** they may need help evacuating or managing medicines.\n- **Disability:** about 21.7% (plus or minus 1.4 points) of residents have a disability, higher than about 89% of US counties. Shelters and transport must be accessible.\n- **Vehicle access is comparatively better (0.2273):** still, about 954 households (plus or minus 213), or roughly 4.6%, have no vehicle and may need rides.\n\n**What is not known.** These are county-wide rankings, not a count of people on any flooded street. Several measures are missing, including the minority-status theme, uninsured residents, single parents, limited English and group quarters. They could change the picture.\n\n**What to do.**\n- Check on older and disabled neighbors.\n- Arrange rides ahead of time for people without cars.\n- Keep medicines and documents ready.\n- Follow NWS Huntsville and county alerts.\n- If water rises, get to higher ground.\n- Never drive or walk into flooded roads: turn around, don't drown.\n\n**Sources.**\n- CDC/ATSDR SVI 2022 (no issue time)\n- NWS Huntsville Area Forecast Discussion, issued 2025-06-02T11:25Z\n- NWS river forecasts for Scottsboro (2025-06-02T04:08Z) and Woodville (2025-06-02T13:17Z)"
+}
+```

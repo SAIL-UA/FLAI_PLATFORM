@@ -1,4 +1,0 @@
-comparison,flai_only_pass,other_only_pass,p_exact_mcnemar
-"FLAI (answer: gpt-5.5) vs gpt-5.5, question only",180,3,1.67e-49
-FLAI (answer: gpt-5.5) vs FLAI (answer: gpt-5.6-luna),8,0,0.00781
-"FLAI (answer: gpt-5.5) vs gpt-5.6-luna, question only",199,3,4.27e-55

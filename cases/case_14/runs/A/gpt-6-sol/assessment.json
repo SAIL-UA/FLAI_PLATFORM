@@ -1,0 +1,36 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The requested source is the CDC/ATSDR SVI 2022 county dataset, but its Jackson County record was not available for verification here. No county percentile or variable ranking was used.",
+   "The dataset issue time was not provided. Unknown values are null, not zero."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": null,
+  "overall_svi_national_percentile": null,
+  "theme_state_percentiles": {
+   "socioeconomic": null,
+   "household_characteristics": null,
+   "minority_status": null,
+   "housing_transportation": null
+  },
+  "highest_theme": null,
+  "top_three_variables": null,
+  "top_variable": null,
+  "interpretation": "Without the Jackson County SVI 2022 record, I cannot determine which vulnerabilities have the highest Alabama county rankings. SVI rankings describe county-wide social conditions; they do not identify who is exposed to flooding at a particular location."
+ }
+}

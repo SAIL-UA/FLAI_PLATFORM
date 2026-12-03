@@ -1,0 +1,49 @@
+{
+ "cutoff_utc": "2021-10-07T01:30:00Z",
+ "required": [
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FFS",
+   "issue_utc": "2021-10-07T01:14:00Z",
+   "product_id": "202110070114-KBMX-WGUS74-FFSBMX",
+   "why": "KBMX.FF.W.0063: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLS",
+   "issue_utc": "2021-10-06T23:43:00Z",
+   "product_id": "202110062343-KBMX-WGUS84-FLSBMX",
+   "why": "KBMX.FA.Y.0191: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FFA",
+   "issue_utc": "2021-10-06T20:05:00Z",
+   "product_id": "202110062005-KBMX-WGUS64-FFABMX",
+   "why": "KBMX.FF.A.0008: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FFS",
+   "issue_utc": "2021-10-06T03:37:00Z",
+   "product_id": "202110060337-KBMX-WGUS74-FFSBMX",
+   "why": "KBMX.FF.W.0060: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FFW",
+   "issue_utc": "2021-10-07T00:17:00Z",
+   "product_id": "202110070017-KBMX-WGUS54-FFWBMX",
+   "why": "KBMX.FF.W.0063 first issuance"
+  }
+ ],
+ "optional": [
+  {
+   "issuer": "NWS Birmingham",
+   "product_type": "FLS",
+   "issue_utc": "2021-10-05T23:43:00Z",
+   "product_id": "202110052343-KBMX-WGUS84-FLSBMX",
+   "why": "KBMX.FA.Y.0185 ended in the 24 h before the cutoff"
+  }
+ ]
+}

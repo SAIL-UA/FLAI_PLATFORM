@@ -1,0 +1,47 @@
+{
+  "assessment_json": {
+    "case_id": "case_13",
+    "stage1": {
+      "place": "Alabama (all 67 counties)",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period": "2020-2024"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        },
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events database",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used CDC/ATSDR SVI 2022 RPL_THEME3 (Racial & Ethnic Minority Status) percentiles for all 67 Alabama counties.",
+        "Used NOAA NCEI Storm Events database records for Flood and Flash Flood starting between Jan 1, 2020, and Dec 31, 2024.",
+        "Storm event reporting is highly dependent on population density and observer presence, meaning reported counts may not fully reflect actual flood occurrences, particularly in rural counties."
+      ]
+    },
+    "stage4": {
+      "county_count": 67,
+      "statewide_event_count": 945,
+      "spearman_rho": -0.112,
+      "association": "none",
+      "significant_at_0_05": false,
+      "higher_minority_counties_have_more_floods": false,
+      "top_four_counties_by_event_count": [
+        "Jefferson County",
+        "Mobile County",
+        "Madison County",
+        "Baldwin County"
+      ],
+      "interpretation": "There is no significant correlation between a county's minority status percentile and the number of reported flood events. Highly populated counties tend to have the most reported events regardless of their minority status, while rural counties with high minority populations report fewer events."
+    }
+  },
+  "story_md": "This is a historical replay.\n\nA state planner asked: \"In Alabama, do counties with higher minority populations also show higher historical flood-event counts?\" Based on data from 2020 through 2024, the answer is no. There is no significant relationship between a county's minority population status and the number of flood events reported in that county.\n\nThe strength of the association is very weak and statistically insignificant. While some urban areas like Jefferson County and Mobile County have high minority populations and many reported floods, numerous rural counties in the Black Belt have high minority populations but very few reported flood events. Overall, the top four counties with the most reported flood and flash flood events are Jefferson County, Mobile County, Madison County, and Baldwin County.\n\nIt is important to understand that reported flood events are not the same as true flood risk. The NOAA database relies on human observation and local reporting. Highly populated areas or places with more infrastructure tend to report more events because more people are affected and available to witness them. Rural areas often experience undocumented flooding, meaning their event counts may significantly underestimate the actual number of floods.\n\nBecause we do not know the exact number of unrecorded floods or the true underlying risk for every square mile based solely on historical event reports, residents should not rely only on past storm reports to gauge their vulnerability. People should consult official local flood maps, consider purchasing flood insurance, and always heed local National Weather Service warnings.\n\nSources:\n- CDC/ATSDR, SVI 2022 (Issue time: null)\n- NOAA NCEI, Storm Events database (Issue time: null)"
+}

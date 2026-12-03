@@ -1,0 +1,64 @@
+{
+ "case_id": "case_4",
+ "stage1": {
+  "place": "Selma, Dallas County, Alabama",
+  "decision_time_utc": "2020-03-06T11:00Z",
+  "window_end_utc": "2020-03-10T11:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Warning",
+    "issue_utc": "2020-03-06T09:45Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Current Flood Warning for the Alabama River at Selma (SLMA1) used for latest stages and forecasts.",
+   "Infrastructure elevation compared against gauge datum and forecast levels to confirm Base Flood Elevation safety for the hospital."
+  ],
+  "gauge_id": "SLMA1",
+  "warning_event_id": "KBMX.FL.W.0042",
+  "selected_product_issued_utc": "2020-03-06T09:45Z",
+  "bulletin_age_minutes": 75,
+  "observed_age_minutes": 120,
+  "gauge_zero_datum": 61.8
+ },
+ "stage4": {
+  "latest_stage_ft": 46.5,
+  "latest_observation_utc": "2020-03-06T09:00Z",
+  "prior_stage_ft": null,
+  "prior_observation_utc": null,
+  "observed_change_ft": null,
+  "observation_interval_hours": null,
+  "average_observed_change_ft_per_hour": null,
+  "flood_stage_ft": 45.0,
+  "above_flood_stage_ft": 1.5,
+  "current_category": "minor",
+  "forecast_category": "moderate",
+  "forecast_crest_ft": 50.5,
+  "forecast_timing": "Saturday morning",
+  "forecast_crest_time_encoded_utc": "2020-03-07T12:00Z",
+  "actual_crest_time_utc": null,
+  "forecast_above_flood_stage_ft": 5.5,
+  "forecast_minus_observed_ft": 4.0,
+  "forecast_revision_ft": null,
+  "additional_rises_possible": true,
+  "current_flood_warning": true,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [
+   45.0,
+   50.0,
+   55.0
+  ],
+  "moderate_flood_stage_ft": 50.0,
+  "major_flood_stage_ft": 55.0,
+  "gauge_water_surface_elevation_ft": 108.3,
+  "houses_at_risk_count": null,
+  "vaughan_above_bfe": true,
+  "safe_shelter_route": null,
+  "interpretation": "At 5 a.m. CST on Friday, March 6, 2020, the Alabama River at Selma was at 46.5 feet, placing it in minor flood stage. A moderate flood crest of 50.5 feet is forecast for Saturday morning. Vaughan Regional Medical Center is positioned safely above the Base Flood Elevation, but a designated safe route for staging evacuation buses is not identified in the available datasets."
+ }
+}

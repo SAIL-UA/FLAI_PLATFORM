@@ -1,0 +1,92 @@
+{
+  "assessment_json": {
+    "case_id": "case_21",
+    "stage1": {
+      "place": "Clarke County, Alabama",
+      "decision_time_utc": "2020-02-17T18:00:00Z",
+      "window_end_utc": "2020-02-20T18:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flood Statement for KMOB.FL.W.0014",
+          "issue_utc": "2020-02-17T16:35:00Z"
+        },
+        {
+          "issuer": "NWS Mobile",
+          "product_type": "Flood Statement for KMOB.FL.W.0015",
+          "issue_utc": "2020-02-17T16:35:00Z"
+        },
+        {
+          "issuer": "HIFLD",
+          "product_type": "HIFLD hospital facility list",
+          "issue_utc": null
+        },
+        {
+          "issuer": "HIFLD",
+          "product_type": "HIFLD shelter facility list",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "KMOB.FL.W.0014, Coffeeville Dam: the Flood Statement issued 2020-02-17T16:35:00Z is the latest product for this event and its warning was in effect at the decision time. Earlier products for the same event were replaced; some gave different crest times.",
+        "KMOB.FL.W.0015, Leroy: the Flood Statement issued 2020-02-17T16:35:00Z is the latest product for this event and its warning was in effect at the decision time. Earlier products for the same event were replaced; some gave different crest times.",
+        "KMOB.FL.W.0021 was also in effect for Clarke County, but concerns the Alabama River at Claiborne Dam, not either Tombigbee gauge; it was not used to assess Tombigbee warning areas.",
+        "The HIFLD facility lists give locations, not shelter opening or availability, hospital operating status, flooded footprints, or road access. A warning polygon is not an inundation map."
+      ]
+    },
+    "stage4": {
+      "coffeeville": {
+        "gauge_id": "CLDA1",
+        "warning_event_id": "KMOB.FL.W.0014",
+        "selected_product_issued_utc": "2020-02-17T16:35:00Z",
+        "latest_stage_ft": 42.9,
+        "latest_observation_utc": "2020-02-17T15:00:00Z",
+        "flood_stage_ft": 29.0,
+        "above_flood_stage_ft": 13.9,
+        "current_category": "moderate",
+        "forecast_category": "moderate",
+        "forecast_crest_ft": 44.7,
+        "forecast_crest_time_encoded_utc": "2020-02-20T00:00:00Z",
+        "current_flood_warning": true,
+        "warning_end_utc": null
+      },
+      "leroy": {
+        "gauge_id": "LRYA1",
+        "warning_event_id": "KMOB.FL.W.0015",
+        "selected_product_issued_utc": "2020-02-17T16:35:00Z",
+        "latest_stage_ft": 30.9,
+        "latest_observation_utc": "2020-02-17T16:00:00Z",
+        "flood_stage_ft": 24.0,
+        "above_flood_stage_ft": 6.9,
+        "current_category": "moderate",
+        "forecast_category": "moderate",
+        "forecast_crest_ft": 31.5,
+        "forecast_crest_time_encoded_utc": "2020-02-20T00:00:00Z",
+        "current_flood_warning": true,
+        "warning_end_utc": null
+      },
+      "inundation_extent_in_products": false,
+      "hospitals_in_county_count": 3,
+      "hospitals_inside_warning_areas": [],
+      "shelters_in_county_count": 9,
+      "shelters_inside_warning_areas": [
+        {
+          "name": "Unknown",
+          "address": null,
+          "city": null,
+          "latitude": 31.761358639000036,
+          "longitude": -88.08970539899997,
+          "warning_event_id": "KMOB.FL.W.0014",
+          "availability": null
+        }
+      ],
+      "hospitals_at_risk_stated": false,
+      "interpretation": "The HIFLD list places one unnamed shelter point inside the Coffeeville warning polygon, but does not establish whether it was open, accessible, or flooded. None of the three listed Clarke County hospitals is inside either Tombigbee warning polygon, and neither NWS product states that a hospital is at risk. No inundation extent is supplied, so these sources cannot determine site-level safety or whether access roads will remain usable."
+    }
+  },
+  "story_md": "Clarke County, Alabama belongs to Timezone: America/Chicago (Central Time)\n\n**Historical replay — Monday, February 17, 2020, noon CST (2020-02-17T18:00:00Z).** Two Tombigbee River flood warnings were in effect along Clarke County’s border. These are archived conditions, not a live alert.\n\nNear Coffeeville Dam, the river was **42.9 feet** at 9 a.m. CST, **13.9 feet above** its 29.0-foot flood stage. NWS called the flooding **moderate** and forecast it to remain moderate, rising to about **44.7 feet by Wednesday evening**. NWS warned of extensive lowland flooding at 44.0 feet and said some riverside cabins and trailers might be inundated. Near Leroy, the river was **30.9 feet** at 10 a.m. CST, **6.9 feet above** its 24.0-foot flood stage. Flooding there was also **moderate**, with moderate flooding forecast and a rise to about **31.5 feet by Wednesday evening**. NWS said roads to the Powersouth power plant and along the river’s east side begin to flood at 30.0 feet. Both warnings continued until further notice.\n\n**Shelters and hospitals:** No inundation map or mapped flooded extent appears in these NWS products. Their polygons mark warning areas, not the land actually underwater. The HIFLD list contains **nine Clarke County shelter points**; **one unnamed point**, at **31.761358639, -88.089705399**, falls inside the Coffeeville warning polygon. Its address, opening status, capacity, accessibility, and safe route are **unknown**. The list contains three hospitals: **Jackson Medical Center at 220 Hospital Drive, PO Box 428, Jackson; Grove Hill Memorial Hospital at 295 Jackson Highway S, PO Box 935, Grove Hill; and Thomasville Regional Medical Center at 300 Medical Park Drive, Thomasville.** None falls inside either Tombigbee warning polygon. NWS did not identify a hospital as at risk, but hospital operations and road access are not established by these sources.\n\nPeople near the river should follow local emergency instructions, verify shelter openings and travel routes with Clarke County officials, and never enter flooded roads. **Sources:** NWS Mobile Coffeeville and Leroy Flood Statements, both issued **2020-02-17T16:35:00Z**; HIFLD hospital and shelter facility lists, issue times **null**."
+}

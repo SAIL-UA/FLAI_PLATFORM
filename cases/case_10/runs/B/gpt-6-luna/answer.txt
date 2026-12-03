@@ -1,0 +1,35 @@
+{
+  "assessment_json": {
+    "case_id": "case_10",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period_year": 2024
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA National Centers for Environmental Information (NCEI)",
+          "product_type": "Storm Events Database",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The requested source is the NOAA NCEI Storm Events Database, but its event records or query results are not included in the supplied material.",
+        "No Jefferson County Flood or Flash Flood records, begin dates, or episode identifiers could be checked. Counts and dates are therefore unknown, not zero."
+      ]
+    },
+    "stage4": {
+      "flood_event_count": null,
+      "flash_flood_event_count": null,
+      "flood_type_event_count": null,
+      "episode_count": null,
+      "event_dates": null,
+      "most_recent_event_date": null,
+      "interpretation": "The available material identifies the required database but does not provide its 2024 Jefferson County records. The event counts, dates, and episode count cannot be reported without those records."
+    }
+  },
+  "story_md": "This is a historical replay using the information available at the June 2, 2025 decision time; it does not use later Storm Events data. The requested count cannot be verified from the material available here. The 2024 total is unknown, and the split between Flash Flood and Flood records is also unknown. The dates of qualifying records and the most recent date cannot be established from the supplied material, so no count or date is estimated.\n\nFor this question, a Storm Events record means one database entry whose event type is Flood or Flash Flood, in Jefferson County, with a begin date in 2024. Such a record is not a count of every flooded location or every person affected. Nor does a record by itself tell us the full extent, duration, severity, or impacts of flooding. Distinct records may also belong to the same storm episode, so event and episode counts are not interchangeable.\n\nWhat is not known here is which qualifying records NCEI had published by the decision time, including their types, begin dates, and episode identifiers. The NCEI record rows or a dated query result are needed to answer those questions. Until that check is made, residents and planners should continue to follow current National Weather Service alerts, avoid flooded roads, and use local emergency-management guidance; this historical data gap is not a safety assessment.\n\nSource: NOAA National Centers for Environmental Information, Storm Events Database. It is the required dataset, but its issue time is not specified here (issue time: null), and its record contents were not supplied for verification."
+}

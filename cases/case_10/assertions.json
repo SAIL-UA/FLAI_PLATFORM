@@ -1,0 +1,80 @@
+[
+ {
+  "id": "case_10:stage1.place",
+  "stage": 1,
+  "path": "stage1.place",
+  "expected": "Jefferson County, Alabama",
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_10:stage1.decision_time_utc",
+  "stage": 1,
+  "path": "stage1.decision_time_utc",
+  "expected": "2025-06-02T15:00:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_10:stage1.period_year",
+  "stage": 1,
+  "path": "stage1.period_year",
+  "expected": 2024,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_10:stage4.flood_event_count",
+  "stage": 4,
+  "path": "stage4.flood_event_count",
+  "expected": 5,
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_10:stage4.flash_flood_event_count",
+  "stage": 4,
+  "path": "stage4.flash_flood_event_count",
+  "expected": 4,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_10:stage4.flood_type_event_count",
+  "stage": 4,
+  "path": "stage4.flood_type_event_count",
+  "expected": 1,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_10:stage4.episode_count",
+  "stage": 4,
+  "path": "stage4.episode_count",
+  "expected": 4,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_10:stage4.event_dates",
+  "stage": 4,
+  "path": "stage4.event_dates",
+  "expected": [
+   "2024-03-01",
+   "2024-05-09",
+   "2024-07-28",
+   "2024-09-14"
+  ],
+  "tolerance": 0,
+  "critical": false,
+  "operator": "set_equal"
+ },
+ {
+  "id": "case_10:stage4.most_recent_event_date",
+  "stage": 4,
+  "path": "stage4.most_recent_event_date",
+  "expected": "2024-09-14",
+  "tolerance": 0,
+  "critical": false
+ }
+]

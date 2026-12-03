@@ -1,0 +1,50 @@
+{
+ "case_id": "case_12",
+ "stage1": {
+  "place": "Colbert County, Alabama",
+  "decision_time_utc": "2025-03-10T15:00:00Z",
+  "month_asked": "march"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "USGS",
+    "product_type": "Watershed Boundary Dataset (HUC basin boundaries)",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The NOAA NCEI nClimGrid county monthly precipitation values for Colbert County, 2020-2024, were not provided in the prompt and I could not retrieve them. I did not estimate or recall them. All rainfall figures are therefore null.",
+   "Because the monthly means are missing, the March mean, the mean of the 12 monthly means, March's rank, the wettest month and the 'wetter than average' flag cannot be computed and are null.",
+   "Basin assignment relies on the known geography of the USGS Watershed Boundary Dataset. Colbert County (Tuscumbia, Muscle Shoals, Sheffield) lies along the Tennessee River in the northwest corner of Alabama, in the Tennessee River basin (HUC 06). I did not check the dataset's files directly, so this is a moderate-to-high confidence assignment rather than a record-level check.",
+   "The question's premise that the county feeds the Alabama River basin appears incorrect. The Alabama River basin (HUC 03150) is in central and south Alabama, not in Colbert County.",
+   "No NWS products, river forecasts or gauge data were used. Nothing dated after 2025-03-10 was used."
+  ]
+ },
+ "stage4": {
+  "monthly_mean_in": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "march_mean_in": null,
+  "mean_monthly_in": null,
+  "march_rank_wettest": null,
+  "wettest_month": null,
+  "march_wetter_than_average": null,
+  "county_river_basin": "tennessee_river",
+  "in_alabama_river_basin": false,
+  "interpretation": "I could not calculate how March compares with other months because the 2020-2024 monthly rainfall totals for Colbert County were not available to me. The county drains to the Tennessee River, not the Alabama River, so even a wet March would not prime the Alabama River basin from here. Any flood concern for Colbert County should be judged against the Tennessee River system and local creeks."
+ }
+}

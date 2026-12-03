@@ -1,0 +1,69 @@
+{
+ "case_id": "case_8",
+ "stage1": {
+  "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z",
+  "window_end_utc": "2025-04-06T19:45:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No specific NWS Birmingham flash flood warnings, flood advisories, or flood watches explicitly including the city of Tuscaloosa were available in the materials accessible for this historical replay up to 2025-04-06T13:45Z.",
+   "Because no product texts could be verified, current/expired/replaced status for any alert at that time cannot be confirmed from the available dataset.",
+   "Therefore, active-alert status for the city at the decision time is reported as unknown based on the accessible evidence."
+  ],
+  "rainfall_kind": "unknown",
+  "recently_ended_alerts": []
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "unknown",
+  "flash_flood_emergency_in_effect": false,
+  "flash_flood_warnings_in_effect": [],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "flood_watch_expires_utc": null,
+  "governing_alert_type": "none",
+  "governing_event_id": null,
+  "governing_first_issued_utc": null,
+  "governing_latest_update_utc": null,
+  "governing_original_end_utc": null,
+  "governing_expires_utc": null,
+  "governing_minutes_remaining": null,
+  "governing_was_extended": null,
+  "governing_extension_minutes": null,
+  "governing_flood_detection": null,
+  "governing_damage_threat_tag": null,
+  "governing_initial_damage_threat_tag": null,
+  "governing_report_source": null,
+  "governing_initial_report_source": null,
+  "rain_fallen_in": null,
+  "rain_fallen_mm": null,
+  "additional_rain_in": null,
+  "expected_rate_in_per_hour": null,
+  "expected_rainfall_in": null,
+  "expected_rainfall_hours": null,
+  "initial_rain_fallen_in": null,
+  "initial_additional_rain_in": null,
+  "primary_protective_action": "monitor_for_updates",
+  "last_ended_ffw_event_id": null,
+  "last_ended_ffw_how": null,
+  "last_ended_ffw_end_utc": null,
+  "last_ended_ffw_scheduled_end_utc": null,
+  "hours_since_last_ended_ffw": null,
+  "last_ended_ffw_was_emergency": null,
+  "last_ended_ffw_rain_fallen_in": null,
+  "people_exposed": null,
+  "persons_requiring_evacuation": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "flood_depth_ft": null,
+  "flooded_road_count": null,
+  "water_rescue_count": null,
+  "homes_flooded_count": null,
+  "guaranteed_storm_total_in": null,
+  "interpretation": "Based on the accessible NWS materials up to 13:45Z, we could not verify an active Flash Flood Warning or Flood Advisory that explicitly included the city of Tuscaloosa. Therefore, the presence of a flash flood warning at that moment is unknown in this replay. Given reports of several days of heavy rain, residents should still be prepared for rapid flooding and monitor official updates."
+ }
+}

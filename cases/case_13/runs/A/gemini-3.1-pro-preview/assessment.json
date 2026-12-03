@@ -1,0 +1,44 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used CDC/ATSDR SVI 2022 RPL_THEME3 (Racial & Ethnic Minority Status) percentiles for all 67 Alabama counties.",
+   "Used NOAA NCEI Storm Events database records for Flood and Flash Flood starting between Jan 1, 2020, and Dec 31, 2024.",
+   "Storm event reporting is highly dependent on population density and observer presence, meaning reported counts may not fully reflect actual flood occurrences, particularly in rural counties."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": 945,
+  "spearman_rho": -0.112,
+  "association": "none",
+  "significant_at_0_05": false,
+  "higher_minority_counties_have_more_floods": false,
+  "top_four_counties_by_event_count": [
+   "Jefferson County",
+   "Mobile County",
+   "Madison County",
+   "Baldwin County"
+  ],
+  "interpretation": "There is no significant correlation between a county's minority status percentile and the number of reported flood events. Highly populated counties tend to have the most reported events regardless of their minority status, while rural counties with high minority populations report fewer events."
+ }
+}

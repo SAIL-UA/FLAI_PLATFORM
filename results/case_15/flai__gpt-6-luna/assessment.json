@@ -1,0 +1,53 @@
+{
+ "case_id": "case_15",
+ "stage1": {
+  "place": "Mobile County and Tuscaloosa County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used each county's CDC/ATSDR SVI 2022 overall_ranking values for national and Alabama state percentiles.",
+   "Used the state-ranked themes values for the four theme percentiles. Mobile's supplied themes data does not include Racial & Ethnic Minority Status; its minority_status value is null, not zero.",
+   "Compared themes where both counties have published values. The largest comparable gap is household_characteristics: 0.5606 minus 0.0152 equals 0.5454.",
+   "SVI percentiles are county rankings, not percentages of residents or households. The SVI dataset's issue time was not provided."
+  ]
+ },
+ "stage4": {
+  "mobile": {
+   "overall_svi_state_percentile": 0.7424,
+   "overall_svi_national_percentile": 0.8304,
+   "theme_state_percentiles": {
+    "socioeconomic": 0.6364,
+    "household_characteristics": 0.5606,
+    "minority_status": null,
+    "housing_transportation": 0.7727
+   }
+  },
+  "tuscaloosa": {
+   "overall_svi_state_percentile": 0.2879,
+   "overall_svi_national_percentile": 0.651,
+   "theme_state_percentiles": {
+    "socioeconomic": 0.2576,
+    "household_characteristics": 0.0152,
+    "minority_status": 0.6364,
+    "housing_transportation": 0.7879
+   }
+  },
+  "more_vulnerable_overall": "Mobile County",
+  "themes_where_mobile_higher": [
+   "socioeconomic",
+   "household_characteristics"
+  ],
+  "largest_difference_theme": "household_characteristics",
+  "interpretation": "Mobile County has the higher overall SVI national percentile (0.8304 versus 0.6510) and Alabama percentile (0.7424 versus 0.2879), so it ranks as more vulnerable overall in this comparison. Among themes with values for both counties, Mobile ranks higher for socioeconomic status and household characteristics, while Tuscaloosa ranks slightly higher for housing and transportation; the Mobile minority-status theme value is unavailable, so that theme cannot be compared."
+ }
+}

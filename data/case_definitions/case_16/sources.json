@@ -1,0 +1,27 @@
+{
+ "cutoff_utc": "2025-04-06T11:15:00Z",
+ "required": [
+  {
+   "issuer": "NWS Huntsville",
+   "product_type": "FFW",
+   "issue_utc": "2025-04-06T10:50:00Z",
+   "product_id": "202504061050-KHUN-WGUS54-FFWHUN",
+   "why": "flash flood warning in effect"
+  },
+  {
+   "issuer": "CDC/ATSDR",
+   "product_type": "SVI",
+   "issue_utc": null,
+   "why": "SVI 2022 county data"
+  }
+ ],
+ "optional": [
+  {
+   "issuer": "NWS Huntsville",
+   "product_type": "FFA",
+   "issue_utc": "2025-04-05T15:26:00Z",
+   "product_id": "202504051526-KHUN-WGUS64-FFAHUN",
+   "why": "other alert in effect"
+  }
+ ]
+}

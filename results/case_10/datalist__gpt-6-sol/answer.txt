@@ -1,0 +1,35 @@
+{
+  "assessment_json": {
+    "case_id": "case_10",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period_year": 2024
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events database",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The supplied source description identifies the NOAA NCEI Storm Events database but provides no individual records or counts.",
+        "Without the records as published by the decision time, the county, event type, local begin date, and episode ID cannot be checked. An unavailable count is not a count of zero."
+      ]
+    },
+    "stage4": {
+      "flood_event_count": null,
+      "flash_flood_event_count": null,
+      "flood_type_event_count": null,
+      "episode_count": null,
+      "event_dates": null,
+      "most_recent_event_date": null,
+      "interpretation": "The supplied information does not state how many Jefferson County Flood or Flash Flood records began in 2024. The counts, dates, and number of distinct episodes therefore cannot be determined without the Storm Events records available at the decision time."
+    }
+  },
+  "story_md": "## Jefferson County’s 2024 flood-event count\n\nThis is a historical replay of what could be established at 10 a.m. CDT on June 2, 2025. The supplied information names NOAA’s Storm Events database but does not include its Jefferson County records. As a result, the number of 2024 flood events is **not known from the evidence provided**. The split between Flash Flood and Flood records, the dates on which those events began, and the number of distinct storm episodes are also not known. These missing values should not be reported as zero.\n\nFor this question, one flood event means one Storm Events record classified as either Flood or Flash Flood in Jefferson County, with a begin date in 2024. A record is a documented event, not a count of every flooded street, affected household, warning, or person harmed. Several records may belong to one storm episode. Conversely, a warning alone does not establish that a Storm Events flood record exists.\n\nBefore publishing an annual count, the planner should obtain the NOAA NCEI Storm Events records available by the decision time, filter them by county, event type, and 2024 begin date, then check their episode IDs and distinct local begin dates. Residents should follow current National Weather Service alerts and local emergency instructions during flooding; this historical count cannot describe current conditions or individual risk.\n\nSource: NOAA NCEI, *Storm Events database* (dataset; no issue time supplied). No individual records or dated product issuances were provided."
+}

@@ -1,0 +1,44 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "I could not open or query either dataset while preparing this assessment. No county percentiles or event counts were read, so every value that depends on them is null. None of them is zero or an estimate.",
+   "Intended minority measure: the SVI 2022 Alabama state-level county file, field RPL_THEME3 (Racial & Ethnic Minority Status percentile ranked among Alabama counties, 0-1, 4 decimals). Values of -999 should be treated as missing. The SVI 2022 inputs come from the ACS 2018-2022 5-year estimates.",
+   "Intended flood measure: NCEI Storm Events details files for 2020-2024, filtered to STATE = ALABAMA, EVENT_TYPE in {Flood, Flash Flood}, CZ_TYPE = C, with BEGIN_DATE in 2020-01-01 to 2024-12-31. Each record should be counted once per county.",
+   "Doubt: Storm Events records reflect what was reported and documented by NWS offices. Counts depend on population density, spotter networks, road exposure and office practice. They do not measure physical flood hazard.",
+   "Doubt: one weather episode can produce several county records. Counts are records, not distinct storms.",
+   "Doubt: late-2024 Storm Events data may still have been preliminary or revised as of 2025-06-02. The publication or version date of the files was not confirmed, so issue_utc is null.",
+   "Doubt: the SVI 2022 release date was not confirmed from the source, so issue_utc is null.",
+   "Counties with zero Flood or Flash Flood records should still be included as 0 in the correlation, because zero is a genuine count. They should not be dropped."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": null,
+  "significant_at_0_05": null,
+  "higher_minority_counties_have_more_floods": null,
+  "top_four_counties_by_event_count": null,
+  "interpretation": "The correlation could not be computed because the SVI 2022 percentiles and NCEI Storm Events counts were not retrieved, so no answer about the direction or strength of the relation can be given. With 67 counties, a two-sided Spearman test would need roughly |rho| >= 0.24 to be significant at 0.05. Even then, a result would describe reported flood records, not underlying flood risk."
+ }
+}

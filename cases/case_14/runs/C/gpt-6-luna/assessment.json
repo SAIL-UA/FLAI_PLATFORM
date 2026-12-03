@@ -1,0 +1,38 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used the SVI 2022 overall rankings: state 0.5909 and national 0.7194.",
+   "Used the reported state theme ranks: Socioeconomic Status 0.7879, Household Characteristics 0.7273, and Housing Type & Transportation 0.2879. The Minority Status theme value is not present in the supplied data.",
+   "The supplied state variable ranks cover only 7 of the 16 requested variables. Crowding is 0.8030, aged 65 and older is 0.7273, below 150% poverty is 0.6515, unemployed is 0.6364, mobile homes is 0.4848, no vehicle is 0.2273, and aged 17 and younger is 0.2121. Because nine variable ranks are missing, the top three and the highest across all 16 cannot be verified.",
+   "The county estimates report disability and no-vehicle estimates, but those figures are not substitutes for the missing Alabama state percentile ranks. No later events or present-day data were used."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": 0.5909,
+  "overall_svi_national_percentile": 0.7194,
+  "theme_state_percentiles": {
+   "socioeconomic": 0.7879,
+   "household_characteristics": 0.7273,
+   "minority_status": null,
+   "housing_transportation": 0.2879
+  },
+  "highest_theme": null,
+  "top_three_variables": null,
+  "top_variable": null,
+  "interpretation": "Jackson County's overall SVI ranks at the 0.5909 percentile among Alabama counties and the 0.7194 percentile among U.S. counties; these are county rankings, not shares of residents. Of the theme ranks supplied, Socioeconomic Status is highest at 0.7879, while crowding is the highest reported variable at 0.8030; however, the missing Minority Status theme and nine variable ranks prevent a definitive highest-theme or top-three determination. The available estimates also indicate 11,283 people with disabilities (21.7% of the civilian noninstitutionalized population, ACS 90% margin of error 1.4 percentage points) and 954 households without a vehicle (4.6% of occupied housing units, margin of error 1 percentage point)."
+ }
+}

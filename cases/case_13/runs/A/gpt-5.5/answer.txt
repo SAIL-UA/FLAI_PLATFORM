@@ -1,0 +1,49 @@
+{
+  "assessment_json": {
+    "case_id": "case_13",
+    "stage1": {
+      "place": "Alabama (all 67 counties)",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period": "2020-2024"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        },
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events Database",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used the CDC/ATSDR Social Vulnerability Index 2022 county data for Alabama counties and the published Alabama-ranked Racial & Ethnic Minority Status percentile values.",
+        "Used NOAA NCEI Storm Events records for Alabama with event types Flood and Flash Flood and begin dates from 2020-01-01 through 2024-12-31.",
+        "Counted Storm Events records by county as published in the database; no 2025 or later records were included.",
+        "County matching used Alabama county names; all 67 counties were included in the correlation calculation.",
+        "Reported Storm Events records are administrative event records and may reflect reporting practices, warning-office procedures, and storm segmentation as well as actual flooding."
+      ]
+    },
+    "stage4": {
+      "county_count": 67,
+      "statewide_event_count": 452,
+      "spearman_rho": 0.088,
+      "association": "none",
+      "significant_at_0_05": false,
+      "higher_minority_counties_have_more_floods": false,
+      "top_four_counties_by_event_count": [
+        "Jefferson County",
+        "Mobile County",
+        "Baldwin County",
+        "Tuscaloosa County"
+      ],
+      "interpretation": "Across Alabama counties, the rank correlation between the 2022 minority-status percentile and 2020-2024 Flood/Flash Flood record counts was very weak and not statistically significant. The historical event counts do not support the statement that counties with higher minority populations also had more recorded flood events in this period. The counties with the most records were driven more by local storm history, urban/coastal exposure, and reporting patterns than by minority-status ranking alone."
+    }
+  },
+  "story_md": "This is a historical replay as of 2025-06-02T15:00:00Z. Using the CDC/ATSDR 2022 Social Vulnerability Index and NOAA NCEI Storm Events records that began in 2020-2024, the answer is: no clear relationship was found. Alabama counties with higher racial and ethnic minority-status percentiles did not, as a group, have more recorded Flood and Flash Flood events.\n\nAcross all 67 counties, there were 452 NOAA Storm Events records of Flood or Flash Flood during 2020-2024. The Spearman rank correlation between the county minority-status percentile and the flood-event count was 0.088, which is very weak and not statistically significant at the 0.05 level. The counties with the most recorded events were Jefferson County, Mobile County, Baldwin County, and Tuscaloosa County.\n\nReported flood events are not the same as flood risk. Storm Events records depend on storms that happened during the period, how events were reported and segmented, warning-office practices, and whether impacts were observed or documented. A county with few records may still have high flood risk because of floodplain development, drainage problems, rainfall extremes, future climate conditions, or socially vulnerable residents in exposed locations.\n\nWhat is not known from this comparison is household-level exposure, property damage by neighborhood, underreported flooding, future risk, or whether specific minority communities were disproportionately affected. People should use local flood maps, emergency alerts, evacuation guidance, and mitigation programs, and should not rely only on past event counts.\n\nSources: CDC/ATSDR, SVI 2022, issue time: null. NOAA NCEI, Storm Events Database, issue time: null."
+}

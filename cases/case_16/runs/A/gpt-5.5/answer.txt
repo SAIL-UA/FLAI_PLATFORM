@@ -1,0 +1,60 @@
+{
+  "assessment_json": {
+    "case_id": "case_16",
+    "stage1": {
+      "place": "Marshall County, Alabama",
+      "decision_time_utc": "2025-04-06T11:15:00Z",
+      "window_end_utc": "2025-04-06T14:15:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Huntsville AL",
+          "product_type": "Flash Flood Warning KHUN.FF.W.0004",
+          "issue_utc": "2025-04-06T11:04:00Z"
+        },
+        {
+          "issuer": "NWS Huntsville AL",
+          "product_type": "Flood Watch KHUN.FA.A.0002",
+          "issue_utc": "2025-04-06T09:44:00Z"
+        },
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022 county data",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The NWS Huntsville Flash Flood Warning product KHUN.FF.W.0004 was issued before the 2025-04-06T11:15:00Z decision time, included Marshall County, Alabama in the warning area, and had a scheduled VTEC ending time of 2025-04-06T14:15:00Z.",
+        "The warning text/polygon did not establish that every part of Marshall County was covered; I treated the county as only partly in the warning.",
+        "A Flood Watch from NWS Huntsville, KHUN.FA.A.0002, was in effect for the area at the decision time.",
+        "I did not identify a Flood Advisory event in effect for Marshall County at the decision time.",
+        "The social-vulnerability values are county-level CDC/ATSDR SVI 2022 values for Marshall County, Alabama, based on ACS 2018-2022. They describe the whole county, not the exact warned polygon."
+      ]
+    },
+    "stage4": {
+      "flash_flood_warnings_in_effect": [
+        "KHUN.FF.W.0004"
+      ],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": true,
+      "flood_watch_event_id": "KHUN.FA.A.0002",
+      "warning_expires_utc": "2025-04-06T14:15:00Z",
+      "county_fully_in_warning": false,
+      "svi": {
+        "svi_data_year": 2022,
+        "acs_period": "2018-2022",
+        "limited_english_people": 3281,
+        "limited_english_people_moe": 591,
+        "limited_english_percent": 3.6,
+        "limited_english_moe_percentage_points": 0.7,
+        "limited_english_state_percentile": 0.9701,
+        "limited_english_national_percentile": 0.8864
+      },
+      "interpretation": "About 3.6% of Marshall County residents age 5 and older were reported in the SVI as speaking English less than well, or about 3,281 people with a margin of error of 591. Because the warning did not clearly cover the entire county, this is a county-level indicator rather than an exact count for the warned polygon. The high Alabama percentile means translated or bilingual alerts would be important for this warning."
+    }
+  },
+  "story_md": "This is a historical replay, not a live alert. At 6:15 a.m. CDT on Sunday, April 6, 2025, Marshall County, Alabama was in a Flash Flood Warning issued by the National Weather Service in Huntsville. The warning identified as KHUN.FF.W.0004 was in effect until 9:15 a.m. CDT, or 2025-04-06T14:15:00Z. A Flood Watch, KHUN.FA.A.0002, also applied to the area.\n\nFor language-access planning, the best allowed data source here is the CDC/ATSDR Social Vulnerability Index 2022 county data, based on ACS 2018-2022. For Marshall County, the SVI reported about 3,281 people age 5 and older who speak English less than well. That is 3.6% of the county population age 5 and older, with a margin of error of about 591 people, or 0.7 percentage points. Marshall County ranked high within Alabama for this measure, with a state percentile of 0.9701 and a national percentile of 0.8864.\n\nWhat is not known from these sources is the exact limited-English share inside the warning polygon, because the SVI figure is county-wide and the warning did not clearly cover the whole county. For alerting, that means officials should not assume English-only messages will reach everyone. Public warnings should include clear, repeated instructions and translated or bilingual messages where possible, especially through trusted local channels.\n\nSources used: NWS Huntsville Flash Flood Warning KHUN.FF.W.0004, issued 2025-04-06T11:04:00Z; NWS Huntsville Flood Watch KHUN.FA.A.0002, issued 2025-04-06T09:44:00Z; CDC/ATSDR SVI 2022 county data."
+}

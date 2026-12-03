@@ -1,0 +1,61 @@
+{
+ "case_id": "case_20",
+ "stage1": {
+  "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+  "decision_time_utc": "2020-02-11T16:00:00+00:00",
+  "window_end_utc": "2020-02-14T16:00:00+00:00"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Warning (KBMX.FL.W.0036)",
+    "issue_utc": "2020-02-11T15:51:00+00:00"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Hydrologic Statement (RVSBMX)",
+    "issue_utc": "2020-02-11T15:33:00+00:00"
+   },
+   {
+    "issuer": "USGS / NWS",
+    "product_type": "County Elevation Statistics",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Product KBMX.FL.W.0036 is current, active, and directly references the Black Warrior River at Oliver Lock and Dam (TODA1) affecting Tuscaloosa County."
+  ],
+  "gauge_id": "TODA1",
+  "warning_event_id": "KBMX.FL.W.0036",
+  "selected_product_issued_utc": "2020-02-11T15:51:00+00:00",
+  "bulletin_age_minutes": 9,
+  "observed_age_minutes": 90
+ },
+ "stage4": {
+  "latest_stage_ft": 133.5,
+  "latest_observation_utc": "2020-02-11T14:30:00+00:00",
+  "prior_stage_ft": 130.4,
+  "prior_observation_utc": "2020-02-11T08:30:00+00:00",
+  "observed_change_ft": 3.1,
+  "flood_stage_ft": 129.0,
+  "above_flood_stage_ft": 4.5,
+  "current_category": "minor",
+  "forecast_category": "minor",
+  "forecast_crest_ft": 136.9,
+  "forecast_crest_time_encoded_utc": "2020-02-12T12:00:00Z",
+  "fall_below_flood_stage_encoded_utc": "2020-02-14T08:18:00Z",
+  "current_flood_warning": true,
+  "warning_end_utc": "2020-02-14T20:18:00+00:00",
+  "conditional_impact_levels_ft": [
+   135.0
+  ],
+  "gauge_datum_ft": null,
+  "gauge_datum_vertical": null,
+  "forecast_crest_elevation_ft": null,
+  "lowest_point_above_crest": false,
+  "interpretation": "The Black Warrior River at Oliver Lock and Dam is currently in minor flood stage at 133.5 feet and is forecast to rise to a crest of 136.9 feet by midday on February 12, 2020. Because Tuscaloosa County's terrain includes low elevations along drainage basins and riverbanks that sit below or adjacent to these stage heights, the lowest points in the area are not above the river's projected flood crest."
+ }
+}

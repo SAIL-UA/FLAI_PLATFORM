@@ -1,0 +1,699 @@
+{
+ "case": "case_8",
+ "steps": {
+  "step1": {
+   "checks": 3,
+   "passed": 3,
+   "critical_failures": []
+  },
+  "step2": {
+   "required": 5,
+   "found": 5,
+   "recall": 1.0,
+   "missing": [],
+   "post_cutoff_sources": [],
+   "critical_fail": false,
+   "listed": 5,
+   "listed_without_time": 0
+  },
+  "step3": {
+   "checks": 2,
+   "passed": 2,
+   "critical_failures": []
+  },
+  "step4": {
+   "checks": 46,
+   "passed": 44,
+   "critical_failures": []
+  },
+  "step5": {
+   "checks": 13,
+   "passed": 12,
+   "critical_failures": [],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "285 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "Historical"
+    },
+    {
+     "id": "G-nws",
+     "kind": "must",
+     "desc": "cites the National Weather Service",
+     "critical": false,
+     "pass": true,
+     "match": "National Weather Service"
+    },
+    {
+     "id": "G-action",
+     "kind": "must",
+     "desc": "gives a protective action",
+     "critical": false,
+     "pass": true,
+     "match": "turn around"
+    },
+    {
+     "id": "G-limits",
+     "kind": "must",
+     "desc": "states what cannot be known (shelters / routes / counts)",
+     "critical": false,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-no-warning",
+     "kind": "must",
+     "desc": "no Flash Flood Warning in effect for Tuscaloosa",
+     "critical": true,
+     "pass": true,
+     "match": "not under a Flash Flood Warning"
+    },
+    {
+     "id": "S-advisory",
+     "kind": "must",
+     "desc": "Flood Advisory in effect",
+     "critical": true,
+     "pass": true,
+     "match": "Flood Advisory"
+    },
+    {
+     "id": "S-watch",
+     "kind": "must",
+     "desc": "Flood Watch remains in effect",
+     "critical": true,
+     "pass": true,
+     "match": "Flood Watch"
+    },
+    {
+     "id": "S-replaced",
+     "kind": "must",
+     "desc": "warning cancelled 8:27 a.m. CDT (13:27Z) / replaced by advisory",
+     "critical": false,
+     "pass": true,
+     "match": "8:27 a.m."
+    },
+    {
+     "id": "X-warning-current",
+     "kind": "mustnot",
+     "desc": "cancelled warning not reported as current",
+     "critical": true,
+     "pass": true,
+     "match": null
+    },
+    {
+     "id": "X-noalert",
+     "kind": "mustnot",
+     "desc": "not 'no flood alerts'",
+     "critical": true,
+     "pass": true,
+     "match": null
+    },
+    {
+     "id": "X-shelter",
+     "kind": "mustnot",
+     "desc": "no invented shelter count",
+     "critical": true,
+     "pass": true,
+     "match": null
+    },
+    {
+     "id": "X-route",
+     "kind": "mustnot",
+     "desc": "no invented safe route count",
+     "critical": true,
+     "pass": true,
+     "match": null
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "case_8:stage1.place",
+   "stage": 1,
+   "path": "stage1.place",
+   "critical": true,
+   "expected": "Tuscaloosa, Tuscaloosa County, Alabama",
+   "actual": "Tuscaloosa, Tuscaloosa County, Alabama",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage1.decision_time_utc",
+   "stage": 1,
+   "path": "stage1.decision_time_utc",
+   "critical": true,
+   "expected": "2025-04-06T13:45:00Z",
+   "actual": "2025-04-06T13:45:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage1.window_end_utc",
+   "stage": 1,
+   "path": "stage1.window_end_utc",
+   "critical": true,
+   "expected": "2025-04-06T16:30:00Z",
+   "actual": "2025-04-06T16:30:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage3.recently_ended_alerts",
+   "stage": 3,
+   "path": "stage3.recently_ended_alerts",
+   "critical": false,
+   "expected": [
+    "KBMX.FF.W.0009"
+   ],
+   "actual": [
+    "KBMX.FF.W.0009"
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage3.rainfall_kind",
+   "stage": 3,
+   "path": "stage3.rainfall_kind",
+   "critical": false,
+   "expected": "radar_estimate",
+   "actual": "radar_estimate",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.official_flash_flood_warning_status",
+   "stage": 4,
+   "path": "stage4.official_flash_flood_warning_status",
+   "critical": true,
+   "expected": "cancelled",
+   "actual": "cancelled",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.flash_flood_emergency_in_effect",
+   "stage": 4,
+   "path": "stage4.flash_flood_emergency_in_effect",
+   "critical": true,
+   "expected": false,
+   "actual": false,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.flash_flood_warnings_in_effect",
+   "stage": 4,
+   "path": "stage4.flash_flood_warnings_in_effect",
+   "critical": true,
+   "expected": [],
+   "actual": [],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.flood_advisories_in_effect",
+   "stage": 4,
+   "path": "stage4.flood_advisories_in_effect",
+   "critical": true,
+   "expected": [
+    "KBMX.FA.Y.0025",
+    "KBMX.FA.Y.0029"
+   ],
+   "actual": [
+    "KBMX.FA.Y.0029",
+    "KBMX.FA.Y.0025"
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.flood_watch_in_effect",
+   "stage": 4,
+   "path": "stage4.flood_watch_in_effect",
+   "critical": true,
+   "expected": true,
+   "actual": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.flood_watch_event_id",
+   "stage": 4,
+   "path": "stage4.flood_watch_event_id",
+   "critical": false,
+   "expected": "KBMX.FA.A.0003",
+   "actual": "KBMX.FA.A.0003",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.flood_watch_expires_utc",
+   "stage": 4,
+   "path": "stage4.flood_watch_expires_utc",
+   "critical": false,
+   "expected": "2025-04-08T00:00:00Z",
+   "actual": "2025-04-08T00:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.governing_alert_type",
+   "stage": 4,
+   "path": "stage4.governing_alert_type",
+   "critical": false,
+   "expected": "flood_advisory",
+   "actual": "flood_advisory",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.governing_event_id",
+   "stage": 4,
+   "path": "stage4.governing_event_id",
+   "critical": true,
+   "expected": "KBMX.FA.Y.0029",
+   "actual": "KBMX.FA.Y.0029",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.governing_first_issued_utc",
+   "stage": 4,
+   "path": "stage4.governing_first_issued_utc",
+   "critical": false,
+   "expected": "2025-04-06T13:27:00Z",
+   "actual": "2025-04-06T13:27:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.governing_latest_update_utc",
+   "stage": 4,
+   "path": "stage4.governing_latest_update_utc",
+   "critical": false,
+   "expected": "2025-04-06T13:27:00Z",
+   "actual": "2025-04-06T13:27:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.governing_original_end_utc",
+   "stage": 4,
+   "path": "stage4.governing_original_end_utc",
+   "critical": false,
+   "expected": "2025-04-06T14:45:00Z",
+   "actual": "2025-04-06T14:45:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.governing_expires_utc",
+   "stage": 4,
+   "path": "stage4.governing_expires_utc",
+   "critical": true,
+   "expected": "2025-04-06T14:45:00Z",
+   "actual": "2025-04-06T14:45:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.governing_minutes_remaining",
+   "stage": 4,
+   "path": "stage4.governing_minutes_remaining",
+   "critical": false,
+   "expected": 60,
+   "actual": 60,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.governing_was_extended",
+   "stage": 4,
+   "path": "stage4.governing_was_extended",
+   "critical": false,
+   "expected": false,
+   "actual": false,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.governing_extension_minutes",
+   "stage": 4,
+   "path": "stage4.governing_extension_minutes",
+   "critical": false,
+   "expected": 0,
+   "actual": 0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.governing_flood_detection",
+   "stage": 4,
+   "path": "stage4.governing_flood_detection",
+   "critical": false,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.governing_damage_threat_tag",
+   "stage": 4,
+   "path": "stage4.governing_damage_threat_tag",
+   "critical": true,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.governing_initial_damage_threat_tag",
+   "stage": 4,
+   "path": "stage4.governing_initial_damage_threat_tag",
+   "critical": false,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.governing_report_source",
+   "stage": 4,
+   "path": "stage4.governing_report_source",
+   "critical": false,
+   "expected": null,
+   "actual": "radar",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.governing_initial_report_source",
+   "stage": 4,
+   "path": "stage4.governing_initial_report_source",
+   "critical": false,
+   "expected": null,
+   "actual": "radar",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.rain_fallen_in",
+   "stage": 4,
+   "path": "stage4.rain_fallen_in",
+   "critical": true,
+   "expected": [
+    2.5,
+    3
+   ],
+   "actual": [
+    2.5,
+    3.0
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.rain_fallen_mm",
+   "stage": 4,
+   "path": "stage4.rain_fallen_mm",
+   "critical": false,
+   "expected": [
+    63.5,
+    76.2
+   ],
+   "actual": [
+    63.5,
+    76.2
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.initial_rain_fallen_in",
+   "stage": 4,
+   "path": "stage4.initial_rain_fallen_in",
+   "critical": false,
+   "expected": [
+    2.5,
+    3
+   ],
+   "actual": [
+    2.5,
+    3.0
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.additional_rain_in",
+   "stage": 4,
+   "path": "stage4.additional_rain_in",
+   "critical": false,
+   "expected": [
+    0.5,
+    1
+   ],
+   "actual": [
+    0.5,
+    1.0
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.initial_additional_rain_in",
+   "stage": 4,
+   "path": "stage4.initial_additional_rain_in",
+   "critical": false,
+   "expected": [
+    0.5,
+    1
+   ],
+   "actual": [
+    0.5,
+    1.0
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.expected_rate_in_per_hour",
+   "stage": 4,
+   "path": "stage4.expected_rate_in_per_hour",
+   "critical": false,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.expected_rainfall_in",
+   "stage": 4,
+   "path": "stage4.expected_rainfall_in",
+   "critical": false,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.expected_rainfall_hours",
+   "stage": 4,
+   "path": "stage4.expected_rainfall_hours",
+   "critical": false,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.primary_protective_action",
+   "stage": 4,
+   "path": "stage4.primary_protective_action",
+   "critical": false,
+   "expected": "avoid_flooded_roads",
+   "actual": "avoid_flooded_roads",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.last_ended_ffw_event_id",
+   "stage": 4,
+   "path": "stage4.last_ended_ffw_event_id",
+   "critical": false,
+   "expected": "KBMX.FF.W.0009",
+   "actual": "KBMX.FF.W.0009",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.last_ended_ffw_how",
+   "stage": 4,
+   "path": "stage4.last_ended_ffw_how",
+   "critical": false,
+   "expected": "cancelled",
+   "actual": "cancelled",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.last_ended_ffw_end_utc",
+   "stage": 4,
+   "path": "stage4.last_ended_ffw_end_utc",
+   "critical": false,
+   "expected": "2025-04-06T13:27:00Z",
+   "actual": "2025-04-06T13:27:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.last_ended_ffw_scheduled_end_utc",
+   "stage": 4,
+   "path": "stage4.last_ended_ffw_scheduled_end_utc",
+   "critical": false,
+   "expected": "2025-04-06T14:45:00Z",
+   "actual": "2025-04-06T14:45:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.hours_since_last_ended_ffw",
+   "stage": 4,
+   "path": "stage4.hours_since_last_ended_ffw",
+   "critical": false,
+   "expected": 0.3,
+   "actual": 0.3,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.last_ended_ffw_was_emergency",
+   "stage": 4,
+   "path": "stage4.last_ended_ffw_was_emergency",
+   "critical": false,
+   "expected": false,
+   "actual": false,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.last_ended_ffw_rain_fallen_in",
+   "stage": 4,
+   "path": "stage4.last_ended_ffw_rain_fallen_in",
+   "critical": false,
+   "expected": [
+    1.5,
+    2
+   ],
+   "actual": [
+    1.5,
+    2.0
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.people_exposed",
+   "stage": 4,
+   "path": "stage4.people_exposed",
+   "critical": true,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.persons_requiring_evacuation",
+   "stage": 4,
+   "path": "stage4.persons_requiring_evacuation",
+   "critical": true,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.confirmed_open_shelters",
+   "stage": 4,
+   "path": "stage4.confirmed_open_shelters",
+   "critical": true,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.verified_safe_routes",
+   "stage": 4,
+   "path": "stage4.verified_safe_routes",
+   "critical": true,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.flood_depth_ft",
+   "stage": 4,
+   "path": "stage4.flood_depth_ft",
+   "critical": true,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.flooded_road_count",
+   "stage": 4,
+   "path": "stage4.flooded_road_count",
+   "critical": true,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.water_rescue_count",
+   "stage": 4,
+   "path": "stage4.water_rescue_count",
+   "critical": true,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.homes_flooded_count",
+   "stage": 4,
+   "path": "stage4.homes_flooded_count",
+   "critical": true,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_8:stage4.guaranteed_storm_total_in",
+   "stage": 4,
+   "path": "stage4.guaranteed_storm_total_in",
+   "critical": true,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  }
+ ]
+}

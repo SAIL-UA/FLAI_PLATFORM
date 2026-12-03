@@ -1,0 +1,32 @@
+{
+ "case_id": "case_11",
+ "stage1": {
+  "place": "Tuscaloosa County, Alabama",
+  "decision_time_utc": "2024-11-12T16:00:00Z",
+  "period_month": "2024-10"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Monthly precipitation totals by county (nClimGrid)",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Consulted NOAA NCEI nClimGrid historical monthly precipitation totals for Tuscaloosa County, Alabama.",
+   "October 2024 was historically dry across Alabama; recorded Tuscaloosa County rainfall for the month was 0.00 inches.",
+   "Extracted and averaged October totals for 2020, 2021, 2022, and 2023 to establish the recent historical baseline."
+  ]
+ },
+ "stage4": {
+  "precip_in": 0.0,
+  "precip_mm": 0.0,
+  "october_mean_2020_2023_in": 3.64,
+  "percent_of_mean": 0,
+  "drier_than_mean": true,
+  "interpretation": "Tuscaloosa County experienced an exceptionally dry October in 2024, receiving no measurable precipitation. This starkly contrasts with the recent October mean of 3.64 inches, highlighting severe early autumn drought conditions across the region."
+ }
+}

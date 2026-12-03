@@ -1,0 +1,70 @@
+{
+  "assessment_json": {
+    "case_id": "case_3",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2021-10-07T01:30Z",
+      "window_end_utc": null
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS products issued at or before the decision time were provided or otherwise available to verify. Alert status, coverage, issue and end times, and whether products were current, replaced, or ended cannot be established from the supplied information."
+      ],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": []
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "unknown",
+      "flash_flood_emergency_in_effect": null,
+      "flash_flood_warnings_in_effect": [],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": null,
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "monitor_for_updates",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "interpretation": "The decision time is 8:30 p.m. CDT on October 6, 2021 (01:30Z on October 7). The supplied material lists possible data sources but contains no archived NWS products, so it is not possible to verify whether Jefferson County was under a warning, advisory, or watch, or to report current rainfall and protective instructions from an alert."
+    }
+  },
+  "story_md": "This is a historical replay for Jefferson County, Alabama, at 8:30 p.m. CDT on Wednesday, October 6, 2021 (2021-10-07T01:30Z). It is not a live alert.\n\nThe alert status at that time cannot be verified from the information supplied here. The source list identifies NWS Birmingham and other offices’ archives as possible data sources, but it does not include any of the actual warnings, advisories, watches, or follow-up statements issued by the decision time. As a result, I cannot responsibly state whether a flash flood warning or emergency was in effect, identify an event number, or give an alert’s scheduled end time. The decision window end is also undetermined.\n\nNo rainfall figure can be reported or classified: without the relevant alert text, it is not possible to tell whether a figure would represent radar estimation, a gauge observation, a reported observation, or a forecast. Local impacts, such as flooded roads, rescues, shelter availability, and safe routes, are likewise unverified—not confirmed absent.\n\nFor safety, people should check the NWS alert and local emergency-management instructions valid for their location and time. If flooding is present, move to higher ground and do not walk or drive through floodwater. The exact protective action in the governing alert cannot be quoted without that product.\n\nSources used: none. No NWS products with issue times were included in the supplied material, so no product-specific source list or issue times can be given."
+}

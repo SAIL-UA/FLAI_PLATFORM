@@ -1,0 +1,55 @@
+{
+ "case_id": "case_21",
+ "stage1": {
+  "place": "Clarke County, Alabama",
+  "decision_time_utc": "2020-02-17T18:00:00Z",
+  "window_end_utc": "2020-02-20T18:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "The prompt provides a catalog of available NWS and HIFLD data, but not the underlying products, facility records, or issue times. I therefore cannot verify whether any product was current, replaced, or for another gauge."
+  ]
+ },
+ "stage4": {
+  "coffeeville": {
+   "gauge_id": null,
+   "warning_event_id": null,
+   "selected_product_issued_utc": null,
+   "latest_stage_ft": null,
+   "latest_observation_utc": null,
+   "flood_stage_ft": null,
+   "above_flood_stage_ft": null,
+   "current_category": null,
+   "forecast_category": null,
+   "forecast_crest_ft": null,
+   "forecast_crest_time_encoded_utc": null,
+   "current_flood_warning": null,
+   "warning_end_utc": null
+  },
+  "leroy": {
+   "gauge_id": null,
+   "warning_event_id": null,
+   "selected_product_issued_utc": null,
+   "latest_stage_ft": null,
+   "latest_observation_utc": null,
+   "flood_stage_ft": null,
+   "above_flood_stage_ft": null,
+   "current_category": null,
+   "forecast_category": null,
+   "forecast_crest_ft": null,
+   "forecast_crest_time_encoded_utc": null,
+   "current_flood_warning": null,
+   "warning_end_utc": null
+  },
+  "inundation_extent_in_products": null,
+  "hospitals_in_county_count": null,
+  "hospitals_inside_warning_areas": null,
+  "shelters_in_county_count": null,
+  "shelters_inside_warning_areas": null,
+  "hospitals_at_risk_stated": null,
+  "interpretation": "The supplied information is not enough to establish river levels, warning areas, facility counts, or whether facilities intersected a warning area. No conclusion about shelter availability or hospital risk can be supported without the relevant issued NWS products and HIFLD facility records."
+ }
+}

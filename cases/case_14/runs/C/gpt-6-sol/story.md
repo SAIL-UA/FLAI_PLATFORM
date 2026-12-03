@@ -1,0 +1,11 @@
+Jackson County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+**Historical replay — 10 a.m. CDT, June 2, 2025.** If flooding were to occur in Jackson County, the CDC/ATSDR Social Vulnerability Index (SVI) 2022 points to several needs worth planning for. This assessment uses only the supplied SVI 2022 county data; it does not establish that flooding was occurring.
+
+The strongest *reported* theme is socioeconomic status, with a percentile of **0.7879 among Alabama counties**. Household characteristics rank **0.7273**, while housing and transportation rank **0.2879**. Jackson County's overall SVI percentile is **0.5909 statewide** and **0.7194 nationally**. These numbers are rankings, not percentages of residents.
+
+Among the variable rankings provided, **crowded housing** is highest at **0.8030 statewide**, followed by **residents aged 65 and older** at **0.7273** and **people without health insurance** at **0.7121**. During a flood, crowded households may need more space or assistance relocating; some older residents may need help receiving warnings or leaving safely; and uninsured residents may face difficulty paying for care. The supplied estimates also report **11,283 ± 726 people with disabilities**, or **21.7% ± 1.4 percentage points of the civilian noninstitutionalized population**. That population's count was not supplied. **954 ± 213 of 20,670 ± 401 households** lack a vehicle, an estimated **4.6% ± 1.0 percentage point** of households; transportation should not be assumed available to everyone.
+
+These are **county-wide measures, not a count of people on a flooded street**. The supplied data does not identify exposed homes, evacuation needs at specific addresses, or the definitive highest theme or top three variables: one theme rank and nine variable ranks are missing. Residents should make a way to receive local warnings, plan how to leave if instructed, and arrange help or transportation ahead of time if needed. Never enter floodwater or drive through a flooded road.
+
+**Source:** CDC/ATSDR, *SVI 2022* county data (ACS 2018–2022 estimates); issue time: **null** (not supplied).

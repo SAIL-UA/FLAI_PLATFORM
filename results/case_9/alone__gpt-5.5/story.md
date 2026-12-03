@@ -1,0 +1,9 @@
+This is a historical replay, not a live alert. For Mobile County, Alabama, at 1:45 p.m. CDT Monday, June 19, 2023, the National Weather Service in Mobile/Pensacola had a Flash Flood Warning in effect for central Mobile County. The governing warning, KMOB.FF.W.0029, was scheduled to end at 2:30 p.m. CDT / 19:30Z, about 45 minutes after the decision time. A Flood Watch also remained in effect until 7:00 p.m. CDT / 00:00Z.
+
+The latest warning update used here said Doppler radar indicated flash flooding. It estimated 3 to 5 inches of rain had already fallen, equal to about 76 to 127 mm, with another 1 to 2 inches possible. Those are radar-based warning figures, not a guaranteed storm total at every location.
+
+For evacuation-related vulnerability, the CDC/ATSDR 2020 SVI county data, based on ACS 2016-2020, listed 14,122 Mobile County households with no vehicle, or 8.9% of all county households, with a 90% margin of error of +/-0.7 percentage points. It also listed 65,770 civilian noninstitutionalized residents with a disability, or 16.3% of that population, with a 90% margin of error of +/-0.6 percentage points. These are countywide figures; they do not tell how many such households or people were inside the warning polygon or needed rescue.
+
+Official products available by the decision time did not state numbers for open shelters, safe routes, flooded roads, rescues, homes flooded, flood depth, or required buses. People in the warned area should move to higher ground now and never drive across flooded roads.
+
+Sources: NWS Mobile/Pensacola Flood Watch issued 08:34Z; Flash Flood Warning issued 17:25Z; Flash Flood Statement issued 18:35Z; CDC/ATSDR SVI 2020 county data.

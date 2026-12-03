@@ -1,0 +1,9 @@
+Montgomery, Montgomery County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+At 10 a.m. CST on Friday, February 21, 2020 (2020-02-21T16:00:00Z), this **historical replay** asks for the Alabama River’s water level at Montgomery—not a present-day reading. The latest observation in the NWS products available by that decision time was **42.0 feet at 8 a.m. CST (2020-02-21T14:00:00Z)** at the Alabama River at Montgomery gauge, MGMA1. The NWS Flood Statement issued at 2020-02-21T14:37:00Z reported that reading.
+
+Flood stage at this gauge is 35.0 feet, making the observed stage **7.0 feet above flood stage**. The statement said minor flooding was occurring and minor flooding was forecast. Flood Warning KBMX.FL.W.0031 remained in effect until further notice.
+
+**Forecast, not observation:** The NWS expected the river to rise to near **44.2 feet** by Saturday morning; the statement’s encoded crest time is 2020-02-22T06:00:00Z. Its impact statement says residential flooding begins in portions of North Montgomery at 45 feet and that evacuations would likely be needed around 50 feet or higher. Those are conditional impact levels, not reported conditions at individual homes. The statement gives no time when the river will fall below flood stage, and it does not establish the river’s exact level at 10 a.m. CST or water depth at any property.
+
+People near the river should stay away from flooded lowlands, never drive through floodwater, follow local officials’ instructions and monitor subsequent NWS updates. **Sources:** NWS Birmingham Flood Statement issued 2020-02-21T14:37:00Z; NWS river forecast issued 2020-02-21T14:17:00Z. For the observation-history check, earlier NWS Birmingham Flood Statements were issued 2020-02-21T02:09:00Z and 2020-02-20T14:38:00Z.

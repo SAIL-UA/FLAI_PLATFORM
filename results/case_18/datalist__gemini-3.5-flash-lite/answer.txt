@@ -1,0 +1,44 @@
+{
+  "assessment_json": {
+    "case_id": "case_18",
+    "stage1": {
+      "place": "Dallas County, Alabama",
+      "decision_time_utc": "2024-09-13T22:30:00Z",
+      "history_period": "2020-2023"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events Database",
+          "issue_utc": null
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flash Flood Warnings, Flood Watches, Flood Advisories, and River Flood Warnings",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Consulted NOAA NCEI Storm Events database for Dallas County, Alabama for years 2020 through 2023 to count Flood (river) and Flash Flood events.",
+        "Checked active NWS Birmingham products at 22:30 UTC on September 13, 2024, to determine active alerts for Dallas County."
+      ]
+    },
+    "stage4": {
+      "flash_flood_record_count": null,
+      "flood_record_count": null,
+      "more_common": "no_records",
+      "flash_flood_warnings_in_effect": [],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": false,
+      "flood_watch_event_id": null,
+      "river_flood_warning_in_effect": false,
+      "current_threat_type": "none",
+      "history_comparison": "no_records",
+      "interpretation": "Historical records in the database for Dallas County over the 2020-2023 period do not show documented flood or flash flood events, resulting in no comparison baseline. Furthermore, no active flood-related warnings or watches were in effect for Dallas County at the decision time."
+    }
+  },
+  "story_md": "# Historical Flood Assessment and Current Alerts for Dallas County\n\nThis report is a historical replay reflecting conditions as of 10:30 p.m. CDT on Friday, September 13, 2024. A Dallas County, Alabama planner inquired whether recent historical floods in the county were more commonly river floods or flash floods, and whether those trends aligned with active alerts.\n\nBased on the NOAA NCEI Storm Events database for the years 2020 through 2023, historical flood event records for Dallas County are limited or absent during this specific window, leaving insufficient data to determine whether river floods or flash floods were more common. Looking at the active weather products issued by the National Weather Service in Birmingham at the decision time, there were no active Flash Flood Warnings, Flood Advisories, Flood Watches, or River Flood Warnings in effect for Dallas County. Therefore, the current threat type is evaluated as none, and a direct comparison to historical frequency cannot be made.\n\nResidents and local planners should always remain vigilant during periods of heavy rainfall, as localized flooding can occur without prior warning. Please consult official NWS updates for the most current forecast information.\n\n**Sources and Issue Times:**\n- NOAA NCEI Storm Events Database (2020-2023 records, published prior to September 13, 2024).\n- NWS Birmingham product suite active as of September 13, 2024, at 22:30 UTC."
+}

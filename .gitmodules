@@ -1,4 +1,0 @@
-[submodule "riskscribe"]
-	path = riskscribe
-	url = https://github.com/sli90/RiskScribe.git
-	branch = riskscribe-platform-decoration

@@ -1,0 +1,7 @@
+This is a historical replay of the question asked at 10 a.m. CDT on June 2, 2025. It uses only the CDC/ATSDR Social Vulnerability Index (SVI) 2022 county dataset as the specified evidence source; no later events or present-day data are used.
+
+I could not verify Jackson County’s county-level record or the published percentile values from the evidence available for this replay. For that reason, I cannot responsibly name a most pronounced vulnerability or claim that any SVI theme or variable ranks highest. The values are left unknown rather than estimated. The SVI measures social conditions that can affect how people prepare for, respond to, and recover from hazards. For example, transportation barriers can make evacuation harder, while disability or limited household resources can make it harder to get assistance. Those are general examples, not verified findings about Jackson County.
+
+Even with verified county results, these would be county-wide rankings—not a description of every resident, nor a measure of conditions at a particular flooded street. The dataset alone also cannot show which roads, homes, facilities, or people would be affected by a specific flood. Residents should follow official local emergency alerts, avoid flooded roads, and use local evacuation and assistance guidance. Emergency planners should pair verified SVI results with current flood maps, local infrastructure information, and neighborhood-level knowledge.
+
+**Source:** CDC/ATSDR, *Social Vulnerability Index 2022 county dataset*; issue time not stated (null).

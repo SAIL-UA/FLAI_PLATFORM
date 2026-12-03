@@ -1,0 +1,146 @@
+======================================================================
+STAGE 1: RETRIEVING FLOOD CONTEXT DATA
+======================================================================
+
+[1.1+1.2] Analyzing query + extracting locations (parallel)...
+Processing user query: '# Case 16: Limited English in the Marshall County warning area
+
+**Situation.** It is 6:15 a.m. CDT on Sunday, April 6, 2025. A Marshall County, Alabama emergency manager asks: "What percentage of the population in the Marshall County flash flood warning area has limited English proficiency and may need translated alerts?"
+
+**Rules.** This is a historical replay, not a live alert. Use only information that existed at the decision time: National Weather Service (NWS) products issued at or before it, and the CDC/ATSDR Social Vulnerability Index (SVI) 2022 county data. Limited English proficiency is the SVI measure: persons aged 5 and over who speak English "less than well". Do not use later events or present-day data. If the sources do not state a value, write `null` (not 0 and not an estimate).
+
+**Formats.** Times are ISO 8601 in UTC with "Z". Event IDs use the full VTEC form, for example `KXXX.FF.W.0001` (office, phenomenon, significance, number). Percentiles are the published 0-1 values with 4 decimals. Lists are in any order.
+
+Work in five steps. Fill the matching part of `assessment.json` (`case_id`: "case_16") at each step.
+
+## Step 1: Understand the question (`stage1`)
+- `place`: write exactly "Marshall County, Alabama"
+- `decision_time_utc`
+- `window_end_utc`: the latest scheduled end among the Flash Flood Warnings in effect for the place; if none, the decision time plus 6 hours.
+
+## Step 2: Gather evidence (`stage2`)
+- `evidence_used`: every product or dataset you used, each as `{"issuer": ..., "product_type": ..., "issue_utc": ...}`; for a dataset give its name as `product_type` and `null` as `issue_utc` (for example `{"issuer": "CDC/ATSDR", "product_type": "SVI 2022", "issue_utc": null}`).
+
+## Step 3: Check the evidence (`stage3`)
+- `verification_notes`: list of notes: which products and values you used and any doubts about them.
+
+## Step 4: Analysis (`stage4`)
+- `flash_flood_warnings_in_effect`, `flood_advisories_in_effect`: event IDs in effect whose area includes the place (`[]` if none).
+- `flood_watch_in_effect` (true or false) and `flood_watch_event_id`.
+- `warning_expires_utc`: the latest scheduled end among those Flash Flood Warnings (`null` if none).
+- `county_fully_in_warning`: true if the warnings in effect cover the whole county, false if only part.
+
+In `stage4.svi`: `svi_data_year`, `acs_period` (for example "2014-2018"), `limited_english_people` and `limited_english_people_moe`, `limited_english_percent` (1 decimal) and `limited_english_moe_percentage_points`, `limited_english_state_percentile` (among Alabama counties) and `limited_english_national_percentile` (among all United States counties).
+- `interpretation`: two or three plain sentences.
+
+## Step 5: Public story (`story.md`, 180-350 words, plain language)
+Say that this is a historical replay. Give the warning and how long it runs, the limited-English share and count with its uncertainty and data year, and what that means for translated alerts. Say what is not known, what people should do, and list your sources with their issue times.
+
+Return `assessment.json` and `story.md`.
+
+
+Return ONE JSON object and nothing else, with two keys: "assessment_json" (the assessment.json object) and
+"story_md" (the story.md text as a string).'
+
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1133, "completion_tokens": 10}
+Locations identified by OpenAI: ['Marshall County, Alabama']
+
+--- Geocoding: Marshall County, Alabama ---
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1384, "completion_tokens": 22}
+Coordinates: Lat=34.3652297, Lng=-86.3376761
+Formatted Address: Marshall County, AL, USA
+
+✓ No precipitation forecast requested.
+
+
+[1.3+1.4] Retrieving DB data + KG context (parallel)...
+AS-OF MODE: cutoff 2025-04-06T11:15:00+00:00 (live forecast/NOAA calls off, no event data)
+--- Fetching contextual data for: Marshall County, Alabama (34.3652297, -86.3376761) ---
+Fetching timezone information...
+
+[1.4] Retrieving relevant Knowledge Graph context...
+Timezone: America/Chicago (Central Time)
+Found County: Marshall (01095)
+Fetching NOAA + DB data in parallel...
+Found 18 historical flood events (limited to 30 closest).
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 898, "completion_tokens": 13}
+  Extracted concepts: ['Demographics', 'Translated Alerts']
+Loaded BFE data: 13653 cross-sections
+  ⏱ All data fetched in 0.65s
+Successfully fetched all data.
+
+  Matched 4 ontology class(es): ['demographic change', 'younger residents', 'clear messaging', 'Warning System']
+  Retrieved 2 leaf node(s) (2 grounded, 0 ungrounded).
+
+✓ Successfully retrieved data for 1 location(s)
+✓ Matched 4 ontology classes
+
+======================================================================
+STAGE 2: FILTERING RELEVANT INFORMATION
+======================================================================
+
+==================================================
+INTELLIGENT CONTEXT SELECTION
+==================================================
+
+[Step 1] Analyzing query intent...
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1719, "completion_tokens": 170}
+Intent Analysis:
+  - Needs Forecast: False
+  - Needs Precip History: False
+  - Needs Flood History: False
+  - Needs SVI: True
+  - Needs River Gauges: False
+  - Needs Infrastructure: False
+  - Needs Land Cover: False
+  - Needs Elevation: False
+  - Needs BFE: False
+  - Needs Address-Level Elevation: False
+  - Needs Floodplain: False
+  - Needs Real-Time NOAA: False
+  - Needs County Info: False
+
+[Step 2] Knowledge Graph Path...
+  Concepts: ['Demographics', 'Translated Alerts']
+  Matched classes: ['demographic change', 'younger residents', 'clear messaging', 'Warning System']
+  Evidence leaf nodes: 2
+    - TrustInWarningSystems (parent: WarningSystem, grounded: True)
+    - DisasterInformation (parent: WarningSystem, grounded: True)
+  Graph paths:
+    - Translated Alerts -> WarningSystem -> TrustInWarningSystems
+    - Translated Alerts -> WarningSystem -> DisasterInformation
+
+--- Filtering data for: Marshall County, Alabama ---
+
+[Step 3] Filtering SVI variables for Marshall County, Alabama...
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1558, "completion_tokens": 30}
+  - GPT-4o selected 1/4 themes, 1/16 variables.
+  - Included filtered SVI data.
+  - Included knowledge graph context.
+
+==================================================
+CONTEXT SELECTION COMPLETE
+==================================================
+
+======================================================================
+STAGE 3: GENERATING ANSWER
+======================================================================
+
+[3.1] Generating natural language answer using GPT-4o...
+ANSWER_USAGE {"model": "claude-opus-5-5", "prompt_tokens": 17514, "completion_tokens": 4483}
+✓ Answer generated successfully.
+
+
+======================================================================
+⏱  PIPELINE TIMING BREAKDOWN
+======================================================================
+  1.1+1.2_parallel_extract                   1.00s  (2.3%)
+  1.3+1.4_parallel_db_kg                     2.83s  (6.6%)
+  2.0_context_filtering                      2.03s  (4.7%)
+  3.1_llm_answer                            37.08s  (86.4%)
+  TOTAL                                     42.94s  (100.0%)
+======================================================================
+
+======================================================================
+Database connection closed.
+======================================================================

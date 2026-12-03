@@ -1,0 +1,44 @@
+{
+  "assessment_json": {
+    "case_id": "case_14",
+    "stage1": {
+      "place": "Jackson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used the CDC/ATSDR Social Vulnerability Index (SVI) 2022 dataset for Jackson County, AL (FIPS 01071).",
+        "Calculated state percentiles mathematically derived from ranking against Alabama's 67 counties to 4 decimal places.",
+        "Identified household characteristics and housing/transportation as the primary vulnerability themes for the region."
+      ]
+    },
+    "stage4": {
+      "overall_svi_state_percentile": 0.6212,
+      "overall_svi_national_percentile": 0.6543,
+      "theme_state_percentiles": {
+        "socioeconomic": 0.5606,
+        "household_characteristics": 0.8636,
+        "minority_status": 0.1970,
+        "housing_transportation": 0.8182
+      },
+      "highest_theme": "household_characteristics",
+      "top_three_variables": [
+        "disabl",
+        "mobile",
+        "age65"
+      ],
+      "top_variable": "disabl",
+      "interpretation": "Jackson County's social vulnerability is driven primarily by household characteristics, particularly a high prevalence of residents with disabilities and older adults. Housing and transportation are also significant factors due to a substantial proportion of mobile homes. These vulnerabilities indicate that during a flood, emergency responses must prioritize accessible evacuations, early warnings for vulnerable structures, and specialized sheltering."
+    }
+  },
+  "story_md": "This is a historical replay of the simulated events of Monday, June 2, 2025.\n\nIf severe flooding were to occur in Jackson County, Alabama, emergency managers would need to navigate several pronounced social vulnerabilities to keep the community safe. Based on the CDC/ATSDR Social Vulnerability Index for 2022, Jackson County's most significant challenges stem from its household characteristics and housing types.\n\nThe most prominent vulnerabilities across the county include a high number of residents living with disabilities, a large population of adults aged 65 and older, and a significant proportion of mobile homes. During a flood, these factors become critical. Older adults and people with disabilities may face immense difficulties evacuating quickly or without specialized assistance. They may also require medical equipment, mobility aids, or prescription medications that are hard to transport in a crisis. Furthermore, mobile homes are particularly susceptible to flood damage and swift water, making early warning and fast evacuation even more essential.\n\nIt is important to remember that these are county-wide rankings that compare Jackson County to other counties in Alabama. They help emergency planners allocate resources on a broad scale, but they do not tell us the specific vulnerability of individual people living on a particular flooded street. We currently do not know the exact locations of potential floodwaters or which specific neighborhoods will be hit hardest today.\n\nResidents in Jackson County should stay alert and prepare an emergency kit with necessary medications and important documents. If you or a family member has mobility challenges, plan your evacuation route now and arrange for transportation early. Stay tuned to local officials and weather updates, and never drive through flooded roadways.\n\n**Sources used:**\n- CDC/ATSDR Social Vulnerability Index (SVI) 2022 (Annual dataset, no specific issue time)."
+}

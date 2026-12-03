@@ -1,0 +1,9 @@
+Tuscaloosa belongs to Timezone: America/Chicago (Central Time)
+
+This is a historical replay for 8:45 a.m. CDT on Sunday, April 6, 2025—not a live alert. At that time, the Quad was covered by Flood Watch KBMX.FA.A.0003, in effect through Monday evening, and Flood Advisories KBMX.FA.Y.0029 and KBMX.FA.Y.0025. The 8:27 a.m. CDT advisory said 2.5–3 inches of rain had fallen, with another 0.5–1 inch possible, and specifically included the University of Alabama Quad. No Flash Flood Warning was in effect: KBMX.FF.W.0009 had been cancelled at 8:27 a.m. CDT and replaced by an advisory.
+
+The available records do not include the HIFLD national shelter facility list. They therefore do not establish which listed shelters are within 5 km of the Quad, which is nearest, or any facility’s listed capacity or open status. The provided college and fire/EMS records are not confirmation that those places are shelters. No official product in the supplied evidence announces an open shelter, so the number of confirmed open shelters is unknown. A facility appearing on a list would not, by itself, mean it is open for this event.
+
+Check announcements from University and local emergency-management officials for current shelter locations and opening instructions before traveling. Follow official evacuation directions, monitor NWS updates, and do not drive through flooded roads; the advisory says to turn around rather than enter floodwater.
+
+Sources: NWS Birmingham Flood Watch KBMX.FA.A.0003, latest continuation issued 2025-04-06T09:22:00Z; Flood Advisory KBMX.FA.Y.0029, issued 2025-04-06T13:27:00Z; Flood Advisory KBMX.FA.Y.0025, issued 2025-04-06T10:33:00Z; cancellation/replacement statement for KBMX.FF.W.0009, issued 2025-04-06T13:27:00Z; NWS archive snapshot from the Iowa Environmental Mesonet. The HIFLD shelter list was not present in the supplied records.

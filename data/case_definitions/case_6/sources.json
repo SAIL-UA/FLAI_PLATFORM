@@ -1,0 +1,34 @@
+{
+ "cutoff_utc": "2024-05-09T14:30:00Z",
+ "required": [
+  {
+   "issuer": "NWS Huntsville",
+   "product_type": "FFW",
+   "issue_utc": "2024-05-09T14:03:00Z",
+   "product_id": "202405091403-KHUN-WGUS54-FFWHUN",
+   "why": "KHUN.FF.W.0004: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Huntsville",
+   "product_type": "FFS",
+   "issue_utc": "2024-05-09T06:10:00Z",
+   "product_id": "202405090610-KHUN-WGUS74-FFSHUN",
+   "why": "KHUN.FF.W.0002: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Huntsville",
+   "product_type": "FFS",
+   "issue_utc": "2024-05-09T06:53:00Z",
+   "product_id": "202405090653-KHUN-WGUS74-FFSHUN",
+   "why": "KHUN.FF.W.0002 ending product"
+  },
+  {
+   "issuer": "NWS Huntsville",
+   "product_type": "FFW",
+   "issue_utc": "2024-05-09T11:06:00Z",
+   "product_id": "202405091106-KHUN-WGUS54-FFWHUN",
+   "why": "KHUN.FF.W.0004 first issuance"
+  }
+ ],
+ "optional": []
+}

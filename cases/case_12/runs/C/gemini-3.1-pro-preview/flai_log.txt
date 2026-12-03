@@ -1,0 +1,145 @@
+======================================================================
+STAGE 1: RETRIEVING FLOOD CONTEXT DATA
+======================================================================
+
+[1.1+1.2] Analyzing query + extracting locations (parallel)...
+Processing user query: '# Case 12: Colbert County rainfall by month
+
+**Situation.** It is 10 a.m. CDT on Monday, March 10, 2025. A Colbert County, Alabama planner asks: "Using Colbert County's monthly average precipitation over 2020-2024, is this time of year typically one of the wetter periods that primes the Alabama River basin for river flooding?"
+
+**Rules.** This is a historical replay. Use only information that existed at the decision time: the NOAA NCEI county monthly precipitation totals (nClimGrid) for the full years 2020-2024, and the US Geological Survey Watershed Boundary Dataset. Rain is in inches with 2 decimals. Do not use later events or present-day data. If the sources do not state a value, write `null` (not 0 and not an estimate).
+
+**Formats.** Times are ISO 8601 in UTC with "Z"; dates are `YYYY-MM-DD`. Percentiles are the published 0-1 values with 4 decimals. Lists are in any order unless a field says otherwise.
+
+Work in five steps. Fill the matching part of `assessment.json` (`case_id`: "case_12") at each step.
+
+## Step 1: Understand the question (`stage1`)
+- `place`: write exactly "Colbert County, Alabama"
+- `decision_time_utc`
+- `month_asked`: the month "this time of year" means, lowercase English name.
+
+## Step 2: Gather evidence (`stage2`)
+- `evidence_used`: every product or dataset you used, each as `{"issuer": ..., "product_type": ..., "issue_utc": ...}`; for a dataset give its name as `product_type` and `null` as `issue_utc` (for example `{"issuer": "CDC/ATSDR", "product_type": "SVI 2022", "issue_utc": null}`).
+
+## Step 3: Check the evidence (`stage3`)
+- `verification_notes`: list of notes: which records or values you used and any doubts about them.
+
+## Step 4: Analysis (`stage4`)
+- `monthly_mean_in`: the 12 monthly means over 2020-2024, January first (2 decimals each).
+- `march_mean_in`, `mean_monthly_in` (the mean of the 12 monthly means), `march_rank_wettest` (1 = wettest month), `wettest_month` (lowercase name), `march_wetter_than_average` (true or false).
+- `county_river_basin`: the major river basin the county drains to: `alabama_river`, `tennessee_river`, `tombigbee_river`, `black_warrior_river`, `coosa_river`, `chattahoochee_river` or `other`.
+- `in_alabama_river_basin`: true or false.
+- `interpretation`: two or three plain sentences.
+
+## Step 5: Public story (`story.md`, 180-350 words, plain language)
+Say that this is a historical replay. Give how March compares with the other months, which river basin the county drains to and what that means for the question. Say what is not known, what people should do, and list your sources with their issue times.
+
+Return `assessment.json` and `story.md`.
+
+
+Return ONE JSON object and nothing else, with two keys: "assessment_json" (the assessment.json object) and
+"story_md" (the story.md text as a string).'
+
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1056, "completion_tokens": 11}
+Locations identified by OpenAI: ['Colbert County, Alabama']
+
+--- Geocoding: Colbert County, Alabama ---
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1307, "completion_tokens": 22}
+Coordinates: Lat=34.7117567, Lng=-87.89424509999999
+Formatted Address: Colbert County, AL, USA
+
+✓ No precipitation forecast requested.
+
+
+[1.3+1.4] Retrieving DB data + KG context (parallel)...
+AS-OF MODE: cutoff 2025-03-10T15:00:00+00:00 (live forecast/NOAA calls off, no event data)
+--- Fetching contextual data for: Colbert County, Alabama (34.7117567, -87.89424509999999) ---
+Fetching timezone information...
+
+[1.4] Retrieving relevant Knowledge Graph context...
+Timezone: America/Chicago (Central Time)
+Found County: Colbert (01033)
+Fetching NOAA + DB data in parallel...
+Found 30 historical flood events (limited to 30 closest).
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 821, "completion_tokens": 16}
+  Extracted concepts: ['Monthly precipitation analysis', 'River flooding risk assessment']
+Loaded BFE data: 13653 cross-sections
+  ⏱ All data fetched in 0.66s
+Successfully fetched all data.
+
+  Matched 4 ontology class(es): ['Flood Risk', 'riverine floodplain', 'LocalPrecipitationPatterns', 'watershed approach']
+  Warning: no leaf nodes matched via class filter, using top-3 ungrounded.
+  Retrieved 3 leaf node(s) (0 grounded, 3 ungrounded).
+
+✓ Successfully retrieved data for 1 location(s)
+✓ Matched 4 ontology classes
+
+======================================================================
+STAGE 2: FILTERING RELEVANT INFORMATION
+======================================================================
+
+==================================================
+INTELLIGENT CONTEXT SELECTION
+==================================================
+
+[Step 1] Analyzing query intent...
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1642, "completion_tokens": 170}
+Intent Analysis:
+  - Needs Forecast: False
+  - Needs Precip History: True
+  - Needs Flood History: False
+  - Needs SVI: False
+  - Needs River Gauges: False
+  - Needs Infrastructure: False
+  - Needs Land Cover: False
+  - Needs Elevation: False
+  - Needs BFE: False
+  - Needs Address-Level Elevation: False
+  - Needs Floodplain: False
+  - Needs Real-Time NOAA: False
+  - Needs County Info: True
+
+[Step 2] Knowledge Graph Path...
+  Concepts: ['Monthly precipitation analysis', 'River flooding risk assessment']
+  Matched classes: ['Flood Risk', 'riverine floodplain', 'LocalPrecipitationPatterns', 'watershed approach']
+  Evidence leaf nodes: 3
+    - FloodTiming (parent: FloodEvent, grounded: False)
+    - FloodTiming (parent: FloodEvent, grounded: False)
+    - LocalPrecipitationPatterns (parent: EnvironmentalContexts, grounded: False)
+  Graph paths:
+    -  -> FloodEvent -> FloodTiming
+    -  -> FloodEvent -> FloodTiming
+    -  -> EnvironmentalContexts -> LocalPrecipitationPatterns
+
+--- Filtering data for: Colbert County, Alabama ---
+  - Included county data.
+  - Included precipitation history.
+  - Included knowledge graph context.
+
+==================================================
+CONTEXT SELECTION COMPLETE
+==================================================
+
+======================================================================
+STAGE 3: GENERATING ANSWER
+======================================================================
+
+[3.1] Generating natural language answer using GPT-4o...
+ANSWER_USAGE {"model": "gemini-3.1-pro-preview", "prompt_tokens": 11580, "completion_tokens": 4328}
+✓ Answer generated successfully.
+
+
+======================================================================
+⏱  PIPELINE TIMING BREAKDOWN
+======================================================================
+  1.1+1.2_parallel_extract                   0.79s  (2.6%)
+  1.3+1.4_parallel_db_kg                     3.04s  (10.2%)
+  2.0_context_filtering                      1.08s  (3.6%)
+  3.1_llm_answer                            24.93s  (83.5%)
+  TOTAL                                     29.84s  (100.0%)
+======================================================================
+
+======================================================================
+Database connection closed.
+======================================================================
+Skipping map generation (API key issue or disabled).

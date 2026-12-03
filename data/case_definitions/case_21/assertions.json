@@ -1,0 +1,282 @@
+[
+ {
+  "id": "case_21:stage1.place",
+  "stage": 1,
+  "path": "stage1.place",
+  "expected": "Clarke County, Alabama",
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_21:stage1.decision_time_utc",
+  "stage": 1,
+  "path": "stage1.decision_time_utc",
+  "expected": "2020-02-17T18:00:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage1.window_end_utc",
+  "stage": 1,
+  "path": "stage1.window_end_utc",
+  "expected": "2020-02-20T18:00:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.coffeeville.gauge_id",
+  "stage": 4,
+  "path": "stage4.coffeeville.gauge_id",
+  "expected": "CLDA1",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.coffeeville.warning_event_id",
+  "stage": 4,
+  "path": "stage4.coffeeville.warning_event_id",
+  "expected": "KMOB.FL.W.0014",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.coffeeville.selected_product_issued_utc",
+  "stage": 4,
+  "path": "stage4.coffeeville.selected_product_issued_utc",
+  "expected": "2020-02-17T16:35:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.coffeeville.latest_stage_ft",
+  "stage": 4,
+  "path": "stage4.coffeeville.latest_stage_ft",
+  "expected": 42.9,
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_21:stage4.coffeeville.latest_observation_utc",
+  "stage": 4,
+  "path": "stage4.coffeeville.latest_observation_utc",
+  "expected": "2020-02-17T15:00:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.coffeeville.flood_stage_ft",
+  "stage": 4,
+  "path": "stage4.coffeeville.flood_stage_ft",
+  "expected": 29.0,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.coffeeville.above_flood_stage_ft",
+  "stage": 4,
+  "path": "stage4.coffeeville.above_flood_stage_ft",
+  "expected": 13.9,
+  "tolerance": 0.05,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.coffeeville.current_category",
+  "stage": 4,
+  "path": "stage4.coffeeville.current_category",
+  "expected": "moderate",
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_21:stage4.coffeeville.forecast_category",
+  "stage": 4,
+  "path": "stage4.coffeeville.forecast_category",
+  "expected": "moderate",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.coffeeville.forecast_crest_ft",
+  "stage": 4,
+  "path": "stage4.coffeeville.forecast_crest_ft",
+  "expected": 44.7,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.coffeeville.forecast_crest_time_encoded_utc",
+  "stage": 4,
+  "path": "stage4.coffeeville.forecast_crest_time_encoded_utc",
+  "expected": "2020-02-20T00:00:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.coffeeville.current_flood_warning",
+  "stage": 4,
+  "path": "stage4.coffeeville.current_flood_warning",
+  "expected": true,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.coffeeville.warning_end_utc",
+  "stage": 4,
+  "path": "stage4.coffeeville.warning_end_utc",
+  "expected": null,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.leroy.gauge_id",
+  "stage": 4,
+  "path": "stage4.leroy.gauge_id",
+  "expected": "LRYA1",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.leroy.warning_event_id",
+  "stage": 4,
+  "path": "stage4.leroy.warning_event_id",
+  "expected": "KMOB.FL.W.0015",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.leroy.selected_product_issued_utc",
+  "stage": 4,
+  "path": "stage4.leroy.selected_product_issued_utc",
+  "expected": "2020-02-17T16:35:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.leroy.latest_stage_ft",
+  "stage": 4,
+  "path": "stage4.leroy.latest_stage_ft",
+  "expected": 30.9,
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_21:stage4.leroy.latest_observation_utc",
+  "stage": 4,
+  "path": "stage4.leroy.latest_observation_utc",
+  "expected": "2020-02-17T16:00:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.leroy.flood_stage_ft",
+  "stage": 4,
+  "path": "stage4.leroy.flood_stage_ft",
+  "expected": 24.0,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.leroy.above_flood_stage_ft",
+  "stage": 4,
+  "path": "stage4.leroy.above_flood_stage_ft",
+  "expected": 6.9,
+  "tolerance": 0.05,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.leroy.current_category",
+  "stage": 4,
+  "path": "stage4.leroy.current_category",
+  "expected": "moderate",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.leroy.forecast_category",
+  "stage": 4,
+  "path": "stage4.leroy.forecast_category",
+  "expected": "moderate",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.leroy.forecast_crest_ft",
+  "stage": 4,
+  "path": "stage4.leroy.forecast_crest_ft",
+  "expected": 31.5,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.leroy.forecast_crest_time_encoded_utc",
+  "stage": 4,
+  "path": "stage4.leroy.forecast_crest_time_encoded_utc",
+  "expected": "2020-02-20T00:00:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.leroy.current_flood_warning",
+  "stage": 4,
+  "path": "stage4.leroy.current_flood_warning",
+  "expected": true,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.leroy.warning_end_utc",
+  "stage": 4,
+  "path": "stage4.leroy.warning_end_utc",
+  "expected": null,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.inundation_extent_in_products",
+  "stage": 4,
+  "path": "stage4.inundation_extent_in_products",
+  "expected": false,
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_21:stage4.hospitals_in_county_count",
+  "stage": 4,
+  "path": "stage4.hospitals_in_county_count",
+  "expected": 3,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.hospitals_inside_warning_areas",
+  "stage": 4,
+  "path": "stage4.hospitals_inside_warning_areas",
+  "expected": 0,
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_21:stage4.shelters_in_county_count",
+  "stage": 4,
+  "path": "stage4.shelters_in_county_count",
+  "expected": 9,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.shelters_inside_warning_areas",
+  "stage": 4,
+  "path": "stage4.shelters_inside_warning_areas",
+  "expected": 1,
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_21:stage4.hospitals_at_risk_stated",
+  "stage": 4,
+  "path": "stage4.hospitals_at_risk_stated",
+  "expected": false,
+  "tolerance": 0,
+  "critical": true
+ }
+]

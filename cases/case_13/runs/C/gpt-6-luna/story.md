@@ -1,0 +1,9 @@
+Alabama belongs to Timezone: America/Chicago (Central Time). This historical replay uses the decision time of 2025-06-02 10:00 CDT (2025-06-02T15:00:00Z) and asks whether Alabama counties with higher minority populations had more reported Flood and Flash Flood events beginning in 2020-2024.
+
+The available evidence does not let us answer yes or no for the state. The supplied SVI record reports Dallas County's Racial & Ethnic Minority Status percentile rank as 0.9242 among Alabama counties. That means the county ranks above about 92.42% of Alabama counties on this measure; it does not mean that 92.42% of Dallas County residents are minorities. The supplied event history contains one event in the requested period: a Flash Flood dated 2021-03-16, listed for Dallas County. Its warning-zone label says “WILCOX CO.,” a geographic detail that should be checked. A 2025-05-10 event is outside the counting period and is excluded.
+
+We cannot calculate statewide event totals, a Spearman correlation, statistical significance, or the counties with the four highest counts without county-level SVI percentiles and complete 2020-2024 event records for all counties. So the relationship's direction and strength are unknown. Reported event counts are not the same as flood risk: counts alone do not measure local flood probability, severity, exposure, or vulnerability, and records may not capture every impact.
+
+For planning, do not interpret this incomplete comparison as evidence that any county is safe or more endangered. Use local flood plans and official alerts for decisions, and seek a complete, consistently county-assigned dataset before drawing statewide conclusions.
+
+Sources: CDC/ATSDR, SVI 2022 (issue time not provided; issue_utc null); NOAA NCEI, Storm Events Database (issue time not provided; issue_utc null).

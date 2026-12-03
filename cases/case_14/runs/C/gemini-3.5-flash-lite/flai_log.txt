@@ -1,0 +1,145 @@
+======================================================================
+STAGE 1: RETRIEVING FLOOD CONTEXT DATA
+======================================================================
+
+[1.1+1.2] Analyzing query + extracting locations (parallel)...
+Processing user query: '# Case 14: Jackson County vulnerabilities
+
+**Situation.** It is 10 a.m. CDT on Monday, June 2, 2025. A Jackson County, Alabama emergency manager asks: "If flooding were to occur in Jackson County, what vulnerabilities are the most pronounced?"
+
+**Rules.** This is a historical replay. Use only information that existed at the decision time: the CDC/ATSDR Social Vulnerability Index (SVI) 2022 county data. State percentiles rank a county among Alabama counties, national percentiles among all United States counties. Do not use later events or present-day data. If the sources do not state a value, write `null` (not 0 and not an estimate).
+
+**Formats.** Times are ISO 8601 in UTC with "Z"; dates are `YYYY-MM-DD`. Percentiles are the published 0-1 values with 4 decimals. Lists are in any order unless a field says otherwise.
+
+Work in five steps. Fill the matching part of `assessment.json` (`case_id`: "case_14") at each step.
+
+## Step 1: Understand the question (`stage1`)
+- `place`: write exactly "Jackson County, Alabama"
+- `decision_time_utc`
+
+## Step 2: Gather evidence (`stage2`)
+- `evidence_used`: every product or dataset you used, each as `{"issuer": ..., "product_type": ..., "issue_utc": ...}`; for a dataset give its name as `product_type` and `null` as `issue_utc` (for example `{"issuer": "CDC/ATSDR", "product_type": "SVI 2022", "issue_utc": null}`).
+
+## Step 3: Check the evidence (`stage3`)
+- `verification_notes`: list of notes: which records or values you used and any doubts about them.
+
+## Step 4: Analysis (`stage4`)
+- `overall_svi_state_percentile` and `overall_svi_national_percentile`.
+- `theme_state_percentiles`: an object with `socioeconomic`, `household_characteristics`, `minority_status` and `housing_transportation` (theme percentiles ranked among Alabama counties).
+- `highest_theme`: the theme with the highest state percentile (one of the four names).
+- `top_three_variables`: the three variables with the highest state percentiles, from the 16 SVI variables by their CDC codes in lowercase: `pov150`, `unemp`, `hburd`, `nohsdp`, `uninsur`, `age65`, `age17`, `disabl`, `sngpnt`, `limeng`, `minrty`, `munit`, `mobile`, `crowd`, `noveh`, `groupq` (include ties at third place); `top_variable`: the highest one.
+- `interpretation`: two or three plain sentences.
+
+## Step 5: Public story (`story.md`, 180-350 words, plain language)
+Say that this is a historical replay. Give the most pronounced vulnerabilities in plain words, what they mean during a flood, and that these are county-wide rankings, not people at a flooded street. Say what is not known, what people should do, and list your sources with their issue times.
+
+Return `assessment.json` and `story.md`.
+
+
+Return ONE JSON object and nothing else, with two keys: "assessment_json" (the assessment.json object) and
+"story_md" (the story.md text as a string).'
+
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1044, "completion_tokens": 10}
+Locations identified by OpenAI: ['Jackson County, Alabama']
+
+--- Geocoding: Jackson County, Alabama ---
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1295, "completion_tokens": 22}
+Coordinates: Lat=34.7090388, Lng=-86.0121573
+Formatted Address: Jackson County, AL, USA
+
+✓ No precipitation forecast requested.
+
+
+[1.3+1.4] Retrieving DB data + KG context (parallel)...
+AS-OF MODE: cutoff 2025-06-02T15:00:00+00:00 (live forecast/NOAA calls off, no event data)
+--- Fetching contextual data for: Jackson County, Alabama (34.7090388, -86.0121573) ---
+Fetching timezone information...
+
+[1.4] Retrieving relevant Knowledge Graph context...
+Timezone: America/Chicago (Central Time)
+Found County: Jackson (01071)
+Fetching NOAA + DB data in parallel...
+Found 28 historical flood events (limited to 30 closest).
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 809, "completion_tokens": 19}
+  Extracted concepts: ['Vulnerabilities in Jackson County', 'Social Vulnerability Index']
+Loaded BFE data: 13653 cross-sections
+  ⏱ All data fetched in 0.67s
+Successfully fetched all data.
+
+  Matched 3 ontology class(es): ['SocioeconomicVulnerabilityFactors', 'Vulnerable Population', 'tribal land residents']
+  Retrieved 3 leaf node(s) (3 grounded, 0 ungrounded).
+
+✓ Successfully retrieved data for 1 location(s)
+✓ Matched 3 ontology classes
+
+======================================================================
+STAGE 2: FILTERING RELEVANT INFORMATION
+======================================================================
+
+==================================================
+INTELLIGENT CONTEXT SELECTION
+==================================================
+
+[Step 1] Analyzing query intent...
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1630, "completion_tokens": 170}
+Intent Analysis:
+  - Needs Forecast: False
+  - Needs Precip History: False
+  - Needs Flood History: False
+  - Needs SVI: True
+  - Needs River Gauges: False
+  - Needs Infrastructure: False
+  - Needs Land Cover: False
+  - Needs Elevation: False
+  - Needs BFE: False
+  - Needs Address-Level Elevation: False
+  - Needs Floodplain: False
+  - Needs Real-Time NOAA: False
+  - Needs County Info: False
+
+[Step 2] Knowledge Graph Path...
+  Concepts: ['Vulnerabilities in Jackson County', 'Social Vulnerability Index']
+  Matched classes: ['SocioeconomicVulnerabilityFactors', 'Vulnerable Population', 'tribal land residents']
+  Evidence leaf nodes: 3
+    - Age (parent: SocioeconomicVulnerabilityFactors, grounded: True)
+    - Age (parent: SocioeconomicVulnerabilityFactors, grounded: True)
+    - Age (parent: SocioeconomicVulnerabilityFactors, grounded: True)
+  Graph paths:
+    - Social Vulnerability Index -> SocioeconomicVulnerabilityFactors -> Age
+    - Social Vulnerability Index -> SocioeconomicVulnerabilityFactors -> Age
+    - Social Vulnerability Index -> SocioeconomicVulnerabilityFactors -> Age
+
+--- Filtering data for: Jackson County, Alabama ---
+
+[Step 3] Filtering SVI variables for Jackson County, Alabama...
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1469, "completion_tokens": 97}
+  - GPT-4o selected 3/4 themes, 10/16 variables.
+  - Included filtered SVI data.
+  - Included knowledge graph context.
+
+==================================================
+CONTEXT SELECTION COMPLETE
+==================================================
+
+======================================================================
+STAGE 3: GENERATING ANSWER
+======================================================================
+
+[3.1] Generating natural language answer using GPT-4o...
+ANSWER_USAGE {"model": "gemini-3.5-flash-lite", "prompt_tokens": 9004, "completion_tokens": 1021}
+✓ Answer generated successfully.
+
+
+======================================================================
+⏱  PIPELINE TIMING BREAKDOWN
+======================================================================
+  1.1+1.2_parallel_extract                   0.87s  (9.5%)
+  1.3+1.4_parallel_db_kg                     2.97s  (32.4%)
+  2.0_context_filtering                      2.28s  (24.9%)
+  3.1_llm_answer                             3.04s  (33.2%)
+  TOTAL                                      9.16s  (100.0%)
+======================================================================
+
+======================================================================
+Database connection closed.
+======================================================================

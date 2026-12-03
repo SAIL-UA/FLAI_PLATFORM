@@ -1,7 +1,0 @@
-**Historical briefing — 10 a.m. CST Wednesday, March 6, 2019.** Yes, the Tombigbee River is still flooding at Demopolis Lock and Dam in Marengo County. It crested at 6:30 a.m. CST Saturday, March 2, but this Wednesday’s 8:15 a.m. reading was **75.8 feet**, still **7.8 feet above** the 68-foot flood stage. In its 9:25 a.m. CST statement, NWS Birmingham reported minor flooding and forecast minor flooding as the river continues to fall.
-
-The preceding statement, issued at 7:45 p.m. CST Tuesday, gave a 7:15 p.m. reading of 77.0 feet. The river fell **1.2 feet in 13 hours**, averaging 0.092 foot per hour. That rate describes the overnight change, not how fast the river will fall from here.
-
-NWS forecasts the river will drop below flood stage Sunday morning, March 10; its encoded target is **9 a.m. CDT**, 94 hours from this briefing. The Flood Warning is scheduled to last until **9 p.m. CDT Sunday** unless cancelled. Neither time guarantees safe access.
-
-At 77 feet, NWS expects flooding of numerous riverside cabins and trailers and considerable flooding of lowlands. The gauge is now 1.2 feet below that level, but it measures river stage, not water depth at a cabin. The statement does not say which cabins are still flooded or which roads are closed. Check with local officials before returning, follow NWS updates, and do not walk or drive through floodwater.

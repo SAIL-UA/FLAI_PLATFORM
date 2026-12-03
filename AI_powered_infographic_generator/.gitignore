@@ -1,7 +1,0 @@
-.env
-file_structure.py
-codebase.py
-processed_queries/
-
-__pycache__/
-assistant_test.py

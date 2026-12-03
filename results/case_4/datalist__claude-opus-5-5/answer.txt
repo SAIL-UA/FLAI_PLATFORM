@@ -1,0 +1,62 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_4",
+    "stage1": {
+      "place": "Selma, Dallas County, Alabama",
+      "decision_time_utc": "2020-03-06T11:00Z",
+      "window_end_utc": "2020-03-10T11:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "The text of the NWS products was not supplied for this replay. No Flood Warning, Flood Statement or HML forecast for the Alabama River at Selma issued at or before 2020-03-06T11:00Z could be read, so no product is listed as used.",
+        "Because no product was read, none can be classed as current, replaced or about another gauge. Every product-derived field is null rather than estimated.",
+        "SELA1 is the standard NWS location identifier for the Alabama River at Selma. It has not been confirmed against a product text in this replay.",
+        "Later information, such as the actual crest or NCEI Storm Events reports filed after the decision time, was deliberately not used.",
+        "NWS river products do not state FEMA Base Flood Elevations, counts of houses at risk, or evacuation routes. The questions about Vaughan Regional Medical Center and bus staging cannot be answered from NWS products alone."
+      ],
+      "gauge_id": "SELA1",
+      "warning_event_id": null,
+      "selected_product_issued_utc": null,
+      "bulletin_age_minutes": null,
+      "observed_age_minutes": null,
+      "gauge_zero_datum": null
+    },
+    "stage4": {
+      "latest_stage_ft": null,
+      "latest_observation_utc": null,
+      "prior_stage_ft": null,
+      "prior_observation_utc": null,
+      "observed_change_ft": null,
+      "observation_interval_hours": null,
+      "average_observed_change_ft_per_hour": null,
+      "flood_stage_ft": null,
+      "above_flood_stage_ft": null,
+      "current_category": null,
+      "forecast_category": null,
+      "forecast_crest_ft": null,
+      "forecast_timing": null,
+      "forecast_crest_time_encoded_utc": null,
+      "actual_crest_time_utc": null,
+      "forecast_above_flood_stage_ft": null,
+      "forecast_minus_observed_ft": null,
+      "forecast_revision_ft": null,
+      "additional_rises_possible": null,
+      "current_flood_warning": null,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": [],
+      "moderate_flood_stage_ft": null,
+      "major_flood_stage_ft": null,
+      "gauge_water_surface_elevation_ft": null,
+      "houses_at_risk_count": null,
+      "vaughan_above_bfe": null,
+      "safe_shelter_route": null,
+      "interpretation": "The NWS product texts for the Alabama River at Selma were not available in this replay. This assessment therefore cannot state the observed stage, the forecast crest, or whether a Flood Warning was in effect at 5 a.m. CST on March 6, 2020. NWS products also do not state FEMA Base Flood Elevations, house counts or evacuation routes. The hospital and bus-staging questions need FEMA flood maps and local emergency management, not river bulletins."
+    }
+  },
+  "story_md": "# Alabama River at Selma: historical replay, Friday March 6, 2020\n\n**This is a historical replay, not a live alert.** It looks at what could be said at 5 a.m. CST (11:00 UTC) on Friday, March 6, 2020, for Selma, Dallas County, Alabama. The questions are about the Alabama River at Selma (NWS gauge SELA1).\n\n**Observed river level:** Not available in this replay. The National Weather Service bulletins that report the gauge reading could not be read. We will not guess a number.\n\n**Forecast:** Also not available here. We cannot say whether the river was forecast to rise or fall, how high it would crest, or when.\n\n**Houses near the Edmund Pettus Bridge:** NWS flood statements usually list the river levels at which specific streets or low areas start to flood. Without those statements, we cannot say whether the houses near the bridge will be reached. We also cannot say how many houses are at risk.\n\n**Vaughan Regional Medical Center:** River bulletins do not give FEMA Base Flood Elevations. Answering this needs the FEMA flood map for the hospital site, which this replay did not have.\n\n**Bus staging and routes:** River bulletins do not name safe staging areas or routes. This must come from Dallas County Emergency Management.\n\n**What is not known:** the current stage, the forecast crest and its timing, whether a Flood Warning was in effect, the impact stages, and the hospital's flood elevation.\n\n**What to do:** Check the latest NWS Birmingham Flood Warning or Flood Statement for the Alabama River at Selma. Follow instructions from local officials. Never drive or walk into floodwater. If you live in a low-lying area near the river, be ready to leave early.\n\n**Sources:** No NWS products could be read for this replay, so none are cited. The products needed are the NWS Birmingham Flood Warnings and Statements and the river forecasts (HML) issued at or before 2020-03-06T11:00Z."
+}
+```

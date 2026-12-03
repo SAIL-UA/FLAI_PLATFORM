@@ -1,0 +1,42 @@
+{
+  "assessment_json": {
+    "case_id": "case_19",
+    "stage1": {
+      "place": "Montgomery, Montgomery County, Alabama",
+      "decision_time_utc": "2020-02-21T16:00:00Z",
+      "window_end_utc": "2020-02-24T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS product text or river-forecast record was supplied. The listed datasets cannot be checked for the latest observation, a preceding observation, a forecast, or a warning."
+      ],
+      "gauge_id": null,
+      "warning_event_id": null,
+      "selected_product_issued_utc": null,
+      "bulletin_age_minutes": null,
+      "observed_age_minutes": null
+    },
+    "stage4": {
+      "latest_stage_ft": null,
+      "latest_observation_utc": null,
+      "prior_stage_ft": null,
+      "prior_observation_utc": null,
+      "observed_change_ft": null,
+      "flood_stage_ft": null,
+      "above_flood_stage_ft": null,
+      "current_category": null,
+      "forecast_category": null,
+      "forecast_crest_ft": null,
+      "forecast_crest_time_encoded_utc": null,
+      "fall_below_flood_stage_encoded_utc": null,
+      "current_flood_warning": null,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": null,
+      "interpretation": "The supplied material identifies possible data sources but contains no observation or NWS product issued by the decision time. The river level, flood category, forecast, and warning status therefore cannot be verified."
+    }
+  },
+  "story_md": "## Alabama River at Montgomery — historical replay\n\nThis is a historical replay for 10 a.m. CST on Friday, February 21, 2020, not a live river alert. The material provided describes where NWS products and river forecasts may be held, but does not include their contents. Consequently, the latest observed water level at Montgomery and the time of that observation are **not known from the available evidence**. The applicable flood stage and flood category also cannot be verified. No forecast crest can be reported; a forecast crest would be a future prediction, not a measurement of the river at 10 a.m.\n\nThe available material does not establish whether a flood warning was in effect, whether the river was rising or falling, or when flooding might end. An unverified value should not be treated as zero or used to make a safety decision.\n\nPeople near the river should stay out of floodwater, avoid flooded roads, and follow instructions from local emergency officials. Anyone making a decision about access, travel, or property should obtain the NWS river observation, forecast, and any flood-warning bulletin that had been issued by the stated decision time before describing historical conditions. For an actual present-day safety decision, consult current official alerts instead of this replay.\n\n**Sources and issue times:** None. No NWS product text or forecast issuance was supplied for review, so there are no verified issue times to list."
+}

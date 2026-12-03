@@ -1,0 +1,7 @@
+This is a **historical replay**, not a live alert check. The question concerns Tuscaloosa, Tuscaloosa County, Alabama, at **8:45 a.m. CDT on Sunday, April 6, 2025 (13:45 UTC)**.
+
+The materials available for this replay do not contain the actual NWS alert products issued by that time. They only describe datasets that may be available. As a result, I cannot responsibly confirm whether Tuscaloosa was under a Flash Flood Warning, Flood Advisory, or Flood Watch. I also cannot identify a governing alert or say when one would have ended. The rainfall amounts and whether any stated rain was observed, radar-estimated, or forecast are not available here.
+
+That does not establish that there was no alert. People should check current official NWS alerts and local emergency-management instructions. If flooding is occurring, move to higher ground when needed, and do not walk or drive through floodwater; turn around and choose another route. The record provided does not verify local shelter availability, safe routes, road closures, rescue activity, or flood impacts.
+
+**Sources reviewed:** No dated NWS products or dataset records were supplied, so no alert source with an issue time could be listed or verified. The prompt’s source inventory identifies collections of NWS products and other datasets but does not provide their records. This replay therefore cannot give a verified historical alert status.

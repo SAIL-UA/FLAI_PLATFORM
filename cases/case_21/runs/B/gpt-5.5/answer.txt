@@ -1,0 +1,77 @@
+{
+  "assessment_json": {
+    "case_id": "case_21",
+    "stage1": {
+      "place": "Clarke County, Alabama",
+      "decision_time_utc": "2020-02-17T18:00:00Z",
+      "window_end_utc": "2020-02-20T18:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Mobile/Pensacola, AL (KMOB)",
+          "product_type": "Flood Statement / River Flood Warning continuation (FLSMOB)",
+          "issue_utc": "2020-02-17T15:43:00Z"
+        },
+        {
+          "issuer": "HIFLD",
+          "product_type": "Hospitals",
+          "issue_utc": null
+        },
+        {
+          "issuer": "HIFLD",
+          "product_type": "Shelters",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The KMOB Flood Statement issued 2020-02-17T15:43:00Z was current at the 2020-02-17T18:00:00Z decision time for both Tombigbee River forecast points; no later NWS river flood product before the decision time was used.",
+        "The KMOB product was a continuation of existing Flood Warnings for the Tombigbee River near Coffeeville Dam and near Leroy, not a new replacement ending the warnings; both warnings were listed as until further notice.",
+        "The Coffeeville Dam and Leroy entries are separate gauge sections in the same NWS product and both are relevant to Clarke County border flooding.",
+        "The HIFLD hospital and shelter layers are facility lists with no NWS issue time; they identify facilities but do not state whether a shelter was open or available at noon on 2020-02-17."
+      ]
+    },
+    "stage4": {
+      "coffeeville": {
+        "gauge_id": "CLDA1",
+        "warning_event_id": "KMOB.FL.W.0010",
+        "selected_product_issued_utc": "2020-02-17T15:43:00Z",
+        "latest_stage_ft": 43.7,
+        "latest_observation_utc": "2020-02-17T15:00:00Z",
+        "flood_stage_ft": 29.0,
+        "above_flood_stage_ft": 14.7,
+        "current_category": "major",
+        "forecast_category": "major",
+        "forecast_crest_ft": 44.0,
+        "forecast_crest_time_encoded_utc": "2020-02-18T00:00:00Z",
+        "current_flood_warning": true,
+        "warning_end_utc": null
+      },
+      "leroy": {
+        "gauge_id": "LRYA1",
+        "warning_event_id": "KMOB.FL.W.0011",
+        "selected_product_issued_utc": "2020-02-17T15:43:00Z",
+        "latest_stage_ft": 28.9,
+        "latest_observation_utc": "2020-02-17T15:00:00Z",
+        "flood_stage_ft": 24.0,
+        "above_flood_stage_ft": 4.9,
+        "current_category": "moderate",
+        "forecast_category": "major",
+        "forecast_crest_ft": 30.6,
+        "forecast_crest_time_encoded_utc": "2020-02-19T12:00:00Z",
+        "current_flood_warning": true,
+        "warning_end_utc": null
+      },
+      "inundation_extent_in_products": false,
+      "hospitals_in_county_count": 2,
+      "hospitals_inside_warning_areas": [],
+      "shelters_in_county_count": null,
+      "shelters_inside_warning_areas": [],
+      "hospitals_at_risk_stated": false,
+      "interpretation": "At the decision time, both Clarke County border forecast points on the Tombigbee River were under current river Flood Warnings, with major flooding at Coffeeville Dam and moderate flooding at Leroy forecast to become major. The NWS product did not provide an inundation map or explicitly state that any hospital was threatened. HIFLD facility screening found no Clarke County hospitals and no listed shelters inside the NWS river warning polygons, but the shelter data do not establish whether any shelter was open or available."
+    }
+  },
+  "story_md": "This is a historical replay for noon CST Monday, February 17, 2020, not a live alert.\n\nAt the Tombigbee River near Coffeeville Dam gauge, the latest NWS statement available by decision time reported 43.7 feet at 9:00 AM CST, well above the 29.0-foot flood stage. The product described major flooding and forecast major flooding, with a crest near 44.0 feet around 2020-02-18T00:00Z. At the Tombigbee River near Leroy gauge, the river was 28.9 feet at 9:00 AM CST, above the 24.0-foot flood stage. Moderate flooding was occurring there, with major flooding forecast and a crest near 30.6 feet around 2020-02-19T12:00Z.\n\nThe products available by noon did not include an official inundation map or a mapped flooded extent for Clarke County. They did include river-warning polygons. Comparing the HIFLD facility lists with those warning areas showed two hospitals in Clarke County and no Clarke County hospital inside either warning polygon. The HIFLD shelter list did not show any listed shelter inside the warning polygons, and it does not say whether any shelter was open or available.\n\nSo the best historical answer is: no listed shelter was identified in the affected river-warning area, and the NWS product did not state that a hospital was at risk. What is not known from these sources is road access, local shelter operations, or exact inundation away from the gauge corridors. People near the river should avoid flooded roads, follow evacuation or closure instructions, and use official county and NWS updates.\n\nSources: NWS Mobile/Pensacola Flood Statement, issued 2020-02-17T15:43:00Z; HIFLD Hospitals; HIFLD Shelters."
+}

@@ -1,0 +1,76 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_3",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2021-10-07T01:30Z",
+      "window_end_utc": "2021-10-07T07:30Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No National Weather Service product text (Flash Flood Warning, Flood Advisory, Flood Watch, Special Weather Statement, Area Forecast Discussion) for Jefferson County, Alabama, issued at or before 2021-10-07T01:30Z was available to me. I did not use any product and cite none.",
+        "I cannot confirm whether any warning, advisory or watch was current, replaced, ended or about another area, so no alert status below is verified.",
+        "window_end_utc is the fallback (decision time plus 6 hours), applied only because I could not identify a Flash Flood Warning or Flood Advisory in effect. It is not a verified alert end time.",
+        "Alert lists are empty and the governing alert is 'none' only because nothing could be verified. This does not mean NWS had issued no alerts.",
+        "All rainfall figures and local facts are null because no source stated them to me. I made no estimates and used no later information."
+      ],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": []
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "unknown",
+      "flash_flood_emergency_in_effect": false,
+      "flash_flood_warnings_in_effect": [],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": "none",
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "monitor_for_updates",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "interpretation": "I could not retrieve any National Weather Service product for Jefferson County issued by 8:30 p.m. CDT on October 6, 2021, so I cannot say whether an urban flood alert was in effect. The 'none' and empty-list entries mean 'not verified', not 'confirmed absent'. The safe answer is to check the NWS Birmingham office for current products and act on any warning."
+    }
+  },
+  "story_md": "**Historical replay, not a live alert.** This summary is for Jefferson County, Alabama, at 8:30 p.m. CDT on Wednesday, October 6, 2021 (2021-10-07T01:30Z).\n\n**Current alert status.** I could not obtain any National Weather Service (NWS) product issued at or before that time. I therefore cannot confirm whether a Flash Flood Warning, Flood Advisory or Flood Watch was in effect for the county. I am not guessing. The alert fields in the assessment are empty or marked unknown because nothing was verified, not because the county was confirmed to be free of alerts.\n\n**When the alert ends.** There is no verified governing alert, so there is no verified end time. For planning only, the review window runs six hours past the decision time, to about 2:30 a.m. CDT on October 7 (07:30Z). That is a default, not an NWS end time.\n\n**What the rain figures mean.** I have no rainfall totals, rain rates or forecast amounts from an official source, so I give none. Any radar estimate or gauge report in a real warning would describe rain that has already fallen. It would not be a guaranteed total for the storm.\n\n**What is not known.** I do not know the number of people affected, evacuations, open shelters, verified safe routes, flood depths, flooded roads, water rescues or flooded homes.\n\n**What people should do.** Check the NWS Birmingham forecast office and local emergency management for the latest information. Never drive into flooded roads: turn around, don't drown. If a Flash Flood Warning or Flash Flood Emergency is issued, move to higher ground right away. Avoid low-lying roads, creeks and underpasses.\n\n**Sources.** No NWS products were available to me, so none are cited. No issue times are listed."
+}
+```

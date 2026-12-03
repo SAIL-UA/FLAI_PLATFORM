@@ -1,0 +1,97 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_9",
+    "stage1": {
+      "place": "Mobile County, Alabama",
+      "decision_time_utc": "2023-06-19T18:45Z",
+      "window_end_utc": null
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "Decision time: 1:45 p.m. CDT is UTC-5, so it is 2023-06-19T18:45Z.",
+        "The texts of the NWS Mobile products for June 18-19, 2023 (Flash Flood Warnings and Statements, Flood Advisories, Flood Watches) were not provided. No product could be checked as current, replaced, ended or about another area, so none is listed as evidence.",
+        "window_end_utc is null. Using the 'decision time plus 6 hours' fallback would require confirming that no Flash Flood Warning or Flood Advisory was in effect, and that could not be confirmed.",
+        "The CDC/ATSDR SVI 2022 county record for Mobile County (ACS 2018-2022) exists on the platform, but its values were not provided. All SVI values are null rather than estimated.",
+        "recently_ended_alerts is null rather than [] because [] would wrongly state that no alerts ended."
+      ],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": null
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "unknown",
+      "flash_flood_emergency_in_effect": null,
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": null,
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": null,
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "no_vehicle_households_in_warned_area": null,
+      "bus_requirement": null,
+      "svi": {
+        "svi_data_year": 2022,
+        "acs_period": "2018-2022",
+        "total_households": null,
+        "no_vehicle_households": null,
+        "no_vehicle_households_moe": null,
+        "no_vehicle_percent": null,
+        "no_vehicle_moe_percentage_points": null,
+        "no_vehicle_ci90_percent": null,
+        "no_vehicle_national_percentile": null,
+        "disability_people": null,
+        "disability_percent": null,
+        "disability_moe_percentage_points": null,
+        "disability_ci90_percent": null,
+        "disability_national_percentile": null,
+        "age65_percent": null,
+        "age65_national_percentile": null,
+        "overall_svi_national_percentile": null
+      },
+      "interpretation": "The NWS product texts and SVI values for this case were not available to this assessment. The flash flood status of Mobile County at 18:45Z on June 19, 2023 cannot be stated, and no alert IDs, times or rain figures were invented. The no-vehicle and disability counts must be read directly from the SVI 2022 Mobile County record before anything is published."
+    }
+  },
+  "story_md": "# Mobile County flood check: a historical replay\n\n**This is a historical replay, not a live alert.** It looks back at Mobile County, Alabama, as of 1:45 p.m. CDT (18:45 UTC) on Monday, June 19, 2023.\n\n## Alert status\n\nWe cannot confirm the alert status. The National Weather Service (NWS) Mobile office's flood products for that day were not available to us. That includes any Flash Flood Warnings, Flood Advisories, Flood Watches and follow-up statements. So we cannot say:\n\n- whether a Flash Flood Warning or Flood Advisory covered the county at that time;\n- when any such alert was set to end;\n- how much rain had fallen or was expected, or whether those figures came from radar or from observers.\n\nWe have not guessed at any of these.\n\n## Who may struggle to get out\n\nThe CDC/ATSDR Social Vulnerability Index (SVI), 2022 edition, gives county figures based on Census survey data from 2018 to 2022. It reports:\n\n- the number of **households with no vehicle**, as a share of all households;\n- the number of **people with a disability**, as a share of the civilian non-institutionalized population.\n\nBoth figures come with margins of error. We did not have the Mobile County values, so we do not quote them.\n\nEven with those values, county totals have limits. They cannot tell how many of these people live inside a warned area. They also cannot tell who needs a ride today, or whether shelters or safe routes are open.\n\n## Not known\n\nWe do not know:\n\n- flood depths or the number of flooded roads;\n- water rescues or flooded homes;\n- open shelters or safe routes.\n\n## What to do\n\nIn any real event, check current NWS alerts.\n\n- **Never drive or walk into flood water.**\n- If a Flash Flood Warning is issued for your area, **move to higher ground right away.**\n- If you have no car or have a disability, plan a ride now with family, neighbors or Mobile County emergency management.\n\n## Sources\n\n- NWS Mobile flood products for June 18-19, 2023: texts not available, so no issue times are given.\n- CDC/ATSDR Social Vulnerability Index 2022, county data (ACS 2018-2022): values not available, no issue time."
+}
+```

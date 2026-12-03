@@ -1,0 +1,39 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_18",
+    "stage1": {
+      "place": "Dallas County, Alabama",
+      "decision_time_utc": "2024-09-14T03:30:00Z",
+      "history_period": "2020-2023"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No datasets or NWS products were accessed for this replay. The values below are null because the sources were not checked, not because the counts or alerts are zero.",
+        "Storm Events records for Dallas County, 2020-2023, were not retrieved, so flash flood and river flood counts are unknown.",
+        "NWS Birmingham office products (Flash Flood Warnings, Flood Watches, Flood Advisories, Flood Warnings) in effect at 2024-09-14T03:30:00Z were not retrieved, so the alert status is unknown.",
+        "River forecasts and gauge data for Dallas County were not retrieved, so the river Flood Warning status is unknown.",
+        "Time conversion: 10:30 p.m. CDT on 2024-09-13 is 03:30 UTC on 2024-09-14 (CDT is UTC-5).",
+        "Nothing issued after the decision time was used."
+      ]
+    },
+    "stage4": {
+      "flash_flood_record_count": null,
+      "flood_record_count": null,
+      "more_common": null,
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "river_flood_warning_in_effect": null,
+      "current_threat_type": null,
+      "history_comparison": null,
+      "interpretation": "The question cannot be answered from the evidence available in this replay, so no history or alert values are reported. The planner should query the NOAA Storm Events records for Dallas County, 2020-2023, and the NWS Birmingham products in effect at 2024-09-14T03:30:00Z before comparing history with current conditions. Until then, all counts and alert statuses remain unknown."
+    }
+  },
+  "story_md": "# Dallas County, Alabama: Flood History and Tonight's Alerts\n\nThis is a historical replay for 10:30 p.m. CDT on Friday, September 13, 2024 (03:30 UTC on September 14, 2024). It is not a live alert, and it uses only information that existed at that time.\n\n**What the records show:** I did not retrieve the NOAA Storm Events records for Dallas County for 2020 to 2023. So I cannot say whether river floods or flash floods were more common here. The counts are unknown, not zero.\n\n**What the alerts show:** I also did not retrieve the National Weather Service products in effect at that time. I cannot confirm whether a Flash Flood Warning, Flood Watch, Flood Advisory or river Flood Warning covered Dallas County. Anyone relying on this should check the Birmingham office products directly.\n\n**What people should do tonight:** Keep a phone able to receive Wireless Emergency Alerts. Check weather.gov or your county emergency management office for current warnings. Never drive through water over a road. Turn around, don't drown. If water is rising near you, especially near creeks and low crossings, move to higher ground. Do not walk into floodwater. Keep medicines and important papers ready to carry.\n\n**What is not known:** The flood history for 2020 to 2023, which alerts were active at the decision time, and the river stages for Dallas County gauges are all unknown from this review.\n\n**Sources:** No sources were accessed for this replay. The sources that would be needed are the NOAA NCEI Storm Events database (2020-2023), the NWS Birmingham office text products in effect at 2024-09-14T03:30:00Z, and the NWS river forecasts for Dallas County gauges. Their issue times were not retrieved, so none are listed."
+}
+```

@@ -1,0 +1,39 @@
+{
+ "case_id": "case_19",
+ "stage1": {
+  "place": "Montgomery, Montgomery County, Alabama",
+  "decision_time_utc": "2020-02-21T16:00:00Z",
+  "window_end_utc": "2020-02-24T16:00:00Z"
+ },
+ "stage3": {
+  "gauge_id": "MGMA1",
+  "warning_event_id": "KBMX.FL.W.0031",
+  "selected_product_issued_utc": "2020-02-21T14:37:00Z",
+  "bulletin_age_minutes": 83,
+  "observed_age_minutes": 120
+ },
+ "stage4": {
+  "latest_stage_ft": 42.0,
+  "latest_observation_utc": "2020-02-21T14:00:00Z",
+  "prior_stage_ft": 40.7,
+  "prior_observation_utc": "2020-02-21T01:00:00Z",
+  "observed_change_ft": 1.3,
+  "flood_stage_ft": 35.0,
+  "above_flood_stage_ft": 7.0,
+  "current_category": "minor",
+  "forecast_category": "minor",
+  "forecast_crest_ft": 44.2,
+  "forecast_crest_time_encoded_utc": "2020-02-22T06:00:00Z",
+  "fall_below_flood_stage_encoded_utc": null,
+  "current_flood_warning": true,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [
+   45.0
+  ]
+ },
+ "provenance": {
+  "latest": "202002211437-KBMX-WGUS84-FLSBMX",
+  "prior": "202002210209-KBMX-WGUS84-FLSBMX",
+  "event": "KBMX.FL.W.0031 (Feb 7-27 2020)"
+ }
+}

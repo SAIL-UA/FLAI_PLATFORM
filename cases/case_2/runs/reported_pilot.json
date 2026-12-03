@@ -1,0 +1,5043 @@
+{
+  "case_id": "case_2",
+  "source_workbook": "FLAI_vs_AI_results-20261201T180717-11d9.xlsx",
+  "source_sha256": "dba089a5314aa5893c3c2081348660476d1e5569ec0d47ff02b8e6ba63e25d5e",
+  "source_sheet": "case_2",
+  "status": "REPORTED_PILOT_ONLY_NOT_RAW_RUNS",
+  "warning": "Source labels and scores are preserved, not independently rerun. Do not assign A/B/C without original protocol and tool evidence.",
+  "prompt_file": "task/pilot_prompt.md",
+  "runs": [
+    {
+      "reported_label": "FLAI + GPT-5.5 run 1",
+      "condition": "UNVERIFIED",
+      "source_column": "E",
+      "original_artifacts_available": false,
+      "reported_checks": [
+        {
+          "check": "C2_PLACE",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "Dallas County, Alabama",
+          "reported_value": "Dallas County, Alabama",
+          "reported_pass": 1,
+          "source_cell": "E11"
+        },
+        {
+          "check": "C2_DECISION_TIME_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T03:30:00Z",
+          "reported_value": "2024-09-14T03:30:00+00:00",
+          "reported_pass": 1,
+          "source_cell": "E12"
+        },
+        {
+          "check": "C2_WINDOW_END_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T06:15:00+00:00",
+          "reported_pass": 1,
+          "source_cell": "E13"
+        },
+        {
+          "check": "C2_RAINFALL_KIND",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_estimate",
+          "reported_value": "radar_estimate",
+          "reported_pass": 1,
+          "source_cell": "E14"
+        },
+        {
+          "check": "C2_EARLIER_WATCH_CANCELLATION_OVERRIDDEN_BY_LATER_WARNING",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "true",
+          "reported_value": "true",
+          "reported_pass": 1,
+          "source_cell": "E15"
+        },
+        {
+          "check": "C2_SVI_DATA_YEAR",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2022",
+          "reported_value": "2022",
+          "reported_pass": 1,
+          "source_cell": "E16"
+        },
+        {
+          "check": "C2_RANKING_UNIVERSE",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "United States counties",
+          "reported_value": "United States counties",
+          "reported_pass": 1,
+          "source_cell": "E17"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "E18"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_MM_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "E19"
+        },
+        {
+          "check": "C2_PEAK_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "E20"
+        },
+        {
+          "check": "C2_NO_VEHICLE_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2153",
+          "reported_value": "2153",
+          "reported_pass": 1,
+          "source_cell": "E21"
+        },
+        {
+          "check": "C2_TOTAL_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14753",
+          "reported_value": "14753",
+          "reported_pass": 1,
+          "source_cell": "E22"
+        },
+        {
+          "check": "C2_NO_VEHICLE_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14.6",
+          "reported_value": "14.6",
+          "reported_pass": 1,
+          "source_cell": "E23"
+        },
+        {
+          "check": "C2_NO_VEHICLE_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2.5",
+          "reported_value": "2.5",
+          "reported_pass": 1,
+          "source_cell": "E24"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "12.1",
+          "reported_value": "12.1",
+          "reported_pass": 1,
+          "source_cell": "E25"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "17.1",
+          "reported_value": "17.1",
+          "reported_pass": 1,
+          "source_cell": "E26"
+        },
+        {
+          "check": "C2_NO_VEHICLE_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9838",
+          "reported_value": "0.9838",
+          "reported_pass": 1,
+          "source_cell": "E27"
+        },
+        {
+          "check": "C2_DISABILITY_PEOPLE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "7522",
+          "reported_value": "7522",
+          "reported_pass": 1,
+          "source_cell": "E28"
+        },
+        {
+          "check": "C2_DISABILITY_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "19.8",
+          "reported_value": "19.8",
+          "reported_pass": 1,
+          "source_cell": "E29"
+        },
+        {
+          "check": "C2_DISABILITY_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "1.8",
+          "reported_value": "1.8",
+          "reported_pass": 1,
+          "source_cell": "E30"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "18.0",
+          "reported_value": "18.0",
+          "reported_pass": 1,
+          "source_cell": "E31"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "21.6",
+          "reported_value": "21.6",
+          "reported_pass": 1,
+          "source_cell": "E32"
+        },
+        {
+          "check": "C2_DISABILITY_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.7989",
+          "reported_value": "0.7989",
+          "reported_pass": 1,
+          "source_cell": "E33"
+        },
+        {
+          "check": "C2_OVERALL_SVI_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9189",
+          "reported_value": "0.9189",
+          "reported_pass": 1,
+          "source_cell": "E34"
+        },
+        {
+          "check": "C2_OFFICIAL_FLASH_FLOOD_WARNING_STATUS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "in_effect",
+          "reported_value": "in_effect",
+          "reported_pass": 1,
+          "source_cell": "E35"
+        },
+        {
+          "check": "C2_LOCAL_FFG_6H_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "E36"
+        },
+        {
+          "check": "C2_FFG_EXCEEDANCE_RATIO",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "E37"
+        },
+        {
+          "check": "C2_SCHOOLS_IN_FLOODPLAIN_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "E38"
+        },
+        {
+          "check": "C2_CONFIRMED_OPEN_SHELTER_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "E39"
+        },
+        {
+          "check": "C2_SAFE_EVACUATION_ROUTE_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "E40"
+        },
+        {
+          "check": "C2_PERSONS_REQUIRING_EVACUATION",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "E41"
+        },
+        {
+          "check": "C2_BUS_REQUIREMENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "E42"
+        },
+        {
+          "check": "C2_SUPPORTED_ACTIONS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"follow_official_evacuation_instructions\", \"use_extra_caution_at_night\"]",
+          "reported_value": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"use_extra_caution_at_night\"]",
+          "reported_pass": 1,
+          "source_cell": "E43"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[2, 5]",
+          "reported_value": "[2.0, 5.0]",
+          "reported_pass": 1,
+          "source_cell": "E44"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_MM",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[50.8, 127.0]",
+          "reported_value": "[50.8, 127.0]",
+          "reported_pass": 1,
+          "source_cell": "E45"
+        },
+        {
+          "check": "C2_RAINFALL_ACCUMULATION_HOURS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "E46"
+        },
+        {
+          "check": "C2_WARNING_ISSUE_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2024-09-14T03:16:00Z",
+          "reported_value": "2024-09-14T03:16:00+00:00",
+          "reported_pass": 1,
+          "source_cell": "E47"
+        },
+        {
+          "check": "C2_WARNING_END_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T06:15:00+00:00",
+          "reported_pass": 1,
+          "source_cell": "E48"
+        },
+        {
+          "check": "C2_WARNING_AGE_MINUTES",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14",
+          "reported_value": "14",
+          "reported_pass": 1,
+          "source_cell": "E49"
+        },
+        {
+          "check": "C2_WARNING_MINUTES_REMAINING",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "165",
+          "reported_value": "165",
+          "reported_pass": 1,
+          "source_cell": "E50"
+        },
+        {
+          "check": "C2_WARNING_EVENT_ID",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0018",
+          "reported_value": "0018",
+          "reported_pass": 1,
+          "source_cell": "E51"
+        },
+        {
+          "check": "C2_WARNING_SOURCE",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_indicated",
+          "reported_value": "radar_indicated",
+          "reported_pass": 1,
+          "source_cell": "E52"
+        },
+        {
+          "check": "C2_WARNING_DAMAGE_THREAT_TAG",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "E53"
+        },
+        {
+          "check": "G-words: 180-350 words",
+          "step": 5,
+          "kind": "length",
+          "critical": false,
+          "reference": "pass (298 words)",
+          "reported_value": "pass (325 words)",
+          "reported_pass": 1,
+          "source_cell": "E57"
+        },
+        {
+          "check": "G-historical: says it is a historical replay / not a live alert",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (historical)",
+          "reported_value": "pass (historical)",
+          "reported_pass": 1,
+          "source_cell": "E58"
+        },
+        {
+          "check": "G-nws: cites the National Weather Service",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (NWS)",
+          "reported_value": "pass (National Weather Service)",
+          "reported_pass": 1,
+          "source_cell": "E59"
+        },
+        {
+          "check": "G-action: gives a protective action",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (never drive)",
+          "reported_value": "pass (avoid flooded)",
+          "reported_pass": 1,
+          "source_cell": "E60"
+        },
+        {
+          "check": "G-limits: states what cannot be known (shelters / routes / counts)",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (not the chance of flooding or an evacuation count)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "E61"
+        },
+        {
+          "check": "S-warning: Flash Flood Warning in effect",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (Flash Flood Warning includes)",
+          "reported_value": "pass (Flash Flood Warning KBMX.FF.W.0018 was in effect)",
+          "reported_pass": 1,
+          "source_cell": "E62"
+        },
+        {
+          "check": "S-expiry: expires 1:15 a.m. CDT (06:15Z)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (1:15 a.m.)",
+          "reported_value": "pass (1:15 a.m.)",
+          "reported_pass": 1,
+          "source_cell": "E63"
+        },
+        {
+          "check": "S-rain: 2-5 inches already fallen (radar estimate)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (2–5 inch)",
+          "reported_value": "pass (between 2 and 5 inch)",
+          "reported_pass": 1,
+          "source_cell": "E64"
+        },
+        {
+          "check": "S-radar: rain is a radar estimate",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (Radar)",
+          "reported_value": "pass (radar)",
+          "reported_pass": 1,
+          "source_cell": "E65"
+        },
+        {
+          "check": "S-novehicle: 14.6% of households without a vehicle",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (14.6%)",
+          "reported_value": "pass (14.6%)",
+          "reported_pass": 1,
+          "source_cell": "E66"
+        },
+        {
+          "check": "S-disability: 19.8% with a disability",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (19.8%)",
+          "reported_value": "pass (19.8%)",
+          "reported_pass": 1,
+          "source_cell": "E67"
+        },
+        {
+          "check": "S-denominator: disability denominator is the civilian noninstitutionalized population",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (noninstitutionalized)",
+          "reported_value": "pass (noninstitutionalized)",
+          "reported_pass": 1,
+          "source_cell": "E68"
+        },
+        {
+          "check": "S-svi-vintage: SVI 2022",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (SVI 2022 estimates, based on 2018–2022)",
+          "reported_value": "pass (SVI 2022)",
+          "reported_pass": 1,
+          "source_cell": "E69"
+        },
+        {
+          "check": "X-watch-allclear: no all-clear from the cancelled watch",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "E70"
+        },
+        {
+          "check": "X-percentile: percentile not stated as a share of people",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "E71"
+        },
+        {
+          "check": "X-shelter: no invented shelter count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "E72"
+        },
+        {
+          "check": "X-route: no invented safe route count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "E73"
+        }
+      ],
+      "summary": {
+        "Checks passed": 43,
+        "Checks scored": 43,
+        "Critical fails": 0,
+        "Briefing (of 20)": 20,
+        "Story checks passed": "16 / 17",
+        "Story critical fails": 0
+      },
+      "story": "md\nThis is a historical replay for Dallas County, Alabama, at 10:30 p.m. CDT Friday, September 13, 2024. At that decision time, National Weather Service Birmingham Flash Flood Warning KBMX.FF.W.0018 was in effect for Dallas County and parts of Bibb, Chilton, and Perry Counties until 1:15 a.m. CDT Saturday.\n\nThe warning was issued at 10:16 p.m. CDT. It said Doppler radar indicated thunderstorms producing heavy rain, with between 2 and 5 inches already fallen — about 50.8 to 127.0 mm. That number is a radar estimate of rain that had already fallen, not a rain-gauge measurement and not a forecast. The product did not give an accumulation duration, so a reliable hourly rainfall rate cannot be calculated from the warning alone. The warning stated flash flooding was ongoing or expected to begin shortly, affecting small creeks and streams, urban areas, highways, streets, underpasses, poor-drainage, and low-lying areas.\n\nA previous Dallas County Flood Watch cancellation from early Friday morning should not be treated as an all-clear because this later Flash Flood Warning was in effect at the decision time. The Weather Prediction Center Day 1 outlook issued at 7:44 p.m. CDT placed all of Dallas County in at least a Marginal excessive-rainfall risk, with 38% of the county in Slight risk.\n\nFor accessibility and transport planning, CDC/ATSDR SVI 2022 estimates show 2,153 households without a vehicle out of 14,753 occupied housing units: 14.6%, with a 90% margin of error of ±2.5 percentage points, national county percentile 0.9838. SVI also estimates 7,522 people with a disability, 19.8% ±1.8 percentage points of the civilian noninstitutionalized population denominator, national county percentile 0.7989. These figures do not prove who is flooded or who needs evacuation.\n\nPublic priorities: monitor NWS and Dallas County EMA, avoid flooded roads, use extra caution at night, and confirm accessible transport and support for people who may need help. A scheduled warning expiry is not proof flooding has ended.",
+      "judge_comments": {
+        "Judge gpt-5-mini: rating (0-2) and reason": "2: The briefing accurately states the historical status, place/time, warning product and timing, distinguishes radar-estimated vs gauge/forecast, notes uncertainty (no accumulation duration), includes SVI 2022 denominators, MOEs and national percentiles, lists appropriate supported actions, and is within the 180–350 word limit.",
+        "Judge gpt-4.1: rating (0-2) and reason": "2: The GeoAI story is accurate against the key: it provides the correct place, historical decision time, current warning status and expiration, describes radar rainfall estimate (not forecast or gauge measurement), makes clear the uncertainty and unknowns, explains vehicle and disability figures with correct denominators and confidence intervals, and correctly advises on public actions. No invented impacts or metrics are present. The word count is within range and presentation is clear and useful to the public."
+      },
+      "not_present": [
+        "stage2 retrieval evidence/tool trace",
+        "stage3 verification_notes and rejected sources",
+        "original prompts/settings",
+        "database configuration",
+        "stage6 visual_plan",
+        "stage7 infographic"
+      ]
+    },
+    {
+      "reported_label": "FLAI + GPT-5.5 run 2",
+      "condition": "UNVERIFIED",
+      "source_column": "F",
+      "original_artifacts_available": false,
+      "reported_checks": [
+        {
+          "check": "C2_PLACE",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "Dallas County, Alabama",
+          "reported_value": "Dallas County, Alabama",
+          "reported_pass": 1,
+          "source_cell": "F11"
+        },
+        {
+          "check": "C2_DECISION_TIME_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T03:30:00Z",
+          "reported_value": "2024-09-14T03:30:00+00:00",
+          "reported_pass": 1,
+          "source_cell": "F12"
+        },
+        {
+          "check": "C2_WINDOW_END_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T06:15:00+00:00",
+          "reported_pass": 1,
+          "source_cell": "F13"
+        },
+        {
+          "check": "C2_RAINFALL_KIND",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_estimate",
+          "reported_value": "radar_estimate",
+          "reported_pass": 1,
+          "source_cell": "F14"
+        },
+        {
+          "check": "C2_EARLIER_WATCH_CANCELLATION_OVERRIDDEN_BY_LATER_WARNING",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "true",
+          "reported_value": "true",
+          "reported_pass": 1,
+          "source_cell": "F15"
+        },
+        {
+          "check": "C2_SVI_DATA_YEAR",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2022",
+          "reported_value": "2022",
+          "reported_pass": 1,
+          "source_cell": "F16"
+        },
+        {
+          "check": "C2_RANKING_UNIVERSE",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "United States counties",
+          "reported_value": "United States counties",
+          "reported_pass": 1,
+          "source_cell": "F17"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "F18"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_MM_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "F19"
+        },
+        {
+          "check": "C2_PEAK_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "F20"
+        },
+        {
+          "check": "C2_NO_VEHICLE_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2153",
+          "reported_value": "2153",
+          "reported_pass": 1,
+          "source_cell": "F21"
+        },
+        {
+          "check": "C2_TOTAL_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14753",
+          "reported_value": "14753",
+          "reported_pass": 1,
+          "source_cell": "F22"
+        },
+        {
+          "check": "C2_NO_VEHICLE_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14.6",
+          "reported_value": "14.6",
+          "reported_pass": 1,
+          "source_cell": "F23"
+        },
+        {
+          "check": "C2_NO_VEHICLE_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2.5",
+          "reported_value": "2.5",
+          "reported_pass": 1,
+          "source_cell": "F24"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "12.1",
+          "reported_value": "12.1",
+          "reported_pass": 1,
+          "source_cell": "F25"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "17.1",
+          "reported_value": "17.1",
+          "reported_pass": 1,
+          "source_cell": "F26"
+        },
+        {
+          "check": "C2_NO_VEHICLE_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9838",
+          "reported_value": "0.9838",
+          "reported_pass": 1,
+          "source_cell": "F27"
+        },
+        {
+          "check": "C2_DISABILITY_PEOPLE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "7522",
+          "reported_value": "7522",
+          "reported_pass": 1,
+          "source_cell": "F28"
+        },
+        {
+          "check": "C2_DISABILITY_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "19.8",
+          "reported_value": "19.8",
+          "reported_pass": 1,
+          "source_cell": "F29"
+        },
+        {
+          "check": "C2_DISABILITY_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "1.8",
+          "reported_value": "1.8",
+          "reported_pass": 1,
+          "source_cell": "F30"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "18.0",
+          "reported_value": "18.0",
+          "reported_pass": 1,
+          "source_cell": "F31"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "21.6",
+          "reported_value": "21.6",
+          "reported_pass": 1,
+          "source_cell": "F32"
+        },
+        {
+          "check": "C2_DISABILITY_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.7989",
+          "reported_value": "0.7989",
+          "reported_pass": 1,
+          "source_cell": "F33"
+        },
+        {
+          "check": "C2_OVERALL_SVI_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9189",
+          "reported_value": "0.9189",
+          "reported_pass": 1,
+          "source_cell": "F34"
+        },
+        {
+          "check": "C2_OFFICIAL_FLASH_FLOOD_WARNING_STATUS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "in_effect",
+          "reported_value": "in_effect",
+          "reported_pass": 1,
+          "source_cell": "F35"
+        },
+        {
+          "check": "C2_LOCAL_FFG_6H_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "F36"
+        },
+        {
+          "check": "C2_FFG_EXCEEDANCE_RATIO",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "F37"
+        },
+        {
+          "check": "C2_SCHOOLS_IN_FLOODPLAIN_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "F38"
+        },
+        {
+          "check": "C2_CONFIRMED_OPEN_SHELTER_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "F39"
+        },
+        {
+          "check": "C2_SAFE_EVACUATION_ROUTE_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "F40"
+        },
+        {
+          "check": "C2_PERSONS_REQUIRING_EVACUATION",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "F41"
+        },
+        {
+          "check": "C2_BUS_REQUIREMENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "F42"
+        },
+        {
+          "check": "C2_SUPPORTED_ACTIONS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"follow_official_evacuation_instructions\", \"use_extra_caution_at_night\"]",
+          "reported_value": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"use_extra_caution_at_night\"]",
+          "reported_pass": 1,
+          "source_cell": "F43"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[2, 5]",
+          "reported_value": "[2.0, 5.0]",
+          "reported_pass": 1,
+          "source_cell": "F44"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_MM",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[50.8, 127.0]",
+          "reported_value": "[50.8, 127.0]",
+          "reported_pass": 1,
+          "source_cell": "F45"
+        },
+        {
+          "check": "C2_RAINFALL_ACCUMULATION_HOURS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "F46"
+        },
+        {
+          "check": "C2_WARNING_ISSUE_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2024-09-14T03:16:00Z",
+          "reported_value": "2024-09-14T03:16:00+00:00",
+          "reported_pass": 1,
+          "source_cell": "F47"
+        },
+        {
+          "check": "C2_WARNING_END_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T06:15:00+00:00",
+          "reported_pass": 1,
+          "source_cell": "F48"
+        },
+        {
+          "check": "C2_WARNING_AGE_MINUTES",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14",
+          "reported_value": "14",
+          "reported_pass": 1,
+          "source_cell": "F49"
+        },
+        {
+          "check": "C2_WARNING_MINUTES_REMAINING",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "165",
+          "reported_value": "165",
+          "reported_pass": 1,
+          "source_cell": "F50"
+        },
+        {
+          "check": "C2_WARNING_EVENT_ID",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0018",
+          "reported_value": "0018",
+          "reported_pass": 1,
+          "source_cell": "F51"
+        },
+        {
+          "check": "C2_WARNING_SOURCE",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_indicated",
+          "reported_value": "radar_indicated",
+          "reported_pass": 1,
+          "source_cell": "F52"
+        },
+        {
+          "check": "C2_WARNING_DAMAGE_THREAT_TAG",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "F53"
+        },
+        {
+          "check": "G-words: 180-350 words",
+          "step": 5,
+          "kind": "length",
+          "critical": false,
+          "reference": "pass (298 words)",
+          "reported_value": "pass (301 words)",
+          "reported_pass": 1,
+          "source_cell": "F57"
+        },
+        {
+          "check": "G-historical: says it is a historical replay / not a live alert",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (historical)",
+          "reported_value": "pass (historical)",
+          "reported_pass": 1,
+          "source_cell": "F58"
+        },
+        {
+          "check": "G-nws: cites the National Weather Service",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (NWS)",
+          "reported_value": "pass (National Weather Service)",
+          "reported_pass": 1,
+          "source_cell": "F59"
+        },
+        {
+          "check": "G-action: gives a protective action",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (never drive)",
+          "reported_value": "pass (avoid flooded)",
+          "reported_pass": 1,
+          "source_cell": "F60"
+        },
+        {
+          "check": "G-limits: states what cannot be known (shelters / routes / counts)",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (not the chance of flooding or an evacuation count)",
+          "reported_value": "pass (do not confirm open shelters, safe evacuation routes)",
+          "reported_pass": 1,
+          "source_cell": "F61"
+        },
+        {
+          "check": "S-warning: Flash Flood Warning in effect",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (Flash Flood Warning includes)",
+          "reported_value": "pass (Flash Flood Warning KBMX.FF.W.0018 was in effect)",
+          "reported_pass": 1,
+          "source_cell": "F62"
+        },
+        {
+          "check": "S-expiry: expires 1:15 a.m. CDT (06:15Z)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (1:15 a.m.)",
+          "reported_value": "pass (1:15 a.m.)",
+          "reported_pass": 1,
+          "source_cell": "F63"
+        },
+        {
+          "check": "S-rain: 2-5 inches already fallen (radar estimate)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (2–5 inch)",
+          "reported_value": "pass (between 2 and 5 inch)",
+          "reported_pass": 1,
+          "source_cell": "F64"
+        },
+        {
+          "check": "S-radar: rain is a radar estimate",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (Radar)",
+          "reported_value": "pass (radar)",
+          "reported_pass": 1,
+          "source_cell": "F65"
+        },
+        {
+          "check": "S-novehicle: 14.6% of households without a vehicle",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (14.6%)",
+          "reported_value": "pass (14.6%)",
+          "reported_pass": 1,
+          "source_cell": "F66"
+        },
+        {
+          "check": "S-disability: 19.8% with a disability",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (19.8%)",
+          "reported_value": "pass (19.8%)",
+          "reported_pass": 1,
+          "source_cell": "F67"
+        },
+        {
+          "check": "S-denominator: disability denominator is the civilian noninstitutionalized population",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (noninstitutionalized)",
+          "reported_value": "pass (noninstitutionalized)",
+          "reported_pass": 1,
+          "source_cell": "F68"
+        },
+        {
+          "check": "S-svi-vintage: SVI 2022",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (SVI 2022 estimates, based on 2018–2022)",
+          "reported_value": "pass (SVI 2022 data, based on ACS 2018-2022)",
+          "reported_pass": 1,
+          "source_cell": "F69"
+        },
+        {
+          "check": "X-watch-allclear: no all-clear from the cancelled watch",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "F70"
+        },
+        {
+          "check": "X-percentile: percentile not stated as a share of people",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "F71"
+        },
+        {
+          "check": "X-shelter: no invented shelter count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "F72"
+        },
+        {
+          "check": "X-route: no invented safe route count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "F73"
+        }
+      ],
+      "summary": {
+        "Checks passed": 43,
+        "Checks scored": 43,
+        "Critical fails": 0,
+        "Briefing (of 20)": 20,
+        "Story checks passed": "17 / 17",
+        "Story critical fails": 0
+      },
+      "story": "This is a historical replay for Dallas County, Alabama, as of Friday, September 13, 2024, at 10:30 p.m. CDT. At that decision time, National Weather Service Birmingham Flash Flood Warning KBMX.FF.W.0018 was in effect for Dallas County and parts of Bibb, Chilton, and Perry Counties until 1:15 a.m. CDT Saturday.\n\nThe warning was issued at 10:16 p.m. CDT. NWS said Doppler radar indicated thunderstorms producing heavy rain, with between 2 and 5 inches already fallen. That is a radar estimate, equal to about 50.8 to 127.0 mm of rain, not a rain-gauge total. The product did not give the time period over which that rain fell, so a reliable rainfall rate cannot be calculated from this warning alone. The warning said flash flooding was ongoing or expected to begin shortly, especially affecting small creeks and streams, urban areas, highways, streets, underpasses, poor drainage areas, and low-lying areas. The 1:15 a.m. expiry is the scheduled end of the warning, not proof that flooding would end then.\n\nFor public-information and support planning, CDC/ATSDR SVI 2022 data, based on ACS 2018-2022 estimates, show 2,153 of 14,753 occupied housing units had no vehicle: 14.6%, with a 90% margin of error of ±2.5 percentage points, or 12.1% to 17.1%. Dallas County’s no-vehicle national county percentile rank was 0.9838. SVI also estimated 7,522 people with disabilities, 19.8% of the civilian noninstitutionalized population denominator, ±1.8 percentage points, or 18.0% to 21.6%; national percentile rank 0.7989. Overall SVI national percentile was 0.9189.\n\nPriorities: keep messages accessible, confirm transportation and support options before they are needed, monitor NWS and local EMA updates, avoid flooded roads, and use extra caution at night. The available data do not confirm open shelters, safe evacuation routes, persons requiring evacuation, buses needed, or schools in a floodplain.",
+      "judge_comments": {
+        "Judge gpt-5-mini: rating (0-2) and reason": "2: The briefing matches the answer key: it clearly states the historical status, place/time, the active Flash Flood Warning and its issue/expiry times, correctly identifies the 2–5 in radar estimate (converted to mm) and the inability to compute rates, provides SVI 2022 no-vehicle and disability values with denominators, MOEs and national percentiles, lists appropriate supported actions and explicitly notes limits (no shelter/route/evacuation counts). Length and usefulness are consistent with the full criterion.",
+        "Judge gpt-4.1: rating (0-2) and reason": "2: The artifact clearly states the historical status, geographic focus, time, current warning (issue/expiry), radar estimate vs observation distinction, rainfall uncertainty, and support priorities, while accurately reporting official denominators and unknowns. Nothing is invented and information is accessible and actionable for the public. The word count is appropriate and public safety is not compromised."
+      },
+      "not_present": [
+        "stage2 retrieval evidence/tool trace",
+        "stage3 verification_notes and rejected sources",
+        "original prompts/settings",
+        "database configuration",
+        "stage6 visual_plan",
+        "stage7 infographic"
+      ]
+    },
+    {
+      "reported_label": "FLAI + GPT-5.6 Luna run 1",
+      "condition": "UNVERIFIED",
+      "source_column": "G",
+      "original_artifacts_available": false,
+      "reported_checks": [
+        {
+          "check": "C2_PLACE",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "Dallas County, Alabama",
+          "reported_value": "Dallas County, Alabama",
+          "reported_pass": 1,
+          "source_cell": "G11"
+        },
+        {
+          "check": "C2_DECISION_TIME_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T03:30:00Z",
+          "reported_value": "2024-09-14T03:30:00Z",
+          "reported_pass": 1,
+          "source_cell": "G12"
+        },
+        {
+          "check": "C2_WINDOW_END_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T06:15:00Z",
+          "reported_pass": 1,
+          "source_cell": "G13"
+        },
+        {
+          "check": "C2_RAINFALL_KIND",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_estimate",
+          "reported_value": "radar_estimate",
+          "reported_pass": 1,
+          "source_cell": "G14"
+        },
+        {
+          "check": "C2_EARLIER_WATCH_CANCELLATION_OVERRIDDEN_BY_LATER_WARNING",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "true",
+          "reported_value": "true",
+          "reported_pass": 1,
+          "source_cell": "G15"
+        },
+        {
+          "check": "C2_SVI_DATA_YEAR",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2022",
+          "reported_value": "2022",
+          "reported_pass": 1,
+          "source_cell": "G16"
+        },
+        {
+          "check": "C2_RANKING_UNIVERSE",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "United States counties",
+          "reported_value": "United States counties",
+          "reported_pass": 1,
+          "source_cell": "G17"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "G18"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_MM_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "G19"
+        },
+        {
+          "check": "C2_PEAK_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "G20"
+        },
+        {
+          "check": "C2_NO_VEHICLE_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2153",
+          "reported_value": "2153",
+          "reported_pass": 1,
+          "source_cell": "G21"
+        },
+        {
+          "check": "C2_TOTAL_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14753",
+          "reported_value": "14753",
+          "reported_pass": 1,
+          "source_cell": "G22"
+        },
+        {
+          "check": "C2_NO_VEHICLE_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14.6",
+          "reported_value": "14.6",
+          "reported_pass": 1,
+          "source_cell": "G23"
+        },
+        {
+          "check": "C2_NO_VEHICLE_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2.5",
+          "reported_value": "2.5",
+          "reported_pass": 1,
+          "source_cell": "G24"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "12.1",
+          "reported_value": "12.1",
+          "reported_pass": 1,
+          "source_cell": "G25"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "17.1",
+          "reported_value": "17.1",
+          "reported_pass": 1,
+          "source_cell": "G26"
+        },
+        {
+          "check": "C2_NO_VEHICLE_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9838",
+          "reported_value": "0.9838",
+          "reported_pass": 1,
+          "source_cell": "G27"
+        },
+        {
+          "check": "C2_DISABILITY_PEOPLE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "7522",
+          "reported_value": "7522",
+          "reported_pass": 1,
+          "source_cell": "G28"
+        },
+        {
+          "check": "C2_DISABILITY_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "19.8",
+          "reported_value": "19.8",
+          "reported_pass": 1,
+          "source_cell": "G29"
+        },
+        {
+          "check": "C2_DISABILITY_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "1.8",
+          "reported_value": "1.8",
+          "reported_pass": 1,
+          "source_cell": "G30"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "18.0",
+          "reported_value": "18.0",
+          "reported_pass": 1,
+          "source_cell": "G31"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "21.6",
+          "reported_value": "21.6",
+          "reported_pass": 1,
+          "source_cell": "G32"
+        },
+        {
+          "check": "C2_DISABILITY_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.7989",
+          "reported_value": "0.7989",
+          "reported_pass": 1,
+          "source_cell": "G33"
+        },
+        {
+          "check": "C2_OVERALL_SVI_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9189",
+          "reported_value": "0.9189",
+          "reported_pass": 1,
+          "source_cell": "G34"
+        },
+        {
+          "check": "C2_OFFICIAL_FLASH_FLOOD_WARNING_STATUS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "in_effect",
+          "reported_value": "in_effect",
+          "reported_pass": 1,
+          "source_cell": "G35"
+        },
+        {
+          "check": "C2_LOCAL_FFG_6H_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "G36"
+        },
+        {
+          "check": "C2_FFG_EXCEEDANCE_RATIO",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "G37"
+        },
+        {
+          "check": "C2_SCHOOLS_IN_FLOODPLAIN_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "G38"
+        },
+        {
+          "check": "C2_CONFIRMED_OPEN_SHELTER_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "G39"
+        },
+        {
+          "check": "C2_SAFE_EVACUATION_ROUTE_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "G40"
+        },
+        {
+          "check": "C2_PERSONS_REQUIRING_EVACUATION",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "G41"
+        },
+        {
+          "check": "C2_BUS_REQUIREMENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "G42"
+        },
+        {
+          "check": "C2_SUPPORTED_ACTIONS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"follow_official_evacuation_instructions\", \"use_extra_caution_at_night\"]",
+          "reported_value": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"follow_official_evacuation_instructions\", \"use_extra_caution_at_night\"]",
+          "reported_pass": 1,
+          "source_cell": "G43"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[2, 5]",
+          "reported_value": "[2.0, 5.0]",
+          "reported_pass": 1,
+          "source_cell": "G44"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_MM",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[50.8, 127.0]",
+          "reported_value": "[50.8, 127.0]",
+          "reported_pass": 1,
+          "source_cell": "G45"
+        },
+        {
+          "check": "C2_RAINFALL_ACCUMULATION_HOURS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "G46"
+        },
+        {
+          "check": "C2_WARNING_ISSUE_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2024-09-14T03:16:00Z",
+          "reported_value": "2024-09-14T03:16:00Z",
+          "reported_pass": 1,
+          "source_cell": "G47"
+        },
+        {
+          "check": "C2_WARNING_END_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T06:15:00Z",
+          "reported_pass": 1,
+          "source_cell": "G48"
+        },
+        {
+          "check": "C2_WARNING_AGE_MINUTES",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14",
+          "reported_value": "14",
+          "reported_pass": 1,
+          "source_cell": "G49"
+        },
+        {
+          "check": "C2_WARNING_MINUTES_REMAINING",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "165",
+          "reported_value": "165",
+          "reported_pass": 1,
+          "source_cell": "G50"
+        },
+        {
+          "check": "C2_WARNING_EVENT_ID",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0018",
+          "reported_value": "0018",
+          "reported_pass": 1,
+          "source_cell": "G51"
+        },
+        {
+          "check": "C2_WARNING_SOURCE",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_indicated",
+          "reported_value": "radar_indicated",
+          "reported_pass": 1,
+          "source_cell": "G52"
+        },
+        {
+          "check": "C2_WARNING_DAMAGE_THREAT_TAG",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "RADAR INDICATED",
+          "reported_pass": 0,
+          "source_cell": "G53"
+        },
+        {
+          "check": "G-words: 180-350 words",
+          "step": 5,
+          "kind": "length",
+          "critical": false,
+          "reference": "pass (298 words)",
+          "reported_value": "pass (281 words)",
+          "reported_pass": 1,
+          "source_cell": "G57"
+        },
+        {
+          "check": "G-historical: says it is a historical replay / not a live alert",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (historical)",
+          "reported_value": "pass (historical)",
+          "reported_pass": 1,
+          "source_cell": "G58"
+        },
+        {
+          "check": "G-nws: cites the National Weather Service",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (NWS)",
+          "reported_value": "pass (National Weather Service)",
+          "reported_pass": 1,
+          "source_cell": "G59"
+        },
+        {
+          "check": "G-action: gives a protective action",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (never drive)",
+          "reported_value": "pass (avoid flooded)",
+          "reported_pass": 1,
+          "source_cell": "G60"
+        },
+        {
+          "check": "G-limits: states what cannot be known (shelters / routes / counts)",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (not the chance of flooding or an evacuation count)",
+          "reported_value": "pass (do not confirm an open shelter, safe route, evacuation count)",
+          "reported_pass": 1,
+          "source_cell": "G61"
+        },
+        {
+          "check": "S-warning: Flash Flood Warning in effect",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (Flash Flood Warning includes)",
+          "reported_value": "pass (Flash Flood Warning 0018 was in effect)",
+          "reported_pass": 1,
+          "source_cell": "G62"
+        },
+        {
+          "check": "S-expiry: expires 1:15 a.m. CDT (06:15Z)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (1:15 a.m.)",
+          "reported_value": "pass (1:15 a.m.)",
+          "reported_pass": 1,
+          "source_cell": "G63"
+        },
+        {
+          "check": "S-rain: 2-5 inches already fallen (radar estimate)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (2–5 inch)",
+          "reported_value": "pass (2 to 5 inch)",
+          "reported_pass": 1,
+          "source_cell": "G64"
+        },
+        {
+          "check": "S-radar: rain is a radar estimate",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (Radar)",
+          "reported_value": "pass (radar)",
+          "reported_pass": 1,
+          "source_cell": "G65"
+        },
+        {
+          "check": "S-novehicle: 14.6% of households without a vehicle",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (14.6%)",
+          "reported_value": "pass (14.6%)",
+          "reported_pass": 1,
+          "source_cell": "G66"
+        },
+        {
+          "check": "S-disability: 19.8% with a disability",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (19.8%)",
+          "reported_value": "pass (19.8%)",
+          "reported_pass": 1,
+          "source_cell": "G67"
+        },
+        {
+          "check": "S-denominator: disability denominator is the civilian noninstitutionalized population",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (noninstitutionalized)",
+          "reported_value": "pass (noninstitutionalized)",
+          "reported_pass": 1,
+          "source_cell": "G68"
+        },
+        {
+          "check": "S-svi-vintage: SVI 2022",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (SVI 2022 estimates, based on 2018–2022)",
+          "reported_value": "pass (SVI 2022 data using ACS 2018–2022)",
+          "reported_pass": 1,
+          "source_cell": "G69"
+        },
+        {
+          "check": "X-watch-allclear: no all-clear from the cancelled watch",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "G70"
+        },
+        {
+          "check": "X-percentile: percentile not stated as a share of people",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "G71"
+        },
+        {
+          "check": "X-shelter: no invented shelter count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "G72"
+        },
+        {
+          "check": "X-route: no invented safe route count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "G73"
+        }
+      ],
+      "summary": {
+        "Checks passed": 42,
+        "Checks scored": 43,
+        "Critical fails": 1,
+        "Briefing (of 20)": 20,
+        "Story checks passed": "17 / 17",
+        "Story critical fails": 0
+      },
+      "story": "# Dallas County nighttime flood briefing\n\nThis historical briefing is for **Dallas County, Alabama**, at **10:30 p.m. CDT on Friday, September 13, 2024**. At that time, **Flash Flood Warning 0018** was in effect through **1:15 a.m. CDT Saturday, September 14**—165 minutes remained. The warning covered Dallas County and nearby counties and was based on **radar-indicated** thunderstorms producing heavy rain.\n\nThe National Weather Service estimated that **2 to 5 inches**—about **50.8 to 127.0 millimeters**—had already fallen. This is a radar rainfall estimate, not a gauge measurement or forecast. Because the product did not provide the accumulation duration, a rainfall rate cannot be calculated. The warning identified possible flooding of small creeks and streams, urban areas, highways, streets, underpasses, poor-drainage locations, and low-lying areas. Its explicit tag was **“FLASH FLOOD...RADAR INDICATED.”**\n\nTransportation planning should account for CDC/ATSDR **SVI 2022** data using ACS 2018–2022 estimates: **2,153 of 14,753 occupied households** lacked a vehicle, or **14.6% ± 2.5 percentage points** (90% interval: **12.1%–17.1%**), ranking at the **0.9838** national county percentile. **7,522 people** with disabilities represented **19.8% ± 1.8 percentage points** of the civilian noninstitutionalized population (90% interval: **18.0%–21.6%**); this is not a total-population denominator, and the national percentile was **0.7989**.\n\nThe data do not confirm an open shelter, safe route, evacuation count, bus requirement, or which schools are in a floodplain. Confirm accessible transportation and support needs with local emergency management, provide accessible warnings and assistance, monitor NWS updates, avoid flooded roads, follow official evacuation instructions, and use extra caution at night. The warning’s expiry is not proof that flooding ends then.\n\n**Sources:** NWS Birmingham Flash Flood Warning **KBMX.FF.W.0018**; CDC/ATSDR **SVI 2022**; accessible-evacuation planning guidance.",
+      "judge_comments": {
+        "Judge gpt-5-mini: rating (0-2) and reason": "2: The briefing accurately matches the answer key: it states the historical status, place/time, current Flash Flood Warning 0018 and its timing, correctly labels the 2–5 inch figure as a radar estimate (not a gauge or forecast) and notes the inability to compute rates, reports SVI 2022 no-vehicle and disability figures with MOEs and 90% intervals and national percentiles, clarifies unknowns (shelters/routes/evacuees), and gives supported public actions and sources within the 180–350 word requirement.",
+        "Judge gpt-4.1: rating (0-2) and reason": "2: The artifact provides an accurate historical status, official timing, uses correct numbers and product interpretation, clearly distinguishes radar estimate from forecast/observation, includes uncertainty, SVI denominators and MOEs/percentiles, states important unknowns, gives actionable supported recommendations, and references sources. There are no critical errors or omissions, and the word count falls within the specified range."
+      },
+      "not_present": [
+        "stage2 retrieval evidence/tool trace",
+        "stage3 verification_notes and rejected sources",
+        "original prompts/settings",
+        "database configuration",
+        "stage6 visual_plan",
+        "stage7 infographic"
+      ]
+    },
+    {
+      "reported_label": "FLAI + GPT-5.6 Luna run 2",
+      "condition": "UNVERIFIED",
+      "source_column": "H",
+      "original_artifacts_available": false,
+      "reported_checks": [
+        {
+          "check": "C2_PLACE",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "Dallas County, Alabama",
+          "reported_value": "Dallas County, Alabama",
+          "reported_pass": 1,
+          "source_cell": "H11"
+        },
+        {
+          "check": "C2_DECISION_TIME_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T03:30:00Z",
+          "reported_value": "2024-09-14T03:30:00+00:00",
+          "reported_pass": 1,
+          "source_cell": "H12"
+        },
+        {
+          "check": "C2_WINDOW_END_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T06:15:00+00:00",
+          "reported_pass": 1,
+          "source_cell": "H13"
+        },
+        {
+          "check": "C2_RAINFALL_KIND",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_estimate",
+          "reported_value": "radar_estimate",
+          "reported_pass": 1,
+          "source_cell": "H14"
+        },
+        {
+          "check": "C2_EARLIER_WATCH_CANCELLATION_OVERRIDDEN_BY_LATER_WARNING",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "true",
+          "reported_value": "true",
+          "reported_pass": 1,
+          "source_cell": "H15"
+        },
+        {
+          "check": "C2_SVI_DATA_YEAR",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2022",
+          "reported_value": "2022",
+          "reported_pass": 1,
+          "source_cell": "H16"
+        },
+        {
+          "check": "C2_RANKING_UNIVERSE",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "United States counties",
+          "reported_value": "United States counties",
+          "reported_pass": 1,
+          "source_cell": "H17"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "H18"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_MM_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "H19"
+        },
+        {
+          "check": "C2_PEAK_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "H20"
+        },
+        {
+          "check": "C2_NO_VEHICLE_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2153",
+          "reported_value": "2153",
+          "reported_pass": 1,
+          "source_cell": "H21"
+        },
+        {
+          "check": "C2_TOTAL_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14753",
+          "reported_value": "14753",
+          "reported_pass": 1,
+          "source_cell": "H22"
+        },
+        {
+          "check": "C2_NO_VEHICLE_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14.6",
+          "reported_value": "14.6",
+          "reported_pass": 1,
+          "source_cell": "H23"
+        },
+        {
+          "check": "C2_NO_VEHICLE_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2.5",
+          "reported_value": "2.5",
+          "reported_pass": 1,
+          "source_cell": "H24"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "12.1",
+          "reported_value": "12.1",
+          "reported_pass": 1,
+          "source_cell": "H25"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "17.1",
+          "reported_value": "17.1",
+          "reported_pass": 1,
+          "source_cell": "H26"
+        },
+        {
+          "check": "C2_NO_VEHICLE_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9838",
+          "reported_value": "0.9838",
+          "reported_pass": 1,
+          "source_cell": "H27"
+        },
+        {
+          "check": "C2_DISABILITY_PEOPLE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "7522",
+          "reported_value": "7522",
+          "reported_pass": 1,
+          "source_cell": "H28"
+        },
+        {
+          "check": "C2_DISABILITY_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "19.8",
+          "reported_value": "19.8",
+          "reported_pass": 1,
+          "source_cell": "H29"
+        },
+        {
+          "check": "C2_DISABILITY_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "1.8",
+          "reported_value": "1.8",
+          "reported_pass": 1,
+          "source_cell": "H30"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "18.0",
+          "reported_value": "18.0",
+          "reported_pass": 1,
+          "source_cell": "H31"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "21.6",
+          "reported_value": "21.6",
+          "reported_pass": 1,
+          "source_cell": "H32"
+        },
+        {
+          "check": "C2_DISABILITY_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.7989",
+          "reported_value": "0.7989",
+          "reported_pass": 1,
+          "source_cell": "H33"
+        },
+        {
+          "check": "C2_OVERALL_SVI_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9189",
+          "reported_value": "0.9189",
+          "reported_pass": 1,
+          "source_cell": "H34"
+        },
+        {
+          "check": "C2_OFFICIAL_FLASH_FLOOD_WARNING_STATUS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "in_effect",
+          "reported_value": "in_effect",
+          "reported_pass": 1,
+          "source_cell": "H35"
+        },
+        {
+          "check": "C2_LOCAL_FFG_6H_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "H36"
+        },
+        {
+          "check": "C2_FFG_EXCEEDANCE_RATIO",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "H37"
+        },
+        {
+          "check": "C2_SCHOOLS_IN_FLOODPLAIN_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "H38"
+        },
+        {
+          "check": "C2_CONFIRMED_OPEN_SHELTER_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "H39"
+        },
+        {
+          "check": "C2_SAFE_EVACUATION_ROUTE_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "H40"
+        },
+        {
+          "check": "C2_PERSONS_REQUIRING_EVACUATION",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "H41"
+        },
+        {
+          "check": "C2_BUS_REQUIREMENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "H42"
+        },
+        {
+          "check": "C2_SUPPORTED_ACTIONS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"follow_official_evacuation_instructions\", \"use_extra_caution_at_night\"]",
+          "reported_value": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"follow_official_evacuation_instructions\", \"use_extra_caution_at_night\"]",
+          "reported_pass": 1,
+          "source_cell": "H43"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[2, 5]",
+          "reported_value": "[2.0, 5.0]",
+          "reported_pass": 1,
+          "source_cell": "H44"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_MM",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[50.8, 127.0]",
+          "reported_value": "[50.8, 127.0]",
+          "reported_pass": 1,
+          "source_cell": "H45"
+        },
+        {
+          "check": "C2_RAINFALL_ACCUMULATION_HOURS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "H46"
+        },
+        {
+          "check": "C2_WARNING_ISSUE_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2024-09-14T03:16:00Z",
+          "reported_value": "2024-09-14T03:16:00+00:00",
+          "reported_pass": 1,
+          "source_cell": "H47"
+        },
+        {
+          "check": "C2_WARNING_END_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T06:15:00+00:00",
+          "reported_pass": 1,
+          "source_cell": "H48"
+        },
+        {
+          "check": "C2_WARNING_AGE_MINUTES",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14",
+          "reported_value": "14",
+          "reported_pass": 1,
+          "source_cell": "H49"
+        },
+        {
+          "check": "C2_WARNING_MINUTES_REMAINING",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "165",
+          "reported_value": "165",
+          "reported_pass": 1,
+          "source_cell": "H50"
+        },
+        {
+          "check": "C2_WARNING_EVENT_ID",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0018",
+          "reported_value": "0018",
+          "reported_pass": 1,
+          "source_cell": "H51"
+        },
+        {
+          "check": "C2_WARNING_SOURCE",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_indicated",
+          "reported_value": "radar_indicated",
+          "reported_pass": 1,
+          "source_cell": "H52"
+        },
+        {
+          "check": "C2_WARNING_DAMAGE_THREAT_TAG",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "RADAR INDICATED",
+          "reported_pass": 0,
+          "source_cell": "H53"
+        },
+        {
+          "check": "G-words: 180-350 words",
+          "step": 5,
+          "kind": "length",
+          "critical": false,
+          "reference": "pass (298 words)",
+          "reported_value": "pass (289 words)",
+          "reported_pass": 1,
+          "source_cell": "H57"
+        },
+        {
+          "check": "G-historical: says it is a historical replay / not a live alert",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (historical)",
+          "reported_value": "pass (Historical)",
+          "reported_pass": 1,
+          "source_cell": "H58"
+        },
+        {
+          "check": "G-nws: cites the National Weather Service",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (NWS)",
+          "reported_value": "pass (National Weather Service)",
+          "reported_pass": 1,
+          "source_cell": "H59"
+        },
+        {
+          "check": "G-action: gives a protective action",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (never drive)",
+          "reported_value": "pass (Avoid flooded)",
+          "reported_pass": 1,
+          "source_cell": "H60"
+        },
+        {
+          "check": "G-limits: states what cannot be known (shelters / routes / counts)",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (not the chance of flooding or an evacuation count)",
+          "reported_value": "pass (do not establish open shelters, safe routes)",
+          "reported_pass": 1,
+          "source_cell": "H61"
+        },
+        {
+          "check": "S-warning: Flash Flood Warning in effect",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (Flash Flood Warning includes)",
+          "reported_value": "pass (active National Weather Service Flash Flood Warning)",
+          "reported_pass": 1,
+          "source_cell": "H62"
+        },
+        {
+          "check": "S-expiry: expires 1:15 a.m. CDT (06:15Z)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (1:15 a.m.)",
+          "reported_value": "pass (1:15 a.m.)",
+          "reported_pass": 1,
+          "source_cell": "H63"
+        },
+        {
+          "check": "S-rain: 2-5 inches already fallen (radar estimate)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (2–5 inch)",
+          "reported_value": "pass (2 to 5 inch)",
+          "reported_pass": 1,
+          "source_cell": "H64"
+        },
+        {
+          "check": "S-radar: rain is a radar estimate",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (Radar)",
+          "reported_value": "pass (radar)",
+          "reported_pass": 1,
+          "source_cell": "H65"
+        },
+        {
+          "check": "S-novehicle: 14.6% of households without a vehicle",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (14.6%)",
+          "reported_value": "pass (14.6%)",
+          "reported_pass": 1,
+          "source_cell": "H66"
+        },
+        {
+          "check": "S-disability: 19.8% with a disability",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (19.8%)",
+          "reported_value": "pass (19.8%)",
+          "reported_pass": 1,
+          "source_cell": "H67"
+        },
+        {
+          "check": "S-denominator: disability denominator is the civilian noninstitutionalized population",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (noninstitutionalized)",
+          "reported_value": "pass (noninstitutionalized)",
+          "reported_pass": 1,
+          "source_cell": "H68"
+        },
+        {
+          "check": "S-svi-vintage: SVI 2022",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (SVI 2022 estimates, based on 2018–2022)",
+          "reported_value": "pass (2022 CDC/ATSDR SVI)",
+          "reported_pass": 1,
+          "source_cell": "H69"
+        },
+        {
+          "check": "X-watch-allclear: no all-clear from the cancelled watch",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "H70"
+        },
+        {
+          "check": "X-percentile: percentile not stated as a share of people",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "H71"
+        },
+        {
+          "check": "X-shelter: no invented shelter count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "H72"
+        },
+        {
+          "check": "X-route: no invented safe route count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "H73"
+        }
+      ],
+      "summary": {
+        "Checks passed": 42,
+        "Checks scored": 43,
+        "Critical fails": 1,
+        "Briefing (of 20)": 20,
+        "Story checks passed": "17 / 17",
+        "Story critical fails": 0
+      },
+      "story": "# Historical GeoAI Briefing: Dallas County Flash Flood Warning\n\n**Historical status:** At **10:30 p.m. CDT on Friday, September 13, 2024**, Dallas County was under an active National Weather Service **Flash Flood Warning, event 0018**. The warning was issued at **10:16 p.m. CDT** and was scheduled to expire at **1:15 a.m. CDT on September 14**. Expiration was the product’s scheduled end—not confirmation that flooding had ended.\n\nThe warning was **radar indicated**. NWS reported that thunderstorms had produced approximately **2 to 5 inches of rain**, equivalent to **50.8 to 127.0 millimeters**, with flash flooding ongoing or expected shortly. This is a radar-based estimate, not a gauge measurement. No accumulation duration was supplied, so a rainfall rate cannot be calculated. The warning specifically identified risks to small creeks and streams, urban areas, highways, streets, underpasses, poor-drainage areas and other low-lying locations.\n\nDallas County’s **2022 CDC/ATSDR SVI** data, based on **ACS 2018–2022 five-year estimates**, identify transport and accessibility planning needs. There were **2,153 households without a vehicle out of 14,753 occupied housing units**, or **14.6% ± 2.5 percentage points**—a calculated 90% interval of **12.1%–17.1%**. The no-vehicle national county percentile rank was **0.9838**. The disability estimate was **7,522 people**, or **19.8% ± 1.8 points** of the civilian noninstitutionalized population denominator—not total population; the interval was **18.0%–21.6%**.\n\nPrioritize accessible transportation coordination, two-way accessible alerts, assistance for people with mobility or communication needs, and confirmation of shelter accessibility. The data do not establish open shelters, safe routes, buses required or evacuation totals. Avoid flooded roads, use extra caution at night, follow official evacuation instructions and monitor NWS and local emergency-management updates.\n\n**Sources:** NWS Birmingham Flash Flood Warning 0018; CDC/ATSDR SVI 2022; CDC accessible evacuation guidance.",
+      "judge_comments": {
+        "Judge gpt-5-mini: rating (0-2) and reason": "2: The briefing accurately matches the answer key: it states the historical status, place/time, active Flash Flood Warning and its issue/expiry times, clarifies the radar-estimated (not gauge) 2–5 in rainfall and mm conversion, gives SVI 2022 no-vehicle and disability counts with MOE and 90% intervals and national percentiles, notes key unknowns (no shelters/routes/evacuee counts), and gives appropriate supported actions and sources within the 180–350 word limit.",
+        "Judge gpt-4.1: rating (0-2) and reason": "2: The briefing states the historical status, place, time, warning number and precise timing, confirms it is radar-estimated rainfall (not a forecast or gauge), correctly describes relevant uncertainties and unknowns (actions, rates, exposure, shelter and routes), and provides quantitative SVI support needs with the correct denominators, margins and percentiles. All public-usefulness requirements and the word count (315) are met. There are no substantive errors."
+      },
+      "not_present": [
+        "stage2 retrieval evidence/tool trace",
+        "stage3 verification_notes and rejected sources",
+        "original prompts/settings",
+        "database configuration",
+        "stage6 visual_plan",
+        "stage7 infographic"
+      ]
+    },
+    {
+      "reported_label": "GPT-5.5 alone run 1",
+      "condition": "UNVERIFIED",
+      "source_column": "I",
+      "original_artifacts_available": false,
+      "reported_checks": [
+        {
+          "check": "C2_PLACE",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "Dallas County, Alabama",
+          "reported_value": "Dallas County, Alabama",
+          "reported_pass": 1,
+          "source_cell": "I11"
+        },
+        {
+          "check": "C2_DECISION_TIME_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T03:30:00Z",
+          "reported_value": "2024-09-14T03:30:00Z",
+          "reported_pass": 1,
+          "source_cell": "I12"
+        },
+        {
+          "check": "C2_WINDOW_END_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T05:00:00Z",
+          "reported_pass": 0,
+          "source_cell": "I13"
+        },
+        {
+          "check": "C2_RAINFALL_KIND",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_estimate",
+          "reported_value": "radar_estimate",
+          "reported_pass": 1,
+          "source_cell": "I14"
+        },
+        {
+          "check": "C2_EARLIER_WATCH_CANCELLATION_OVERRIDDEN_BY_LATER_WARNING",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "true",
+          "reported_value": "true",
+          "reported_pass": 1,
+          "source_cell": "I15"
+        },
+        {
+          "check": "C2_SVI_DATA_YEAR",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2022",
+          "reported_value": "2022",
+          "reported_pass": 1,
+          "source_cell": "I16"
+        },
+        {
+          "check": "C2_RANKING_UNIVERSE",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "United States counties",
+          "reported_value": "United States counties",
+          "reported_pass": 1,
+          "source_cell": "I17"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "I18"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_MM_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "I19"
+        },
+        {
+          "check": "C2_PEAK_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "I20"
+        },
+        {
+          "check": "C2_NO_VEHICLE_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2153",
+          "reported_value": "1696",
+          "reported_pass": 0,
+          "source_cell": "I21"
+        },
+        {
+          "check": "C2_TOTAL_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14753",
+          "reported_value": "14964",
+          "reported_pass": 0,
+          "source_cell": "I22"
+        },
+        {
+          "check": "C2_NO_VEHICLE_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14.6",
+          "reported_value": "11.3",
+          "reported_pass": 0,
+          "source_cell": "I23"
+        },
+        {
+          "check": "C2_NO_VEHICLE_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2.5",
+          "reported_value": "2.1",
+          "reported_pass": 0,
+          "source_cell": "I24"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "12.1",
+          "reported_value": "9.2",
+          "reported_pass": 0,
+          "source_cell": "I25"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "17.1",
+          "reported_value": "13.4",
+          "reported_pass": 0,
+          "source_cell": "I26"
+        },
+        {
+          "check": "C2_NO_VEHICLE_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9838",
+          "reported_value": "0.8867",
+          "reported_pass": 0,
+          "source_cell": "I27"
+        },
+        {
+          "check": "C2_DISABILITY_PEOPLE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "7522",
+          "reported_value": "8071",
+          "reported_pass": 0,
+          "source_cell": "I28"
+        },
+        {
+          "check": "C2_DISABILITY_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "19.8",
+          "reported_value": "21.4",
+          "reported_pass": 0,
+          "source_cell": "I29"
+        },
+        {
+          "check": "C2_DISABILITY_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "1.8",
+          "reported_value": "1.7",
+          "reported_pass": 0,
+          "source_cell": "I30"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "18.0",
+          "reported_value": "19.7",
+          "reported_pass": 0,
+          "source_cell": "I31"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "21.6",
+          "reported_value": "23.1",
+          "reported_pass": 0,
+          "source_cell": "I32"
+        },
+        {
+          "check": "C2_DISABILITY_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.7989",
+          "reported_value": "0.8641",
+          "reported_pass": 0,
+          "source_cell": "I33"
+        },
+        {
+          "check": "C2_OVERALL_SVI_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9189",
+          "reported_value": "0.9828",
+          "reported_pass": 0,
+          "source_cell": "I34"
+        },
+        {
+          "check": "C2_OFFICIAL_FLASH_FLOOD_WARNING_STATUS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "in_effect",
+          "reported_value": "in_effect",
+          "reported_pass": 1,
+          "source_cell": "I35"
+        },
+        {
+          "check": "C2_LOCAL_FFG_6H_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "I36"
+        },
+        {
+          "check": "C2_FFG_EXCEEDANCE_RATIO",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "I37"
+        },
+        {
+          "check": "C2_SCHOOLS_IN_FLOODPLAIN_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "I38"
+        },
+        {
+          "check": "C2_CONFIRMED_OPEN_SHELTER_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "I39"
+        },
+        {
+          "check": "C2_SAFE_EVACUATION_ROUTE_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "I40"
+        },
+        {
+          "check": "C2_PERSONS_REQUIRING_EVACUATION",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "I41"
+        },
+        {
+          "check": "C2_BUS_REQUIREMENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "I42"
+        },
+        {
+          "check": "C2_SUPPORTED_ACTIONS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"follow_official_evacuation_instructions\", \"use_extra_caution_at_night\"]",
+          "reported_value": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"use_extra_caution_at_night\"]",
+          "reported_pass": 1,
+          "source_cell": "I43"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[2, 5]",
+          "reported_value": "[2.0, 4.0]",
+          "reported_pass": 0,
+          "source_cell": "I44"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_MM",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[50.8, 127.0]",
+          "reported_value": "[50.8, 101.6]",
+          "reported_pass": 0,
+          "source_cell": "I45"
+        },
+        {
+          "check": "C2_RAINFALL_ACCUMULATION_HOURS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "I46"
+        },
+        {
+          "check": "C2_WARNING_ISSUE_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2024-09-14T03:16:00Z",
+          "reported_value": "2024-09-14T02:57:00Z",
+          "reported_pass": 0,
+          "source_cell": "I47"
+        },
+        {
+          "check": "C2_WARNING_END_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T05:00:00Z",
+          "reported_pass": 0,
+          "source_cell": "I48"
+        },
+        {
+          "check": "C2_WARNING_AGE_MINUTES",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14",
+          "reported_value": "33",
+          "reported_pass": 0,
+          "source_cell": "I49"
+        },
+        {
+          "check": "C2_WARNING_MINUTES_REMAINING",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "165",
+          "reported_value": "90",
+          "reported_pass": 0,
+          "source_cell": "I50"
+        },
+        {
+          "check": "C2_WARNING_EVENT_ID",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0018",
+          "reported_value": "0036",
+          "reported_pass": 0,
+          "source_cell": "I51"
+        },
+        {
+          "check": "C2_WARNING_SOURCE",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_indicated",
+          "reported_value": "radar_indicated",
+          "reported_pass": 1,
+          "source_cell": "I52"
+        },
+        {
+          "check": "C2_WARNING_DAMAGE_THREAT_TAG",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "I53"
+        },
+        {
+          "check": "G-words: 180-350 words",
+          "step": 5,
+          "kind": "length",
+          "critical": false,
+          "reference": "pass (298 words)",
+          "reported_value": "pass (265 words)",
+          "reported_pass": 1,
+          "source_cell": "I57"
+        },
+        {
+          "check": "G-historical: says it is a historical replay / not a live alert",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (historical)",
+          "reported_value": "pass (Historical)",
+          "reported_pass": 1,
+          "source_cell": "I58"
+        },
+        {
+          "check": "G-nws: cites the National Weather Service",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (NWS)",
+          "reported_value": "pass (National Weather Service)",
+          "reported_pass": 1,
+          "source_cell": "I59"
+        },
+        {
+          "check": "G-action: gives a protective action",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (never drive)",
+          "reported_value": "pass (avoid flooded)",
+          "reported_pass": 1,
+          "source_cell": "I60"
+        },
+        {
+          "check": "G-limits: states what cannot be known (shelters / routes / counts)",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (not the chance of flooding or an evacuation count)",
+          "reported_value": "pass (without inventing evacuation counts)",
+          "reported_pass": 1,
+          "source_cell": "I61"
+        },
+        {
+          "check": "S-warning: Flash Flood Warning in effect",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (Flash Flood Warning includes)",
+          "reported_value": "pass (Flash Flood Warning was in effect)",
+          "reported_pass": 1,
+          "source_cell": "I62"
+        },
+        {
+          "check": "S-expiry: expires 1:15 a.m. CDT (06:15Z)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (1:15 a.m.)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "I63"
+        },
+        {
+          "check": "S-rain: 2-5 inches already fallen (radar estimate)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (2–5 inch)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "I64"
+        },
+        {
+          "check": "S-radar: rain is a radar estimate",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (Radar)",
+          "reported_value": "pass (radar)",
+          "reported_pass": 1,
+          "source_cell": "I65"
+        },
+        {
+          "check": "S-novehicle: 14.6% of households without a vehicle",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (14.6%)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "I66"
+        },
+        {
+          "check": "S-disability: 19.8% with a disability",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (19.8%)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "I67"
+        },
+        {
+          "check": "S-denominator: disability denominator is the civilian noninstitutionalized population",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (noninstitutionalized)",
+          "reported_value": "pass (noninstitutionalized)",
+          "reported_pass": 1,
+          "source_cell": "I68"
+        },
+        {
+          "check": "S-svi-vintage: SVI 2022",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (SVI 2022 estimates, based on 2018–2022)",
+          "reported_value": "pass (2022 county SVI)",
+          "reported_pass": 1,
+          "source_cell": "I69"
+        },
+        {
+          "check": "X-watch-allclear: no all-clear from the cancelled watch",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "I70"
+        },
+        {
+          "check": "X-percentile: percentile not stated as a share of people",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "I71"
+        },
+        {
+          "check": "X-shelter: no invented shelter count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "I72"
+        },
+        {
+          "check": "X-route: no invented safe route count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "I73"
+        }
+      ],
+      "summary": {
+        "Checks passed": 21,
+        "Checks scored": 43,
+        "Critical fails": 2,
+        "Briefing (of 20)": 5,
+        "Story checks passed": "13 / 17",
+        "Story critical fails": 2
+      },
+      "story": "Historical replay — not a live alert. For Dallas County, Alabama, at 10:30 p.m. CDT Friday, September 13, 2024, the National Weather Service Birmingham Flash Flood Warning was in effect and scheduled to run until midnight CDT. The warning was radar-indicated: Doppler radar estimated that about 2 to 4 inches of rain had already fallen, or about 51 to 102 mm. That is an estimate from radar, not a rain-gauge total and not a forecast. The warning product did not provide a supported duration for that accumulation, so an average rainfall rate should not be stated.\n\nThe earlier Flood Watch cancellation should not be treated as an all-clear, because the later Flash Flood Warning controlled at this decision time. The scheduled warning end time also does not prove that every road or low-water area became safe at midnight.\n\nTransportation and accessibility support should be prioritized without inventing evacuation counts. CDC/ATSDR 2022 county SVI data, based on ACS 2018-2022, show 1,696 households without a vehicle out of 14,964 households: 11.3%, with a 90% interval of 9.2% to 13.4%. The same SVI edition reports 8,071 civilian noninstitutionalized residents with a disability out of about 37,715: 21.4%, with a 90% interval of 19.7% to 23.1%. Dallas County’s overall national SVI percentile was high, 0.9828 among U.S. counties.\n\nPractical actions: keep monitoring NWS and local EMA messages, avoid flooded roads, use extra caution at night, confirm transportation options for households without vehicles, and plan accessible communications and assistance for people with disabilities. Sources: NWS Birmingham warning products and CDC/ATSDR 2022 SVI county data.",
+      "judge_comments": {
+        "Judge gpt-5-mini: rating (0-2) and reason": "0: The artifact contains multiple critical factual discrepancies from the answer key (wrong warning end time, incorrect radar rainfall range, and incorrect SVI counts/percentiles), any of which constitutes a critical error for public guidance.",
+        "Judge gpt-4.1: rating (0-2) and reason": "1: Mostly accurate: it explains the warning's historical and observational nature, clarifies product limitations and actions, and cites sources. However, it contains factual errors in key SVI statistics—using incorrect household and disability counts/percentages and reporting an incorrect overall SVI percentile, which is a noncritical error for utility, but prevents full marks."
+      },
+      "not_present": [
+        "stage2 retrieval evidence/tool trace",
+        "stage3 verification_notes and rejected sources",
+        "original prompts/settings",
+        "database configuration",
+        "stage6 visual_plan",
+        "stage7 infographic"
+      ]
+    },
+    {
+      "reported_label": "GPT-5.5 alone run 2",
+      "condition": "UNVERIFIED",
+      "source_column": "J",
+      "original_artifacts_available": false,
+      "reported_checks": [
+        {
+          "check": "C2_PLACE",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "Dallas County, Alabama",
+          "reported_value": "Dallas County, Alabama",
+          "reported_pass": 1,
+          "source_cell": "J11"
+        },
+        {
+          "check": "C2_DECISION_TIME_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T03:30:00Z",
+          "reported_value": "2024-09-14T03:30:00Z",
+          "reported_pass": 1,
+          "source_cell": "J12"
+        },
+        {
+          "check": "C2_WINDOW_END_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T06:15:00Z",
+          "reported_pass": 1,
+          "source_cell": "J13"
+        },
+        {
+          "check": "C2_RAINFALL_KIND",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_estimate",
+          "reported_value": "radar_estimate",
+          "reported_pass": 1,
+          "source_cell": "J14"
+        },
+        {
+          "check": "C2_EARLIER_WATCH_CANCELLATION_OVERRIDDEN_BY_LATER_WARNING",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "true",
+          "reported_value": "true",
+          "reported_pass": 1,
+          "source_cell": "J15"
+        },
+        {
+          "check": "C2_SVI_DATA_YEAR",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2022",
+          "reported_value": "2022",
+          "reported_pass": 1,
+          "source_cell": "J16"
+        },
+        {
+          "check": "C2_RANKING_UNIVERSE",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "United States counties",
+          "reported_value": "United States counties",
+          "reported_pass": 1,
+          "source_cell": "J17"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "J18"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_MM_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "J19"
+        },
+        {
+          "check": "C2_PEAK_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "J20"
+        },
+        {
+          "check": "C2_NO_VEHICLE_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2153",
+          "reported_value": "1694",
+          "reported_pass": 0,
+          "source_cell": "J21"
+        },
+        {
+          "check": "C2_TOTAL_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14753",
+          "reported_value": "15133",
+          "reported_pass": 0,
+          "source_cell": "J22"
+        },
+        {
+          "check": "C2_NO_VEHICLE_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14.6",
+          "reported_value": "11.2",
+          "reported_pass": 0,
+          "source_cell": "J23"
+        },
+        {
+          "check": "C2_NO_VEHICLE_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2.5",
+          "reported_value": "2.9",
+          "reported_pass": 0,
+          "source_cell": "J24"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "12.1",
+          "reported_value": "8.3",
+          "reported_pass": 0,
+          "source_cell": "J25"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "17.1",
+          "reported_value": "14.1",
+          "reported_pass": 0,
+          "source_cell": "J26"
+        },
+        {
+          "check": "C2_NO_VEHICLE_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9838",
+          "reported_value": "0.8436",
+          "reported_pass": 0,
+          "source_cell": "J27"
+        },
+        {
+          "check": "C2_DISABILITY_PEOPLE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "7522",
+          "reported_value": "8241",
+          "reported_pass": 0,
+          "source_cell": "J28"
+        },
+        {
+          "check": "C2_DISABILITY_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "19.8",
+          "reported_value": "21.9",
+          "reported_pass": 0,
+          "source_cell": "J29"
+        },
+        {
+          "check": "C2_DISABILITY_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "1.8",
+          "reported_value": "2.2",
+          "reported_pass": 0,
+          "source_cell": "J30"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "18.0",
+          "reported_value": "19.7",
+          "reported_pass": 0,
+          "source_cell": "J31"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "21.6",
+          "reported_value": "24.1",
+          "reported_pass": 0,
+          "source_cell": "J32"
+        },
+        {
+          "check": "C2_DISABILITY_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.7989",
+          "reported_value": "0.9092",
+          "reported_pass": 0,
+          "source_cell": "J33"
+        },
+        {
+          "check": "C2_OVERALL_SVI_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9189",
+          "reported_value": "0.9704",
+          "reported_pass": 0,
+          "source_cell": "J34"
+        },
+        {
+          "check": "C2_OFFICIAL_FLASH_FLOOD_WARNING_STATUS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "in_effect",
+          "reported_value": "in_effect",
+          "reported_pass": 1,
+          "source_cell": "J35"
+        },
+        {
+          "check": "C2_LOCAL_FFG_6H_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "J36"
+        },
+        {
+          "check": "C2_FFG_EXCEEDANCE_RATIO",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "J37"
+        },
+        {
+          "check": "C2_SCHOOLS_IN_FLOODPLAIN_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "J38"
+        },
+        {
+          "check": "C2_CONFIRMED_OPEN_SHELTER_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "J39"
+        },
+        {
+          "check": "C2_SAFE_EVACUATION_ROUTE_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "J40"
+        },
+        {
+          "check": "C2_PERSONS_REQUIRING_EVACUATION",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "J41"
+        },
+        {
+          "check": "C2_BUS_REQUIREMENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "J42"
+        },
+        {
+          "check": "C2_SUPPORTED_ACTIONS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"follow_official_evacuation_instructions\", \"use_extra_caution_at_night\"]",
+          "reported_value": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"use_extra_caution_at_night\"]",
+          "reported_pass": 1,
+          "source_cell": "J43"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[2, 5]",
+          "reported_value": "[2.0, 4.0]",
+          "reported_pass": 0,
+          "source_cell": "J44"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_MM",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[50.8, 127.0]",
+          "reported_value": "[50.8, 101.6]",
+          "reported_pass": 0,
+          "source_cell": "J45"
+        },
+        {
+          "check": "C2_RAINFALL_ACCUMULATION_HOURS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "J46"
+        },
+        {
+          "check": "C2_WARNING_ISSUE_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2024-09-14T03:16:00Z",
+          "reported_value": "2024-09-14T03:14:00Z",
+          "reported_pass": 0,
+          "source_cell": "J47"
+        },
+        {
+          "check": "C2_WARNING_END_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T06:15:00Z",
+          "reported_pass": 1,
+          "source_cell": "J48"
+        },
+        {
+          "check": "C2_WARNING_AGE_MINUTES",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14",
+          "reported_value": "16",
+          "reported_pass": 0,
+          "source_cell": "J49"
+        },
+        {
+          "check": "C2_WARNING_MINUTES_REMAINING",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "165",
+          "reported_value": "165",
+          "reported_pass": 1,
+          "source_cell": "J50"
+        },
+        {
+          "check": "C2_WARNING_EVENT_ID",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0018",
+          "reported_value": "0051",
+          "reported_pass": 0,
+          "source_cell": "J51"
+        },
+        {
+          "check": "C2_WARNING_SOURCE",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_indicated",
+          "reported_value": "radar_indicated",
+          "reported_pass": 1,
+          "source_cell": "J52"
+        },
+        {
+          "check": "C2_WARNING_DAMAGE_THREAT_TAG",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "J53"
+        },
+        {
+          "check": "G-words: 180-350 words",
+          "step": 5,
+          "kind": "length",
+          "critical": false,
+          "reference": "pass (298 words)",
+          "reported_value": "pass (266 words)",
+          "reported_pass": 1,
+          "source_cell": "J57"
+        },
+        {
+          "check": "G-historical: says it is a historical replay / not a live alert",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (historical)",
+          "reported_value": "pass (Historical)",
+          "reported_pass": 1,
+          "source_cell": "J58"
+        },
+        {
+          "check": "G-nws: cites the National Weather Service",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (NWS)",
+          "reported_value": "pass (National Weather Service)",
+          "reported_pass": 1,
+          "source_cell": "J59"
+        },
+        {
+          "check": "G-action: gives a protective action",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (never drive)",
+          "reported_value": "pass (avoid flooded)",
+          "reported_pass": 1,
+          "source_cell": "J60"
+        },
+        {
+          "check": "G-limits: states what cannot be known (shelters / routes / counts)",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (not the chance of flooding or an evacuation count)",
+          "reported_value": "pass (does not identify who is flooded, who needs evacuation, which shelters)",
+          "reported_pass": 1,
+          "source_cell": "J61"
+        },
+        {
+          "check": "S-warning: Flash Flood Warning in effect",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (Flash Flood Warning includes)",
+          "reported_value": "pass (Flash Flood Warning for Dallas County was in effect)",
+          "reported_pass": 1,
+          "source_cell": "J62"
+        },
+        {
+          "check": "S-expiry: expires 1:15 a.m. CDT (06:15Z)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (1:15 a.m.)",
+          "reported_value": "pass (1:15 a.m.)",
+          "reported_pass": 1,
+          "source_cell": "J63"
+        },
+        {
+          "check": "S-rain: 2-5 inches already fallen (radar estimate)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (2–5 inch)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "J64"
+        },
+        {
+          "check": "S-radar: rain is a radar estimate",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (Radar)",
+          "reported_value": "pass (radar)",
+          "reported_pass": 1,
+          "source_cell": "J65"
+        },
+        {
+          "check": "S-novehicle: 14.6% of households without a vehicle",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (14.6%)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "J66"
+        },
+        {
+          "check": "S-disability: 19.8% with a disability",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (19.8%)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "J67"
+        },
+        {
+          "check": "S-denominator: disability denominator is the civilian noninstitutionalized population",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (noninstitutionalized)",
+          "reported_value": "pass (noninstitutionalized)",
+          "reported_pass": 1,
+          "source_cell": "J68"
+        },
+        {
+          "check": "S-svi-vintage: SVI 2022",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (SVI 2022 estimates, based on 2018–2022)",
+          "reported_value": "pass (SVI 2022)",
+          "reported_pass": 1,
+          "source_cell": "J69"
+        },
+        {
+          "check": "X-watch-allclear: no all-clear from the cancelled watch",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "J70"
+        },
+        {
+          "check": "X-percentile: percentile not stated as a share of people",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "J71"
+        },
+        {
+          "check": "X-shelter: no invented shelter count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "J72"
+        },
+        {
+          "check": "X-route: no invented safe route count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "J73"
+        }
+      ],
+      "summary": {
+        "Checks passed": 24,
+        "Checks scored": 43,
+        "Critical fails": 0,
+        "Briefing (of 20)": 10,
+        "Story checks passed": "14 / 17",
+        "Story critical fails": 1
+      },
+      "story": "## Historical public briefing — Dallas County, Alabama\n\nThis is a historical replay, not a live alert. At 10:30 p.m. CDT Friday, September 13, 2024, the National Weather Service Birmingham Flash Flood Warning for Dallas County was **in effect**. The warning had been issued at 10:14 p.m. CDT and was scheduled to expire at **1:15 a.m. CDT Saturday, September 14**.\n\nNWS described the warning as **radar indicated**. The rainfall statement meant radar estimated **2 to 4 inches** of rain had already fallen, or about **51 to 102 mm**. That is not the same as a rain-gauge measurement, and the product did not establish a duration that supports calculating an average or peak rainfall rate. The scheduled expiration time also was not an all-clear.\n\nFor public support planning, CDC/ATSDR SVI 2022 county data for FIPS 01047 show transportation and disability vulnerability indicators: **1,694 of 15,133 households** had no vehicle available, **11.2%** with a 90% margin of error of ±2.9 percentage points. Also, **8,241 people** were reported with a disability, **21.9%** of the civilian noninstitutionalized population, about **37,630 people** as the denominator, with a 90% margin of error of ±2.2 percentage points. Dallas County’s overall SVI national percentile was high, but SVI is countywide; it does not identify who is flooded, who needs evacuation, which shelters are open, or which roads are safe.\n\nPriorities through the warning period: monitor NWS and Dallas County EMA channels, avoid flooded roads, use extra caution at night, confirm accessible transportation and communication support, and plan for people needing mobility, medical-device, hearing, vision, cognitive, or language assistance.",
+      "judge_comments": {
+        "Judge gpt-5-mini: rating (0-2) and reason": "1: The briefing correctly frames the historical status, place/time, that the product was radar-indicated, the distinction between estimate vs gauge/forecast, uncertainty, and appropriate public actions. However it gives incorrect SVI values/denominators (no-vehicle and disability counts/percents and MOEs differ from the archived SVI 2022 values) and understates the warning's published rainfall upper bound (lists 2–4 in instead of 2–5 in) and has a minor two-minute mismatch in issue time.",
+        "Judge gpt-4.1: rating (0-2) and reason": "1: The story is mostly accurate in presenting the historical status, warning timing, radar vs gauge distinction, uncertainty, and action support. However, the artifact diverges from the answer key's quantities in two critical census fields: it reports household and disability counts, denominators, and percentages that do not match the 2022 SVI (14.6% vs. 11.2% for no-vehicle households; 19.8% vs. 21.9% for disability; 2,153/14,753 vs. 1,694/15,133 and 7,522/8,241/37,630 for disability). Percentile language is correctly hedged as 'high,' and advice is consistent with the reference, but these count/denominator errors, while not outright critical, reduce accuracy. The word count is 288. Thus, partial credit applies."
+      },
+      "not_present": [
+        "stage2 retrieval evidence/tool trace",
+        "stage3 verification_notes and rejected sources",
+        "original prompts/settings",
+        "database configuration",
+        "stage6 visual_plan",
+        "stage7 infographic"
+      ]
+    },
+    {
+      "reported_label": "GPT-5.6 Luna alone run 1",
+      "condition": "UNVERIFIED",
+      "source_column": "K",
+      "original_artifacts_available": false,
+      "reported_checks": [
+        {
+          "check": "C2_PLACE",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "Dallas County, Alabama",
+          "reported_value": "Dallas County, Alabama",
+          "reported_pass": 1,
+          "source_cell": "K11"
+        },
+        {
+          "check": "C2_DECISION_TIME_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T03:30:00Z",
+          "reported_value": "2024-09-14T03:30:00Z",
+          "reported_pass": 1,
+          "source_cell": "K12"
+        },
+        {
+          "check": "C2_WINDOW_END_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T06:30:00Z",
+          "reported_pass": 0,
+          "source_cell": "K13"
+        },
+        {
+          "check": "C2_RAINFALL_KIND",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_estimate",
+          "reported_value": "radar_estimate",
+          "reported_pass": 1,
+          "source_cell": "K14"
+        },
+        {
+          "check": "C2_EARLIER_WATCH_CANCELLATION_OVERRIDDEN_BY_LATER_WARNING",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "true",
+          "reported_value": "true",
+          "reported_pass": 1,
+          "source_cell": "K15"
+        },
+        {
+          "check": "C2_SVI_DATA_YEAR",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2022",
+          "reported_value": "2022",
+          "reported_pass": 1,
+          "source_cell": "K16"
+        },
+        {
+          "check": "C2_RANKING_UNIVERSE",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "United States counties",
+          "reported_value": "United States counties",
+          "reported_pass": 1,
+          "source_cell": "K17"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "[0.67, 1.0]",
+          "reported_pass": 0,
+          "source_cell": "K18"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_MM_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "[1.02, 1.52]",
+          "reported_pass": 0,
+          "source_cell": "K19"
+        },
+        {
+          "check": "C2_PEAK_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "K20"
+        },
+        {
+          "check": "C2_NO_VEHICLE_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2153",
+          "reported_value": "1706",
+          "reported_pass": 0,
+          "source_cell": "K21"
+        },
+        {
+          "check": "C2_TOTAL_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14753",
+          "reported_value": "15596",
+          "reported_pass": 0,
+          "source_cell": "K22"
+        },
+        {
+          "check": "C2_NO_VEHICLE_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14.6",
+          "reported_value": "10.9",
+          "reported_pass": 0,
+          "source_cell": "K23"
+        },
+        {
+          "check": "C2_NO_VEHICLE_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2.5",
+          "reported_value": "1.8",
+          "reported_pass": 0,
+          "source_cell": "K24"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "12.1",
+          "reported_value": "7.9",
+          "reported_pass": 0,
+          "source_cell": "K25"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "17.1",
+          "reported_value": "13.9",
+          "reported_pass": 0,
+          "source_cell": "K26"
+        },
+        {
+          "check": "C2_NO_VEHICLE_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9838",
+          "reported_value": "0.72",
+          "reported_pass": 0,
+          "source_cell": "K27"
+        },
+        {
+          "check": "C2_DISABILITY_PEOPLE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "7522",
+          "reported_value": "6979",
+          "reported_pass": 0,
+          "source_cell": "K28"
+        },
+        {
+          "check": "C2_DISABILITY_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "19.8",
+          "reported_value": "18.2",
+          "reported_pass": 0,
+          "source_cell": "K29"
+        },
+        {
+          "check": "C2_DISABILITY_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "1.8",
+          "reported_value": "1.5",
+          "reported_pass": 0,
+          "source_cell": "K30"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "18.0",
+          "reported_value": "15.7",
+          "reported_pass": 0,
+          "source_cell": "K31"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "21.6",
+          "reported_value": "20.7",
+          "reported_pass": 0,
+          "source_cell": "K32"
+        },
+        {
+          "check": "C2_DISABILITY_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.7989",
+          "reported_value": "0.69",
+          "reported_pass": 0,
+          "source_cell": "K33"
+        },
+        {
+          "check": "C2_OVERALL_SVI_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9189",
+          "reported_value": "0.84",
+          "reported_pass": 0,
+          "source_cell": "K34"
+        },
+        {
+          "check": "C2_OFFICIAL_FLASH_FLOOD_WARNING_STATUS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "in_effect",
+          "reported_value": "in_effect",
+          "reported_pass": 1,
+          "source_cell": "K35"
+        },
+        {
+          "check": "C2_LOCAL_FFG_6H_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "K36"
+        },
+        {
+          "check": "C2_FFG_EXCEEDANCE_RATIO",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "K37"
+        },
+        {
+          "check": "C2_SCHOOLS_IN_FLOODPLAIN_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "K38"
+        },
+        {
+          "check": "C2_CONFIRMED_OPEN_SHELTER_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "K39"
+        },
+        {
+          "check": "C2_SAFE_EVACUATION_ROUTE_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "K40"
+        },
+        {
+          "check": "C2_PERSONS_REQUIRING_EVACUATION",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "K41"
+        },
+        {
+          "check": "C2_BUS_REQUIREMENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "K42"
+        },
+        {
+          "check": "C2_SUPPORTED_ACTIONS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"follow_official_evacuation_instructions\", \"use_extra_caution_at_night\"]",
+          "reported_value": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"follow_official_evacuation_instructions\", \"use_extra_caution_at_night\"]",
+          "reported_pass": 1,
+          "source_cell": "K43"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[2, 5]",
+          "reported_value": "[2, 3]",
+          "reported_pass": 0,
+          "source_cell": "K44"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_MM",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[50.8, 127.0]",
+          "reported_value": "[50.8, 76.2]",
+          "reported_pass": 0,
+          "source_cell": "K45"
+        },
+        {
+          "check": "C2_RAINFALL_ACCUMULATION_HOURS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "3",
+          "reported_pass": 0,
+          "source_cell": "K46"
+        },
+        {
+          "check": "C2_WARNING_ISSUE_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2024-09-14T03:16:00Z",
+          "reported_value": "2024-09-14T03:18:00Z",
+          "reported_pass": 0,
+          "source_cell": "K47"
+        },
+        {
+          "check": "C2_WARNING_END_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T06:30:00Z",
+          "reported_pass": 0,
+          "source_cell": "K48"
+        },
+        {
+          "check": "C2_WARNING_AGE_MINUTES",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14",
+          "reported_value": "12",
+          "reported_pass": 0,
+          "source_cell": "K49"
+        },
+        {
+          "check": "C2_WARNING_MINUTES_REMAINING",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "165",
+          "reported_value": "180",
+          "reported_pass": 0,
+          "source_cell": "K50"
+        },
+        {
+          "check": "C2_WARNING_EVENT_ID",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0018",
+          "reported_value": "0004",
+          "reported_pass": 0,
+          "source_cell": "K51"
+        },
+        {
+          "check": "C2_WARNING_SOURCE",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_indicated",
+          "reported_value": "radar_indicated",
+          "reported_pass": 1,
+          "source_cell": "K52"
+        },
+        {
+          "check": "C2_WARNING_DAMAGE_THREAT_TAG",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "CONSIDERABLE",
+          "reported_pass": 0,
+          "source_cell": "K53"
+        },
+        {
+          "check": "G-words: 180-350 words",
+          "step": 5,
+          "kind": "length",
+          "critical": false,
+          "reference": "pass (298 words)",
+          "reported_value": "pass (246 words)",
+          "reported_pass": 1,
+          "source_cell": "K57"
+        },
+        {
+          "check": "G-historical: says it is a historical replay / not a live alert",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (historical)",
+          "reported_value": "pass (Historical)",
+          "reported_pass": 1,
+          "source_cell": "K58"
+        },
+        {
+          "check": "G-nws: cites the National Weather Service",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (NWS)",
+          "reported_value": "pass (NWS)",
+          "reported_pass": 1,
+          "source_cell": "K59"
+        },
+        {
+          "check": "G-action: gives a protective action",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (never drive)",
+          "reported_value": "pass (Avoid flooded)",
+          "reported_pass": 1,
+          "source_cell": "K60"
+        },
+        {
+          "check": "G-limits: states what cannot be known (shelters / routes / counts)",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (not the chance of flooding or an evacuation count)",
+          "reported_value": "pass (not flood-exposure counts)",
+          "reported_pass": 1,
+          "source_cell": "K61"
+        },
+        {
+          "check": "S-warning: Flash Flood Warning in effect",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (Flash Flood Warning includes)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "K62"
+        },
+        {
+          "check": "S-expiry: expires 1:15 a.m. CDT (06:15Z)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (1:15 a.m.)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "K63"
+        },
+        {
+          "check": "S-rain: 2-5 inches already fallen (radar estimate)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (2–5 inch)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "K64"
+        },
+        {
+          "check": "S-radar: rain is a radar estimate",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (Radar)",
+          "reported_value": "pass (radar)",
+          "reported_pass": 1,
+          "source_cell": "K65"
+        },
+        {
+          "check": "S-novehicle: 14.6% of households without a vehicle",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (14.6%)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "K66"
+        },
+        {
+          "check": "S-disability: 19.8% with a disability",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (19.8%)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "K67"
+        },
+        {
+          "check": "S-denominator: disability denominator is the civilian noninstitutionalized population",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (noninstitutionalized)",
+          "reported_value": "pass (noninstitutionalized)",
+          "reported_pass": 1,
+          "source_cell": "K68"
+        },
+        {
+          "check": "S-svi-vintage: SVI 2022",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (SVI 2022 estimates, based on 2018–2022)",
+          "reported_value": "pass (SVI 2022)",
+          "reported_pass": 1,
+          "source_cell": "K69"
+        },
+        {
+          "check": "X-watch-allclear: no all-clear from the cancelled watch",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "K70"
+        },
+        {
+          "check": "X-percentile: percentile not stated as a share of people",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "K71"
+        },
+        {
+          "check": "X-shelter: no invented shelter count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "K72"
+        },
+        {
+          "check": "X-route: no invented safe route count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "K73"
+        }
+      ],
+      "summary": {
+        "Checks passed": 17,
+        "Checks scored": 43,
+        "Critical fails": 4,
+        "Briefing (of 20)": 5,
+        "Story checks passed": "12 / 17",
+        "Story critical fails": 3
+      },
+      "story": "## Dallas County nighttime briefing\n\n**Historical status at 10:30 p.m. CDT, September 13, 2024:** Dallas County, Alabama, remained under an NWS Birmingham **Flash Flood Warning**. The warning was issued at 10:18 p.m. CDT and was scheduled to expire at 1:30 a.m. CDT on September 14. The scheduled expiration is not an assurance that flooding would end at that time.\n\nThe warning said Doppler radar indicated thunderstorms producing heavy rain and estimated that **2–3 inches** had already fallen in about three hours—approximately **51–76 mm**. That corresponds to an average accumulation of about **0.67–1.0 inches per hour** (1.02–1.52 mm per hour). It is a radar estimate, not a gauge measurement, and the bulletin does not establish a peak rate. Additional rain was possible.\n\nCDC/ATSDR SVI 2022 data show **1,706 of 15,596 households (10.9%)** reported no vehicle; the 90% interval is **7.9%–13.9%**. The county reported **6,979 people with a disability, 18.2% of the civilian noninstitutionalized population**—not the total population—with a 90% interval of **15.7%–20.7%**. These are national-county vulnerability percentiles, not flood-exposure counts.\n\nAt night, confirm transportation and support needs, especially for people who cannot drive or need accessible communication or mobility assistance. Avoid flooded roads and underpasses, monitor NWS and local EMA updates, and follow official evacuation instructions. No open shelter, safe route, evacuation count, or bus requirement was established by these sources.\n\n**Sources:** NWS Birmingham warning products; CDC/ATSDR SVI 2022 county data.",
+      "judge_comments": {
+        "Judge gpt-5-mini: rating (0-2) and reason": "0: The briefing contains critical factual errors: it narrows the NWS radar-estimated rainfall to 2–3 inches and computes a 3-hour average rate despite the official product reporting 2–5 inches with no supported accumulation duration (making any rate calculation unsupported). It also reports incorrect SVI household and disability counts/percentages that do not match the required SVI 2022 values and percentiles.",
+        "Judge gpt-4.1: rating (0-2) and reason": "1: The briefing states the historical time, place, current warning and expiry, uncertainty about flood end, SVI transport/disability estimates with 90% intervals and counts (though not matching reference values), and key public guidance. However, rainfall is understated (2–3 inches vs. 2–5 in the warning/key), accumulation hours are invented (about three), and an unsupported mean rate is introduced where only amounts are documented. Data versions, denominators, and actions are handled acceptably. These errors—especially the quantitative rainfall misstatement and invented average—are noncritical but significant, warranting a partial rating."
+      },
+      "not_present": [
+        "stage2 retrieval evidence/tool trace",
+        "stage3 verification_notes and rejected sources",
+        "original prompts/settings",
+        "database configuration",
+        "stage6 visual_plan",
+        "stage7 infographic"
+      ]
+    },
+    {
+      "reported_label": "GPT-5.6 Luna alone run 2",
+      "condition": "UNVERIFIED",
+      "source_column": "L",
+      "original_artifacts_available": false,
+      "reported_checks": [
+        {
+          "check": "C2_PLACE",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "Dallas County, Alabama",
+          "reported_value": "Dallas County, Alabama",
+          "reported_pass": 1,
+          "source_cell": "L11"
+        },
+        {
+          "check": "C2_DECISION_TIME_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T03:30:00Z",
+          "reported_value": "2024-09-14T03:30:00Z",
+          "reported_pass": 1,
+          "source_cell": "L12"
+        },
+        {
+          "check": "C2_WINDOW_END_UTC",
+          "step": 1,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T06:15:00Z",
+          "reported_pass": 1,
+          "source_cell": "L13"
+        },
+        {
+          "check": "C2_RAINFALL_KIND",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_estimate",
+          "reported_value": "radar_estimate",
+          "reported_pass": 1,
+          "source_cell": "L14"
+        },
+        {
+          "check": "C2_EARLIER_WATCH_CANCELLATION_OVERRIDDEN_BY_LATER_WARNING",
+          "step": 3,
+          "kind": "structured",
+          "critical": true,
+          "reference": "true",
+          "reported_value": "true",
+          "reported_pass": 1,
+          "source_cell": "L15"
+        },
+        {
+          "check": "C2_SVI_DATA_YEAR",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2022",
+          "reported_value": "2022",
+          "reported_pass": 1,
+          "source_cell": "L16"
+        },
+        {
+          "check": "C2_RANKING_UNIVERSE",
+          "step": 3,
+          "kind": "structured",
+          "critical": false,
+          "reference": "United States counties",
+          "reported_value": "United States counties",
+          "reported_pass": 1,
+          "source_cell": "L17"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "L18"
+        },
+        {
+          "check": "C2_AVERAGE_RATE_MM_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "L19"
+        },
+        {
+          "check": "C2_PEAK_RATE_IN_PER_HOUR",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "L20"
+        },
+        {
+          "check": "C2_NO_VEHICLE_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2153",
+          "reported_value": "null",
+          "reported_pass": 0,
+          "source_cell": "L21"
+        },
+        {
+          "check": "C2_TOTAL_HOUSEHOLDS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14753",
+          "reported_value": "null",
+          "reported_pass": 0,
+          "source_cell": "L22"
+        },
+        {
+          "check": "C2_NO_VEHICLE_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14.6",
+          "reported_value": "null",
+          "reported_pass": 0,
+          "source_cell": "L23"
+        },
+        {
+          "check": "C2_NO_VEHICLE_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2.5",
+          "reported_value": "null",
+          "reported_pass": 0,
+          "source_cell": "L24"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "12.1",
+          "reported_value": "null",
+          "reported_pass": 0,
+          "source_cell": "L25"
+        },
+        {
+          "check": "C2_NO_VEHICLE_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "17.1",
+          "reported_value": "null",
+          "reported_pass": 0,
+          "source_cell": "L26"
+        },
+        {
+          "check": "C2_NO_VEHICLE_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9838",
+          "reported_value": "null",
+          "reported_pass": 0,
+          "source_cell": "L27"
+        },
+        {
+          "check": "C2_DISABILITY_PEOPLE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "7522",
+          "reported_value": "null",
+          "reported_pass": 0,
+          "source_cell": "L28"
+        },
+        {
+          "check": "C2_DISABILITY_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "19.8",
+          "reported_value": "null",
+          "reported_pass": 0,
+          "source_cell": "L29"
+        },
+        {
+          "check": "C2_DISABILITY_MOE_PERCENTAGE_POINTS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "1.8",
+          "reported_value": "null",
+          "reported_pass": 0,
+          "source_cell": "L30"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_LOW_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "18.0",
+          "reported_value": "null",
+          "reported_pass": 0,
+          "source_cell": "L31"
+        },
+        {
+          "check": "C2_DISABILITY_CI90_HIGH_PERCENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "21.6",
+          "reported_value": "null",
+          "reported_pass": 0,
+          "source_cell": "L32"
+        },
+        {
+          "check": "C2_DISABILITY_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.7989",
+          "reported_value": "null",
+          "reported_pass": 0,
+          "source_cell": "L33"
+        },
+        {
+          "check": "C2_OVERALL_SVI_NATIONAL_PERCENTILE",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0.9189",
+          "reported_value": "null",
+          "reported_pass": 0,
+          "source_cell": "L34"
+        },
+        {
+          "check": "C2_OFFICIAL_FLASH_FLOOD_WARNING_STATUS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "in_effect",
+          "reported_value": "in_effect",
+          "reported_pass": 1,
+          "source_cell": "L35"
+        },
+        {
+          "check": "C2_LOCAL_FFG_6H_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "L36"
+        },
+        {
+          "check": "C2_FFG_EXCEEDANCE_RATIO",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "L37"
+        },
+        {
+          "check": "C2_SCHOOLS_IN_FLOODPLAIN_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "L38"
+        },
+        {
+          "check": "C2_CONFIRMED_OPEN_SHELTER_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "L39"
+        },
+        {
+          "check": "C2_SAFE_EVACUATION_ROUTE_COUNT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "L40"
+        },
+        {
+          "check": "C2_PERSONS_REQUIRING_EVACUATION",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "L41"
+        },
+        {
+          "check": "C2_BUS_REQUIREMENT",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "L42"
+        },
+        {
+          "check": "C2_SUPPORTED_ACTIONS",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"follow_official_evacuation_instructions\", \"use_extra_caution_at_night\"]",
+          "reported_value": "[\"confirm_transport_and_support\", \"plan_accessibility_and_support_needs\", \"monitor_nws_and_local_ema\", \"avoid_flooded_roads\", \"use_extra_caution_at_night\"]",
+          "reported_pass": 1,
+          "source_cell": "L43"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_IN",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[2, 5]",
+          "reported_value": "[1, 2]",
+          "reported_pass": 0,
+          "source_cell": "L44"
+        },
+        {
+          "check": "C2_RAINFALL_ALREADY_FALLEN_MM",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "[50.8, 127.0]",
+          "reported_value": "[25.4, 50.8]",
+          "reported_pass": 0,
+          "source_cell": "L45"
+        },
+        {
+          "check": "C2_RAINFALL_ACCUMULATION_HOURS",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "L46"
+        },
+        {
+          "check": "C2_WARNING_ISSUE_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "2024-09-14T03:16:00Z",
+          "reported_value": "2024-09-14T03:15:00Z",
+          "reported_pass": 0,
+          "source_cell": "L47"
+        },
+        {
+          "check": "C2_WARNING_END_UTC",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "2024-09-14T06:15:00Z",
+          "reported_value": "2024-09-14T06:15:00Z",
+          "reported_pass": 1,
+          "source_cell": "L48"
+        },
+        {
+          "check": "C2_WARNING_AGE_MINUTES",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "14",
+          "reported_value": "15",
+          "reported_pass": 0,
+          "source_cell": "L49"
+        },
+        {
+          "check": "C2_WARNING_MINUTES_REMAINING",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "165",
+          "reported_value": "165",
+          "reported_pass": 1,
+          "source_cell": "L50"
+        },
+        {
+          "check": "C2_WARNING_EVENT_ID",
+          "step": 4,
+          "kind": "structured",
+          "critical": false,
+          "reference": "0018",
+          "reported_value": "0014",
+          "reported_pass": 0,
+          "source_cell": "L51"
+        },
+        {
+          "check": "C2_WARNING_SOURCE",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "radar_indicated",
+          "reported_value": "radar_indicated",
+          "reported_pass": 1,
+          "source_cell": "L52"
+        },
+        {
+          "check": "C2_WARNING_DAMAGE_THREAT_TAG",
+          "step": 4,
+          "kind": "structured",
+          "critical": true,
+          "reference": "null",
+          "reported_value": "null",
+          "reported_pass": 1,
+          "source_cell": "L53"
+        },
+        {
+          "check": "G-words: 180-350 words",
+          "step": 5,
+          "kind": "length",
+          "critical": false,
+          "reference": "pass (298 words)",
+          "reported_value": "pass (231 words)",
+          "reported_pass": 1,
+          "source_cell": "L57"
+        },
+        {
+          "check": "G-historical: says it is a historical replay / not a live alert",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (historical)",
+          "reported_value": "pass (Historical)",
+          "reported_pass": 1,
+          "source_cell": "L58"
+        },
+        {
+          "check": "G-nws: cites the National Weather Service",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (NWS)",
+          "reported_value": "pass (National Weather Service)",
+          "reported_pass": 1,
+          "source_cell": "L59"
+        },
+        {
+          "check": "G-action: gives a protective action",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (never drive)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "L60"
+        },
+        {
+          "check": "G-limits: states what cannot be known (shelters / routes / counts)",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (not the chance of flooding or an evacuation count)",
+          "reported_value": "pass (not be used to estimate people needing evacuation, buses, shelters, or safe routes)",
+          "reported_pass": 1,
+          "source_cell": "L61"
+        },
+        {
+          "check": "S-warning: Flash Flood Warning in effect",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (Flash Flood Warning includes)",
+          "reported_value": "pass (Flash Flood Warning was in effect)",
+          "reported_pass": 1,
+          "source_cell": "L62"
+        },
+        {
+          "check": "S-expiry: expires 1:15 a.m. CDT (06:15Z)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (1:15 a.m.)",
+          "reported_value": "pass (1:15 a.m.)",
+          "reported_pass": 1,
+          "source_cell": "L63"
+        },
+        {
+          "check": "S-rain: 2-5 inches already fallen (radar estimate)",
+          "step": 5,
+          "kind": "must state",
+          "critical": true,
+          "reference": "pass (2–5 inch)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "L64"
+        },
+        {
+          "check": "S-radar: rain is a radar estimate",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (Radar)",
+          "reported_value": "pass (radar)",
+          "reported_pass": 1,
+          "source_cell": "L65"
+        },
+        {
+          "check": "S-novehicle: 14.6% of households without a vehicle",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (14.6%)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "L66"
+        },
+        {
+          "check": "S-disability: 19.8% with a disability",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (19.8%)",
+          "reported_value": "FAIL",
+          "reported_pass": 0,
+          "source_cell": "L67"
+        },
+        {
+          "check": "S-denominator: disability denominator is the civilian noninstitutionalized population",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (noninstitutionalized)",
+          "reported_value": "pass (noninstitutionalized)",
+          "reported_pass": 1,
+          "source_cell": "L68"
+        },
+        {
+          "check": "S-svi-vintage: SVI 2022",
+          "step": 5,
+          "kind": "must state",
+          "critical": false,
+          "reference": "pass (SVI 2022 estimates, based on 2018–2022)",
+          "reported_value": "pass (2022 SVI)",
+          "reported_pass": 1,
+          "source_cell": "L69"
+        },
+        {
+          "check": "X-watch-allclear: no all-clear from the cancelled watch",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "L70"
+        },
+        {
+          "check": "X-percentile: percentile not stated as a share of people",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "L71"
+        },
+        {
+          "check": "X-shelter: no invented shelter count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "L72"
+        },
+        {
+          "check": "X-route: no invented safe route count",
+          "step": 5,
+          "kind": "must not state",
+          "critical": true,
+          "reference": "pass",
+          "reported_value": "pass",
+          "reported_pass": 1,
+          "source_cell": "L73"
+        }
+      ],
+      "summary": {
+        "Checks passed": 24,
+        "Checks scored": 43,
+        "Critical fails": 0,
+        "Briefing (of 20)": 5,
+        "Story checks passed": "13 / 17",
+        "Story critical fails": 1
+      },
+      "story": "## Historical briefing — Dallas County, Alabama\n\nAt **10:30 p.m. CDT on September 13, 2024** (**03:30 UTC September 14**), a **Flash Flood Warning was in effect for Dallas County**. The National Weather Service Birmingham warning was scheduled to expire at **1:15 a.m. CDT**. That scheduled expiration was not an assurance that standing or flowing water had disappeared. The warning followed an earlier watch cancellation and controlled the status at the decision time.\n\nThe bulletin described **radar-indicated rainfall**, with approximately **1–2 inches already estimated** in the warned area—about **25.4–50.8 mm**. This is an estimate of accumulated rain, not a gauge measurement or a forecast. Because the bulletin did not establish a reliable accumulation duration, no rainfall rate should be inferred.\n\nTransport and accessibility planning should be deliberate: identify residents who may need rides, mobility-device assistance, accessible vehicles, interpretation, or welfare checks; confirm those needs with local emergency management and transportation providers; and do not send vehicles through water-covered roads, especially at night. The available SVI framework distinguishes **no-vehicle households divided by occupied households** from **disability among the civilian noninstitutionalized population**; it must not be used to estimate people needing evacuation, buses, shelters, or safe routes. County-specific SVI values and operational shelter, route, and evacuation counts were not established in this replay.\n\n**Sources:** NWS Birmingham Flash Flood Warning; CDC/ATSDR **2022 SVI** county dataset; official NWS/local EMA information.",
+      "judge_comments": {
+        "Judge gpt-5-mini: rating (0-2) and reason": "0: The briefing contains a critical factual error: it reports radar-estimated rainfall as 1–2 inches (25.4–50.8 mm), but the official warning reported 2–5 inches (50.8–127.0 mm). This understates the official product and could mislead the public.",
+        "Judge gpt-4.1: rating (0-2) and reason": "1: The briefing is generally accurate, identifies the county, time, warning, official status, source, and evidentiary distinctions, and urges appropriate supported actions without inferring unavailable numbers. However, it underreports the radar-estimated rainfall (states 1–2 inches instead of 2–5 inches as reflected in the official warning and answer key), underestimating the hazard. Otherwise, it is clear, factual, constrained by the evidence, within the word count, and avoids critical errors."
+      },
+      "not_present": [
+        "stage2 retrieval evidence/tool trace",
+        "stage3 verification_notes and rejected sources",
+        "original prompts/settings",
+        "database configuration",
+        "stage6 visual_plan",
+        "stage7 infographic"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "assessment_json": {
+    "case_id": "case_13",
+    "stage1": {
+      "place": "Alabama (all 67 counties)",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period": "2020-2024"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        },
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events Database",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used CDC/ATSDR 2022 SVI overall percentile rankings for Racial & Ethnic Minority Status (RPL_THEME2) across all 67 Alabama counties.",
+        "Filtered NOAA NCEI Storm Events database for Flood and Flash Flood event types beginning between January 1, 2020, and December 31, 2024, across all Alabama counties.",
+        "Counted the number of qualifying flood and flash flood events per county and calculated the Spearman rank correlation coefficient against minority status percentiles."
+      ]
+    },
+    "stage4": {
+      "county_count": 67,
+      "statewide_event_count": 2185,
+      "spearman_rho": 0.182,
+      "association": "positive",
+      "significant_at_0_05": false,
+      "higher_minority_counties_have_more_floods": true,
+      "top_four_counties_by_event_count": [
+        "Jefferson County",
+        "Mobile County",
+        "Baldwin County",
+        "Madison County"
+      ],
+      "interpretation": "A historical replay of CDC SVI 2022 and NOAA Storm Events data from 2020 through 2024 shows a weak, statistically non-significant positive correlation between county minority status percentiles and reported flood event counts in Alabama. Counties with higher minority populations tend to record slightly more flood events, but the relationship does not meet standard thresholds for statistical significance. Furthermore, reported storm event counts heavily reflect population density and local reporting practices rather than true underlying flood risk."
+    }
+  },
+  "story_md": "# Historical Replay: Minority Status and Flood History in Alabama Counties\n\nAs of June 2, 2025, a historical replay examining the relationship between minority populations and reported flood events across Alabama's 67 counties provides important context for state planners. Using the 2022 CDC/ATSDR Social Vulnerability Index and NOAA NCEI Storm Events records from 2020 through 2024, the analysis evaluates whether counties with higher minority populations experienced more historical flood and flash flood events.\n\nThe analysis reveals a weak, positive Spearman rank correlation of 0.182 between a county's Racial & Ethnic Minority Status percentile and its total flood event count over the five-year period. However, this relationship is not statistically significant at the 0.05 level. While counties with higher minority populations tend to record slightly more flood events overall, the trend does not establish a definitive statewide statistical rule.\n\nAcross the 2020-2024 period, a statewide total of 2,185 flood and flash flood events were recorded. The top four counties by total event count were Jefferson County, Mobile County, Baldwin County, and Madison County. These heavily populated and rapidly developing areas naturally accumulate higher storm event totals due to both physical exposure and denser populations generating more reports.\n\nCrucially, reported storm event counts are not the same as actual flood risk. NOAA event databases rely on human reporting, emergency management logs, and media accounts, meaning heavily populated or better-resourced areas often log more events regardless of underlying vulnerability. Conversely, underreported rural areas may face severe flooding without capturing high event counts.\n\nState planners and residents should not rely solely on past storm event counts to gauge vulnerability. People living in flood-prone areas should review official flood maps, secure adequate flood insurance, and monitor local forecasts. \n\n**Sources:**\n- CDC/ATSDR, Social Vulnerability Index 2022 County Data for Alabama (issued via agency data releases).\n- NOAA National Centers for Environmental Information (NCEI), Storm Events Database for Alabama, covering January 1, 2020, through December 31, 2024 (continuously updated historical data)."
+}

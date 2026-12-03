@@ -1,0 +1,58 @@
+135 
+WGUS84 KBMX 140151
+FLSBMX
+
+Flood Advisory
+National Weather Service Birmingham AL
+851 PM CDT Fri Sep 13 2024
+
+ALC021-047-105-140345-
+/O.NEW.KBMX.FA.Y.0120.240914T0151Z-240914T0345Z/
+/00000.N.ER.000000T0000Z.000000T0000Z.000000T0000Z.OO/
+Chilton AL-Dallas AL-Perry AL-
+851 PM CDT Fri Sep 13 2024
+
+...FLOOD ADVISORY IN EFFECT UNTIL 1045 PM CDT THIS EVENING...
+
+* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...A portion of central Alabama, including the following 
+  counties, Chilton, Dallas and Perry.
+
+* WHEN...Until 1045 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas. 
+
+* ADDITIONAL DETAILS...
+  - At 851 PM CDT, Doppler radar indicated torrential rain due to
+    thunderstorms. Minor flooding is ongoing or expected to begin
+    shortly in the advisory area. Between 1 and 3 inches of rain
+    have fallen.
+  - Some locations that will experience flooding include...
+    Selma, Valley Grande, Selmont-West Selmont, Maplesville,
+    Orrville, Potter Station, Dallas County Horse Arena, Memorial
+    Stadium, Old Cahaba Park, Paul M Grist State Park, Dallas
+    Lake, Parnell, Dannelly Reservoir, Selma University,
+    Summerfield, Skyharbor Airport, Edmund Pettus Bridge, Suttle,
+    Barrett Creek and Selma Drag Strip.
+
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Turn around, don't drown when encountering flooded roads. Most flood 
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the 
+dangers of flooding.
+
+&&
+
+LAT...LON 3284 8710 3284 8691 3266 8686 3266 8692
+      3258 8690 3254 8690 3205 8707 3205 8718
+      3209 8719 3210 8722 3212 8724 3212 8726
+      3214 8725 3214 8728 3220 8733 3267 8722
+
+
+$$
+
+75/Linhares

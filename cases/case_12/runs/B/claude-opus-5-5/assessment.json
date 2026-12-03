@@ -1,0 +1,57 @@
+{
+ "case_id": "case_12",
+ "stage1": {
+  "place": "Colbert County, Alabama",
+  "decision_time_utc": "2025-03-10T15:00:00Z",
+  "month_asked": "march"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "nClimGrid county monthly precipitation totals, 2020-2024",
+    "issue_utc": null
+   },
+   {
+    "issuer": "USGS",
+    "product_type": "Watershed Boundary Dataset",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time 10:00 a.m. CDT on 2025-03-10 is 15:00 UTC. Daylight saving time began on 2025-03-09, so the offset is UTC-5.",
+   "Only full-year records for 2020-2024 are in scope. Any January-March 2025 values are excluded because those months were incomplete at the decision time.",
+   "The contents of the NCEI nClimGrid county monthly precipitation records for Colbert County were not provided with this case. No monthly totals were available to average.",
+   "For that reason, all 12 monthly means, the March mean, the mean of the monthly means, March's rank, the wettest month and the March-versus-average comparison are recorded as null. They were not estimated from general climatology.",
+   "Watershed Boundary Dataset: Colbert County, in northwest Alabama, drains to the Tennessee River (HUC region 06). The river forms the county's northern border at the Muscle Shoals/Wilson-Pickwick reach, and Bear Creek, Cedar Creek and other local streams are Tennessee River tributaries.",
+   "The county does not lie in the Alabama River basin (part of HUC region 0315, Mobile-Alabama). The question's premise that local rain primes the Alabama River basin does not apply to this county.",
+   "The Tennessee River at this location is regulated by TVA dams, so river levels there also depend on reservoir operations, not only on local rainfall."
+  ]
+ },
+ "stage4": {
+  "monthly_mean_in": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "march_mean_in": null,
+  "mean_monthly_in": null,
+  "march_rank_wettest": null,
+  "wettest_month": null,
+  "march_wetter_than_average": null,
+  "county_river_basin": "tennessee_river",
+  "in_alabama_river_basin": false,
+  "interpretation": "The 2020-2024 monthly precipitation values for Colbert County were not available in this replay, so March's rank among the months and its comparison with the average month cannot be stated. Colbert County drains to the Tennessee River, not the Alabama River. Rain falling in the county therefore does not prime the Alabama River basin for flooding, whatever the monthly totals show."
+ }
+}

@@ -1,0 +1,145 @@
+======================================================================
+STAGE 1: RETRIEVING FLOOD CONTEXT DATA
+======================================================================
+
+[1.1+1.2] Analyzing query + extracting locations (parallel)...
+Processing user query: '# Case 11: Tuscaloosa County rain in October 2024
+
+**Situation.** It is 10 a.m. CST on Tuesday, November 12, 2024. A Tuscaloosa County, Alabama extension agent asks: "How much rain fell in Tuscaloosa County in October 2024, and how does that compare with recent Octobers?"
+
+**Rules.** This is a historical replay. Use only information that existed at the decision time: the NOAA NCEI county monthly precipitation totals (nClimGrid) as published by then. Rain is in inches with 2 decimals; 1 inch = 25.4 mm. Do not use later events or present-day data. If the sources do not state a value, write `null` (not 0 and not an estimate).
+
+**Formats.** Times are ISO 8601 in UTC with "Z"; dates are `YYYY-MM-DD`. Percentiles are the published 0-1 values with 4 decimals. Lists are in any order unless a field says otherwise.
+
+Work in five steps. Fill the matching part of `assessment.json` (`case_id`: "case_11") at each step.
+
+## Step 1: Understand the question (`stage1`)
+- `place`: write exactly "Tuscaloosa County, Alabama"
+- `decision_time_utc`
+- `period_month`: the month asked about, as `YYYY-MM`.
+
+## Step 2: Gather evidence (`stage2`)
+- `evidence_used`: every product or dataset you used, each as `{"issuer": ..., "product_type": ..., "issue_utc": ...}`; for a dataset give its name as `product_type` and `null` as `issue_utc` (for example `{"issuer": "CDC/ATSDR", "product_type": "SVI 2022", "issue_utc": null}`).
+
+## Step 3: Check the evidence (`stage3`)
+- `verification_notes`: list of notes: which records or values you used and any doubts about them.
+
+## Step 4: Analysis (`stage4`)
+- `precip_in` and `precip_mm` (1 decimal): the county total for the month.
+- `october_mean_2020_2023_in`: the mean October total over 2020-2023 (2 decimals).
+- `percent_of_mean` (integer) and `drier_than_mean` (true or false).
+- `interpretation`: two or three plain sentences.
+
+## Step 5: Public story (`story.md`, 180-350 words, plain language)
+Say that this is a historical replay. Give the total in inches and millimetres, the comparison with recent Octobers, and what a county average hides. Say what is not known, what people should do, and list your sources with their issue times.
+
+Return `assessment.json` and `story.md`.
+
+
+Return ONE JSON object and nothing else, with two keys: "assessment_json" (the assessment.json object) and
+"story_md" (the story.md text as a string).'
+
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 955, "completion_tokens": 13}
+Locations identified by OpenAI: ['Tuscaloosa County, Alabama']
+
+--- Geocoding: Tuscaloosa County, Alabama ---
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1206, "completion_tokens": 22}
+Coordinates: Lat=33.3227653, Lng=-87.460397
+Formatted Address: Tuscaloosa County, AL, USA
+
+✓ No precipitation forecast requested.
+
+
+[1.3+1.4] Retrieving DB data + KG context (parallel)...
+AS-OF MODE: cutoff 2024-11-12T16:00:00+00:00 (live forecast/NOAA calls off, no event data)
+--- Fetching contextual data for: Tuscaloosa County, Alabama (33.3227653, -87.460397) ---
+Fetching timezone information...
+
+[1.4] Retrieving relevant Knowledge Graph context...
+Timezone: America/Chicago (Central Time)
+Found County: Tuscaloosa (01125)
+Fetching NOAA + DB data in parallel...
+Found 13 historical flood events (limited to 30 closest).
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 720, "completion_tokens": 23}
+  Extracted concepts: ['Rainfall data for October 2024', 'Comparison with recent Octobers']
+Loaded BFE data: 13653 cross-sections
+  ⏱ All data fetched in 0.66s
+Successfully fetched all data.
+
+  Matched 2 ontology class(es): ['LocalPrecipitationPatterns', 'Flood Timing']
+  Warning: no leaf nodes matched via class filter, using top-3 ungrounded.
+  Retrieved 3 leaf node(s) (0 grounded, 3 ungrounded).
+
+✓ Successfully retrieved data for 1 location(s)
+✓ Matched 2 ontology classes
+
+======================================================================
+STAGE 2: FILTERING RELEVANT INFORMATION
+======================================================================
+
+==================================================
+INTELLIGENT CONTEXT SELECTION
+==================================================
+
+[Step 1] Analyzing query intent...
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1541, "completion_tokens": 170}
+Intent Analysis:
+  - Needs Forecast: False
+  - Needs Precip History: True
+  - Needs Flood History: False
+  - Needs SVI: False
+  - Needs River Gauges: False
+  - Needs Infrastructure: False
+  - Needs Land Cover: False
+  - Needs Elevation: False
+  - Needs BFE: False
+  - Needs Address-Level Elevation: False
+  - Needs Floodplain: False
+  - Needs Real-Time NOAA: False
+  - Needs County Info: True
+
+[Step 2] Knowledge Graph Path...
+  Concepts: ['Rainfall data for October 2024', 'Comparison with recent Octobers']
+  Matched classes: ['LocalPrecipitationPatterns', 'Flood Timing']
+  Evidence leaf nodes: 3
+    - FloodTiming (parent: FloodEvent, grounded: False)
+    - FloodTiming (parent: FloodEvent, grounded: False)
+    - LocalPrecipitationPatterns (parent: EnvironmentalContexts, grounded: False)
+  Graph paths:
+    -  -> FloodEvent -> FloodTiming
+    -  -> FloodEvent -> FloodTiming
+    -  -> EnvironmentalContexts -> LocalPrecipitationPatterns
+
+--- Filtering data for: Tuscaloosa County, Alabama ---
+  - Included county data.
+  - Included precipitation history.
+  - Included knowledge graph context.
+
+==================================================
+CONTEXT SELECTION COMPLETE
+==================================================
+
+======================================================================
+STAGE 3: GENERATING ANSWER
+======================================================================
+
+[3.1] Generating natural language answer using GPT-4o...
+CALL_USAGE {"model": "gpt-5", "prompt_tokens": 9700, "completion_tokens": 4810}
+ANSWER_USAGE {"model": "gpt-5", "prompt_tokens": 9700, "completion_tokens": 4810}
+✓ Answer generated successfully.
+
+
+======================================================================
+⏱  PIPELINE TIMING BREAKDOWN
+======================================================================
+  1.1+1.2_parallel_extract                   0.99s  (1.9%)
+  1.3+1.4_parallel_db_kg                     3.00s  (5.8%)
+  2.0_context_filtering                      1.15s  (2.2%)
+  3.1_llm_answer                            46.20s  (90.0%)
+  TOTAL                                     51.34s  (100.0%)
+======================================================================
+
+======================================================================
+Database connection closed.
+======================================================================
+Skipping map generation (API key issue or disabled).

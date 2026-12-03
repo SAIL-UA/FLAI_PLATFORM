@@ -1,0 +1,7 @@
+This is a historical replay for 10 a.m. CST on February 11, 2020, not a live flood alert. The question is whether the lowest point in Tuscaloosa was above the Black Warrior River’s projected crest at the Tuscaloosa (Oliver Lock and Dam) forecast point. I cannot give a defensible yes-or-no answer from the evidence available for this replay.
+
+The observed river stage is **not verified**, and the forecast crest is **not verified**. A river *stage* is a height measured above that gauge’s zero point; it is not, by itself, an elevation above sea level. To compare the crest with a land elevation, the gauge’s zero-point elevation must be added to the forecast crest stage. That calculation also requires a verified gauge datum and a verified elevation for Tuscaloosa’s lowest point. None of those values is established here. A stage must not be compared directly with a land elevation.
+
+People in low areas near the river should not treat this unanswered comparison as reassurance. They should follow instructions from local emergency officials, check the applicable NWS river forecast and warnings, and be ready to move to higher ground if directed. They should avoid flooded roads and never drive through floodwater.
+
+**Sources and issue times:** No NWS product issued by the decision time, USGS gauge datum, or USGS elevation dataset could be verified for this assessment; consequently, no source issue time can be reported. The missing values are not estimates of zero.

@@ -1,0 +1,40 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The case names CDC/ATSDR SVI 2022 county data as the only allowed source. The FLAI platform lists this dataset, but its contents were not given in the materials for this case.",
+   "I used only the SVI 2022 structure: the 4 themes, the 16 variables, and the rule that state percentiles rank a county among Alabama counties and national percentiles rank it among all U.S. counties.",
+   "I could not read the Jackson County, Alabama record (FIPS 01071). Every percentile is therefore null. I did not fill them from memory or estimate them, because the rules forbid that.",
+   "Because no values were available, I could not rank the themes or the variables. highest_theme, top_three_variables and top_variable are null.",
+   "Even with the data, SVI percentiles are county-wide estimates from the 2018-2022 American Community Survey. They carry sampling error and do not describe the people living in a particular flooded area.",
+   "Decision time: 10:00 CDT (UTC-5) on 2025-06-02 is 15:00 UTC."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": null,
+  "overall_svi_national_percentile": null,
+  "theme_state_percentiles": {
+   "socioeconomic": null,
+   "household_characteristics": null,
+   "minority_status": null,
+   "housing_transportation": null
+  },
+  "highest_theme": null,
+  "top_three_variables": null,
+  "top_variable": null,
+  "interpretation": "The CDC/ATSDR SVI 2022 values for Jackson County, Alabama were not in the materials provided, so I cannot say which vulnerabilities are most pronounced. Ranking them without the data would be a guess. The next step is to pull the county's SVI 2022 record (FIPS 01071) and rank its four themes and 16 variables by state percentile."
+ }
+}

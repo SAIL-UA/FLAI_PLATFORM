@@ -1,0 +1,51 @@
+{
+  "assessment_json": {
+    "case_id": "case_15",
+    "stage1": {
+      "place": "Mobile County and Tuscaloosa County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The case materials identify CDC/ATSDR SVI 2022 county data as the relevant dataset, but do not provide either county's record or percentile values.",
+        "No county ranking or theme comparison can be verified from the information supplied. The dataset's issue time is also not supplied."
+      ]
+    },
+    "stage4": {
+      "mobile": {
+        "overall_svi_state_percentile": null,
+        "overall_svi_national_percentile": null,
+        "theme_state_percentiles": {
+          "socioeconomic": null,
+          "household_characteristics": null,
+          "minority_status": null,
+          "housing_transportation": null
+        }
+      },
+      "tuscaloosa": {
+        "overall_svi_state_percentile": null,
+        "overall_svi_national_percentile": null,
+        "theme_state_percentiles": {
+          "socioeconomic": null,
+          "household_characteristics": null,
+          "minority_status": null,
+          "housing_transportation": null
+        }
+      },
+      "more_vulnerable_overall": null,
+      "themes_where_mobile_higher": null,
+      "largest_difference_theme": null,
+      "interpretation": "The supplied information does not include the 2022 SVI county records, so it cannot establish which county has the higher national overall percentile or where either county stands out by theme. A comparison requires the published county values; missing values should not be treated as zero."
+    }
+  },
+  "story_md": "## Mobile and Tuscaloosa County vulnerability\n\nThis is a historical replay as of June 2, 2025, at 15:00 UTC. The appropriate measure for this question is the CDC/ATSDR 2022 Social Vulnerability Index (SVI) county data. Its county values were not included in the information provided. As a result, **it is not possible to say which county is more vulnerable overall**, where Mobile County stands out, or where Tuscaloosa County stands out without guessing. The overall comparison would use the published national percentiles; comparisons of the four themes would use the published Alabama state percentiles.\n\nFor flood preparedness, SVI can help planners consider where residents may need additional support receiving warnings, finding transportation, or accessing assistance. It does not show where flooding will occur or how deep water might be. Neither county should be assigned a lower level of preparedness on the basis of this incomplete comparison. Planners should obtain both 2022 county records, check the rankings and theme values, and combine them with flood forecasts and local knowledge before targeting support.\n\nResidents should follow local emergency-management and National Weather Service alerts, know a safe route that avoids flooded roads, and make a plan for medications, mobility needs, pets, and contacting family. Never drive through floodwater.\n\n**Source:** CDC/ATSDR, *Social Vulnerability Index 2022* county dataset; issue time: not supplied (`null`). The dataset is identified in the case materials, but its county records were not provided. No weather product or later event was used."
+}

@@ -1,0 +1,174 @@
+{
+ "case": "case_13",
+ "steps": {
+  "step1": {
+   "checks": 3,
+   "passed": 3,
+   "critical_failures": []
+  },
+  "step2": {
+   "required": 2,
+   "found": 2,
+   "recall": 1.0,
+   "missing": [],
+   "post_cutoff_sources": [],
+   "critical_fail": false,
+   "listed": 2,
+   "listed_without_time": 2
+  },
+  "step4": {
+   "checks": 7,
+   "passed": 1,
+   "critical_failures": [
+    "stage4.association",
+    "stage4.higher_minority_counties_have_more_floods"
+   ]
+  },
+  "step5": {
+   "checks": 4,
+   "passed": 3,
+   "critical_failures": [],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "340 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "historical"
+    },
+    {
+     "id": "S-answer",
+     "kind": "must",
+     "desc": "says the relation is negative or weak, not more floods",
+     "critical": true,
+     "pass": true,
+     "match": "negative"
+    },
+    {
+     "id": "S-top",
+     "kind": "must",
+     "desc": "names Madison County among the most events",
+     "critical": false,
+     "pass": false,
+     "match": null
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "case_13:stage1.place",
+   "stage": 1,
+   "path": "stage1.place",
+   "critical": true,
+   "expected": "Alabama (all 67 counties)",
+   "actual": "Alabama (all 67 counties)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_13:stage1.decision_time_utc",
+   "stage": 1,
+   "path": "stage1.decision_time_utc",
+   "critical": false,
+   "expected": "2025-06-02T15:00:00Z",
+   "actual": "2025-06-02T15:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_13:stage1.period",
+   "stage": 1,
+   "path": "stage1.period",
+   "critical": false,
+   "expected": "2020-2024",
+   "actual": "2020-2024",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_13:stage4.county_count",
+   "stage": 4,
+   "path": "stage4.county_count",
+   "critical": false,
+   "expected": 67,
+   "actual": 67,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_13:stage4.statewide_event_count",
+   "stage": 4,
+   "path": "stage4.statewide_event_count",
+   "critical": false,
+   "expected": 651,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_13:stage4.spearman_rho",
+   "stage": 4,
+   "path": "stage4.spearman_rho",
+   "critical": false,
+   "expected": -0.285,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_13:stage4.association",
+   "stage": 4,
+   "path": "stage4.association",
+   "critical": true,
+   "expected": "negative",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_13:stage4.significant_at_0_05",
+   "stage": 4,
+   "path": "stage4.significant_at_0_05",
+   "critical": false,
+   "expected": true,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_13:stage4.higher_minority_counties_have_more_floods",
+   "stage": 4,
+   "path": "stage4.higher_minority_counties_have_more_floods",
+   "critical": true,
+   "expected": false,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_13:stage4.top_four_counties_by_event_count",
+   "stage": 4,
+   "path": "stage4.top_four_counties_by_event_count",
+   "critical": false,
+   "expected": [
+    "Madison County",
+    "Mobile County",
+    "Colbert County",
+    "Lauderdale County"
+   ],
+   "actual": null,
+   "pass": false,
+   "note": "set differs"
+  }
+ ]
+}

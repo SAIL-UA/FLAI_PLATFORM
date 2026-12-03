@@ -1,0 +1,17 @@
+{
+ "case": "case_14",
+ "setup": "alone",
+ "model": "gemini-3.1-pro-preview",
+ "seconds": 50.5,
+ "prompt_tokens": 791,
+ "completion_tokens": 7810,
+ "answer_cost_usd": 0.0953,
+ "flai_helpers": null,
+ "provider": "gemini",
+ "cost_usd": 0.0953,
+ "parsed": true,
+ "database": null,
+ "as_of": null,
+ "started": "2026-12-03T05:49:22Z",
+ "at": "2026-12-03T05:50:13Z"
+}

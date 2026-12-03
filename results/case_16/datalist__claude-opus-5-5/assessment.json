@@ -1,0 +1,41 @@
+{
+ "case_id": "case_16",
+ "stage1": {
+  "place": "Marshall County, Alabama",
+  "decision_time_utc": "2025-04-06T11:15:00Z",
+  "window_end_utc": null
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time: 6:15 a.m. CDT on April 6, 2025. CDT is UTC-5, so this is 2025-04-06T11:15:00Z.",
+   "The contents of the FLAI datasets were not provided. These include the NWS Huntsville (KHUN) text products and the CDC/ATSDR SVI 2022 county table. No product or value was actually consulted, so evidence_used is empty.",
+   "Without the KHUN Flash Flood Warnings and Statements issued at or before 11:15Z, I cannot confirm which warnings were in effect, their VTEC event IDs, their expiration times or their area. Those fields are null, not [] or false, because 'none in effect' was not verified.",
+   "window_end_utc is null. The fallback (decision time plus 6 hours, 2025-04-06T17:15:00Z) applies only if no Flash Flood Warning was in effect, and that could not be verified.",
+   "svi_data_year is 2022 as the rules specify. By design, SVI 2022 is built from the ACS 2018-2022 5-year estimates. All Marshall County values (E_LIMENG, M_LIMENG, EP_LIMENG, MP_LIMENG, EPL_LIMENG in the Alabama and US county files) were not available, so they are null.",
+   "Scope caveat: county-level SVI describes the whole county, not the warning polygon. If a warning covers only part of the county, the county percentage is only an approximation for the warned area. Tract-level SVI 2022 overlaid on the warning polygon would be needed for a warning-area figure.",
+   "No estimates or values from memory were substituted, and no information from after the decision time was used."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "warning_expires_utc": null,
+  "county_fully_in_warning": null,
+  "svi": {
+   "svi_data_year": 2022,
+   "acs_period": "2018-2022",
+   "limited_english_people": null,
+   "limited_english_people_moe": null,
+   "limited_english_percent": null,
+   "limited_english_moe_percentage_points": null,
+   "limited_english_state_percentile": null,
+   "limited_english_national_percentile": null
+  },
+  "interpretation": "The share of Marshall County residents who speak English less than well cannot be reported here, because the SVI 2022 county values and the NWS Huntsville warning products were not available for this replay. The figure should be read from the SVI 2022 county file (EP_LIMENG with MP_LIMENG, and EPL_LIMENG for percentiles), and from tract-level data if the warning covers only part of the county. Translated alerts, Spanish first, should not wait for the exact number."
+ }
+}

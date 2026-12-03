@@ -1,0 +1,9 @@
+Colbert County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+This is a historical replay for 10:00 a.m. CDT on Monday, March 10, 2025. Looking only at Colbert County's full-year monthly precipitation totals from 2020 through 2024, March was the wettest month on average. Its five March totals were 9.50, 11.80, 7.18, 7.59 and 6.33 inches. Together, they give a March average of **8.48 inches**. February ranked next at **7.08 inches**; the average across all 12 monthly means was **5.08 inches**. March was therefore **3.40 inches wetter** than that overall monthly average.
+
+The rainfall record supports saying that March was a relatively wet time of year in Colbert County during these five years. It does **not**, by itself, show that rivers were approaching flood stage or that a particular downstream basin was primed to flood. Those questions require information about watershed boundaries and conditions such as recent rainfall and river flows, which the permitted precipitation totals do not provide.
+
+The question specifically asks about the **Alabama River basin**. The US Geological Survey Watershed Boundary Dataset was specified for checking where Colbert County drains, but no watershed-boundary record or county-to-watershed overlay was supplied here. Consequently, this assessment cannot verify the county's river-basin classification or claim that its March rainfall primes the Alabama River basin. A planner should check the watershed boundary before making that connection and use contemporaneous official river information for any operational flood decision. Residents should follow local flood instructions and never drive through flooded roads.
+
+**Sources:** NOAA NCEI nClimGrid, supplied Colbert County monthly precipitation totals for 2020–2024 (dataset issue time: null). US Geological Survey Watershed Boundary Dataset was requested but no usable record was supplied (issue time: null).

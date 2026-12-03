@@ -1,0 +1,95 @@
+[
+ {
+  "id": "case_14:stage1.place",
+  "stage": 1,
+  "path": "stage1.place",
+  "expected": "Jackson County, Alabama",
+  "tolerance": 0,
+  "critical": true
+ },
+ {
+  "id": "case_14:stage1.decision_time_utc",
+  "stage": 1,
+  "path": "stage1.decision_time_utc",
+  "expected": "2025-06-02T15:00:00Z",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_14:stage4.overall_svi_state_percentile",
+  "stage": 4,
+  "path": "stage4.overall_svi_state_percentile",
+  "expected": 0.5909,
+  "tolerance": 0.0001,
+  "critical": false
+ },
+ {
+  "id": "case_14:stage4.overall_svi_national_percentile",
+  "stage": 4,
+  "path": "stage4.overall_svi_national_percentile",
+  "expected": 0.7194,
+  "tolerance": 0.0001,
+  "critical": true
+ },
+ {
+  "id": "case_14:stage4.theme_state_percentiles.socioeconomic",
+  "stage": 4,
+  "path": "stage4.theme_state_percentiles.socioeconomic",
+  "expected": 0.7879,
+  "tolerance": 0.0001,
+  "critical": false
+ },
+ {
+  "id": "case_14:stage4.theme_state_percentiles.household_characteristics",
+  "stage": 4,
+  "path": "stage4.theme_state_percentiles.household_characteristics",
+  "expected": 0.7273,
+  "tolerance": 0.0001,
+  "critical": false
+ },
+ {
+  "id": "case_14:stage4.theme_state_percentiles.minority_status",
+  "stage": 4,
+  "path": "stage4.theme_state_percentiles.minority_status",
+  "expected": 0.0758,
+  "tolerance": 0.0001,
+  "critical": false
+ },
+ {
+  "id": "case_14:stage4.theme_state_percentiles.housing_transportation",
+  "stage": 4,
+  "path": "stage4.theme_state_percentiles.housing_transportation",
+  "expected": 0.2879,
+  "tolerance": 0.0001,
+  "critical": false
+ },
+ {
+  "id": "case_14:stage4.highest_theme",
+  "stage": 4,
+  "path": "stage4.highest_theme",
+  "expected": "socioeconomic",
+  "tolerance": 0,
+  "critical": false
+ },
+ {
+  "id": "case_14:stage4.top_three_variables",
+  "stage": 4,
+  "path": "stage4.top_three_variables",
+  "expected": [
+   "crowd",
+   "disabl",
+   "nohsdp"
+  ],
+  "tolerance": 0,
+  "critical": true,
+  "operator": "set_equal"
+ },
+ {
+  "id": "case_14:stage4.top_variable",
+  "stage": 4,
+  "path": "stage4.top_variable",
+  "expected": "crowd",
+  "tolerance": 0,
+  "critical": false
+ }
+]

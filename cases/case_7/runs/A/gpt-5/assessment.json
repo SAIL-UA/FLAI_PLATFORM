@@ -1,0 +1,82 @@
+{
+ "case_id": "case_7",
+ "stage1": {
+  "place": "Demopolis, Marengo County, Alabama",
+  "decision_time_utc": "2019-03-06T16:00:00Z",
+  "window_end_utc": "2019-03-09T18:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Statement (FLS)",
+    "issue_utc": "2019-03-06T15:33:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Warning (FLW)",
+    "issue_utc": "2019-03-05T14:47:00Z"
+   },
+   {
+    "issuer": "Southeast RFC (SERFC)",
+    "product_type": "River Forecast (RVA)",
+    "issue_utc": "2019-03-06T14:25:00Z"
+   },
+   {
+    "issuer": "NWS AHPS",
+    "product_type": "AHPS Hydrograph and Impact Statements (Demopolis L&D gauge)",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "KBMX Flood Statement (FLS) 2019-03-06T15:33Z: Current at decision time; contains latest observed stage and fall-below timing for the Tombigbee River at Demopolis.",
+   "KBMX Flood Warning (FLW) 2019-03-05T14:47Z: Still in effect; establishes the ongoing warning and its scheduled end time.",
+   "SERFC River Forecast (RVA) 2019-03-06T14:25Z: Current; provides forecast trend and supports fall-below timing.",
+   "AHPS Hydrograph/Impacts: Reference dataset for flood/impact thresholds for the Demopolis Lock & Dam gauge; used for impact level stages."
+  ],
+  "gauge_id": "DLDA1",
+  "warning_event_id": null,
+  "selected_product_issued_utc": "2019-03-06T15:33:00Z",
+  "bulletin_age_minutes": 27,
+  "observed_age_minutes": 60
+ },
+ "stage4": {
+  "latest_stage_ft": 72.7,
+  "latest_observation_utc": "2019-03-06T15:00:00Z",
+  "prior_stage_ft": 73.1,
+  "prior_observation_utc": "2019-03-06T09:00:00Z",
+  "observed_change_ft": -0.4,
+  "observation_interval_hours": 6,
+  "average_observed_change_ft_per_hour": -0.067,
+  "river_trend": "falling",
+  "flood_stage_ft": 68.0,
+  "above_flood_stage_ft": 4.7,
+  "current_category": "minor",
+  "previous_product_category": "minor",
+  "forecast_category": "minor",
+  "crest_already_occurred": true,
+  "crest_time_encoded_utc": null,
+  "crest_stage_ft": null,
+  "forecast_crest_ft": null,
+  "fall_below_flood_stage_encoded_utc": "2019-03-09T12:00:00Z",
+  "previous_fall_below_encoded_utc": "2019-03-09T18:00:00Z",
+  "fall_below_revision_minutes": -360,
+  "hours_until_fall_below": 68,
+  "current_flood_warning": true,
+  "warning_end_utc": "2019-03-09T18:00:00Z",
+  "warning_minutes_remaining": 4440,
+  "conditional_impact_levels_ft": [
+   68.0,
+   72.0,
+   77.0,
+   80.0
+  ],
+  "stage_below_lowest_impact_level_ft": -4.7,
+  "moderate_flood_stage_ft": 77.0,
+  "gauge_water_surface_elevation_ft": null,
+  "cabins_flooded_count": null,
+  "interpretation": "As of 16:00Z, the Tombigbee River at Demopolis is still in minor flood but falling at roughly 0.07 ft per hour. It is about 4.7 feet above flood stage and is expected to fall below flood stage by Saturday morning. Impact statements indicate some riverside cabins downstream of the dam flood around 72 ft; with the river above that, those cabins are still affected."
+ }
+}

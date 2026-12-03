@@ -1,0 +1,7 @@
+This is a historical replay using information available by the decision time, not a live alert. At **noon CDT on Wednesday, September 16, 2020 (17:00 UTC)**, a **Flash Flood Emergency** was in effect for Gulf Shores and Foley in Baldwin County. The NWS warning was scheduled to end at **1:30 p.m. CDT (18:30 UTC)**. A broader Flood Watch was also in effect.
+
+The warning described **15–20 inches of rain as having fallen**, based on radar, and said **another 2–4 inches were possible**. Those figures are radar-based estimates and a warning-period possibility—not verified measurements at every location and not a guaranteed storm-total rainfall amount. The products do not establish how many people needed evacuation, which shelters were open, whether safe routes were available, or how many roads, homes, or people were already affected.
+
+People in the warned area should **move to higher ground immediately**. Do not wait for water to rise, and do not walk or drive through flooded roads; turn around and find another way. Follow local emergency instructions and monitor official updates.
+
+**Sources:** NWS Mobile Flash Flood Warning, issued 2020-09-16 16:08 UTC; NWS Mobile Flood Watch, issued 2020-09-14 15:00 UTC.

@@ -1,0 +1,11 @@
+Gulf Shores and Foley, Baldwin County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+**Historical replay — Wednesday, September 16, 2020, noon CDT (2020-09-16T17:00Z).** This describes what the supplied National Weather Service products said at that decision time, not a live alert.
+
+**Flash flooding is a life-threatening emergency.** NWS Mobile’s Flash Flood Warning KMOB.FF.W.0032 expressly names Gulf Shores and Foley, declares a **FLASH FLOOD EMERGENCY**, and carries the **CATASTROPHIC** damage-threat tag. It is scheduled to end at 5:30 p.m. CDT (2020-09-16T22:30Z), 330 minutes after the decision time. That scheduled end does not mean floodwaters will be gone then. A second warning naming both towns, KMOB.FF.W.0031, remains scheduled through 1:00 p.m. CDT; its latest update says emergency management reported flash flooding already occurring. A flash flood watch also remains in effect through Thursday morning.
+
+The emergency says Doppler radar indicated **up to 20 inches** had already fallen somewhere in its broad warned area—not necessarily at either town. That upper bound equals 508 mm (20 × 25.4). Its **5–10 inches in eight hours** is expected additional rainfall, not rain already measured or a guaranteed storm total; the product gives no precipitation probability. Hurricane Sally’s rainbands were producing extremely heavy rain. NWS reported multiple water-rescue reports and water entering homes and businesses across the warned area, but gave no town-specific counts or flood depth. Confirmed open shelters and verified safe routes are also not established by these products.
+
+**Move to higher ground now.** Do not attempt to travel unless escaping an area subject to flooding or following an evacuation order. Never drive through flooded roads; monitor subsequent official instructions.
+
+**Sources, issued by NWS Mobile:** Flash Flood Warning KMOB.FF.W.0032, 2020-09-16T14:33Z; Flash Flood Warning KMOB.FF.W.0031 extension, 2020-09-16T16:48Z; Flood Watch KMOB.FF.A.0007 update, 2020-09-16T14:50Z.

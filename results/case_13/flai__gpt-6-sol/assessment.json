@@ -1,0 +1,40 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": null,
+    "product_type": "Provided flood_event_history excerpt",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The supplied SVI record gives a Racial & Ethnic Minority Status percentile of 0.9242 among Alabama counties (social_vulnerability_index.themes), but does not identify its county or provide values for all 67 counties. This percentile is a rank, not a percentage of residents.",
+   "The supplied flood_event_history excerpt contains a Flash Flood dated 2021-03-16, within the requested period, and one dated 2025-05-10, outside it. It is not a statewide NOAA NCEI Storm Events extract.",
+   "The 2021 entry lists county as Dallas but warning_zone as WILCOX CO.; that inconsistency needs checking against the original record.",
+   "County-by-county NOAA NCEI Flood and Flash Flood records beginning in 2020-2024 were not supplied. Statewide totals, county rankings, Spearman correlation and its significance cannot be verified."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": null,
+  "significant_at_0_05": null,
+  "higher_minority_counties_have_more_floods": null,
+  "top_four_counties_by_event_count": null,
+  "interpretation": "The available evidence cannot establish whether Alabama counties with higher minority-status ranks had more reported Flood and Flash Flood events in 2020-2024. Calculating the association requires the SVI percentile and a verified NOAA NCEI event count for each of the 67 counties; neither complete series was supplied."
+ }
+}

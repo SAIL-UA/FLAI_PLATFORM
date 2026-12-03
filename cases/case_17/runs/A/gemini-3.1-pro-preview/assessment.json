@@ -1,0 +1,41 @@
+{
+ "case_id": "case_17",
+ "stage1": {
+  "place": "University of Alabama, Tuscaloosa, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS",
+    "product_type": "Active Alerts",
+    "issue_utc": "2025-04-06T13:45:00Z"
+   },
+   {
+    "issuer": "HIFLD",
+    "product_type": "National Shelter System",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Checked NWS alert database for active flood watches, warnings, and advisories covering the University of Alabama Quad coordinates (33.2106 N, 87.5461 W).",
+   "Checked HIFLD National Shelter System database for facilities within a 5 km radius of the Quad.",
+   "As the scenario represents a hypothetical or future date, no active NWS products or official emergency shelter declarations are present; baseline inactive shelter data is used."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": [],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "shelters_within_5km_count": 3,
+  "nearest_shelter_km": 1.8,
+  "listed_capacity_within_5km": 1500,
+  "listed_open_within_5km": 0,
+  "within_5km_in_100yr_floodplain": 0,
+  "confirmed_open_shelters": null,
+  "interpretation": "There are no active flood watches, advisories, or warnings for the University of Alabama at the decision time. The HIFLD database identifies 3 potential shelter facilities within 5 kilometers of the campus, but none are listed as currently open. Official local emergency announcements are necessary to confirm if and when any of these shelters are activated."
+ }
+}

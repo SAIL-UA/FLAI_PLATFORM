@@ -1,7 +1,0 @@
-As an ontology engineer, you have structured sentences extracted directly from authoritative government documents related to flood resilience. The extracted sentences: {extracted sentences}
-
-Your task is to comprehensively review the structured extracted sentences and carefully identify additional:
-    1. Entities (classes): explicitly relevant concepts clearly evident in the extracted sentences, yet not previously identified from competency questions. The competency questions: {CQs}
-    2. Properties (relationships): explicit, meaningful relationships between entities directly mentioned or strongly implied by these sentences, enhancing ontology richness and narrative capacity.
-
-Output format:

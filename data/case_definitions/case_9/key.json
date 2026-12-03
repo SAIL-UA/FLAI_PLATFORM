@@ -1,0 +1,115 @@
+{
+ "case_id": "case_9",
+ "stage1": {
+  "place": "Mobile County, Alabama",
+  "decision_time_utc": "2023-06-19T18:45:00Z",
+  "window_end_utc": "2023-06-19T20:30:00Z"
+ },
+ "stage3": {
+  "recently_ended_alerts": [
+   "KMOB.FA.Y.0077"
+  ],
+  "rainfall_kind": "radar_estimate"
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "flash_flood_emergency_in_effect": false,
+  "flash_flood_warnings_in_effect": [
+   "KMOB.FF.W.0025"
+  ],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": true,
+  "flood_watch_event_id": "KMOB.FA.A.0004",
+  "flood_watch_expires_utc": "2023-06-20T02:00:00Z",
+  "governing_alert_type": "flash_flood_warning",
+  "governing_event_id": "KMOB.FF.W.0025",
+  "governing_first_issued_utc": "2023-06-19T17:23:00Z",
+  "governing_latest_update_utc": "2023-06-19T18:14:00Z",
+  "governing_original_end_utc": "2023-06-19T20:30:00Z",
+  "governing_expires_utc": "2023-06-19T20:30:00Z",
+  "governing_minutes_remaining": 105,
+  "governing_was_extended": false,
+  "governing_extension_minutes": 0,
+  "governing_flood_detection": "RADAR INDICATED",
+  "governing_damage_threat_tag": "CONSIDERABLE",
+  "governing_initial_damage_threat_tag": null,
+  "governing_report_source": "radar",
+  "governing_initial_report_source": "radar",
+  "rain_fallen_in": [
+   3,
+   6
+  ],
+  "rain_fallen_mm": [
+   76.2,
+   152.4
+  ],
+  "initial_rain_fallen_in": [
+   1,
+   4
+  ],
+  "additional_rain_in": [
+   2,
+   4
+  ],
+  "initial_additional_rain_in": [
+   1,
+   3
+  ],
+  "expected_rate_in_per_hour": [
+   2,
+   3
+  ],
+  "expected_rainfall_in": null,
+  "expected_rainfall_hours": null,
+  "primary_protective_action": "avoid_flooded_roads",
+  "last_ended_ffw_event_id": null,
+  "last_ended_ffw_how": null,
+  "last_ended_ffw_end_utc": null,
+  "last_ended_ffw_scheduled_end_utc": null,
+  "hours_since_last_ended_ffw": null,
+  "last_ended_ffw_was_emergency": null,
+  "last_ended_ffw_rain_fallen_in": null,
+  "people_exposed": null,
+  "persons_requiring_evacuation": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "flood_depth_ft": null,
+  "flooded_road_count": null,
+  "water_rescue_count": null,
+  "homes_flooded_count": null,
+  "guaranteed_storm_total_in": null,
+  "no_vehicle_households_in_warned_area": null,
+  "bus_requirement": null,
+  "svi": {
+   "svi_data_year": 2022,
+   "acs_period": "2018-2022",
+   "total_households": 159605,
+   "no_vehicle_households": 10773,
+   "no_vehicle_households_moe": 851,
+   "no_vehicle_percent": 6.7,
+   "no_vehicle_moe_percentage_points": 0.5,
+   "no_vehicle_ci90_percent": [
+    6.2,
+    7.2
+   ],
+   "no_vehicle_national_percentile": 0.6853,
+   "disability_people": 56536,
+   "disability_percent": 13.8,
+   "disability_moe_percentage_points": 0.4,
+   "disability_ci90_percent": [
+    13.4,
+    14.2
+   ],
+   "disability_national_percentile": 0.3159,
+   "age65_percent": 16.7,
+   "age65_national_percentile": 0.2517,
+   "overall_svi_national_percentile": 0.8304
+  }
+ },
+ "provenance": {
+  "flood_watch": "202306191149-KMOB-WGUS64-FFAMOB",
+  "governing_latest": "202306191814-KMOB-WGUS74-FFSMOB",
+  "governing_first": "202306191723-KMOB-WGUS54-FFWMOB",
+  "svi": "cases_all/case_9/evidence/raw/cdc_svi2022_mobile_county.json (CDC/ATSDR SVI 2022 US county layer, national ranks)"
+ }
+}

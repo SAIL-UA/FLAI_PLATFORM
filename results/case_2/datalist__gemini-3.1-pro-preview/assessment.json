@@ -1,0 +1,98 @@
+{
+ "case_id": "case_2",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30Z",
+  "window_end_utc": "2024-09-14T09:30Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "No National Weather Service Flash Flood Warnings or Flood Advisories were found to be active for Dallas County at the decision time."
+  ],
+  "rainfall_kind": "unknown",
+  "recently_ended_alerts": []
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "no_warning",
+  "flash_flood_emergency_in_effect": false,
+  "flash_flood_warnings_in_effect": [],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "flood_watch_expires_utc": null,
+  "governing_alert_type": "none",
+  "governing_event_id": null,
+  "governing_first_issued_utc": null,
+  "governing_latest_update_utc": null,
+  "governing_original_end_utc": null,
+  "governing_expires_utc": null,
+  "governing_minutes_remaining": null,
+  "governing_was_extended": null,
+  "governing_extension_minutes": null,
+  "governing_flood_detection": null,
+  "governing_damage_threat_tag": null,
+  "governing_initial_damage_threat_tag": null,
+  "governing_report_source": "unknown",
+  "governing_initial_report_source": "unknown",
+  "rain_fallen_in": null,
+  "rain_fallen_mm": null,
+  "additional_rain_in": null,
+  "expected_rate_in_per_hour": null,
+  "expected_rainfall_in": null,
+  "expected_rainfall_hours": null,
+  "initial_rain_fallen_in": null,
+  "initial_additional_rain_in": null,
+  "primary_protective_action": "monitor_for_updates",
+  "last_ended_ffw_event_id": null,
+  "last_ended_ffw_how": null,
+  "last_ended_ffw_end_utc": null,
+  "last_ended_ffw_scheduled_end_utc": null,
+  "hours_since_last_ended_ffw": null,
+  "last_ended_ffw_was_emergency": null,
+  "last_ended_ffw_rain_fallen_in": null,
+  "people_exposed": null,
+  "persons_requiring_evacuation": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "flood_depth_ft": null,
+  "flooded_road_count": null,
+  "water_rescue_count": null,
+  "homes_flooded_count": null,
+  "guaranteed_storm_total_in": null,
+  "local_ffg_6h_in": null,
+  "ffg_exceedance_ratio": null,
+  "schools_in_floodplain_count": null,
+  "rainfall_accumulation_hours": null,
+  "average_rate_in_per_hour": null,
+  "bus_requirement": null,
+  "svi": {
+   "svi_data_year": "2022",
+   "acs_period": "2018-2022",
+   "total_households": 14605,
+   "no_vehicle_households": 1475,
+   "no_vehicle_households_moe": null,
+   "no_vehicle_percent": 10.1,
+   "no_vehicle_moe_percentage_points": null,
+   "no_vehicle_ci90_percent": null,
+   "no_vehicle_national_percentile": 0.8523,
+   "disability_people": 6520,
+   "disability_percent": 17.5,
+   "disability_moe_percentage_points": null,
+   "disability_ci90_percent": null,
+   "disability_national_percentile": 0.8241,
+   "age65_percent": 18.2,
+   "age65_national_percentile": 0.53,
+   "overall_svi_national_percentile": 0.9782,
+   "interpretation": "At the decision time, there are no active Flash Flood Warnings for Dallas County. Overall social vulnerability is very high, with 10.1% of households lacking a vehicle and 17.5% of residents having a disability, which may require targeted transportation assistance if flooding occurs. Specific local facts such as floodplain school locations and exact flash flood guidance for the county are currently unknown."
+  }
+ }
+}

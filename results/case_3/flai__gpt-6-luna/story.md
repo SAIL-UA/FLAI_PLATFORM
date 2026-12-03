@@ -1,0 +1,9 @@
+Jefferson County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+This is a historical replay, not a live alert. At 8:30 p.m. CDT Wednesday, October 6, 2021 (2021-10-07T01:30:00Z), Jefferson County was under an NWS Flash Flood Warning, KBMX.FF.W.0063. The latest update said the warning remained in effect until 10:15 p.m. CDT (2021-10-07T03:15:00Z), 105 minutes after the decision time. It covered Jefferson and northwestern Shelby counties and carried a CONSIDERABLE damage-threat tag, not a flash-flood emergency tag. A Flood Advisory also covered northeastern Jefferson County, and a Flash Flood Watch remained in effect through Thursday morning.
+
+The warning said Doppler radar indicated heavy rain, with 3–5 inches already fallen (76.2–127.0 mm) and another 3–5 inches possible. These are radar-based rainfall estimates and a possible additional amount—not a gauge total or a guaranteed storm total. The warning described life-threatening flash-flood potential and impacts to urban areas, highways, streets, and underpasses. The products do not give counts of people exposed, flooded roads, rescues, flooded homes, open shelters, or safe routes.
+
+People in the warned area should move to higher ground now, avoid flooded roads and underpasses, and never drive through floodwater. Be especially cautious after dark, when flood hazards are harder to see, and monitor official updates. The warning’s scheduled end is not proof that flooding or danger will end then.
+
+Sources: NWS Birmingham Flash Flood Warning first issued 2021-10-07T00:17:00Z and updated 2021-10-07T01:14:00Z; Flood Statement/advisory 2021-10-06T23:43:00Z; Flash Flood Watch update 2021-10-06T20:05:00Z; Area Forecast Discussion 2021-10-06T20:47:00Z; Hydrologic Statement 2021-10-06T19:58:00Z; archived NWS event snapshot.

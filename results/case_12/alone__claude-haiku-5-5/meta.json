@@ -1,0 +1,17 @@
+{
+ "case": "case_12",
+ "setup": "alone",
+ "model": "claude-haiku-5-5",
+ "seconds": 13.9,
+ "prompt_tokens": 1084,
+ "completion_tokens": 3148,
+ "answer_cost_usd": 0.00168,
+ "flai_helpers": null,
+ "provider": "anthropic",
+ "cost_usd": 0.00168,
+ "parsed": false,
+ "database": null,
+ "as_of": null,
+ "started": "2026-12-03T05:27:07Z",
+ "at": "2026-12-03T05:27:20Z"
+}

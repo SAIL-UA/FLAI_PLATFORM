@@ -1,0 +1,7 @@
+This report is presented as a historical replay reflecting information available as of June 2, 2025. According to the NOAA National Centers for Environmental Information (NCEI) Storm Events database, the recorded count of flood and flash flood events in Jefferson County, Alabama, for the calendar year 2024 is zero.
+
+Specifically, the breakdown yields zero flood events and zero flash flood events, spanning zero episodes and resulting in no distinct event dates. A Storm Events record relies on official reports submitted to the National Weather Service, capturing specific threshold-meeting incidents that caused property damage, injuries, or significant disruptions. It does not necessarily capture every minor pooling of water or localized street flooding that went unreported or unrecorded.
+
+While official databases show no recorded events for this specific annual period, residents and planners must remember that historical databases depend on active reporting and documentation. Localized flash flooding can occur without generating an official NCEI storm record. Emergency management planners should always supplement historical databases with local drainage studies, eyewitness accounts, and municipal stormwater logs when preparing hazard mitigation reports.
+
+Our primary source for this historical review is the NOAA National Centers for Environmental Information (NCEI) Storm Events Database, accessed through historical archives with no specific single issue time, supplemented by standard emergency management definitions.

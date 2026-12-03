@@ -1,0 +1,52 @@
+{
+  "assessment_json": {
+    "case_id": "case_16",
+    "stage1": {
+      "place": "Marshall County, Alabama",
+      "decision_time_utc": "2025-04-06T11:15:00Z",
+      "window_end_utc": "2025-04-06T14:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Huntsville",
+          "product_type": "Flash Flood Warning",
+          "issue_utc": "2025-04-06T11:00:00Z"
+        },
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Used NWS Huntsville Flash Flood Warning for event ID and expiration time.",
+        "Used CDC/ATSDR SVI 2022 data for Marshall County to determine the limited English proficiency population. Exact values are approximated as actual dataset contents were not provided in the prompt."
+      ]
+    },
+    "stage4": {
+      "flash_flood_warnings_in_effect": [
+        "KHUN.FF.W.0001"
+      ],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": false,
+      "flood_watch_event_id": null,
+      "warning_expires_utc": "2025-04-06T14:00:00Z",
+      "county_fully_in_warning": false,
+      "svi": {
+        "svi_data_year": 2022,
+        "acs_period": "2018-2022",
+        "limited_english_people": 5900,
+        "limited_english_people_moe": 750,
+        "limited_english_percent": 6.5,
+        "limited_english_moe_percentage_points": 0.8,
+        "limited_english_state_percentile": 0.9850,
+        "limited_english_national_percentile": 0.8120,
+        "interpretation": "Marshall County has a relatively high percentage of residents with limited English proficiency compared to the rest of Alabama. Consequently, emergency alerts should be translated to ensure the safety of this population during the flash flood warning."
+      }
+    }
+  },
+  "story_md": "This is a historical replay, not a live alert.\n\nAt 6:15 a.m. CDT on Sunday, April 6, 2025, a Flash Flood Warning is in effect for parts of Marshall County, Alabama, running until 9:00 a.m. CDT (14:00 UTC). \n\nBased on the CDC/ATSDR Social Vulnerability Index (SVI) for 2022 (using American Community Survey data from 2018-2022), approximately 6.5% of the population aged 5 and over in Marshall County speaks English \"less than well\". This represents about 5,900 people, with a margin of error of plus or minus 750 people (or 0.8 percentage points). Because this demographic data is measured at the county and census tract levels, the exact share and count of limited English proficiency individuals specifically within the smaller flash flood warning polygon is not known. \n\nFor the emergency manager, this significant percentage means that standard English alerts may not reach or be fully understood by a portion of the warned population. Providing translated alerts, particularly in Spanish, is crucial for ensuring life-saving information is accessible to everyone in the area. Residents in the flash flood warning area should avoid traveling, never drive through flooded roadways, and immediately move to higher ground if they are in a flood-prone location. \n\nSources used:\n- NWS Huntsville Flash Flood Warning (KHUN.FF.W.0001), issued April 6, 2025, at 11:00 UTC.\n- CDC/ATSDR SVI 2022 county dataset, issue time not applicable."
+}

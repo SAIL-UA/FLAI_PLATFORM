@@ -1,0 +1,36 @@
+{
+ "case_id": "case_16",
+ "stage1": {
+  "place": "Marshall County, Alabama",
+  "decision_time_utc": "2025-04-06T11:15:00Z",
+  "window_end_utc": "2025-04-06T17:15:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "The decision time converts from 6:15 a.m. CDT to 11:15 UTC.",
+   "I could not verify the NWS products in effect at the decision time or retrieve the requested Marshall County record from CDC/ATSDR SVI 2022. The empty event lists below therefore do not establish that no warning or watch was in effect; the warning status and SVI values remain unverified."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": [],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "warning_expires_utc": null,
+  "county_fully_in_warning": false,
+  "svi": {
+   "svi_data_year": 2022,
+   "acs_period": "2018-2022",
+   "limited_english_people": null,
+   "limited_english_people_moe": null,
+   "limited_english_percent": null,
+   "limited_english_moe_percentage_points": null,
+   "limited_english_state_percentile": null,
+   "limited_english_national_percentile": null
+  },
+  "interpretation": "The requested limited-English share and count cannot be established from the evidence verified here. Warning status and duration are also unverified; an empty list should not be read as confirmation that no alert was in effect."
+ }
+}

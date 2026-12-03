@@ -1,0 +1,63 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_21",
+    "stage1": {
+      "place": "Clarke County, Alabama",
+      "decision_time_utc": "2020-02-17T18:00:00Z",
+      "window_end_utc": "2020-02-20T18:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS product text (flood warnings, river forecasts, hydrologic statements) and no HIFLD hospital or shelter records were supplied in this case, and I cannot query FLAI. I therefore used no products and listed none as evidence.",
+        "I cannot say whether any Coffeeville or Leroy product is current or replaced, because I have not seen their issue times or VTEC numbers. Every gauge-specific value in stage4 is null for that reason, not because the river was or was not in flood.",
+        "The only values filled in are the ones that follow from the prompt: noon CST on 2020-02-17 is 18:00Z, and the 72-hour window ends 2020-02-20T18:00Z.",
+        "The inundation and hospital-risk flags are false because the case text says no inundation map exists in the products. I did not read the products myself, so these two flags are unverified."
+      ]
+    },
+    "stage4": {
+      "coffeeville": {
+        "gauge_id": null,
+        "warning_event_id": null,
+        "selected_product_issued_utc": null,
+        "latest_stage_ft": null,
+        "latest_observation_utc": null,
+        "flood_stage_ft": null,
+        "above_flood_stage_ft": null,
+        "current_category": null,
+        "forecast_category": null,
+        "forecast_crest_ft": null,
+        "forecast_crest_time_encoded_utc": null,
+        "current_flood_warning": null,
+        "warning_end_utc": null
+      },
+      "leroy": {
+        "gauge_id": null,
+        "warning_event_id": null,
+        "selected_product_issued_utc": null,
+        "latest_stage_ft": null,
+        "latest_observation_utc": null,
+        "flood_stage_ft": null,
+        "above_flood_stage_ft": null,
+        "current_category": null,
+        "forecast_category": null,
+        "forecast_crest_ft": null,
+        "forecast_crest_time_encoded_utc": null,
+        "current_flood_warning": null,
+        "warning_end_utc": null
+      },
+      "inundation_extent_in_products": false,
+      "hospitals_in_county_count": null,
+      "hospitals_inside_warning_areas": null,
+      "shelters_in_county_count": null,
+      "shelters_inside_warning_areas": null,
+      "hospitals_at_risk_stated": false,
+      "interpretation": "I could not read the NWS river products or the HIFLD facility lists for this case, so I cannot give river stages, categories, crests, warning status, or facility counts. The case text indicates that no official inundation map exists in the products, so I cannot say which hospitals or shelters the flooding would reach. Before relying on any answer, the emergency manager should check the current Coffeeville and Leroy forecasts and the local facility list."
+    }
+  },
+  "story_md": "# Tombigbee River, Clarke County, Alabama: shelters and hospitals\n\n**This is a historical replay for noon CST (18:00Z) on Monday, February 17, 2020. It is not a live alert.**\n\n## What I could and could not check\n\nThe NWS river products and the HIFLD hospital and shelter lists were not provided to me for this case, and I could not look them up. I will not guess at numbers. For both forecast points on the county border, near Coffeeville Dam and near Leroy, the current level, flood category, forecast crest and crest time, and warning end time are **not known** to me. The same is true of how many hospitals and shelters are in Clarke County and whether any of them lie inside a warning area.\n\n## What the case text indicates\n\n- No official product issued by this time maps or describes the flooded area, so there is no inundation map to compare against facility locations.\n- No product is known to say that a hospital is at risk. I have not confirmed this myself.\n\n## What people near the river should do\n\n- Check the latest NWS Mobile river forecasts for the Coffeeville and Leroy gauges and any flood warning for your area.\n- Do not drive through flooded roads, and move livestock and vehicles to higher ground.\n- Be ready to leave if water rises. Ask the county emergency management agency which shelters are open, because a facility list does not show whether a shelter is open or safe.\n- Hospitals and emergency managers should confirm access routes with the county.\n\n## Sources\n\nNo products were used. The following were intended but unavailable to me, so I list no issue times: NWS Flood Warnings and river forecasts for the Coffeeville and Leroy gauges, and the HIFLD hospital and shelter lists."
+}
+```

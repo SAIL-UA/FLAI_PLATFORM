@@ -1,0 +1,17 @@
+{
+ "case": "case_10",
+ "setup": "datalist",
+ "model": "gpt-5",
+ "seconds": 30.2,
+ "prompt_tokens": 875,
+ "completion_tokens": 3194,
+ "answer_cost_usd": 0.03303,
+ "flai_helpers": null,
+ "provider": "openai",
+ "cost_usd": 0.03303,
+ "parsed": true,
+ "database": null,
+ "as_of": null,
+ "started": "2026-12-03T05:05:41Z",
+ "at": "2026-12-03T05:06:11Z"
+}

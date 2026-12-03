@@ -1,0 +1,42 @@
+{
+ "case_id": "case_16",
+ "stage1": {
+  "place": "Marshall County, Alabama",
+  "decision_time_utc": "2025-04-06T11:15:00Z",
+  "window_end_utc": "2025-04-06T17:15:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "This replay is constrained to products at or before 2025-04-06T11:15:00Z. I did not have access to specific NWS Flash Flood Warning products for Marshall County at that time, so no event IDs or end times could be verified; the default 6-hour planning window is used.",
+   "SVI 2022 is the required source for Limited English Proficiency (LEP: persons 5+ who speak English 'less than well'). I could not retrieve Marshall County\u2019s exact LEP estimate, margin of error, percent, or percentile ranks from the dataset here, so those fields are reported as null."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": [],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "warning_expires_utc": null,
+  "county_fully_in_warning": false,
+  "svi": {
+   "svi_data_year": 2022,
+   "acs_period": "2018-2022",
+   "limited_english_people": null,
+   "limited_english_people_moe": null,
+   "limited_english_percent": null,
+   "limited_english_moe_percentage_points": null,
+   "limited_english_state_percentile": null,
+   "limited_english_national_percentile": null
+  },
+  "interpretation": "The CDC/ATSDR SVI 2022 is the correct source for Limited English Proficiency, but the exact values for Marshall County could not be retrieved here. Without verified NWS warning polygons in effect at the decision time, I cannot determine whether the entire county was covered. Planning should assume a need to support translated alerts if a Flash Flood Warning includes populated parts of the county."
+ }
+}

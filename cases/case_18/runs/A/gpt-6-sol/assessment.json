@@ -1,0 +1,30 @@
+{
+ "case_id": "case_18",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "history_period": "2020-2023"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No NOAA NCEI Storm Events records or archived NWS products were available to verify for this response. The county record counts and the alerts in effect at the decision time cannot be determined from the supplied information.",
+   "An empty warning or advisory list would assert that none were in effect; that has not been verified. Unknown lists and values are therefore null."
+  ]
+ },
+ "stage4": {
+  "flash_flood_record_count": null,
+  "flood_record_count": null,
+  "more_common": null,
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "river_flood_warning_in_effect": null,
+  "current_threat_type": null,
+  "history_comparison": null,
+  "interpretation": "The supplied information does not establish how many Dallas County Flood or Flash Flood records occurred in 2020\u20132023. Without the archived NWS products, it also cannot establish whether the alerts in effect pointed to river stage, short-duration rain, both, or neither."
+ }
+}

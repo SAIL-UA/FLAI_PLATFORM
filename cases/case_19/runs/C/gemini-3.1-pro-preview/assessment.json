@@ -1,0 +1,55 @@
+{
+ "case_id": "case_19",
+ "stage1": {
+  "place": "Montgomery, Montgomery County, Alabama",
+  "decision_time_utc": "2020-02-21T16:00:00Z",
+  "window_end_utc": "2020-02-24T16:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS",
+    "product_type": "Flood Statement",
+    "issue_utc": "2020-02-21T14:37:00Z"
+   },
+   {
+    "issuer": "NWS",
+    "product_type": "river_forecasts",
+    "issue_utc": "2020-02-21T14:17:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "The KBMX.FL.W.0031 Flood Statement for the Alabama River at Montgomery (MGMA1) is currently in effect and was used for the latest observation and forecast.",
+   "The product issued immediately before the latest statement did not contain an observed stage, so prior stage and change were recorded as null.",
+   "River forecasts product was consulted to confirm flood stages and forecast crest."
+  ],
+  "gauge_id": "MGMA1",
+  "warning_event_id": "KBMX.FL.W.0031",
+  "selected_product_issued_utc": "2020-02-21T14:37:00Z",
+  "bulletin_age_minutes": 83,
+  "observed_age_minutes": 120
+ },
+ "stage4": {
+  "latest_stage_ft": 42.0,
+  "latest_observation_utc": "2020-02-21T14:00:00Z",
+  "prior_stage_ft": null,
+  "prior_observation_utc": null,
+  "observed_change_ft": null,
+  "flood_stage_ft": 35.0,
+  "above_flood_stage_ft": 7.0,
+  "current_category": "minor",
+  "forecast_category": "minor",
+  "forecast_crest_ft": 44.2,
+  "forecast_crest_time_encoded_utc": "2020-02-22T06:00:00Z",
+  "fall_below_flood_stage_encoded_utc": null,
+  "current_flood_warning": true,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [
+   45.0,
+   50.0
+  ],
+  "interpretation": "The Alabama River at Montgomery is at 42.0 feet, which is 7.0 feet above the flood stage of 35.0 feet. Minor flooding is occurring, and the river is forecast to crest near 44.2 feet on Saturday morning before beginning to fall. This crest is expected to remain below the 45.0-foot threshold where residential flooding typically begins."
+ }
+}

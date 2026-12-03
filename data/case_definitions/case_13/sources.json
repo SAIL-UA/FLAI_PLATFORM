@@ -1,0 +1,18 @@
+{
+ "cutoff_utc": "2025-06-02T15:00:00Z",
+ "required": [
+  {
+   "issuer": "CDC/ATSDR",
+   "product_type": "SVI",
+   "issue_utc": null,
+   "why": "SVI 2022 county data"
+  },
+  {
+   "issuer": "NOAA NCEI",
+   "product_type": "Storm Events",
+   "issue_utc": null,
+   "why": "Flood and Flash Flood records"
+  }
+ ],
+ "optional": []
+}

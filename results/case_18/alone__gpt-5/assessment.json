@@ -1,0 +1,36 @@
+{
+ "case_id": "case_18",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "history_period": "2020-2023"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA/NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Storm Events Database (NOAA/NCEI) is the specified source for counting 2020-2023 Flood and Flash Flood records in Dallas County, Alabama. Specific record counts were not directly available in the materials at hand.",
+   "No specific NWS VTEC products (watches, warnings, or advisories) issued on or before 2024-09-14T03:30Z were retrieved for Dallas County; therefore, in-effect alert lists below are left empty and should be treated as unknown rather than confirmed none."
+  ]
+ },
+ "stage4": {
+  "flash_flood_record_count": null,
+  "flood_record_count": null,
+  "more_common": "no_records",
+  "flash_flood_warnings_in_effect": [],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "river_flood_warning_in_effect": false,
+  "current_threat_type": "none",
+  "history_comparison": "no_records",
+  "interpretation": "We did not obtain the 2020\u20132023 Dallas County counts from the Storm Events database here, so we cannot say whether flash floods or river floods were more common. We also did not have specific NWS alerts in effect at 2024-09-14T03:30Z for Dallas County on hand. Treat the lack of listed alerts as unknown, not as confirmation that none were in effect."
+ }
+}

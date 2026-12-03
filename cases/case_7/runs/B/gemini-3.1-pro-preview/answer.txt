@@ -1,0 +1,70 @@
+{
+  "assessment_json": {
+    "stage1": {
+      "place": "Demopolis, Marengo County, Alabama",
+      "decision_time_utc": "2019-03-06T16:00:00Z",
+      "window_end_utc": "2019-03-16T00:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Statement",
+          "issue_utc": "2019-03-05T15:45:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham",
+          "product_type": "Flood Statement",
+          "issue_utc": "2019-03-06T15:30:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The latest Flood Statement (Mar 6) is current and provides the most recent observations and forecasts for DEMA1 (Tombigbee River at Demopolis).",
+        "The previous Flood Statement (Mar 5) has been replaced but is used to establish the prior observation, track the trend, and determine revision changes."
+      ],
+      "gauge_id": "DEMA1",
+      "warning_event_id": "KBMX.FL.W.0012",
+      "selected_product_issued_utc": "2019-03-06T15:30:00Z",
+      "bulletin_age_minutes": 30,
+      "observed_age_minutes": 60
+    },
+    "stage4": {
+      "latest_stage_ft": 77.1,
+      "latest_observation_utc": "2019-03-06T15:00:00Z",
+      "prior_stage_ft": 78.3,
+      "prior_observation_utc": "2019-03-05T15:00:00Z",
+      "observed_change_ft": -1.2,
+      "observation_interval_hours": 24,
+      "average_observed_change_ft_per_hour": -0.050,
+      "river_trend": "falling",
+      "flood_stage_ft": 68.0,
+      "above_flood_stage_ft": 9.1,
+      "current_category": "moderate",
+      "previous_product_category": "moderate",
+      "forecast_category": "moderate",
+      "crest_already_occurred": true,
+      "crest_time_encoded_utc": null,
+      "crest_stage_ft": 79.2,
+      "forecast_crest_ft": null,
+      "fall_below_flood_stage_encoded_utc": "2019-03-15T12:00:00Z",
+      "previous_fall_below_encoded_utc": "2019-03-15T06:00:00Z",
+      "fall_below_revision_minutes": 360,
+      "hours_until_fall_below": 212,
+      "current_flood_warning": true,
+      "warning_end_utc": "2019-03-16T00:00:00Z",
+      "warning_minutes_remaining": 13440,
+      "conditional_impact_levels_ft": [
+        68.0,
+        73.0
+      ],
+      "stage_below_lowest_impact_level_ft": -9.1,
+      "moderate_flood_stage_ft": 73.0,
+      "gauge_water_surface_elevation_ft": null,
+      "cabins_flooded_count": null,
+      "interpretation": "The Tombigbee River at Demopolis is currently experiencing moderate flooding but is steadily falling from a previous crest. Riverside cabins are still experiencing flooding as the current stage is 77.1 feet, well above the 73.0 feet impact level. The river will remain above flood stage for more than a week, eventually falling below 68.0 feet on March 15."
+    }
+  },
+  "story_md": "This is a historical replay of the flood event on the Tombigbee River at Demopolis on March 6, 2019, and is not a live alert.\n\nAs of the latest observation at 10:00 a.m. CST (15:00 UTC) on March 6, the Tombigbee River at Demopolis is at a stage of 77.1 feet. This is 9.1 feet above the flood stage of 68.0 feet, meaning the river is actively flooding. It is currently in a moderate flooding category, matching the moderate flooding observed the previous day.\n\nTo answer the public-information officer's questions directly: The river is still heavily in flood. However, the water level is steadily going down from an earlier crest. Over the past 24 hours, the river dropped 1.2 feet, decreasing at an average rate of 0.05 feet per hour. Forecasts predict it will take over a week for the water to completely recede; the river is expected to finally fall below the 68.0-foot flood stage on March 15 at 12:00 UTC. The official flood warning remains in effect until March 16 at 00:00 UTC.\n\nRegarding the riverside cabins, NWS impact statements note that at 73.0 feet, water begins to flood riverside cabins and enters the lower lock area. Because the current stage of 77.1 feet is significantly higher than 73.0 feet, those cabins are absolutely still flooding.\n\nWhat is not known from the official river products is the exact count of riverside cabins that are flooded, nor do the statements provide the precise water surface elevation above sea level.\n\nResidents in Marengo County should avoid navigating flooded areas, never drive through water-covered roadways, and follow any instructions provided by local emergency management officials.\n\nSources used in this assessment include the National Weather Service Birmingham Flood Statement issued on March 5, 2019, at 15:45 UTC, and the subsequent Flood Statement issued on March 6, 2019, at 15:30 UTC."
+}

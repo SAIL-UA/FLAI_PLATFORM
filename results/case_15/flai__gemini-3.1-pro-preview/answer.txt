@@ -1,0 +1,56 @@
+{
+  "assessment_json": {
+    "case_id": "case_15",
+    "stage1": {
+      "place": "Mobile County and Tuscaloosa County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Checked SVI 2022 overall national and state rankings for both Mobile and Tuscaloosa counties.",
+        "Compared the four theme state percentiles between the two counties.",
+        "Calculated the absolute differences in state percentiles to determine the largest gap."
+      ]
+    },
+    "stage4": {
+      "mobile": {
+        "overall_svi_state_percentile": 0.7424,
+        "overall_svi_national_percentile": 0.8304,
+        "theme_state_percentiles": {
+          "socioeconomic": 0.6364,
+          "household_characteristics": 0.5606,
+          "minority_status": 0.6818,
+          "housing_transportation": 0.7727
+        }
+      },
+      "tuscaloosa": {
+        "overall_svi_state_percentile": 0.2879,
+        "overall_svi_national_percentile": 0.651,
+        "theme_state_percentiles": {
+          "socioeconomic": 0.2576,
+          "household_characteristics": 0.0152,
+          "minority_status": 0.6364,
+          "housing_transportation": 0.7879
+        }
+      },
+      "more_vulnerable_overall": "Mobile County",
+      "themes_where_mobile_higher": [
+        "Socioeconomic Status",
+        "Household Characteristics",
+        "Racial & Ethnic Minority Status"
+      ],
+      "largest_difference_theme": "Household Characteristics",
+      "interpretation": "Mobile County has a higher overall social vulnerability than Tuscaloosa County, primarily driven by a massive gap in household characteristics. Tuscaloosa County has a marginally higher vulnerability regarding housing type and transportation, indicating both counties could face distinct evacuation challenges."
+    }
+  },
+  "story_md": "Mobile County belongs to Timezone: America/Chicago (Central Time)\nTuscaloosa County belongs to Timezone: America/Chicago (Central Time)\n\n**Historical Replay: Vulnerability Comparison Between Mobile and Tuscaloosa Counties**\n\nThis is a historical replay based on data available as of 10:00 a.m. CDT on Monday, June 2, 2025. During flood events, emergency planners rely on community risk metrics to direct resources where they are needed most. Based on the CDC/ATSDR Social Vulnerability Index (SVI) 2022, there are distinct differences between Mobile and Tuscaloosa Counties in Alabama.\n\nOverall, Mobile County is more socially vulnerable to disasters than Tuscaloosa County. Mobile County's overall national SVI percentile is 0.8304 (meaning it ranks more vulnerable than about 83% of all U.S. counties), whereas Tuscaloosa County sits lower at 0.6510.\n\nWhen we look at the specific themes driving these risks compared to other Alabama counties, Mobile County stands out with a significantly higher vulnerability in Household Characteristics. For instance, Mobile County has a state SVI percentile of 0.5606 in this category, compared to a very low 0.0152 in Tuscaloosa County. According to flood domain research, household demographics such as the presence of older adults and individuals with disabilities are critical factors. These groups often require specialized assistance and accessible transportation during emergency evacuations.\n\nConversely, Tuscaloosa County slightly edges out Mobile County in the Housing Type and Transportation category (0.7879 versus 0.7727 state percentiles). Both scores are relatively high, indicating that residents in both counties may face distinct evacuation challenges, such as living in mobile homes or lacking access to a personal vehicle.\n\nWhile this SVI data outlines broad socioeconomic vulnerabilities, it does not reveal the real-time, block-by-block situations or pinpoint the exact locations of specific vulnerable households. \n\nResidents in both counties should stay informed and formulate emergency plans early. If you lack transportation or require special medical assistance, contact your local emergency services to arrange for help before a flood or disaster strikes.\n\n**Sources Used:**\n- CDC/ATSDR Social Vulnerability Index (SVI) 2022 (Issue time: null)"
+}

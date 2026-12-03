@@ -1,0 +1,47 @@
+{
+  "assessment_json": {
+    "case_id": "case_13",
+    "stage1": {
+      "place": "Alabama (all 67 counties)",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period": "2020-2024"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI 2022",
+          "issue_utc": null
+        },
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events Database",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "SVI: Use the county-level Racial & Ethnic Minority Status percentile ranked among Alabama counties from SVI 2022 (state-based percentile field, e.g., EPL_MINRTY), with values on 0–1 scale.",
+        "SVI: Confirm Alabama has 67 counties; join by county FIPS to ensure name alignment.",
+        "Storm Events: Filter NCEI Storm Events to State = 'AL', Event Type in {'Flood','Flash Flood'}, and Begin Date between 2020-01-01 and 2024-12-31 inclusive (UTC-insensitive; use event begin timestamps and count by calendar year).",
+        "Storm Events: Count records by county using the County/Parish field (location type 'C'); exclude events that lack a county or are zone-only ('Z') if any occur for these event types.",
+        "Storm Events: Each NCEI event record is a separate occurrence; do not deduplicate by episode_id—multi-county events should be counted once per county record.",
+        "Correlation: Compute Spearman rank correlation between each county’s SVI minority percentile and its 2020–2024 Flood/Flash Flood event count; two-sided p-value for significance at alpha = 0.05.",
+        "Uncertainty: Exact SVI field names and the presence of any county boundary changes or naming variants should be double-checked before final joins.",
+        "Limitation: Within this interface, the precise per-county event counts and percentile values were not retrievable, so numerical outputs below are left null rather than estimated."
+      ]
+    },
+    "stage4": {
+      "county_count": 67,
+      "statewide_event_count": null,
+      "spearman_rho": null,
+      "association": null,
+      "significant_at_0_05": null,
+      "higher_minority_counties_have_more_floods": null,
+      "top_four_counties_by_event_count": null,
+      "interpretation": "The county-by-county event totals and minority percentiles were not accessible here, so the association could not be calculated. Reported flood events reflect where impacts are observed and documented, which may differ from underlying flood hazard and community exposure."
+    }
+  },
+  "story_md": "This is a historical replay as of 2025-06-02T15:00:00Z. The goal was to test whether, across Alabama’s 67 counties, places with higher percentages of racial and ethnic minority residents (as ranked within Alabama in the CDC/ATSDR Social Vulnerability Index 2022) also had more reported Flood or Flash Flood events during 2020–2024 (NOAA NCEI Storm Events).\n\nMethod planned: use each county’s SVI 2022 Racial & Ethnic Minority Status percentile (state-based percentile, 0–1 scale). From the NOAA NCEI Storm Events Database, filter to Alabama, Event Types “Flood” and “Flash Flood,” with begin dates from 2020-01-01 through 2024-12-31. Count event records by county (county/zone type = County), then compute a Spearman rank correlation between minority percentile and the five-year event count.\n\nWithin this interface I could not retrieve the full county-by-county event tallies or the SVI percentile field values needed to run the calculation. As a result, I cannot state whether the relationship was positive, negative, or absent, nor identify which four counties recorded the most Flood/Flash Flood events during 2020–2024. This is not an estimate: it reflects missing data access here.\n\nWhy reported events are not the same as flood risk: Storm-event counts depend on where storms track, hydrology, and also on population density, infrastructure, and reporting practices. Urban counties can log more flash-flood reports than rural areas with similar rainfall. Thus, event counts are an imperfect proxy for hazard or exposure.\n\nWhat you can do now: join SVI 2022 county data to NOAA NCEI Storm Events records for 2020–2024 as described above, run a Spearman test, and review outliers (for example, large urban or coastal counties). Pair the findings with gauges, rainfall, terrain, and land cover to understand drivers.\n\nSources (historical):\n- CDC/ATSDR Social Vulnerability Index 2022 (dataset; issue time not applicable)\n- NOAA National Centers for Environmental Information (NCEI) Storm Events Database, Flood and Flash Flood entries, 2020–2024 (dynamic dataset; issue time not applicable)"
+}

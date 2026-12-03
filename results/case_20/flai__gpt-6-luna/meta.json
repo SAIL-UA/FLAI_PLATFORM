@@ -1,0 +1,22 @@
+{
+ "case": "case_20",
+ "setup": "flai",
+ "model": "gpt-6-luna",
+ "seconds": 37.9,
+ "prompt_tokens": 31351,
+ "completion_tokens": 4830,
+ "answer_cost_usd": 0.00555,
+ "flai_helpers": {
+  "calls": 4,
+  "prompt_tokens": 5918,
+  "completion_tokens": 242,
+  "cost_usd": 0.01722
+ },
+ "provider": "openai",
+ "cost_usd": 0.02277,
+ "parsed": true,
+ "database": "flai_map_clean",
+ "as_of": "2020-02-11T16:00:00Z",
+ "started": "2026-12-03T07:25:25Z",
+ "at": "2026-12-03T07:26:03Z"
+}

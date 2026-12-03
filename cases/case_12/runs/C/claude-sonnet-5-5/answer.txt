@@ -1,0 +1,43 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_12",
+    "stage1": {
+      "place": "Colbert County, Alabama",
+      "decision_time_utc": "2025-03-10T15:00:00Z",
+      "month_asked": "march"
+    },
+    "stage2": {
+      "evidence_used": [
+        {"issuer": "NOAA NCEI", "product_type": "nClimGrid county monthly precipitation (Colbert County, AL, 2020-2024)", "issue_utc": null},
+        {"issuer": "USGS", "product_type": "Watershed Boundary Dataset", "issue_utc": null},
+        {"issuer": "NWS Huntsville (HUN)", "product_type": "Area Forecast Discussion", "issue_utc": "2025-03-10T11:04:00Z"},
+        {"issuer": "NWS", "product_type": "River forecast, Tennessee River at Florence (FLOA1)", "issue_utc": "2025-03-10T03:56:00Z"}
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Monthly means use only the 60 Colbert County records for 2020-2024 (five values per month). The 2025 January and February values were excluded because the question asks for 2020-2024.",
+        "The second location block (Alabama River basin) holds Dallas County data, not Colbert County. I did not use it for any Colbert value.",
+        "March totals: 9.50, 11.80, 7.18, 7.59, 6.33 = 42.40 in, so the mean is 8.48 in. March 2020 and March 2021 are especially wet. Five years is a short record, so the means are noisy (for example February 2020 was 12.70 in against 4.47 in in 2021).",
+        "Means were computed from the raw values and then rounded to 2 decimals. The mean of the 12 unrounded monthly means is 60.924/12 = 5.077, which rounds to 5.08.",
+        "The Watershed Boundary Dataset record was not in the supplied payload. The basin call (Tennessee River) rests on the Tennessee River at Florence gauge in the county snapshot and on general geographic knowledge that Colbert County (Muscle Shoals/Tuscumbia/Cherokee area) drains to the Tennessee River. It is not a verified WBD lookup.",
+        "The knowledge-graph evidence naming August and September as flood-prone comes from generic planning documents, is not specific to Colbert County, and was not used.",
+        "No flood watches or warnings were in effect for the county at the decision time. The Florence forecast crest is 10.8 ft on 2025-03-12T05:00:00Z, below the 16.0 ft action stage."
+      ]
+    },
+    "stage4": {
+      "monthly_mean_in": [6.51, 7.08, 8.48, 4.99, 3.61, 4.51, 4.87, 6.15, 4.30, 2.74, 2.60, 5.08],
+      "march_mean_in": 8.48,
+      "mean_monthly_in": 5.08,
+      "march_rank_wettest": 1,
+      "wettest_month": "march",
+      "march_wetter_than_average": true,
+      "county_river_basin": "tennessee_river",
+      "in_alabama_river_basin": false,
+      "interpretation": "In 2020-2024, March was Colbert County's wettest month, averaging 8.48 in against a 5.08 in monthly mean, so this time of year is typically wet and primes local soils and streams. However, Colbert County drains to the Tennessee River, not the Alabama River, so this wetness does not prime the Alabama River basin. Five years of data is a short record and monthly totals do not show flood risk on their own."
+    }
+  },
+  "story_md": "Colbert County belongs to Timezone: America/Chicago (Central Time). This is a historical replay. It is 10 a.m. CDT on Monday, March 10, 2025 (15:00 UTC), and a county planner asked whether this time of year is typically wet enough to prime the Alabama River basin for river flooding.\n\n**What the rainfall shows.** Using NOAA NCEI county monthly totals for 2020-2024, March is Colbert County's wettest month, averaging 8.48 inches. The average across all twelve months is 5.08 inches. February (7.08 in) and January (6.51 in) come next, and October (2.74 in) and November (2.60 in) are driest. So yes, March is typically a wet period locally.\n\n**Which river basin.** Colbert County drains to the Tennessee River, not the Alabama River. The Tennessee River gauge at Florence is the county's main river reference. So the wet March pattern tells us about the Tennessee River basin and local streams, not the Alabama River basin.\n\n**What is not known.** Five years is a short record, and monthly averages cannot say whether any one storm will cause flooding. I could not check the basin boundary file directly; the basin call rests on the Florence gauge and general geography.\n\n**Right now.** No flood watches or warnings are in effect. The Tennessee River at Florence is forecast to crest at 10.8 ft on March 12, below its 16 ft action stage. The Huntsville forecast office says the risk of heavy rain and severe weather is increasing for late Friday through Saturday, with timing still uncertain.\n\n**What to do.** Watch for updated forecasts and warnings this week. Know your flood risk, and never drive through flooded roads.\n\n**Sources.** NOAA NCEI nClimGrid county monthly precipitation (dataset, no issue time); USGS Watershed Boundary Dataset (dataset, no issue time); NWS Huntsville Area Forecast Discussion, 2025-03-10T11:04Z; NWS river forecast for Florence (FLOA1), 2025-03-10T03:56Z."
+}
+```

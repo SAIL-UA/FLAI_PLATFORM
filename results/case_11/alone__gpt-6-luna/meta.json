@@ -1,0 +1,17 @@
+{
+ "case": "case_11",
+ "setup": "alone",
+ "model": "gpt-6-luna",
+ "seconds": 15.6,
+ "prompt_tokens": 647,
+ "completion_tokens": 1994,
+ "answer_cost_usd": 0.00106,
+ "flai_helpers": null,
+ "provider": "openai",
+ "cost_usd": 0.00106,
+ "parsed": true,
+ "database": null,
+ "as_of": null,
+ "started": "2026-12-03T05:15:19Z",
+ "at": "2026-12-03T05:15:34Z"
+}

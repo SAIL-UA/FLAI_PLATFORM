@@ -1,0 +1,32 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "The CDC/ATSDR SVI 2022 county record for Jackson County, AL (FIPS 01071) was not provided in the question, and I could not query it. The prompt lists the datasets but gives no contents.",
+   "I do not recall the published percentiles reliably, so I did not estimate them. Every value field is null, as the rules require when a source does not state a value.",
+   "Because no values were available, I could not check for ties, for missing values (SVI marks these -999), or for gaps between the state and national rankings.",
+   "No NWS, river, Storm Events, land cover or HIFLD data were used. The question concerns long-term social vulnerability, not a current flood event."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": null,
+  "overall_svi_national_percentile": null,
+  "theme_state_percentiles": {
+   "socioeconomic": null,
+   "household_characteristics": null,
+   "minority_status": null,
+   "housing_transportation": null
+  },
+  "highest_theme": null,
+  "top_three_variables": null,
+  "top_variable": null,
+  "interpretation": "I cannot say which vulnerabilities are most pronounced in Jackson County, because the SVI 2022 values were not available to me and I will not guess them. The county record should be pulled from CDC/ATSDR SVI 2022 and its four theme percentiles and 16 variable percentiles ranked among Alabama counties. Until then, no vulnerability should be called the largest."
+ }
+}

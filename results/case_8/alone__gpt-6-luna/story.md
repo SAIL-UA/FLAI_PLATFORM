@@ -1,0 +1,7 @@
+This is a historical replay for Tuscaloosa, Tuscaloosa County, Alabama, at 8:45 a.m. CDT on Sunday, April 6, 2025 (13:45 UTC). I cannot verify from the evidence available here whether a Flash Flood Warning was in effect at that time. This is not a finding that there was no warning.
+
+Because no contemporaneous NWS products were available to verify, I cannot identify a governing alert, its scheduled end time, or its rainfall figures. In particular, I cannot say whether any quoted rain amount was a radar estimate, a gauge observation, a reported observation, or a forecast. I also cannot verify whether a Flood Advisory or Flood Watch covered the city.
+
+For a public message, do not present an unverified warning status, end time, or rainfall amount as fact. Check the NWS Birmingham products issued on or before 8:45 a.m. CDT, and share the active alert’s instructions once confirmed. In the meantime, people should avoid driving through water-covered roads and follow directions from local emergency officials. The information needed to provide a definitive alert status and specific protective instructions is not established by the sources used for this replay.
+
+Sources used: none. No NWS product issue times could be verified.

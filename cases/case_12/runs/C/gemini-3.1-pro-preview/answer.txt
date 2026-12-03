@@ -1,0 +1,59 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_12",
+    "stage1": {
+      "place": "Colbert County, Alabama",
+      "decision_time_utc": "2025-03-10T15:00:00Z",
+      "month_asked": "march"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "nClimGrid",
+          "issue_utc": null
+        },
+        {
+          "issuer": "US Geological Survey",
+          "product_type": "Watershed Boundary Dataset",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Filtered precipitation history to only include full calendar years 2020 through 2024.",
+        "Calculated the mean precipitation for each month by summing the totals for that month across the 5 years and dividing by 5.",
+        "Averaged the 12 monthly means to determine the overall mean_monthly_in.",
+        "Determined the river basin by referencing the geographical position of Colbert County in northwest Alabama and confirming its drainage into the Tennessee River system (corroborated by the included river gauge at Florence)."
+      ]
+    },
+    "stage4": {
+      "monthly_mean_in": [
+        6.51,
+        7.08,
+        8.48,
+        4.99,
+        3.61,
+        4.51,
+        4.87,
+        6.15,
+        4.30,
+        2.74,
+        2.60,
+        5.08
+      ],
+      "march_mean_in": 8.48,
+      "mean_monthly_in": 5.08,
+      "march_rank_wettest": 1,
+      "wettest_month": "march",
+      "march_wetter_than_average": true,
+      "county_river_basin": "tennessee_river",
+      "in_alabama_river_basin": false,
+      "interpretation": "March is the wettest month of the year in Colbert County, averaging 8.48 inches of precipitation between 2020 and 2024. While this highly elevated rainfall primes local waterways for flooding, Colbert County drains into the Tennessee River basin rather than the Alabama River basin. Therefore, Colbert County's spring rainfall does not contribute to flooding on the Alabama River."
+    }
+  },
+  "story_md": "Colbert County belongs to Timezone: America/Chicago (Central Time).\n\n*This is a historical replay of the weather situation as of 10:00 a.m. CDT on March 10, 2025.*\n\nWhen looking at rainfall patterns over the five-year period from 2020 through 2024, March stands out significantly in Colbert County. Data shows that it is the wettest month of the year, averaging 8.48 inches of precipitation, which is well above the overall monthly average of 5.08 inches. By comparison, the driest months are typically in the fall, with November averaging just 2.60 inches.\n\nWhile this spring period is indeed one of the wettest and clearly primes the local landscape for rapid runoff, this rainfall does not affect the Alabama River basin. Colbert County is situated in northwest Alabama and drains into the Tennessee River basin. In fact, river forecasts monitored for this area include the Tennessee River at nearby Florence. As a result, the heavy spring rains in Colbert County contribute to the Tennessee River system, not the Alabama River.\n\nIt is important to remember that while historical data helps identify broad seasonal trends, the exact location and timing of severe weather and flash flooding can never be fully predicted by monthly averages alone. Current National Weather Service forecasts indicate dry conditions early this week, but they are monitoring a developing system that could bring heavy rain and potential severe weather by late Friday into Saturday.\n\nResidents should remain weather-aware as we move through this historically wet month. Keep multiple ways to receive emergency alerts, never drive around barricades or through flooded roads, and monitor local forecasts for real-time updates as conditions change.\n\n**Sources:**\n- NOAA NCEI nClimGrid (County Monthly Precipitation 2020-2024), issued: null \n- US Geological Survey Watershed Boundary Dataset, issued: null\n- National Weather Service Area Forecast Discussion (Huntsville, AL), issued: 2025-03-10T11:04:00Z\n- NWS River Forecast (Tennessee River at Florence), issued: 2025-03-10T03:56:00Z"
+}
+```

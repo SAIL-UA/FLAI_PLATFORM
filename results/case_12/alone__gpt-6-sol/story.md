@@ -1,0 +1,9 @@
+This is a historical replay of a question asked at 10 a.m. CDT on March 10, 2025. “This time of year” means March. The requested comparison would average Colbert County’s precipitation for each calendar month across 2020–2024, then compare March with the other 11 monthly averages.
+
+Those county-month rainfall totals were not available in the material I could check. Consequently, I cannot give a defensible March average, identify the wettest month, rank March, or say whether March was wetter than the average month in that five-year period. The missing figures are unknown, not zero. It would be misleading to call March one of the wetter periods on the basis of this incomplete calculation.
+
+There is also an important geographic distinction: Colbert County is in the Tennessee River basin, not the Alabama River basin. Even if its March rainfall proved high, that alone would not establish that rainfall in Colbert County primes the Alabama River basin for flooding. Countywide monthly averages also cannot show where a particular storm fell or predict river levels.
+
+For planning, obtain the 60 county-month totals, calculate and check the 12 averages, and verify the basin boundary before using the result. For an actual flood decision, consult current official forecasts and warnings rather than a historical monthly average.
+
+Sources needed for a complete assessment: NOAA NCEI nClimGrid county monthly precipitation totals for 2020–2024, and the USGS Watershed Boundary Dataset. Neither dataset has an applicable issue time specified here; their underlying records were not inspected for this response.

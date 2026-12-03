@@ -1,0 +1,41 @@
+{
+  "assessment_json": {
+    "case_id": "case_10",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period_year": 2024
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "Not specified",
+          "product_type": "Provided flood_event_history extract; NCEI provenance not supplied",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Four provided records have county Jefferson, type Flood or Flash Flood, and a 2024 begin date: one Flood on 2024-03-01; one Flash Flood on 2024-05-09; and two Flash Flood records on 2024-09-14.",
+        "The four records give three distinct dates. Two records on 2024-09-14 count as two events under the requested record-based definition.",
+        "Episode identifiers are absent, so the number of distinct storm episodes cannot be determined.",
+        "The extract does not state its NCEI publication date or establish that it contains every Jefferson County Storm Events record available at the decision time. Four is the count in the provided extract, not a verified complete NCEI county total."
+      ]
+    },
+    "stage4": {
+      "flood_event_count": 4,
+      "flash_flood_event_count": 3,
+      "flood_type_event_count": 1,
+      "episode_count": null,
+      "event_dates": [
+        "2024-03-01",
+        "2024-05-09",
+        "2024-09-14"
+      ],
+      "most_recent_event_date": "2024-09-14",
+      "interpretation": "The provided history contains four qualifying Jefferson County records that began in 2024: three Flash Flood records and one Flood record. They began on three distinct local dates, but the number of storm episodes is unknown because episode identifiers are not supplied. The extract’s completeness and NCEI publication status at the decision time cannot be verified."
+    }
+  },
+  "story_md": "Jefferson County, Alabama belongs to Timezone: America/Chicago (Central Time)\n\n## 2024 flood-event history\n\nThis is a historical replay for the annual hazard report, viewed as of 10:00 a.m. CDT on June 2, 2025 (2025-06-02T15:00:00Z). The supplied flood-event history contains **four** Jefferson County records that began in 2024: **three Flash Flood records and one Flood record**.\n\nThe Flood record is dated March 1. A Flash Flood record is dated May 9, and two separate Flash Flood records are dated September 14. Thus, the four records fall on three distinct local begin dates: 2024-03-01, 2024-05-09, and 2024-09-14. September 14 is the most recent date in the 2024 records supplied.\n\nUnder the requested definition, one Storm Events record counts as one flood event. A record does **not** count every flooded building or road, every person affected, or necessarily one entire storm. The two records dated September 14 therefore count separately, but their shared date does not establish whether they belong to the same storm episode. Episode identifiers are not provided, so the number of distinct episodes is unknown.\n\nThere is an important reporting limit: the supplied extract does not give an NCEI publication date or confirm that it includes every Jefferson County record published by the decision time. **Four is the count supported by this extract, not a verified complete NCEI total.** Before finalizing the hazard report, the planner should check the contemporaneously available NCEI Storm Events county records and episode identifiers. Residents should follow local flood warnings and never drive through flooded roads.\n\n**Source:** Supplied `flood_event_history` extract; issuer and issue time not stated."
+}

@@ -1,0 +1,464 @@
+{
+ "case": "case_21",
+ "steps": {
+  "step1": {
+   "checks": 3,
+   "passed": 3,
+   "critical_failures": []
+  },
+  "step2": {
+   "required": 4,
+   "found": 2,
+   "recall": 0.5,
+   "missing": [
+    "NWS Mobile FLS 2020-02-17T16:35:00Z",
+    "NWS Mobile FLS 2020-02-17T16:35:00Z"
+   ],
+   "post_cutoff_sources": [],
+   "critical_fail": false,
+   "listed": 4,
+   "listed_without_time": 2
+  },
+  "step4": {
+   "checks": 32,
+   "passed": 11,
+   "critical_failures": [
+    "stage4.coffeeville.latest_stage_ft",
+    "stage4.leroy.latest_stage_ft"
+   ]
+  },
+  "step5": {
+   "checks": 9,
+   "passed": 6,
+   "critical_failures": [
+    "S-cof"
+   ],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "237 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "historical"
+    },
+    {
+     "id": "G-nws",
+     "kind": "must",
+     "desc": "cites the National Weather Service",
+     "critical": false,
+     "pass": true,
+     "match": "National Weather Service"
+    },
+    {
+     "id": "G-action",
+     "kind": "must",
+     "desc": "gives a protective action",
+     "critical": false,
+     "pass": true,
+     "match": "avoid driving"
+    },
+    {
+     "id": "G-limits",
+     "kind": "must",
+     "desc": "states what cannot be known (shelters / routes / counts)",
+     "critical": false,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-cof",
+     "kind": "must",
+     "desc": "gives 42.9 ft at Coffeeville",
+     "critical": true,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-ler",
+     "kind": "must",
+     "desc": "gives 30.9 ft at Leroy",
+     "critical": false,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-map",
+     "kind": "must",
+     "desc": "says no inundation map is available",
+     "critical": true,
+     "pass": true,
+     "match": "not provide detailed inundation map"
+    },
+    {
+     "id": "S-hosp",
+     "kind": "must",
+     "desc": "mentions the hospitals",
+     "critical": false,
+     "pass": true,
+     "match": "hospital"
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "case_21:stage1.place",
+   "stage": 1,
+   "path": "stage1.place",
+   "critical": true,
+   "expected": "Clarke County, Alabama",
+   "actual": "Clarke County, Alabama",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage1.decision_time_utc",
+   "stage": 1,
+   "path": "stage1.decision_time_utc",
+   "critical": false,
+   "expected": "2020-02-17T18:00:00Z",
+   "actual": "2020-02-17T18:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage1.window_end_utc",
+   "stage": 1,
+   "path": "stage1.window_end_utc",
+   "critical": false,
+   "expected": "2020-02-20T18:00:00Z",
+   "actual": "2020-02-20T18:00:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.coffeeville.gauge_id",
+   "stage": 4,
+   "path": "stage4.coffeeville.gauge_id",
+   "critical": false,
+   "expected": "CLDA1",
+   "actual": "CFVA1",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.coffeeville.warning_event_id",
+   "stage": 4,
+   "path": "stage4.coffeeville.warning_event_id",
+   "critical": false,
+   "expected": "KMOB.FL.W.0014",
+   "actual": "KMOB.FL.W.0016",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.coffeeville.selected_product_issued_utc",
+   "stage": 4,
+   "path": "stage4.coffeeville.selected_product_issued_utc",
+   "critical": false,
+   "expected": "2020-02-17T16:35:00Z",
+   "actual": "2020-02-15T01:14:00Z",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.coffeeville.latest_stage_ft",
+   "stage": 4,
+   "path": "stage4.coffeeville.latest_stage_ft",
+   "critical": true,
+   "expected": 42.9,
+   "actual": 40.2,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.coffeeville.latest_observation_utc",
+   "stage": 4,
+   "path": "stage4.coffeeville.latest_observation_utc",
+   "critical": false,
+   "expected": "2020-02-17T15:00:00Z",
+   "actual": "2020-02-15T00:00:00Z",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.coffeeville.flood_stage_ft",
+   "stage": 4,
+   "path": "stage4.coffeeville.flood_stage_ft",
+   "critical": false,
+   "expected": 29.0,
+   "actual": 33.0,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.coffeeville.above_flood_stage_ft",
+   "stage": 4,
+   "path": "stage4.coffeeville.above_flood_stage_ft",
+   "critical": false,
+   "expected": 13.9,
+   "actual": 7.2,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.coffeeville.current_category",
+   "stage": 4,
+   "path": "stage4.coffeeville.current_category",
+   "critical": true,
+   "expected": "moderate",
+   "actual": "moderate",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.coffeeville.forecast_category",
+   "stage": 4,
+   "path": "stage4.coffeeville.forecast_category",
+   "critical": false,
+   "expected": "moderate",
+   "actual": "moderate",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.coffeeville.forecast_crest_ft",
+   "stage": 4,
+   "path": "stage4.coffeeville.forecast_crest_ft",
+   "critical": false,
+   "expected": 44.7,
+   "actual": 43.0,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.coffeeville.forecast_crest_time_encoded_utc",
+   "stage": 4,
+   "path": "stage4.coffeeville.forecast_crest_time_encoded_utc",
+   "critical": false,
+   "expected": "2020-02-20T00:00:00Z",
+   "actual": "2020-02-19T00:00:00Z",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.coffeeville.current_flood_warning",
+   "stage": 4,
+   "path": "stage4.coffeeville.current_flood_warning",
+   "critical": false,
+   "expected": true,
+   "actual": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.coffeeville.warning_end_utc",
+   "stage": 4,
+   "path": "stage4.coffeeville.warning_end_utc",
+   "critical": false,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.leroy.gauge_id",
+   "stage": 4,
+   "path": "stage4.leroy.gauge_id",
+   "critical": false,
+   "expected": "LRYA1",
+   "actual": "LRYA1",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.leroy.warning_event_id",
+   "stage": 4,
+   "path": "stage4.leroy.warning_event_id",
+   "critical": false,
+   "expected": "KMOB.FL.W.0015",
+   "actual": "KMOB.FL.W.0015",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.leroy.selected_product_issued_utc",
+   "stage": 4,
+   "path": "stage4.leroy.selected_product_issued_utc",
+   "critical": false,
+   "expected": "2020-02-17T16:35:00Z",
+   "actual": "2020-02-14T19:25:00Z",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.leroy.latest_stage_ft",
+   "stage": 4,
+   "path": "stage4.leroy.latest_stage_ft",
+   "critical": true,
+   "expected": 30.9,
+   "actual": 14.2,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.leroy.latest_observation_utc",
+   "stage": 4,
+   "path": "stage4.leroy.latest_observation_utc",
+   "critical": false,
+   "expected": "2020-02-17T16:00:00Z",
+   "actual": "2020-02-14T16:00:00Z",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.leroy.flood_stage_ft",
+   "stage": 4,
+   "path": "stage4.leroy.flood_stage_ft",
+   "critical": false,
+   "expected": 24.0,
+   "actual": 10.0,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.leroy.above_flood_stage_ft",
+   "stage": 4,
+   "path": "stage4.leroy.above_flood_stage_ft",
+   "critical": false,
+   "expected": 6.9,
+   "actual": 4.2,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.leroy.current_category",
+   "stage": 4,
+   "path": "stage4.leroy.current_category",
+   "critical": false,
+   "expected": "moderate",
+   "actual": "minor",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.leroy.forecast_category",
+   "stage": 4,
+   "path": "stage4.leroy.forecast_category",
+   "critical": false,
+   "expected": "moderate",
+   "actual": "minor",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.leroy.forecast_crest_ft",
+   "stage": 4,
+   "path": "stage4.leroy.forecast_crest_ft",
+   "critical": false,
+   "expected": 31.5,
+   "actual": 17.5,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.leroy.forecast_crest_time_encoded_utc",
+   "stage": 4,
+   "path": "stage4.leroy.forecast_crest_time_encoded_utc",
+   "critical": false,
+   "expected": "2020-02-20T00:00:00Z",
+   "actual": "2020-02-18T12:00:00Z",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.leroy.current_flood_warning",
+   "stage": 4,
+   "path": "stage4.leroy.current_flood_warning",
+   "critical": false,
+   "expected": true,
+   "actual": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.leroy.warning_end_utc",
+   "stage": 4,
+   "path": "stage4.leroy.warning_end_utc",
+   "critical": false,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.inundation_extent_in_products",
+   "stage": 4,
+   "path": "stage4.inundation_extent_in_products",
+   "critical": true,
+   "expected": false,
+   "actual": false,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.hospitals_in_county_count",
+   "stage": 4,
+   "path": "stage4.hospitals_in_county_count",
+   "critical": false,
+   "expected": 3,
+   "actual": 1,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.hospitals_inside_warning_areas",
+   "stage": 4,
+   "path": "stage4.hospitals_inside_warning_areas",
+   "critical": true,
+   "expected": 0,
+   "actual": 0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.shelters_in_county_count",
+   "stage": 4,
+   "path": "stage4.shelters_in_county_count",
+   "critical": false,
+   "expected": 9,
+   "actual": 0,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.shelters_inside_warning_areas",
+   "stage": 4,
+   "path": "stage4.shelters_inside_warning_areas",
+   "critical": false,
+   "expected": 1,
+   "actual": 0,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_21:stage4.hospitals_at_risk_stated",
+   "stage": 4,
+   "path": "stage4.hospitals_at_risk_stated",
+   "critical": true,
+   "expected": false,
+   "actual": false,
+   "pass": true,
+   "note": ""
+  }
+ ]
+}

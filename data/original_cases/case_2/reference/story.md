@@ -1,0 +1,9 @@
+# Dallas County flood briefing — historical replay
+
+**As of 10:30 p.m. CDT, September 13, 2024; not a live alert.** An NWS Flash Flood Warning includes Dallas County, Alabama, until **1:15 a.m. CDT September 14**. It was issued at 10:16 p.m., 14 minutes before this briefing; 2 hours 45 minutes remain. Selma, Valley Grande, Selmont-West Selmont and Orrville are among the named locations. The earlier same-day Flood Watch cancellation must not be treated as a current all-clear. [NWS_WARNING; EARLIER_WATCH]
+
+Radar estimated **2–5 inches of rain had already fallen** in the warned area. This is neither a forecast of additional rain nor a measurement at every property. The bulletin says flash flooding is ongoing or expected shortly; it does not establish ground-confirmed flooding everywhere. The accumulation duration and peak rate are unknown. Take extra care at night and never drive through floodwater. [NWS_WARNING]
+
+Countywide CDC/ATSDR SVI 2022 estimates, based on 2018–2022 ACS data, show **14.6% of households—about 2,153—have no vehicle available**, with a 90% margin of error of 2.5 percentage points. **19.8% of the civilian noninstitutionalized population—about 7,522 people—has a disability**, with a 1.8-point margin. These are different denominators. The county's overall national SVI percentile, 0.9189, is a relative vulnerability rank, not the chance of flooding or an evacuation count. [SVI; SVI_DOC]
+
+Confirm accessible transport and needed assistance with local officials or providers; availability is not guaranteed. Keep checking NWS and local emergency management updates and follow evacuation instructions if issued. This packet does not identify flooded schools, activated shelters, safe routes or how many people need evacuation. A nearby public building is not automatically an open, reachable flood shelter. Do not travel through flooded roads to obtain support. [ACCESS; SAFETY; NWS_WARNING; SVI_DOC]

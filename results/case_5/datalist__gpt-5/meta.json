@@ -1,0 +1,12 @@
+{
+ "case": "case_5",
+ "setup": "datalist",
+ "model": "gpt-5",
+ "seconds": 22.3,
+ "prompt_tokens": 1854,
+ "completion_tokens": 3604,
+ "cost_usd": 0.03836,
+ "parsed": true,
+ "database": null,
+ "at": "2026-12-03T03:29:14Z"
+}

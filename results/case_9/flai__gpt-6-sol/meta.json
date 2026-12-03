@@ -1,0 +1,12 @@
+{
+ "case": "case_9",
+ "setup": "flai",
+ "model": "gpt-6-sol",
+ "seconds": 28.4,
+ "prompt_tokens": 13423,
+ "completion_tokens": 3092,
+ "cost_usd": 0.08777,
+ "parsed": true,
+ "database": "flai_map_clean",
+ "at": "2026-12-03T04:09:20Z"
+}

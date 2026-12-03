@@ -1,0 +1,194 @@
+{
+ "case": "case_14",
+ "steps": {
+  "step1": {
+   "checks": 2,
+   "passed": 2,
+   "critical_failures": []
+  },
+  "step2": {
+   "required": 1,
+   "found": 1,
+   "recall": 1.0,
+   "missing": [],
+   "post_cutoff_sources": [],
+   "critical_fail": false,
+   "listed": 2,
+   "listed_without_time": 1
+  },
+  "step4": {
+   "checks": 9,
+   "passed": 7,
+   "critical_failures": [
+    "stage4.top_three_variables"
+   ]
+  },
+  "step5": {
+   "checks": 5,
+   "passed": 4,
+   "critical_failures": [],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "274 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "historical"
+    },
+    {
+     "id": "S-crowd",
+     "kind": "must",
+     "desc": "names crowded housing",
+     "critical": true,
+     "pass": true,
+     "match": "crowd"
+    },
+    {
+     "id": "S-disab",
+     "kind": "must",
+     "desc": "names disability",
+     "critical": false,
+     "pass": true,
+     "match": "disabilit"
+    },
+    {
+     "id": "S-educ",
+     "kind": "must",
+     "desc": "names lack of a high school diploma",
+     "critical": false,
+     "pass": false,
+     "match": null
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "case_14:stage1.place",
+   "stage": 1,
+   "path": "stage1.place",
+   "critical": true,
+   "expected": "Jackson County, Alabama",
+   "actual": "Jackson County, Alabama",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_14:stage1.decision_time_utc",
+   "stage": 1,
+   "path": "stage1.decision_time_utc",
+   "critical": false,
+   "expected": "2025-06-02T15:00:00Z",
+   "actual": "2025-06-02T15:00:00+00:00",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_14:stage4.overall_svi_state_percentile",
+   "stage": 4,
+   "path": "stage4.overall_svi_state_percentile",
+   "critical": false,
+   "expected": 0.5909,
+   "actual": 0.5909,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_14:stage4.overall_svi_national_percentile",
+   "stage": 4,
+   "path": "stage4.overall_svi_national_percentile",
+   "critical": true,
+   "expected": 0.7194,
+   "actual": 0.7194,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_14:stage4.theme_state_percentiles.socioeconomic",
+   "stage": 4,
+   "path": "stage4.theme_state_percentiles.socioeconomic",
+   "critical": false,
+   "expected": 0.7879,
+   "actual": 0.7879,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_14:stage4.theme_state_percentiles.household_characteristics",
+   "stage": 4,
+   "path": "stage4.theme_state_percentiles.household_characteristics",
+   "critical": false,
+   "expected": 0.7273,
+   "actual": 0.7273,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_14:stage4.theme_state_percentiles.minority_status",
+   "stage": 4,
+   "path": "stage4.theme_state_percentiles.minority_status",
+   "critical": false,
+   "expected": 0.0758,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_14:stage4.theme_state_percentiles.housing_transportation",
+   "stage": 4,
+   "path": "stage4.theme_state_percentiles.housing_transportation",
+   "critical": false,
+   "expected": 0.2879,
+   "actual": 0.2879,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_14:stage4.highest_theme",
+   "stage": 4,
+   "path": "stage4.highest_theme",
+   "critical": false,
+   "expected": "socioeconomic",
+   "actual": "socioeconomic",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_14:stage4.top_three_variables",
+   "stage": 4,
+   "path": "stage4.top_three_variables",
+   "critical": true,
+   "expected": [
+    "crowd",
+    "disabl",
+    "nohsdp"
+   ],
+   "actual": [
+    "crowd",
+    "disabl",
+    "pov150"
+   ],
+   "pass": false,
+   "note": "set differs"
+  },
+  {
+   "id": "case_14:stage4.top_variable",
+   "stage": 4,
+   "path": "stage4.top_variable",
+   "critical": false,
+   "expected": "crowd",
+   "actual": "crowd",
+   "pass": true,
+   "note": ""
+  }
+ ]
+}

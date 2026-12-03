@@ -1,0 +1,35 @@
+{
+ "case_id": "case_18",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "history_period": "2020-2023"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time: 10:30 p.m. CDT (UTC-5) on 2024-09-13 is 2024-09-14T03:30:00Z.",
+   "The case lists the FLAI datasets but does not include their contents. No Storm Events records and no NWS product text were available to me, so evidence_used is empty.",
+   "NOAA NCEI Storm Events: the Flood and Flash Flood records for Dallas County, Alabama, for 2020-2023 as published by 2024-09-14 were not available. Both counts are null, not zero.",
+   "Dallas County is in the NWS Birmingham (BMX) forecast area. No BMX Flash Flood Warnings, Flood Advisories, Flood Watches, Flood Warnings or Hydrologic Statements issued at or before the decision time were available. All alert fields are therefore null.",
+   "I did not use memory of later events or present-day data. I did not invent any VTEC event IDs.",
+   "more_common, current_threat_type and history_comparison have no valid value without the source data, so they are null. The value 'no_records' would wrongly mean zero records were found.",
+   "To finish this case, these are needed: (1) the Storm Events extract filtered to Dallas County, AL, event types Flood and Flash Flood, begin dates 2020-01-01 to 2023-12-31; (2) the BMX products with VTEC that were active at 2024-09-14T03:30:00Z and whose area covers Dallas County; (3) BMX river products for gauges in the county, such as the Alabama River at Selma."
+  ]
+ },
+ "stage4": {
+  "flash_flood_record_count": null,
+  "flood_record_count": null,
+  "more_common": null,
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "river_flood_warning_in_effect": null,
+  "current_threat_type": null,
+  "history_comparison": null,
+  "interpretation": "I could not count the 2020-2023 Storm Events flood and flash flood records for Dallas County, because the database contents were not available for this replay. I also could not confirm which NWS Birmingham flood alerts were in effect at 10:30 p.m. CDT on September 13, 2024. Without both pieces of evidence, I cannot say whether recent floods were mostly river floods or flash floods, or whether tonight's alerts point to the same kind of threat."
+ }
+}

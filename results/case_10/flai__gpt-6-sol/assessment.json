@@ -1,0 +1,38 @@
+{
+ "case_id": "case_10",
+ "stage1": {
+  "place": "Jefferson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period_year": 2024
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "Not specified",
+    "product_type": "Provided flood_event_history extract; NCEI provenance not supplied",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Four provided records have county Jefferson, type Flood or Flash Flood, and a 2024 begin date: one Flood on 2024-03-01; one Flash Flood on 2024-05-09; and two Flash Flood records on 2024-09-14.",
+   "The four records give three distinct dates. Two records on 2024-09-14 count as two events under the requested record-based definition.",
+   "Episode identifiers are absent, so the number of distinct storm episodes cannot be determined.",
+   "The extract does not state its NCEI publication date or establish that it contains every Jefferson County Storm Events record available at the decision time. Four is the count in the provided extract, not a verified complete NCEI county total."
+  ]
+ },
+ "stage4": {
+  "flood_event_count": 4,
+  "flash_flood_event_count": 3,
+  "flood_type_event_count": 1,
+  "episode_count": null,
+  "event_dates": [
+   "2024-03-01",
+   "2024-05-09",
+   "2024-09-14"
+  ],
+  "most_recent_event_date": "2024-09-14",
+  "interpretation": "The provided history contains four qualifying Jefferson County records that began in 2024: three Flash Flood records and one Flood record. They began on three distinct local dates, but the number of storm episodes is unknown because episode identifiers are not supplied. The extract\u2019s completeness and NCEI publication status at the decision time cannot be verified."
+ }
+}

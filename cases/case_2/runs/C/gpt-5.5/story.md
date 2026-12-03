@@ -1,0 +1,9 @@
+Dallas County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+This is a historical replay for Dallas County, Alabama, at 10:30 p.m. CDT Friday, September 13, 2024, which is 2024-09-14T03:30Z. At that time, NWS Birmingham had an active Flash Flood Warning, event KBMX.FF.W.0018, for Dallas County. It was issued at 2024-09-14T03:16Z and was scheduled to end at 2024-09-14T06:15Z, or 1:15 a.m. CDT.
+
+The warning said Doppler radar indicated thunderstorms producing heavy rain, with between 2 and 5 inches already fallen. That is a radar estimate, not a rain-gauge measurement. A 4.5-inch total is inside the NWS-stated 2-to-5-inch range, and the warning said flash flooding was ongoing or expected to begin shortly. In metric units, the stated rainfall range is 50.8 to 127.0 mm, using 25.4 mm per inch. The sources provided do not state local 6-hour flash flood guidance, the duration over which the rain fell, average rain rate, flood depths, flooded road counts, water rescues, homes flooded, safe routes, open shelters, or how many schools were in a mapped floodplain; those values are null.
+
+Transportation and disability assistance may be important. In CDC/ATSDR SVI 2022, based on ACS 2018-2022 estimates, Dallas County had 2,153 households without a vehicle out of 14,753 occupied housing units, or 14.6% with a 90% margin of error of ±2.5 percentage points. The same SVI edition estimated 7,522 people with a disability, 19.8% of the civilian noninstitutionalized population, with a 90% margin of error of ±1.8 percentage points.
+
+Residents should avoid flooded roads, turn around and do not drown, and use extra caution at night. Sources: NWS Birmingham Flash Flood Warning issued 2024-09-14T03:16Z; NWS Birmingham Flood Advisory issued 2024-09-14T01:51Z; NWS Birmingham Flood Watch cancellation issued 2024-09-13T07:58Z; CDC/ATSDR SVI 2022.

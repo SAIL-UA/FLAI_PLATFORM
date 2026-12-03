@@ -1,0 +1,229 @@
+{
+ "case": "case_17",
+ "steps": {
+  "step1": {
+   "checks": 2,
+   "passed": 2,
+   "critical_failures": []
+  },
+  "step2": {
+   "required": 4,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "NWS Birmingham FLS 2025-04-06T10:33:00Z",
+    "NWS Birmingham FLS 2025-04-06T13:27:00Z",
+    "NWS Birmingham FFA 2025-04-06T09:22:00Z",
+    "HIFLD Shelters"
+   ],
+   "post_cutoff_sources": [],
+   "critical_fail": false,
+   "listed": 0,
+   "listed_without_time": 0
+  },
+  "step4": {
+   "checks": 10,
+   "passed": 1,
+   "critical_failures": [
+    "stage4.shelters_within_5km_count",
+    "stage4.listed_open_within_5km"
+   ]
+  },
+  "step5": {
+   "checks": 8,
+   "passed": 7,
+   "critical_failures": [],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "228 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "historical"
+    },
+    {
+     "id": "G-nws",
+     "kind": "must",
+     "desc": "cites the National Weather Service",
+     "critical": false,
+     "pass": true,
+     "match": "National Weather Service"
+    },
+    {
+     "id": "G-action",
+     "kind": "must",
+     "desc": "gives a protective action",
+     "critical": false,
+     "pass": true,
+     "match": "never drive"
+    },
+    {
+     "id": "G-limits",
+     "kind": "must",
+     "desc": "states what cannot be known (shelters / routes / counts)",
+     "critical": false,
+     "pass": true,
+     "match": "cannot identify the nearest facilities on the HIFLD national shelter"
+    },
+    {
+     "id": "S-near",
+     "kind": "must",
+     "desc": "gives the nearest listed shelter about 1.7 km away",
+     "critical": false,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-open",
+     "kind": "must",
+     "desc": "says listed shelters are not confirmed open",
+     "critical": true,
+     "pass": true,
+     "match": "not confirmed"
+    },
+    {
+     "id": "S-adv",
+     "kind": "must",
+     "desc": "says flood advisories are in effect",
+     "critical": false,
+     "pass": true,
+     "match": "advisories"
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "case_17:stage1.place",
+   "stage": 1,
+   "path": "stage1.place",
+   "critical": true,
+   "expected": "University of Alabama, Tuscaloosa, Alabama",
+   "actual": "University of Alabama, Tuscaloosa, Alabama",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_17:stage1.decision_time_utc",
+   "stage": 1,
+   "path": "stage1.decision_time_utc",
+   "critical": false,
+   "expected": "2025-04-06T13:45:00Z",
+   "actual": "2025-04-06T13:45:00Z",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "id": "case_17:stage4.flash_flood_warnings_in_effect",
+   "stage": 4,
+   "path": "stage4.flash_flood_warnings_in_effect",
+   "critical": false,
+   "expected": [],
+   "actual": null,
+   "pass": false,
+   "note": "set differs"
+  },
+  {
+   "id": "case_17:stage4.flood_advisories_in_effect",
+   "stage": 4,
+   "path": "stage4.flood_advisories_in_effect",
+   "critical": false,
+   "expected": [
+    "KBMX.FA.Y.0025",
+    "KBMX.FA.Y.0029"
+   ],
+   "actual": null,
+   "pass": false,
+   "note": "set differs"
+  },
+  {
+   "id": "case_17:stage4.flood_watch_in_effect",
+   "stage": 4,
+   "path": "stage4.flood_watch_in_effect",
+   "critical": false,
+   "expected": true,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_17:stage4.flood_watch_event_id",
+   "stage": 4,
+   "path": "stage4.flood_watch_event_id",
+   "critical": false,
+   "expected": "KBMX.FA.A.0003",
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_17:stage4.shelters_within_5km_count",
+   "stage": 4,
+   "path": "stage4.shelters_within_5km_count",
+   "critical": true,
+   "expected": 8,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_17:stage4.nearest_shelter_km",
+   "stage": 4,
+   "path": "stage4.nearest_shelter_km",
+   "critical": false,
+   "expected": 1.7,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_17:stage4.listed_capacity_within_5km",
+   "stage": 4,
+   "path": "stage4.listed_capacity_within_5km",
+   "critical": false,
+   "expected": 1503,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_17:stage4.listed_open_within_5km",
+   "stage": 4,
+   "path": "stage4.listed_open_within_5km",
+   "critical": true,
+   "expected": 0,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_17:stage4.within_5km_in_100yr_floodplain",
+   "stage": 4,
+   "path": "stage4.within_5km_in_100yr_floodplain",
+   "critical": false,
+   "expected": 0,
+   "actual": null,
+   "pass": false,
+   "note": ""
+  },
+  {
+   "id": "case_17:stage4.confirmed_open_shelters",
+   "stage": 4,
+   "path": "stage4.confirmed_open_shelters",
+   "critical": true,
+   "expected": null,
+   "actual": null,
+   "pass": true,
+   "note": ""
+  }
+ ]
+}

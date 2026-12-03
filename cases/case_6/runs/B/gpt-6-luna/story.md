@@ -1,0 +1,7 @@
+This is a historical replay for Huntsville, Madison County, Alabama, at 9:30 a.m. CDT on Thursday, May 9, 2024 (14:30 UTC). I cannot verify from the material provided whether a flash flood warning was in effect for Huntsville at that time, which alert governed, or when any such alert was scheduled to end. The end time is therefore unknown—not an estimate.
+
+No contemporaneous warning text or update was supplied, so there is no source-backed rain figure to report. In particular, I cannot determine whether any stated rainfall was a radar estimate, a gauge observation, a reported observation, or a forecast. I also cannot verify local impacts, open shelters, safe routes, or flooded-road counts.
+
+For safety decisions, consult the NWS warning and statement products valid for the location and time, and follow local emergency-management instructions. If water covers a road, do not drive through it; turn around and choose another route. The earlier statement that a flooding threat was over cannot, by itself, establish the alert status at this decision time.
+
+**Sources:** No NWS products or datasets with issue times were included in the supplied material. Accordingly, no product issue times can be listed, and the alert status and end time remain unverified.

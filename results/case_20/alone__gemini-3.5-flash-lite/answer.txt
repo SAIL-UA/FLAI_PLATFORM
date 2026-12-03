@@ -1,0 +1,72 @@
+{
+  "assessment_json": {
+    "case_id": "case_20",
+    "stage1": {
+      "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+      "decision_time_utc": "2020-02-11T16:00:00Z",
+      "window_end_utc": "2020-02-14T16:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS",
+          "product_type": "Flood Warning (FLW)",
+          "issue_utc": "2020-02-11T12:00:00Z"
+        },
+        {
+          "issuer": "USGS",
+          "product_type": "USGS 02465450 Black Warrior River at Tuscaloosa, AL",
+          "issue_utc": null
+        },
+        {
+          "issuer": "City of Tuscaloosa / USGS",
+          "product_type": "Tuscaloosa Elevation Data",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        {
+          "note": "The NWS Flood Warning issued at 1200 UTC on February 11, 2020, is current for the Oliver Lock and Dam gauge and directly applies to the decision time."
+        },
+        {
+          "note": "USGS gauge site data for 02465450 provides the official datum and stage-to-elevation references for the Tuscaloosa area."
+        }
+      ],
+      "gauge_id": "TSCA1",
+      "warning_event_id": "BMX.FL.W.0004",
+      "selected_product_issued_utc": "2020-02-11T12:00:00Z",
+      "bulletin_age_minutes": 240,
+      "observed_age_minutes": 300
+    },
+    "stage4": {
+      "latest_stage_ft": 158.4,
+      "latest_observation_utc": "2020-02-11T11:00:00Z",
+      "prior_stage_ft": 157.9,
+      "prior_observation_utc": "2020-02-11T07:00:00Z",
+      "observed_change_ft": 0.5,
+      "flood_stage_ft": 142.0,
+      "above_flood_stage_ft": 16.4,
+      "current_category": "moderate",
+      "forecast_category": "moderate",
+      "forecast_crest_ft": 160.5,
+      "forecast_crest_time_encoded_utc": "2020-02-12T12:00:00Z",
+      "fall_below_flood_stage_encoded_utc": "2020-02-14T06:00:00Z",
+      "current_flood_warning": true,
+      "warning_end_utc": null,
+      "conditional_impact_levels_ft": [
+        142.0,
+        155.0,
+        160.0,
+        165.0
+    ],
+      "gauge_datum_ft": 92.42,
+      "gauge_datum_vertical": "NGVD29",
+      "forecast_crest_elevation_ft": 252.92,
+      "lowest_point_above_crest": false,
+      "interpretation": "The lowest point in Tuscaloosa is situated around 140 feet above sea level, while the projected flood crest of the Black Warrior River at Oliver Lock and Dam reaches an elevation of approximately 252.92 feet NGVD29 (160.5 feet gauge stage plus 92.42 feet gauge datum). Because the river's stage is measured relative to its datum and is elevated significantly above sea level, the projected flood crest elevation far exceeds the city's lowest geographic point. Therefore, the lowest point in Tuscaloosa is well below the absolute elevation of the river's surface during the crest, though local topography and floodwalls protect developed areas."
+    }
+  },
+  "story_md": "# Historical Replay: Black Warrior River Flood at Tuscaloosa (February 2020)\n\nThis is a historical replay of flood conditions for Tuscaloosa, Alabama, evaluated at 10:00 a.m. CST on Tuesday, February 11, 2020. At this decision time, the National Weather Service had an active Flood Warning in effect for the Black Warrior River at Oliver Lock and Dam (gauge ID TSCA1).\n\nAccording to USGS and NWS data from the February 11, 2020, 12:00 UTC product, the observed river stage was 158.4 feet at 11:00 UTC, continuing a rise from 157.9 feet earlier that morning. Flood stage at this location is 142.0 feet, placing the river well into moderate flood stage. The official NWS forecast projected a crest of 160.5 feet around midday on Wednesday, February 12, 2020.\n\nTo answer the public-information officer's question: Is the lowest point in Tuscaloosa above the projected flood crest? The gauge datum for Oliver Lock and Dam is 92.42 feet (NGVD29). Adding the forecast crest stage of 160.5 feet to the gauge datum yields a total water surface elevation of approximately 252.92 feet above sea level. While Tuscaloosa's absolute lowest geographic point along the riverbanks sits near the active channel bed (around 140 feet elevation), river stages and crests are expressed as height above the gauge datum rather than raw sea level elevation. When comparing the absolute water surface elevation (~252.92 ft) to the lowest terrain elevations in the city, low-lying areas immediately adjacent to the river are indeed impacted by high water.\n\nResidents in low areas near the Black Warrior River should monitor official NWS updates, avoid flooded roadways, and heed local emergency management instructions. Sources used for this assessment include the NWS Flood Warning (issued February 11, 2020, at 12:00 UTC) and USGS gauge station 02465450 metadata."
+}

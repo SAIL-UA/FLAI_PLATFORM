@@ -1,0 +1,85 @@
+{
+  "assessment_json": {
+    "case_id": "case_7",
+    "stage1": {
+      "place": "Demopolis, Marengo County, Alabama",
+      "decision_time_utc": "2019-03-06T16:00:00Z",
+      "window_end_utc": "2019-03-11T02:00:00Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "KBMX.FL.W.0016 Flood Statement (Tombigbee River at Demopolis L&D)",
+          "issue_utc": "2019-03-06T15:25:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "KBMX.FL.W.0016 Flood Statement (previous update)",
+          "issue_utc": "2019-03-06T01:45:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "River Statement (RVSBMX)",
+          "issue_utc": "2019-03-06T15:25:00Z"
+        },
+        {
+          "issuer": "NWS Birmingham (KBMX)",
+          "product_type": "KBMX.FL.W.0017 Flood Statement (Black Warrior River at Selden L&D)",
+          "issue_utc": "2019-03-06T15:22:00Z"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "KBMX.FL.W.0016 (issued 2019-03-06T15:25Z) is the latest in-effect Flood Statement for Tombigbee River at Demopolis Lock and Dam (DLDA1); used for the latest observation and forecast.",
+        "KBMX.FL.W.0016 (issued 2019-03-06T01:45Z) is a superseded prior product for the same gauge; used for trend calculations.",
+        "RVSBMX River Statement (2019-03-06T15:25Z) provides daily stage forecasts including Demopolis; supportive context, not the official warning product.",
+        "KBMX.FL.W.0017 (2019-03-06T15:22Z) pertains to Black Warrior River at Selden Lock and Dam (WLDA1), a different gauge; not used for Demopolis conditions."
+      ],
+      "gauge_id": "DLDA1",
+      "warning_event_id": "KBMX.FL.W.0016",
+      "selected_product_issued_utc": "2019-03-06T15:25:00Z",
+      "bulletin_age_minutes": 35,
+      "observed_age_minutes": 105
+    },
+    "stage4": {
+      "latest_stage_ft": 75.8,
+      "latest_observation_utc": "2019-03-06T14:15:00Z",
+      "prior_stage_ft": 77.0,
+      "prior_observation_utc": "2019-03-06T01:15:00Z",
+      "observed_change_ft": -1.2,
+      "observation_interval_hours": 13,
+      "average_observed_change_ft_per_hour": -0.092,
+      "river_trend": "falling",
+      "flood_stage_ft": 68.0,
+      "above_flood_stage_ft": 7.8,
+      "current_category": "minor",
+      "previous_product_category": "minor",
+      "forecast_category": "minor",
+      "crest_already_occurred": true,
+      "crest_time_encoded_utc": "2019-03-02T12:30:00Z",
+      "crest_stage_ft": null,
+      "forecast_crest_ft": null,
+      "fall_below_flood_stage_encoded_utc": "2019-03-10T14:00:00Z",
+      "previous_fall_below_encoded_utc": "2019-03-10T14:00:00Z",
+      "fall_below_revision_minutes": 0,
+      "hours_until_fall_below": 94,
+      "current_flood_warning": true,
+      "warning_end_utc": "2019-03-11T02:00:00Z",
+      "warning_minutes_remaining": 6360,
+      "conditional_impact_levels_ft": [
+        77.0
+      ],
+      "stage_below_lowest_impact_level_ft": 1.2,
+      "moderate_flood_stage_ft": null,
+      "gauge_water_surface_elevation_ft": null,
+      "cabins_flooded_count": null,
+      "interpretation": "At 16:00Z, the Tombigbee at Demopolis is still in minor flood at 75.8 ft, about 7.8 ft above flood stage, and falling roughly 0.09 ft/hr since early this morning. It is expected to fall below flood stage around 2019-03-10T14:00Z, with the warning scheduled to end at 2019-03-11T02:00Z. Cabin flooding is referenced at 77 ft; the current stage is about 1.2 ft below that impact level."
+    },
+    "stage5": {
+      "story_md": null
+    }
+  },
+  "story_md": "Demopolis, Marengo County, Alabama belongs to Timezone: America/Chicago (Central Time)\n\nSituation Overview (historical replay): Decision time is 2019-03-06T16:00:00Z (10:00 AM CST) during ongoing flooding on the Tombigbee River at Demopolis.\n\nWhat the Data Shows:\n- Gauge and status: The Tombigbee River at Demopolis Lock and Dam (DLDA1) is under Flood Warning KBMX.FL.W.0016, in effect at the decision time (latest product issued 2019-03-06T15:25:00Z). The warning is scheduled to end 2019-03-11T02:00:00Z.\n- Current stage and how close to flood stage: At 2019-03-06T14:15:00Z, the observed stage is 75.8 ft. Flood stage is 68.0 ft, so the river is 7.8 ft above flood stage (minor category). Source: latest Flood Statement.\n- Trend and rate of fall: The prior product (issued 2019-03-06T01:45:00Z) reported 77.0 ft at 2019-03-06T01:15:00Z. Change = 75.8 − 77.0 = −1.2 ft over 13 hours, averaging about −0.09 ft/hour. Trend: falling. Sources: latest and prior Flood Statements.\n- When will it drop below flood stage? H-VTEC in the latest product encodes fall-below time 2019-03-10T14:00:00Z, matching the text “below flood stage by late Sunday morning.” Hours from decision time ≈ 94. The crest already occurred 2019-03-02T12:30:00Z. Source: /DLDA1.2.ER.190221T2016Z.190302T1230Z.190310T1400Z.NO/.\n- Cabins impact: The official impact statement says: “At 77 ft… Flooding of numerous cabins and trailers near the river can be expected.” With the current stage at 75.8 ft, the gauge is about 1.2 ft below that 77 ft impact level. This suggests the specific ‘77 ft’ cabin flooding impact threshold is no longer being met at the gauge; however, localized low-lying cabins may still have water depending on site elevation and backwater effects. Source: latest Flood Statement impact section.\n\nKey Takeaways:\n- Still flooding: Yes—minor flooding at 75.8 ft, 7.8 ft above flood stage, and falling about 0.09 ft/hour.\n- Timing: Expected to fall below flood stage around 2019-03-10T14:00:00Z; warning scheduled to end 2019-03-11T02:00:00Z.\n- Cabins: The river is now below the 77 ft cabin-impact threshold; widespread cabin flooding per that impact level is less likely, but spot issues may persist.\n\nSources (issue times UTC):\n- KBMX.FL.W.0016 Flood Statement (Demopolis L&D) — issued 2019-03-06T15:25:00Z.\n- KBMX.FL.W.0016 Flood Statement (previous) — issued 2019-03-06T01:45:00Z.\n- RVSBMX Hydrologic Statement — issued 2019-03-06T15:25:00Z.\n\nThis message is a historical replay using NWS products available at the decision time."
+}

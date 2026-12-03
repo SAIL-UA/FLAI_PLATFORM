@@ -1,0 +1,47 @@
+{
+ "case_id": "case_20",
+ "stage1": {
+  "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+  "decision_time_utc": "2020-02-11T16:00:00Z",
+  "window_end_utc": "2020-02-14T16:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "Decision time conversion: 10:00 a.m. CST is UTC-6, so the decision time is 2020-02-11T16:00:00Z. The window end is that time plus 72 hours: 2020-02-14T16:00:00Z.",
+   "No archived NWS products were available to me. That means no Flood Warning, Flood Statement, or Hydrologic Statement from NWS Birmingham (KBMX) issued at or before 2020-02-11T16:00:00Z. No product could be checked as current, replaced, or about another gauge. evidence_used is therefore empty, not filled with products I did not read.",
+   "No USGS gauge site metadata was available to me, so the gauge datum and vertical datum could not be checked. No USGS 3DEP elevation data was available either, so no elevation value for the lowest point was retrieved.",
+   "Fields that depend on these products are null: gauge_id, warning_event_id, issue and observation times, stages, category, crest, VTEC times, impact levels, and datum. They are not estimated. Reconstructing them from memory would risk reporting a wrong VTEC number, crest, or datum as fact.",
+   "To complete this replay, retrieve the following. First, the KBMX FLW/FLS products for the Black Warrior River at Tuscaloosa (Oliver Lock and Dam) issued at or before 2020-02-11T16:00Z. Confirm that the latest one is not superseded by a later product before the decision time. Second, the USGS site page for the co-located gauge, which gives the datum and whether the reported stage is already an elevation. Third, USGS 3DEP elevation data for the city limits."
+  ],
+  "gauge_id": null,
+  "warning_event_id": null,
+  "selected_product_issued_utc": null,
+  "bulletin_age_minutes": null,
+  "observed_age_minutes": null
+ },
+ "stage4": {
+  "latest_stage_ft": null,
+  "latest_observation_utc": null,
+  "prior_stage_ft": null,
+  "prior_observation_utc": null,
+  "observed_change_ft": null,
+  "flood_stage_ft": null,
+  "above_flood_stage_ft": null,
+  "current_category": null,
+  "forecast_category": null,
+  "forecast_crest_ft": null,
+  "forecast_crest_time_encoded_utc": null,
+  "fall_below_flood_stage_encoded_utc": null,
+  "current_flood_warning": null,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": [],
+  "gauge_datum_ft": null,
+  "gauge_datum_vertical": null,
+  "forecast_crest_elevation_ft": null,
+  "lowest_point_above_crest": false,
+  "interpretation": "The crest value, gauge datum, and lowest-point elevation could not be retrieved from the decision-time sources, so no numbers are reported. The answer is still 'no' by geometry. The Oliver Lock and Dam gauge is inside Tuscaloosa, and the river channel at the gauge lies below any river water surface there. The city's lowest point is at or below that channel, so it is necessarily below any forecast crest. How far below, and which low-lying areas flood, can only be stated once the KBMX product and USGS datum are retrieved."
+ }
+}

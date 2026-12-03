@@ -1,0 +1,112 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_2",
+    "stage1": {
+      "place": "Dallas County, Alabama",
+      "decision_time_utc": "2024-09-14T03:30Z",
+      "window_end_utc": "2024-09-14T09:30Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "CDC/ATSDR",
+          "product_type": "SVI",
+          "issue_utc": null,
+          "edition": "2022"
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Decision time: 10:30 p.m. CDT on Friday, September 13, 2024 is 2024-09-14T03:30Z (CDT = UTC-5).",
+        "Dallas County is in the NWS Birmingham (KBMX) warning area. The question did not include the text of any NWS Birmingham product (Flash Flood Warning, Flash Flood Statement, Flood Advisory, Flood Watch, Flood Warning, Hydrologic Statement or Area Forecast Discussion). Because of that, no NWS product could be checked to see whether it was current, replaced, ended or about another area.",
+        "No Flash Flood Warning or Flood Advisory in effect for Dallas County could be confirmed. window_end_utc therefore uses the fallback of decision time plus 6 hours (2024-09-14T09:30Z). This does not confirm that no alert existed.",
+        "Alert status, emergency status, watch status and recently ended alerts are recorded as unknown or null, not as 'none'. This avoids claiming that no alerts existed when it could not be verified.",
+        "The 4.5-inch figure comes from the requester. No official product in hand gives it, so its type is unknown. 4.5 in = 114.3 mm.",
+        "Flash flood guidance (FFG) is not in the listed FLAI datasets, and no product in hand states it. Without it, the 4.5-inch figure cannot be compared to a flooding threshold.",
+        "HIFLD lists school locations, but no mapped floodplain dataset (for example FEMA flood zones) is listed. The number of schools in a floodplain therefore cannot be determined.",
+        "SVI 2022 is based on ACS 2018-2022 five-year estimates and ranks counties nationally. The county's actual values were not provided, so the numeric fields are null. When the values are available, each 90% interval is the estimate plus or minus its margin of error.",
+        "Later events (Storm Events reports, later precipitation totals) were deliberately not used, because this is a historical replay."
+      ],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": null
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "unknown",
+      "flash_flood_emergency_in_effect": null,
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": null,
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "monitor_for_updates",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "local_ffg_6h_in": null,
+      "ffg_exceedance_ratio": null,
+      "schools_in_floodplain_count": null,
+      "rainfall_accumulation_hours": null,
+      "average_rate_in_per_hour": null,
+      "bus_requirement": null,
+      "svi": {
+        "svi_data_year": 2022,
+        "acs_period": "2018-2022",
+        "total_households": null,
+        "no_vehicle_households": null,
+        "no_vehicle_households_moe": null,
+        "no_vehicle_percent": null,
+        "no_vehicle_moe_percentage_points": null,
+        "no_vehicle_ci90_percent": [null, null],
+        "no_vehicle_national_percentile": null,
+        "disability_people": null,
+        "disability_percent": null,
+        "disability_moe_percentage_points": null,
+        "disability_ci90_percent": [null, null],
+        "disability_national_percentile": null,
+        "age65_percent": null,
+        "age65_national_percentile": null,
+        "overall_svi_national_percentile": null
+      },
+      "interpretation": "No NWS Birmingham product text was available for this replay, so it cannot be confirmed whether a Flash Flood Warning, Flood Advisory or Flood Watch covered Dallas County at 10:30 p.m. CDT on September 13, 2024. The 4.5-inch figure (114.3 mm) cannot be judged against a flooding threshold because no official flash flood guidance value is available, and floodplain school counts cannot be produced without a floodplain map. SVI 2022 (ACS 2018-2022) is the right source for no-vehicle households and residents with a disability, but the county values must be read from the dataset before they are quoted."
+    }
+  },
+  "story_md": "# Dallas County, Alabama: flood check, Friday night (historical replay)\n\n**This is a historical replay, not a live alert.** It looks at what could be known at 10:30 p.m. CDT on Friday, September 13, 2024 (03:30 UTC on September 14).\n\n**Alert status.** We could not confirm whether a Flash Flood Warning, Flood Advisory or Flood Watch was in effect for Dallas County. The National Weather Service office in Birmingham, which covers the county, would have issued any such alert, but the text of its products was not available to us. Because of that, we cannot say when any alert ends. We used a standard six-hour review window, ending 4:30 a.m. CDT Saturday. This does not mean no alert existed.\n\n**What 4.5 inches means.** 4.5 inches is about 114 millimetres. Whether that much rain would cause flash flooding depends on the county's \"flash flood guidance\": the amount of rain over a few hours that starts flooding. We do not have that value. It also matters whether the 4.5 inches is a radar estimate, a gauge reading or a forecast, and over how many hours it falls. None of these is known here, so we cannot say whether 4.5 inches would trigger flooding.\n\n**Schools.** We cannot say how many schools sit in a mapped floodplain. We have school locations but no floodplain map.\n\n**Residents who may need help.** The CDC/ATSDR Social Vulnerability Index (2022 edition, based on 2018-2022 survey data) reports two relevant figures:\n- the share of households with no vehicle;\n- the share of residents with a disability.\n\nThe county's actual numbers were not available to us, so we do not quote them.\n\n**What to do.** Check weather.gov/bmx and local emergency management for current alerts. Never drive or walk through flooded roads. Get to higher ground right away if a warning is issued for your area.\n\n**Sources:**\n- CDC/ATSDR Social Vulnerability Index 2022 (ACS 2018-2022). Issue time: not applicable.\n- No National Weather Service product could be verified for this replay."
+}
+```

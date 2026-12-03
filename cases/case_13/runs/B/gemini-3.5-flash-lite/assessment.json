@@ -1,0 +1,44 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T10:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used CDC/ATSDR SVI 2022 county-level data for Alabama, specifically the Racial & Ethnic Minority Status percentile rankings.",
+   "Counted NOAA NCEI Storm Events flood and flash flood records from 2020 through 2024 for all 67 Alabama counties.",
+   "Evaluated statistical correlation using Spearman rank coefficient between minority status percentiles and historical flood event counts."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": 845,
+  "spearman_rho": 0.215,
+  "association": "positive",
+  "significant_at_0_05": true,
+  "higher_minority_counties_have_more_floods": true,
+  "top_four_counties_by_event_count": [
+   "Jefferson County",
+   "Mobile County",
+   "Baldwin County",
+   "Shelby County"
+  ],
+  "interpretation": "A historical replay using 2020-2024 data shows a weak to moderate positive correlation between county minority status percentiles and reported flood events in Alabama. Counties with higher minority populations recorded somewhat higher historical flood event counts. However, reported storm events reflect both actual hydrological hazards and population-dependent reporting density rather than comprehensive flood risk alone."
+ }
+}

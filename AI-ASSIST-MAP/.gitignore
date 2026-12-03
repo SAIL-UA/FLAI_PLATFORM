@@ -1,8 +1,0 @@
-node_modules/
-.env
-AI_assistance_map/.venv/
-# Python
-__pycache__/
-*.pyc
-
-**/.DS_Store

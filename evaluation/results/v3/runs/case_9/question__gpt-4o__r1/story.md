@@ -1,7 +1,0 @@
-As of 1:45 p.m. CDT on Monday, June 19, 2023, a flash flood warning issued by the National Weather Service is in effect for southern Mobile County, Alabama. This warning will last until 3:45 p.m. a flash flood warning means that flooding is either happening now or is imminent. Those in the affected area should seek higher ground immediately and avoid driving on flooded roads.
-
-Already, radar estimates indicate that between 3 and 4 inches (76.2 to 101.6 mm) of rain have fallen in the area. Additional rainfall amounts of 1 to 2 inches (25.4 to 50.8 mm) are expected, with rates as high as 1 to 2 inches (25.4 to 50.8 mm) per hour in some places. This heavy rainfall raises the potential for rapid flooding in areas with poor drainage.
-
-According to the 2022 CDC/ATSDR Social Vulnerability Index data for Mobile County, about 7.3% of households lack access to a vehicle, which can hinder evacuation during floods. Moreover, approximately 15.6% of the county's civilian noninstitutionalized population have a disability, possibly complicating evacuation efforts. These estimates give insight into potential vulnerabilities but do not imply specific individuals or households are at immediate risk.
-
-Residents are strongly urged to monitor local news sources, heed official warnings, and take necessary precautions to ensure safety during this period of increased flood risk.

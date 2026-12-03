@@ -1,0 +1,40 @@
+{
+  "assessment_json": {
+    "case_id": "case_16",
+    "stage1": {
+      "place": "Marshall County, Alabama",
+      "decision_time_utc": "2025-04-06T11:15:00Z",
+      "window_end_utc": null
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "The supplied information lists available datasets but does not provide NWS product text or SVI county values. No product or dataset contents could be checked.",
+        "Without the warning products, neither an active warning nor its scheduled end or geographic coverage can be verified. The six-hour fallback applies only if there are no warnings; that condition is also unverified.",
+        "The limited-English count, percentage, uncertainty, and percentiles are not stated in the supplied information and are not estimated."
+      ]
+    },
+    "stage4": {
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "warning_expires_utc": null,
+      "county_fully_in_warning": null,
+      "svi": {
+        "svi_data_year": 2022,
+        "acs_period": null,
+        "limited_english_people": null,
+        "limited_english_people_moe": null,
+        "limited_english_percent": null,
+        "limited_english_moe_percentage_points": null,
+        "limited_english_state_percentile": null,
+        "limited_english_national_percentile": null
+      },
+      "interpretation": "The share of Marshall County residents with limited English proficiency cannot be determined from the information supplied. The warning's boundaries are also unverified, so a county-level figure could not be assumed to describe the population inside the warning area."
+    }
+  },
+  "story_md": "## Marshall County: historical replay\n\nThis is a historical replay for 6:15 a.m. CDT on April 6, 2025, not a live alert. The material supplied identifies where National Weather Service products and CDC/ATSDR Social Vulnerability Index data can be found, but it does not include their contents. As a result, I cannot verify which Flash Flood Warning, if any, covered Marshall County at that time, how much of the county was included, or when a warning was scheduled to end. I would not announce a warning duration based on this record alone.\n\nThe requested measure is the share of people aged 5 and older who speak English “less than well.” Although the specified SVI data year is 2022, no Marshall County count, percentage, or margin of error was supplied. The limited-English share and count, including their uncertainty, are therefore **unknown**, not zero. A county-wide percentage also would not necessarily equal the percentage within a warning covering only part of the county.\n\nTranslated alerts may be needed, but this record cannot establish how many recipients would need them or which languages to prioritize. The emergency manager should check the NWS warning text and its mapped boundary, then retrieve the Marshall County SVI 2022 values before stating a percentage. For immediate safety decisions, people should follow verified local emergency instructions and current NWS alerts; they should not use this historical replay as an active warning.\n\n**Sources needed but not available for verification:** applicable NWS warning, advisory, and watch products (issue times unavailable); CDC/ATSDR SVI 2022 Marshall County data (dataset issue time unavailable)."
+}

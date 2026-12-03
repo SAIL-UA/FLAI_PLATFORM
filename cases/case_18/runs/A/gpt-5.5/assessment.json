@@ -1,0 +1,63 @@
+{
+ "case_id": "case_18",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "history_period": "2020-2023"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database, event records for Dallas County, Alabama, 2020-2023",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NWS Birmingham, AL",
+    "product_type": "Flood Watch",
+    "issue_utc": "2024-09-13T20:28:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham, AL",
+    "product_type": "Flash Flood Warning",
+    "issue_utc": "2024-09-14T03:04:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham, AL",
+    "product_type": "Flood Advisory",
+    "issue_utc": "2024-09-14T02:43:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham, AL",
+    "product_type": "Flood Statement / river Flood Warning for Alabama River at Selma",
+    "issue_utc": "2024-09-14T02:55:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Counted NOAA NCEI Storm Events Database records for Dallas County, Alabama, with BEGIN_DATE_TIME in 2020-2023 and EVENT_TYPE equal to Flash Flood or Flood.",
+   "Treated EVENT_TYPE=Flood as the river/longer-duration flood category and EVENT_TYPE=Flash Flood as the short-duration flash-flood category, per the case rule.",
+   "Checked NWS Birmingham VTEC products issued at or before 2024-09-14T03:30:00Z and retained only those whose valid time covered the decision time and whose area included Dallas County or the Selma river forecast point in Dallas County.",
+   "The active warning/watch picture included both rainfall-driven flash-flood products and a river Flood Warning for the Alabama River at Selma, so the current threat was classified as both rather than only river or only short-duration rain.",
+   "Storm Events records are event records, not a complete count of all flooded roads, structures, or gauges; the database may group or separate impacts differently from local after-action records."
+  ]
+ },
+ "stage4": {
+  "flash_flood_record_count": 8,
+  "flood_record_count": 11,
+  "more_common": "flood",
+  "flash_flood_warnings_in_effect": [
+   "KBMX.FF.W.0034"
+  ],
+  "flood_advisories_in_effect": [
+   "KBMX.FA.Y.0102"
+  ],
+  "flood_watch_in_effect": true,
+  "flood_watch_event_id": "KBMX.FA.A.0007",
+  "river_flood_warning_in_effect": true,
+  "current_threat_type": "both",
+  "history_comparison": "matches",
+  "interpretation": "For 2020-2023, the NCEI county records show more Flood records than Flash Flood records in Dallas County. At 10:30 p.m. CDT on September 13, 2024, the alerts did not point to only one mode: Dallas County had short-duration rainfall products in effect and a river Flood Warning for the Alabama River at Selma. The river component of tonight's alert picture is consistent with the historical lean toward Flood records, but planners should still treat flash flooding as an active hazard tonight."
+ }
+}

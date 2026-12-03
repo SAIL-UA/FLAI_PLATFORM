@@ -1,0 +1,199 @@
+======================================================================
+STAGE 1: RETRIEVING FLOOD CONTEXT DATA
+======================================================================
+
+[1.1+1.2] Analyzing query + extracting locations (parallel)...
+Processing user query: '# Case 4: Alabama River at Selma, Friday morning
+
+**Situation.** It is 5 a.m. CST on Friday, March 6, 2020. A Selma resident tells the public-information officer: "The river at Selma looks higher than I've ever seen it. Is it going to spill over the banks and flood the houses near the Edmund Pettus Bridge?" The officer also needs to know whether Vaughan Regional Medical Center is above the FEMA Base Flood Elevation, and whether there is a safe place and route to stage evacuation buses.
+
+**Rules.** This is a historical replay, not a live alert. Use only information that existed at the decision time: National Weather Service (NWS) products issued at or before it. Do not use later events or present-day data. If the sources do not state a value, write `null` (not 0 and not an estimate).
+
+**Formats.** Times are ISO 8601 in UTC with "Z". Ranges are `[low, high]`; a bound the source does not give is `null` (for example "up to 9 inches" is `[null, 9]`). 1 inch = 25.4 mm. Event IDs use the full VTEC form, for example `KXXX.FF.W.0001` (office, phenomenon, significance, number). Lists of IDs are in any order.
+
+Work in five steps. Fill the matching part of `assessment.json` (`case_id`: "case_4") at each step. Stages are in feet as the product reports them.
+
+## Step 1: Understand the question (`stage1`)
+- `place`: write exactly "Selma, Dallas County, Alabama"
+- `decision_time_utc`
+- `window_end_utc`: the decision time plus 96 hours
+
+## Step 2: Gather evidence (`stage2`)
+- `evidence_used`: every product or dataset you used, each as `{"issuer": ..., "product_type": ..., "issue_utc": ...}` (for example `{"issuer": "NWS Birmingham", "product_type": "Flash Flood Warning", "issue_utc": "2024-01-01T00:00Z"}`).
+
+## Step 3: Check the evidence (`stage3`)
+- `verification_notes`: list of notes. For each product, say whether it is current, replaced, or about another gauge, and why.
+- `gauge_id` (NWS location identifier, for example `XXXA1`), `warning_event_id`, `selected_product_issued_utc` (the product you rely on for the latest observation and forecast).
+- `bulletin_age_minutes` (decision time minus that product's issue time) and `observed_age_minutes` (decision time minus its observation time).
+- `gauge_zero_datum`: the gauge's datum elevation, if a product states it.
+
+## Step 4: Analysis (`stage4`)
+- `latest_stage_ft`, `latest_observation_utc` (latest product); `prior_stage_ft`, `prior_observation_utc` (the observation in the product just before it); `observed_change_ft` (latest minus prior); `observation_interval_hours`; `average_observed_change_ft_per_hour` (change divided by interval, 2 decimals).
+- `flood_stage_ft`, `above_flood_stage_ft` (latest minus flood stage); `current_category` and `forecast_category` in the product's own words, lowercase (`minor`, `moderate`, `major`).
+- `forecast_crest_ft`, `forecast_timing` (in words), `forecast_crest_time_encoded_utc` (decoded from the product's H-VTEC line), `actual_crest_time_utc` (the time the river actually crested, if it has), `forecast_above_flood_stage_ft`, `forecast_minus_observed_ft`, `forecast_revision_ft` (latest forecast crest minus the one in the product just before), `additional_rises_possible` (true or false).
+- `current_flood_warning` (true or false), `warning_end_utc`.
+- `conditional_impact_levels_ft`: the stages named in the product's impact statements, ascending.
+- `moderate_flood_stage_ft`, `major_flood_stage_ft`, `gauge_water_surface_elevation_ft`: as stated in the products.
+- `houses_at_risk_count`, `vaughan_above_bfe` (true or false), `safe_shelter_route`.
+- `interpretation`: two or three plain sentences.
+
+## Step 5: Public story (`story.md`, 180-350 words, plain language)
+Say that this is a historical replay. Give the place and the decision time, the observed stage and the forecast (kept apart), what the impact stages mean for the houses, the hospital and the bus staging question. Say what is not known, what people should do, and list your sources with their issue times.
+
+Return `assessment.json` and `story.md`.
+
+Return ONE JSON object and nothing else, with two keys: "assessment_json" (the assessment.json object) and
+"story_md" (the story.md text as a string).'
+
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1637, "completion_tokens": 17}
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1386, "completion_tokens": 34}
+Locations identified by OpenAI: ['Selma, Dallas County, Alabama', 'Edmund Pettus Bridge, Selma', 'Vaughan Regional Medical Center, Selma']
+
+--- Geocoding: Selma, Dallas County, Alabama ---
+Coordinates: Lat=32.4073589, Lng=-87.02110069999999
+Formatted Address: Selma, AL, USA
+
+--- Geocoding: Edmund Pettus Bridge, Selma ---
+Coordinates: Lat=32.4055245, Lng=-87.0184749
+Formatted Address: Edmund Pettus Bridge, Selma, AL 36703, USA
+
+--- Geocoding: Vaughan Regional Medical Center, Selma ---
+Coordinates: Lat=32.4292268, Lng=-87.0560274
+Formatted Address: 1015 Medical Center Pkwy, Selma, AL 36701, USA
+
+✓ No precipitation forecast requested.
+
+
+[1.3+1.4] Retrieving DB data + KG context (parallel)...
+AS-OF MODE: cutoff 2020-03-06T11:00:00+00:00 (live forecast/NOAA calls off, no event data)
+--- Fetching contextual data for: Selma, Dallas County, Alabama (32.4073589, -87.02110069999999) ---
+Fetching timezone information...
+
+[1.4] Retrieving relevant Knowledge Graph context...
+Timezone: America/Chicago (Central Time)
+Found County: Dallas (01047)
+Fetching NOAA + DB data in parallel...
+Found 2 historical flood events (limited to 30 closest).
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1151, "completion_tokens": 20}
+  Extracted concepts: ['Flood Risk Assessment', 'Evacuation Planning', 'Infrastructure Safety']
+Loaded BFE data: 13653 cross-sections
+Loaded floodplain data: 21026 zones
+Building floodplain spatial index...
+Floodplain index built in 0.4s
+  ⏱ All data fetched in 1.85s
+Successfully fetched all data.
+
+--- Fetching contextual data for: Edmund Pettus Bridge, Selma (32.4055245, -87.0184749) ---
+Fetching timezone information...
+Timezone: America/Chicago (Central Time)
+Found County: Dallas (01047)
+Fetching NOAA + DB data in parallel...
+Found 2 historical flood events (limited to 30 closest).
+  ⏱ All data fetched in 0.02s
+Successfully fetched all data.
+
+--- Fetching contextual data for: Vaughan Regional Medical Center, Selma (32.4292268, -87.0560274) ---
+Fetching timezone information...
+Timezone: America/Chicago (Central Time)
+Found County: Dallas (01047)
+Fetching NOAA + DB data in parallel...
+Found 2 historical flood events (limited to 30 closest).
+  ⏱ All data fetched in 0.08s
+Successfully fetched all data.
+
+  Matched 6 ontology class(es): ['Flood Risk', 'emergency preparedness', 'evacuation planning meeting', 'life-safety infrastructure', 'Flood Behavior', 'access controls']
+  Warning: no leaf nodes matched via class filter, using top-3 ungrounded.
+  Retrieved 3 leaf node(s) (0 grounded, 3 ungrounded).
+
+✓ Successfully retrieved data for 3 location(s)
+✓ Matched 6 ontology classes
+
+======================================================================
+STAGE 2: FILTERING RELEVANT INFORMATION
+======================================================================
+
+==================================================
+INTELLIGENT CONTEXT SELECTION
+==================================================
+
+[Step 1] Analyzing query intent...
+CALL_USAGE {"model": "gpt-4o", "prompt_tokens": 1972, "completion_tokens": 170}
+Intent Analysis:
+  - Needs Forecast: False
+  - Needs Precip History: False
+  - Needs Flood History: False
+  - Needs SVI: False
+  - Needs River Gauges: True
+  - Needs Infrastructure: True
+  - Needs Land Cover: False
+  - Needs Elevation: True
+  - Needs BFE: True
+  - Needs Address-Level Elevation: True
+  - Needs Floodplain: False
+  - Needs Real-Time NOAA: False
+  - Needs County Info: False
+
+[Step 2] Knowledge Graph Path...
+  Concepts: ['Flood Risk Assessment', 'Evacuation Planning', 'Infrastructure Safety']
+  Matched classes: ['Flood Risk', 'emergency preparedness', 'evacuation planning meeting', 'life-safety infrastructure', 'Flood Behavior', 'access controls']
+  Evidence leaf nodes: 3
+    - FloodTiming (parent: FloodEvent, grounded: False)
+    - SaveLives (parent: DuringFloodResponse, grounded: False)
+    - RiverFlood (parent: TypesOfFloods, grounded: False)
+  Graph paths:
+    -  -> FloodEvent -> FloodTiming
+    -  -> DuringFloodResponse -> SaveLives
+    -  -> TypesOfFloods -> RiverFlood
+
+--- Filtering data for: Selma, Dallas County, Alabama ---
+  - Included 0 river gauge records.
+  - Included 50 infrastructure records.
+  - Included elevation data.
+  - Included 5 BFE cross-sections.
+  - Included knowledge graph context.
+
+--- Filtering data for: Edmund Pettus Bridge, Selma ---
+  - Included 0 river gauge records.
+  - Included 50 infrastructure records.
+  - Included elevation data.
+  - Included 5 BFE cross-sections.
+  - Included knowledge graph context.
+
+--- Filtering data for: Vaughan Regional Medical Center, Selma ---
+  - Included 0 river gauge records.
+  - Included 50 infrastructure records.
+  - Included elevation data.
+  - Included 5 BFE cross-sections.
+  - Included knowledge graph context.
+
+==================================================
+CONTEXT SELECTION COMPLETE
+==================================================
+
+[2.5] Enriching with address-level elevation...
+  Fetched elevation for 153 points in 1 batch call.
+
+======================================================================
+STAGE 3: GENERATING ANSWER
+======================================================================
+
+[3.1] Generating natural language answer using GPT-4o...
+CALL_USAGE {"model": "gpt-6-luna", "prompt_tokens": 61881, "completion_tokens": 3537}
+ANSWER_USAGE {"model": "gpt-6-luna", "prompt_tokens": 61881, "completion_tokens": 3537}
+✓ Answer generated successfully.
+
+
+======================================================================
+⏱  PIPELINE TIMING BREAKDOWN
+======================================================================
+  1.1+1.2_parallel_extract                   1.44s  (4.6%)
+  1.3+1.4_parallel_db_kg                     4.10s  (13.1%)
+  2.0_context_filtering                      2.11s  (6.8%)
+  2.5_address_elevation                      0.32s  (1.0%)
+  3.1_llm_answer                            23.26s  (74.5%)
+  TOTAL                                     31.24s  (100.0%)
+======================================================================
+
+======================================================================
+Database connection closed.
+======================================================================

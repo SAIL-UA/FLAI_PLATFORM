@@ -1,0 +1,68 @@
+{
+ "case_id": "case_7",
+ "stage1": {
+  "place": "Demopolis, Marengo County, Alabama",
+  "decision_time_utc": "2019-03-06T16:00:00+00:00",
+  "window_end_utc": "2019-03-11T02:00:00+00:00"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS",
+    "product_type": "Flood Statement",
+    "issue_utc": "2019-03-06T15:25:00+00:00"
+   },
+   {
+    "issuer": "NWS",
+    "product_type": "Flood Statement",
+    "issue_utc": "2019-03-06T01:45:00+00:00"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Flood Warning KBMX.FL.W.0016 for gauge DLDA1 is currently in effect at the decision time.",
+   "The latest Flood Statement was issued 35 minutes before the decision time and provides the latest observed stage and forecast.",
+   "The prior observation at 01:15 UTC from the superseded product is used to calculate the falling trend."
+  ],
+  "gauge_id": "DLDA1",
+  "warning_event_id": "KBMX.FL.W.0016",
+  "selected_product_issued_utc": "2019-03-06T15:25:00+00:00",
+  "bulletin_age_minutes": 35,
+  "observed_age_minutes": 105
+ },
+ "stage4": {
+  "latest_stage_ft": 75.8,
+  "latest_observation_utc": "2019-03-06T14:15:00+00:00",
+  "prior_stage_ft": 77.0,
+  "prior_observation_utc": "2019-03-06T01:15:00+00:00",
+  "observed_change_ft": -1.2,
+  "observation_interval_hours": 13,
+  "average_observed_change_ft_per_hour": -0.092,
+  "river_trend": "falling",
+  "flood_stage_ft": 68.0,
+  "above_flood_stage_ft": 7.8,
+  "current_category": "minor",
+  "previous_product_category": null,
+  "forecast_category": "minor",
+  "crest_already_occurred": true,
+  "crest_time_encoded_utc": "2019-03-02T12:30:00+00:00",
+  "crest_stage_ft": null,
+  "forecast_crest_ft": null,
+  "fall_below_flood_stage_encoded_utc": "2019-03-10T14:00:00+00:00",
+  "previous_fall_below_encoded_utc": null,
+  "fall_below_revision_minutes": null,
+  "hours_until_fall_below": 94,
+  "current_flood_warning": true,
+  "warning_end_utc": "2019-03-11T02:00:00+00:00",
+  "warning_minutes_remaining": 6360,
+  "conditional_impact_levels_ft": [
+   77.0
+  ],
+  "stage_below_lowest_impact_level_ft": 1.2,
+  "moderate_flood_stage_ft": null,
+  "gauge_water_surface_elevation_ft": null,
+  "cabins_flooded_count": null,
+  "interpretation": "The Tombigbee River crested earlier and is currently falling at a steady rate. At 75.8 feet, the water has dropped below the 77-foot threshold where numerous riverside cabins flood, though minor flooding of lowlands continues. It will not fall below the 68-foot flood stage for approximately another 94 hours."
+ }
+}

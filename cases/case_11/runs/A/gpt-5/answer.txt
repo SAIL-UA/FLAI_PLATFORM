@@ -1,0 +1,37 @@
+{
+  "assessment_json": {
+    "case_id": "case_11",
+    "stage1": {
+      "place": "Tuscaloosa County, Alabama",
+      "decision_time_utc": "2024-11-12T16:00:00Z",
+      "period_month": "2024-10"
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "nClimGrid v1.0 county monthly precipitation totals",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Target records: Tuscaloosa County, Alabama monthly precipitation (inches) for October 2024 from NOAA NCEI nClimGrid county totals.",
+        "Comparison baseline: the same dataset for October of 2020, 2021, 2022, and 2023 to compute a 2020–2023 mean.",
+        "Units and rounding plan: inches reported to two decimals per rules; millimetres via 25.4 mm per inch; JSON fields rounded to one decimal as requested in Step 4.",
+        "Caveat: nClimGrid county values are spatially averaged from 4-km grids and may be subject to later revision; only values available by 2024-11-12 are in-scope.",
+        "Note: In this replay output, the exact numeric values are not displayed; consult the cited dataset as it existed on the decision date for precise figures."
+      ]
+    },
+    "stage4": {
+      "precip_in": null,
+      "precip_mm": null,
+      "october_mean_2020_2023_in": null,
+      "percent_of_mean": null,
+      "drier_than_mean": null,
+      "interpretation": "The exact October 2024 county total and the recent-Octobers mean are not shown in this replay. Use the NOAA NCEI nClimGrid county monthly precipitation dataset, as published by 2024-11-12, to obtain the precise values and compute the comparison."
+    }
+  },
+  "story_md": "This is a historical replay set at 2024-11-12T16:00:00Z. The question is: how much rain fell in Tuscaloosa County in October 2024, and how did that compare with recent Octobers? The authoritative source specified for this replay is NOAA’s NCEI nClimGrid county monthly precipitation totals.\n\nInches and millimetres: The countywide October 2024 total and its conversion to millimetres are not displayed here. For the exact figures (to two decimals for inches; millimetres via 1 in = 25.4 mm), please refer directly to the NCEI nClimGrid county monthly precipitation dataset as it stood on 2024-11-12.\n\nHow it compared with recent Octobers (2020–2023): This replay does not show the computed 2020–2023 October mean or the percent of that mean. You can reproduce the comparison by taking Tuscaloosa County’s October totals for 2020, 2021, 2022, and 2023 from the same dataset, averaging them, and then dividing the October 2024 total by that mean.\n\nWhat a county average hides: A countywide average smooths out big local differences. In Tuscaloosa County, fall rain often comes from scattered thunderstorms or passing fronts and, some years, tropical remnants. That can leave northern vs. southern parts of the county with very different totals. The monthly average also doesn’t say anything about when the rain fell (a few heavy days vs. frequent light events) or how intense it was.\n\nWhat isn’t known here and what to do: This replay does not include station-level or daily detail, flood/drought impacts, or sub-county variability. For official monthly totals and the recent-Octobers comparison, use NOAA NCEI’s nClimGrid county series as of the decision time. For local context, pair that with nearby gauges (e.g., CoCoRaHS or NWS AHPS) and your growers’ observations.\n\nSources (as of the decision time):\n- NOAA National Centers for Environmental Information (NCEI) — nClimGrid v1.0 county monthly precipitation totals (standing dataset; consulted as of 2024-11-12T16:00:00Z)."
+}

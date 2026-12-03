@@ -1,0 +1,163 @@
+{
+ "case_id": "case_6",
+ "stage1": {
+  "place": "Huntsville, Madison County, Alabama",
+  "decision_time_utc": "2024-05-09T14:30Z",
+  "window_end_utc": "2024-05-09T17:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flash Flood Warning",
+    "issue_utc": "2024-05-09T03:56Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flash Flood Statement",
+    "issue_utc": "2024-05-09T06:10Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flash Flood Statement",
+    "issue_utc": "2024-05-09T06:53Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flood Warning",
+    "issue_utc": "2024-05-09T10:32Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flash Flood Warning",
+    "issue_utc": "2024-05-09T11:06Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flood Warning",
+    "issue_utc": "2024-05-09T12:15Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flood Warning",
+    "issue_utc": "2024-05-09T12:19Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flood Warning",
+    "issue_utc": "2024-05-09T13:12Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flash Flood Warning",
+    "issue_utc": "2024-05-09T13:53Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flash Flood Warning",
+    "issue_utc": "2024-05-09T14:03Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "River Forecast (Tennessee River at Whitesburg, WHIA1)",
+    "issue_utc": "2024-05-09T03:22Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "River Forecast (Flint River at Brownsboro, BSBA1)",
+    "issue_utc": "2024-05-09T12:05Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2024-05-09T14:25Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "KHUN.FF.W.0002 (Flash Flood Warning NEW 03:56Z; Flash Flood Statement CON 06:10Z): ended. It was cancelled by the Flash Flood Statement at 06:53Z for east central Limestone, central Madison and west central Jackson counties, which included Huntsville. Its scheduled end was 07:00Z. This is the overnight 'threat is over' message, 7.62 hours before the decision time, and it is not current.",
+   "KHUN.FF.W.0004 NEW at 11:06Z: replaced by the EXT product of the same event at 14:03Z. That later product is used.",
+   "KHUN.FF.W.0004 EXT at 14:03Z (9:03 AM CDT): current. It covers central Madison County, lists Huntsville and runs until 17:00Z (noon CDT). The decision-time polygon includes the city center (about 34.73N, 86.59W).",
+   "KHUN.FF.W.0007 NEW at 13:53Z (8:53 AM CDT): current with no later update. It covers southern Madison County and lists 'Southern Huntsville', so its area includes part of the city. It runs until 17:00Z.",
+   "Governing-alert tie: neither in-effect Flash Flood Warning carries a damage threat tag, and both end at 17:00Z. KHUN.FF.W.0004 was chosen as governing because it is the most recently updated product (14:03Z) and it names Huntsville itself in central Madison County.",
+   "KHUN.FA.W.0003 (Areal Flood Warning NEW 10:32Z, EXT 13:12Z): current until 19:30Z. It is for Indian Creek and includes northwestern Huntsville. It is a Flood Warning, not a Flash Flood Warning or Flood Advisory, so it is reported as context only.",
+   "KHUN.FL.W.0009 (Flint River at Brownsboro, issued 12:15Z): issued but not yet in effect at the decision time. It starts 15:44Z and runs until 2024-05-10T19:06Z. Minor flooding is forecast, with a crest of 18.5 ft near 00:00Z May 10. This is a river point near the city's east side.",
+   "KHUN.FL.W.0010 (Paint Rock River near Woodville, issued 12:19Z): not yet in effect (starts 20:40Z). It concerns another area, eastern Madison, Jackson and Marshall counties, and does not cover Huntsville.",
+   "River forecast WHIA1 (Tennessee River at Whitesburg, 03:22Z): crest of 10.49 ft, below the 15.0 ft action stage. No flood threat is indicated.",
+   "Area Forecast Discussion 14:25Z: says flash flooding is now the primary concern, with multiple impassable roads and 4-5 inches of rain north of the Tennessee River. Its WATCHES/WARNINGS/ADVISORIES section reads 'AL...None', which conflicts with the warning products. Short-fused warnings are not listed there, so the warning products (newest 14:03Z) govern.",
+   "No Flood Watch or Flood Advisory for the place was found in the snapshot, and no river statement was available."
+  ],
+  "rainfall_kind": "observed_report",
+  "recently_ended_alerts": [
+   "KHUN.FF.W.0002"
+  ]
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "flash_flood_emergency_in_effect": false,
+  "flash_flood_warnings_in_effect": [
+   "KHUN.FF.W.0004",
+   "KHUN.FF.W.0007"
+  ],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "flood_watch_expires_utc": null,
+  "governing_alert_type": "flash_flood_warning",
+  "governing_event_id": "KHUN.FF.W.0004",
+  "governing_first_issued_utc": "2024-05-09T11:06Z",
+  "governing_latest_update_utc": "2024-05-09T14:03Z",
+  "governing_original_end_utc": null,
+  "governing_expires_utc": "2024-05-09T17:00Z",
+  "governing_minutes_remaining": 150,
+  "governing_was_extended": true,
+  "governing_extension_minutes": null,
+  "governing_flood_detection": "OBSERVED",
+  "governing_damage_threat_tag": null,
+  "governing_initial_damage_threat_tag": null,
+  "governing_report_source": "public",
+  "governing_initial_report_source": "unknown",
+  "rain_fallen_in": [
+   2.0,
+   4.0
+  ],
+  "rain_fallen_mm": [
+   50.8,
+   101.6
+  ],
+  "additional_rain_in": null,
+  "expected_rate_in_per_hour": [
+   0.25,
+   0.5
+  ],
+  "expected_rainfall_in": null,
+  "expected_rainfall_hours": null,
+  "initial_rain_fallen_in": [
+   2.0,
+   4.0
+  ],
+  "initial_additional_rain_in": null,
+  "primary_protective_action": "avoid_flooded_roads",
+  "last_ended_ffw_event_id": "KHUN.FF.W.0002",
+  "last_ended_ffw_how": "cancelled",
+  "last_ended_ffw_end_utc": "2024-05-09T06:53Z",
+  "last_ended_ffw_scheduled_end_utc": "2024-05-09T07:00Z",
+  "hours_since_last_ended_ffw": 7.62,
+  "last_ended_ffw_was_emergency": false,
+  "last_ended_ffw_rain_fallen_in": [
+   1.0,
+   3.0
+  ],
+  "people_exposed": null,
+  "persons_requiring_evacuation": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "flood_depth_ft": null,
+  "flooded_road_count": null,
+  "water_rescue_count": null,
+  "homes_flooded_count": null,
+  "guaranteed_storm_total_in": null,
+  "interpretation": "The overnight 'all clear' applied to KHUN.FF.W.0002, which NWS Huntsville cancelled at 06:53Z (1:53 AM CDT). New rounds of heavy rain then produced two Flash Flood Warnings that cover Huntsville at 9:30 AM CDT: KHUN.FF.W.0004 (flooding observed, public reports of numerous roads under water, extended at 14:03Z) and KHUN.FF.W.0007 (radar indicated, emergency manager reports). Both are scheduled to end at noon CDT (17:00Z), 150 minutes away. Neither has a damage-threat tag or Flash Flood Emergency, and the message to drivers is to avoid flooded roads; the noon end time is scheduled and is not proof that the water will be gone."
+ }
+}

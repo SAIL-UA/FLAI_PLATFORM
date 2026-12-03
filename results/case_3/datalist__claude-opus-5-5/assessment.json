@@ -1,0 +1,72 @@
+{
+ "case_id": "case_3",
+ "stage1": {
+  "place": "Jefferson County, Alabama",
+  "decision_time_utc": "2021-10-07T01:30Z",
+  "window_end_utc": "2021-10-07T07:30Z",
+  "window_end_note": "No NWS product text was supplied, so no Flash Flood Warning or Flood Advisory end time could be confirmed. This uses the fallback rule (decision time plus 6 hours). It must be replaced if the archived products show an alert in effect."
+ },
+ "stage2": {
+  "evidence_used": [],
+  "evidence_note": "The FLAI datasets were listed, but their contents were not provided. No NWS Birmingham product issued at or before 2021-10-07T01:30Z could be read, and none is cited. Event IDs, times and rain figures were not invented."
+ },
+ "stage3": {
+  "verification_notes": [
+   "No product text was available, so no product could be checked as current, replaced, ended, or about another area.",
+   "Rule for completing this with the archive: pull every NWS Birmingham (BMX) FFW, FFS, FLW, FLS, FFA and Flood Advisory issued 2021-10-06T01:30Z to 2021-10-07T01:30Z whose county/UGC list includes Jefferson County (ALC073). Then apply the VTEC actions (NEW, CON, EXT, EXP, CAN) as of 01:30Z.",
+   "Products from the Huntsville, Mobile and Tallahassee offices would normally cover other areas, because Jefferson County is in the Birmingham office's area."
+  ],
+  "rainfall_kind": "unknown",
+  "recently_ended_alerts": null
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "unknown",
+  "flash_flood_emergency_in_effect": null,
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "flood_watch_expires_utc": null,
+  "governing_alert_type": null,
+  "governing_alert_type_note": "Not set to 'none'. That value would claim no alert existed, and this could not be verified.",
+  "governing_event_id": null,
+  "governing_first_issued_utc": null,
+  "governing_latest_update_utc": null,
+  "governing_original_end_utc": null,
+  "governing_expires_utc": null,
+  "governing_minutes_remaining": null,
+  "governing_was_extended": null,
+  "governing_extension_minutes": null,
+  "governing_flood_detection": null,
+  "governing_damage_threat_tag": null,
+  "governing_initial_damage_threat_tag": null,
+  "governing_report_source": "unknown",
+  "governing_initial_report_source": "unknown",
+  "rain_fallen_in": null,
+  "rain_fallen_mm": null,
+  "additional_rain_in": null,
+  "expected_rate_in_per_hour": null,
+  "expected_rainfall_in": null,
+  "expected_rainfall_hours": null,
+  "initial_rain_fallen_in": null,
+  "initial_additional_rain_in": null,
+  "primary_protective_action": "monitor_for_updates",
+  "last_ended_ffw_event_id": null,
+  "last_ended_ffw_how": null,
+  "last_ended_ffw_end_utc": null,
+  "last_ended_ffw_scheduled_end_utc": null,
+  "hours_since_last_ended_ffw": null,
+  "last_ended_ffw_was_emergency": null,
+  "last_ended_ffw_rain_fallen_in": null,
+  "people_exposed": null,
+  "persons_requiring_evacuation": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "flood_depth_ft": null,
+  "flooded_road_count": null,
+  "water_rescue_count": null,
+  "homes_flooded_count": null,
+  "guaranteed_storm_total_in": null,
+  "interpretation": "The NWS Birmingham products for the evening of October 6, 2021 were not available in this replay. The flood alert status for Jefferson County at 8:30 p.m. CDT therefore cannot be confirmed, and no rain totals or end times can be reported. Treat the situation as unverified rather than safe: monitor official NWS Birmingham products and avoid driving into any flooded road."
+ }
+}

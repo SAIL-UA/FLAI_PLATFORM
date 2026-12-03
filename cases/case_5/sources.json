@@ -1,0 +1,49 @@
+{
+ "cutoff_utc": "2020-09-16T17:00:00Z",
+ "required": [
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFW",
+   "issue_utc": "2020-09-16T16:48:00Z",
+   "product_id": "202009161648-KMOB-WGUS54-FFWMOB",
+   "why": "KMOB.FF.W.0031: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFW",
+   "issue_utc": "2020-09-16T14:33:00Z",
+   "product_id": "202009161433-KMOB-WGUS54-FFWMOB",
+   "why": "KMOB.FF.W.0032: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFA",
+   "issue_utc": "2020-09-16T14:50:00Z",
+   "product_id": "202009161450-KMOB-WGUS64-FFAMOB",
+   "why": "KMOB.FF.A.0007: latest product with its details by the cutoff"
+  },
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFW",
+   "issue_utc": "2020-09-16T06:03:00Z",
+   "product_id": "202009160603-KMOB-WGUS54-FFWMOB",
+   "why": "KMOB.FF.W.0028: latest product with its details by the cutoff"
+  }
+ ],
+ "optional": [
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFS",
+   "issue_utc": "2020-09-16T00:47:00Z",
+   "product_id": "202009160047-KMOB-WGUS74-FFSMOB",
+   "why": "KMOB.FF.W.0023 ended in the 24 h before the cutoff"
+  },
+  {
+   "issuer": "NWS Mobile",
+   "product_type": "FFW",
+   "issue_utc": "2020-09-16T04:00:00Z",
+   "product_id": "202009160400-KMOB-WGUS54-FFWMOB",
+   "why": "KMOB.FF.W.0027 ended in the 24 h before the cutoff"
+  }
+ ]
+}

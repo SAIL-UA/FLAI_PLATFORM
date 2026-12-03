@@ -1,0 +1,7 @@
+This is a historical replay for 8:45 a.m. CDT on Sunday, April 6, 2025, at the University of Alabama Quad in Tuscaloosa. I cannot verify the flood-alert status or the nearby listed shelters from the materials provided here, because the actual NWS products and HIFLD shelter records are not included in the prompt and I do not have access to retrieve the FLAI archive from this chat.
+
+The values that would need to be checked are the Birmingham NWS flood products issued at or before 2025-04-06T13:45:00Z, including any Flash Flood Warning, Flood Advisory, and Flood Watch VTEC records whose polygons included 33.2106 N, 87.5461 W. The shelter answer would need the HIFLD national shelter facility list rows near that point, including facility names, coordinates, evacuation capacities, open-status fields, and 100-year-floodplain flags.
+
+Because those records are not available here, I cannot truthfully name the nearest listed shelters, total their listed capacity, or say whether any were officially open. A listed facility is not an open public shelter unless emergency officials announce it. For a real event, people should follow University of Alabama alerts, Tuscaloosa County EMA, local officials, and current NWS warnings, and avoid flooded roads.
+
+Sources actually available in this response: none with verifiable issue times. Required sources: NWS Birmingham products issued at or before 2025-04-06T13:45:00Z and the HIFLD national shelter facility list.

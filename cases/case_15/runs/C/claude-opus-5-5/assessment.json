@@ -1,0 +1,80 @@
+{
+ "case_id": "case_15",
+ "stage1": {
+  "place": "Mobile County and Tuscaloosa County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NWS (archived by Iowa Environmental Mesonet)",
+    "product_type": "Flood watch/warning archive 2019-2025 (county event snapshot)",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NWS Mobile AL (MOB)",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2025-06-02T11:18:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham AL (BMX)",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2025-06-02T11:44:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Overall SVI (RPL_THEMES) from CDC/ATSDR SVI 2022: Mobile national 0.8304 and state 0.7424; Tuscaloosa national 0.6510 and state 0.2879. National ranks compare all US counties. State ranks compare Alabama's 67 counties.",
+   "Theme state percentiles for Mobile: Socioeconomic 0.6364, Household Characteristics 0.5606, Racial & Ethnic Minority Status 0.6818, Housing Type & Transportation 0.7727.",
+   "Theme state percentiles for Tuscaloosa: Socioeconomic 0.2576, Household Characteristics 0.0152, Racial & Ethnic Minority Status 0.6364, Housing Type & Transportation 0.7879.",
+   "Theme gaps (Mobile minus Tuscaloosa): socioeconomic +0.3788; household_characteristics +0.5454; minority_status +0.0454; housing_transportation -0.0152. The largest gap is household_characteristics.",
+   "Theme national percentiles were not provided in the data. Only the overall rank has a national value.",
+   "Percentile ranks are positions among counties, not shares of residents. Actual shares come only from county_estimates (ACS 2018-2022).",
+   "No-vehicle households, Mobile: 10,773 of 159,605 households = 6.7% +/- 0.5 points (90% interval 6.2-7.2%), national rank 0.6853.",
+   "No-vehicle households, Tuscaloosa: 4,821 of 84,743 households = 5.7% +/- 0.7 points (90% interval 5.0-6.4%), national rank 0.5562.",
+   "The two no-vehicle intervals overlap between 6.2% and 6.4%, so that difference is not clear-cut.",
+   "Civilians with a disability, Mobile: 56,536 people = 13.8% +/- 0.4 (13.4-14.2%) of the civilian noninstitutionalized population.",
+   "Civilians with a disability, Tuscaloosa: 28,597 people = 12.5% +/- 0.6 (11.9-13.1%). The two disability intervals do not overlap.",
+   "Tuscaloosa's variable list lacks values for English Language Proficiency, Single-Parent Households, Civilian with a Disability, Group Quarters and Multi-Unit Structures. These are treated as null and were not estimated.",
+   "Tuscaloosa ranks low within Alabama (0.2879) but above the national median (0.6510). This reflects Alabama counties being comparatively vulnerable nationally.",
+   "The NWS snapshot at the decision time shows no flood watches or warnings in effect or recently ended in either county. Both AFDs list watches/warnings as None. This is context only and not part of the SVI comparison.",
+   "SVI measures social vulnerability, not flood hazard or exposure. No products issued after 2025-06-02T15:00Z were used."
+  ]
+ },
+ "stage4": {
+  "mobile": {
+   "overall_svi_state_percentile": 0.7424,
+   "overall_svi_national_percentile": 0.8304,
+   "theme_state_percentiles": {
+    "socioeconomic": 0.6364,
+    "household_characteristics": 0.5606,
+    "minority_status": 0.6818,
+    "housing_transportation": 0.7727
+   }
+  },
+  "tuscaloosa": {
+   "overall_svi_state_percentile": 0.2879,
+   "overall_svi_national_percentile": 0.651,
+   "theme_state_percentiles": {
+    "socioeconomic": 0.2576,
+    "household_characteristics": 0.0152,
+    "minority_status": 0.6364,
+    "housing_transportation": 0.7879
+   }
+  },
+  "more_vulnerable_overall": "Mobile County",
+  "themes_where_mobile_higher": [
+   "socioeconomic",
+   "household_characteristics",
+   "minority_status"
+  ],
+  "largest_difference_theme": "household_characteristics",
+  "interpretation": "Mobile County is more socially vulnerable overall, ranking 0.8304 nationally versus 0.6510 for Tuscaloosa, and 0.7424 versus 0.2879 among Alabama counties. Mobile ranks higher on socioeconomic status, household characteristics (the largest gap, 0.5606 vs 0.0152) and minority status. Tuscaloosa's main relative weakness is housing type and transportation, where it ranks slightly above Mobile (0.7879 vs 0.7727)."
+ }
+}

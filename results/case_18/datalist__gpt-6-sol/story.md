@@ -1,0 +1,9 @@
+## Dallas County flood history and tonight’s alerts
+
+This is a **historical replay** for 10:30 p.m. CDT on Friday, September 13, 2024—not a report of current conditions. The requested comparison cannot be completed from the information supplied. To tell whether recent floods were more commonly river floods or flash floods, we would need to count Dallas County records labeled *Flood* and *Flash Flood* in NOAA’s Storm Events database for 2020 through 2023. Those records were not provided, so neither count nor the more common type is known here.
+
+The NWS alert texts and river-gauge products issued by the decision time were also not provided. That means this replay cannot establish which warnings, advisories, or watches covered Dallas County tonight, whether a county river gauge had a Flood Warning, or whether the alerts emphasized rising rivers or short-duration heavy rain. **Unknown does not mean no alert.** It also means we cannot say whether tonight’s threat matches the county’s flood history.
+
+For decisions tonight, check the NWS warnings and watches issued by 10:30 p.m. CDT, including their covered areas and expiration times, and check the forecasts for any affected river gauges. Follow local emergency officials’ instructions. If flooding threatens your location, move to higher ground; never drive through flooded roads. A historical count alone cannot establish where it is safe tonight.
+
+**Sources needed but not available for verification:** NOAA NCEI Storm Events, 2020–2023 records (publication time not supplied); NWS flood alerts and river-gauge products (issue times not supplied). No source issue time or alert status has been inferred.

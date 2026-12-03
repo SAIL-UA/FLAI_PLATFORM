@@ -1,7 +1,0 @@
-{
- "name": "Heavy rain and flash flooding, early April 2025",
- "decision_time_utc": "2025-04-05T12:00Z",
- "window_hours": 48,
- "note": "Products issued at or before 7 a.m. CDT Saturday, April 5, 2025 (Shenglin's example case).",
- "tailwater_as_stage": true
-}

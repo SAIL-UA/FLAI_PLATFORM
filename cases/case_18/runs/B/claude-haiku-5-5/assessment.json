@@ -1,0 +1,34 @@
+{
+ "case_id": "case_18",
+ "stage1": {
+  "place": "Dallas County, Alabama",
+  "decision_time_utc": "2024-09-14T03:30:00Z",
+  "history_period": "2020-2023"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No datasets or NWS products were accessed for this replay. The values below are null because the sources were not checked, not because the counts or alerts are zero.",
+   "Storm Events records for Dallas County, 2020-2023, were not retrieved, so flash flood and river flood counts are unknown.",
+   "NWS Birmingham office products (Flash Flood Warnings, Flood Watches, Flood Advisories, Flood Warnings) in effect at 2024-09-14T03:30:00Z were not retrieved, so the alert status is unknown.",
+   "River forecasts and gauge data for Dallas County were not retrieved, so the river Flood Warning status is unknown.",
+   "Time conversion: 10:30 p.m. CDT on 2024-09-13 is 03:30 UTC on 2024-09-14 (CDT is UTC-5).",
+   "Nothing issued after the decision time was used."
+  ]
+ },
+ "stage4": {
+  "flash_flood_record_count": null,
+  "flood_record_count": null,
+  "more_common": null,
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "river_flood_warning_in_effect": null,
+  "current_threat_type": null,
+  "history_comparison": null,
+  "interpretation": "The question cannot be answered from the evidence available in this replay, so no history or alert values are reported. The planner should query the NOAA Storm Events records for Dallas County, 2020-2023, and the NWS Birmingham products in effect at 2024-09-14T03:30:00Z before comparing history with current conditions. Until then, all counts and alert statuses remain unknown."
+ }
+}

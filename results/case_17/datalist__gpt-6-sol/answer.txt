@@ -1,0 +1,32 @@
+{
+  "assessment_json": {
+    "case_id": "case_17",
+    "stage1": {
+      "place": "University of Alabama, Tuscaloosa, Alabama",
+      "decision_time_utc": "2025-04-06T13:45:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS products or HIFLD shelter records were available to verify for this replay. Alert coverage at the Quad, facility locations, capacities, and operating status could not be checked.",
+        "An empty evidence list does not establish that no alerts or shelters existed."
+      ]
+    },
+    "stage4": {
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "shelters_within_5km_count": null,
+      "nearest_shelter_km": null,
+      "listed_capacity_within_5km": null,
+      "listed_open_within_5km": null,
+      "within_5km_in_100yr_floodplain": null,
+      "confirmed_open_shelters": null,
+      "interpretation": "The NWS alert status at the Quad cannot be determined from the information available here. The nearest listed shelters, their capacities, and whether any shelter was open also cannot be verified; a facility listing alone is not an announcement that it is open."
+    }
+  },
+  "story_md": "## Historical replay: University of Alabama flood-shelter question\n\nThis is a historical replay for **8:45 a.m. CDT on Sunday, April 6, 2025** (13:45 UTC), not a current flood alert. The reference point is the Quad on the University of Alabama’s main campus. At that decision time, the alert status at the Quad cannot be established from the evidence available for this response. It would be misleading to say either that a flood watch or warning was in effect or that none existed.\n\nThe nearest shelters in the HIFLD facility list also cannot be identified or measured from the records available here. Their distances from the Quad, listed evacuation capacities, and floodplain designations are unknown. **A facility appearing on a shelter list is not necessarily an open shelter.** No official announcement identifying open shelters was available to verify for this replay, so no open-shelter count can be confirmed.\n\nFor an operational decision, check NWS products issued no later than the decision time and confirm that each alert’s area includes the Quad. Check the HIFLD shelter coordinates to calculate straight-line distances, then contact local emergency-management officials for an authoritative announcement of which facilities are actually open. Do not direct people to a listed facility without that confirmation.\n\n**Sources and issue times:** No NWS product or HIFLD shelter dataset was accessible for verification in this response; their relevant issue times therefore cannot be listed."
+}

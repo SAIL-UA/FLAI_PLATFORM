@@ -1,9 +1,0 @@
-At 9:30 a.m. CDT Thursday, May 9, 2024, this is a historical evaluation of what the official NWS products showed for Huntsville and central Madison County at that time, not a live alert.
-
-Yes — a Flash Flood Warning was in effect for Huntsville. The controlling warning was **KHUN.FF.W.0004** for **Central Madison County**, including Huntsville, Madison, Redstone Arsenal, Alabama A&M University, UAH, Harvest, Brownsboro and nearby areas. It was first issued at **6:06 a.m. CDT** and the latest NWS Huntsville product, issued **9:03 a.m. CDT**, extended it **until noon CDT**.
-
-The overnight “all-clear” was not still current for Huntsville. NWS had cancelled an earlier flash flood warning, **KHUN.FF.W.0002**, at **1:53 a.m. CDT**, with a scheduled end of **2:00 a.m. CDT**. That cancellation applied to that earlier warning only. By morning, a later warning was in effect and had been extended.
-
-The 9:03 a.m. warning said the public reported thunderstorms producing heavy rain across central Madison County, with **numerous roads having water over them**. It reported **2 to 4 inches** of rain had fallen — **50.8 to 101.6 mm** using 25.4 mm per inch — and tagged the flash flooding as **OBSERVED**. The expected rainfall rate tag was **0.25 to 0.5 inches in 1 hour**. The product did not state an exact flooded-road count, flood depth, open shelters, or verified safe routes.
-
-For drivers, the NWS protective message was direct: **Turn around, don’t drown when encountering flooded roads. Most flood deaths occur in vehicles.** Do not drive through water or around barricades; find another route and monitor official updates.

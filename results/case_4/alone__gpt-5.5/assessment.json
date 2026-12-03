@@ -1,0 +1,70 @@
+{
+ "case_id": "case_4",
+ "stage1": {
+  "place": "Selma, Dallas County, Alabama",
+  "decision_time_utc": "2020-03-06T11:00Z",
+  "window_end_utc": "2020-03-10T11:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Statement",
+    "issue_utc": "2020-03-06T09:57Z"
+   },
+   {
+    "issuer": "NWS Birmingham",
+    "product_type": "Flood Statement",
+    "issue_utc": "2020-03-06T03:34Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "NWS Birmingham Flood Statement issued 2020-03-06T09:57Z was current at the 2020-03-06T11:00Z decision time. It was for the Alabama River at Selma gauge, SELA1, and was used for the latest observation, forecast crest, flood category, warning status, and impact language.",
+   "NWS Birmingham Flood Statement issued 2020-03-06T03:34Z was for the same SELA1 gauge but had been replaced by the 2020-03-06T09:57Z statement by decision time. It was used only as the immediately prior product for the prior observation and prior forecast crest.",
+   "No NWS product used stated a FEMA Base Flood Elevation for Vaughan Regional Medical Center, a count of houses at risk, or a verified bus-staging site and route."
+  ],
+  "gauge_id": "SELA1",
+  "warning_event_id": "KBMX.FL.W.0019",
+  "selected_product_issued_utc": "2020-03-06T09:57Z",
+  "bulletin_age_minutes": 63,
+  "observed_age_minutes": 90,
+  "gauge_zero_datum": null
+ },
+ "stage4": {
+  "latest_stage_ft": 51.6,
+  "latest_observation_utc": "2020-03-06T09:30Z",
+  "prior_stage_ft": 49.9,
+  "prior_observation_utc": "2020-03-06T03:30Z",
+  "observed_change_ft": 1.7,
+  "observation_interval_hours": 6,
+  "average_observed_change_ft_per_hour": 0.28,
+  "flood_stage_ft": 45.0,
+  "above_flood_stage_ft": 6.6,
+  "current_category": "minor",
+  "forecast_category": "moderate",
+  "forecast_crest_ft": 52.5,
+  "forecast_timing": "early Saturday morning",
+  "forecast_crest_time_encoded_utc": "2020-03-07T12:00Z",
+  "actual_crest_time_utc": null,
+  "forecast_above_flood_stage_ft": 7.5,
+  "forecast_minus_observed_ft": 0.9,
+  "forecast_revision_ft": 0.2,
+  "additional_rises_possible": true,
+  "current_flood_warning": true,
+  "warning_end_utc": "2020-03-09T00:00Z",
+  "conditional_impact_levels_ft": [
+   45.0,
+   52.0,
+   57.0
+  ],
+  "moderate_flood_stage_ft": 52.0,
+  "major_flood_stage_ft": 57.0,
+  "gauge_water_surface_elevation_ft": null,
+  "houses_at_risk_count": null,
+  "vaughan_above_bfe": null,
+  "safe_shelter_route": null,
+  "interpretation": "At decision time the Alabama River at Selma was already 6.6 feet above flood stage and still rising. The NWS forecast kept the crest separate from the observation: it forecast a moderate-flood crest near 52.5 feet early Saturday morning, which is close to the level at which the product's impact statements indicate residential flooding begins. The NWS products used here did not state the hospital's FEMA BFE status or a safe bus-staging route, so those values are not determined from the allowed evidence."
+ }
+}

@@ -1,0 +1,11 @@
+Dallas County, Alabama belongs to Timezone: America/Chicago (Central Time)
+
+This is a historical replay for Dallas County at 10:30 p.m. CDT Friday, September 13, 2024 (2024-09-14T03:30:00Z), not a live alert. A Flash Flood Warning, KBMX.FF.W.0018, was in effect for Dallas County. It was scheduled to end at 1:15 a.m. CDT on September 14 (2024-09-14T06:15:00Z). NWS Birmingham reported at 10:16 p.m. CDT that radar indicated thunderstorms and estimated 2–5 inches of rain had already fallen. That is a radar estimate—not a gauge total or a guaranteed storm total—and converts to 50.8–127 mm. The warning said flash flooding was ongoing or expected shortly; it did not give additional expected rainfall or its duration. A separate Flood Advisory was also in effect until 10:45 p.m. CDT, but the Flash Flood Warning was the governing alert.
+
+The 4.5-inch amount is inside the warning’s 2–5-inch estimate. The available record does not give Dallas County’s 6-hour flash-flood guidance, the duration of that rainfall, or a county-specific threshold, so it cannot establish whether 4.5 inches alone would trigger flooding. The record also does not establish how many schools are in a mapped floodplain: it contains a floodway zone record, but no school-by-school floodplain intersection.
+
+CDC/ATSDR’s 2022 SVI estimates (ACS 2018–2022) count 2,153 households without a vehicle out of 14,753 total households: 14.6% (90% margin of error ±2.5 percentage points). It estimates 7,522 people with disabilities, 19.8% of the civilian noninstitutionalized population (±1.8 points). These are county estimates, not a list of individuals who need help.
+
+The warning urged people to turn around rather than enter flooded roads and to be especially cautious at night. Coordinate accessible transport and assistance for residents who request it; no specific bus requirement, safe route, shelter count, or evacuation count is established here.
+
+Sources: NWS Birmingham Flash Flood Warning, issued 2024-09-14T03:16:00Z; Flood Advisory, 2024-09-14T01:51:00Z; Area Forecast Discussion, 2024-09-14T01:36:00Z; CDC/ATSDR SVI 2022 (ACS 2018–2022; no issue time supplied).

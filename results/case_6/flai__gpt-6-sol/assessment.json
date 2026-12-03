@@ -1,0 +1,128 @@
+{
+ "case_id": "case_6",
+ "stage1": {
+  "place": "Huntsville, Madison County, Alabama",
+  "decision_time_utc": "2024-05-09T14:30:00Z",
+  "window_end_utc": "2024-05-09T17:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flash Flood Warning KHUN.FF.W.0004, first issuance",
+    "issue_utc": "2024-05-09T11:06:00Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flash Flood Warning KHUN.FF.W.0004, extension",
+    "issue_utc": "2024-05-09T14:03:00Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flash Flood Warning KHUN.FF.W.0007",
+    "issue_utc": "2024-05-09T13:53:00Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flash Flood Warning KHUN.FF.W.0002, first issuance",
+    "issue_utc": "2024-05-09T03:56:00Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flash Flood Statement KHUN.FF.W.0002, continuation",
+    "issue_utc": "2024-05-09T06:10:00Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Flash Flood Statement KHUN.FF.W.0002, cancellation",
+    "issue_utc": "2024-05-09T06:53:00Z"
+   },
+   {
+    "issuer": "NWS Huntsville",
+    "product_type": "Area Forecast Discussion",
+    "issue_utc": "2024-05-09T14:25:00Z"
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "KHUN.FF.W.0004 first issuance at 2024-05-09T11:06:00Z was replaced by its 2024-05-09T14:03:00Z extension. The supplied first-issuance record does not give its original scheduled end or report source.",
+   "KHUN.FF.W.0004 extension at 2024-05-09T14:03:00Z is current: it explicitly includes Huntsville and is scheduled through 2024-05-09T17:00:00Z.",
+   "KHUN.FF.W.0007, issued at 2024-05-09T13:53:00Z, is also current: it explicitly includes Southern Huntsville and is scheduled through 2024-05-09T17:00:00Z. Neither current warning has a damage-threat tag; their scheduled ends tie. KHUN.FF.W.0004 is used as the governing warning because it has the later product update and explicitly names Huntsville.",
+   "KHUN.FF.W.0002 first issuance at 2024-05-09T03:56:00Z was followed by a continuation at 2024-05-09T06:10:00Z; both were superseded by its cancellation.",
+   "KHUN.FF.W.0002 was cancelled at 2024-05-09T06:53:00Z, before its previously scheduled 2024-05-09T07:00:00Z end. It is not a current warning.",
+   "The 2024-05-09T14:25:00Z Area Forecast Discussion says the severe-weather threat had ended but identifies flash flooding, impassable roads and mudslides as the primary late-morning concern. Its generic 'AL...None' advisory summary conflicts with the explicit, still-current flash flood warning products; the specific warning products govern alert status."
+  ],
+  "rainfall_kind": "observed_report",
+  "recently_ended_alerts": [
+   "KHUN.FF.W.0002"
+  ]
+ },
+ "stage4": {
+  "official_flash_flood_warning_status": "in_effect",
+  "flash_flood_emergency_in_effect": false,
+  "flash_flood_warnings_in_effect": [
+   "KHUN.FF.W.0004",
+   "KHUN.FF.W.0007"
+  ],
+  "flood_advisories_in_effect": [],
+  "flood_watch_in_effect": false,
+  "flood_watch_event_id": null,
+  "flood_watch_expires_utc": null,
+  "governing_alert_type": "flash_flood_warning",
+  "governing_event_id": "KHUN.FF.W.0004",
+  "governing_first_issued_utc": "2024-05-09T11:06:00Z",
+  "governing_latest_update_utc": "2024-05-09T14:03:00Z",
+  "governing_original_end_utc": null,
+  "governing_expires_utc": "2024-05-09T17:00:00Z",
+  "governing_minutes_remaining": 150,
+  "governing_was_extended": true,
+  "governing_extension_minutes": null,
+  "governing_flood_detection": "OBSERVED",
+  "governing_damage_threat_tag": null,
+  "governing_initial_damage_threat_tag": null,
+  "governing_report_source": "public",
+  "governing_initial_report_source": "unknown",
+  "rain_fallen_in": [
+   2.0,
+   4.0
+  ],
+  "rain_fallen_mm": [
+   50.8,
+   101.6
+  ],
+  "additional_rain_in": null,
+  "expected_rate_in_per_hour": [
+   0.25,
+   0.5
+  ],
+  "expected_rainfall_in": null,
+  "expected_rainfall_hours": null,
+  "initial_rain_fallen_in": [
+   2.0,
+   4.0
+  ],
+  "initial_additional_rain_in": null,
+  "primary_protective_action": "avoid_flooded_roads",
+  "last_ended_ffw_event_id": "KHUN.FF.W.0002",
+  "last_ended_ffw_how": "cancelled",
+  "last_ended_ffw_end_utc": "2024-05-09T06:53:00Z",
+  "last_ended_ffw_scheduled_end_utc": "2024-05-09T07:00:00Z",
+  "hours_since_last_ended_ffw": 7.62,
+  "last_ended_ffw_was_emergency": false,
+  "last_ended_ffw_rain_fallen_in": [
+   1.0,
+   3.0
+  ],
+  "people_exposed": null,
+  "persons_requiring_evacuation": null,
+  "confirmed_open_shelters": null,
+  "verified_safe_routes": null,
+  "flood_depth_ft": null,
+  "flooded_road_count": null,
+  "water_rescue_count": null,
+  "homes_flooded_count": null,
+  "guaranteed_storm_total_in": null,
+  "interpretation": "The overnight warning KHUN.FF.W.0002 was cancelled at 2024-05-09T06:53:00Z, but two subsequently issued Flash Flood Warnings include Huntsville at the 2024-05-09T14:30:00Z decision time. Both are scheduled to end at 2024-05-09T17:00:00Z, which is 150 minutes later; that scheduled time does not establish when flooding will end. The governing warning reports water over numerous roads, so drivers should turn around rather than enter flooded roads."
+ }
+}

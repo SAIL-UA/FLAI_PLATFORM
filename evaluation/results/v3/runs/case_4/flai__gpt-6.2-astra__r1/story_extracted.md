@@ -1,9 +1,0 @@
-**Selma, Alabama — historical briefing as of 5:00 a.m. CST, Friday, March 6, 2020.** The Alabama River Flood Warning continues until further notice. This briefing covers the next 96 hours, through 6:00 a.m. CDT Tuesday, March 10.
-
-**Observed:** At 3:00 a.m. CST Friday, the Selma gauge read **46.1 feet**, 1.1 feet above the 45.0-foot flood stage. Minor flooding was occurring. The river had risen from 44.7 feet at 10:00 p.m. Thursday. That five-hour rise does not tell us when water will reach a particular street.
-
-**Forecast:** In its 4:28 a.m. CST March 6 Flood Statement, NWS Birmingham forecast **moderate flooding**, with the river rising to near **51.5 feet by early Tuesday morning**. Its preceding Flood Statement, issued at 11:26 p.m. CST March 5, forecast 51.4 feet. The updated target is midnight CDT at the start of Tuesday, not a guaranteed peak; further rises are possible.
-
-**Homes and roads:** At 50 feet, NWS expects flooding in low-lying parts of Selmont, West Selmont and East Selmont, on portions of County Road 17, and in some Blackwell Bend yards. At 52 feet, most of Cahaba and large portions of Selmont, West Selmont and East Selma would flood. These are conditional impacts, not current damage reports. For residents near the Edmund Pettus Bridge, the gauge cannot tell which houses will flood, how many are at risk or how deep water would be inside.
-
-**Hospital and evacuation access:** At Vaughan Regional Medical Center – Parkway Campus, 1015 Medical Center Parkway, Selma, the nearby FEMA cross-section is on Jones Creek, not at the hospital. Without a site-specific base flood elevation and a surveyed floor elevation, clearance is unknown. No safe route, open shelter or staging site is verified. Check NWS updates and confirm routes and destinations with local emergency management. If rising water threatens you, move to higher ground; never walk or drive through floodwater or around barricades.

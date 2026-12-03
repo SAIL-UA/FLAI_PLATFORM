@@ -1,0 +1,44 @@
+Jefferson County belongs to Timezone: America/Chicago (Central Time)
+
+```json
+{
+  "assessment_json": {
+    "case_id": "case_10",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00+00:00",
+      "period_year": 2024
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA/NCEI",
+          "product_type": "Storm Events Database",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "Filtered flood_event_history for records in Jefferson County with dates beginning in 2024.",
+        "Identified 4 records matching 2024: 2 Flood type and 2 Flash Flood type."
+      ]
+    },
+    "stage4": {
+      "flood_event_count": 4,
+      "flash_flood_event_count": 2,
+      "flood_type_event_count": 2,
+      "episode_count": 4,
+      "event_dates": [
+        "2024-03-01",
+        "2024-05-09",
+        "2024-09-14",
+        "2024-09-14"
+      ],
+      "most_recent_event_date": "2024-09-14",
+      "interpretation": "During 2024, Jefferson County experienced four recorded flood events split evenly between riverine flooding and flash flooding. These events occurred across three distinct calendar dates, including a double entry on September 14."
+    }
+  },
+  "story_md": "# Historical Replay: Jefferson County 2024 Flood Events\n\nThis is a historical replay reflecting information available as of June 2, 2025. In 2024, Jefferson County, Alabama recorded a total of **4** flood events in the NCEI Storm Events database. This total splits evenly into **2** Flash Flood records and **2** Flood records. \n\nThe events took place on the following dates: March 1, 2024 (Flood), May 9, 2024 (Flash Flood), and two separate records on September 14, 2024 (both Flash Flood). \n\n### What a Storm Events Record Counts\nA Storm Events record captures specific reported incidents of flooding (categorized as Flood or Flash Flood) based on NCEI criteria. It does not necessarily capture every minor instance of standing water or unverified nuisance flooding, nor does it represent the total monetary damage without separate economic assessment.\n\n### What Is Not Known & What People Should Do\nExact property-level inundation depths and localized damages for each specific coordinate are not detailed in the basic event counts. During flood events, residents should always heed local warnings, avoid driving or walking through flooded roadways (\"Turn Around, Don't Drown\"), and move to higher ground immediately if threatened by rising water.\n\n### Sources\n- **NOAA / NCEI**: Storm Events Database ( accessed via historical replay data, issue time: `null` )."
+}
+```

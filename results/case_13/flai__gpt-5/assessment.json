@@ -1,0 +1,41 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database (Flood and Flash Flood, 2020-2024)",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "SVI: The analysis requires the CDC/ATSDR SVI 2022 county-level Racial & Ethnic Minority Status percentile (state rank 0\u20131) for each of Alabama\u2019s 67 counties. Example available in provided data: Dallas County shows Racial & Ethnic Minority Status percentile 0.9242 among Alabama counties; note this is a percentile rank, not a percent of residents.",
+   "NCEI events: We must count NCEI Storm Events records whose event types are 'Flood' or 'Flash Flood' with BEGIN_DATE between 2020-01-01 and 2024-12-31, grouped by county across Alabama.",
+   "The full, county-by-county SVI percentiles and the complete NCEI event counts for all 67 Alabama counties are not present in the provided materials, so statewide computations (totals, rankings, correlation) cannot be verified here.",
+   "Events after 2024 (e.g., any 2025 floods) are out of scope and were excluded by rule.",
+   "Because the required statewide NCEI counts are missing, statistical outputs (Spearman\u2019s rho, significance, and top counties by event count) cannot be computed from the provided evidence."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": null,
+  "significant_at_0_05": null,
+  "higher_minority_counties_have_more_floods": null,
+  "top_four_counties_by_event_count": null,
+  "interpretation": "The correlation between county minority status percentile and 2020\u20132024 flood-event counts cannot be determined from the provided data because the statewide NCEI event counts and full SVI percentiles for all 67 counties were not supplied. Note that SVI minority status is a percentile rank (0\u20131) among Alabama counties, not a share of the population; for example, Dallas County\u2019s minority status percentile is 0.9242."
+ }
+}

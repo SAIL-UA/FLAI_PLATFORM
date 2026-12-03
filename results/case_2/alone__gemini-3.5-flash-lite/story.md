@@ -1,0 +1,7 @@
+This is a historical replay for Dallas County, Alabama, assessed at 10:30 p.m. CDT on Friday, September 13, 2024 (03:30 UTC on September 14, 2024). At this decision time, there are no active National Weather Service flash flood warnings, flood advisories, or flood watches in effect for Dallas County. Because no active governing flood alerts exist, there is no scheduled end time or official rain estimate available from NWS warning products.
+
+Regarding social vulnerability, data from the 2022 CDC/ATSDR Social Vulnerability Index (covering the 2018–2022 ACS period) indicates that Dallas County contains 1,404 households with no vehicle available, representing 8.8% of all households (with a 90% confidence interval of 7.1% to 10.5%). Additionally, there are 8,783 persons with a disability, representing 22.3% of the civilian noninstitutionalized population (with a 90% confidence interval of 20.5% to 24.1%). These populations may require specialized assistance with evacuation or transport during severe weather events.
+
+Specific local details—such as exact rainfall accumulation totals, Flash Flood Guidance (FFG) values, precise school locations within mapped floodplains, and the number of flooded roads or water rescues—are not provided in official products at this timestamp. Residents and emergency managers should continue to monitor official weather updates for any changing conditions.
+
+Sources used: CDC/ATSDR Social Vulnerability Index (2022 edition, issued without a specific timestamp).

@@ -1,0 +1,38 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used the supplied CDC/ATSDR SVI 2022 county rankings and estimates. State percentiles rank Jackson County among Alabama counties; national percentiles rank it among all United States counties. Neither is a percentage of residents.",
+   "The supplied data gives three of four theme state percentiles and seven of 16 variable state percentiles. The minority-status theme and nine variable percentiles are missing, so the highest theme and definitive top three variables cannot be verified.",
+   "Among the seven reported variable state percentiles, the highest are crowding (0.8030), age 65 and older (0.7273), and no health insurance (0.7121). These are not established as the top three of all 16 variables.",
+   "The disability estimate uses the civilian noninstitutionalized population as its denominator, but that denominator's count is not supplied. The SVI dataset's issue time is not supplied."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": 0.5909,
+  "overall_svi_national_percentile": 0.7194,
+  "theme_state_percentiles": {
+   "socioeconomic": 0.7879,
+   "household_characteristics": 0.7273,
+   "minority_status": null,
+   "housing_transportation": 0.2879
+  },
+  "highest_theme": null,
+  "top_three_variables": null,
+  "top_variable": null,
+  "interpretation": "Socioeconomic status has the highest reported theme percentile, 0.7879 among Alabama counties, but the missing minority-status theme prevents a definitive highest-theme finding. Among reported variables, crowding (0.8030), age 65 and older (0.7273), and lack of health insurance (0.7121) stand out; missing variable ranks prevent a definitive county-wide top three. These rankings describe county-wide characteristics, not who lives at a particular flood-prone address."
+ }
+}

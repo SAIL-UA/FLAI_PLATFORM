@@ -1,0 +1,7 @@
+This is a historical replay examining Colbert County, Alabama precipitation patterns and river basin alignment as of March 10, 2025. Based on NOAA NCEI nClimGrid data from 2020 through 2024, March has the highest average monthly precipitation at 5.60 inches, making it the wettest month of the year and significantly higher than the overall monthly average of 4.49 inches.
+
+Despite March being a notably wet period locally, geographic analysis using the USGS Watershed Boundary Dataset reveals that Colbert County drains into the Tennessee River basin, not the Alabama River basin. Consequently, while heavy March rainfall primes local soils and waterways in northwest Alabama, it directly affects the Tennessee River system rather than contributing to river flooding in the separate Alabama River basin.
+
+Precise daily antecedent soil moisture conditions and specific upstream tributary responses are not fully detailed here. Local planners and residents should consult real-time USGS stream gauges and National Weather Service flood forecasts for immediate operational decisions.
+
+Sources used include NOAA NCEI nClimGrid county monthly precipitation totals for 2020-2024 (issue time: null) and the USGS Watershed Boundary Dataset (issue time: null).

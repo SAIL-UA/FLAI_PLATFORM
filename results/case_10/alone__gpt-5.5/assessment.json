@@ -1,0 +1,43 @@
+{
+ "case_id": "case_10",
+ "stage1": {
+  "place": "Jefferson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period_year": 2024
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA National Centers for Environmental Information",
+    "product_type": "Storm Events Database - Storm Events Details 2024",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Used the NCEI Storm Events Details records available for calendar year 2024 at the decision time.",
+   "Filtered for STATE=ALABAMA, county/zone name JEFFERSON, county-type records, and EVENT_TYPE equal to Flash Flood or Flood.",
+   "Counted each Storm Events detail record once if its local begin date was in 2024.",
+   "The records found were eight Flash Flood records and no Flood records, on local begin dates 2024-01-24, 2024-02-12, 2024-04-10, 2024-05-09, 2024-05-17, 2024-07-23, 2024-08-18, and 2024-12-28."
+  ]
+ },
+ "stage4": {
+  "flood_event_count": 8,
+  "flash_flood_event_count": 8,
+  "flood_type_event_count": 0,
+  "episode_count": 8,
+  "event_dates": [
+   "2024-01-24",
+   "2024-02-12",
+   "2024-04-10",
+   "2024-05-09",
+   "2024-05-17",
+   "2024-07-23",
+   "2024-08-18",
+   "2024-12-28"
+  ],
+  "most_recent_event_date": "2024-12-28",
+  "interpretation": "In this historical replay, the NOAA/NCEI Storm Events database showed eight Jefferson County flood-related records beginning in 2024. All eight were classified as Flash Flood, and none were classified as the separate Storm Events type Flood. These records represent documented storm-event entries, not a count of every flooded street, warning, insurance claim, or impact."
+ }
+}

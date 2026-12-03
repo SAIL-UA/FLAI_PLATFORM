@@ -1,0 +1,113 @@
+{
+ "case_id": "case_17",
+ "stage1": {
+  "place": "University of Alabama, Tuscaloosa, Alabama",
+  "decision_time_utc": "2025-04-06T13:45:00Z"
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": [],
+  "flood_advisories_in_effect": [
+   "KBMX.FA.Y.0025",
+   "KBMX.FA.Y.0029"
+  ],
+  "flood_watch_in_effect": true,
+  "flood_watch_event_id": "KBMX.FA.A.0003",
+  "shelters_within_5km_count": 8,
+  "nearest_shelter_km": 1.7,
+  "listed_capacity_within_5km": 1503,
+  "listed_open_within_5km": 0,
+  "within_5km_in_100yr_floodplain": 0,
+  "confirmed_open_shelters": null
+ },
+ "provenance": {
+  "shelters": "AI-ASSIST-MAP/infra-data/alabama_shelter.geojson (HIFLD National Shelter System facilities, the file FLAI loads)",
+  "within_5km": [
+   {
+    "shelter_id": 73402,
+    "shelter_name": "FOREST LAKE UNITED METHODIST CHURCH",
+    "city": "TUSCALOOSA",
+    "shelter_status_code": "CLOSED",
+    "evacuation_capacity": 200.0,
+    "in_100_yr_floodplain": " ",
+    "wheelchair_accessible": "YES",
+    "km": 1.711
+   },
+   {
+    "shelter_id": 73641,
+    "shelter_name": "Northington Elementary School",
+    "city": "TUSCALOOSA",
+    "shelter_status_code": "CLOSED",
+    "evacuation_capacity": 200.0,
+    "in_100_yr_floodplain": " ",
+    "wheelchair_accessible": "YES",
+    "km": 3.137
+   },
+   {
+    "shelter_id": 73642,
+    "shelter_name": "Northport Baptist Church",
+    "city": "Northport",
+    "shelter_status_code": "CLOSED",
+    "evacuation_capacity": 200.0,
+    "in_100_yr_floodplain": " ",
+    "wheelchair_accessible": "YES",
+    "km": 3.401
+   },
+   {
+    "shelter_id": 330665,
+    "shelter_name": "Alberta Baptist Church",
+    "city": "TUSCALOOSA",
+    "shelter_status_code": "CLOSED",
+    "evacuation_capacity": 403.0,
+    "in_100_yr_floodplain": " ",
+    "wheelchair_accessible": " ",
+    "km": 3.466
+   },
+   {
+    "shelter_id": 73566,
+    "shelter_name": "Martin Luther King Junior Elementary School",
+    "city": "TUSCALOOSA",
+    "shelter_status_code": "CLOSED",
+    "evacuation_capacity": 100.0,
+    "in_100_yr_floodplain": " ",
+    "wheelchair_accessible": "YES",
+    "km": 3.659
+   },
+   {
+    "shelter_id": 339329,
+    "shelter_name": "Saint Mark's United Methodist Church",
+    "city": "NORTHPORT",
+    "shelter_status_code": "CLOSED",
+    "evacuation_capacity": 100.0,
+    "in_100_yr_floodplain": "NO",
+    "wheelchair_accessible": null,
+    "km": 3.857
+   },
+   {
+    "shelter_id": 73560,
+    "shelter_name": "MACDONALD HUGHES PARRA BUILDING",
+    "city": "TUSCALOOSA",
+    "shelter_status_code": "CLOSED",
+    "evacuation_capacity": 200.0,
+    "in_100_yr_floodplain": " ",
+    "wheelchair_accessible": " ",
+    "km": 4.184
+   },
+   {
+    "shelter_id": 73312,
+    "shelter_name": "FAUCETT-VESTAVIA ELEMENTARY SCHOOL",
+    "city": "NORTHPORT",
+    "shelter_status_code": "CLOSED",
+    "evacuation_capacity": 100.0,
+    "in_100_yr_floodplain": " ",
+    "wheelchair_accessible": "YES",
+    "km": 4.565
+   }
+  ],
+  "next_beyond_5km_km": 5.454,
+  "alerts": [
+   "KBMX.FA.Y.0025",
+   "KBMX.FA.Y.0029",
+   "KBMX.FA.A.0003"
+  ]
+ }
+}

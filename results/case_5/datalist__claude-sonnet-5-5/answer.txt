@@ -1,0 +1,75 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_5",
+    "stage1": {
+      "place": "Gulf Shores and Foley, Baldwin County, Alabama",
+      "decision_time_utc": "2020-09-16T17:00Z",
+      "window_end_utc": "2020-09-16T23:00Z"
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "No NWS product text (Flash Flood Warning, Flash Flood Statement, Flood Advisory, Flood Watch, Flood Warning, or Mobile forecast discussion) was available to me in this session. I did not read any product and I am not reproducing any from memory.",
+        "I cannot say whether any Flash Flood Warning, Flash Flood Emergency, Flood Advisory or Flood Watch was current, replaced, ended, or about another area at 2020-09-16T17:00Z.",
+        "window_end_utc is the fallback (decision time plus 6 hours). It is not taken from a warning or advisory end time, because I could not check whether one was in effect. Replace it if the NWS Mobile products show a later scheduled end.",
+        "Event IDs, VTEC numbers, issue and expiry times, rain figures, damage-threat tags and report sources are left null or unknown rather than guessed."
+      ],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": null
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "unknown",
+      "flash_flood_emergency_in_effect": null,
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": null,
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "monitor_for_updates",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "interpretation": "I could not retrieve the NWS products issued by noon CDT on 16 September 2020, so I cannot state the flash flood alert status, end time or rain figures for Gulf Shores and Foley. Every alert-specific field is null or unknown, not zero and not an estimate. The only safe general guidance is to treat flooding as possible and follow official NWS Mobile warnings, which must be checked directly."
+    }
+  },
+  "story_md": "**Historical replay, not a live alert.** This assessment covers Gulf Shores and Foley in Baldwin County, Alabama, at noon CDT (17:00 UTC) on Wednesday, September 16, 2020, during Hurricane Sally.\n\n**Current alert status: not confirmed.** I did not have access to the National Weather Service (NWS) products issued up to that time. That means I cannot say whether a Flash Flood Warning, Flash Flood Emergency, Flood Advisory or Flood Watch was in effect for the two towns. I also cannot say when any such alert would end. The 23:00 UTC window end in the assessment is only a default of six hours after the decision time. It is not an official expiry time.\n\n**What the rain figures mean.** No rain totals or expected rainfall amounts were available to me, so none are reported. I did not guess any. I do not know whether radar estimates, gauge readings or spotter reports would have been behind such figures.\n\n**What is not known.** I have no official figures for how many people are exposed, evacuation needs, open shelters, safe routes, flood depth, flooded roads, water rescues, flooded homes or guaranteed storm-total rain.\n\n**What people should do.** Treat flooding as a real possibility during a hurricane. Do not drive into flooded roads, and move to higher ground at once if water is rising or if an official warning or emergency is issued for your area. Check the current NWS Mobile warnings and Baldwin County emergency management instructions before acting on this summary.\n\n**Sources.** No NWS products were read, so there are no sources with issue times to list. To complete the assessment, check NWS Mobile Flash Flood Warnings, Flash Flood Statements, Flood Advisories and Flood Watches issued on or before 2020-09-16T17:00Z."
+}
+```

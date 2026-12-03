@@ -1,0 +1,53 @@
+{
+ "case": "case_16",
+ "setup": "datalist",
+ "model": "gpt-5",
+ "seconds": 38.9,
+ "prompt_tokens": 1060,
+ "completion_tokens": 4611,
+ "answer_cost_usd": 0.04743,
+ "flai_helpers": null,
+ "provider": "openai",
+ "cost_usd": 0.04743,
+ "parsed": true,
+ "database": null,
+ "as_of": null,
+ "started": "2026-12-03T06:17:55Z",
+ "at": "2026-12-03T06:18:34Z",
+ "condition": "B",
+ "condition_description": "model + list of the data sources FLAI holds",
+ "condition_definition": {
+  "shenglin_definition": "Same AI model/agent, seven-step workflow summary, web tools, FLAI database list",
+  "as_run": "Same AI model, the same task prompt plus the FLAI database list (task/condition_B_prompt.md), NO web tools"
+ },
+ "declared_inputs": {
+  "model_id": "gpt-5",
+  "provider": "openai",
+  "model_version_note": "API model id as sent; resolved snapshot not recorded",
+  "endpoint": "POST https://api.openai.com/v1/chat/completions",
+  "parameters": {
+   "response_format": "json_object"
+  },
+  "declared_max_output_tokens": null,
+  "reasoning_effort": "provider default",
+  "declared_max_input_tokens": null,
+  "temperature": "provider default",
+  "task_prompt": "task/common_prompt.md + FLAI database list (task/condition_B_prompt.md)",
+  "web_tools": false,
+  "runs": 1
+ },
+ "scope": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "stages_not_run": {
+  "6": "NOT_RUN",
+  "7": "NOT_RUN"
+ },
+ "runs_per_condition": 1,
+ "web_search": false,
+ "prompt_file": "prompt.md (exact text sent)"
+}

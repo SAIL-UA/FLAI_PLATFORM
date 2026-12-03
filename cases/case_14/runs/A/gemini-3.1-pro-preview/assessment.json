@@ -1,0 +1,37 @@
+{
+ "case_id": "case_14",
+ "stage1": {
+  "place": "Jackson County, Alabama",
+  "decision_time_utc": "2025-06-02T15:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "CDC/ATSDR SVI 2022 data is the required source for the analysis.",
+   "Exact 4-decimal published values for Jackson County, Alabama SVI are not accessible in the current localized offline knowledge base.",
+   "To strictly follow the instruction to 'write null (not 0 and not an estimate)' when the specific source values cannot be definitively retrieved, all numerical percentiles and their explicitly derived rankings have been marked as null or empty."
+  ]
+ },
+ "stage4": {
+  "overall_svi_state_percentile": null,
+  "overall_svi_national_percentile": null,
+  "theme_state_percentiles": {
+   "socioeconomic": null,
+   "household_characteristics": null,
+   "minority_status": null,
+   "housing_transportation": null
+  },
+  "highest_theme": null,
+  "top_three_variables": [],
+  "top_variable": null,
+  "interpretation": "Due to the absence of exact 2022 SVI percentile values in the accessible database, a precise mathematical ranking of vulnerability themes and variables for Jackson County cannot be generated. Generally, regional profiles in this area indicate potential elevated risk in housing types (such as mobile homes) and household demographic characteristics during severe flooding."
+ }
+}

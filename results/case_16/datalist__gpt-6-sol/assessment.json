@@ -1,0 +1,37 @@
+{
+ "case_id": "case_16",
+ "stage1": {
+  "place": "Marshall County, Alabama",
+  "decision_time_utc": "2025-04-06T11:15:00Z",
+  "window_end_utc": null
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "The supplied information lists available datasets but does not provide NWS product text or SVI county values. No product or dataset contents could be checked.",
+   "Without the warning products, neither an active warning nor its scheduled end or geographic coverage can be verified. The six-hour fallback applies only if there are no warnings; that condition is also unverified.",
+   "The limited-English count, percentage, uncertainty, and percentiles are not stated in the supplied information and are not estimated."
+  ]
+ },
+ "stage4": {
+  "flash_flood_warnings_in_effect": null,
+  "flood_advisories_in_effect": null,
+  "flood_watch_in_effect": null,
+  "flood_watch_event_id": null,
+  "warning_expires_utc": null,
+  "county_fully_in_warning": null,
+  "svi": {
+   "svi_data_year": 2022,
+   "acs_period": null,
+   "limited_english_people": null,
+   "limited_english_people_moe": null,
+   "limited_english_percent": null,
+   "limited_english_moe_percentage_points": null,
+   "limited_english_state_percentile": null,
+   "limited_english_national_percentile": null
+  },
+  "interpretation": "The share of Marshall County residents with limited English proficiency cannot be determined from the information supplied. The warning's boundaries are also unverified, so a county-level figure could not be assumed to describe the population inside the warning area."
+ }
+}

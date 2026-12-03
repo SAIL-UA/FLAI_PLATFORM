@@ -1,0 +1,98 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_9",
+    "stage1": {
+      "place": "Mobile County, Alabama",
+      "decision_time_utc": "2023-06-19T18:45Z",
+      "window_end_utc": "2023-06-20T00:45Z"
+    },
+    "stage2": {
+      "evidence_used": [
+        {"issuer": "CDC/ATSDR", "product_type": "SVI (2020 edition, ACS 2016-2020, county data)", "issue_utc": null}
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "I could not retrieve any NWS Mobile (KMOB) product issued on or before 2023-06-19T18:45Z. That covers Flash Flood Warnings, Flood Advisories, Flood Warnings, Flood Watches and Flash Flood Emergencies. I therefore cannot say whether any alert was current, replaced, ended or about another area, and I did not guess.",
+        "The window end uses the fallback rule (decision time plus 6 hours) only because no warning or advisory could be confirmed. It should be replaced if the archive shows an active Flash Flood Warning or Flood Advisory.",
+        "The CDC/ATSDR SVI 2020 edition (ACS 2016-2020) is the county dataset that was published by June 2023. I could not reliably recall its county values, so those fields are null instead of estimates.",
+        "No official product I could verify gives local figures such as people exposed, evacuations, shelters, safe routes, flood depth, road closures, rescues or flooded homes, so these are null."
+      ],
+      "rainfall_kind": "unknown",
+      "recently_ended_alerts": []
+    },
+    "stage4": {
+      "official_flash_flood_warning_status": "unknown",
+      "flash_flood_emergency_in_effect": null,
+      "flash_flood_warnings_in_effect": [],
+      "flood_advisories_in_effect": [],
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "flood_watch_expires_utc": null,
+      "governing_alert_type": "none",
+      "governing_event_id": null,
+      "governing_first_issued_utc": null,
+      "governing_latest_update_utc": null,
+      "governing_original_end_utc": null,
+      "governing_expires_utc": null,
+      "governing_minutes_remaining": null,
+      "governing_was_extended": null,
+      "governing_extension_minutes": null,
+      "governing_flood_detection": null,
+      "governing_damage_threat_tag": null,
+      "governing_initial_damage_threat_tag": null,
+      "governing_report_source": null,
+      "governing_initial_report_source": null,
+      "rain_fallen_in": null,
+      "rain_fallen_mm": null,
+      "additional_rain_in": null,
+      "expected_rate_in_per_hour": null,
+      "expected_rainfall_in": null,
+      "expected_rainfall_hours": null,
+      "initial_rain_fallen_in": null,
+      "initial_additional_rain_in": null,
+      "primary_protective_action": "monitor_for_updates",
+      "last_ended_ffw_event_id": null,
+      "last_ended_ffw_how": null,
+      "last_ended_ffw_end_utc": null,
+      "last_ended_ffw_scheduled_end_utc": null,
+      "hours_since_last_ended_ffw": null,
+      "last_ended_ffw_was_emergency": null,
+      "last_ended_ffw_rain_fallen_in": null,
+      "people_exposed": null,
+      "persons_requiring_evacuation": null,
+      "confirmed_open_shelters": null,
+      "verified_safe_routes": null,
+      "flood_depth_ft": null,
+      "flooded_road_count": null,
+      "water_rescue_count": null,
+      "homes_flooded_count": null,
+      "guaranteed_storm_total_in": null,
+      "no_vehicle_households_in_warned_area": null,
+      "bus_requirement": null,
+      "svi": {
+        "svi_data_year": 2020,
+        "acs_period": "2016-2020",
+        "total_households": null,
+        "no_vehicle_households": null,
+        "no_vehicle_households_moe": null,
+        "no_vehicle_percent": null,
+        "no_vehicle_moe_percentage_points": null,
+        "no_vehicle_ci90_percent": [null, null],
+        "no_vehicle_national_percentile": null,
+        "disability_people": null,
+        "disability_percent": null,
+        "disability_moe_percentage_points": null,
+        "disability_ci90_percent": [null, null],
+        "disability_national_percentile": null,
+        "age65_percent": null,
+        "age65_national_percentile": null,
+        "overall_svi_national_percentile": null
+      },
+      "interpretation": "I could not verify any NWS alert for Mobile County at the decision time, so the flash flood status is unknown and the answer to the officer's first question is open until the products are checked. The county no-vehicle and disability figures come from the CDC/ATSDR SVI 2020 edition, but I could not confirm their values, so they are left blank instead of estimated. Even once filled in, county-wide figures would not show how many people in a flooded area need help."
+    }
+  },
+  "story_md": "**Historical replay, not a live alert.** This covers Mobile County, Alabama, at 1:45 p.m. CDT (18:45 UTC) on Monday, June 19, 2023.\n\n**Current alert status.** I could not retrieve any National Weather Service Mobile product issued by that time. I therefore cannot confirm whether a Flash Flood Warning, Flood Advisory or Flood Watch was in effect. The flash flood status is unknown, not \"none.\" Because no governing alert can be confirmed, no alert end time is given. The 6-hour planning window ends at 7:45 p.m. CDT (00:45 UTC on June 20). It is a placeholder, not an NWS expiry time.\n\n**Rain figures.** No rainfall figures (fallen, additional or expected) could be verified, so none are reported. In a real warning, \"rain fallen\" is usually a radar estimate or a report, and neither is a guarantee of what a given street has received.\n\n**People who may struggle to evacuate.** The source is the CDC/ATSDR Social Vulnerability Index, 2020 edition (American Community Survey 2016-2020). It reports the share of households with no vehicle and the share of residents with a disability. I could not confirm the county values, so I am not quoting them. Both figures carry margins of error because they are survey estimates. They describe the whole county. They cannot show who lives in a flooded neighborhood, who needs help, or where the safe routes are.\n\n**Not known.** Active alerts, rainfall totals, flood depths, road closures, rescues, shelters, safe routes and the number of people in harm's way.\n\n**What people should do.** Check the NWS Mobile forecast and alerts now. Never drive through flooded roads. Move to higher ground immediately if a Flash Flood Warning or Emergency is issued. Check on neighbors without cars or with disabilities.\n\n**Sources.** CDC/ATSDR Social Vulnerability Index, 2020 edition (no issue time). No NWS products were verified."
+}
+```

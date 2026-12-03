@@ -1,0 +1,40 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_10",
+    "stage1": {
+      "place": "Jefferson County, Alabama",
+      "decision_time_utc": "2025-06-02T15:00:00Z",
+      "period_year": 2024
+    },
+    "stage2": {
+      "evidence_used": [
+        {
+          "issuer": "NOAA NCEI",
+          "product_type": "Storm Events Database",
+          "issue_utc": null
+        }
+      ]
+    },
+    "stage3": {
+      "verification_notes": [
+        "The NOAA NCEI Storm Events Database is the only source this case allows. I could not query its record-level contents (event IDs, episode IDs, event types, begin dates) for Jefferson County, Alabama for 2024 in this replay. No individual record was read or checked.",
+        "No count, split, episode number or date is reported, because none could be read from the source. All are left null rather than estimated. A 0 would wrongly claim that no floods were recorded.",
+        "Data timeliness: NCEI usually publishes a full calendar year of Storm Events data within a few months after the year ends. The 2024 file was very likely available by 2025-06-02, but I could not confirm the publication date or the version as of that date.",
+        "To fill this in, filter the 2024 details file (StormEvents_details, year 2024, as published on or before 2025-06-02) as follows: STATE = ALABAMA; CZ_TYPE = C (county); CZ_NAME = JEFFERSON; EVENT_TYPE in {Flood, Flash Flood}; BEGIN_YEARMONTH within 2024.",
+        "When counting from that file, count records by EVENT_ID and episodes by distinct EPISODE_ID. Take dates from the local BEGIN_DATE_TIME and CZ_TIMEZONE. Exclude zone-based records (CZ_TYPE = Z) and Heavy Rain records. Use only the file version that existed by the decision time."
+      ]
+    },
+    "stage4": {
+      "flood_event_count": null,
+      "flash_flood_event_count": null,
+      "flood_type_event_count": null,
+      "episode_count": null,
+      "event_dates": null,
+      "most_recent_event_date": null,
+      "interpretation": "The answer must come from the NCEI Storm Events Database, but I could not retrieve its 2024 records for Jefferson County, Alabama. Every value is therefore left null rather than guessed. The count should be taken directly from the 2024 Storm Events details file (county records of type Flood or Flash Flood that began in 2024) before it goes into the hazard report."
+    }
+  },
+  "story_md": "# Jefferson County flood events in 2024: what we can and cannot say\n\n*This is a historical replay. It is written as if it were 10 a.m. CDT on Monday, June 2, 2025, using only information that existed at that time.*\n\nA county emergency-management planner asked how many flood events were recorded in Jefferson County, Alabama, during 2024. The official source for this is the NOAA National Centers for Environmental Information (NCEI) Storm Events Database. There, a \"flood event\" is one record of type Flood or Flash Flood listed for the county.\n\n**The count is not known from this review.** I could not read the 2024 Jefferson County records in the database. So I am not reporting:\n\n- the total number of events;\n- the split between Flash Flood and Flood records;\n- the number of storm episodes;\n- the event dates or the most recent date.\n\nThese are left blank, not set to zero. A zero would wrongly claim that no flooding was recorded.\n\n**What a Storm Events record does and does not count.** A record counts one reported occurrence of flooding in an area during a storm. It is not a count of flooded homes, roads or rescues. One storm can create several records, and these are grouped into an \"episode.\" Flooding that nobody reported to the National Weather Service may be missing. Heavy rain without flooding is filed under a different type and is not counted here.\n\n**What should happen next.** The planner should download NCEI's 2024 Storm Events details file, in the version published by June 2, 2025. Then keep only rows that meet all of these conditions:\n\n- state is Alabama;\n- county is Jefferson;\n- event type is Flood or Flash Flood;\n- the event began in 2024.\n\nCount those rows and the distinct episodes, and list the local begin dates. Only then should the number go into the annual hazard report. Residents should keep following National Weather Service Birmingham warnings and never drive through flooded roads.\n\n**Sources**\n\n- NOAA NCEI, Storm Events Database. This is a dataset with no single issue time; the 2024 records could not be accessed for this review."
+}
+```

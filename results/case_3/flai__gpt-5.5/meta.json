@@ -1,0 +1,12 @@
+{
+ "case": "case_3",
+ "setup": "flai",
+ "model": "gpt-5.5",
+ "seconds": 61.5,
+ "prompt_tokens": 13130,
+ "completion_tokens": 5372,
+ "cost_usd": 0.25681,
+ "parsed": true,
+ "database": "flai_map_clean",
+ "at": "2026-12-03T02:59:18Z"
+}

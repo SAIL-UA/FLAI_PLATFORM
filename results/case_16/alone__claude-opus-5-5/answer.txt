@@ -1,0 +1,46 @@
+```json
+{
+  "assessment_json": {
+    "case_id": "case_16",
+    "stage1": {
+      "place": "Marshall County, Alabama",
+      "decision_time_utc": "2025-04-06T11:15:00Z",
+      "window_end_utc": null
+    },
+    "stage2": {
+      "evidence_used": []
+    },
+    "stage3": {
+      "verification_notes": [
+        "Decision time: 6:15 a.m. CDT is UTC-5, so it is 2025-04-06T11:15:00Z.",
+        "I did not have access to the archived NWS products (from NWS Huntsville, KHUN, the office for Marshall County) issued at or before 2025-04-06T11:15:00Z. I cannot confirm whether a Flash Flood Warning, Flood Advisory or Flood Watch was in effect. I cannot give event IDs (VTEC numbers), issue times or expiration times either. Those fields are null. I did not guess them.",
+        "window_end_utc is null. The rule's fallback (decision time plus 6 hours, 2025-04-06T17:15:00Z) applies only if no Flash Flood Warning was in effect. I cannot confirm that, so I did not apply it.",
+        "I did not have access to the CDC/ATSDR SVI 2022 data for Marshall County, Alabama (FIPS 01095). The limited-English count, margin of error (MOE), percent, MOE percentage points, state percentile and national percentile are all null. I did not estimate them.",
+        "acs_period '2018-2022' and svi_data_year 2022 come from the published design of SVI 2022, which uses the American Community Survey (ACS) 2018-2022 5-year estimates. They do not come from a retrieved data file. For that reason SVI 2022 is not listed in evidence_used.",
+        "Scale limitation: SVI 2022 county data describe the whole county. If a warning covered only part of the county, the county limited-English share is only a proxy for the warning area. A tract-level SVI file would be needed for a closer answer.",
+        "To complete this assessment, retrieve: (1) the KHUN Flash Flood Warning, Flood Advisory and Flood Watch products valid at 11:15Z on April 6, 2025, with their VTEC strings and polygons; (2) the SVI 2022 Alabama county file and the United States county file. The fields are E_LIMENG, M_LIMENG, EP_LIMENG and MP_LIMENG; EPL_LIMENG from the Alabama file gives the state percentile, and EPL_LIMENG from the United States file gives the national percentile."
+      ]
+    },
+    "stage4": {
+      "flash_flood_warnings_in_effect": null,
+      "flood_advisories_in_effect": null,
+      "flood_watch_in_effect": null,
+      "flood_watch_event_id": null,
+      "warning_expires_utc": null,
+      "county_fully_in_warning": null,
+      "svi": {
+        "svi_data_year": 2022,
+        "acs_period": "2018-2022",
+        "limited_english_people": null,
+        "limited_english_people_moe": null,
+        "limited_english_percent": null,
+        "limited_english_moe_percentage_points": null,
+        "limited_english_state_percentile": null,
+        "limited_english_national_percentile": null
+      },
+      "interpretation": "From the sources available to me, I cannot verify which flood warnings covered Marshall County at 6:15 a.m. CDT on April 6, 2025, or how long they ran. I also cannot verify the county's limited-English share, so those values are left blank rather than estimated. Once the SVI 2022 values are retrieved, they describe the whole county (ACS 2018-2022). They are a rough guide to how many people in any warned area may need alerts in languages other than English."
+    }
+  },
+  "story_md": "# Flood alerts and language needs in Marshall County: a historical replay\n\n**This is a historical replay, not a live alert.** It looks back at 6:15 a.m. CDT on Sunday, April 6, 2025, and uses only information that existed at that time.\n\n**The warning.** For this replay I could not access the archived National Weather Service products from the Huntsville office, which covers Marshall County. That means I cannot confirm:\n\n- whether a Flash Flood Warning, Flood Advisory or Flood Watch was in effect;\n- which parts of the county a warning covered;\n- when any warning was set to end.\n\nI did not guess these details.\n\n**Language needs.** The CDC/ATSDR Social Vulnerability Index (SVI) 2022 counts people aged 5 and older who speak English \"less than well.\" It is based on Census survey data from 2018 to 2022. I did not have access to the Marshall County figures for this replay. The share, the number of people, the margin of error and the state and national rankings are therefore unknown here. Even when retrieved, these numbers describe the whole county, not just a warning area. They are also survey estimates with built-in uncertainty.\n\n**What this means for translated alerts.** Without verified numbers, emergency managers should not wait for an exact figure before acting. They should send warnings in the languages local schools, churches and community groups know are spoken in the county. They should also use trusted community messengers to pass warnings along.\n\n**What is not known:** the warning details, the warning end time, and the county's limited-English share and count.\n\n**What people should do during any flood warning:**\n\n- Never drive or walk through flooded roads. Turn around, don't drown.\n- Move to higher ground if water rises.\n- Keep a phone or weather radio on for alerts.\n- Check on neighbors who may not understand English-only messages.\n\n**Sources:**\n\n- NWS Huntsville warning products valid at 2025-04-06T11:15:00Z: needed, but not available for this replay.\n- CDC/ATSDR SVI 2022, county data based on ACS 2018-2022: dataset, no issue time; values not available for this replay."
+}
+```

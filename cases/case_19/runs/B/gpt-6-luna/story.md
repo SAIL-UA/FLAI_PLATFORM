@@ -1,0 +1,7 @@
+This is a historical replay for 10 a.m. CST on Friday, February 21, 2020—not a live river alert. I cannot verify the Alabama River’s level at Montgomery at that decision time from the materials provided. No archived NWS river forecast, river gauge observation, or warning text was included, and I cannot responsibly substitute a later reading or estimate.
+
+The latest observed level and its observation time are therefore **not known from the available materials**. The flood stage and flood category are also unverified here. I likewise cannot confirm whether a flood warning was in effect or give a forecast crest. A forecast crest, if one appeared in an NWS product, would be a forecast—not an observed water level.
+
+People near the river should not rely on this incomplete replay to judge local risk. Follow current instructions from local emergency management and the National Weather Service; avoid flooded roads and river access points, and move to higher ground if officials direct you to do so. For a historical determination, the archived NWS river forecast and warning products issued by 10 a.m. CST, along with their gauge observations, must be checked.
+
+**Sources:** No NWS products or gauge datasets with issue or observation times were available in the supplied materials, so there are no source issue times to list.

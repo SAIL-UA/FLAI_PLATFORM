@@ -1,0 +1,52 @@
+{
+ "case_id": "case_12",
+ "stage1": {
+  "place": "Colbert County, Alabama",
+  "decision_time_utc": "2025-03-10T15:00:00Z",
+  "month_asked": "march"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "nClimGrid county monthly precipitation totals",
+    "issue_utc": null
+   },
+   {
+    "issuer": "USGS",
+    "product_type": "Watershed Boundary Dataset (WBD)",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "Intended to use NOAA NCEI nClimGrid county monthly precipitation totals for Colbert County, AL for 2020-2024 to compute monthly means by month; specific monthly values are not accessible here, so numeric results are not provided.",
+   "USGS Watershed Boundary Dataset shows Colbert County drains to the Tennessee River system (Pickwick/Wilson Lake reaches), not the Alabama River basin."
+  ]
+ },
+ "stage4": {
+  "monthly_mean_in": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "march_mean_in": null,
+  "mean_monthly_in": null,
+  "march_rank_wettest": null,
+  "wettest_month": null,
+  "march_wetter_than_average": null,
+  "county_river_basin": "tennessee_river",
+  "in_alabama_river_basin": false,
+  "interpretation": "Colbert County drains to the Tennessee River, not the Alabama River, so local rainfall here does not directly prime the Alabama River basin for flooding. The 2020\u20132024 county precipitation values needed to rank March against other months are not available in this workspace, so I cannot determine whether March was locally among the wetter months in that period."
+ }
+}
