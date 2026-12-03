@@ -29,7 +29,7 @@ In short, for every model, FLAI (C) raised the hard steps far above A and B: req
 fell from 91-144 per model and condition to 17-30. Giving the model the data list alone (B) did not help.
 
 FLAI costs more per answer, because the model reads 20-30k tokens of retrieved context: gpt-5.5 costs $0.24 per
-answer through FLAI and $0.18 alone. The fair comparison is cost per correct answer. Total spend was $38.34.
+answer through FLAI and $0.18 alone. The fair comparison is cost per correct answer: gpt-6-luna through FLAI passes 89% of checks at $0.025 per answer, while gpt-5.5 alone passes 52% at $0.18. Total spend was $38.34.
 
 `results/step5/` holds the step 5 stories prepared for the infographics, with a review of each story.
 
@@ -71,6 +71,15 @@ Cases 2-9 come from the first case set (cases 2-4 written by Shenglin); cases 10
   the content is never changed.
 - For the first FLAI runs on cases 2-6, 8 and 9 the retrieval trace was not saved; `results/<case>/flai_retrieval_backfill/`
   holds a re-run with the same prompt, database and time, which is not scored.
+- Model versions are the API model ids sent (for example `gpt-5`); the dated snapshot each provider resolved them to
+  was not recorded.
+- Token budgets: Claude calls set `max_tokens` 32000 and effort high; OpenAI and Gemini calls set no output limit
+  (provider defaults). Measured tokens and cost are recorded for every run (`cases/run_config.json`, `run_metadata.json`).
+- The collaborator protocol defines A, B and C with web tools and a seven-step workflow; these runs used no web tools
+  and steps 1-5 only. Each case's `README.md` and readiness report states both definitions.
+- FLAI version: the FLAI runs used the platform at commit `9c32712` (branch `clean-db-no-cases`) plus
+  `scripts/platform/get_flood_context_claude_gemini.patch`, which lets FLAI's answer step call Claude and Gemini models.
+  Database `flai_map_clean` (2019-2025 NWS archive, no case data), read as of each case's decision time.
 - The cases are all in Alabama, and the officials and their exact requests are written for the evaluation; the
   events, warnings and data are real.
 

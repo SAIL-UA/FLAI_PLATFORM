@@ -1,0 +1,69 @@
+diff --git a/AI-ASSIST-MAP/AI_assistance_map/get_flood_context.py b/AI-ASSIST-MAP/AI_assistance_map/get_flood_context.py
+index 9261ca9..3d5c62e 100644
+--- a/AI-ASSIST-MAP/AI_assistance_map/get_flood_context.py
++++ b/AI-ASSIST-MAP/AI_assistance_map/get_flood_context.py
+@@ -28,6 +28,20 @@ from generate_pdf_report import generate_pdf_from_dict
+ from get_alabama_flood_status import get_alabama_flood_status
+ import as_of
+ 
++# Cost logging for the evaluation: every OpenAI chat call (helpers included) prints its tokens to stderr.
++_create = openai.resources.chat.completions.Completions.create
++
++
++def _logged_create(self, *a, **k):
++    r = _create(self, *a, **k)
++    if getattr(r, "usage", None):
++        print(f"CALL_USAGE {json.dumps({'model': k.get('model'), 'prompt_tokens': r.usage.prompt_tokens, 'completion_tokens': r.usage.completion_tokens})}",
++              file=sys.stderr)
++    return r
++
++
++openai.resources.chat.completions.Completions.create = _logged_create
++
+ # --- LOG CAPTURE SETUP ---
+ # Global list to store logs for the PDF report
+ THINKING_PROCESS_LOGS = []
+@@ -1182,6 +1196,31 @@ def get_contextual_data_for_locations(geocoded_locations, connection, maps_clien
+     )
+ 
+ 
++def _answer_other(model, system_prompt, user_prompt):
++    """Final answer from a Claude or Gemini model (FLAI_ANSWER_MODEL=claude-* / gemini-*), keys from ANTHROPIC_API_KEY /
++    GEMINI_API_KEY. Raw HTTP with requests: the image has no Anthropic or Google SDK. -> (text, input, output tokens)."""
++    if model.startswith("claude"):
++        r = requests.post("https://api.anthropic.com/v1/messages", timeout=1800, headers={
++            "x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01"}, json={
++            "model": model, "max_tokens": 32000, "output_config": {"effort": "high"}, "system": system_prompt,
++            "messages": [{"role": "user", "content": user_prompt}]})
++        r.raise_for_status()
++        d = r.json()
++        if d.get("stop_reason") in ("refusal", "max_tokens"):
++            print(f"answer stop_reason: {d['stop_reason']}", file=sys.stderr)
++        return ("".join(b.get("text", "") for b in d["content"] if b["type"] == "text"),
++                d["usage"]["input_tokens"], d["usage"]["output_tokens"])
++    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", timeout=1800,
++                      headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, json={
++                          "systemInstruction": {"parts": [{"text": system_prompt}]},
++                          "contents": [{"role": "user", "parts": [{"text": user_prompt}]}]})
++    r.raise_for_status()
++    d = r.json()
++    u = d.get("usageMetadata", {})
++    return ("".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"]),
++            u.get("promptTokenCount", 0), u.get("candidatesTokenCount", 0) + u.get("thoughtsTokenCount", 0))
++
++
+ def generate_llm_answer(user_query, filtered_context, openai_api_key, query_unit=None):
+     """
+     Generates a natural language answer using GPT-4o based on the filtered context.
+@@ -1367,6 +1406,11 @@ and do, consistent with the official products. A warning's end time is the produ
+ flooding ends then."""
+ 
+         answer_model = os.getenv("FLAI_ANSWER_MODEL", "gpt-5.5")   # gpt-4o scored 65% vs 95% on the Shenglin cases
++        if answer_model.startswith(("claude", "gemini")):
++            text, tin, tout = _answer_other(answer_model, system_prompt, user_prompt)
++            print(f"ANSWER_USAGE {json.dumps({'model': answer_model, 'prompt_tokens': tin, 'completion_tokens': tout})}",
++                  file=sys.stderr)
++            return text
+         response = client.chat.completions.create(
+             model=answer_model,
+             messages=[
