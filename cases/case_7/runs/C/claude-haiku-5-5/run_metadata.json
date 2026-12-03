@@ -14,11 +14,12 @@
  },
  "provider": "anthropic",
  "cost_usd": 0.02857,
- "parsed": false,
+ "parsed": true,
  "database": "flai_map_clean",
  "as_of": "2019-03-06T16:00:00Z",
  "started": "2026-12-03T08:12:23Z",
  "at": "2026-12-03T08:13:34Z",
+ "parsed_note": "read with the lenient JSON reader of 3 Dec 2026 (form-only repair)",
  "condition": "C",
  "condition_description": "FLAI platform with the same model",
  "condition_definition": {

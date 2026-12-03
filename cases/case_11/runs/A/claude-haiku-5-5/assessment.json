@@ -1,0 +1,28 @@
+{
+ "case_id": "case_11",
+ "stage1": {
+  "place": "Tuscaloosa County, Alabama",
+  "decision_time_utc": "2024-11-12T16:00:00Z",
+  "period_month": "2024-10"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No October 2024 county value for Tuscaloosa County was retrieved from the NOAA NCEI nClimGrid county monthly precipitation record in this assessment, so precip_in and precip_mm are null rather than estimated.",
+   "No 2020-2023 October values for Tuscaloosa County were retrieved, so october_mean_2020_2023_in is null and no mean, percent, or drier-than-mean comparison can be made.",
+   "Decision time 10 a.m. CST on 2024-11-12 is 16:00Z, since CST is UTC-6 and daylight saving time had ended on 2024-11-03.",
+   "The nClimGrid product is a gridded, area-averaged county value. It is not a single rain gauge reading, and local totals can differ substantially from the county mean.",
+   "No later data or post-decision-time information was used."
+  ]
+ },
+ "stage4": {
+  "precip_in": null,
+  "precip_mm": null,
+  "october_mean_2020_2023_in": null,
+  "percent_of_mean": null,
+  "drier_than_mean": null,
+  "interpretation": "The October 2024 county total and the 2020-2023 October mean could not be confirmed from the records used here, so the comparison is left unresolved. Without those two values, it cannot be said whether October 2024 was wetter or drier than recent Octobers. The NCEI nClimGrid county record for Tuscaloosa County should be checked directly before any conclusion is drawn."
+ }
+}

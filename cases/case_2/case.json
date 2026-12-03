@@ -849,5 +849,5 @@
    "Declared output-token budget only for Claude models (max_tokens 32000). OpenAI and Gemini calls set no output limit (provider default); measured tokens are recorded for every run."
   ]
  },
- "package_built_utc": "2026-12-03T12:59:14Z"
+ "package_built_utc": "2026-12-03T13:54:52Z"
 }

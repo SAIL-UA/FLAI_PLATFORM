@@ -1,5 +1,5 @@
 case,condition,model,parsed,step1,step2,step3,step4,step5,critical_failures,prompt_tokens,completion_tokens,answer_cost_usd,flai_helper_cost_usd,cost_usd,seconds
-case_13,A,claude-haiku-5-5,False,,,,,,0,1024,3651,0.00193,0,0.00193,17.1
+case_13,A,claude-haiku-5-5,True,3/3,2/2,,1/7,3/4,2,1024,3651,0.00193,0,0.00193,17.1
 case_13,A,claude-opus-5-5,True,3/3,2/2,,1/7,2/4,3,1024,2422,0.05254,0,0.05254,23.5
 case_13,A,claude-sonnet-5-5,True,3/3,0/2,,1/7,2/4,3,1024,1803,0.02008,0,0.02008,14.9
 case_13,A,gemini-3.1-pro-preview,True,3/3,2/2,,2/7,3/4,2,751,3866,0.04789,0,0.04789,24.6

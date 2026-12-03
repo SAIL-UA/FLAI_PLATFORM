@@ -9,9 +9,10 @@
  "flai_helpers": null,
  "provider": "anthropic",
  "cost_usd": 0.00193,
- "parsed": false,
+ "parsed": true,
  "database": null,
  "as_of": null,
  "started": "2026-12-03T05:37:51Z",
- "at": "2026-12-03T05:38:08Z"
+ "at": "2026-12-03T05:38:08Z",
+ "parsed_note": "read with the lenient JSON reader of 3 Dec 2026 (form-only repair)"
 }

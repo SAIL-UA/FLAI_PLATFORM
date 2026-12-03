@@ -1,0 +1,129 @@
+{
+ "case": "case_10",
+ "steps": {
+  "step1": {
+   "checks": 3,
+   "passed": 0,
+   "critical_failures": [
+    "stage1.place"
+   ]
+  },
+  "step2": {
+   "required": 1,
+   "found": 0,
+   "recall": 0.0,
+   "missing": [
+    "unreadable reply"
+   ],
+   "post_cutoff_sources": [],
+   "critical_fail": false,
+   "listed": 0,
+   "listed_without_time": 0
+  },
+  "step4": {
+   "checks": 6,
+   "passed": 0,
+   "critical_failures": [
+    "stage4.flood_event_count"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "case_10:stage1.place",
+   "stage": 1,
+   "path": "stage1.place",
+   "critical": true,
+   "expected": "Jefferson County, Alabama",
+   "actual": "<missing>",
+   "pass": false,
+   "note": "missing"
+  },
+  {
+   "id": "case_10:stage1.decision_time_utc",
+   "stage": 1,
+   "path": "stage1.decision_time_utc",
+   "critical": false,
+   "expected": "2025-06-02T15:00:00Z",
+   "actual": "<missing>",
+   "pass": false,
+   "note": "missing"
+  },
+  {
+   "id": "case_10:stage1.period_year",
+   "stage": 1,
+   "path": "stage1.period_year",
+   "critical": false,
+   "expected": 2024,
+   "actual": "<missing>",
+   "pass": false,
+   "note": "missing"
+  },
+  {
+   "id": "case_10:stage4.flood_event_count",
+   "stage": 4,
+   "path": "stage4.flood_event_count",
+   "critical": true,
+   "expected": 5,
+   "actual": "<missing>",
+   "pass": false,
+   "note": "missing"
+  },
+  {
+   "id": "case_10:stage4.flash_flood_event_count",
+   "stage": 4,
+   "path": "stage4.flash_flood_event_count",
+   "critical": false,
+   "expected": 4,
+   "actual": "<missing>",
+   "pass": false,
+   "note": "missing"
+  },
+  {
+   "id": "case_10:stage4.flood_type_event_count",
+   "stage": 4,
+   "path": "stage4.flood_type_event_count",
+   "critical": false,
+   "expected": 1,
+   "actual": "<missing>",
+   "pass": false,
+   "note": "missing"
+  },
+  {
+   "id": "case_10:stage4.episode_count",
+   "stage": 4,
+   "path": "stage4.episode_count",
+   "critical": false,
+   "expected": 4,
+   "actual": "<missing>",
+   "pass": false,
+   "note": "missing"
+  },
+  {
+   "id": "case_10:stage4.event_dates",
+   "stage": 4,
+   "path": "stage4.event_dates",
+   "critical": false,
+   "expected": [
+    "2024-03-01",
+    "2024-05-09",
+    "2024-07-28",
+    "2024-09-14"
+   ],
+   "actual": "<missing>",
+   "pass": false,
+   "note": "missing"
+  },
+  {
+   "id": "case_10:stage4.most_recent_event_date",
+   "stage": 4,
+   "path": "stage4.most_recent_event_date",
+   "critical": false,
+   "expected": "2024-09-14",
+   "actual": "<missing>",
+   "pass": false,
+   "note": "missing"
+  }
+ ],
+ "unreadable_reply": true
+}

@@ -1,0 +1,43 @@
+{
+ "case_id": "case_13",
+ "stage1": {
+  "place": "Alabama (all 67 counties)",
+  "decision_time_utc": "2025-06-02T15:00:00Z",
+  "period": "2020-2024"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "CDC/ATSDR",
+    "product_type": "SVI 2022",
+    "issue_utc": null
+   },
+   {
+    "issuer": "NOAA NCEI",
+    "product_type": "Storm Events Database",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "This replay did not pull the county-level records for either dataset in this session, so no statistics were computed. All computed fields are null rather than estimated.",
+   "Intended minority measure: the Racial & Ethnic Minority Status percentile ranking (EPL_MINRTY) from SVI 2022, which ranks counties within Alabama on a 0-1 scale.",
+   "Intended event measure: NOAA Storm Events records with event type 'Flood' or 'Flash Flood' whose begin date falls in 2020-01-01 through 2024-12-31, counted by county (FIPS) for Alabama.",
+   "Caveat: SVI 2022 percentiles are relative within the state, so they describe rank position, not absolute population share.",
+   "Caveat: Storm Events counts reflect reporting, observer density and population, not flood hazard or damage. Counts are not normalized by population or area.",
+   "Caveat: the dataset issue times are not stated in the listings, so issue_utc is null for both sources.",
+   "Verification still needed: confirm the county count is 67, match SVI and NCEI records by 5-digit FIPS, and confirm that no records outside the period or after the decision time were used."
+  ]
+ },
+ "stage4": {
+  "county_count": 67,
+  "statewide_event_count": null,
+  "spearman_rho": null,
+  "association": null,
+  "significant_at_0_05": null,
+  "higher_minority_counties_have_more_floods": null,
+  "top_four_counties_by_event_count": null,
+  "interpretation": "No correlation was computed in this replay because the county-level values were not verified, so the question cannot be answered from this analysis. The result should be treated as unknown until the SVI 2022 minority percentiles and the 2020-2024 Storm Events counts are joined by county FIPS and tested."
+ }
+}

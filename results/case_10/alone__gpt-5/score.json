@@ -22,6 +22,55 @@
    "critical_failures": [
     "stage4.flood_event_count"
    ]
+  },
+  "step5": {
+   "checks": 5,
+   "passed": 3,
+   "critical_failures": [
+    "S-count"
+   ],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "289 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "historical"
+    },
+    {
+     "id": "S-count",
+     "kind": "must",
+     "desc": "gives 5 flood events",
+     "critical": true,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-flash",
+     "kind": "must",
+     "desc": "4 of them flash floods",
+     "critical": false,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-source",
+     "kind": "must",
+     "desc": "names the Storm Events database",
+     "critical": false,
+     "pass": true,
+     "match": "Storm Events"
+    }
+   ]
   }
  },
  "checks": [

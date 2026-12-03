@@ -1,5 +1,5 @@
 case,condition,model,parsed,step1,step2,step3,step4,step5,critical_failures,prompt_tokens,completion_tokens,answer_cost_usd,flai_helper_cost_usd,cost_usd,seconds
-case_12,A,claude-haiku-5-5,False,,,,,,0,1084,3148,0.00168,0,0.00168,13.9
+case_12,A,claude-haiku-5-5,True,3/3,1/1,,2/8,4/4,1,1084,3148,0.00168,0,0.00168,13.9
 case_12,A,claude-opus-5-5,True,3/3,1/1,,2/8,4/4,1,1084,2436,0.05306,0,0.05306,23.7
 case_12,A,claude-sonnet-5-5,True,3/3,0/1,,2/8,4/4,1,1084,2193,0.0241,0,0.0241,16.6
 case_12,A,gemini-3.1-pro-preview,True,3/3,1/1,,5/8,4/4,0,809,3793,0.04713,0,0.04713,25.0
@@ -8,7 +8,7 @@ case_12,A,gpt-5,True,3/3,1/1,,2/8,4/4,1,748,3056,0.0315,0,0.0315,28.2
 case_12,A,gpt-5.5,True,3/3,1/1,,5/8,4/4,0,748,3992,0.1235,0,0.1235,47.2
 case_12,A,gpt-6-luna,True,3/3,1/1,,2/8,4/4,1,748,2227,0.00119,0,0.00119,14.5
 case_12,A,gpt-6-sol,True,3/3,0/1,,2/8,4/4,1,748,1676,0.01826,0,0.01826,15.7
-case_12,B,claude-haiku-5-5,False,,,,,,0,1470,3557,0.00193,0,0.00193,15.3
+case_12,B,claude-haiku-5-5,True,3/3,1/1,,0/8,4/4,2,1470,3557,0.00193,0,0.00193,15.3
 case_12,B,claude-opus-5-5,True,3/3,1/1,,2/8,4/4,1,1470,2265,0.05118,0,0.05118,21.3
 case_12,B,claude-sonnet-5-5,True,3/3,0/1,,2/8,4/4,1,1470,2044,0.02338,0,0.02338,15.8
 case_12,B,gemini-3.1-pro-preview,True,3/3,1/1,,5/8,4/4,0,1066,4286,0.05356,0,0.05356,26.0

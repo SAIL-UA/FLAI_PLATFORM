@@ -1,10 +1,10 @@
 case,condition,model,parsed,step1,step2,step3,step4,step5,critical_failures,prompt_tokens,completion_tokens,answer_cost_usd,flai_helper_cost_usd,cost_usd,seconds
-case_10,A,claude-haiku-5-5,False,,,,,,0,956,3652,0.00192,0,0.00192,16.9
+case_10,A,claude-haiku-5-5,False,0/3,0/1,,0/6,,2,956,3652,0.00192,0,0.00192,16.9
 case_10,A,claude-opus-5-5,True,3/3,1/1,,0/6,3/5,2,956,2291,0.04964,0,0.04964,22.6
 case_10,A,claude-sonnet-5-5,True,3/3,0/1,,0/6,3/5,2,956,1688,0.01879,0,0.01879,14.0
 case_10,A,gemini-3.1-pro-preview,True,3/3,1/1,,0/6,3/5,2,694,4801,0.059,0,0.059,32.8
 case_10,A,gemini-3.5-flash-lite,True,3/3,1/1,,0/6,3/5,2,694,657,0.00185,0,0.00185,2.3
-case_10,A,gpt-5,True,3/3,1/1,,0/6,,1,640,2187,0.02267,0,0.02267,16.6
+case_10,A,gpt-5,True,3/3,1/1,,0/6,3/5,2,640,2187,0.02267,0,0.02267,16.6
 case_10,A,gpt-5.5,True,3/3,1/1,,0/6,3/5,2,640,6053,0.18479,0,0.18479,85.7
 case_10,A,gpt-6-luna,True,3/3,1/1,,0/6,3/5,2,640,2433,0.00128,0,0.00128,16.7
 case_10,A,gpt-6-sol,True,3/3,0/1,,0/6,3/5,2,640,1007,0.01135,0,0.01135,8.6

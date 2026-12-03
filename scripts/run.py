@@ -165,18 +165,34 @@ def call_flai(model, prompt, case):
 
 
 def parse(text):
-    """Model reply -> (assessment dict or None, story str or None)."""
+    """Model reply -> (assessment dict or None, story str or None).
+    Lenient on JSON form only (3 Dec 2026): raw newlines inside strings, trailing commas, a missing final brace, and
+    story_md placed inside assessment_json. Content is never changed; a reply with no JSON object stays unparsed."""
     t = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
-    for cand in (t, t[t.find("{"):t.rfind("}") + 1]):
+    tail = t[t.find("{"):]
+    cands = [t, t[t.find("{"):t.rfind("}") + 1]]
+    for b in (tail, re.sub(r",(\s*[}\]])", r"\1", tail)):
+        cands += [b, b + "}", b + "}}"]
+    for cand in cands:
         try:
-            o = json.loads(cand)
+            o, end = json.JSONDecoder(strict=False).raw_decode(cand.strip())
         except ValueError:
             continue
+        rest = cand.strip()[end:].strip()
+        if isinstance(o, dict) and "story_md" not in o and rest.startswith(","):   # object closed one brace early
+            try:
+                o = {**o, **json.JSONDecoder(strict=False).raw_decode("{" + rest[1:].strip())[0]}
+            except ValueError:
+                pass
         if isinstance(o, dict) and "assessment_json" in o:
             a = o["assessment_json"]
-            return (json.loads(a) if isinstance(a, str) else a), o.get("story_md")
+            a = json.loads(a, strict=False) if isinstance(a, str) else a
+            story = o.get("story_md")
+            if story is None and isinstance(a, dict):
+                story = a.pop("story_md", None)
+            return a, story
         if isinstance(o, dict) and "stage1" in o:
-            return o, None
+            return o, o.pop("story_md", None)
     return None, None
 
 
@@ -293,6 +309,9 @@ def selftest():
     assert a == {"stage1": {}} and s == "hi"
     assert parse('Here: {"assessment_json": "{\\"stage1\\": 1}", "story_md": null}')[0] == {"stage1": 1}
     assert parse("no json") == (None, None)
+    assert parse('{"assessment_json": {"stage1": {"a": "x\ny"},}, "story_md": "s"') == ({"stage1": {"a": "x\ny"}}, "s")
+    assert parse('{"assessment_json": {"stage1": {}, "story_md": "s"}}') == ({"stage1": {}}, "s")
+    assert parse('{"assessment_json": {"stage1": {}}}, "story_md": "s"}') == ({"stage1": {}}, "s")
     for case in os.listdir(os.path.join(ROOT, "data", "case_definitions")):
         assert "Data sources" in question(case, "datalist") and "Data sources" not in question(case, "alone")
     print("run.py selftest ok")

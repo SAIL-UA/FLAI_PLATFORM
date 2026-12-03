@@ -338,6 +338,15 @@ def runs(case, cdir):
             st = os.path.join(d, "story.md")
             sc = scoremod.score(case, json.load(open(ans)), open(st).read() if os.path.exists(st) else None)
             json.dump(sc, open(os.path.join(d, "score.json"), "w"), indent=1, default=str)
+        else:   # unreadable reply: every step 1-4 check and every required source counts as failed (step 5 not scored)
+            sc = scoremod.score(case, {})
+            for k, v in sc["steps"].items():
+                if k == "step2":
+                    v.update(found=0, missing=["unreadable reply"])
+                else:
+                    v.update(passed=0, critical_failures=[c["path"] for c in sc["checks"] if c["critical"] and f"step{c['stage']}" == k])
+            sc["unreadable_reply"] = True
+            json.dump(sc, open(os.path.join(d, "score.json"), "w"), indent=1, default=str)
         steps = (sc or {}).get("steps", {})
 
         def frac(k):

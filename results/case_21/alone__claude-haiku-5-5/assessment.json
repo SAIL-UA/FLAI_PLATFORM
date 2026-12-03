@@ -1,0 +1,59 @@
+{
+ "case_id": "case_21",
+ "stage1": {
+  "place": "Clarke County, Alabama",
+  "decision_time_utc": "2020-02-17T18:00:00Z",
+  "window_end_utc": "2020-02-20T18:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No NWS flood product and no HIFLD hospital or shelter record was retrieved in this review, so no product can be confirmed as current, replaced, or about another gauge. All gauge-specific values are left null rather than estimated.",
+   "To complete this case, pull the NWS Mobile (MOB) flood warnings, river forecasts, and any flood-related statements for the Tombigbee River at Coffeeville Dam and at Leroy issued on or before 2020-02-17T18:00:00Z. Select the latest product per gauge at or before the decision time and discard any issued after it.",
+   "Check each candidate product's LAT...LON polygon against the gauge it names. Confirm that the VTEC event IDs, H-VTEC crest times, and category words come from that same product.",
+   "Pull the HIFLD hospital and shelter datasets as they stood at the decision time. Keep only Clarke County records, then test each facility point against both warning polygons.",
+   "Do not treat a missing inundation map as evidence that none exists. Record inundation_extent_in_products as true only if an official product issued by the decision time maps or states the flooded extent."
+  ]
+ },
+ "stage4": {
+  "coffeeville": {
+   "gauge_id": null,
+   "warning_event_id": null,
+   "selected_product_issued_utc": null,
+   "latest_stage_ft": null,
+   "latest_observation_utc": null,
+   "flood_stage_ft": null,
+   "above_flood_stage_ft": null,
+   "current_category": null,
+   "forecast_category": null,
+   "forecast_crest_ft": null,
+   "forecast_crest_time_encoded_utc": null,
+   "current_flood_warning": null,
+   "warning_end_utc": null
+  },
+  "leroy": {
+   "gauge_id": null,
+   "warning_event_id": null,
+   "selected_product_issued_utc": null,
+   "latest_stage_ft": null,
+   "latest_observation_utc": null,
+   "flood_stage_ft": null,
+   "above_flood_stage_ft": null,
+   "current_category": null,
+   "forecast_category": null,
+   "forecast_crest_ft": null,
+   "forecast_crest_time_encoded_utc": null,
+   "current_flood_warning": null,
+   "warning_end_utc": null
+  },
+  "inundation_extent_in_products": null,
+  "hospitals_in_county_count": null,
+  "hospitals_inside_warning_areas": null,
+  "shelters_in_county_count": null,
+  "shelters_inside_warning_areas": null,
+  "hospitals_at_risk_stated": null,
+  "interpretation": "The gauge products, inundation statements, and facility lists needed to answer the emergency manager's question were not retrieved, so no shelter or hospital risk can be determined from this review. Each null value marks a field that must be filled from a product or dataset issued on or before 2020-02-17T18:00:00Z. Until those sources are checked, the answer to both parts of the question is unknown."
+ }
+}

@@ -9,7 +9,7 @@ The FLAI retrieval backfill (below) cost another $0.21.
 - **FLAI:** database `flai_map_clean`, with `FLAI_AS_OF_TIME` set to each case's `cutoff_utc`. FLAI's own helper calls
   (gpt-4o) are logged per run in `meta.json` under `flai_helpers`. That covers every FLAI run except the 7 original cases'
   first FLAI runs, which used a flat $0.03 estimate.
-- **Scoring:** code checks only (`v4/score.py`). There is no web search and no LLM judge.
+- **Scoring:** code checks only (`scripts/scoring/score.py`). There is no web search and no LLM judge.
 
 ## Files per run: `<case>/<setup>__<model>/`
 | file | what |
@@ -26,25 +26,25 @@ For each of those cases, `<case>/flai_retrieval_backfill/` holds a re-run of FLA
 Its answer model is gpt-6-luna, and that answer is not scored. The retrieval is a re-run, not the original trace: say so if it is used.
 
 ## Summary files
-- `summary_table.txt`: share of checks passed by model × setup.
-- `costs_table.txt`: mean $ / tokens / seconds per answer by model × setup (`python3 v4/run.py costs`).
+- `costs_table.txt`: mean $ / tokens / seconds per answer by model × setup (`python3 scripts/run.py costs`).
 - `score_all.log`: per-run step scores.
 - `full_run.log`: run log with start and end markers.
 
 ## Headline
-Checks passed, pooled over all models: alone 41%, datalist 40%, flai 87%.
-Required sources found (step 2): 18%, 19% and 85%.
+See `RESULTS.md` for the share of checks passed by model, condition and step.
 
 FLAI costs more per answer than the model alone, because the model reads about 20-30k tokens of FLAI's retrieved
 context. For example, gpt-5.5 costs $0.24 through FLAI and $0.18 alone. The cost argument has to be cost per correct
 answer, not cost per answer.
 
 ## Known issues
-- 16 replies are not valid JSON (`"parsed": false`): 11 claude-haiku-5-5, 3 gemini-3.5-flash-lite, 1 claude-sonnet-5-5
-  and 1 gpt-5.5. They count as failing every check. Most have a stray brace or a missing comma.
-  Claude and Gemini calls were not schema-constrained.
-- Step 5 checks are missing from the denominator for unparsed replies, so their totals are slightly understated.
+- 5 replies have no readable JSON: 2 claude-haiku-5-5 (case_10 A, case_14 C) and 3 gemini-3.5-flash-lite
+  (case_3 A, case_9 B, case_19 C). They count as failing every check.
+- Small JSON slips (raw newlines in strings, trailing commas, a missing final brace, or the story inside the
+  assessment) are repaired before scoring since 3 Dec 2026; the content is never changed. This recovered 11 replies
+  that were unreadable before, and the step 5 story of 2 more (13 in all).
+- Claude and Gemini calls were not schema-constrained.
 
 ## Relaunch
-`v4/results/run_all.sh` runs detached under caffeinate. `run.py go` skips saved runs.
+`results/run_all.sh` runs detached under caffeinate. `run.py go` skips saved runs.
 The caps are `CAP_USD` (97) and `GEMINI_CAP_USD` (9.5).

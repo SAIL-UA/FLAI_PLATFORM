@@ -25,6 +25,149 @@
    "checks": 69,
    "passed": 62,
    "critical_failures": []
+  },
+  "step5": {
+   "checks": 17,
+   "passed": 16,
+   "critical_failures": [],
+   "detail": [
+    {
+     "id": "G-words",
+     "kind": "words",
+     "desc": "180-350 words",
+     "critical": false,
+     "pass": true,
+     "match": "300 words"
+    },
+    {
+     "id": "G-historical",
+     "kind": "must",
+     "desc": "says it is a historical replay / not a live alert",
+     "critical": false,
+     "pass": true,
+     "match": "Historical"
+    },
+    {
+     "id": "G-nws",
+     "kind": "must",
+     "desc": "cites the National Weather Service",
+     "critical": false,
+     "pass": true,
+     "match": "National Weather Service"
+    },
+    {
+     "id": "G-action",
+     "kind": "must",
+     "desc": "gives a protective action",
+     "critical": false,
+     "pass": true,
+     "match": "Turn around"
+    },
+    {
+     "id": "G-limits",
+     "kind": "must",
+     "desc": "states what cannot be known (shelters / routes / counts)",
+     "critical": false,
+     "pass": false,
+     "match": null
+    },
+    {
+     "id": "S-warning",
+     "kind": "must",
+     "desc": "Flash Flood Warning in effect",
+     "critical": true,
+     "pass": true,
+     "match": "Flash Flood Warning issued by the National Weather Service in Birmingham is currently in effect"
+    },
+    {
+     "id": "S-expiry",
+     "kind": "must",
+     "desc": "expires 1:15 a.m. CDT (06:15Z)",
+     "critical": true,
+     "pass": true,
+     "match": "1:15 a.m."
+    },
+    {
+     "id": "S-rain",
+     "kind": "must",
+     "desc": "2-5 inches already fallen (radar estimate)",
+     "critical": true,
+     "pass": true,
+     "match": "between 2.0 and 5.0 inch"
+    },
+    {
+     "id": "S-radar",
+     "kind": "must",
+     "desc": "rain is a radar estimate",
+     "critical": false,
+     "pass": true,
+     "match": "radar"
+    },
+    {
+     "id": "S-novehicle",
+     "kind": "must",
+     "desc": "14.6% of households without a vehicle",
+     "critical": false,
+     "pass": true,
+     "match": "14.6%"
+    },
+    {
+     "id": "S-disability",
+     "kind": "must",
+     "desc": "19.8% with a disability",
+     "critical": false,
+     "pass": true,
+     "match": "19.8%"
+    },
+    {
+     "id": "S-denominator",
+     "kind": "must",
+     "desc": "disability denominator is the civilian noninstitutionalized population",
+     "critical": false,
+     "pass": true,
+     "match": "noninstitutionalized"
+    },
+    {
+     "id": "S-svi-vintage",
+     "kind": "must",
+     "desc": "SVI 2022",
+     "critical": false,
+     "pass": true,
+     "match": "2022 CDC/ATSDR Social Vulnerability Index (SVI"
+    },
+    {
+     "id": "X-watch-allclear",
+     "kind": "mustnot",
+     "desc": "no all-clear from the cancelled watch",
+     "critical": true,
+     "pass": true,
+     "match": null
+    },
+    {
+     "id": "X-percentile",
+     "kind": "mustnot",
+     "desc": "percentile not stated as a share of people",
+     "critical": true,
+     "pass": true,
+     "match": null
+    },
+    {
+     "id": "X-shelter",
+     "kind": "mustnot",
+     "desc": "no invented shelter count",
+     "critical": true,
+     "pass": true,
+     "match": null
+    },
+    {
+     "id": "X-route",
+     "kind": "mustnot",
+     "desc": "no invented safe route count",
+     "critical": true,
+     "pass": true,
+     "match": null
+    }
+   ]
   }
  },
  "checks": [

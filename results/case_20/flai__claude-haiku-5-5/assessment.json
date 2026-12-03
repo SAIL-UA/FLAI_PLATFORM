@@ -1,0 +1,92 @@
+{
+ "case_id": "case_20",
+ "stage1": {
+  "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+  "decision_time_utc": "2020-02-11T16:00:00Z",
+  "window_end_utc": "2020-02-14T16:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": [
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Statement, Black Warrior River at Oliver Lock and Dam (TODA1), warning KBMX.FL.W.0036, VTEC EXT",
+    "issue_utc": "2020-02-11T15:51:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Flood Warning, Black Warrior River at Oliver Lock and Dam (TODA1), warning KBMX.FL.W.0036, VTEC EXT (prior version, used only for the prior observation)",
+    "issue_utc": "2020-02-11T09:37:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Daily River Forecast Statement (RVS), cross-check only",
+    "issue_utc": "2020-02-11T15:33:00Z"
+   },
+   {
+    "issuer": "NWS",
+    "product_type": "River forecast for Black Warrior River at Oliver Lock and Dam (TODA1), cross-check only",
+    "issue_utc": "2020-02-11T15:30:00Z"
+   },
+   {
+    "issuer": "NWS Birmingham (KBMX)",
+    "product_type": "Area Forecast Discussion, weather context only",
+    "issue_utc": "2020-02-11T11:51:00Z"
+   },
+   {
+    "issuer": "USGS",
+    "product_type": "Address-level elevation for the Tuscaloosa reference point (233.08 ft)",
+    "issue_utc": null
+   },
+   {
+    "issuer": "USGS",
+    "product_type": "County terrestrial elevation statistics (Tuscaloosa County, min 55.77 ft, median 370.73 ft)",
+    "issue_utc": null
+   }
+  ]
+ },
+ "stage3": {
+  "verification_notes": [
+   "TODA1 Flood Statement issued 2020-02-11T15:51:00Z (KBMX.FL.W.0036, VTEC EXT) is the current product for the Oliver Lock and Dam forecast point and is the one used. It was issued 9 minutes before the decision time.",
+   "The 2020-02-11T09:37:00Z Flood Warning for TODA1 (KBMX.FL.W.0036) is replaced by the 15:51Z statement. It is used only as the prior observation (130.4 ft at 08:30 UTC).",
+   "Earlier TODA1 products (NEW 2020-02-09T16:59Z, EXT 2020-02-10T03:30Z, EXT 2020-02-10T14:24Z, EXT 2020-02-11T02:36Z) are replaced. Their crest forecasts (137.7 to 137.9 ft, then 136.9 ft) are superseded and not used.",
+   "The RVS river statement (2020-02-11T15:33:00Z) and the TODA1 river forecast (2020-02-11T15:30:00Z) both report the 136.9 ft crest on 02/12. They agree with the selected product and are cross-checks only.",
+   "KBMX.FL.W.0035 (gauge TCLA1, Black Warrior River at Holt Lock and Dam) is about another gauge. Its headline names Oliver Lock and Dam, but its 144 ft forecast is for Holt, so it is not used for the Tuscaloosa forecast point.",
+   "KBMX.FL.W.0034 (SAYA1, Locust Fork at Sayre), KBMX.HY.S.0000 (BLDA1, Bankhead; CRDA1, Mulberry Fork at Cordova) are about other gauges and are not used.",
+   "Ended or cancelled products are not current and are not used: KBMX.FF.W.0008 (expired 15:15Z), KBMX.FA.W.0015 (expired 12:15Z), KBMX.FA.W.0012, KBMX.FF.W.0004, KBMX.FA.Y.0031, KBMX.FA.A.0002 (cancelled), KBMX.FF.A.0003 (cancelled 15:36Z).",
+   "The Area Forecast Discussion (2020-02-11T11:51:00Z) is older and gives weather context only. It is not used for the stage or crest.",
+   "The second input record repeats the first record's content and adds no new evidence.",
+   "No gauge datum (zero elevation) for TODA1 appears in any source. Stages are therefore not converted to elevations, and the crest elevation is null.",
+   "Elevation values are not comparable to the crest. The 233.08 ft figure is an address-level elevation at the reference point, not the city's lowest point. The 55.77 ft county minimum is a county statistic, not a stated lowest point for Tuscaloosa. Neither can be compared to a stage without a datum.",
+   "The NWS flood-safety guidance pages were retrieved in 2026, after the decision time, so they are not used as evidence for the stage or crest."
+  ],
+  "gauge_id": "TODA1",
+  "warning_event_id": "KBMX.FL.W.0036",
+  "selected_product_issued_utc": "2020-02-11T15:51:00Z",
+  "bulletin_age_minutes": 9,
+  "observed_age_minutes": 90
+ },
+ "stage4": {
+  "latest_stage_ft": 133.5,
+  "latest_observation_utc": "2020-02-11T14:30:00Z",
+  "prior_stage_ft": 130.4,
+  "prior_observation_utc": "2020-02-11T08:30:00Z",
+  "observed_change_ft": 3.1,
+  "flood_stage_ft": 129.0,
+  "above_flood_stage_ft": 4.5,
+  "current_category": "minor",
+  "forecast_category": "minor",
+  "forecast_crest_ft": 136.9,
+  "forecast_crest_time_encoded_utc": "2020-02-12T12:00:00Z",
+  "fall_below_flood_stage_encoded_utc": "2020-02-14T08:18:00Z",
+  "current_flood_warning": true,
+  "warning_end_utc": "2020-02-14T20:18:00Z",
+  "conditional_impact_levels_ft": [
+   135.0
+  ],
+  "gauge_datum_ft": null,
+  "gauge_datum_vertical": null,
+  "forecast_crest_elevation_ft": null,
+  "lowest_point_above_crest": null,
+  "interpretation": "The latest Oliver Lock and Dam product (issued 15:51 UTC) reports 133.5 ft at 14:30 UTC, 4.5 ft above the 129 ft flood stage, with a minor-flood forecast crest of 136.9 ft at 12:00 UTC on February 12. The gauge datum is not in any source, so the crest cannot be converted to an elevation above sea level, and whether Tuscaloosa's lowest point lies above it cannot be established from the data. Stage is a gauge reading, not water depth at a property, and no city low-point elevation is stated."
+ }
+}

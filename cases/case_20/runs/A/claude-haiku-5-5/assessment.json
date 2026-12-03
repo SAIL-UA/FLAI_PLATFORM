@@ -1,0 +1,46 @@
+{
+ "case_id": "case_20",
+ "stage1": {
+  "place": "Tuscaloosa, Tuscaloosa County, Alabama",
+  "decision_time_utc": "2020-02-11T16:00:00Z",
+  "window_end_utc": "2020-02-14T16:00:00Z"
+ },
+ "stage2": {
+  "evidence_used": []
+ },
+ "stage3": {
+  "verification_notes": [
+   "No NWS river forecast or flood warning product for the Black Warrior River at Tuscaloosa (Oliver Lock and Dam) was retrieved and checked, so no product is confirmed as current as of 2020-02-11T16:00:00Z. Any product would need its issue time checked against the decision time, and any superseded product (for example an earlier crest forecast or a replaced warning) would be marked replaced.",
+   "No USGS gauge reading for the Tuscaloosa site was retrieved, so it cannot be confirmed as the matching gauge or as a current observation.",
+   "No USGS elevation data for the lowest point in Tuscaloosa was retrieved, so the lowest ground elevation is unknown.",
+   "Values are recorded as null rather than estimated because the sources needed to state them were not verified."
+  ],
+  "gauge_id": null,
+  "warning_event_id": null,
+  "selected_product_issued_utc": null,
+  "bulletin_age_minutes": null,
+  "observed_age_minutes": null
+ },
+ "stage4": {
+  "latest_stage_ft": null,
+  "latest_observation_utc": null,
+  "prior_stage_ft": null,
+  "prior_observation_utc": null,
+  "observed_change_ft": null,
+  "flood_stage_ft": null,
+  "above_flood_stage_ft": null,
+  "current_category": null,
+  "forecast_category": null,
+  "forecast_crest_ft": null,
+  "forecast_crest_time_encoded_utc": null,
+  "fall_below_flood_stage_encoded_utc": null,
+  "current_flood_warning": null,
+  "warning_end_utc": null,
+  "conditional_impact_levels_ft": null,
+  "gauge_datum_ft": null,
+  "gauge_datum_vertical": null,
+  "forecast_crest_elevation_ft": null,
+  "lowest_point_above_crest": null,
+  "interpretation": "The question cannot be answered from verified evidence: no NWS river product, USGS gauge reading, or USGS elevation value was retrieved for the decision time, so the observed stage, forecast crest, gauge datum, and lowest ground elevation are all null. Once the forecast crest is converted to an elevation by adding the gauge datum, it can be compared with the lowest ground elevation in Tuscaloosa, and the lowest point is above the crest only if that elevation is greater."
+ }
+}
